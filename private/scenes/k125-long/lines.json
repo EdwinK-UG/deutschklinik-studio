@@ -3646,7 +3646,7 @@
    "src": "p03",
    "kind": "type",
    "part": "type",
-   "cue": "Opa, einschlafen, um zehn Uhr – im Perfekt.",
+   "cue": "Schreib einen vollständigen Satz im Perfekt.\nVerwende Opa, einschlafen und um zehn Uhr.",
    "ok": [
     "Opa ist um zehn Uhr eingeschlafen",
     "Um zehn Uhr ist Opa eingeschlafen",
@@ -4144,7 +4144,7 @@
    "src": "p07",
    "kind": "type",
    "part": "type",
-   "cue": "Opa erzählt im Präteritum: „Meine Oma ___ mir jeden Morgen Kakao.“ (bringen)",
+   "cue": "Schreib nur die fehlende Verbform.\nOpa erzählt im Präteritum: „Meine Oma ___ mir jeden Morgen Kakao.“ (bringen)",
    "ok": [
     "brachte"
    ],
@@ -4236,7 +4236,7 @@
    "src": "p08",
    "kind": "type",
    "part": "type",
-   "cue": "Im Präteritum: „Einmal ___ die Tasse vom Regal.“ (fliegen)",
+   "cue": "Schreib nur die fehlende Verbform.\nIm Präteritum: „Einmal ___ die Tasse vom Regal.“ (fliegen)",
    "ok": [
     "flog"
    ],
@@ -4327,7 +4327,7 @@
    "src": "p09",
    "kind": "type",
    "part": "type",
-   "cue": "Setz den Satz ins Perfekt: „Der Wind zieht den Vorhang zur Seite.“",
+   "cue": "Schreib einen vollständigen Satz im Perfekt.\nSetz den Satz ins Perfekt: „Der Wind zieht den Vorhang zur Seite.“",
    "ok": [
     "Der Wind hat den Vorhang zur Seite gezogen",
     "Den Vorhang hat der Wind zur Seite gezogen",

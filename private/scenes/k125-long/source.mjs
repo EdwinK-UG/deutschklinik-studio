@@ -42,7 +42,7 @@ const extraLines = {
   fin: ['lena', 'Der Fall ist gelöst. Danke fürs Mitspielen.', 'The case is solved. Thanks for playing along.'],
 };
 
-function readPractice(md, lines) {
+function readPractice(md, lines, en) {
   return md.split('\n').filter((s) => /^p\d\d /.test(s)).map((raw) => {
     const match = /^(p\d\d) \(([^)]+)\) (.*?) → Antwort: (.*?)(?: \(auch richtig: (.*?)\))? \|/.exec(raw);
     if (!match) throw new Error('Invalid question ' + raw.slice(0, 3));
@@ -79,7 +79,13 @@ function readPractice(md, lines) {
       p09: ['Der Wind ist den Vorhang zur Seite gezogen'],
     };
     const bad = Object.fromEntries((mistakes[src] || []).map((value) => [value, reason]));
-    return { src, kind: 'type', part: 'type', cue: prompt, ok, end, bad, why: { type: reason }, hint: reason, react };
+    const answerFormat = prompt.includes('___')
+      ? (en ? 'Type only the missing verb.' : 'Schreib nur die fehlende Verbform.')
+      : (en ? 'Write one complete German sentence in the Perfekt.' : 'Schreib einen vollständigen Satz im Perfekt.');
+    const task = src === 'p03'
+      ? (en ? 'Opa fell asleep at ten o’clock. Use Opa, einschlafen and um zehn Uhr.' : 'Verwende Opa, einschlafen und um zehn Uhr.')
+      : prompt;
+    return { src, kind: 'type', part: 'type', cue: answerFormat + '\n' + task, ok, end, bad, why: { type: reason }, hint: reason, react };
   });
 }
 
@@ -89,7 +95,7 @@ export function makeScene(lang, dir) {
   const { lines, acts } = readScript(md, lang);
   for (const [id, [who, text, gloss]] of Object.entries(extraLines)) lines[id] = { who, text, ...(en && { gloss }) };
   const { boards, strips } = lessonBoards(en, lines);
-  const scene = film(acts, readPractice(md, lines), en);
+  const scene = film(acts, readPractice(md, lines, en), en);
   return compileScene({
     chapter: 125, level: 'B2', lang, title: md.match(/^# (.*?) —/m)[1],
     start: {

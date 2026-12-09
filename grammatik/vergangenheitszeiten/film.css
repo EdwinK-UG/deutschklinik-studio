@@ -7,6 +7,7 @@
 .tafel[data-line="e15"] .tf-rows { font-size: clamp(14px, 2vw, 18px); }
 .tafel[data-line="e18"] .tf-rows { font-size: clamp(13px, 2.2vw, 17px); }
 .tafel[data-line="e18"] .tf-chip { font-size: clamp(13px, 2.1vw, 16px); }
+#panel.pr.kind-type #prompt b { white-space: pre-line; }
 
 @media (max-width: 520px), (max-height: 460px) {
   .tafel .tf-chip, .tafel .tf-rows { font-size: 14px; }

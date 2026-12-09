@@ -3704,7 +3704,7 @@
    "src": "p03",
    "kind": "type",
    "part": "type",
-   "cue": "Opa fell asleep at ten o'clock. Write it in German in the Perfekt: Opa, einschlafen, um zehn Uhr.",
+   "cue": "Write one complete German sentence in the Perfekt.\nOpa fell asleep at ten o’clock. Use Opa, einschlafen and um zehn Uhr.",
    "ok": [
     "Opa ist um zehn Uhr eingeschlafen",
     "Um zehn Uhr ist Opa eingeschlafen",
@@ -4205,7 +4205,7 @@
    "src": "p07",
    "kind": "type",
    "part": "type",
-   "cue": "Opa tells his story in the Präteritum. Fill in bringen: „Meine Oma ___ mir jeden Morgen Kakao.“",
+   "cue": "Type only the missing verb.\nOpa tells his story in the Präteritum. Fill in bringen: „Meine Oma ___ mir jeden Morgen Kakao.“",
    "ok": [
     "brachte"
    ],
@@ -4298,7 +4298,7 @@
    "src": "p08",
    "kind": "type",
    "part": "type",
-   "cue": "In the Präteritum, fill in fliegen: „Einmal ___ die Tasse vom Regal.“",
+   "cue": "Type only the missing verb.\nIn the Präteritum, fill in fliegen: „Einmal ___ die Tasse vom Regal.“",
    "ok": [
     "flog"
    ],
@@ -4389,7 +4389,7 @@
    "src": "p09",
    "kind": "type",
    "part": "type",
-   "cue": "Put the sentence into the Perfekt: „Der Wind zieht den Vorhang zur Seite.“",
+   "cue": "Write one complete German sentence in the Perfekt.\nPut the sentence into the Perfekt: „Der Wind zieht den Vorhang zur Seite.“",
    "ok": [
     "Der Wind hat den Vorhang zur Seite gezogen",
     "Den Vorhang hat der Wind zur Seite gezogen",
