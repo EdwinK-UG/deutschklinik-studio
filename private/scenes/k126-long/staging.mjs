@@ -14,7 +14,7 @@ const wait = (seconds) => ({ wait: seconds });
 const sound = (sfx) => ({ sfx });
 const cue = (...groups) => ({ cues: groups.flatMap(([word, ...steps]) => steps.flat().map((step) => [word, step])) });
 const photo = (pic, tone = 'sepia', over = {}) => ({ pic, tone, ...PHOTO, s: 1.45, ...over });
-const tile = (word, x, y, over = {}) => ({ word, x, y, d: 0.22, s: 0.88, look: 'wood', ...over });
+const tile = (word, x, y, over = {}) => ({ word, x, y, d: 0.22, s: 0.88, look: 'wood', rot: 0, ...over });
 const matt = (thing, on, x, y, s) => ({ thing, on, x, y, s, d: 0.03 });
 const clear = (...ids) => prop(Object.fromEntries(ids.map((id) => [id, null])));
 const switchPhoto = (to) => ({ morph: { memory: { to, fx: 'flip' } } });
@@ -31,14 +31,15 @@ const setup = () => [
 ];
 
 function replaceAuxiliary() {
+  const rowHeight = 1.78;
   return [
-    prop({ helper: tile('{e:bin}', -2.64, 1.18), modal: tile('{e:wollen}', -0.69, 1.18, { glow: 1 }),
-      main: tile('bleiben', -1.68, 1.18) }),
-    move({ helper: { y: 1.48, dur: 0.46, arc: 0.12 }, modal: { rot: -0.13, dur: 0.46 } }),
+    prop({ helper: tile('{e:bin}', -2.64, rowHeight), modal: tile('{e:wollen}', -0.69, rowHeight, { glow: 1 }),
+      main: tile('bleiben', -1.68, rowHeight) }),
+    move({ helper: { y: 2.07, dur: 0.46, arc: 0.10 }, modal: { rot: -0.13, dur: 0.46 } }),
     wait(0.49), sound('slip'),
-    move({ helper: { x: -2.74, y: 0.8, rot: 0.5, alpha: 0, dur: 0.48 }, modal: { rot: 0, dur: 0.46 } }),
-    wait(0.51), prop({ helper: tile('{v:habe}', -2.64, 0.83, { alpha: 0 }) }),
-    move({ helper: { y: 1.18, alpha: 1, dur: 0.48, arc: 0.1 } }), sound('click'),
+    move({ helper: { x: -2.29, y: 1.42, rot: 0.5, alpha: 0, dur: 0.48 }, modal: { rot: 0, dur: 0.46 } }),
+    wait(0.51), prop({ helper: tile('{v:habe}', -2.25, 1.40, { alpha: 0 }) }),
+    move({ helper: { x: -2.64, y: rowHeight, alpha: 1, dur: 0.48, arc: 0.12 } }), sound('click'),
   ];
 }
 
