@@ -1126,7 +1126,8 @@
         "y": 1.502,
         "d": 0,
         "s": 0.87
-       }
+       },
+       "catShadow": null
       }
      },
      {
@@ -1320,6 +1321,7 @@
         "d": 0,
         "s": 0.87
        },
+       "catShadow": null,
        "lens": {
         "thing": "lupe",
         "on": "lena",
@@ -1578,6 +1580,7 @@
         "d": 0,
         "s": 0.87
        },
+       "catShadow": null,
        "lens": {
         "thing": "lupe",
         "on": "lena",
@@ -2050,6 +2053,7 @@
         "d": -0.56,
         "s": 0.87
        },
+       "catShadow": null,
        "whole": {
         "thing": "detektivtasse",
         "x": 0.22,
@@ -2510,6 +2514,13 @@
         "s": 0.92,
         "flip": true
        },
+       "catShadow": {
+        "thing": "mimischatten",
+        "x": 0.5549999999999999,
+        "y": 0,
+        "d": 0.657,
+        "s": 0.92
+       },
        "tableCoffee": {
         "thing": "tasse",
         "x": -0.12,
@@ -2764,6 +2775,13 @@
         "s": 0.92,
         "flip": true
        },
+       "catShadow": {
+        "thing": "mimischatten",
+        "x": 0.5549999999999999,
+        "y": 0,
+        "d": 0.657,
+        "s": 0.92
+       },
        "lens": {
         "thing": "lupe",
         "on": "lena",
@@ -2960,6 +2978,13 @@
         "d": 0.66,
         "s": 0.92,
         "flip": true
+       },
+       "catShadow": {
+        "thing": "mimischatten",
+        "x": 0.5549999999999999,
+        "y": 0,
+        "d": 0.657,
+        "s": 0.92
        }
       }
      },
@@ -3155,6 +3180,7 @@
         "s": 0.68,
         "flip": true
        },
+       "catShadow": null,
        "lens": {
         "thing": "lupe",
         "on": "lena",
@@ -3259,6 +3285,13 @@
         "d": 0.66,
         "s": 0.92,
         "flip": true
+       },
+       "catShadow": {
+        "thing": "mimischatten",
+        "x": 0.5549999999999999,
+        "y": 0,
+        "d": 0.657,
+        "s": 0.92
        },
        "photo": {
         "thing": "mimifoto",
@@ -3376,6 +3409,13 @@
         "s": 0.92,
         "flip": true
        },
+       "catShadow": {
+        "thing": "mimischatten",
+        "x": 0.5549999999999999,
+        "y": 0,
+        "d": 0.657,
+        "s": 0.92
+       },
        "lens": {
         "thing": "lupe",
         "on": "lena",
@@ -3469,17 +3509,17 @@
       "prop": {
        "p01thread": {
         "thing": "indizfaden",
-        "x": -0.1,
-        "y": 1.9499999999999997,
-        "d": -0.53,
-        "s": 0.9,
-        "rot": -0.12
+        "x": -0.10999999999999999,
+        "y": 2.0568,
+        "d": 0,
+        "s": 1.7060879227050403,
+        "rot": 0.0845041593934385
        },
        "p01": {
         "thing": "hinweiskarte",
-        "x": -0.1,
-        "y": 1.9899999999999998,
-        "d": -0.51,
+        "x": -0.10999999999999999,
+        "y": 1.85,
+        "d": 0.003,
         "s": 0.88
        }
       }
@@ -3558,17 +3598,17 @@
       "prop": {
        "p02thread": {
         "thing": "indizfaden",
-        "x": 0.30000000000000004,
-        "y": 1.9499999999999997,
-        "d": -0.53,
-        "s": 0.9,
-        "rot": 0.1
+        "x": 0.22000000000000003,
+        "y": 2.0568,
+        "d": 0,
+        "s": 1.3775470953836748,
+        "rot": 0.10472495149833173
        },
        "p02": {
         "thing": "hinweiskarte",
-        "x": 0.30000000000000004,
-        "y": 1.9899999999999998,
-        "d": -0.51,
+        "x": 0.22000000000000003,
+        "y": 1.85,
+        "d": 0.003,
         "s": 0.88
        }
       }
@@ -3606,7 +3646,7 @@
    "src": "p03",
    "kind": "type",
    "part": "type",
-   "q": "Opa, einschlafen, um zehn Uhr – im Perfekt.",
+   "cue": "Opa, einschlafen, um zehn Uhr – im Perfekt.",
    "ok": [
     "Opa ist um zehn Uhr eingeschlafen",
     "Um zehn Uhr ist Opa eingeschlafen",
@@ -3652,17 +3692,17 @@
       "prop": {
        "p03thread": {
         "thing": "indizfaden",
-        "x": 0.7000000000000001,
-        "y": 1.9499999999999997,
-        "d": -0.53,
-        "s": 0.9,
-        "rot": -0.12
+        "x": 0.55,
+        "y": 2.0568,
+        "d": 0,
+        "s": 1.0499219018574664,
+        "rot": 0.1375867364703498
        },
        "p03": {
         "thing": "hinweiskarte",
-        "x": 0.7000000000000001,
-        "y": 1.9899999999999998,
-        "d": -0.51,
+        "x": 0.55,
+        "y": 1.85,
+        "d": 0.003,
         "s": 0.88
        }
       }
@@ -3741,17 +3781,17 @@
       "prop": {
        "p04thread": {
         "thing": "indizfaden",
-        "x": 1.1,
-        "y": 1.9499999999999997,
-        "d": -0.53,
-        "s": 0.9,
-        "rot": 0.1
+        "x": 0.88,
+        "y": 2.0568,
+        "d": 0,
+        "s": 0.7244556577182621,
+        "rot": 0.2001026458196352
        },
        "p04": {
         "thing": "hinweiskarte",
-        "x": 1.1,
-        "y": 1.9899999999999998,
-        "d": -0.51,
+        "x": 0.88,
+        "y": 1.85,
+        "d": 0.003,
         "s": 0.88
        }
       }
@@ -3906,17 +3946,17 @@
       "prop": {
        "p05thread": {
         "thing": "indizfaden",
-        "x": 1.5,
-        "y": 1.9499999999999997,
-        "d": -0.53,
-        "s": 0.9,
-        "rot": -0.12
+        "x": 1.21,
+        "y": 2.0568,
+        "d": 0,
+        "s": 0.40636929017828094,
+        "rot": 0.362226877706771
        },
        "p05": {
         "thing": "hinweiskarte",
-        "x": 1.5,
-        "y": 1.9899999999999998,
-        "d": -0.51,
+        "x": 1.21,
+        "y": 1.85,
+        "d": 0.003,
         "s": 0.88
        }
       }
@@ -4056,17 +4096,17 @@
       "prop": {
        "p06thread": {
         "thing": "indizfaden",
-        "x": -0.1,
-        "y": 1.5899999999999999,
-        "d": -0.53,
-        "s": 0.9,
-        "rot": 0.1
+        "x": -0.10999999999999999,
+        "y": 1.6768,
+        "d": 0,
+        "s": 1.7163030035515285,
+        "rot": -0.13794190054122388
        },
        "p06": {
         "thing": "hinweiskarte",
-        "x": -0.1,
-        "y": 1.63,
-        "d": -0.51,
+        "x": -0.10999999999999999,
+        "y": 1.47,
+        "d": 0.003,
         "s": 0.88
        }
       }
@@ -4104,7 +4144,7 @@
    "src": "p07",
    "kind": "type",
    "part": "type",
-   "q": "Opa erzählt im Präteritum: „Meine Oma ___ mir jeden Morgen Kakao.“ (bringen)",
+   "cue": "Opa erzählt im Präteritum: „Meine Oma ___ mir jeden Morgen Kakao.“ (bringen)",
    "ok": [
     "brachte"
    ],
@@ -4148,17 +4188,17 @@
       "prop": {
        "p07thread": {
         "thing": "indizfaden",
-        "x": 0.30000000000000004,
-        "y": 1.5899999999999999,
-        "d": -0.53,
-        "s": 0.9,
-        "rot": -0.12
+        "x": 0.22000000000000003,
+        "y": 1.6768,
+        "d": 0,
+        "s": 1.3901784058170372,
+        "rot": -0.17058854806885457
        },
        "p07": {
         "thing": "hinweiskarte",
-        "x": 0.30000000000000004,
-        "y": 1.63,
-        "d": -0.51,
+        "x": 0.22000000000000003,
+        "y": 1.47,
+        "d": 0.003,
         "s": 0.88
        }
       }
@@ -4196,7 +4236,7 @@
    "src": "p08",
    "kind": "type",
    "part": "type",
-   "q": "Im Präteritum: „Einmal ___ die Tasse vom Regal.“ (fliegen)",
+   "cue": "Im Präteritum: „Einmal ___ die Tasse vom Regal.“ (fliegen)",
    "ok": [
     "flog"
    ],
@@ -4239,17 +4279,17 @@
       "prop": {
        "p08thread": {
         "thing": "indizfaden",
-        "x": 0.7000000000000001,
-        "y": 1.5899999999999999,
-        "d": -0.53,
-        "s": 0.9,
-        "rot": 0.1
+        "x": 0.55,
+        "y": 1.6768,
+        "d": 0,
+        "s": 1.0664408094216948,
+        "rot": -0.2231440990747486
        },
        "p08": {
         "thing": "hinweiskarte",
-        "x": 0.7000000000000001,
-        "y": 1.63,
-        "d": -0.51,
+        "x": 0.55,
+        "y": 1.47,
+        "d": 0.003,
         "s": 0.88
        }
       }
@@ -4287,7 +4327,7 @@
    "src": "p09",
    "kind": "type",
    "part": "type",
-   "q": "Setz den Satz ins Perfekt: „Der Wind zieht den Vorhang zur Seite.“",
+   "cue": "Setz den Satz ins Perfekt: „Der Wind zieht den Vorhang zur Seite.“",
    "ok": [
     "Der Wind hat den Vorhang zur Seite gezogen",
     "Den Vorhang hat der Wind zur Seite gezogen",
@@ -4332,17 +4372,17 @@
       "prop": {
        "p09thread": {
         "thing": "indizfaden",
-        "x": 1.1,
-        "y": 1.5899999999999999,
-        "d": -0.53,
-        "s": 0.9,
-        "rot": -0.12
+        "x": 0.88,
+        "y": 1.6768,
+        "d": 0,
+        "s": 0.7481951617058211,
+        "rot": -0.32090524606036336
        },
        "p09": {
         "thing": "hinweiskarte",
-        "x": 1.1,
-        "y": 1.63,
-        "d": -0.51,
+        "x": 0.88,
+        "y": 1.47,
+        "d": 0.003,
         "s": 0.88
        }
       }
@@ -4444,17 +4484,17 @@
       "prop": {
        "p10thread": {
         "thing": "indizfaden",
-        "x": 1.5,
-        "y": 1.5899999999999999,
-        "d": -0.53,
-        "s": 0.9,
-        "rot": 0.1
+        "x": 1.21,
+        "y": 1.6768,
+        "d": 0,
+        "s": 0.44732091388621653,
+        "rot": -0.5557557211123137
        },
        "p10": {
         "thing": "hinweiskarte",
-        "x": 1.5,
-        "y": 1.63,
-        "d": -0.51,
+        "x": 1.21,
+        "y": 1.47,
+        "d": 0.003,
         "s": 0.88
        }
       }
@@ -4579,7 +4619,8 @@
      "y": 1.502,
      "d": 0,
      "s": 0.87
-    }
+    },
+    "catShadow": null
    }
   }
  ],
@@ -4649,6 +4690,13 @@
       "s": 0.92,
       "flip": true
      },
+     "catShadow": {
+      "thing": "mimischatten",
+      "x": 0.5549999999999999,
+      "y": 0,
+      "d": 0.657,
+      "s": 0.92
+     },
      "lens": {
       "thing": "lupe",
       "on": "lena",
@@ -4657,6 +4705,13 @@
       "d": 0.01,
       "s": 0.37,
       "rot": -1.38
+     },
+     "photo": {
+      "thing": "tassenfoto",
+      "x": 1.5899999999999999,
+      "y": 1.58,
+      "d": 0.004,
+      "s": 0.8
      }
     }
    },

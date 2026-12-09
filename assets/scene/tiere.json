@@ -1243,12 +1243,12 @@
   "indizfaden": {
    "file": "tiere/thing-indizfaden.webp",
    "size": [
-    101,
-    139
+    396,
+    8
    ],
    "centre": [
-    80,
-    83
+    2,
+    4
    ]
   },
   "butterstueck": {
@@ -1315,6 +1315,17 @@
    "centre": [
     124,
     175
+   ]
+  },
+  "mimischatten": {
+   "file": "tiere/thing-mimischatten.webp",
+   "size": [
+    226,
+    44
+   ],
+   "centre": [
+    113,
+    22
    ]
   }
  },

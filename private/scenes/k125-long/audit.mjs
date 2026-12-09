@@ -50,6 +50,7 @@ function inspect(lang, dir) {
   assert.equal(Object.keys(data.boards).length, 27);
   for (const { name, beats } of data.acts) for (const [i, beat] of beats.entries()) cueCheck(beat, data, `${lang} ${name} beat ${i + 1}`);
   for (const item of data.practice) {
+    if (item.kind === 'type') assert.ok(item.cue?.trim(), `${lang} ${item.src}: missing visible question`);
     assert.ok(item.react.length && item.react.every((id) => scriptLines[id]), item.src);
     for (const beat of [item.stage.start, item.stage.right, ...Object.values(item.stage.miss)]) cueCheck(beat, data, `${lang} ${item.src}`);
   }

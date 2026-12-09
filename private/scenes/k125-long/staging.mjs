@@ -22,13 +22,14 @@ const catSill = item('mimikatz', SPOTS.window - 0.11, SPOTS.windowSill + 0.012, 
 const catTable = item('mimikatz', -0.74, SPOTS.tabletop, SPOTS.tableDepth, catSill.s);
 const catJump = move({ mimi: { x: catTable.x, y: catTable.y, d: catTable.d, arc: 0.20, dur: 0.68 } });
 const catFloor = item('mimikatz', 0.58, 0, 0.66, 0.92, { flip: true });
+const catShadow = item('mimischatten', catFloor.x - 0.025, catFloor.y, catFloor.d - 0.003, catFloor.s);
 const coffee = item('tasse', -0.12, SPOTS.tabletop, SPOTS.tableDepth, 1.03);
 const lens = { thing: 'lupe', on: 'lena', x: -0.33, y: 0.67, d: 0.01, s: 0.37, rot: -1.38 };
 const sideClue = item('mimifoto', 1.78, 1.5, -0.77, 1.04);
 const evidenceCup = item('tassenfoto', 0.35, 1.46, -0.10, 0.92, { rot: 0.05 });
 const openCase = (clues = 0, props = {}) => [
   { place: positions }, { sit: { lena: false, opa: false } }, { calm: actors }, cut(),
-  set({ ...STATE, clues }), prop({ cup: floorCup, mimi: catSill, ...props }),
+  set({ ...STATE, clues }), prop({ cup: floorCup, mimi: catSill, catShadow: props.mimi === catFloor ? catShadow : null, ...props }),
 ];
 const hand = item('habenhand', 0.43, 1.40, 0.02, 1.35, { alpha: 0 });
 const bag = item('akkusativpaket', 0.43, 0.68, 0.02, 1.38);
@@ -44,12 +45,17 @@ const fallFromTable = (id = 'whole') => move({
 const breakOnFloor = [prop({ whole: null, cup: floorCup }), sound('plopp')];
 
 function practiceFilm(items) {
-  const start = [...openCase(0, { mimi: catFloor, lens }), say('i01')];
+  const photo = item('tassenfoto', SPOTS.board + 0.82, 1.58, 0.004, 0.80);
+  const photoPinY = photo.y + 0.416 * photo.s;
+  const start = [...openCase(0, { mimi: catFloor, lens, photo }), say('i01')];
   const clearNotes = Object.fromEntries(items.flatMap(({ src }) => [[src, null], [src + 'thread', null]]));
   return {
     practice: items.map((entry, i) => {
       const special = entry.src === 'p05';
-      const pos = { x: -0.10 + i % 5 * 0.40, y: i < 5 ? 2.07 : 1.71 };
+      const card = item('hinweiskarte', SPOTS.board - 0.88 + i % 5 * 0.33, i < 5 ? 1.85 : 1.47, 0.003, 0.88);
+      const pinY = card.y + 0.235 * card.s;
+      const dx = photo.x - card.x, dy = pinY - photoPinY;
+      const thread = item('indizfaden', card.x, pinY, 0, Math.hypot(dx, dy), { rot: Math.atan2(dy, dx) });
       return {
         ...entry,
         stage: {
@@ -62,8 +68,7 @@ function practiceFilm(items) {
               wait(1.35), { ride: { opa: null } }, { sit: { opa: false } }, wait(0.58),
               prop({ bicycle: null }), { place: { opa: positions.opa } },
             ] : []),
-            prop({ [entry.src + 'thread']: item('indizfaden', pos.x, pos.y - 0.12, -0.53, 0.9, { rot: i % 2 ? 0.1 : -0.12 }),
-              [entry.src]: item('hinweiskarte', pos.x, pos.y - 0.08, -0.51, 0.88) }), sound('click'), wait(0.55),
+            prop({ [entry.src + 'thread']: thread, [entry.src]: card }), sound('click'), wait(0.55),
           ],
           miss: { '*': [
             set({ thread: 1 }), sound('slip'),

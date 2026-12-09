@@ -325,6 +325,12 @@ export const THINGS = {
       c.beginPath(); c.moveTo(0.251, -0.187 + dy / 2); c.lineTo(0.317, -0.185 + dy * 1.7); c.stroke();
     }
   },
+  mimischatten(c) {
+    c.save(); c.scale(1, 0.18);
+    const shadow = c.createRadialGradient(0, 0, 0.055, 0, 0, 0.29);
+    shadow.addColorStop(0, 'rgba(66,43,30,.32)'); shadow.addColorStop(1, 'rgba(66,43,30,0)');
+    c.fillStyle = shadow; c.beginPath(); c.arc(0, 0, 0.29, 0, TAU); c.fill(); c.restore();
+  },
   mimischwanz(c) {
     c.strokeStyle = '#a76344'; c.lineWidth = 0.044; c.lineCap = 'round';
     c.beginPath(); c.moveTo(-0.15, -0.026); c.quadraticCurveTo(0.12, 0.009, 0.20, -0.078); c.stroke();
@@ -341,8 +347,8 @@ export const THINGS = {
     c.fillStyle = '#a94841'; c.beginPath(); c.arc(0, -0.235, 0.022, 0, TAU); c.fill();
   },
   indizfaden(c) {
-    c.strokeStyle = '#ab463f'; c.lineWidth = 0.02;
-    c.beginPath(); c.moveTo(-0.19, 0.13); c.lineTo(0.04, -0.20); c.stroke();
+    c.strokeStyle = '#ab463f'; c.lineWidth = 0.009;
+    c.beginPath(); c.moveTo(0, 0); c.lineTo(1, 0); c.stroke();
   },
   butterstueck(c) {
     c.fillStyle = '#ead19c'; c.beginPath(); c.ellipse(0, -0.008, 0.25, 0.053, 0, 0, TAU); c.fill();

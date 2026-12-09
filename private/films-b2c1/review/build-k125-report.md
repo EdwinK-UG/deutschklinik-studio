@@ -26,3 +26,7 @@ The opening now uses a blue polka-dot mug with a recognizable handle and rim. Th
 Mimi’s paws start on the sill and land on the top of the table. The replay starts with the intact mug on the table, then changes to the broken mug after the fall. The curtain reaches the back of the floor and Mimi’s tail emerges at its edge. The butter now melts on the tabletop, and Lena’s magnifier sits by her visible hand.
 
 The awake and asleep illustrations now show Opa on the same kitchen sofa. The revised frames were checked in German and English at all four viewport sizes, including the changes of state and prop contact points. The film dialogue, recordings and Rive character files are unchanged. The new scene format checks pass, and the repository-wide check still flags `garten` in `k86-en-long`.
+
+## Practice screen revision
+
+Typed items now display the exact question from the reviewed script above the answer field. The audit requires a visible question for each typed item. Clue cards pin below the timeline and each red thread joins its card to the photograph of the mug. Mimi now has a contact shadow in the floor shots.

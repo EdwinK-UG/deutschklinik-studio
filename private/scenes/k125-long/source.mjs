@@ -79,7 +79,7 @@ function readPractice(md, lines) {
       p09: ['Der Wind ist den Vorhang zur Seite gezogen'],
     };
     const bad = Object.fromEntries((mistakes[src] || []).map((value) => [value, reason]));
-    return { src, kind: 'type', part: 'type', q: prompt, ok, end, bad, why: { type: reason }, hint: reason, react };
+    return { src, kind: 'type', part: 'type', cue: prompt, ok, end, bad, why: { type: reason }, hint: reason, react };
   });
 }
 
