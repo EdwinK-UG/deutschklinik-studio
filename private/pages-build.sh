@@ -5,8 +5,9 @@
 # Build command: bash private/pages-build.sh      Output directory: _site
 #
 # The films' private files (scripts' lines and recordings) are published ONLY when the Pages project has the variable
-# ACCESS_PROTECTED=yes, which the owner sets after Cloudflare Access protects deutschklinik-studio.pages.dev and
-# *.deutschklinik-studio.pages.dev. Without it the build publishes one page that says so, and nothing else.
+# ACCESS_PROTECTED=yes. It is set for the Preview environment only (10 Dec 2026), whose addresses
+# *.deutschklinik-studio.pages.dev are behind Cloudflare Access (owner's email only). Production (main, at
+# deutschklinik-studio.pages.dev) is not behind Access, so it must never get the variable: it shows the placeholder.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 rm -rf _site && mkdir _site
