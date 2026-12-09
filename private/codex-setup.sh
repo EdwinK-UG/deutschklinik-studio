@@ -46,11 +46,14 @@ node --version
 npm ci --no-audit --no-fund --silent || npm install --no-audit --no-fund --silent
 
 say "Azure voice key"
-if [ -n "${AZURE_SPEECH_KEY:-}" ] && [ -n "${AZURE_SPEECH_REGION:-}" ]; then
-  umask 077; printf 'AZURE_SPEECH_KEY=%s\nAZURE_SPEECH_REGION=%s\n' "$AZURE_SPEECH_KEY" "$AZURE_SPEECH_REGION" > .env.azure
+# Codex reserves names starting with AZURE_, so the workspace uses DK_TTS_KEY (secret, allowed only for
+# <region>.tts.speech.microsoft.com) and DK_TTS_REGION (plain variable). The old names still work elsewhere.
+TTS_KEY=${DK_TTS_KEY:-${AZURE_SPEECH_KEY:-}} TTS_REGION=${DK_TTS_REGION:-${AZURE_SPEECH_REGION:-}}
+if [ -n "$TTS_KEY" ] && [ -n "$TTS_REGION" ]; then
+  umask 077; printf 'AZURE_SPEECH_KEY=%s\nAZURE_SPEECH_REGION=%s\n' "$TTS_KEY" "$TTS_REGION" > .env.azure
   echo "written to .env.azure (not shown)"
 else
-  echo "no AZURE_SPEECH_KEY / AZURE_SPEECH_REGION secrets: recording new lines will not work, everything else will"
+  echo "no DK_TTS_KEY / DK_TTS_REGION: recording new lines will not work, everything else will"
 fi
 
 say "check"
