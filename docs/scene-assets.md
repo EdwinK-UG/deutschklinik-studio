@@ -185,3 +185,5 @@ Item types:
 - **The lake's sun path** glitters at the sun's parallax (0.04) in the live drawing and at the water's (1.0) when baked.
 - **Close-ups** up to 4.6× upscale the 2× images, so they are softer than the live vector drawing.
 - **Text in the images** ("Bäckerei", "?", "P", "★") is frozen in this Mac's fonts. The site draws it in whatever font the device has.
+
+Chapter k126 uses the existing village set, animated pictures with the `foto` prefix, and the `fotoschachtel`, `notizbuch`, `aufnahmegeraet`, `umlautpunkte` and `fotoschnur` props.

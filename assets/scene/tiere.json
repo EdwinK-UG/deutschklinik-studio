@@ -1151,6 +1151,61 @@
     59,
     123
    ]
+  },
+  "fotoschachtel": {
+   "file": "tiere/thing-fotoschachtel.webp",
+   "size": [
+    178,
+    116
+   ],
+   "centre": [
+    89,
+    110
+   ]
+  },
+  "notizbuch": {
+   "file": "tiere/thing-notizbuch.webp",
+   "size": [
+    76,
+    63
+   ],
+   "centre": [
+    38,
+    61
+   ]
+  },
+  "aufnahmegeraet": {
+   "file": "tiere/thing-aufnahmegeraet.webp",
+   "size": [
+    28,
+    57
+   ],
+   "centre": [
+    14,
+    53
+   ]
+  },
+  "umlautpunkte": {
+   "file": "tiere/thing-umlautpunkte.webp",
+   "size": [
+    38,
+    21
+   ],
+   "centre": [
+    19,
+    16
+   ]
+  },
+  "fotoschnur": {
+   "file": "tiere/thing-fotoschnur.webp",
+   "size": [
+    1274,
+    76
+   ],
+   "centre": [
+    637,
+    24
+   ]
   }
  },
  "rings": {

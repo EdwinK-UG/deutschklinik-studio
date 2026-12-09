@@ -88,6 +88,10 @@ const frameCount = (loop) => Math.min(48, Math.max(16, 16 * Math.ceil(loop / 2 -
    main motion and the seam (report.seams) says how far the others are off. No entry: 2 s. A picture that does not
    change with t gets one frame. */
 const PIC_LOOP = {
+  // k126 · Opa’s photos reopen on the same pose every three seconds.
+  fotowerktag: 3, fotosonntag: 3, fototorwart: 3, fotoparade: 3,
+  fotoendspiel: 3, fotoelfmeter: 3, fototanz: 3, fototanzschluss: 3,
+  fotofernsehen: 3, fotoreise: 3, fotobus: 3, fotobuero: 3,
   schluessel: TAU / 1.6,       // the magnifying glass circles at 1.6 rad/s (the key's wobble, 3 rad/s, is 1.9 swings)
   kaffee: 1 / 0.6,             // steam: (t · 0.6 + i / 3) % 1
   suppe: TAU / 3,              // the ladle stirs at 3 rad/s (steam 1.67 s, flames 0.45 s do not divide it)

@@ -1218,6 +1218,196 @@
    "fps": 8,
    "stillFrame": 12,
    "defaultLoop": true
+  },
+  "fotowerktag": {
+   "file": "bilder/fotowerktag.webp",
+   "frames": 32,
+   "cols": 32,
+   "rows": 1,
+   "loop": 3,
+   "fps": 10.667,
+   "stillFrame": 16
+  },
+  "fotosonntag": {
+   "file": "bilder/fotosonntag.webp",
+   "frames": 32,
+   "cols": 32,
+   "rows": 1,
+   "loop": 3,
+   "fps": 10.667,
+   "stillFrame": 16
+  },
+  "fotobackstube": {
+   "file": "bilder/fotobackstube.webp",
+   "frames": 16,
+   "cols": 16,
+   "rows": 1,
+   "loop": 2,
+   "fps": 8,
+   "stillFrame": 12,
+   "defaultLoop": true
+  },
+  "fotorezept": {
+   "file": "bilder/fotorezept.webp",
+   "frames": 16,
+   "cols": 16,
+   "rows": 1,
+   "loop": 2,
+   "fps": 8,
+   "stillFrame": 12,
+   "defaultLoop": true
+  },
+  "fotokunden": {
+   "file": "bilder/fotokunden.webp",
+   "frames": 16,
+   "cols": 16,
+   "rows": 1,
+   "loop": 2,
+   "fps": 8,
+   "stillFrame": 12,
+   "defaultLoop": true
+  },
+  "fotospielfeld": {
+   "file": "bilder/fotospielfeld.webp",
+   "frames": 1,
+   "cols": 1,
+   "rows": 1,
+   "still": true
+  },
+  "fototorwart": {
+   "file": "bilder/fototorwart.webp",
+   "frames": 32,
+   "cols": 32,
+   "rows": 1,
+   "loop": 3,
+   "fps": 10.667,
+   "stillFrame": 16
+  },
+  "fotoparade": {
+   "file": "bilder/fotoparade.webp",
+   "frames": 32,
+   "cols": 32,
+   "rows": 1,
+   "loop": 3,
+   "fps": 10.667,
+   "stillFrame": 16
+  },
+  "fotoendspiel": {
+   "file": "bilder/fotoendspiel.webp",
+   "frames": 32,
+   "cols": 32,
+   "rows": 1,
+   "loop": 3,
+   "fps": 10.667,
+   "stillFrame": 16
+  },
+  "fotoelfmeter": {
+   "file": "bilder/fotoelfmeter.webp",
+   "frames": 32,
+   "cols": 32,
+   "rows": 1,
+   "loop": 3,
+   "fps": 10.667,
+   "stillFrame": 16
+  },
+  "fototanz": {
+   "file": "bilder/fototanz.webp",
+   "frames": 32,
+   "cols": 32,
+   "rows": 1,
+   "loop": 3,
+   "fps": 10.667,
+   "stillFrame": 16
+  },
+  "fototanzschluss": {
+   "file": "bilder/fototanzschluss.webp",
+   "frames": 32,
+   "cols": 32,
+   "rows": 1,
+   "loop": 3,
+   "fps": 10.667,
+   "stillFrame": 16
+  },
+  "fototuer": {
+   "file": "bilder/fototuer.webp",
+   "frames": 1,
+   "cols": 1,
+   "rows": 1,
+   "still": true
+  },
+  "fotohut": {
+   "file": "bilder/fotohut.webp",
+   "frames": 1,
+   "cols": 1,
+   "rows": 1,
+   "still": true
+  },
+  "fotoband": {
+   "file": "bilder/fotoband.webp",
+   "frames": 16,
+   "cols": 16,
+   "rows": 1,
+   "loop": 2,
+   "fps": 8,
+   "stillFrame": 12,
+   "defaultLoop": true
+  },
+  "fotofernsehen": {
+   "file": "bilder/fotofernsehen.webp",
+   "frames": 32,
+   "cols": 32,
+   "rows": 1,
+   "loop": 3,
+   "fps": 10.667,
+   "stillFrame": 16
+  },
+  "fotoreise": {
+   "file": "bilder/fotoreise.webp",
+   "frames": 32,
+   "cols": 32,
+   "rows": 1,
+   "loop": 3,
+   "fps": 10.667,
+   "stillFrame": 16
+  },
+  "fotobus": {
+   "file": "bilder/fotobus.webp",
+   "frames": 32,
+   "cols": 32,
+   "rows": 1,
+   "loop": 3,
+   "fps": 10.667,
+   "stillFrame": 16
+  },
+  "fotosueden": {
+   "file": "bilder/fotosueden.webp",
+   "frames": 1,
+   "cols": 1,
+   "rows": 1,
+   "still": true
+  },
+  "fotobuero": {
+   "file": "bilder/fotobuero.webp",
+   "frames": 32,
+   "cols": 32,
+   "rows": 1,
+   "loop": 3,
+   "fps": 10.667,
+   "stillFrame": 16
+  },
+  "fotoenglisch": {
+   "file": "bilder/fotoenglisch.webp",
+   "frames": 1,
+   "cols": 1,
+   "rows": 1,
+   "still": true
+  },
+  "fotovorrat": {
+   "file": "bilder/fotovorrat.webp",
+   "frames": 1,
+   "cols": 1,
+   "rows": 1,
+   "still": true
   }
  },
  "icons": {

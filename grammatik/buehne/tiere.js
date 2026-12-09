@@ -216,6 +216,39 @@ export function createFx(B) {
 
 /* Things: the backpack's camping kit (about 0.3 m, centred on (0, 0)), and the films' props (below). */
 export const THINGS = {
+  // k126 · Opas Fotoschachtel.
+  fotoschachtel(c) {
+    c.fillStyle = '#8b6042'; c.beginPath(); c.roundRect(-0.22, -0.16, 0.44, 0.17, 0.018); c.fill();
+    c.fillStyle = '#43382e'; c.fillRect(-0.21, -0.18, 0.42, 0.07);
+    for (const [x, a] of [[-0.12, -0.16], [-0.024, 0.1], [0.07, 0.19]]) {
+      c.save(); c.translate(x, -0.14); c.rotate(a);
+      c.fillStyle = '#fff0c9'; c.fillRect(-0.06, -0.125, 0.12, 0.115);
+      c.fillStyle = '#aaa38a'; c.fillRect(-0.048, -0.114, 0.096, 0.078); c.restore();
+    }
+    c.fillStyle = '#bd925e'; c.fillRect(-0.22, -0.106, 0.44, 0.105);
+    c.fillStyle = '#e5c289'; c.fillRect(-0.216, -0.116, 0.432, 0.017);
+  },
+  notizbuch(c) {
+    c.fillStyle = '#486f61'; c.beginPath(); c.roundRect(-0.09, -0.15, 0.18, 0.15, 0.012); c.fill();
+    c.fillStyle = '#f4dfba'; c.fillRect(-0.08, -0.144, 0.145, 0.131);
+    c.strokeStyle = '#a18c6e'; c.lineWidth = 0.005;
+    for (let i = 0; i < 5; i++) { c.beginPath(); c.moveTo(-0.059, -0.12 + i * 0.021); c.lineTo(0.047, -0.12 + i * 0.021); c.stroke(); }
+  },
+  aufnahmegeraet(c) {
+    c.fillStyle = '#2d4247'; c.beginPath(); c.roundRect(-0.029, -0.13, 0.059, 0.133, 0.012); c.fill();
+    c.fillStyle = '#98b7af'; c.fillRect(-0.019, -0.102, 0.038, 0.039);
+    c.fillStyle = '#c7624f'; c.beginPath(); c.arc(0, -0.039, 0.010, 0, TAU); c.fill();
+  },
+  umlautpunkte(c) {
+    c.fillStyle = '#5b3d2d';
+    for (const x of [-0.024, 0.024]) { c.beginPath(); c.ellipse(x, -0.014, 0.017, 0.021, 0.4, 0, TAU); c.fill(); }
+  },
+  fotoschnur(c) {
+    c.strokeStyle = '#735b43'; c.lineWidth = 0.016; c.beginPath();
+    c.moveTo(-1.62, 0.12); c.quadraticCurveTo(0, -0.12, 1.62, 0.12); c.stroke();
+    c.fillStyle = '#c39b65';
+    for (const [x, y] of [[-1.30, 0.085], [-0.44, 0.008], [0.42, 0.008], [1.28, 0.085]]) c.fillRect(x - 0.014, y - 0.062, 0.028, 0.094);
+  },
   // k87 · Sturm am Bahnhof: weiche
   weiche(c) { c.strokeStyle='#73817e';c.lineWidth=.035;c.beginPath();c.moveTo(-.26,-.04);c.lineTo(.26,-.04);c.moveTo(-.25,-.12);c.lineTo(.25,-.12);c.moveTo(-.08,-.12);c.lineTo(.25,-.28);c.stroke();c.strokeStyle='#394745';c.lineWidth=.025;c.beginPath();c.moveTo(0,-.1);c.lineTo(.07,-.38);c.stroke();c.fillStyle='#d4553d';c.beginPath();c.arc(.07,-.38,.04,0,TAU);c.fill(); },
   // k87 · Sturm am Bahnhof: kupplung

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Opas Fotoschachtel – Das Perfekt der Modalverben</title>
+<link rel="icon" href="../../favicon.svg?v=7">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@rive-app/canvas@2.49.0/rive.js" as="script" crossorigin>
+<script src="../../config.js"></script>
+<link rel="stylesheet" href="../buehne/stage.css?v=10">
+<style>
+  /* Keep the three controls inside the board player's reserved corner. */
+  #corner { gap: 3px; }
+  #corner button, #corner #cc { width: 30px; min-width: 30px; height: 32px; padding: 0; }
+  .tafel .cs.v { background: #a43443; color: #fff7ef; }
+  .tafel .cs.e { background: #ffc279; color: #4e2a12; }
+  @media (max-width: 480px) {
+    .tafel .tf-rows { font-size: 14px; }
+    .tafel .tf-cards { gap: 4px; }
+    .tafel .tf-card:not(.ic) { width: 78px; }
+    .tafel .tf-card canvas { width: 72px; height: 45px; }
+  }
+  #corner #cc.on::after { left: 7px; right: 7px; bottom: 5px; }
+</style>
+<link rel="modulepreload" href="main.js?v=10">
+<link rel="modulepreload" href="../buehne/stage.js?v=10">
+</head>
+<body>
+<div id="app">
+  <div id="stage" aria-label="Opa Sepp und Frau Adler sitzen mit einer Fotoschachtel auf der Dorfwiese unter der Linde.">
+    <canvas id="bg"></canvas>
+    <div id="people"></div>
+    <canvas id="fg"></canvas>
+    <div id="cards" aria-live="polite"></div>
+    <div id="wheel" aria-live="polite"></div>
+    <div id="merk" aria-live="polite"></div>
+    <div id="corner"><button id="sound" aria-pressed="true" title="Ton an/aus" aria-label="Ton an">🔊</button><button id="full" title="Vollbild" aria-label="Vollbild">⛶</button></div>
+    <div id="start"><div class="box">
+      <h2>Opas Fotoschachtel</h2>
+      <p>Opa Sepp erzählt von früher. In seinen Geschichten hörst du Modalverben im Perfekt.</p>
+      <div class="row"><button id="goWatch" class="main" disabled>▶ Zuschauen</button><button id="goTry" disabled>Mitspielen</button></div>
+      <div id="load">Lädt …</div>
+    </div></div>
+  </div>
+  <div id="panel">
+    <div id="cap" aria-live="polite"></div>
+    <div id="practice">
+      <div id="prompt"></div>
+      <div id="verdict" aria-live="polite"></div>
+    </div>
+    <div id="strip" aria-live="polite"></div>
+    <div id="practice2">
+      <div id="answers"></div>
+      <div id="say"><input id="inp" autocomplete="off" autocapitalize="sentences" spellcheck="false" placeholder="Schreib den Satz …" aria-label="Deine Antwort"><button id="ok" class="main">OK</button></div>
+    </div>
+    <div id="ctl">
+      <button id="prev" aria-label="Szene zurück">⏮</button><button id="play" aria-label="Pause">❚❚</button><button id="next" aria-label="Nächste Szene">⏭</button>
+      <div id="dots"></div>
+      <button id="try" class="main">Mitspielen</button><span id="score"></span>
+    </div>
+  </div>
+</div>
+<script type="module" src="main.js?v=10"></script>
+</body>
+</html>

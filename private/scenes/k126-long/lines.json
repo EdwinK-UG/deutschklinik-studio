@@ -1,0 +1,4582 @@
+{
+ "chapter": 126,
+ "level": "B2",
+ "lang": "de",
+ "title": "Das Perfekt der Modalverben",
+ "start": {
+  "title": "Opas Fotoschachtel",
+  "text": "Opa Sepp erzählt von früher. In seinen Geschichten hörst du Modalverben im Perfekt."
+ },
+ "lines": {
+  "e01": {
+   "who": "elisa",
+   "text": "Ein Nachmittag auf der Dorfwiese. Frau Adler schreibt für das Dorfblatt eine kleine Serie: Wie war das früher? Heute erzählt Opa Sepp."
+  },
+  "d01": {
+   "who": "adler",
+   "text": "Sepp, du warst doch Bäcker. Wie hat das angefangen?"
+  },
+  "o01": {
+   "who": "opa",
+   "text": "Mit fünfzehn, als Lehrling. Da {v:habe} ich jeden Morgen um drei {t:aufstehen müssen}."
+  },
+  "d02": {
+   "who": "adler",
+   "text": "Jeden Morgen? Auch am Sonntag?"
+  },
+  "o02": {
+   "who": "opa",
+   "text": "Nein, am Sonntag {v:habe} ich nicht {t:gemusst}. Da {v:habe} ich {t:ausschlafen dürfen}."
+  },
+  "e02": {
+   "who": "elisa",
+   "text": "Opa erzählt von früher, und dabei stehen Modalverben im Perfekt: müssen, dürfen. Genau darum geht es heute."
+  },
+  "e03": {
+   "who": "elisa",
+   "text": "Diese Form hörst du, wenn Leute von ihrer Kindheit oder vom ersten Job erzählen. Oder im Büro: Ich {v:habe} gestern länger {t:arbeiten müssen}. Und im Süden, in Bayern oder Österreich, hörst du sie besonders oft."
+  },
+  "e04": {
+   "who": "elisa",
+   "text": "Eine Frage zum Nachdenken. Opa sagt einmal: Ich {v:habe} {t:aufstehen müssen}. Und einmal: Ich {v:habe} nicht {t:gemusst}. Warum einmal müssen und einmal gemusst?"
+  },
+  "e05": {
+   "who": "elisa",
+   "text": "Schauen wir Opas ersten Satz genauer an. Im Präteritum heißt er: Ich musste um drei aufstehen. Im Perfekt kommt haben auf Position 2. Und am Ende stehen zwei Verben, beide im Infinitiv: {t:aufstehen müssen}."
+  },
+  "e06": {
+   "who": "elisa",
+   "text": "Das ist der Bauplan. Zuerst kommt das Verb, um das es eigentlich geht, also aufstehen. Das nennt man das Vollverb. Ganz am Ende steht das Modalverb, auch im Infinitiv."
+  },
+  "e07": {
+   "who": "elisa",
+   "text": "Das Partizip gemusst darf hier nicht mitspielen. Es wird ausgewechselt, wie beim Fußball, gegen den Infinitiv müssen. Darum heißt diese Form auch Ersatzinfinitiv."
+  },
+  "o03": {
+   "who": "opa",
+   "text": "Das ist unsere Mannschaft. Ich {v:habe} immer im Sturm {t:spielen wollen}. Aber ich {v:habe} im Tor {t:stehen müssen}."
+  },
+  "d03": {
+   "who": "adler",
+   "text": "Und? {v:Hast} du gut {t:halten können}?"
+  },
+  "o04": {
+   "who": "opa",
+   "text": "Na ja. Einmal {v:habe} ich sogar im Endspiel {t:mitspielen dürfen}."
+  },
+  "e08": {
+   "who": "elisa",
+   "text": "So geht das mit allen Modalverben: {t:spielen wollen}, {t:halten können}, {t:mitspielen dürfen}. Und mit sollen: Samstags {v:hat} Opa auch noch im Laden {t:aushelfen sollen}."
+  },
+  "e09": {
+   "who": "elisa",
+   "text": "Egal, welches Modalverb du nimmst: Auf Position 2 steht haben, am Ende stehen zwei Infinitive. Und das Modalverb hat immer den letzten Platz."
+  },
+  "o05": {
+   "who": "opa",
+   "text": "Und das war die Kirchweih. Ich {v:habe} noch lange {t:bleiben wollen}. Aber um zehn {v:habe} ich nach Hause {t:gehen müssen}."
+  },
+  "e10": {
+   "who": "elisa",
+   "text": "Hörst du das Hilfsverb? Bleiben und gehen bilden das Perfekt sonst mit sein: Ich bin geblieben, ich bin gegangen. Mit Modalverb heißt es aber immer haben: Ich {v:habe} {t:bleiben wollen}."
+  },
+  "e11": {
+   "who": "elisa",
+   "text": "Warum? Am Ende steht ja das Modalverb, und Modalverben bilden das Perfekt immer mit haben. Das Vollverb hat da nichts zu sagen, auch wenn es sonst sein nimmt."
+  },
+  "d04": {
+   "who": "adler",
+   "text": "Und was {v:möchtest} du heute noch, Sepp?"
+  },
+  "o06": {
+   "who": "opa",
+   "text": "Heute? Ein Stück Kuchen. Damals {v:wollte} ich die ganze Welt sehen."
+  },
+  "e12": {
+   "who": "elisa",
+   "text": "Möchte hat keine eigene Vergangenheit. Für einen Wunsch von früher nimmst du wollen: Damals {v:wollte} ich die Welt sehen. Oder im Perfekt: Damals {v:habe} ich die Welt {t:sehen wollen}."
+  },
+  "e13": {
+   "who": "elisa",
+   "text": "Jetzt zu unserer Frage vom Anfang. Opa sagt: Am Sonntag {v:habe} ich nicht {t:gemusst}. Hier gibt es kein zweites Verb. Dann verhält sich das Modalverb wie ein Vollverb und bekommt ein normales Partizip."
+  },
+  "d05": {
+   "who": "adler",
+   "text": "Hast du damals auch tanzen gelernt?"
+  },
+  "o07": {
+   "who": "opa",
+   "text": "Tanzen? Das {v:habe} ich nie richtig {t:gekonnt}. Aber die Anni {v:habe} ich sehr {t:gemocht}."
+  },
+  "e14": {
+   "who": "elisa",
+   "text": "Das Partizip geht so: ge, dann der Stamm, dann t. Und ohne Umlaut: {t:gekonnt}, {t:gemusst}, {t:gedurft}. Oft steht dann das, es oder ein Nomen im Satz: Das {v:habe} ich nie {t:gewollt}."
+  },
+  "o08": {
+   "who": "opa",
+   "text": "Und meinen Hut {v:habe} ich an dem Abend im Gasthaus {t:gelassen}. Der hängt da heute noch."
+  },
+  "e15": {
+   "who": "elisa",
+   "text": "Genauso machen es sehen, hören und lassen, wenn sie allein stehen: {t:gesehen}, {t:gehört}, {t:gelassen}. Mit einem zweiten Verb verhalten sie sich wie die Modalverben. Das kommt später, auf C1-Niveau."
+  },
+  "d06": {
+   "who": "adler",
+   "text": "Als Lehrling {v:musste} Sepp jeden Morgen um drei {t:aufstehen}. Nur am Sonntag {v:durfte} er {t:ausschlafen}."
+  },
+  "e16": {
+   "who": "elisa",
+   "text": "Frau Adler schreibt anders, als Opa erzählt hat. Sie nimmt das Präteritum. Bei Modalverben ist das die übliche Form, im Text und auch im Gespräch. Ich {v:musste} lange {t:warten} klingt natürlicher als Ich {v:habe} lange {t:warten müssen}."
+  },
+  "o09": {
+   "who": "opa",
+   "text": "Bei uns sagt man das aber so!"
+  },
+  "e17": {
+   "who": "elisa",
+   "text": "Stimmt, Opas Perfekt ist auch richtig. Im Süden ist es ganz normal. Nur in einem Text würde es ein bisschen schwer klingen."
+  },
+  "e18": {
+   "who": "elisa",
+   "text": "Im Nebensatz wird das Perfekt kompliziert. Da steht haben nicht am Ende, sondern vor den zwei Infinitiven: weil ich {v:habe} {t:aufstehen müssen}. Im Präteritum ist es einfacher: weil ich {t:aufstehen} {v:musste}. Das Modalverb steht ganz normal am Ende."
+  },
+  "d07": {
+   "who": "adler",
+   "text": "Also: Du bist noch bleiben wollen, aber du hast nach Hause gehen gemusst."
+  },
+  "o10": {
+   "who": "opa",
+   "text": "Fast. Ich {v:habe} {t:bleiben wollen}, und ich {v:habe} {t:gehen müssen}."
+  },
+  "e19": {
+   "who": "elisa",
+   "text": "Zwei Klassiker in einem Satz. Mit Modalverb nimmst du immer haben. Und mit einem zweiten Verb heißt es nicht gemusst, sondern müssen. Und andersherum: Ohne zweites Verb brauchst du das Partizip. Also: Das {v:habe} ich nicht {t:gekonnt}. Und nicht: Das habe ich nicht können."
+  },
+  "e20": {
+   "who": "elisa",
+   "text": "Noch zwei Fehler hört man oft. Manche sagen: Er hat Brezeln geformt können. Aber beide Verben am Ende sind Infinitive: Er {v:hat} Brezeln {t:formen können}. Und im Nebensatz im Präteritum gehört das Modalverb ans Ende: weil er {t:aufstehen} {v:musste}."
+  },
+  "e21": {
+   "who": "elisa",
+   "text": "Ein Merksatz: Zweites Verb dabei – dann hat das ge frei. Steht das Modalverb allein, spielt das ge wieder mit: gekonnt, gemusst, gedurft."
+  },
+  "e22": {
+   "who": "elisa",
+   "text": "Fassen wir zusammen. Erstens: Mit einem zweiten Verb stehen am Ende zwei Infinitive: Ich {v:habe} {t:warten müssen}. Zweitens: Das Hilfsverb ist immer haben, und statt möchte nimmst du wollen. Drittens: Ohne zweites Verb bekommen Modalverben ein normales Partizip ohne Umlaut. Sehen, hören und lassen haben auch ein normales Partizip. Gehört behält dabei sein ö. Und viertens: Im Alltag sagt man meistens einfach: Ich {v:musste} {t:warten}."
+  },
+  "o11": {
+   "who": "opa",
+   "text": "Elfmeter! Für nichts! Was {v:hat} das denn {t:gesollt}?"
+  },
+  "e23": {
+   "who": "elisa",
+   "text": "Ein Bonus-Tipp. Was {v:soll} das? sagt man, wenn man etwas unnötig findet und sich ärgert. Für etwas Vergangenes heißt es: Was {v:hat} das denn {t:gesollt}? Ohne zweites Verb, also mit Partizip. Und Opa ärgert sich immer noch darüber, nach fast sechzig Jahren."
+  },
+  "e24": {
+   "who": "elisa",
+   "text": "Bei Üben im Kapitel setzt du Sätze ins Perfekt und entscheidest: zwei Infinitive oder Partizip? Mit Neu setzt du eine Übung zurück und versuchst es noch einmal. Und unter Sprechen erzählst du laut: Ich {v:habe} lange auf den Bus {t:warten müssen}."
+  },
+  "e25": {
+   "who": "elisa",
+   "text": "Aber zuerst tippst du auf Mitspielen. In Opas Schachtel liegen noch ein paar Fotos. Mit deinen Sätzen werden sie lebendig."
+  },
+  "r01": {
+   "who": "opa",
+   "text": "Da steht noch ein zweites Verb, formen. Dann wird das Partizip ausgewechselt: formen müssen."
+  },
+  "r02": {
+   "who": "adler",
+   "text": "Hier steht kein zweites Verb, nur das. Dann gibt es ein normales Partizip, und zwar ohne Umlaut: gekonnt."
+  },
+  "r03": {
+   "who": "elisa",
+   "text": "Habe steht auf Position 2. Am Ende kommt zuerst das Vollverb schlafen, ganz zuletzt das Modalverb dürfen."
+  },
+  "r04": {
+   "who": "opa",
+   "text": "Hier steht das Modalverb am Ende. Bleiben geht sonst mit sein, aber mit Modalverb immer haben: Ich habe bleiben wollen."
+  },
+  "r05": {
+   "who": "elisa",
+   "text": "Möchte hat keine Vergangenheit, darum nimmst du wollen: wollte. Und mochte heißt etwas anderes: Das kommt von mögen, gern haben."
+  },
+  "r06": {
+   "who": "opa",
+   "text": "Es gibt ein zweites Verb, verraten. Also hat auf Position 2 und am Ende zwei Infinitive: verraten wollen."
+  },
+  "r07": {
+   "who": "adler",
+   "text": "Hier gibt es kein zweites Verb. Mögen steht allein, also das normale Partizip: gemocht."
+  },
+  "r08": {
+   "who": "elisa",
+   "text": "Sehen steht hier allein, ohne zweites Verb. Dann bekommt es sein normales Partizip: gesehen."
+  },
+  "r09": {
+   "who": "elisa",
+   "text": "Im Nebensatz steht das konjugierte Verb am Ende. Also zuerst aufstehen, dann musste."
+  },
+  "r10": {
+   "who": "adler",
+   "text": "Richtig ist beides. Aber bei Modalverben nimmt man meistens das Präteritum, vor allem im Text: durfte."
+  },
+  "i01": {
+   "who": "opa",
+   "text": "Ein paar Fotos fehlen noch. Ziehst du eins aus der Schachtel?"
+  },
+  "ok1": {
+   "who": "opa",
+   "text": "Genau so."
+  },
+  "ok2": {
+   "who": "adler",
+   "text": "Das passt."
+  },
+  "ok3": {
+   "who": "opa",
+   "text": "Gut getroffen."
+  },
+  "fin": {
+   "who": "adler",
+   "text": "Jetzt leuchten alle Fotos. Danke fürs Mitspielen."
+  }
+ },
+ "strips": {
+  "simple": [
+   [
+    "Ich",
+    "n",
+    "subject"
+   ],
+   [
+    "{v:musste}",
+    "v",
+    "verb"
+   ],
+   [
+    "um drei",
+    "x",
+    "when"
+   ],
+   [
+    "{t:aufstehen}.",
+    "t",
+    "end"
+   ]
+  ],
+  "perfect": [
+   [
+    "Ich",
+    "n",
+    "subject"
+   ],
+   [
+    "{v:habe}",
+    "v",
+    "verb"
+   ],
+   [
+    "um drei",
+    "x",
+    "when"
+   ],
+   [
+    "{t:aufstehen}",
+    "t",
+    "main"
+   ],
+   [
+    "{e:müssen}.",
+    "t",
+    "end"
+   ]
+  ]
+ },
+ "boards": {
+  "e01": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Dorfblatt",
+       "at": "Frau Adler"
+      }
+     ]
+    }
+   ]
+  },
+  "e02": {
+   "title": "Das Perfekt der Modalverben",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "müssen · dürfen",
+       "at": "Modalverben"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "fotowerktag",
+       "t": "Kindheit",
+       "at": "Kindheit"
+      },
+      {
+       "pic": "fotobuero",
+       "t": "Arbeit",
+       "at": "Büro"
+      },
+      {
+       "pic": "fotosueden",
+       "t": "Bayern · Österreich",
+       "at": "Süden"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Ich {v:habe} {t:aufstehen} {e:müssen}."
+       ],
+       "at": "einmal"
+      },
+      {
+       "c": [
+        "Ich {v:habe} nicht {t:gemusst}."
+       ],
+       "at": "Und einmal"
+      },
+      {
+       "c": [
+        "?"
+       ],
+       "at": "Warum"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "items": [
+    {
+     "strip": "simple",
+     "at": "Präteritum"
+    },
+    {
+     "strip": "perfect",
+     "at": "Perfekt",
+     "steps": [
+      {
+       "at": "Position 2",
+       "mark": "verb",
+       "label": "Position 2"
+      },
+      {
+       "at": "zwei Verben",
+       "mark": "end",
+       "label": "zwei Infinitive",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "Bauplan",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "{v:haben} … {t:aufstehen} {e:müssen}"
+       ]
+      },
+      {
+       "c": [
+        "aufstehen",
+        "Vollverb"
+       ],
+       "at": "Vollverb"
+      },
+      {
+       "c": [
+        "{e:müssen}",
+        "Modalverb am Ende"
+       ],
+       "at": "Ganz am Ende"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "{e:gemusst}",
+       "to": "{e:müssen}",
+       "toAt": "ausgewechselt",
+       "fx": "flip"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Ersatzinfinitiv",
+       "at": "Ersatzinfinitiv"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Präteritum",
+        "Perfekt"
+       ]
+      },
+      {
+       "c": [
+        "wollte spielen",
+        "{v:habe} {t:spielen} {e:wollen}"
+       ],
+       "at": "spielen wollen"
+      },
+      {
+       "c": [
+        "konnte halten",
+        "{v:hast} {t:halten} {e:können}"
+       ],
+       "at": "halten können"
+      },
+      {
+       "c": [
+        "durfte mitspielen",
+        "{v:habe} {t:mitspielen} {e:dürfen}"
+       ],
+       "at": "mitspielen dürfen"
+      },
+      {
+       "c": [
+        "sollte aushelfen",
+        "{v:hat} {t:aushelfen} {e:sollen}"
+       ],
+       "at": "sollen"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Position 2: {v:haben}",
+       "at": "Position"
+      },
+      {
+       "t": "Ende: zwei Infinitive",
+       "at": "zwei Infinitive"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Ich {e:bin} geblieben.",
+        "Ich {v:habe} {t:bleiben} {e:wollen}."
+       ],
+       "at": "geblieben"
+      },
+      {
+       "c": [
+        "Ich {e:bin} gegangen.",
+        "Ich {v:habe} {t:gehen} {e:müssen}."
+       ],
+       "at": "gegangen"
+      },
+      {
+       "c": [
+        "→",
+        "immer haben"
+       ],
+       "at": "immer haben"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{v:haben} + {t:bleiben} {e:wollen}",
+       "at": "haben"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "heute",
+        "{v:möchte}"
+       ],
+       "at": "Möchte"
+      },
+      {
+       "c": [
+        "möchte",
+        "keine Vergangenheit"
+       ],
+       "at": "keine eigene"
+      },
+      {
+       "c": [
+        "früher",
+        "{v:wollte} · {v:habe} … {t:sehen} {e:wollen}"
+       ],
+       "at": "wollen"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Am Sonntag {v:habe} ich nicht {t:gemusst}."
+       ]
+      },
+      {
+       "c": [
+        "zweites Verb? – keins"
+       ],
+       "at": "kein zweites Verb"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "ge + Stamm + t",
+       "at": "Partizip"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "{t:gekonnt}",
+       "at": "gekonnt"
+      },
+      {
+       "t": "{t:gemusst}",
+       "at": "gemusst"
+      },
+      {
+       "t": "{t:gedurft}",
+       "at": "gedurft"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "{t:gewollt}",
+       "at": "gedurft"
+      },
+      {
+       "t": "{t:gesollt}",
+       "at": "gedurft"
+      },
+      {
+       "t": "{t:gemocht}",
+       "at": "gedurft"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Allein: Partizip",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Ich {v:habe} das Spiel {t:gesehen}."
+       ],
+       "at": "gesehen"
+      },
+      {
+       "c": [
+        "Ich {v:habe} die Band geh{e:ö}rt."
+       ],
+       "at": "gehört"
+      },
+      {
+       "c": [
+        "Ich {v:habe} den Hut im Gasthaus {t:gelassen}."
+       ],
+       "at": "gelassen"
+      },
+      {
+       "c": [
+        "mit zweitem Verb: später, auf C1"
+       ],
+       "at": "später"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Perfekt",
+        "{v:habe} … {t:aufstehen} {e:müssen}"
+       ],
+       "at": "erzählt"
+      },
+      {
+       "c": [
+        "Präteritum",
+        "{v:musste} … {t:aufstehen}"
+       ],
+       "at": "Präteritum"
+      },
+      {
+       "c": [
+        "✓",
+        "meistens Präteritum"
+       ],
+       "at": "natürlicher"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Im Süden: Perfekt üblich",
+       "at": "Süden"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "…, weil ich um drei {v:habe} {t:aufstehen} {e:müssen}."
+       ],
+       "at": "vor den zwei"
+      },
+      {
+       "c": [
+        "…, weil ich um drei {t:aufstehen} {v:musste}."
+       ],
+       "at": "einfacher"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗ ich {e:bin} bleiben wollen",
+        "✓ ich {v:habe} {t:bleiben} {e:wollen}"
+       ],
+       "at": "immer haben"
+      },
+      {
+       "c": [
+        "✗ gehen {e:gemusst}",
+        "✓ {t:gehen} {e:müssen}"
+       ],
+       "at": "zweiten Verb"
+      },
+      {
+       "c": [
+        "✗ Das habe ich nicht {e:können}.",
+        "✓ Das {v:habe} ich nicht {t:gekonnt}."
+       ],
+       "at": "andersherum"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗ Brezeln {e:geformt} können",
+        "✓ Brezeln {t:formen} {e:können}"
+       ],
+       "at": "Infinitive"
+      },
+      {
+       "c": [
+        "✗ weil er {e:musste} aufstehen",
+        "✓ weil er {t:aufstehen} {v:musste}"
+       ],
+       "at": "Nebensatz"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Zweites Verb dabei – dann hat das ge frei."
+       ],
+       "at": "Merksatz"
+      },
+      {
+       "c": [
+        "ge + Stamm + t"
+       ],
+       "at": "allein"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Zusammenfassung",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "{v:haben} … {t:warten} {e:müssen}"
+       ],
+       "at": "Erstens"
+      },
+      {
+       "c": [
+        "2",
+        "immer haben · möchte → wollen"
+       ],
+       "at": "Zweitens"
+      },
+      {
+       "c": [
+        "3",
+        "Modalverb allein, ohne Umlaut: {t:gekonnt} · {t:gemusst} · {t:gedurft}"
+       ],
+       "at": "Drittens"
+      },
+      {
+       "c": [
+        "",
+        "{t:gesehen} · geh{e:ö}rt · {t:gelassen}"
+       ],
+       "at": "Sehen, hören"
+      },
+      {
+       "c": [
+        "",
+        "Behält sein {e:ö}."
+       ],
+       "at": "Gehört behält"
+      },
+      {
+       "c": [
+        "4",
+        "meistens Präteritum: Ich {v:musste} {t:warten}."
+       ],
+       "at": "viertens"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "Was {v:soll} das?",
+       "to": "Was {v:hat} das denn {t:gesollt}?",
+       "toAt": "Was hat das denn",
+       "at": "Was soll das",
+       "fx": "flip"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Das war unnötig.",
+       "at": "unnötig"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "title": "So übst du weiter",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · Neu",
+       "at": "Üben"
+      },
+      {
+       "t": "Sprechen",
+       "at": "Sprechen"
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Mitspielen",
+       "at": "Mitspielen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "parts": {
+  "choice": "Tippe die passende Antwort an.",
+  "act": "Tippe an und schau, was passiert.",
+  "order": "Tippe die Teile in der richtigen Reihenfolge an.",
+  "type": "Schreib den Satz."
+ },
+ "why": {
+  "first": "Schau auf den Anfang.",
+  "mid": "Schau auf die Wortstellung.",
+  "form": "Schau auf die Wortstellung.",
+  "type": "Schau dir die Aufgabe und deinen Satz noch einmal an.",
+  "t_end": "Schau auf das Satzende.",
+  "v_1": "Schau auf das Verb.",
+  "v_2": "Schau auf das Verb.",
+  "caps": "Fast! Schau auf die großen und kleinen Buchstaben."
+ },
+ "practice": [
+  {
+   "src": "p01",
+   "cue": "Foto aus der Backstube: „Ich habe jeden Tag hundert Brezeln formen ___.“",
+   "react": [
+    "r01"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "q": "Foto aus der Backstube: „Ich habe jeden Tag hundert Brezeln formen ___.“",
+   "options": [
+    "müssen",
+    "gemusst",
+    "gemüsst"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Da steht noch ein zweites Verb, formen. Dann wird das Partizip ausgewechselt: formen müssen.",
+    "1": "Da steht noch ein zweites Verb, formen. Dann wird das Partizip ausgewechselt: formen müssen.",
+    "2": "Da steht noch ein zweites Verb, formen. Dann wird das Partizip ausgewechselt: formen müssen."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotobackstube",
+        "tone": "gray",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       },
+       "gap": {
+        "word": "?",
+        "x": -1.01,
+        "y": 0.59,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "slot",
+        "w": 0.41
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "memory": null,
+       "gap": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotobackstube",
+        "tone": null,
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "memory": {
+        "y": 1.63,
+        "s": 1.47,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 1
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": -0.16,
+         "dur": 0.18
+        }
+       }
+      },
+      {
+       "wait": 0.19
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0.13,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "prop": {
+        "memory": {
+         "pic": "fotobackstube",
+         "tone": "gray",
+         "x": -1.02,
+         "y": 1.48,
+         "d": 0.16,
+         "s": 1.28
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p02",
+   "cue": "Opa über Englisch: „Englisch? Das habe ich nie ___.“",
+   "react": [
+    "r02"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "q": "Opa über Englisch: „Englisch? Das habe ich nie ___.“",
+   "options": [
+    "gekonnt",
+    "können",
+    "gekönnt"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Hier steht kein zweites Verb, nur das. Dann gibt es ein normales Partizip, und zwar ohne Umlaut: gekonnt.",
+    "1": "Hier steht kein zweites Verb, nur das. Dann gibt es ein normales Partizip, und zwar ohne Umlaut: gekonnt.",
+    "2": "Hier steht kein zweites Verb, nur das. Dann gibt es ein normales Partizip, und zwar ohne Umlaut: gekonnt."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotoenglisch",
+        "tone": "gray",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       },
+       "gap": {
+        "word": "?",
+        "x": -1.01,
+        "y": 0.59,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "slot",
+        "w": 0.41
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "memory": null,
+       "gap": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotoenglisch",
+        "tone": null,
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "memory": {
+        "y": 1.63,
+        "s": 1.47,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 1
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": -0.16,
+         "dur": 0.18
+        }
+       }
+      },
+      {
+       "wait": 0.19
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0.13,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "prop": {
+        "memory": {
+         "pic": "fotoenglisch",
+         "tone": "gray",
+         "x": -1.02,
+         "y": 1.48,
+         "d": 0.16,
+         "s": 1.28
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p03",
+   "cue": "Bau Opas Satz im Perfekt.",
+   "react": [
+    "r03"
+   ],
+   "part": "order",
+   "kind": "order",
+   "tiles": [
+    "Am Sonntag",
+    "habe",
+    "ich",
+    "bis neun",
+    "schlafen",
+    "dürfen"
+   ],
+   "ok": [
+    "Am Sonntag habe ich bis neun schlafen dürfen"
+   ],
+   "end": ".",
+   "first": 0,
+   "roles": [
+    "x",
+    "v",
+    "n",
+    "x",
+    "t",
+    "t"
+   ],
+   "seats": [
+    "1",
+    "2",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "why": {
+    "first": "Habe steht auf Position 2. Am Ende kommt zuerst das Vollverb schlafen, ganz zuletzt das Modalverb dürfen.",
+    "mid": "Habe steht auf Position 2. Am Ende kommt zuerst das Vollverb schlafen, ganz zuletzt das Modalverb dürfen.",
+    "t_end": "Habe steht auf Position 2. Am Ende kommt zuerst das Vollverb schlafen, ganz zuletzt das Modalverb dürfen.",
+    "v_1": "Habe steht auf Position 2. Am Ende kommt zuerst das Vollverb schlafen, ganz zuletzt das Modalverb dürfen.",
+    "v_2": "Habe steht auf Position 2. Am Ende kommt zuerst das Vollverb schlafen, ganz zuletzt das Modalverb dürfen."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotosonntag",
+        "tone": "gray",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       },
+       "gap": {
+        "word": "?",
+        "x": -1.01,
+        "y": 0.59,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "slot",
+        "w": 0.41
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "memory": null,
+       "gap": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotosonntag",
+        "tone": null,
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "memory": {
+        "y": 1.63,
+        "s": 1.47,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 1
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": -0.16,
+         "dur": 0.18
+        }
+       }
+      },
+      {
+       "wait": 0.19
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0.13,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "prop": {
+        "memory": {
+         "pic": "fotosonntag",
+         "tone": "gray",
+         "x": -1.02,
+         "y": 1.48,
+         "d": 0.16,
+         "s": 1.28
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p04",
+   "cue": "Foto vom Tanzboden: „An dem Abend ___ ich noch lange bleiben wollen.“",
+   "react": [
+    "r04"
+   ],
+   "part": "act",
+   "kind": "choice",
+   "q": "Foto vom Tanzboden: „An dem Abend ___ ich noch lange bleiben wollen.“",
+   "options": [
+    "habe",
+    "bin"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Hier steht das Modalverb am Ende. Bleiben geht sonst mit sein, aber mit Modalverb immer haben: Ich habe bleiben wollen.",
+    "1": "Hier steht das Modalverb am Ende. Bleiben geht sonst mit sein, aber mit Modalverb immer haben: Ich habe bleiben wollen."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fototanz",
+        "tone": "gray",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       },
+       "gap": {
+        "word": "?",
+        "x": -1.01,
+        "y": 0.59,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "slot",
+        "w": 0.41
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "memory": null,
+       "gap": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fototanzschluss",
+        "tone": null,
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "memory": {
+        "y": 1.63,
+        "s": 1.47,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 1
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": -0.16,
+         "dur": 0.18
+        }
+       }
+      },
+      {
+       "wait": 0.19
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0.13,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "prop": {
+        "memory": {
+         "pic": "fototuer",
+         "tone": "gray",
+         "x": -1.02,
+         "y": 1.48,
+         "d": 0.16,
+         "s": 1.28
+        }
+       }
+      },
+      {
+       "prop": {
+        "missWord": {
+         "word": "{e:bin}",
+         "x": -1.19,
+         "y": 0.64,
+         "d": 0.22,
+         "s": 0.88,
+         "look": "wood"
+        },
+        "gate": {
+         "word": "{e:wollen}",
+         "x": -0.49,
+         "y": 0.64,
+         "d": 0.22,
+         "s": 0.88,
+         "look": "wood",
+         "glow": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "missWord": {
+         "x": -1.47,
+         "y": 1.57,
+         "rot": -0.58,
+         "alpha": 0.65,
+         "dur": 0.58,
+         "arc": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.68
+      },
+      {
+       "prop": {
+        "missWord": null,
+        "gate": null
+       }
+      },
+      {
+       "prop": {
+        "memory": {
+         "pic": "fototanz",
+         "tone": "gray",
+         "x": -1.02,
+         "y": 1.48,
+         "d": 0.16,
+         "s": 1.28
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p05",
+   "cue": "Opa: „Damals, mit sechzehn, ___ ich unbedingt Fußballprofi werden.“",
+   "react": [
+    "r05"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "q": "Opa: „Damals, mit sechzehn, ___ ich unbedingt Fußballprofi werden.“",
+   "options": [
+    "wollte",
+    "möchte",
+    "mochte"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Möchte hat keine Vergangenheit, darum nimmst du wollen: wollte. Und mochte heißt etwas anderes: Das kommt von mögen, gern haben.",
+    "1": "Möchte hat keine Vergangenheit, darum nimmst du wollen: wollte. Und mochte heißt etwas anderes: Das kommt von mögen, gern haben.",
+    "2": "Möchte hat keine Vergangenheit, darum nimmst du wollen: wollte. Und mochte heißt etwas anderes: Das kommt von mögen, gern haben."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fototorwart",
+        "tone": "gray",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       },
+       "gap": {
+        "word": "?",
+        "x": -1.01,
+        "y": 0.59,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "slot",
+        "w": 0.41
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "memory": null,
+       "gap": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fototorwart",
+        "tone": null,
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "memory": {
+        "y": 1.63,
+        "s": 1.47,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 1
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": -0.16,
+         "dur": 0.18
+        }
+       }
+      },
+      {
+       "wait": 0.19
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0.13,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "prop": {
+        "memory": {
+         "pic": "fototorwart",
+         "tone": "gray",
+         "x": -1.02,
+         "y": 1.48,
+         "d": 0.16,
+         "s": 1.28
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p06",
+   "cue": "Ins Perfekt, beginne mit „Der Meister“: „Der Meister wollte sein Rezept niemandem verraten.“",
+   "react": [
+    "r06"
+   ],
+   "part": "type",
+   "kind": "type",
+   "q": "Ins Perfekt, beginne mit „Der Meister“: „Der Meister wollte sein Rezept niemandem verraten.“",
+   "ok": [
+    "Der Meister hat sein Rezept niemandem verraten wollen",
+    "Der Meister hat niemandem sein Rezept verraten wollen"
+   ],
+   "end": ".",
+   "hint": "Es gibt ein zweites Verb, verraten. Also hat auf Position 2 und am Ende zwei Infinitive: verraten wollen.",
+   "why": {
+    "type": "Es gibt ein zweites Verb, verraten. Also hat auf Position 2 und am Ende zwei Infinitive: verraten wollen."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotorezept",
+        "tone": "gray",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       },
+       "gap": {
+        "word": "?",
+        "x": -1.01,
+        "y": 0.59,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "slot",
+        "w": 0.41
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "memory": null,
+       "gap": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotorezept",
+        "tone": null,
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "memory": {
+        "y": 1.63,
+        "s": 1.47,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 1
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": -0.16,
+         "dur": 0.18
+        }
+       }
+      },
+      {
+       "wait": 0.19
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0.13,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "prop": {
+        "memory": {
+         "pic": "fotorezept",
+         "tone": "gray",
+         "x": -1.02,
+         "y": 1.48,
+         "d": 0.16,
+         "s": 1.28
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p07",
+   "cue": "Ins Perfekt, beginne mit „Die Nachbarn“: „Die Nachbarn mochten seine Brezeln sofort.“",
+   "react": [
+    "r07"
+   ],
+   "part": "type",
+   "kind": "type",
+   "q": "Ins Perfekt, beginne mit „Die Nachbarn“: „Die Nachbarn mochten seine Brezeln sofort.“",
+   "ok": [
+    "Die Nachbarn haben seine Brezeln sofort gemocht"
+   ],
+   "end": ".",
+   "hint": "Hier gibt es kein zweites Verb. Mögen steht allein, also das normale Partizip: gemocht.",
+   "why": {
+    "type": "Hier gibt es kein zweites Verb. Mögen steht allein, also das normale Partizip: gemocht."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotokunden",
+        "tone": "gray",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       },
+       "gap": {
+        "word": "?",
+        "x": -1.01,
+        "y": 0.59,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "slot",
+        "w": 0.41
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "memory": null,
+       "gap": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotokunden",
+        "tone": null,
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "memory": {
+        "y": 1.63,
+        "s": 1.47,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 1
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": -0.16,
+         "dur": 0.18
+        }
+       }
+      },
+      {
+       "wait": 0.19
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0.13,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "prop": {
+        "memory": {
+         "pic": "fotokunden",
+         "tone": "gray",
+         "x": -1.02,
+         "y": 1.48,
+         "d": 0.16,
+         "s": 1.28
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p08",
+   "cue": "Opa über das WM-Endspiel von 1966: „Das ganze Spiel? Das habe ich im Gasthaus im Fernsehen ___.“",
+   "react": [
+    "r08"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "q": "Opa über das WM-Endspiel von 1966: „Das ganze Spiel? Das habe ich im Gasthaus im Fernsehen ___.“",
+   "options": [
+    "gesehen",
+    "sehen"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Sehen steht hier allein, ohne zweites Verb. Dann bekommt es sein normales Partizip: gesehen.",
+    "1": "Sehen steht hier allein, ohne zweites Verb. Dann bekommt es sein normales Partizip: gesehen."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotofernsehen",
+        "tone": "gray",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       },
+       "gap": {
+        "word": "?",
+        "x": -1.01,
+        "y": 0.59,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "slot",
+        "w": 0.41
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "memory": null,
+       "gap": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotofernsehen",
+        "tone": null,
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "memory": {
+        "y": 1.63,
+        "s": 1.47,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 1
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": -0.16,
+         "dur": 0.18
+        }
+       }
+      },
+      {
+       "wait": 0.19
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0.13,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "prop": {
+        "memory": {
+         "pic": "fotofernsehen",
+         "tone": "gray",
+         "x": -1.02,
+         "y": 1.48,
+         "d": 0.16,
+         "s": 1.28
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p09",
+   "cue": "Frau Adler schreibt im Präteritum. Bau den Nebensatz.",
+   "react": [
+    "r09"
+   ],
+   "part": "order",
+   "kind": "order",
+   "tiles": [
+    "Opa war oft müde,",
+    "weil",
+    "er",
+    "jeden Morgen um drei",
+    "aufstehen",
+    "musste"
+   ],
+   "ok": [
+    "Opa war oft müde, weil er jeden Morgen um drei aufstehen musste"
+   ],
+   "end": ".",
+   "first": 0,
+   "roles": [
+    "x",
+    "c",
+    "n",
+    "x",
+    "t",
+    "x"
+   ],
+   "seats": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "why": {
+    "first": "Im Nebensatz steht das konjugierte Verb am Ende. Also zuerst aufstehen, dann musste.",
+    "mid": "Im Nebensatz steht das konjugierte Verb am Ende. Also zuerst aufstehen, dann musste.",
+    "t_end": "Im Nebensatz steht das konjugierte Verb am Ende. Also zuerst aufstehen, dann musste.",
+    "v_1": "Im Nebensatz steht das konjugierte Verb am Ende. Also zuerst aufstehen, dann musste.",
+    "v_2": "Im Nebensatz steht das konjugierte Verb am Ende. Also zuerst aufstehen, dann musste."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotowerktag",
+        "tone": "gray",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       },
+       "gap": {
+        "word": "?",
+        "x": -1.01,
+        "y": 0.59,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "slot",
+        "w": 0.41
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "memory": null,
+       "gap": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotowerktag",
+        "tone": null,
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "memory": {
+        "y": 1.63,
+        "s": 1.47,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 1
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": -0.16,
+         "dur": 0.18
+        }
+       }
+      },
+      {
+       "wait": 0.19
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0.13,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "prop": {
+        "memory": {
+         "pic": "fotowerktag",
+         "tone": "gray",
+         "x": -1.02,
+         "y": 1.48,
+         "d": 0.16,
+         "s": 1.28
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p10",
+   "cue": "Beide Sätze sind richtig. Welcher passt besser in Frau Adlers Artikel?",
+   "react": [
+    "r10"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "q": "Beide Sätze sind richtig. Welcher passt besser in Frau Adlers Artikel? ___",
+   "options": [
+    "„Am Sonntag durfte er ausschlafen.“",
+    "„Am Sonntag hat er ausschlafen dürfen.“"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Richtig ist beides. Aber bei Modalverben nimmt man meistens das Präteritum, vor allem im Text: durfte.",
+    "1": "Richtig ist beides. Aber bei Modalverben nimmt man meistens das Präteritum, vor allem im Text: durfte."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotosonntag",
+        "tone": "gray",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       },
+       "gap": {
+        "word": "?",
+        "x": -1.01,
+        "y": 0.59,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "slot",
+        "w": 0.41
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "memory": null,
+       "gap": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotosonntag",
+        "tone": null,
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.28
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "memory": {
+        "y": 1.63,
+        "s": 1.47,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 1
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": -0.16,
+         "dur": 0.18
+        }
+       }
+      },
+      {
+       "wait": 0.19
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0.13,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "memory": {
+         "rot": 0,
+         "dur": 0.19
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "prop": {
+        "memory": {
+         "pic": "fotosonntag",
+         "tone": "gray",
+         "x": -1.02,
+         "y": 1.48,
+         "d": 0.16,
+         "s": 1.28
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "acts": [
+  {
+   "name": "Wie war das früher, Sepp?",
+   "cast": [
+    "opa",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -3.72,
+        "d": -0.32,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -3.08,
+        "d": -0.32,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true,
+       "adler": true
+      }
+     },
+     {
+      "prop": {
+       "notepad": {
+        "thing": "notizbuch",
+        "on": "adler",
+        "x": 0.14,
+        "y": 0.58,
+        "s": 0.82,
+        "d": 0.03
+       },
+       "box": {
+        "thing": "fotoschachtel",
+        "on": "opa",
+        "x": 0.12,
+        "y": 0.51,
+        "s": 0.92,
+        "d": 0.03
+       }
+      }
+     },
+     {
+      "prop": {
+       "recorder": {
+        "thing": "aufnahmegeraet",
+        "on": "adler",
+        "x": -0.12,
+        "y": 0.55,
+        "s": 0.78,
+        "d": 0.03
+       }
+      }
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "turn": {
+       "adler": true,
+       "opa": false
+      }
+     },
+     {
+      "say": "d01"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotowerktag",
+        "tone": "sepia",
+        "x": -3.6,
+        "y": 0.67,
+        "d": 0.23,
+        "s": 0.24
+       }
+      }
+     },
+     {
+      "move": {
+       "memory": {
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.48,
+        "dur": 0.8,
+        "arc": 0.25
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "say": "o01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "adler": "surprised"
+      }
+     },
+     {
+      "say": "d02"
+     }
+    ],
+    [
+     {
+      "morph": {
+       "memory": {
+        "to": "fotosonntag",
+        "fx": "flip"
+       }
+      }
+     },
+     {
+      "say": "o02"
+     }
+    ],
+    [
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Mit zweitem Verb: zwei Infinitive am Ende",
+   "cast": [
+    "opa",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -3.72,
+        "d": -0.32,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -3.08,
+        "d": -0.32,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true,
+       "adler": true
+      }
+     },
+     {
+      "prop": {
+       "notepad": {
+        "thing": "notizbuch",
+        "on": "adler",
+        "x": 0.14,
+        "y": 0.58,
+        "s": 0.82,
+        "d": 0.03
+       },
+       "box": {
+        "thing": "fotoschachtel",
+        "on": "opa",
+        "x": 0.12,
+        "y": 0.51,
+        "s": 0.92,
+        "d": 0.03
+       }
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotowerktag",
+        "tone": "sepia",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.45
+       }
+      }
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotospielfeld",
+        "tone": "sepia",
+        "x": -1.02,
+        "y": 1.4,
+        "d": 0.16,
+        "s": 1.45
+       }
+      }
+     },
+     {
+      "prop": {
+       "outgoing": {
+        "word": "{e:gemusst}",
+        "x": -0.85,
+        "y": 1.38,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "ausgewechselt",
+        {
+         "move": {
+          "outgoing": {
+           "x": -1.95,
+           "y": 0.95,
+           "alpha": 0,
+           "rot": -0.22,
+           "dur": 0.65,
+           "arc": 0.13
+          }
+         }
+        }
+       ],
+       [
+        "ausgewechselt",
+        {
+         "wait": 0.67
+        }
+       ],
+       [
+        "ausgewechselt",
+        {
+         "prop": {
+          "incoming": {
+           "word": "{e:müssen}",
+           "x": -0.48,
+           "y": 0.98,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood",
+           "glow": 1,
+           "alpha": 0
+          }
+         }
+        }
+       ],
+       [
+        "ausgewechselt",
+        {
+         "move": {
+          "incoming": {
+           "x": -0.85,
+           "y": 1.38,
+           "alpha": 1,
+           "dur": 0.64,
+           "arc": 0.18
+          }
+         }
+        }
+       ],
+       [
+        "ausgewechselt",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e07"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "outgoing": null,
+       "incoming": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fototorwart",
+        "tone": "sepia",
+        "x": -3.6,
+        "y": 0.67,
+        "d": 0.23,
+        "s": 0.24
+       }
+      }
+     },
+     {
+      "move": {
+       "memory": {
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.48,
+        "dur": 0.8,
+        "arc": 0.25
+       }
+      }
+     },
+     {
+      "wait": 0.83
+     },
+     {
+      "prop": {
+       "year": {
+        "word": "1968",
+        "x": -1.02,
+        "y": 0.75,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "say": "o03"
+     }
+    ],
+    [
+     {
+      "morph": {
+       "memory": {
+        "to": "fotoparade",
+        "fx": "flip"
+       }
+      }
+     },
+     {
+      "say": "d03"
+     }
+    ],
+    [
+     {
+      "morph": {
+       "memory": {
+        "to": "fotoendspiel",
+        "fx": "flip"
+       }
+      }
+     },
+     {
+      "say": "o04"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "year": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "Samstags",
+        {
+         "morph": {
+          "memory": {
+           "to": "fotokunden",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "letzten Platz",
+        {
+         "move": {
+          "memory": {
+           "y": 1.52,
+           "dur": 0.4
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e09"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Immer haben – und möchte wird wollen",
+   "cast": [
+    "opa",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -3.72,
+        "d": -0.32,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -3.08,
+        "d": -0.32,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true,
+       "adler": true
+      }
+     },
+     {
+      "prop": {
+       "notepad": {
+        "thing": "notizbuch",
+        "on": "adler",
+        "x": 0.14,
+        "y": 0.58,
+        "s": 0.82,
+        "d": 0.03
+       },
+       "box": {
+        "thing": "fotoschachtel",
+        "on": "opa",
+        "x": 0.12,
+        "y": 0.51,
+        "s": 0.92,
+        "d": 0.03
+       }
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fototanz",
+        "tone": "sepia",
+        "x": -3.6,
+        "y": 0.67,
+        "d": 0.23,
+        "s": 0.24
+       }
+      }
+     },
+     {
+      "move": {
+       "memory": {
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.48,
+        "dur": 0.8,
+        "arc": 0.25
+       }
+      }
+     },
+     {
+      "say": "o05"
+     }
+    ],
+    [
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "immer mit haben",
+        {
+         "prop": {
+          "helper": {
+           "word": "{e:bin}",
+           "x": -2.64,
+           "y": 1.18,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood"
+          },
+          "modal": {
+           "word": "{e:wollen}",
+           "x": -0.69,
+           "y": 1.18,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood",
+           "glow": 1
+          },
+          "main": {
+           "word": "bleiben",
+           "x": -1.68,
+           "y": 1.18,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood"
+          }
+         }
+        }
+       ],
+       [
+        "immer mit haben",
+        {
+         "move": {
+          "helper": {
+           "y": 1.48,
+           "dur": 0.46,
+           "arc": 0.12
+          },
+          "modal": {
+           "rot": -0.13,
+           "dur": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "immer mit haben",
+        {
+         "wait": 0.49
+        }
+       ],
+       [
+        "immer mit haben",
+        {
+         "sfx": "slip"
+        }
+       ],
+       [
+        "immer mit haben",
+        {
+         "move": {
+          "helper": {
+           "x": -2.74,
+           "y": 0.8,
+           "rot": 0.5,
+           "alpha": 0,
+           "dur": 0.48
+          },
+          "modal": {
+           "rot": 0,
+           "dur": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "immer mit haben",
+        {
+         "wait": 0.51
+        }
+       ],
+       [
+        "immer mit haben",
+        {
+         "prop": {
+          "helper": {
+           "word": "{v:habe}",
+           "x": -2.64,
+           "y": 0.83,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood",
+           "alpha": 0
+          }
+         }
+        }
+       ],
+       [
+        "immer mit haben",
+        {
+         "move": {
+          "helper": {
+           "y": 1.18,
+           "alpha": 1,
+           "dur": 0.48,
+           "arc": 0.1
+          }
+         }
+        }
+       ],
+       [
+        "immer mit haben",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "helper": null,
+       "main": null,
+       "modal": null
+      }
+     },
+     {
+      "turn": {
+       "adler": true
+      }
+     },
+     {
+      "say": "d04"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotoreise",
+        "tone": "sepia",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.45
+       }
+      }
+     },
+     {
+      "say": "o06"
+     }
+    ],
+    [
+     {
+      "say": "e12"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Ohne zweites Verb: gekonnt, gemusst, gedurft",
+   "cast": [
+    "opa",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -3.72,
+        "d": -0.32,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -3.08,
+        "d": -0.32,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true,
+       "adler": true
+      }
+     },
+     {
+      "prop": {
+       "notepad": {
+        "thing": "notizbuch",
+        "on": "adler",
+        "x": 0.14,
+        "y": 0.58,
+        "s": 0.82,
+        "d": 0.03
+       },
+       "box": {
+        "thing": "fotoschachtel",
+        "on": "opa",
+        "x": 0.12,
+        "y": 0.51,
+        "s": 0.92,
+        "d": 0.03
+       }
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotosonntag",
+        "tone": "sepia",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.45
+       }
+      }
+     },
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "morph": {
+       "memory": {
+        "to": "fototanz",
+        "fx": "flip"
+       }
+      }
+     },
+     {
+      "say": "d05"
+     }
+    ],
+    [
+     {
+      "face": {
+       "opa": "smile"
+      }
+     },
+     {
+      "say": "o07"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "ohne Umlaut",
+        {
+         "prop": {
+          "modalOne": {
+           "word": "gekonnt",
+           "x": -1.72,
+           "y": 1.48,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood"
+          },
+          "modalTwo": {
+           "word": "gemusst",
+           "x": -0.65,
+           "y": 1.48,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood"
+          },
+          "modalThree": {
+           "word": "gedurft",
+           "x": -1.15,
+           "y": 0.98,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood"
+          },
+          "seeds": {
+           "thing": "umlautpunkte",
+           "x": -1.15,
+           "y": 1.17,
+           "d": 0.25
+          }
+         }
+        }
+       ],
+       [
+        "ohne Umlaut",
+        {
+         "move": {
+          "seeds": {
+           "x": -0.36,
+           "y": 0.36,
+           "rot": 4.8,
+           "alpha": 0.4,
+           "dur": 0.9,
+           "arc": 0.26
+          }
+         }
+        }
+       ],
+       [
+        "ohne Umlaut",
+        {
+         "wait": 0.95
+        }
+       ],
+       [
+        "ohne Umlaut",
+        {
+         "prop": {
+          "seeds": null
+         }
+        }
+       ],
+       [
+        "ohne Umlaut",
+        {
+         "prop": {
+          "seeds": {
+           "thing": "umlautpunkte",
+           "x": -1.7,
+           "y": 1.67,
+           "d": 0.25
+          },
+          "moreSeeds": {
+           "thing": "umlautpunkte",
+           "x": -0.67,
+           "y": 1.67,
+           "d": 0.25
+          }
+         }
+        }
+       ],
+       [
+        "ohne Umlaut",
+        {
+         "move": {
+          "seeds": {
+           "x": -1.81,
+           "y": 0.62,
+           "rot": -4.4,
+           "alpha": 0.6,
+           "dur": 0.88,
+           "arc": 0.25
+          },
+          "moreSeeds": {
+           "x": -0.29,
+           "y": 0.45,
+           "rot": 5,
+           "alpha": 0.4,
+           "dur": 0.98,
+           "arc": 0.31
+          }
+         }
+        }
+       ],
+       [
+        "ohne Umlaut",
+        {
+         "wait": 1
+        }
+       ],
+       [
+        "ohne Umlaut",
+        {
+         "prop": {
+          "seeds": null,
+          "moreSeeds": null
+         }
+        }
+       ],
+       [
+        "ohne Umlaut",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "modalOne": null,
+       "modalTwo": null,
+       "modalThree": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fototanzschluss",
+        "tone": "sepia",
+        "x": -3.6,
+        "y": 0.67,
+        "d": 0.23,
+        "s": 0.24
+       }
+      }
+     },
+     {
+      "move": {
+       "memory": {
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.48,
+        "dur": 0.8,
+        "arc": 0.25
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "heute",
+        {
+         "morph": {
+          "memory": {
+           "to": "fotohut",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "heute",
+        {
+         "wait": 0.65
+        }
+       ],
+       [
+        "heute",
+        {
+         "prop": {
+          "memory": {
+           "tone": null
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "o08"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "gesehen",
+        {
+         "prop": {
+          "memory": {
+           "pic": "fotofernsehen",
+           "tone": "sepia",
+           "x": -1.02,
+           "y": 1.48,
+           "d": 0.16,
+           "s": 1.45
+          }
+         }
+        }
+       ],
+       [
+        "gehört",
+        {
+         "prop": {
+          "memory": {
+           "pic": "fotoband",
+           "tone": "sepia",
+           "x": -1.02,
+           "y": 1.48,
+           "d": 0.16,
+           "s": 1.45
+          }
+         }
+        }
+       ],
+       [
+        "gelassen",
+        {
+         "prop": {
+          "memory": {
+           "pic": "fotohut",
+           "tone": null,
+           "x": -1.02,
+           "y": 1.48,
+           "d": 0.16,
+           "s": 1.45
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e15"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Was man wirklich sagt",
+   "cast": [
+    "opa",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -3.72,
+        "d": -0.32,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -3.08,
+        "d": -0.32,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true,
+       "adler": true
+      }
+     },
+     {
+      "prop": {
+       "notepad": {
+        "thing": "notizbuch",
+        "on": "adler",
+        "x": 0.14,
+        "y": 0.58,
+        "s": 0.82,
+        "d": 0.03
+       },
+       "box": {
+        "thing": "fotoschachtel",
+        "on": "opa",
+        "x": 0.12,
+        "y": 0.51,
+        "s": 0.92,
+        "d": 0.03
+       }
+      }
+     },
+     {
+      "prop": {
+       "notepad": null,
+       "laptop": {
+        "thing": "laptop",
+        "on": "adler",
+        "x": 0.13,
+        "y": 0.54,
+        "s": 0.79,
+        "d": 0.03
+       }
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotowerktag",
+        "tone": "sepia",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.45
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Sonntag",
+        {
+         "morph": {
+          "memory": {
+           "to": "fotosonntag",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "d06"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Sie nimmt",
+        {
+         "prop": {
+          "memory": null
+         }
+        }
+       ],
+       [
+        "Sie nimmt",
+        {
+         "prop": {
+          "press": {
+           "thing": "zeitung",
+           "x": -1.09,
+           "y": 1.12,
+           "d": 0.2,
+           "s": 1.55
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "face": {
+       "opa": "surprised"
+      }
+     },
+     {
+      "say": "o09"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "press": null
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotosueden",
+        "tone": null,
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.45
+       }
+      }
+     },
+     {
+      "say": "e17"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "vor den zwei",
+        {
+         "prop": {
+          "clauseVerb": {
+           "word": "{v:habe}",
+           "x": -0.42,
+           "y": 1.18,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood",
+           "alpha": 0
+          },
+          "clauseTail": {
+           "word": "{t:aufstehen} {e:müssen}",
+           "x": -1.19,
+           "y": 0.82,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood"
+          }
+         }
+        }
+       ],
+       [
+        "vor den zwei",
+        {
+         "move": {
+          "clauseVerb": {
+           "x": -2.68,
+           "y": 0.82,
+           "dur": 0.8,
+           "arc": 0.34,
+           "alpha": 1
+          }
+         }
+        }
+       ],
+       [
+        "vor den zwei",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Tipps & typische Fehler",
+   "cast": [
+    "opa",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -3.72,
+        "d": -0.32,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -3.08,
+        "d": -0.32,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true,
+       "adler": true
+      }
+     },
+     {
+      "prop": {
+       "notepad": {
+        "thing": "notizbuch",
+        "on": "adler",
+        "x": 0.14,
+        "y": 0.58,
+        "s": 0.82,
+        "d": 0.03
+       },
+       "box": {
+        "thing": "fotoschachtel",
+        "on": "opa",
+        "x": 0.12,
+        "y": 0.51,
+        "s": 0.92,
+        "d": 0.03
+       }
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fototanz",
+        "tone": "sepia",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.45
+       }
+      }
+     },
+     {
+      "say": "d07"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "prop": {
+       "outgoing": {
+        "word": "{e:gemusst}",
+        "x": -0.85,
+        "y": 1.38,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "move": {
+       "outgoing": {
+        "x": -1.95,
+        "y": 0.95,
+        "alpha": 0,
+        "rot": -0.22,
+        "dur": 0.65,
+        "arc": 0.13
+       }
+      }
+     },
+     {
+      "wait": 0.67
+     },
+     {
+      "prop": {
+       "incoming": {
+        "word": "{e:müssen}",
+        "x": -0.48,
+        "y": 0.98,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "wood",
+        "glow": 1,
+        "alpha": 0
+       }
+      }
+     },
+     {
+      "move": {
+       "incoming": {
+        "x": -0.85,
+        "y": 1.38,
+        "alpha": 1,
+        "dur": 0.64,
+        "arc": 0.18
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.72
+     },
+     {
+      "prop": {
+       "outgoing": null,
+       "incoming": null
+      }
+     },
+     {
+      "prop": {
+       "helper": {
+        "word": "{e:bin}",
+        "x": -2.64,
+        "y": 1.18,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "wood"
+       },
+       "modal": {
+        "word": "{e:wollen}",
+        "x": -0.69,
+        "y": 1.18,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "wood",
+        "glow": 1
+       },
+       "main": {
+        "word": "bleiben",
+        "x": -1.68,
+        "y": 1.18,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "move": {
+       "helper": {
+        "y": 1.48,
+        "dur": 0.46,
+        "arc": 0.12
+       },
+       "modal": {
+        "rot": -0.13,
+        "dur": 0.46
+       }
+      }
+     },
+     {
+      "wait": 0.49
+     },
+     {
+      "sfx": "slip"
+     },
+     {
+      "move": {
+       "helper": {
+        "x": -2.74,
+        "y": 0.8,
+        "rot": 0.5,
+        "alpha": 0,
+        "dur": 0.48
+       },
+       "modal": {
+        "rot": 0,
+        "dur": 0.46
+       }
+      }
+     },
+     {
+      "wait": 0.51
+     },
+     {
+      "prop": {
+       "helper": {
+        "word": "{v:habe}",
+        "x": -2.64,
+        "y": 0.83,
+        "d": 0.22,
+        "s": 0.88,
+        "look": "wood",
+        "alpha": 0
+       }
+      }
+     },
+     {
+      "move": {
+       "helper": {
+        "y": 1.18,
+        "alpha": 1,
+        "dur": 0.48,
+        "arc": 0.1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     },
+     {
+      "say": "o10"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "helper": null,
+       "main": null,
+       "modal": null
+      }
+     },
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotobackstube",
+        "tone": "sepia",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.45
+       }
+      }
+     },
+     {
+      "say": "e20"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [
+    "opa",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -3.72,
+        "d": -0.32,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -3.08,
+        "d": -0.32,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true,
+       "adler": true
+      }
+     },
+     {
+      "prop": {
+       "notepad": {
+        "thing": "notizbuch",
+        "on": "adler",
+        "x": 0.14,
+        "y": 0.58,
+        "s": 0.82,
+        "d": 0.03
+       },
+       "box": {
+        "thing": "fotoschachtel",
+        "on": "opa",
+        "x": 0.12,
+        "y": 0.51,
+        "s": 0.92,
+        "d": 0.03
+       }
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotospielfeld",
+        "tone": "sepia",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.45
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "dann hat das ge frei",
+        {
+         "prop": {
+          "ge": {
+           "word": "ge",
+           "x": -1.1,
+           "y": 0.84,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood"
+          },
+          "tea": {
+           "thing": "tasse",
+           "x": -0.78,
+           "y": 0.73,
+           "d": 0.23,
+           "s": 0.63
+          },
+          "main": {
+           "word": "aufstehen",
+           "x": -1.94,
+           "y": 1.61,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood"
+          },
+          "modal": {
+           "word": "{e:müssen}",
+           "x": -0.75,
+           "y": 1.61,
+           "d": 0.22,
+           "s": 0.88,
+           "look": "wood",
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "dann hat das ge frei",
+        {
+         "move": {
+          "ge": {
+           "y": 0.68,
+           "dur": 0.4,
+           "arc": 0.17
+          }
+         }
+        }
+       ],
+       [
+        "dann hat das ge frei",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e21"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Zusammenfassung",
+   "cast": [
+    "opa",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -3.72,
+        "d": -0.32,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -3.08,
+        "d": -0.32,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true,
+       "adler": true
+      }
+     },
+     {
+      "prop": {
+       "notepad": {
+        "thing": "notizbuch",
+        "on": "adler",
+        "x": 0.14,
+        "y": 0.58,
+        "s": 0.82,
+        "d": 0.03
+       },
+       "box": {
+        "thing": "fotoschachtel",
+        "on": "opa",
+        "x": 0.12,
+        "y": 0.51,
+        "s": 0.92,
+        "d": 0.03
+       }
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotobackstube",
+        "tone": null,
+        "x": -0.66,
+        "y": 1.13,
+        "d": 0.16,
+        "s": 0.86,
+        "rot": 0.12
+       }
+      }
+     },
+     {
+      "prop": {
+       "color": {
+        "pic": "fototorwart",
+        "tone": null,
+        "x": -1.43,
+        "y": 0.92,
+        "d": 0.16,
+        "s": 0.81,
+        "rot": -0.18
+       }
+      }
+     },
+     {
+      "face": {
+       "opa": "happy",
+       "adler": "smile"
+      }
+     },
+     {
+      "say": "e22"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus-Tipp",
+   "cast": [
+    "opa",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -3.72,
+        "d": -0.32,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -3.08,
+        "d": -0.32,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true,
+       "adler": true
+      }
+     },
+     {
+      "prop": {
+       "notepad": {
+        "thing": "notizbuch",
+        "on": "adler",
+        "x": 0.14,
+        "y": 0.58,
+        "s": 0.82,
+        "d": 0.03
+       },
+       "box": {
+        "thing": "fotoschachtel",
+        "on": "opa",
+        "x": 0.12,
+        "y": 0.51,
+        "s": 0.92,
+        "d": 0.03
+       }
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotoelfmeter",
+        "tone": "sepia",
+        "x": -3.6,
+        "y": 0.67,
+        "d": 0.23,
+        "s": 0.24
+       }
+      }
+     },
+     {
+      "move": {
+       "memory": {
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.48,
+        "dur": 0.8,
+        "arc": 0.25
+       }
+      }
+     },
+     {
+      "face": {
+       "opa": "surprised"
+      }
+     },
+     {
+      "say": "o11"
+     }
+    ],
+    [
+     {
+      "face": {
+       "opa": "sad"
+      }
+     },
+     {
+      "say": "e23"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "So übst du weiter",
+   "cast": [
+    "opa",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -3.72,
+        "d": -0.32,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -3.08,
+        "d": -0.32,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true,
+       "adler": true
+      }
+     },
+     {
+      "prop": {
+       "notepad": {
+        "thing": "notizbuch",
+        "on": "adler",
+        "x": 0.14,
+        "y": 0.58,
+        "s": 0.82,
+        "d": 0.03
+       },
+       "box": {
+        "thing": "fotoschachtel",
+        "on": "opa",
+        "x": 0.12,
+        "y": 0.51,
+        "s": 0.92,
+        "d": 0.03
+       }
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotobus",
+        "tone": null,
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.45
+       }
+      }
+     },
+     {
+      "say": "e24"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "trig": {
+       "opa": "point"
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "fotovorrat",
+        "tone": "gray",
+        "x": -1.02,
+        "y": 1.48,
+        "d": 0.16,
+        "s": 1.45
+       }
+      }
+     },
+     {
+      "say": "e25"
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "dorf",
+ "cast": [
+  "opa",
+  "adler"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {},
+ "camStart": -2.2,
+ "filmStart": [
+  {
+   "place": {
+    "opa": {
+     "x": -3.72,
+     "d": -0.32,
+     "left": false,
+     "show": true
+    },
+    "adler": {
+     "x": -3.08,
+     "d": -0.32,
+     "left": true,
+     "show": true
+    }
+   }
+  },
+  {
+   "sit": {
+    "opa": true,
+    "adler": true
+   }
+  },
+  {
+   "prop": {
+    "notepad": {
+     "thing": "notizbuch",
+     "on": "adler",
+     "x": 0.14,
+     "y": 0.58,
+     "s": 0.82,
+     "d": 0.03
+    },
+    "box": {
+     "thing": "fotoschachtel",
+     "on": "opa",
+     "x": 0.12,
+     "y": 0.51,
+     "s": 0.92,
+     "d": 0.03
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "opa",
+   "adler"
+  ],
+  "start": [
+   {
+    "place": {
+     "opa": {
+      "x": -3.72,
+      "d": -0.32,
+      "left": false,
+      "show": true
+     },
+     "adler": {
+      "x": -3.08,
+      "d": -0.32,
+      "left": true,
+      "show": true
+     }
+    }
+   },
+   {
+    "sit": {
+     "opa": true,
+     "adler": true
+    }
+   },
+   {
+    "prop": {
+     "notepad": {
+      "thing": "notizbuch",
+      "on": "adler",
+      "x": 0.14,
+      "y": 0.58,
+      "s": 0.82,
+      "d": 0.03
+     },
+     "box": {
+      "thing": "fotoschachtel",
+      "on": "opa",
+      "x": 0.12,
+      "y": 0.51,
+      "s": 0.92,
+      "d": 0.03
+     }
+    }
+   },
+   {
+    "cam": [
+     -2.2,
+     1,
+     0.01
+    ]
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "ask": {
+   "who": "opa",
+   "frame": false
+  },
+  "right": {
+   "*": {
+    "laugh": [
+     "opa",
+     "adler"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "hold": 0.8
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "opa",
+    "say": []
+   }
+  },
+  "afterMiss": 1.4,
+  "end": [
+   {
+    "prop": {
+     "memory": null,
+     "gap": null
+    }
+   },
+   {
+    "prop": {
+     "line": {
+      "thing": "fotoschnur",
+      "x": -2.2,
+      "y": 2.14,
+      "d": 0.04
+     },
+     "archiveA": {
+      "pic": "fotowerktag",
+      "tone": null,
+      "x": -2.36,
+      "y": 0.72,
+      "d": 0.16,
+      "s": 0.22,
+      "alpha": 0
+     },
+     "archiveB": {
+      "pic": "fotobackstube",
+      "tone": null,
+      "x": -2.36,
+      "y": 0.72,
+      "d": 0.16,
+      "s": 0.22,
+      "alpha": 0
+     },
+     "archiveC": {
+      "pic": "fototorwart",
+      "tone": null,
+      "x": -2.36,
+      "y": 0.72,
+      "d": 0.16,
+      "s": 0.22,
+      "alpha": 0
+     },
+     "archiveD": {
+      "pic": "fototanz",
+      "tone": null,
+      "x": -2.36,
+      "y": 0.72,
+      "d": 0.16,
+      "s": 0.22,
+      "alpha": 0
+     }
+    }
+   },
+   {
+    "move": {
+     "archiveA": {
+      "x": -3.5,
+      "y": 2.06,
+      "rot": -0.16,
+      "s": 0.58,
+      "alpha": 1,
+      "dur": 1.14,
+      "arc": 0.37
+     },
+     "archiveB": {
+      "x": -2.64,
+      "y": 1.92,
+      "rot": -0.08,
+      "s": 0.58,
+      "alpha": 1,
+      "dur": 1.14,
+      "arc": 0.37
+     },
+     "archiveC": {
+      "x": -1.78,
+      "y": 1.92,
+      "rot": 0.08,
+      "s": 0.58,
+      "alpha": 1,
+      "dur": 1.14,
+      "arc": 0.37
+     },
+     "archiveD": {
+      "x": -0.92,
+      "y": 2.06,
+      "rot": 0.16,
+      "s": 0.58,
+      "alpha": 1,
+      "dur": 1.14,
+      "arc": 0.37
+     }
+    }
+   },
+   {
+    "wait": 1.2
+   },
+   {
+    "trig": {
+     "opa": "wave",
+     "adler": "wave"
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}
