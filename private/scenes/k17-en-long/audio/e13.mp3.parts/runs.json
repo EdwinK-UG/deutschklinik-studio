@@ -1,0 +1,22 @@
+[
+ {
+  "lang": "en",
+  "t": "Now watch this. German can put the object first: "
+ },
+ {
+  "lang": "de",
+  "t": "Den Ball jagt der Hund"
+ },
+ {
+  "lang": "en",
+  "t": ". In English, that order would mean the ball is chasing. But "
+ },
+ {
+  "lang": "de",
+  "t": "den Ball"
+ },
+ {
+  "lang": "en",
+  "t": " tells you the ball is the object. So the dog is still the one chasing!"
+ }
+]

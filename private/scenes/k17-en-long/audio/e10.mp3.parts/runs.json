@@ -1,0 +1,42 @@
+[
+ {
+  "lang": "en",
+  "t": "The same goes for a, no and my. "
+ },
+ {
+  "lang": "de",
+  "t": "ein Hund"
+ },
+ {
+  "lang": "en",
+  "t": " becomes "
+ },
+ {
+  "lang": "de",
+  "t": "einen Hund, kein Hund"
+ },
+ {
+  "lang": "en",
+  "t": " becomes "
+ },
+ {
+  "lang": "de",
+  "t": "keinen Hund"
+ },
+ {
+  "lang": "en",
+  "t": ", and "
+ },
+ {
+  "lang": "de",
+  "t": "mein Hund"
+ },
+ {
+  "lang": "en",
+  "t": " becomes "
+ },
+ {
+  "lang": "de",
+  "t": "meinen Hund."
+ }
+]

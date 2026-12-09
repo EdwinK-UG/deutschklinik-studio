@@ -1,0 +1,128 @@
+# Sentence patterns: which parts a verb needs — B2 · id 120 · en
+Ort: new, as in the German film: Opa's hobby cellar (a workbench with a vice, a soldering iron on its stand, shelves with labelled boxes, a magnifying lamp, an old wooden valve radio, a dog basket in the corner) · Figuren: Opa Sepp, Liv (his granddaughter, about 10), plus Bello (Opa's dog, doesn't speak) · Dauer: ~7 min · Wörter: {{WORDS}}
+Kern:
+- The verb sets the pattern: only the Ergänzungen (the parts the verb needs) count; Angaben (place, time, reason, manner) can be added or left out
+- Five patterns: Nominativ only · Nominativ + Akkusativ (the biggest group) · Nominativ + Dativ + Akkusativ (Dativ = who gets something; Dativ before Akkusativ) · Nominativ + Dativ (small, learn by heart) · object with a preposition
+- Similar meaning, different case: unterstützen / helfen, treffen / begegnen, hören / zuhören, fragen / antworten, loben / gratulieren – learn Dativ verbs with an example sentence
+- Notes: the Dativ is usually a person, but things too · adjectives with the Dativ (treu, dankbar, ähnlich, fremd, egal) · a second Nominativ after sein, werden, bleiben · the preposition belongs to the verb; person in the Dativ, thing as the subject (schmecken, fehlen, wehtun …)
+
+Note for this version: character lines stay German; after " ‖ en: " comes the English subtitle (shown on screen, not spoken).
+
+## 1 · The radio is silent
+=B1
+e01 ERZÄHLER: Saturday afternoon in Opa's hobby cellar. Liv is visiting. On the workbench stands an old radio, and it's completely silent.
+o01 OPA: Schau mal, Liv. {a:Dieses Radio} {v:hat} {d:mir} {n:mein Vater} {t:geschenkt}. Aber jetzt {v:schweigt} {n:es}. ‖ en: Look, Liv. My father gave me this radio. But now it's silent.
+lv01 LIV: Ich {v:helfe} {d:dir}, Opa! Ich {v:hole} schnell {a:meinen Werkzeugkasten}. ‖ en: I'll help you, Opa! I'll quickly get my toolbox.
+o02 OPA: Prima. Dann {v:erkläre} ich {d:dir} {a:die Schaltung}. ‖ en: Great. Then I'll explain the circuit to you.
+=B2
+e02 ERZÄHLER: And Bello? {de:Bello schläft.} He's asleep.
+[Tafel: three plug boards appear above the bench – "schlafen": one round socket (at "Schlafen") · "holen": round + square (at "Holen") · "erklären": round + triangle + square (at "Erklären"); the matching plugs "Bello", "Liv", "meinen Werkzeugkasten", "Opa", "dir", "die Schaltung" click in one by one]
+e03 ERZÄHLER: Look at the verbs. Schlafen, to sleep, needs just one part: Bello. Holen, to fetch, needs two parts: who fetches, and what? Erklären, to explain, even needs three: who explains, to whom, and what?
+[Tafel: title "Das Verb gibt den Bauplan vor · The verb sets the pattern" (at "building plan")]
+e04 ERZÄHLER: That's today's topic. The verb decides which parts a sentence needs, like a building plan. In German, that's called {de:der Satzbauplan}, the sentence pattern.
+[Tafel: two cards – a speech bubble "✗ Ich helfe dich." with a small lightning bolt (at "stands out") · an e-mail: "Ich {v:danke} {d:Ihnen}. {v:Passt} {d:Ihnen} Dienstag? · Thank you. Does Tuesday suit you?" (at "emails")]
+e05 ERZÄHLER: You need this in every conversation. A wrong case stands out straight away. {de:Ich helfe dich}: everyone hears that one. And in emails, you write sentences like these all the time: {de:Ich danke Ihnen. Passt Ihnen Dienstag?}
+[Tafel: "Ich {v:helfe} {d:dir}. · I help you." and "Ich {v:unterstütze} {a:dich}. · I support you." side by side, a big question mark between "dir" and "dich" (at "Why")]
+e06 ERZÄHLER: Here's a question to think about. Liv says {de:ich helfe dir.} But in a moment, Opa says {de:ich unterstütze dich.} In English, it's you both times, and the two verbs mean almost the same. Why dir once, and dich once?
+
+## 2 · Ergänzungen and Angaben
+=B3
+[Tafel: "Verb = Steckbrett · a plug board" (at "plug board") · "Plätze → Ergänzungen: müssen besetzt sein · slots that must be filled" (at "Ergänzung") · "schlafen: 1 Platz = Subjekt" (at "subject")]
+e07 ERZÄHLER: Here's how it works. The verb is like a plug board. It has slots that must be filled. Whatever goes into these slots is called {de:eine Ergänzung}, a part the verb needs. Schlafen has only one slot, for the subject.
+[Tafel: "Bello {v:schläft} (im Korb) (seit Mittag) (ganz tief)." – the brackets glow, label "Angaben: Ort · Zeit · Grund · Art und Weise – dürfen weg · place, time, reason, manner – can go" (at "Angaben"); "Bello" glows, label "Ergänzung: muss da sein · must be there" (at "Only the")]
+e08 ERZÄHLER: {de:Bello schläft im Korb, seit Mittag, ganz tief.} In his basket, since lunchtime, very deeply. These are {de:die Angaben}: place, time, reason and manner. You can almost always add them or leave them out. Only the Ergänzungen count.
+lv02 LIV: Und Opa {v:repariert} heute im Keller mit viel Geduld {a:das Radio}. ‖ en: And today Opa is repairing the radio in the cellar with lots of patience.
+[Tafel: "Opa {v:repariert} (heute) (im Keller) (mit viel Geduld) {a:das Radio}." – the three clip-on lamps blink and fly off; "Opa {v:repariert} {a:das Radio}." stays and glows (at "stays the same")]
+e09 ERZÄHLER: Exactly. {de:Heute, im Keller, mit viel Geduld}: those are all Angaben. The pattern of reparieren stays the same: who repairs, and what?
+
+## 3 · Five patterns
+[Tafel: title "Fünf Baupläne · five patterns" – a row of five empty plug boards; board 1 fills: "nur Nominativ: Bello {v:schläft}. · Das Radio {v:schweigt}." (at "first one")]
+e10 ERZÄHLER: German has five typical patterns. You already know the first one: just a Nominativ. That's the subject, a person or a thing. {de:Bello schläft. Das Radio schweigt.}
+=B4
+o03 OPA: Ich {v:repariere} {a:das Radio}, und du {v:hältst} {a:die Lampe}. ‖ en: I'll repair the radio, and you hold the lamp.
+[Tafel: board 2 fills: "Nominativ + Akkusativ: Opa {v:repariert} {a:das Radio}." · label "die größte Gruppe · the biggest group" (at "biggest") · "Person oder Sache: {a:das Radio} · {a:seine Enkelin}" (at "a person")]
+e11 ERZÄHLER: Pattern two: Nominativ and Akkusativ. That's the biggest group. The Akkusativ is the object. It can be a thing, like the radio, or a person: {de:Opa lobt seine Enkelin.}
+=B5
+[Tafel: board 3 fills: "Nominativ + Dativ + Akkusativ: Opa {v:erklärt} {d:der Enkelin} {a:die Schaltung}." – "der Enkelin" labelled "Wem? Wer bekommt etwas? · to whom? who gets something?" (at "gets something") · "die Schaltung" labelled "Was? meist eine Sache · what? usually a thing" (at "usually a thing") · arrow "Dativ vor Akkusativ" (at "first") · chips "geben · schenken · zeigen · leihen" (at "Typical")]
+e12 ERZÄHLER: Pattern three: Nominativ, Dativ and Akkusativ. {de:Opa erklärt der Enkelin die Schaltung.} The Akkusativ is usually a thing. The Dativ is the second person in the sentence. Ask yourself: who gets something? Here, Liv gets an explanation. When both objects are nouns, the Dativ comes first, then the Akkusativ, just like English: Opa gives Liv the radio. Typical verbs are geben, schenken, zeigen and leihen: give, give as a present, show and lend.
+=B6
+lv03 LIV: Bello, sitz! ‖ en: Bello, sit!
+o04 OPA: Typisch. Der Hund {v:gehorcht} nur {d:dem Kind}. ‖ en: Typical. The dog only obeys the child.
+[Tafel: board 4 fills: "Nominativ + Dativ: Der Hund {v:gehorcht} {d:dem Kind}." · label "klein · ohne Logik · auswendig lernen · small · no logic · learn by heart" (at "by heart") · chips "helfen · danken · gehorchen · gratulieren · gefallen · gehören" (at "helfen")]
+e13 ERZÄHLER: Pattern four: Nominativ and Dativ, with no Akkusativ. This group is small, but important. Sadly, there's no real logic to it. You have to learn these verbs by heart: helfen, danken, gehorchen, gratulieren, gefallen, gehören. Help, thank, obey, congratulate, please, belong to.
+=B7
+lv04 LIV: Ich {v:warte} auf {a:den Lötkolben}. Der ist noch kalt. ‖ en: I'm waiting for the soldering iron. It's still cold.
+[Tafel: board 5 fills: "Objekt mit Präposition · object with a preposition: Liv {v:wartet} auf {a:den Lötkolben}." – "auf" is chained to the verb (at "belongs") · second row "Liv {v:bittet} {a:ihren Opa} um einen Keks." (at "Sometimes")]
+e14 ERZÄHLER: And pattern five: an object with a preposition. The preposition belongs to the verb, like wait for in English. But German often picks a different one: {de:warten auf, bitten um, sich kümmern um.} Sometimes there's an Akkusativ or a Dativ as well: {de:Liv bittet ihren Opa um einen Keks.}
+
+## 4 · Akkusativ or Dativ?
+=B8
+o05 OPA: Sehr gut, Liv. Ich {v:unterstütze} {a:dich}, wo ich kann. ‖ en: Very good, Liv. I'll support you wherever I can.
+=B9
+[Tafel: grid "Ähnliche Bedeutung – anderer Kasus · similar meaning, different case", left column Akkusativ, right column Dativ – "Ich {v:unterstütze} {a:dich}. | Ich {v:helfe} {d:dir}." (at "answer") · "Wir {v:treffen} {a:die Nachbarin}. | Wir {v:begegnen} {d:der Nachbarin}." (at "treffen") · "Ich {v:höre} {a:das Radio}. | Ich {v:höre} {d:dem Sprecher} {t:zu}." (at "hören") · "Ich {v:frage} {a:den Lehrer}. | Ich {v:antworte} {d:dem Lehrer}." (at "fragen") · "Sie {v:lobt} {a:ihn}. | Sie {v:gratuliert} {d:ihm}." (at "loben")]
+e15 ERZÄHLER: That's the answer to our question. Unterstützen wants the Akkusativ: dich. Helfen wants the Dativ: dir. The meaning is almost the same, but the case isn't. That happens a lot: treffen and begegnen, both meet. Hören and zuhören, hear and listen to. Fragen and antworten, ask and answer. Loben and gratulieren, praise and congratulate.
+[Tafel: chip "Warum? Keine Regel → Dativ-Verben mit Beispielsatz lernen · no rule → learn Dativ verbs with an example" (at "no rule")]
+e16 ERZÄHLER: Why? There's no rule you can work out. So it's best to learn the Dativ verbs with a short example sentence: {de:Ich helfe dir. Ich antworte dem Lehrer.}
+
+## 5 · Four more things to know
+=B10
+[Tafel: card 1 "Dativ: meist eine Person – aber auch Sachen · usually a person, but things too: Lärm {v:schadet} {d:der Konzentration}. · Noise harms concentration." (at "a thing")]
+e17 ERZÄHLER: The Dativ is usually a person or an animal. But not always. {de:Lärm schadet der Konzentration.} Noise harms concentration. Here, a thing is in the Dativ.
+o06 OPA: Danke für deine Hilfe. Ich {v:bin} {d:dir} wirklich dankbar. ‖ en: Thanks for your help. I'm really grateful to you.
+lv05 LIV: Und Bello {v:ist} {d:dir} treu, Opa. Auch wenn er {d:dir} nicht {v:gehorcht}. ‖ en: And Bello is loyal to you, Opa. Even if he doesn't obey you.
+[Tafel: card 2 "Adjektive mit Dativ · adjectives with the Dativ: treu · dankbar · ähnlich · fremd · egal" – "Das {v:ist} {d:mir} egal. · It's all the same to me." (at "adjectives")]
+e18 ERZÄHLER: Some adjectives need a Dativ too: treu, dankbar, ähnlich, fremd and egal. Listen to the English: loyal to, grateful to, similar to. That little to is a good hint. And {de:Das ist mir egal}: it's all the same to me.
+=B11
+lv06 LIV: Opa, wenn ich groß bin, {v:werde} ich {n:Ingenieurin}! ‖ en: Opa, when I grow up, I'm going to be an engineer!
+o07 OPA: Und ich {v:bleibe} {n:dein Assistent}. ‖ en: And I'll stay your assistant.
+[Tafel: card 3 "sein · werden · bleiben + zweiter Nominativ · a second Nominativ" – "{n:Liv} {v:wird} {n:Ingenieurin}." with an "=" sign between the two yellow parts (at "second Nominativ")]
+e19 ERZÄHLER: After sein, werden and bleiben, there's often a second Nominativ. It says who or what someone is: {de:Liv wird Ingenieurin. Opa bleibt ihr Assistent.}
+[Tafel: card 4 "Verben mit Präposition · verbs with a preposition: warten auf · bitten um · sich kümmern um · es fehlt an" (at "preposition")]
+e20 ERZÄHLER: And with verbs that take a preposition, the preposition decides the case. Always learn them as a pair: {de:warten auf, bitten um, sich kümmern um.}
+
+## 6 · Tips & typical mistakes
+=B12
+o08 OPA: Au. {e:Mich} tut der Rücken weh. ‖ en: Ow. My back's hurting me. ✗
+[Tafel: "✗ {e:Mich} tut der Rücken weh. → ✓ {d:Mir} {v:tut} {n:der Rücken} {t:weh}." (at "Mir tut")]
+e21 ERZÄHLER: Almost, Opa. Wehtun, to hurt, needs the Dativ. And look at the subject: the back, just like in English, my back hurts. So: {de:Mir tut der Rücken weh.}
+[Tafel: list "Person im Dativ – Sache als Subjekt · person in the Dativ, thing as the subject" – "Die Suppe {v:schmeckt} {d:mir}." (at "Die Suppe") · "Die Jacke {v:steht} {d:dir}." (at "Die Jacke") · "Der Freitag {v:passt} {d:mir} nicht." (at "Der Freitag") · "{d:Mir} {v:fällt} nichts {t:ein}." (at "Mir fällt") · "{d:Opa} {v:fehlen} {n:seine alten Kollegen}." – the ending "-en" of "fehlen" and "seine alten Kollegen" glow together (at "plural")]
+e22 ERZÄHLER: Many verbs work like that. The person is in the Dativ, and the thing is the subject. {de:Die Suppe schmeckt mir.} I like the soup. {de:Die Jacke steht dir.} The jacket suits you. {de:Der Freitag passt mir nicht. Mir fällt nichts ein.} And fehlen: {de:Opa fehlen seine alten Kollegen.} English says Opa misses them, but in German, the colleagues are the subject. That's why the verb is plural.
+=B13
+o09 OPA: Vorsicht, Liv. Zu viel Schokolade {v:schadet} {d:den Zähne}. ‖ en: Careful, Liv. Too much chocolate is bad for the teeth. ✗
+[Tafel: "✗ den Zähne → ✓ {d:den Zähne{e:n}}" (at "Dativ plural")]
+e23 ERZÄHLER: And now Opa is missing something himself: an n. In the Dativ plural, the noun almost always gets an n: {de:Zu viel Schokolade schadet den Zähnen.}
+
+## 7 · Eselsbrücke
+=B14
+[Tafel: "Ich {v:helfe} {d:dir}, ich {v:danke} {d:dir}, ich {v:gratuliere} {d:dir} – und das {v:gefällt} {d:mir}." (at "little rhyme") · below: "Wer? · Wem? · Was? · Who? · To whom? · What?" (at "three questions")]
+e24 ERZÄHLER: For the Dativ verbs, there's a little rhyme: {de:Ich helfe dir, ich danke dir, ich gratuliere dir, und das gefällt mir.} Say it with a beat. And with every new verb, ask the three questions: {de:Wer? Wem? Was?} Who, to whom, and what?
+
+## 8 · Summary
+=B15
+o10 OPA: Dieses Lied {v:erinnert} {a:mich} an meine Jugend. ‖ en: This song reminds me of my youth.
+[Tafel: "Summary" – "1 · Das Verb bestimmt den Bauplan. Angaben zählen nicht. · The verb sets the pattern." (at "One") · "2 · N · N+A · N+D+A · N+D · Präposition" (at "Two") · "3 · {a:dich} unterstützen – {d:dir} helfen" (at "Three") · "4 · Dativ-Verben mit Beispielsatz lernen · dankbar, egal …" (at "four")]
+e25 ERZÄHLER: Let's sum up. One: the verb sets the pattern. Angaben about place, time or reason don't count. Two: there are five patterns: Nominativ only, with an Akkusativ, with a Dativ and an Akkusativ, with only a Dativ, and with a preposition. Three: similar verbs can take a different case: {de:Ich unterstütze dich, ich helfe dir.} And four: learn the Dativ verbs with an example sentence. The same goes for adjectives like dankbar or egal.
+
+## 9 · Bonus tip
+[Tafel: "Was {v:fällt} {d:dir} dazu {t:ein}? = Welche Ideen hast du? · What ideas do you have?" (at "your ideas") · "Was {v:fällt} {d:Ihnen} {t:ein}! = Wie können Sie so etwas tun? · How dare you!" with a small angry face (at "outraged")]
+e26 ERZÄHLER: A bonus tip about einfallen. If someone asks you {de:Was fällt dir dazu ein?}, they want to hear your ideas. But said loudly and outraged, it means something quite different: {de:Was fällt Ihnen ein!} That means: how dare you! So listen to the tone.
+
+## 10 · Keep practising
+[Tafel: "Keep practising" – chips "▶ Play along" (at "Play along") · "Üben" (at "Üben") · "Dictionary · Study as a card" (at "dictionary")]
+e27 ERZÄHLER: Under {de:Üben}, the practice part, you sort lots of verbs by their pattern. And during a chaotic house move, you fill in pronouns and endings. The dictionary is a good place to learn the Dativ verbs: tap a word, then Study as a card.
+=B16
+e28 ERZÄHLER: But now, tap Play along. Opa's plug board is waiting, and every right plug brings more music to the radio.
+
+## Mitspielen
+=B17 | the whole song plays.] => the whole song plays. A character reaction (r..) is a short German line with its English subtitle after " ‖ en: "; the explanation after " → r..b" is the narrator in English.]
+p01 (choice: nur Nominativ / Nominativ + Akkusativ / Nominativ + Dativ / Nominativ + Akkusativ + Dativ) Opa asks: what pattern does schenken have? Choose the biggest possible one. → Antwort: Nominativ + Akkusativ + Dativ | falsch → r01 OPA: Wer schenkt, wem, und was? ‖ en: Who gives, to whom, and what? → r01b ERZÄHLER: {de:Mein Vater hat mir das Radio geschenkt.} That's three parts.
+p02 (choice: nur Nominativ / Nominativ + Akkusativ / Nominativ + Dativ) „Bello schläft seit Mittag im Korb.“ What pattern is this? → Antwort: nur Nominativ | falsch → r02 ERZÄHLER: {de:Seit Mittag} and {de:im Korb} are Angaben, time and place. They don't count. Schlafen only needs the subject.
+p03 (choice: dich / dir) Liv: „Opa, ich helfe ___ gern.“ → Antwort: dir | falsch → r03 LIV: Helfen ist ein Dativ-Verb. ‖ en: Helfen is a Dativ verb. → r03b ERZÄHLER: So it's {de:ich helfe dir}, even though English just says you.
+p04 (choice: dir / dich) Opa: „Ich unterstütze ___.“ → Antwort: dich | falsch → r04 OPA: Unterstützen will den Akkusativ. ‖ en: Unterstützen wants the Akkusativ. → r04b ERZÄHLER: {de:Ich unterstütze dich.} The meaning is like helfen, but the case isn't.
+p05 (act; choice: dem Kind / das Kind / der Kind) „Der Hund gehorcht ___.“ → Antwort: dem Kind | richtig: Liv says "Sitz!" – Bello sits down at once and lifts a paw. | falsch: Bello runs off with Opa's slipper in his mouth, Opa runs after him. → r05 LIV: Gehorchen braucht den Dativ. ‖ en: Gehorchen needs the Dativ. → r05b ERZÄHLER: {de:Dem Kind.} Try again, and Bello will listen.
+p06 (order: Opa · erklärt · seiner Enkelin · die Schaltung) Build the sentence: Opa explains the circuit to his granddaughter. Start with Opa. → Antwort: Opa erklärt seiner Enkelin die Schaltung. | falsch → r06 ERZÄHLER: Erklärt goes in position two. After it, first the Dativ, {de:seiner Enkelin}, then the Akkusativ, {de:die Schaltung.}
+p07 (choice: dem Großvater zu / den Großvater zu / der Großvater zu) Liv is watching Opa solder: „Die Enkelin schaut ___.“ → Antwort: dem Großvater zu | falsch → r07 OPA: Zuschauen ist ein Dativ-Verb, und zu kommt ans Ende. ‖ en: Zuschauen is a Dativ verb, and zu goes at the end. → r07b ERZÄHLER: {de:Die Enkelin schaut dem Großvater zu.}
+p08 (choice: den Großvater / dem Großvater) The music reminds Opa of his youth: „Die Musik erinnert ___ an seine Jugend.“ → Antwort: den Großvater | falsch → r08 ERZÄHLER: Erinnern takes an Akkusativ, plus the preposition an: {de:Die Musik erinnert den Großvater an seine Jugend.}
+p09 (type) Opa misses his old colleagues. Say it in German with fehlen. → Antwort: Opa fehlen seine alten Kollegen. (auch richtig: Seine alten Kollegen fehlen Opa.) | falsch → r09 LIV: Die Kollegen sind das Subjekt, Opa steht im Dativ. ‖ en: The colleagues are the subject, Opa is in the Dativ. → r09b ERZÄHLER: So: {de:Opa fehlen seine alten Kollegen}, with the verb in the plural.
+p10 (type) Finally, a present. Make a sentence in the present tense, starting with Liv: schenken · Liv · ihr Opa · ein neuer Lautsprecher. → Antwort: Liv schenkt ihrem Opa einen neuen Lautsprecher. | falsch → r10 ERZÄHLER: To whom? {de:Ihrem Opa}, in the Dativ. What? {de:Einen neuen Lautsprecher}, in the Akkusativ. And the Dativ comes first.
+=B18

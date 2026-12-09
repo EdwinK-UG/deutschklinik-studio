@@ -1,0 +1,37 @@
+[k05-en:e01] This is Master Anton's workshop. He builds furniture here – and today he builds sentences, too.
+[k05-en:e02] Now Liv adds a modal verb: {de:ich will} – I want. Listen to what happens to her sentence.
+[k05-en:e03] With a modal verb, the verb that was in position two goes to the end. {de:Ich koche heute Suppe} becomes {de:Ich will heute Suppe kochen}. The modal verb takes position two, and the second verb goes to the very end, in its basic form, the infinitive. Together they hold the sentence like a clamp: {de:die Satzklammer}.
+[k05-en:e04] In the singular, four modal verbs change their vowel: {de:können, ich kann} – {de:müssen, ich muss} – {de:dürfen, ich darf} – {de:wollen, ich will}.
+[k05-en:e05] So remember: {de:ich darf, er darf} – and {de:ich will, er will}.
+[k05-en:e06] In the plural, the vowel comes back: {de:wir können, ihr könnt, sie können}. And two modal verbs never change their vowel: {de:ich soll, du sollst} – {de:ich möchte, du möchtest}.
+[k05-en:e07] Here is something easy: {de:ich kann, er kann, sie kann} – the modal verb has no ending at all.
+[k05-en:e08] Endings only come with these two: {de:du kannst} and {de:ihr könnt}. So: {de:ich kann, du kannst, sie kann, ihr könnt}.
+[k05-en:e09] Signs often use a word that means people in general, everyone: {de:Hier darf man nicht rauchen}. Its verb looks just like the one for {de:er, sie, es}: {de:man darf, man muss}.
+[k05-en:e10] In a yes-or-no question, the modal verb moves to position one: {de:Soll ich das Fenster aufmachen?} And a separable verb, {de:das Fenster aufmachen}, stays in one piece at the end.
+[k05-en:e11] With a question word, the modal verb is back in position two: {de:Wann können wir essen?}
+[k05-en:e12] So remember: {de:ich koche} becomes {de:ich kann kochen}. The modal verb goes in position two, the infinitive goes to the end. Now it's your turn: build the clamp!
+[k05-en-long:e01] Hi, and welcome! Today's topic is one you'll use every single day in German: modal verbs. Little words like {de:ich kann}, {de:ich muss} and {de:ich will}.
+[k05-en-long:e02] Good news first: you already use them in English. Can, must, want to. Here's Liv. Listen to what she says about herself.
+[k05-en-long:e03] In English, can and dance sit right next to each other: I can dance really well. In German they split up. {de:Ich kann} stays near the front, and the dancing, {de:gut tanzen}, moves to the very end of the sentence.
+[k05-en-long:e04] Keep that picture in your head. It's the big rule of today, and we'll come back to it in a minute.
+[k05-en-long:e05] But first, what do these verbs actually mean? {de:Ich kann} means I can, I'm able to. {de:Ich muss} means I have to. {de:Ich darf} means I'm allowed to. {de:Ich will} means I want to, or I'm planning to. {de:Ich soll} means someone else wants me to. And {de:ich möchte} means I'd like to. That's the polite one.
+[k05-en-long:e06] You'll hear them everywhere. In a café: {de:Ich möchte einen Kaffee}. On a sign: {de:Hier darf man nicht parken}. And in your German class, you might ask: {de:Kann ich das Fenster aufmachen?}
+[k05-en-long:e07] Now let's see the big rule in action, in Master Anton's workshop.
+[k05-en-long:e08] This is Master Anton. He builds furniture, and today he's building sentences too.
+[k05-en-long:e09] A normal German sentence. The verb, {de:ich koche}, is in position two.
+[k05-en-long:e10] Now Liv wants to say this is her plan for today, so she adds {de:ich will}.
+[k05-en-long:e11] Here's what happened. The modal verb, {de:ich will}, takes position two. The main verb jumps to the very end and goes back to its dictionary form, the infinitive: {de:Suppe kochen}.
+[k05-en-long:e12] The two verbs hold the sentence like a clamp, with everything else squeezed in between. In German it's called {de:die Satzklammer}. It's exactly what happened with {de:Ich kann richtig gut tanzen}.
+[k05-en-long:e13] And it works the same way with every modal verb. {de:Ich muss heute Suppe kochen}. {de:Ich möchte heute Suppe kochen}.
+[k05-en-long:e14] Now for the forms. Four modal verbs change their vowel when you talk about yourself, about you, or about one other person: {de:können, müssen, dürfen und wollen}.
+[k05-en-long:e15] So {de:wir können} turns into {de:ich kann}, and {de:wir müssen} into {de:ich muss}. The same happens with {de:ich darf} and {de:ich will}.
+[k05-en-long:e16] Did you catch that? {de:Wir können}. In the plural, the original vowel comes back: {de:wir können, ihr könnt, sie können}.
+[k05-en-long:e17] And two of them never change their vowel at all, which is good news for you: {de:ich soll, wir sollen}, and {de:ich möchte, wir möchten}.
+[k05-en-long:e18] Here's something English speakers find easy. With I and with he, she or it, there's no ending at all: {de:ich kann, er kann}. Just like English: I can, he can.
+[k05-en-long:e19] The only endings come with you, {de:du kannst}, and with you all, {de:ihr könnt}.
+[k05-en-long:e20] Here's the whole table in one place. Take a moment to look at it.
+[k05-en-long:e21] You'll see this on signs all over Germany. {de:Man darf}, {de:man muss}. It means people in general, like you in you can't smoke here. And it takes the same form as he or she.
+[k05-en-long:e22] To ask a yes or no question, the modal verb jumps to the very front, and the infinitive still waits at the end: {de:Soll ich das Fenster aufmachen?} English does something similar: Shall I open the window?
+[k05-en-long:e23] With a question word like {de:wann, wo oder was}, the question word comes first, and the modal verb is back in position two: {de:Wann können wir essen?}
+[k05-en-long:e24] Let's wrap it up in three steps. One: the modal verb in position two, the infinitive at the end. Two: with I and he, she or it, often a new vowel and never an ending. Three: in a yes or no question, the modal verb comes first.
+[k05-en-long:e25] Before you practise, say one sentence about your own day, out loud. What do you want to do today? {de:Ich will heute} and then your plan, at the end. Now it's your turn: build the clamp!

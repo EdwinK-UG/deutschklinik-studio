@@ -1,0 +1,5945 @@
+{
+ "chapter": 90,
+ "level": "B2",
+ "lang": "en",
+ "title": "Close partners of the verb and where they go",
+ "start": {
+  "title": "The chess festival",
+  "text": "Close partners of the verb (Verbgefährten) and their reserved seat right at the back of the sentence: nouns without an article, verb + verb, adjectives, fixed prepositions and Funktionsverbgefüge. Explained in English – then play simultaneous chess with Opa."
+ },
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "Saturday on the village meadow. It's the chess festival. Herr Berger, the chess club chairman, is already at the microphone. And Opa Sepp sits at a board, waiting.",
+   "audio": "audio/e01.mp3",
+   "hash": "774cd6671129cce0"
+  },
+  "o01": {
+   "who": "opa",
+   "text": "Ich {v:warte} schon seit einer Stunde {e:auf meinen Gegner}.",
+   "gloss": "I've been waiting for my opponent for an hour.",
+   "audio": "audio/o01.mp3",
+   "hash": "142f2b026b572667"
+  },
+  "b01": {
+   "who": "berger",
+   "text": "Nur Geduld. Zuerst {v:halte} ich noch {e:eine kurze Rede}.",
+   "gloss": "Patience. First I'm giving a short speech.",
+   "audio": "audio/b01.mp3",
+   "hash": "8124de4cbeb01532"
+  },
+  "o02": {
+   "who": "opa",
+   "text": "Letztes Jahr {v:haben} wir hier bis Mitternacht {e:Schach} {t:gespielt}. Ohne Rede.",
+   "gloss": "Last year we played chess here till midnight. No speech.",
+   "audio": "audio/o02.mp3",
+   "hash": "d3f829bf90ea8be3"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "Look at Opa's sentence. Schach and gespielt stand right at the back, side by side, like a couple. In English, played chess comes early: we played chess here till midnight. But German does not say {de:Wir haben Schach hier bis Mitternacht gespielt.}",
+   "audio": "audio/e02.mp3",
+   "hash": "e55cfc5091efc307"
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "Pairs like this are everywhere. In hobbies: {de:Ich spiele seit zwei Jahren Gitarre.} At work: {de:Wir haben gestern eine Entscheidung getroffen.} And in everyday life: {de:Ich warte hier auf den Bus.}",
+   "audio": "audio/e03.mp3",
+   "hash": "5487368aea317f91"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "Here's a question to think about. Schach is a perfectly normal noun, just like Mitternacht. So why can't it move forward? What makes this word so special?",
+   "audio": "audio/e04.mp3",
+   "hash": "3a1fed5f0a84c6cc"
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "Some words belong so closely to a verb that only the two together give the real meaning. {de:Schach spielen, müde sein, auf etwas warten.} A word like this is called {de:ein Verbgefährte}: a companion, someone who always comes along. Spielen alone, to play, says little. Only {de:Schach spielen} tells you what Opa is really doing.",
+   "audio": "audio/e05.mp3",
+   "hash": "22014383f88e6459"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "This partner goes right at the back. If there's only one verb, it ends the sentence: {de:Opa spielt jeden Samstag mit den Nachbarn Schach.} If there's a second verb part, it stands just before it: {de:Opa hat am Samstag mit den Nachbarn Schach gespielt.}",
+   "audio": "audio/e06.mp3",
+   "hash": "96edfdb91dc092ea"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "All the other Angaben, so when, why, how, where and with whom, come before it, in the middle. The partner always gets the last seat. Only a second verb part may still follow. That's the answer to our question.",
+   "audio": "audio/e07.mp3",
+   "hash": "fd9670364adfca44"
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "The simplest kind is a noun without an article that melts into a common verb: {de:Auto fahren, Spanisch sprechen, Radio hören, Pause machen.} To drive, to speak Spanish, to listen to the radio, to take a break.",
+   "audio": "audio/e08.mp3",
+   "hash": "88c64b04d778a36a"
+  },
+  "o03": {
+   "who": "opa",
+   "text": "Seit meinem Unfall {v:fahre} ich nur noch selten {e:Auto}. Aber ich {v:höre} jeden Morgen beim Frühstück {e:Radio}.",
+   "gloss": "Since my accident I hardly ever drive. But I listen to the radio every morning at breakfast.",
+   "audio": "audio/o03.mp3",
+   "hash": "d185fc56f27ba570"
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "Two verbs that belong together work the same way: {de:einkaufen gehen, schwimmen lernen, sitzen bleiben.} Here the infinitive is the partner: {de:Nach dem Turnier gehen wir alle zusammen essen.} {de:Meine Enkelin hat im Sommer schwimmen gelernt.}",
+   "audio": "audio/e09.mp3",
+   "hash": "4ce23283d2f189fc"
+  },
+  "o04": {
+   "who": "opa",
+   "text": "Und wenn ich heute gewinne, {v:bleibe} ich hier bis morgen früh {e:sitzen}.",
+   "gloss": "And if I win today, I'll stay sitting here till tomorrow morning.",
+   "audio": "audio/o04.mp3",
+   "hash": "60316de843526354"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "But careful: only a noun with no article is a partner. {de:Frau Huber hat gestern zwei Stunden Geige gespielt.} If the noun gets an article, it's an ordinary object, and it often comes early in the middle: {de:Sie hat die alte Geige gestern auf dem Flohmarkt verkauft.}",
+   "audio": "audio/e10.mp3",
+   "hash": "532bc221e7124a88"
+  },
+  "b02": {
+   "who": "berger",
+   "text": "Ich {v:bin} vor jeder Rede ein bisschen {e:nervös}.",
+   "gloss": "I'm always a bit nervous before a speech.",
+   "audio": "audio/b02.mp3",
+   "hash": "0f156cacfd0fe099"
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "The next kind: an adjective with {de:sein, werden, machen oder sich fühlen.} It describes a state, and it moves to the back: {de:Opa ist nach drei Partien müde geworden.} That works in the comparative too: {de:Der Sieg hat ihn glücklicher gemacht.}",
+   "audio": "audio/e11.mp3",
+   "hash": "aeb358ef0c27e03a"
+  },
+  "o05": {
+   "who": "opa",
+   "text": "Und ich {v:habe} jetzt wirklich lange genug {e:auf meinen Gegner} {t:gewartet}.",
+   "gloss": "And I really have waited long enough for my opponent now.",
+   "audio": "audio/o05.mp3",
+   "hash": "905c7c772740de8f"
+  },
+  "e12": {
+   "who": "narrator",
+   "text": "Then there are verbs with a fixed preposition, like wait for in English: {de:warten auf, sich kümmern um, denken an, sich beschweren über.} Here the whole group is the partner: {de:auf meinen Gegner.} It's called a prepositional object, {de:ein Präpositionalobjekt.}",
+   "audio": "audio/e12.mp3",
+   "hash": "8fd5983062adfbb8"
+  },
+  "e13": {
+   "who": "narrator",
+   "text": "If you make it shorter, with {de:darauf, darum, daran oder darüber}, the place stays the same. These short words are called prepositional pronouns: {de:Ich habe lange darauf gewartet.} {de:Herr Berger hat sich sofort darum gekümmert.}",
+   "audio": "audio/e13.mp3",
+   "hash": "8382077684c2d856"
+  },
+  "b03": {
+   "who": "berger",
+   "text": "Der Vorstand {v:hat} gestern nach langer Diskussion {e:eine Entscheidung} {t:getroffen}. Ab heute {v:steht} das Gartenschach allen Gästen {e:zur Verfügung}.",
+   "gloss": "Yesterday, after a long discussion, the committee made a decision. From today, the garden chess set is available to all guests.",
+   "audio": "audio/b03.mp3",
+   "hash": "99e89c94406750a9"
+  },
+  "o06": {
+   "who": "opa",
+   "text": "Darf ich mal {e:eine Frage} {t:stellen}? Wann fangen wir endlich an?",
+   "gloss": "May I ask a question? When do we finally start?",
+   "audio": "audio/o06.mp3",
+   "hash": "7433fbb618c3b87d"
+  },
+  "b04": {
+   "who": "berger",
+   "text": "Ich {v:gebe} Ihnen gleich nach der Rede {e:Bescheid}.",
+   "gloss": "I'll let you know right after the speech.",
+   "audio": "audio/b04.mp3",
+   "hash": "5c1fb8a4c19c0bdc"
+  },
+  "e14": {
+   "who": "narrator",
+   "text": "Herr Berger loves one special kind of pair: {de:das Funktionsverbgefüge.} The noun carries the meaning, and the verb is almost empty. English has these too: make a decision, ask a question. In German: {de:eine Frage stellen, eine Rede halten, zur Verfügung stehen, Bescheid geben.}",
+   "audio": "audio/e14.mp3",
+   "hash": "0789ce2b9a4acce6"
+  },
+  "e15": {
+   "who": "narrator",
+   "text": "You never split the noun and the verb. After them, only the second verb part may come: {de:nach langer Diskussion eine Entscheidung getroffen.}",
+   "audio": "audio/e15.mp3",
+   "hash": "6df482459062a40f"
+  },
+  "e16": {
+   "who": "narrator",
+   "text": "And in a dependent clause? There, the conjugated verb stands at the end, and the partner comes just before the verb parts: {de:Ich weiß, dass du dich gestern darum gekümmert hast.}",
+   "audio": "audio/e16.mp3",
+   "hash": "ca824cc4dc8c5579"
+  },
+  "o07": {
+   "who": "opa",
+   "text": "Na endlich. Ich bin müde vom Warten schon fast geworden.",
+   "gloss": "Finally. I'd almost got tired from waiting. ✗",
+   "audio": "audio/o07.mp3",
+   "hash": "dc3d1678ab5950f5"
+  },
+  "e17": {
+   "who": "narrator",
+   "text": "Almost, Opa. The adjective belongs at the end, right before geworden: {de:Ich bin vom Warten schon fast müde geworden.}",
+   "audio": "audio/e17.mp3",
+   "hash": "13ef85f363e1a540"
+  },
+  "b05": {
+   "who": "berger",
+   "text": "Ich will Gitarre im Herbst unbedingt lernen. Für die nächste Vereinsfeier.",
+   "gloss": "I really want to learn the guitar in the autumn. For the next club party. ✗",
+   "audio": "audio/b05.mp3",
+   "hash": "de13ca0105c17cfe"
+  },
+  "e18": {
+   "who": "narrator",
+   "text": "English puts learn the guitar early. But in German, the noun without an article doesn't move forward either. First the Angaben, then the pair: {de:Ich will im Herbst unbedingt Gitarre lernen.}",
+   "audio": "audio/e18.mp3",
+   "hash": "dfbf7ed176c03ebf"
+  },
+  "b06": {
+   "who": "berger",
+   "text": "Verstanden. Im Herbst {v:lerne} ich {e:Gitarre}. Und Sie {v:spielen} dann bei der Feier {e:Schlagzeug}, Sepp.",
+   "gloss": "Got it. In the autumn I'll learn the guitar. And you'll play the drums at the party, Sepp.",
+   "audio": "audio/b06.mp3",
+   "hash": "7232ccfba430530b"
+  },
+  "e19": {
+   "who": "narrator",
+   "text": "And you don't tear {de:ein Funktionsverbgefüge} apart: {de:nach langer Diskussion eine Entscheidung getroffen.} That helps in a job interview, too. There, you want to {de:gleich in den ersten Minuten einen guten Eindruck machen.} First the time, then the pair.",
+   "audio": "audio/e19.mp3",
+   "hash": "5f2f0ec394e55f6d"
+  },
+  "e20": {
+   "who": "narrator",
+   "text": "A little rule: couples sit at the back. The partner sits right next to its verb, in the last row. After it comes only the second verb part, or in a dependent clause, the conjugated verb.",
+   "audio": "audio/e20.mp3",
+   "hash": "68803350c75f36a3"
+  },
+  "o08": {
+   "who": "opa",
+   "text": "Schachmatt. Ich {v:habe} heute zum ersten Mal gegen den Vorsitzenden {e:Schach} {t:gespielt}. Und gewonnen.",
+   "gloss": "Checkmate. Today I played chess against the chairman for the first time. And I won.",
+   "audio": "audio/o08.mp3",
+   "hash": "546ab634dbd6044a"
+  },
+  "e21": {
+   "who": "narrator",
+   "text": "Let's sum up. One: {de:ein Verbgefährte} belongs so firmly to its verb that it goes right at the back. Two: there are five kinds: a noun without an article, a second verb, an adjective, a fixed preposition, and {de:das Funktionsverbgefüge.} Three: all Angaben come before it, and after it there's only the second verb part. And four: with an article, a noun is just an ordinary object.",
+   "audio": "audio/e21.mp3",
+   "hash": "33a26310159d2de7"
+  },
+  "e22": {
+   "who": "narrator",
+   "text": "A bonus tip. Many of these noun and verb pairs sound rather formal. You'll find them in letters, at offices and in the news. For many of them, there's a simple verb: {de:eine Entscheidung treffen} means entscheiden, to decide, and {de:eine Frage stellen} means fragen, to ask. Once you spot them, official texts get much easier.",
+   "audio": "audio/e22.mp3",
+   "hash": "5b8be58b3a0ff0fd"
+  },
+  "e23": {
+   "who": "narrator",
+   "text": "Under {de:Üben}, the practice part, you build sentences and put the partner in the right place. {de:Neu}, that's new, clears an exercise so you can try it again. And under {de:Sprechen}, the speaking part, you say out loud who does what: {de:Jonas hat jeden Samstag Tischtennis gespielt.}",
+   "audio": "audio/e23.mp3",
+   "hash": "fb83c994e439ab74"
+  },
+  "e24": {
+   "who": "narrator",
+   "text": "But first, tap Play along. Opa is now playing everyone at once, and for every move he needs a correct sentence.",
+   "audio": "audio/e24.mp3",
+   "hash": "2e8f51edaba2a884"
+  },
+  "r01": {
+   "who": "opa",
+   "text": "Schach spielen ist ein Paar.",
+   "gloss": "Schach spielen is a pair.",
+   "audio": "audio/r01.mp3",
+   "hash": "b04bdde815081898"
+  },
+  "r01b": {
+   "who": "narrator",
+   "text": "With only one verb, Schach goes right at the end: {de:mit den Nachbarn Schach.}",
+   "audio": "audio/r01b.mp3",
+   "hash": "d55e6bfeda327bc9"
+  },
+  "r02": {
+   "who": "narrator",
+   "text": "First the Angaben, then the partner. Schach stands right before gespielt: {de:zwei Stunden Schach gespielt.}",
+   "audio": "audio/r02.mp3",
+   "hash": "759c073ad624deef"
+  },
+  "r03": {
+   "who": "berger",
+   "text": "Nervös sein gehört zusammen.",
+   "gloss": "Nervös sein belongs together.",
+   "audio": "audio/r03.mp3",
+   "hash": "01ba09bcd41706ed"
+  },
+  "r03b": {
+   "who": "narrator",
+   "text": "So the adjective goes right at the back, just before gewesen: {de:ziemlich nervös gewesen.}",
+   "audio": "audio/r03b.mp3",
+   "hash": "15198db73b1d6e80"
+  },
+  "r04": {
+   "who": "opa",
+   "text": "Warten auf ist ein Paar.",
+   "gloss": "Warten auf is a pair.",
+   "audio": "audio/r04.mp3",
+   "hash": "08b01e3eab3c92dc"
+  },
+  "r04b": {
+   "who": "narrator",
+   "text": "So the whole group, {de:auf seinen Gegner}, goes to the back, right before gewartet.",
+   "audio": "audio/r04b.mp3",
+   "hash": "0a796de1f6e43811"
+  },
+  "r05": {
+   "who": "narrator",
+   "text": "Daran takes the partner's seat, right before gedacht. And habe stays in position two: {de:ich habe heute Morgen daran gedacht.}",
+   "audio": "audio/r05.mp3",
+   "hash": "8f8989fb6897ea6b"
+  },
+  "r06": {
+   "who": "berger",
+   "text": "Eine Rede halten bleibt zusammen!",
+   "gloss": "Eine Rede halten stays together!",
+   "audio": "audio/r06.mp3",
+   "hash": "5bb8c58b94dad85c"
+  },
+  "r06b": {
+   "who": "narrator",
+   "text": "And after möchte, halten is the infinitive, so it goes right at the end: {de:eine kurze Rede halten.}",
+   "audio": "audio/r06b.mp3",
+   "hash": "47f414abb247ea42"
+  },
+  "r07": {
+   "who": "narrator",
+   "text": "You don't tear {de:ein Funktionsverbgefüge} apart. First the Angabe, then {de:eine Entscheidung getroffen.}",
+   "audio": "audio/r07.mp3",
+   "hash": "b9f4437320d41395"
+  },
+  "r08": {
+   "who": "opa",
+   "text": "Gitarre ohne Artikel gehört zu lernen.",
+   "gloss": "Gitarre without an article belongs with lernen.",
+   "audio": "audio/r08.mp3",
+   "hash": "b4fb60f213a52f78"
+  },
+  "r08b": {
+   "who": "narrator",
+   "text": "The pair sits at the back, the Angaben in front: {de:im Herbst unbedingt Gitarre lernen.}",
+   "audio": "audio/r08b.mp3",
+   "hash": "2c3004f89e4dffa2"
+  },
+  "r09": {
+   "who": "narrator",
+   "text": "Only the noun without an article belongs firmly to the verb. {de:Das Klavier}, with an article, is an ordinary object.",
+   "audio": "audio/r09.mp3",
+   "hash": "fcf742bf27367835"
+  },
+  "r10": {
+   "who": "berger",
+   "text": "Im Nebensatz steht hast ganz am Ende.",
+   "gloss": "In the dependent clause, hast goes right at the end.",
+   "audio": "audio/r10.mp3",
+   "hash": "174ec16fa5993495"
+  },
+  "r10b": {
+   "who": "narrator",
+   "text": "Before it comes gekümmert, and before that the partner, darum: {de:darum gekümmert hast.}",
+   "audio": "audio/r10b.mp3",
+   "hash": "3b3a3280e6c95ae9"
+  },
+  "i01": {
+   "who": "opa",
+   "text": "Fünf Bretter auf einmal! Setzen wir jeden Verbgefährten auf seinen reservierten Platz.",
+   "gloss": "Five boards at once! Let’s put every Verbgefährte in its reserved seat.",
+   "audio": "audio/i01.mp3",
+   "hash": "05cd1ba454c0c3de"
+  },
+  "ok1": {
+   "who": "opa",
+   "text": "Schach! Sitzt.",
+   "gloss": "Check! Right in place.",
+   "audio": "audio/ok1.mp3",
+   "hash": "c12201694a979087"
+  },
+  "ok2": {
+   "who": "opa",
+   "text": "Starker Zug.",
+   "gloss": "Strong move.",
+   "audio": "audio/ok2.mp3",
+   "hash": "197abe630d0e5f05"
+  },
+  "ok3": {
+   "who": "opa",
+   "text": "Schach! Genau da.",
+   "gloss": "Check! Right there.",
+   "audio": "audio/ok3.mp3",
+   "hash": "7aea039ecd4e053f"
+  },
+  "fin": {
+   "who": "berger",
+   "text": "Alle fünf Partien gewonnen, Sepp – hier ist Ihr Pokal! Danke fürs Mitspielen.",
+   "gloss": "All five games won, Sepp – here’s your cup! Thanks for playing along.",
+   "audio": "audio/fin.mp3",
+   "hash": "eb1876240904120d"
+  }
+ },
+ "strips": {
+  "s_opa": [
+   [
+    "Letztes Jahr",
+    "x"
+   ],
+   [
+    "{v:haben}",
+    "v"
+   ],
+   [
+    "wir",
+    "n"
+   ],
+   [
+    "hier bis Mitternacht",
+    "x"
+   ],
+   [
+    "{e:Schach}",
+    "x",
+    "vg"
+   ],
+   [
+    "{t:gespielt}.",
+    "t",
+    "t"
+   ]
+  ],
+  "s_spielt": [
+   [
+    "Opa",
+    "n"
+   ],
+   [
+    "{v:spielt}",
+    "v"
+   ],
+   [
+    "jeden Samstag",
+    "x"
+   ],
+   [
+    "mit den Nachbarn",
+    "x"
+   ],
+   [
+    "{e:Schach}.",
+    "x",
+    "vg"
+   ]
+  ],
+  "s_gespielt": [
+   [
+    "Opa",
+    "n"
+   ],
+   [
+    "{v:hat}",
+    "v"
+   ],
+   [
+    "am Samstag",
+    "x"
+   ],
+   [
+    "mit den Nachbarn",
+    "x"
+   ],
+   [
+    "{e:Schach}",
+    "x",
+    "vg"
+   ],
+   [
+    "{t:gespielt}.",
+    "t",
+    "t"
+   ]
+  ],
+  "s_entsch": [
+   [
+    "Der Vorstand",
+    "n"
+   ],
+   [
+    "{v:hat}",
+    "v"
+   ],
+   [
+    "gestern",
+    "x"
+   ],
+   [
+    "nach langer Diskussion",
+    "x"
+   ],
+   [
+    "{e:eine Entscheidung}",
+    "x",
+    "vg"
+   ],
+   [
+    "{t:getroffen}.",
+    "t",
+    "t"
+   ]
+  ],
+  "s_neben": [
+   [
+    "…, dass",
+    "c"
+   ],
+   [
+    "du dich",
+    "n"
+   ],
+   [
+    "gestern",
+    "x"
+   ],
+   [
+    "{e:darum}",
+    "x",
+    "vg"
+   ],
+   [
+    "{t:gekümmert}",
+    "t",
+    "t"
+   ],
+   [
+    "{v:hast}.",
+    "v",
+    "v"
+   ]
+  ]
+ },
+ "boards": {
+  "e02": {
+   "title": "Like a couple right at the back",
+   "items": [
+    {
+     "strip": "s_opa",
+     "steps": [
+      {
+       "at": "like a couple",
+       "mark": "vg",
+       "label": "reserviert"
+      },
+      {
+       "at": "like a couple",
+       "mark": "t",
+       "label": "verb part 2"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "Wir haben Schach hier bis Mitternacht gespielt."
+       ],
+       "at": "does not"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "title": "Pairs everywhere",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "gitarre",
+       "t": "Ich {v:spiele} seit zwei Jahren {e:Gitarre}.\nI’ve been playing the guitar for two years.",
+       "at": "hobbies"
+      },
+      {
+       "pic": "treffen",
+       "t": "Wir {v:haben} gestern {e:eine Entscheidung} {t:getroffen}.\nWe made a decision yesterday.",
+       "at": "work"
+      },
+      {
+       "pic": "bus",
+       "t": "Ich {v:warte} hier {e:auf den Bus}.\nI’m waiting for the bus here.",
+       "at": "everyday"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "A question to think about",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Why is {e:Schach} so far back?",
+       "at": "question"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "?",
+        "Schach is a noun – just like Mitternacht."
+       ],
+       "at": "Mitternacht"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "title": "What is a Verbgefährte?",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Schach + spielen = a pair",
+       "at": "together"
+      },
+      {
+       "t": "{e:Verbgefährte} · close partner",
+       "at": "Verbgefährte"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "meaning",
+        "Schach spielen · müde sein · auf etwas warten"
+       ],
+       "at": "companion"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "Its fixed seat at the back",
+   "items": [
+    {
+     "strip": "s_spielt",
+     "steps": [
+      {
+       "at": "only one verb",
+       "mark": "vg",
+       "label": "at the end"
+      }
+     ]
+    },
+    {
+     "strip": "s_gespielt",
+     "steps": [
+      {
+       "at": "second verb part",
+       "mark": "vg",
+       "label": "reserviert"
+      },
+      {
+       "at": "second verb part",
+       "mark": "t",
+       "label": "verb part 2"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "title": "The order",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "before it",
+        "all Angaben: when · why · how · where · with whom"
+       ],
+       "at": "Angaben"
+      },
+      {
+       "c": [
+        "at the back",
+        "{e:Verbgefährte} + {t:second verb part}"
+       ],
+       "at": "last seat"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "Kind 1: noun without an article",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "no article",
+        "{e:Schach} spielen · {e:Auto} fahren · {e:Spanisch} sprechen · {e:Radio} hören · {e:Pause} machen"
+       ],
+       "at": "without an article"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "Kind 2: verb + verb",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "verb + verb",
+        "{e:einkaufen} gehen · {e:schwimmen} lernen · {e:sitzen} bleiben"
+       ],
+       "at": "Two verbs"
+      },
+      {
+       "c": [
+        "1 verb",
+        "Nach dem Turnier {v:gehen} wir alle zusammen {e:essen}."
+       ],
+       "at": "essen"
+      },
+      {
+       "c": [
+        "Perfekt",
+        "Meine Enkelin {v:hat} im Sommer {e:schwimmen} {t:gelernt}."
+       ],
+       "at": "Meine Enkelin"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "No article vs. with an article",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "no article",
+        "Frau Huber {v:hat} gestern zwei Stunden {e:Geige} {t:gespielt}. (partner at the back)"
+       ],
+       "at": "no article"
+      },
+      {
+       "c": [
+        "with article",
+        "Sie {v:hat} {a:die alte Geige} gestern auf dem Flohmarkt {t:verkauft}. (ordinary object)"
+       ],
+       "at": "gets an article"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "Kind 3: verb + adjective",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "state",
+        "sein · werden · machen · sich fühlen + {e:Adjektiv}"
+       ],
+       "at": "state"
+      },
+      {
+       "c": [
+        "example",
+        "Opa {v:ist} nach drei Partien {e:müde} {t:geworden}. · Opa got tired."
+       ],
+       "at": "müde"
+      },
+      {
+       "c": [
+        "comparative",
+        "Der Sieg {v:hat} ihn {e:glücklicher} {t:gemacht}. · made him happier"
+       ],
+       "at": "comparative"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "Kind 4: fixed preposition",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "pairs",
+        "warten {e:auf} · sich kümmern {e:um} · denken {e:an} · sich beschweren {e:über}"
+       ],
+       "at": "fixed preposition"
+      },
+      {
+       "c": [
+        "group",
+        "Ich {v:habe} lange genug {e:auf meinen Gegner} {t:gewartet}."
+       ],
+       "at": "whole group"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "title": "Prepositional pronouns",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "auf {e:meinen Gegner}",
+       "at": "shorter",
+       "to": "{e:darauf}",
+       "toAt": "darauf",
+       "fx": "flip"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "darauf",
+        "Ich {v:habe} lange {e:darauf} {t:gewartet}. · waited for it"
+       ],
+       "at": "Ich habe"
+      },
+      {
+       "c": [
+        "darum",
+        "Herr Berger {v:hat} sich sofort {e:darum} {t:gekümmert}. · took care of it"
+       ],
+       "at": "Herr Berger"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "title": "Kind 5: Funktionsverbgefüge",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "examples",
+        "eine Frage stellen · eine Rede halten · zur Verfügung stehen · Bescheid geben"
+       ],
+       "at": "special kind"
+      },
+      {
+       "c": [
+        "meaning",
+        "the {e:noun} carries the meaning · the verb is almost empty"
+       ],
+       "at": "almost empty"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Never split noun and verb",
+   "items": [
+    {
+     "strip": "s_entsch",
+     "steps": [
+      {
+       "at": "never split",
+       "mark": "vg",
+       "label": "reserviert"
+      },
+      {
+       "at": "never split",
+       "mark": "t",
+       "label": "verb part 2"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "title": "In a dependent clause",
+   "items": [
+    {
+     "strip": "s_neben",
+     "steps": [
+      {
+       "at": "dependent clause",
+       "mark": "vg",
+       "label": "partner"
+      },
+      {
+       "at": "conjugated verb",
+       "mark": "t",
+       "label": "participle"
+      },
+      {
+       "at": "conjugated verb",
+       "mark": "v",
+       "label": "verb"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "title": "Mistake 1: adjective too early",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Ich bin {e:müde} vom Warten schon fast geworden.",
+       "to": "✓ Ich {v:bin} vom Warten schon fast {e:müde} {t:geworden}.",
+       "toAt": "adjective",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "title": "Mistake 2: noun without article early",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Ich will {e:Gitarre} im Herbst unbedingt lernen.",
+       "to": "✓ Ich {v:will} im Herbst unbedingt {e:Gitarre} {t:lernen}.",
+       "toAt": "First the Angaben",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "title": "Mistake 3: tearing the pair apart",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Wir haben {e:eine Entscheidung} nach langer Diskussion getroffen.",
+       "to": "✓ … nach langer Diskussion {e:eine Entscheidung} {t:getroffen}.",
+       "toAt": "Funktionsverbgefüge",
+       "fx": "flip"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "interview",
+        "✓ … gleich in den ersten Minuten {e:einen guten Eindruck} {t:machen}."
+       ],
+       "at": "job interview"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "title": "Eselsbrücke · memory rule",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{e:Couples sit at the back.}",
+       "at": "sit at the back"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "after it",
+        "only verb part 2 · in a dependent clause, the conjugated verb"
+       ],
+       "at": "After it"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "Summary",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "{e:Verbgefährte}: belongs firmly to the verb · right at the back"
+       ],
+       "at": "One"
+      },
+      {
+       "c": [
+        "2",
+        "5 kinds: no article · verb + verb · adjective · preposition (darauf) · Funktionsverbgefüge"
+       ],
+       "at": "Two"
+      },
+      {
+       "c": [
+        "3",
+        "all Angaben before it · only verb part 2 after it"
+       ],
+       "at": "Three"
+      },
+      {
+       "c": [
+        "4",
+        "with an article = ordinary object"
+       ],
+       "at": "four"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Bonus tip: simple verbs",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "eine Entscheidung treffen",
+        "≈ {e:entscheiden} · to decide"
+       ],
+       "at": "simple verb"
+      },
+      {
+       "c": [
+        "eine Frage stellen",
+        "≈ {e:fragen} · to ask"
+       ],
+       "at": "fragen"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "title": "Keep practising",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · Neu",
+       "at": "Üben"
+      },
+      {
+       "t": "Sprechen",
+       "at": "Sprechen"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Play along",
+       "at": "Play along"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "parts": {
+  "choice": "Tap the right answer.",
+  "act": "Tap one – and watch what happens.",
+  "type": "Write the whole sentence in the right order.",
+  "order": "Tap the pieces in the right order."
+ },
+ "why": {
+  "form": "Couples sit at the back: the Verbgefährte stands at the end or right before the second verb part.",
+  "type": "First the Angaben, then the Verbgefährte right before the verb part at the end.",
+  "caps": "Almost! Check the capital and small letters.",
+  "t_end": "The second verb part goes right at the end.",
+  "v_2": "The conjugated verb goes in position 2.",
+  "first": "Start with the named subject in position 1.",
+  "mid": "The Verbgefährte sits right at the back, just before the last verb part."
+ },
+ "practice": [
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p01",
+   "cue": "Build the sentence, with Opa at the front.",
+   "tiles": [
+    "Opa",
+    "spielt",
+    "jeden Samstag",
+    "mit den Nachbarn",
+    "Schach"
+   ],
+   "roles": [
+    "n",
+    "v",
+    "x",
+    "x",
+    "x"
+   ],
+   "first": 0,
+   "ok": [
+    "Opa spielt jeden Samstag mit den Nachbarn Schach",
+    "Opa spielt mit den Nachbarn jeden Samstag Schach"
+   ],
+   "end": ".",
+   "why": {
+    "first": "Start with Opa at the front.",
+    "v_2": "spielt goes in position 2.",
+    "mid": "Schach spielen is a pair: {e:Schach} goes right at the end."
+   },
+   "react": [
+    "r01",
+    "r01b"
+   ],
+   "pic": "feier",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pultM": null,
+       "ppM": null,
+       "cA": null,
+       "cB": null,
+       "lamp": null,
+       "res": {
+        "glow": 0
+       },
+       "pw0": {
+        "rot": 0
+       },
+       "pw1": {
+        "rot": 0
+       },
+       "pw2": {
+        "rot": 0
+       },
+       "pw3": {
+        "rot": 0
+       },
+       "pw4": {
+        "rot": 0
+       }
+      }
+     },
+     {
+      "prop": {
+       "cA": {
+        "word": "{e:Schach}",
+        "look": "paper",
+        "x": -0.45,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "cA": {
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "pw0": {
+        "x": -1.27,
+        "y": 0.52,
+        "dur": 0.45,
+        "arc": 0.12
+       }
+      }
+     },
+     {
+      "prop": {
+       "res": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pw0": {
+         "rot": 1.4,
+         "dur": 0.3
+        },
+        "cA": {
+         "x": -0.65,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "pw0": {
+         "rot": 0,
+         "dur": 0.35
+        },
+        "cA": {
+         "x": -0.45,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p02",
+   "q": "„Wir haben ___ gespielt.“",
+   "options": [
+    "am Samstag zwei Stunden Schach",
+    "Schach am Samstag zwei Stunden"
+   ],
+   "right": 0,
+   "why": {
+    "1": "First the Angaben, then the partner: {e:Schach} stands right before gespielt."
+   },
+   "react": "r02",
+   "pic": "feier",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pultM": null,
+       "ppM": null,
+       "cA": null,
+       "cB": null,
+       "lamp": null,
+       "res": {
+        "glow": 0
+       },
+       "pw0": {
+        "rot": 0
+       },
+       "pw1": {
+        "rot": 0
+       },
+       "pw2": {
+        "rot": 0
+       },
+       "pw3": {
+        "rot": 0
+       },
+       "pw4": {
+        "rot": 0
+       }
+      }
+     },
+     {
+      "prop": {
+       "cA": {
+        "word": "{e:Schach}",
+        "look": "paper",
+        "x": -0.45,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       },
+       "cB": {
+        "word": "{t:gespielt}",
+        "look": "paper",
+        "x": 0.25,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "cA": {
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "cB": {
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "pw1": {
+        "x": -0.6000000000000001,
+        "y": 0.52,
+        "dur": 0.45,
+        "arc": 0.12
+       }
+      }
+     },
+     {
+      "prop": {
+       "res": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pw1": {
+         "rot": 1.4,
+         "dur": 0.3
+        },
+        "cA": {
+         "x": -0.65,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "pw1": {
+         "rot": 0,
+         "dur": 0.35
+        },
+        "cA": {
+         "x": -0.45,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p03",
+   "cue": "Build the sentence, with Herr Berger at the front.",
+   "tiles": [
+    "Herr Berger",
+    "ist",
+    "vor seiner Rede",
+    "ziemlich",
+    "nervös",
+    "gewesen"
+   ],
+   "roles": [
+    "n",
+    "v",
+    "x",
+    "x",
+    "x",
+    "t"
+   ],
+   "first": 0,
+   "ok": [
+    "Herr Berger ist vor seiner Rede ziemlich nervös gewesen"
+   ],
+   "end": ".",
+   "why": {
+    "first": "Start with Herr Berger at the front.",
+    "v_2": "ist goes in position 2.",
+    "t_end": "gewesen goes right at the end.",
+    "mid": "The adjective {e:nervös} belongs right before gewesen."
+   },
+   "react": [
+    "r03",
+    "r03b"
+   ],
+   "pic": "rede",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pultM": null,
+       "ppM": null,
+       "cA": null,
+       "cB": null,
+       "lamp": null,
+       "res": {
+        "glow": 0
+       },
+       "pw0": {
+        "rot": 0
+       },
+       "pw1": {
+        "rot": 0
+       },
+       "pw2": {
+        "rot": 0
+       },
+       "pw3": {
+        "rot": 0
+       },
+       "pw4": {
+        "rot": 0
+       }
+      }
+     },
+     {
+      "prop": {
+       "cA": {
+        "word": "{e:nervös}",
+        "look": "paper",
+        "x": -0.45,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       },
+       "cB": {
+        "word": "{t:gewesen}",
+        "look": "paper",
+        "x": 0.25,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "cA": {
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "cB": {
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "pw2": {
+        "x": 0.08,
+        "y": 0.52,
+        "dur": 0.45,
+        "arc": 0.12
+       }
+      }
+     },
+     {
+      "prop": {
+       "res": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pw2": {
+         "rot": 1.4,
+         "dur": 0.3
+        },
+        "cA": {
+         "x": -0.65,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "pw2": {
+         "rot": 0,
+         "dur": 0.35
+        },
+        "cA": {
+         "x": -0.45,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p04",
+   "cue": "Opa stays at the front. Move just one part: „Opa hat auf seinen Gegner seit einer Stunde gewartet.“",
+   "ok": [
+    "Opa hat seit einer Stunde auf seinen Gegner gewartet"
+   ],
+   "end": ".",
+   "chips": [
+    "Opa",
+    "hat",
+    "seit einer Stunde",
+    "auf seinen Gegner",
+    "gewartet"
+   ],
+   "bad": {
+    "Opa hat auf seinen Gegner seit einer Stunde gewartet": "The whole group {e:auf seinen Gegner} goes to the back, right before gewartet."
+   },
+   "hint": "Opa {v:hat} seit einer Stunde {e:auf seinen Gegner} {t:gewartet}",
+   "react": [
+    "r04",
+    "r04b"
+   ],
+   "pic": "warten",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pultM": null,
+       "ppM": null,
+       "cA": null,
+       "cB": null,
+       "lamp": null,
+       "res": {
+        "glow": 0
+       },
+       "pw0": {
+        "rot": 0
+       },
+       "pw1": {
+        "rot": 0
+       },
+       "pw2": {
+        "rot": 0
+       },
+       "pw3": {
+        "rot": 0
+       },
+       "pw4": {
+        "rot": 0
+       }
+      }
+     },
+     {
+      "prop": {
+       "cA": {
+        "word": "{e:auf seinen Gegner}",
+        "look": "paper",
+        "x": -0.45,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       },
+       "cB": {
+        "word": "{t:gewartet}",
+        "look": "paper",
+        "x": 0.25,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "cA": {
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "cB": {
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "pw3": {
+        "x": 0.76,
+        "y": 0.52,
+        "dur": 0.45,
+        "arc": 0.12
+       }
+      }
+     },
+     {
+      "prop": {
+       "res": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pw3": {
+         "rot": 1.4,
+         "dur": 0.3
+        },
+        "cA": {
+         "x": -0.65,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "pw3": {
+         "rot": 0,
+         "dur": 0.35
+        },
+        "cA": {
+         "x": -0.45,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p05",
+   "q": "Herr Berger asks: „Haben Sie an die Schachuhren gedacht?“ ___",
+   "options": [
+    "Ja, ich habe heute Morgen daran gedacht.",
+    "Ja, ich habe heute Morgen gedacht daran.",
+    "Ja, daran ich habe heute Morgen gedacht."
+   ],
+   "right": 0,
+   "end": "",
+   "why": {
+    "1": "gedacht is the participle at the end; {e:daran} stands right before it.",
+    "2": "After „Ja,“ comes ich and in position 2 the verb {v:habe}; {e:daran} sits at the back before gedacht."
+   },
+   "react": "r05",
+   "pic": "plan",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pultM": null,
+       "ppM": null,
+       "cA": null,
+       "cB": null,
+       "lamp": null,
+       "res": {
+        "glow": 0
+       },
+       "pw0": {
+        "rot": 0
+       },
+       "pw1": {
+        "rot": 0
+       },
+       "pw2": {
+        "rot": 0
+       },
+       "pw3": {
+        "rot": 0
+       },
+       "pw4": {
+        "rot": 0
+       }
+      }
+     },
+     {
+      "prop": {
+       "cA": {
+        "word": "{e:daran}",
+        "look": "paper",
+        "x": -0.45,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       },
+       "cB": {
+        "word": "{t:gedacht}",
+        "look": "paper",
+        "x": 0.25,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "cA": {
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "cB": {
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "pw4": {
+        "x": 1.4300000000000002,
+        "y": 0.52,
+        "dur": 0.45,
+        "arc": 0.12
+       }
+      }
+     },
+     {
+      "prop": {
+       "res": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pw4": {
+         "rot": 1.4,
+         "dur": 0.3
+        },
+        "cA": {
+         "x": -0.65,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "pw4": {
+         "rot": 0,
+         "dur": 0.35
+        },
+        "cA": {
+         "x": -0.45,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "act",
+   "kind": "choice",
+   "src": "p06",
+   "q": "Herr Berger steps up to the microphone once more: „Ich möchte zum Schluss ___.“",
+   "options": [
+    "eine kurze Rede halten",
+    "halten eine kurze Rede"
+   ],
+   "right": 0,
+   "why": {
+    "1": "{e:eine kurze Rede} takes the reserved seat right before the infinitive {t:halten}."
+   },
+   "react": [
+    "r06",
+    "r06b"
+   ],
+   "pic": "rede",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pultM": null,
+       "ppM": null,
+       "cA": null,
+       "cB": null,
+       "lamp": null,
+       "res": {
+        "glow": 0
+       },
+       "pw0": {
+        "rot": 0
+       },
+       "pw1": {
+        "rot": 0
+       },
+       "pw2": {
+        "rot": 0
+       },
+       "pw3": {
+        "rot": 0
+       },
+       "pw4": {
+        "rot": 0
+       }
+      }
+     },
+     {
+      "prop": {
+       "pultM": {
+        "thing": "pult",
+        "x": 1.35,
+        "y": 0,
+        "d": 0.02,
+        "s": 0.85
+       },
+       "ppM": {
+        "thing": "zeitung",
+        "x": 1.35,
+        "y": 0.92,
+        "d": 0.05,
+        "s": 0.72
+       },
+       "cA": {
+        "word": "{e:eine kurze Rede}",
+        "look": "paper",
+        "x": -0.45,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.45
+       },
+       "cB": {
+        "word": "{t:halten}",
+        "look": "paper",
+        "x": 0.25,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.45
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "cA": {
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "cB": {
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "pw0": {
+        "x": -1.27,
+        "y": 0.52,
+        "dur": 0.45,
+        "arc": 0.12
+       }
+      }
+     },
+     {
+      "prop": {
+       "res": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     },
+     {
+      "trig": {
+       "berger": "point",
+       "opa": "clap"
+      }
+     },
+     {
+      "move": {
+       "gkM": {
+        "rot": 0.26,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "move": {
+       "gkM": {
+        "rot": 0,
+        "dur": 0.35
+       }
+      }
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "face": {
+        "berger": "surprised"
+       }
+      },
+      {
+       "move": {
+        "ppM": {
+         "x": 2.6,
+         "y": 2.05,
+         "rot": 1.8,
+         "alpha": 0,
+         "dur": 0.65
+        },
+        "pw0": {
+         "rot": 1.4,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "wait": 0.65
+      },
+      {
+       "prop": {
+        "ppM": {
+         "x": 1.35,
+         "y": 0.92,
+         "rot": 0,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "pw0": {
+         "rot": 0,
+         "dur": 0.35
+        }
+       }
+      },
+      {
+       "calm": [
+        "berger"
+       ]
+      }
+     ],
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pw0": {
+         "rot": 1.4,
+         "dur": 0.3
+        },
+        "cA": {
+         "x": -0.65,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "pw0": {
+         "rot": 0,
+         "dur": 0.35
+        },
+        "cA": {
+         "x": -0.45,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p07",
+   "cue": "Who gets the cup? Build the sentence.",
+   "tiles": [
+    "Die Jury",
+    "hat",
+    "nach langer Diskussion",
+    "eine Entscheidung",
+    "getroffen"
+   ],
+   "roles": [
+    "n",
+    "v",
+    "x",
+    "x",
+    "t"
+   ],
+   "first": 0,
+   "ok": [
+    "Die Jury hat nach langer Diskussion eine Entscheidung getroffen"
+   ],
+   "end": ".",
+   "why": {
+    "first": "Start with Die Jury.",
+    "v_2": "hat goes in position 2.",
+    "t_end": "getroffen goes right at the end.",
+    "mid": "First nach langer Diskussion, then {e:eine Entscheidung} {t:getroffen}."
+   },
+   "react": "r07",
+   "pic": "treffen",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pultM": null,
+       "ppM": null,
+       "cA": null,
+       "cB": null,
+       "lamp": null,
+       "res": {
+        "glow": 0
+       },
+       "pw0": {
+        "rot": 0
+       },
+       "pw1": {
+        "rot": 0
+       },
+       "pw2": {
+        "rot": 0
+       },
+       "pw3": {
+        "rot": 0
+       },
+       "pw4": {
+        "rot": 0
+       }
+      }
+     },
+     {
+      "prop": {
+       "cA": {
+        "word": "{e:eine Entscheidung}",
+        "look": "paper",
+        "x": -0.45,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       },
+       "cB": {
+        "word": "{t:getroffen}",
+        "look": "paper",
+        "x": 0.25,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "cA": {
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "cB": {
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "pw1": {
+        "x": -0.6000000000000001,
+        "y": 0.52,
+        "dur": 0.45,
+        "arc": 0.12
+       }
+      }
+     },
+     {
+      "prop": {
+       "res": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pw1": {
+         "rot": 1.4,
+         "dur": 0.3
+        },
+        "cA": {
+         "x": -0.65,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "pw1": {
+         "rot": 0,
+         "dur": 0.35
+        },
+        "cA": {
+         "x": -0.45,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p08",
+   "cue": "Opa has a new plan. Build the sentence, with Opa at the front.",
+   "tiles": [
+    "Opa",
+    "will",
+    "im Herbst",
+    "unbedingt",
+    "Gitarre",
+    "lernen"
+   ],
+   "roles": [
+    "n",
+    "v",
+    "x",
+    "x",
+    "x",
+    "t"
+   ],
+   "first": 0,
+   "ok": [
+    "Opa will im Herbst unbedingt Gitarre lernen",
+    "Opa will unbedingt im Herbst Gitarre lernen"
+   ],
+   "end": ".",
+   "why": {
+    "first": "Start with Opa at the front.",
+    "v_2": "will goes in position 2.",
+    "t_end": "lernen goes right at the end.",
+    "mid": "{e:Gitarre} without an article goes right before lernen."
+   },
+   "react": [
+    "r08",
+    "r08b"
+   ],
+   "pic": "gitarre",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pultM": null,
+       "ppM": null,
+       "cA": null,
+       "cB": null,
+       "lamp": null,
+       "res": {
+        "glow": 0
+       },
+       "pw0": {
+        "rot": 0
+       },
+       "pw1": {
+        "rot": 0
+       },
+       "pw2": {
+        "rot": 0
+       },
+       "pw3": {
+        "rot": 0
+       },
+       "pw4": {
+        "rot": 0
+       }
+      }
+     },
+     {
+      "prop": {
+       "cA": {
+        "word": "{e:Gitarre}",
+        "look": "paper",
+        "x": -0.45,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       },
+       "cB": {
+        "word": "{t:lernen}",
+        "look": "paper",
+        "x": 0.25,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "cA": {
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "cB": {
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "pw2": {
+        "x": 0.08,
+        "y": 0.52,
+        "dur": 0.45,
+        "arc": 0.12
+       }
+      }
+     },
+     {
+      "prop": {
+       "res": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pw2": {
+         "rot": 1.4,
+         "dur": 0.3
+        },
+        "cA": {
+         "x": -0.65,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "pw2": {
+         "rot": 0,
+         "dur": 0.35
+        },
+        "cA": {
+         "x": -0.45,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p09",
+   "q": "In which sentence is the noun a Verbgefährte? ___",
+   "options": [
+    "Klavier in „Sie spielt jeden Abend Klavier.“",
+    "das Klavier in „Sie verkauft morgen das Klavier.“"
+   ],
+   "right": 0,
+   "end": "",
+   "why": {
+    "1": "With an article (das Klavier), the noun is an ordinary object; without an article ({e:Klavier} spielen), it is a Verbgefährte."
+   },
+   "react": "r09",
+   "pic": "klavier",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pultM": null,
+       "ppM": null,
+       "cA": null,
+       "cB": null,
+       "lamp": null,
+       "res": {
+        "glow": 0
+       },
+       "pw0": {
+        "rot": 0
+       },
+       "pw1": {
+        "rot": 0
+       },
+       "pw2": {
+        "rot": 0
+       },
+       "pw3": {
+        "rot": 0
+       },
+       "pw4": {
+        "rot": 0
+       }
+      }
+     },
+     {
+      "prop": {
+       "cA": {
+        "word": "{e:Klavier}",
+        "look": "paper",
+        "x": -0.45,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "cA": {
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "pw3": {
+        "x": 0.76,
+        "y": 0.52,
+        "dur": 0.45,
+        "arc": 0.12
+       }
+      }
+     },
+     {
+      "prop": {
+       "res": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pw3": {
+         "rot": 1.4,
+         "dur": 0.3
+        },
+        "cA": {
+         "x": -0.65,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "pw3": {
+         "rot": 0,
+         "dur": 0.35
+        },
+        "cA": {
+         "x": -0.45,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p10",
+   "cue": "Finish the dependent clause in the Perfekt: „Ich weiß, dass du dich gestern ___.“ (darum · sich kümmern)",
+   "ok": [
+    "Ich weiß, dass du dich gestern darum gekümmert hast"
+   ],
+   "end": ".",
+   "chips": [
+    "Ich weiß,",
+    "dass",
+    "du dich",
+    "gestern",
+    "darum",
+    "gekümmert",
+    "hast"
+   ],
+   "bad": {
+    "Ich weiß, dass du dich darum gestern gekümmert hast": "First gestern, then the pair at the end: {e:darum} {t:gekümmert} {v:hast}.",
+    "Ich weiß, dass du hast dich gestern darum gekümmert": "In a dependent clause with dass, the conjugated verb {v:hast} goes right at the end.",
+    "Ich weiß, dass du dich gestern gekümmert darum hast": "The partner {e:darum} stands before the participle gekümmert."
+   },
+   "hint": "Ich weiß, dass du dich gestern {e:darum} {t:gekümmert} {v:hast}",
+   "react": [
+    "r10",
+    "r10b"
+   ],
+   "pic": "treffen",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pultM": null,
+       "ppM": null,
+       "cA": null,
+       "cB": null,
+       "lamp": null,
+       "res": {
+        "glow": 0
+       },
+       "pw0": {
+        "rot": 0
+       },
+       "pw1": {
+        "rot": 0
+       },
+       "pw2": {
+        "rot": 0
+       },
+       "pw3": {
+        "rot": 0
+       },
+       "pw4": {
+        "rot": 0
+       }
+      }
+     },
+     {
+      "prop": {
+       "cA": {
+        "word": "{e:darum}",
+        "look": "paper",
+        "x": -0.45,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       },
+       "cB": {
+        "word": "{t:gekümmert} {v:hast}",
+        "look": "paper",
+        "x": 0.25,
+        "y": 1.22,
+        "d": 0.06,
+        "s": 0.46
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "cA": {
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "cB": {
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.55
+       },
+       "pw4": {
+        "x": 1.4300000000000002,
+        "y": 0.52,
+        "dur": 0.45,
+        "arc": 0.12
+       }
+      }
+     },
+     {
+      "prop": {
+       "res": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pw4": {
+         "rot": 1.4,
+         "dur": 0.3
+        },
+        "cA": {
+         "x": -0.65,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "pw4": {
+         "rot": 0,
+         "dur": 0.35
+        },
+        "cA": {
+         "x": -0.45,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "acts": [
+  {
+   "name": "The chess festival",
+   "cast": [
+    "opa",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -2,
+        "d": -0.1,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": 3.85,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true
+      }
+     },
+     {
+      "cam": [
+       2.9,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "t1": {
+        "thing": "klapptisch",
+        "x": -2.35,
+        "y": 0,
+        "d": -0.15,
+        "s": 0.95
+       },
+       "t2": {
+        "thing": "klapptisch",
+        "x": -1.15,
+        "y": 0,
+        "d": -0.95,
+        "s": 0.85
+       },
+       "pult": {
+        "thing": "pult",
+        "x": 3.65,
+        "y": 0,
+        "d": 0.05,
+        "s": 0.95
+       },
+       "gw0": {
+        "thing": "koenig",
+        "x": 1.75,
+        "y": 0,
+        "d": -0.85,
+        "s": 1
+       },
+       "gw1": {
+        "thing": "dame",
+        "x": 2.05,
+        "y": 0,
+        "d": -0.8,
+        "s": 1
+       },
+       "gw2": {
+        "thing": "bauer",
+        "x": 2.3,
+        "y": 0,
+        "d": -0.75,
+        "s": 1
+       },
+       "gb0": {
+        "thing": "koenigschwarz",
+        "x": 2.65,
+        "y": 0,
+        "d": -0.85,
+        "s": 1
+       },
+       "gb1": {
+        "thing": "dameschwarz",
+        "x": 2.95,
+        "y": 0,
+        "d": -0.8,
+        "s": 1
+       },
+       "gb2": {
+        "thing": "bauerschwarz",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.75,
+        "s": 1
+       },
+       "ch0": {
+        "thing": "klappstuhl",
+        "x": -1.5,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch1": {
+        "thing": "klappstuhl",
+        "x": -0.95,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch2": {
+        "thing": "klappstuhl",
+        "x": -0.4,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch3": {
+        "thing": "klappstuhl",
+        "x": 0.15,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch4": {
+        "thing": "klappstuhl",
+        "x": 0.7,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch5": {
+        "thing": "klappstuhl",
+        "x": 1.25,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "res": {
+        "word": "reserviert",
+        "look": "paper",
+        "x": 0.7,
+        "y": 0.34,
+        "d": -0.53,
+        "s": 0.38,
+        "glow": 0
+       }
+      }
+     },
+     {
+      "trig": {
+       "berger": "point"
+      }
+     },
+     {
+      "cues": [
+       [
+        "Opa Sepp",
+        {
+         "cam": [
+          -1.2,
+          1,
+          1.4
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "opa": "think"
+      }
+     },
+     {
+      "line": {
+       "id": "o01",
+       "pic": "warten"
+      }
+     }
+    ],
+    [
+     {
+      "cam": [
+       3.1,
+       1,
+       1.1
+      ]
+     },
+     {
+      "face": {
+       "berger": "smile"
+      }
+     },
+     {
+      "line": {
+       "id": "b01",
+       "pic": "rede"
+      }
+     }
+    ],
+    [
+     {
+      "cam": [
+       -1.1,
+       1,
+       1.1
+      ]
+     },
+     {
+      "face": {
+       "opa": "sad"
+      }
+     },
+     {
+      "say": "o02"
+     }
+    ],
+    [
+     {
+      "cam": [
+       -0.1,
+       1,
+       0.9
+      ]
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Letztes Jahr",
+        "look": "paper",
+        "x": -1.6,
+        "y": 1.55,
+        "d": 0.05,
+        "s": 0.43
+       },
+       "w1": {
+        "word": "{v:haben}",
+        "look": "paper",
+        "x": -1.35,
+        "y": 1.55,
+        "d": 0.05,
+        "s": 0.43
+       },
+       "w2": {
+        "word": "wir",
+        "look": "paper",
+        "x": -1.1,
+        "y": 1.55,
+        "d": 0.05,
+        "s": 0.43
+       },
+       "w3": {
+        "word": "hier bis Mitternacht",
+        "look": "paper",
+        "x": -0.8500000000000001,
+        "y": 1.55,
+        "d": 0.05,
+        "s": 0.43
+       },
+       "w4": {
+        "word": "{e:Schach}",
+        "look": "paper",
+        "x": -0.6000000000000001,
+        "y": 1.55,
+        "d": 0.05,
+        "s": 0.43
+       },
+       "w5": {
+        "word": "{t:gespielt}",
+        "look": "paper",
+        "x": -0.3500000000000001,
+        "y": 1.55,
+        "d": 0.05,
+        "s": 0.43
+       }
+      }
+     },
+     {
+      "move": {
+       "w0": {
+        "x": -1.5,
+        "y": 0.68,
+        "d": -0.51,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "move": {
+       "w1": {
+        "x": -0.95,
+        "y": 0.56,
+        "d": -0.51,
+        "dur": 0.53
+       }
+      }
+     },
+     {
+      "move": {
+       "w2": {
+        "x": -0.4,
+        "y": 0.68,
+        "d": -0.51,
+        "dur": 0.61
+       }
+      }
+     },
+     {
+      "move": {
+       "w3": {
+        "x": 0.15,
+        "y": 0.56,
+        "d": -0.51,
+        "dur": 0.69
+       }
+      }
+     },
+     {
+      "move": {
+       "w4": {
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.7
+       },
+       "w5": {
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "glow": 1,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "like a couple",
+        {
+         "prop": {
+          "res": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "like a couple",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Schach",
+        {
+         "prop": {
+          "w4": {
+           "glow": 1
+          },
+          "w5": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "What is a Verbgefährte?",
+   "cast": [
+    "opa",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -2,
+        "d": -0.1,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": 3.85,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true
+      }
+     },
+     {
+      "cam": [
+       3.1,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "t1": {
+        "thing": "klapptisch",
+        "x": -2.35,
+        "y": 0,
+        "d": -0.15,
+        "s": 0.95
+       },
+       "t2": {
+        "thing": "klapptisch",
+        "x": -1.15,
+        "y": 0,
+        "d": -0.95,
+        "s": 0.85
+       },
+       "pult": {
+        "thing": "pult",
+        "x": 3.65,
+        "y": 0,
+        "d": 0.05,
+        "s": 0.95
+       },
+       "gw0": {
+        "thing": "koenig",
+        "x": 1.75,
+        "y": 0,
+        "d": -0.85,
+        "s": 1
+       },
+       "gw1": {
+        "thing": "dame",
+        "x": 2.05,
+        "y": 0,
+        "d": -0.8,
+        "s": 1
+       },
+       "gw2": {
+        "thing": "bauer",
+        "x": 2.3,
+        "y": 0,
+        "d": -0.75,
+        "s": 1
+       },
+       "gb0": {
+        "thing": "koenigschwarz",
+        "x": 2.65,
+        "y": 0,
+        "d": -0.85,
+        "s": 1
+       },
+       "gb1": {
+        "thing": "dameschwarz",
+        "x": 2.95,
+        "y": 0,
+        "d": -0.8,
+        "s": 1
+       },
+       "gb2": {
+        "thing": "bauerschwarz",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.75,
+        "s": 1
+       },
+       "ch0": {
+        "thing": "klappstuhl",
+        "x": -1.5,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch1": {
+        "thing": "klappstuhl",
+        "x": -0.95,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch2": {
+        "thing": "klappstuhl",
+        "x": -0.4,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch3": {
+        "thing": "klappstuhl",
+        "x": 0.15,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch4": {
+        "thing": "klappstuhl",
+        "x": 0.7,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch5": {
+        "thing": "klappstuhl",
+        "x": 1.25,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "res": {
+        "word": "reserviert",
+        "look": "paper",
+        "x": 0.7,
+        "y": 0.34,
+        "d": -0.53,
+        "s": 0.38,
+        "glow": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "berger": "point"
+      }
+     },
+     {
+      "cues": [
+       [
+        "together",
+        {
+         "cam": [
+          -0.1,
+          1,
+          1.2
+         ]
+        }
+       ],
+       [
+        "Verbgefährte",
+        {
+         "prop": {
+          "res": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "only one verb",
+        {
+         "prop": {
+          "s0": {
+           "word": "Opa",
+           "look": "paper",
+           "x": -1.5,
+           "y": 0.68,
+           "d": -0.51,
+           "s": 0.43
+          },
+          "s1": {
+           "word": "{v:spielt}",
+           "look": "paper",
+           "x": -0.95,
+           "y": 0.56,
+           "d": -0.51,
+           "s": 0.43
+          },
+          "s2": {
+           "word": "jeden Samstag",
+           "look": "paper",
+           "x": -0.4,
+           "y": 0.68,
+           "d": -0.51,
+           "s": 0.43
+          },
+          "s3": {
+           "word": "mit den Nachbarn",
+           "look": "paper",
+           "x": 0.15,
+           "y": 0.56,
+           "d": -0.51,
+           "s": 0.43
+          },
+          "s4": {
+           "word": "{e:Schach}",
+           "look": "paper",
+           "x": 1.25,
+           "y": 0.56,
+           "d": -0.51,
+           "s": 0.43,
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "only one verb",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "second verb part",
+        {
+         "prop": {
+          "kf": {
+           "thing": "koffer",
+           "x": 2.05,
+           "y": 0,
+           "d": -0.49000000000000005,
+           "s": 0.85
+          },
+          "s5": {
+           "word": "{t:gespielt}",
+           "look": "paper",
+           "x": 2.05,
+           "y": 0.62,
+           "d": -0.51,
+           "s": 0.43,
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "second verb part",
+        {
+         "move": {
+          "kf": {
+           "x": 1.25,
+           "dur": 0.65
+          },
+          "s5": {
+           "x": 1.25,
+           "y": 0.56,
+           "dur": 0.65
+          },
+          "s4": {
+           "x": 0.7,
+           "y": 0.68,
+           "glow": 1,
+           "dur": 0.65
+          }
+         }
+        }
+       ],
+       [
+        "second verb part",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "last seat",
+        {
+         "prop": {
+          "res": {
+           "glow": 1
+          },
+          "s4": {
+           "glow": 1
+          },
+          "s5": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e07"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Nouns without an article, and verb + verb",
+   "cast": [
+    "opa",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -2,
+        "d": -0.1,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -3.6,
+        "d": 0.1,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true
+      }
+     },
+     {
+      "cam": [
+       -0.2,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "t1": {
+        "thing": "klapptisch",
+        "x": -2.35,
+        "y": 0,
+        "d": -0.15,
+        "s": 0.95
+       },
+       "t2": {
+        "thing": "klapptisch",
+        "x": -1.15,
+        "y": 0,
+        "d": -0.95,
+        "s": 0.85
+       },
+       "pult": {
+        "thing": "pult",
+        "x": 4.5,
+        "y": 0,
+        "d": 0.05,
+        "s": 0.95
+       },
+       "ch0": {
+        "thing": "klappstuhl",
+        "x": -1.5,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch1": {
+        "thing": "klappstuhl",
+        "x": -0.95,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch2": {
+        "thing": "klappstuhl",
+        "x": -0.4,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch3": {
+        "thing": "klappstuhl",
+        "x": 0.15,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch4": {
+        "thing": "klappstuhl",
+        "x": 0.7,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch5": {
+        "thing": "klappstuhl",
+        "x": 1.25,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "res": {
+        "word": "reserviert",
+        "look": "paper",
+        "x": 0.7,
+        "y": 0.34,
+        "d": -0.53,
+        "s": 0.38,
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Auto fahren",
+        {
+         "prop": {
+          "fv0": {
+           "pic": "skateboard",
+           "x": -1.1,
+           "y": 1.65,
+           "d": 0.1,
+           "s": 0.72
+          }
+         }
+        }
+       ],
+       [
+        "Spanisch sprechen",
+        {
+         "prop": {
+          "fv1": {
+           "pic": "spanisch",
+           "x": -0.25,
+           "y": 1.85,
+           "d": 0.1,
+           "s": 0.72
+          }
+         }
+        }
+       ],
+       [
+        "Radio hören",
+        {
+         "prop": {
+          "fv2": {
+           "pic": "radiohoeren",
+           "x": 0.6,
+           "y": 1.65,
+           "d": 0.1,
+           "s": 0.72
+          }
+         }
+        }
+       ],
+       [
+        "Pause machen",
+        {
+         "prop": {
+          "fv3": {
+           "pic": "yoga",
+           "x": 1.35,
+           "y": 1.85,
+           "d": 0.1,
+           "s": 0.72
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "fv0": null,
+       "fv1": null,
+       "fv3": null
+      }
+     },
+     {
+      "cam": [
+       -1.1,
+       1,
+       0.8
+      ]
+     },
+     {
+      "face": {
+       "opa": "smile"
+      }
+     },
+     {
+      "say": "o03"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "fv2": null
+      }
+     },
+     {
+      "cam": [
+       -0.2,
+       1,
+       0.8
+      ]
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "cam": [
+       -1.1,
+       1,
+       0.7
+      ]
+     },
+     {
+      "face": {
+       "opa": "laugh"
+      }
+     },
+     {
+      "say": "o04"
+     }
+    ],
+    [
+     {
+      "cam": [
+       -0.1,
+       1,
+       0.8
+      ]
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -2.5,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "gk": {
+        "thing": "geigenkoffer",
+        "on": "huber",
+        "x": 0.24,
+        "y": 0.68,
+        "d": 0.05,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "walk": {
+       "huber": 2.3
+      }
+     },
+     {
+      "trig": {
+       "huber": "wave"
+      }
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "g0": {
+        "word": "Frau Huber",
+        "look": "paper",
+        "x": -1.5,
+        "y": 0.68,
+        "d": -0.51,
+        "s": 0.43
+       },
+       "g1": {
+        "word": "{v:hat}",
+        "look": "paper",
+        "x": -0.95,
+        "y": 0.56,
+        "d": -0.51,
+        "s": 0.43
+       },
+       "g2": {
+        "word": "gestern",
+        "look": "paper",
+        "x": -0.4,
+        "y": 0.68,
+        "d": -0.51,
+        "s": 0.43
+       },
+       "g3": {
+        "word": "zwei Stunden",
+        "look": "paper",
+        "x": 0.15,
+        "y": 0.56,
+        "d": -0.51,
+        "s": 0.43
+       },
+       "g4": {
+        "word": "{e:Geige}",
+        "look": "paper",
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "s": 0.43,
+        "glow": 1
+       },
+       "g5": {
+        "word": "{t:gespielt}",
+        "look": "paper",
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "s": 0.43,
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "cues": [
+       [
+        "gets an article",
+        {
+         "prop": {
+          "g0": {
+           "word": "Sie",
+           "look": "paper",
+           "x": -1.5,
+           "y": 0.68,
+           "d": -0.51,
+           "s": 0.43,
+           "glow": 0
+          },
+          "g1": {
+           "word": "{v:hat}",
+           "look": "paper",
+           "x": -0.95,
+           "y": 0.56,
+           "d": -0.51,
+           "s": 0.43,
+           "glow": 0
+          },
+          "g2": {
+           "word": "{a:die alte Geige}",
+           "look": "paper",
+           "x": -0.4,
+           "y": 0.68,
+           "d": -0.51,
+           "s": 0.43,
+           "glow": 0
+          },
+          "g3": {
+           "word": "gestern",
+           "look": "paper",
+           "x": 0.15,
+           "y": 0.56,
+           "d": -0.51,
+           "s": 0.43,
+           "glow": 0
+          },
+          "g4": {
+           "word": "auf dem Flohmarkt",
+           "look": "paper",
+           "x": 0.7,
+           "y": 0.68,
+           "d": -0.51,
+           "s": 0.43,
+           "glow": 0
+          },
+          "g5": {
+           "word": "{t:verkauft}",
+           "look": "paper",
+           "x": 1.25,
+           "y": 0.56,
+           "d": -0.51,
+           "s": 0.43,
+           "glow": 0
+          },
+          "res": {
+           "glow": 0
+          }
+         }
+        }
+       ],
+       [
+        "gets an article",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e10"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Adjectives and fixed prepositions",
+   "cast": [
+    "opa",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -2,
+        "d": -0.1,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": 3.85,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true
+      }
+     },
+     {
+      "cam": [
+       3.1,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "t1": {
+        "thing": "klapptisch",
+        "x": -2.35,
+        "y": 0,
+        "d": -0.15,
+        "s": 0.95
+       },
+       "t2": {
+        "thing": "klapptisch",
+        "x": -1.15,
+        "y": 0,
+        "d": -0.95,
+        "s": 0.85
+       },
+       "pult": {
+        "thing": "pult",
+        "x": 3.65,
+        "y": 0,
+        "d": 0.05,
+        "s": 0.95
+       },
+       "gw0": {
+        "thing": "koenig",
+        "x": 1.75,
+        "y": 0,
+        "d": -0.85,
+        "s": 1
+       },
+       "gw1": {
+        "thing": "dame",
+        "x": 2.05,
+        "y": 0,
+        "d": -0.8,
+        "s": 1
+       },
+       "gw2": {
+        "thing": "bauer",
+        "x": 2.3,
+        "y": 0,
+        "d": -0.75,
+        "s": 1
+       },
+       "gb0": {
+        "thing": "koenigschwarz",
+        "x": 2.65,
+        "y": 0,
+        "d": -0.85,
+        "s": 1
+       },
+       "gb1": {
+        "thing": "dameschwarz",
+        "x": 2.95,
+        "y": 0,
+        "d": -0.8,
+        "s": 1
+       },
+       "gb2": {
+        "thing": "bauerschwarz",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.75,
+        "s": 1
+       },
+       "ch0": {
+        "thing": "klappstuhl",
+        "x": -1.5,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch1": {
+        "thing": "klappstuhl",
+        "x": -0.95,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch2": {
+        "thing": "klappstuhl",
+        "x": -0.4,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch3": {
+        "thing": "klappstuhl",
+        "x": 0.15,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch4": {
+        "thing": "klappstuhl",
+        "x": 0.7,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch5": {
+        "thing": "klappstuhl",
+        "x": 1.25,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "res": {
+        "word": "reserviert",
+        "look": "paper",
+        "x": 0.7,
+        "y": 0.34,
+        "d": -0.53,
+        "s": 0.38,
+        "glow": 0
+       },
+       "pp": {
+        "thing": "zeitung",
+        "on": "berger",
+        "x": 0.28,
+        "y": 1.02,
+        "d": 0.05,
+        "s": 0.75
+       }
+      }
+     },
+     {
+      "face": {
+       "berger": "surprised"
+      }
+     },
+     {
+      "move": {
+       "pp": {
+        "rot": 0.08,
+        "dur": 0.14
+       }
+      }
+     },
+     {
+      "wait": 0.14
+     },
+     {
+      "move": {
+       "pp": {
+        "rot": -0.08,
+        "dur": 0.16
+       }
+      }
+     },
+     {
+      "wait": 0.16
+     },
+     {
+      "move": {
+       "pp": {
+        "rot": 0,
+        "dur": 0.14
+       }
+      }
+     },
+     {
+      "say": "b02"
+     }
+    ],
+    [
+     {
+      "cam": [
+       -0.1,
+       1,
+       1
+      ]
+     },
+     {
+      "cues": [
+       [
+        "müde",
+        {
+         "prop": {
+          "a4": {
+           "word": "{e:müde}",
+           "look": "paper",
+           "x": 0.7,
+           "y": 0.68,
+           "d": -0.51,
+           "s": 0.43,
+           "glow": 1
+          },
+          "a5": {
+           "word": "{t:geworden}",
+           "look": "paper",
+           "x": 1.25,
+           "y": 0.56,
+           "d": -0.51,
+           "s": 0.43,
+           "glow": 1
+          },
+          "res": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "müde",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "a4": null,
+       "a5": null,
+       "res": {
+        "glow": 0
+       },
+       "opp": {
+        "thing": "klappstuhl",
+        "x": -1.1,
+        "y": 0,
+        "d": -0.1,
+        "s": 0.95,
+        "flip": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.1,
+       1,
+       0.8
+      ]
+     },
+     {
+      "trig": {
+       "opa": "think"
+      }
+     },
+     {
+      "face": {
+       "opa": "sad"
+      }
+     },
+     {
+      "cues": [
+       [
+        "auf meinen Gegner",
+        {
+         "prop": {
+          "p4": {
+           "word": "{e:auf meinen Gegner}",
+           "look": "paper",
+           "x": 0.7,
+           "y": 0.68,
+           "d": -0.51,
+           "s": 0.43,
+           "glow": 1
+          },
+          "p5": {
+           "word": "{t:gewartet}",
+           "look": "paper",
+           "x": 1.25,
+           "y": 0.56,
+           "d": -0.51,
+           "s": 0.43,
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "auf meinen Gegner",
+        {
+         "cam": [
+          -0.1,
+          1,
+          0.8
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "say": "o05"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "whole group",
+        {
+         "prop": {
+          "res": {
+           "glow": 1
+          },
+          "p4": {
+           "glow": 1
+          },
+          "p5": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "p4": {
+        "word": "{e:auf meinen }darauf",
+        "look": "paper",
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "s": 0.43,
+        "glow": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "shorter",
+        {
+         "morph": {
+          "p4": {
+           "to": "{e:darauf}",
+           "fx": "shave"
+          }
+         }
+        }
+       ],
+       [
+        "shorter",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e13"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Funktionsverbgefüge",
+   "cast": [
+    "opa",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -2,
+        "d": -0.1,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": 3.85,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true
+      }
+     },
+     {
+      "cam": [
+       3,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "t1": {
+        "thing": "klapptisch",
+        "x": -2.35,
+        "y": 0,
+        "d": -0.15,
+        "s": 0.95
+       },
+       "t2": {
+        "thing": "klapptisch",
+        "x": -1.15,
+        "y": 0,
+        "d": -0.95,
+        "s": 0.85
+       },
+       "pult": {
+        "thing": "pult",
+        "x": 3.65,
+        "y": 0,
+        "d": 0.05,
+        "s": 0.95
+       },
+       "ch0": {
+        "thing": "klappstuhl",
+        "x": -1.5,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch1": {
+        "thing": "klappstuhl",
+        "x": -0.95,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch2": {
+        "thing": "klappstuhl",
+        "x": -0.4,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch3": {
+        "thing": "klappstuhl",
+        "x": 0.15,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch4": {
+        "thing": "klappstuhl",
+        "x": 0.7,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch5": {
+        "thing": "klappstuhl",
+        "x": 1.25,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "res": {
+        "word": "reserviert",
+        "look": "paper",
+        "x": 0.7,
+        "y": 0.34,
+        "d": -0.53,
+        "s": 0.38,
+        "glow": 0
+       },
+       "bn": {
+        "thing": "banner",
+        "x": 2.95,
+        "y": 0.9,
+        "d": -1.15,
+        "s": 0.85
+       },
+       "bnt": {
+        "word": "Schachverein – seit 1952",
+        "look": "paper",
+        "x": 2.95,
+        "y": 1.42,
+        "d": -1.12,
+        "s": 0.52
+       },
+       "pp": {
+        "thing": "zeitung",
+        "on": "berger",
+        "x": 0.28,
+        "y": 1.02,
+        "d": 0.05,
+        "s": 0.75
+       }
+      }
+     },
+     {
+      "face": {
+       "berger": "smile"
+      }
+     },
+     {
+      "trig": {
+       "berger": "point"
+      }
+     },
+     {
+      "say": "b03"
+     }
+    ],
+    [
+     {
+      "cam": [
+       -1.1,
+       1,
+       0.9
+      ]
+     },
+     {
+      "trig": {
+       "opa": "wave"
+      }
+     },
+     {
+      "say": "o06"
+     }
+    ],
+    [
+     {
+      "cam": [
+       3,
+       1,
+       0.9
+      ]
+     },
+     {
+      "face": {
+       "berger": "happy"
+      }
+     },
+     {
+      "say": "b04"
+     }
+    ],
+    [
+     {
+      "cam": [
+       2.4,
+       1,
+       0.8
+      ]
+     },
+     {
+      "prop": {
+       "gl": {
+        "thing": "glas",
+        "x": 2.25,
+        "y": 0.78,
+        "d": 0.1,
+        "s": 1.35
+       },
+       "glw": {
+        "word": "treffen",
+        "look": "paper",
+        "x": 2.25,
+        "y": 0.56,
+        "d": 0.12,
+        "s": 0.48
+       },
+       "ent": {
+        "word": "{e:Entscheidung}",
+        "look": "paper",
+        "x": 1.55,
+        "y": 1.02,
+        "d": 0.12,
+        "s": 0.5
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "meaning",
+        {
+         "move": {
+          "ent": {
+           "x": 2.25,
+           "y": 0.9,
+           "alpha": 0,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "meaning",
+        {
+         "wait": 0
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "gl": null,
+       "ent": null,
+       "glv": {
+        "thing": "glasvoll",
+        "x": 2.25,
+        "y": 0.78,
+        "d": 0.1,
+        "s": 1.35,
+        "glow": 0.9
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "cam": [
+       -0.1,
+       1,
+       0.9
+      ]
+     },
+     {
+      "prop": {
+       "f4": {
+        "word": "{e:eine Entscheidung}",
+        "look": "paper",
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "s": 0.43,
+        "glow": 1
+       },
+       "f5": {
+        "word": "{t:getroffen}",
+        "look": "paper",
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "s": 0.43,
+        "glow": 1
+       },
+       "res": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "never split",
+        {
+         "move": {
+          "f4": {
+           "x": 0.7,
+           "dur": 0.4
+          },
+          "f5": {
+           "x": 1.25,
+           "dur": 0.4
+          }
+         }
+        }
+       ],
+       [
+        "never split",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "f4": null,
+       "f5": null,
+       "n3": {
+        "word": "{e:darum}",
+        "look": "paper",
+        "x": 0.15,
+        "y": 0.56,
+        "d": -0.51,
+        "s": 0.43,
+        "glow": 1
+       },
+       "n4": {
+        "word": "{t:gekümmert}",
+        "look": "paper",
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "s": 0.43,
+        "glow": 1
+       },
+       "n5": {
+        "word": "{v:hast}",
+        "look": "paper",
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "s": 0.43,
+        "glow": 1
+       }
+      }
+     },
+     {
+      "say": "e16"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Tips & typical mistakes",
+   "cast": [
+    "opa",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -1.4,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -0.15,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true,
+       "berger": true
+      }
+     },
+     {
+      "cam": [
+       -0.15,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "match": {
+        "thing": "klapptisch",
+        "x": -0.78,
+        "y": 0,
+        "d": 0.1,
+        "s": 0.92
+       },
+       "ch0": {
+        "thing": "klappstuhl",
+        "x": -1.5,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch1": {
+        "thing": "klappstuhl",
+        "x": -0.95,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch2": {
+        "thing": "klappstuhl",
+        "x": -0.4,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch3": {
+        "thing": "klappstuhl",
+        "x": 0.15,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch4": {
+        "thing": "klappstuhl",
+        "x": 0.7,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "ch5": {
+        "thing": "klappstuhl",
+        "x": 1.25,
+        "y": 0,
+        "d": -0.55,
+        "s": 0.92
+       },
+       "res": {
+        "word": "reserviert",
+        "look": "paper",
+        "x": 0.7,
+        "y": 0.34,
+        "d": -0.53,
+        "s": 0.38,
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "müde",
+        {
+         "prop": {
+          "m2": {
+           "word": "{e:müde}",
+           "look": "paper",
+           "x": -0.4,
+           "y": 0.68,
+           "d": -0.51,
+           "s": 0.43
+          },
+          "m5": {
+           "word": "{t:geworden}",
+           "look": "paper",
+           "x": 1.25,
+           "y": 0.56,
+           "d": -0.51,
+           "s": 0.43
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "o07"
+     }
+    ],
+    [
+     {
+      "sfx": "slip"
+     },
+     {
+      "move": {
+       "m2": {
+        "x": -0.48000000000000004,
+        "dur": 0.16
+       }
+      }
+     },
+     {
+      "wait": 0.16
+     },
+     {
+      "cues": [
+       [
+        "adjective",
+        {
+         "move": {
+          "m2": {
+           "x": 0.7,
+           "y": 0.68,
+           "glow": 1,
+           "dur": 0.6,
+           "arc": 0.22
+          },
+          "m5": {
+           "x": 1.25,
+           "glow": 1,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "adjective",
+        {
+         "prop": {
+          "res": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "adjective",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e17"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "m2": null,
+       "m5": null,
+       "res": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Gitarre",
+        {
+         "prop": {
+          "b2": {
+           "word": "{e:Gitarre}",
+           "look": "paper",
+           "x": -0.4,
+           "y": 0.68,
+           "d": -0.51,
+           "s": 0.43
+          },
+          "b5": {
+           "word": "{t:lernen}",
+           "look": "paper",
+           "x": 1.25,
+           "y": 0.56,
+           "d": -0.51,
+           "s": 0.43
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "b05"
+     }
+    ],
+    [
+     {
+      "sfx": "slip"
+     },
+     {
+      "cues": [
+       [
+        "Gitarre",
+        {
+         "move": {
+          "b2": {
+           "x": 0.7,
+           "y": 0.68,
+           "glow": 1,
+           "dur": 0.6,
+           "arc": 0.22
+          },
+          "b5": {
+           "x": 1.25,
+           "glow": 1,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Gitarre",
+        {
+         "prop": {
+          "res": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "Gitarre",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "face": {
+       "berger": "laugh",
+       "opa": "smile"
+      }
+     },
+     {
+      "line": {
+       "id": "b06",
+       "pic": "gitarre"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "b2": null,
+       "b5": null,
+       "e4": {
+        "word": "{e:eine Entscheidung}",
+        "look": "paper",
+        "x": 0.7,
+        "y": 0.68,
+        "d": -0.51,
+        "s": 0.43,
+        "glow": 1
+       },
+       "e5": {
+        "word": "{t:getroffen}",
+        "look": "paper",
+        "x": 1.25,
+        "y": 0.56,
+        "d": -0.51,
+        "s": 0.43,
+        "glow": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Funktionsverbgefüge",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e19"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [
+    "opa",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -1.65,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": 1.55,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.05,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "cp0": {
+        "word": "{e:Schach} {t:spielen}",
+        "look": "paper",
+        "x": -1.2,
+        "y": 1.36,
+        "d": -1.4,
+        "s": 0.42,
+        "glow": 1
+       },
+       "cp1": {
+        "word": "{e:müde} {t:werden}",
+        "look": "paper",
+        "x": -0.6,
+        "y": 1.5,
+        "d": -1.4,
+        "s": 0.42,
+        "glow": 1
+       },
+       "cp2": {
+        "word": "{e:darauf} {t:warten}",
+        "look": "paper",
+        "x": 0,
+        "y": 1.36,
+        "d": -1.4,
+        "s": 0.42,
+        "glow": 1
+       },
+       "cp3": {
+        "word": "{e:Rede} {t:halten}",
+        "look": "paper",
+        "x": 0.5999999999999999,
+        "y": 1.5,
+        "d": -1.4,
+        "s": 0.42,
+        "glow": 1
+       },
+       "cp4": {
+        "word": "{e:essen} {t:gehen}",
+        "look": "paper",
+        "x": 1.2,
+        "y": 1.36,
+        "d": -1.4,
+        "s": 0.42,
+        "glow": 1
+       },
+       "fa0": {
+        "word": "samstags",
+        "look": "paper",
+        "x": -1.05,
+        "y": 0.74,
+        "d": -0.4,
+        "s": 0.46,
+        "show": false
+       },
+       "fa1": {
+        "word": "nach drei Partien",
+        "look": "paper",
+        "x": -0.3500000000000001,
+        "y": 0.74,
+        "d": -0.4,
+        "s": 0.46,
+        "show": false
+       },
+       "fa2": {
+        "word": "im Park",
+        "look": "paper",
+        "x": 0.34999999999999987,
+        "y": 0.74,
+        "d": -0.4,
+        "s": 0.46,
+        "show": false
+       },
+       "fa3": {
+        "word": "mit Freunden",
+        "look": "paper",
+        "x": 1.0499999999999996,
+        "y": 0.74,
+        "d": -0.4,
+        "s": 0.46,
+        "show": false
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "last row",
+        {
+         "prop": {
+          "fa0": {
+           "show": true
+          },
+          "fa1": {
+           "show": true
+          },
+          "fa2": {
+           "show": true
+          },
+          "fa3": {
+           "show": true
+          }
+         }
+        }
+       ],
+       [
+        "last row",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e20"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Summary",
+   "cast": [
+    "opa",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": 0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": 1.45,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0.15,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "match": {
+        "thing": "klapptisch",
+        "x": 0.9,
+        "y": 0,
+        "d": 0.1,
+        "s": 0.95
+       },
+       "qn": {
+        "thing": "dame",
+        "x": 0.62,
+        "y": 0.76,
+        "d": 0.12,
+        "s": 0.65,
+        "glow": 0.9
+       },
+       "gw0": {
+        "thing": "koenig",
+        "x": -1.45,
+        "y": 0,
+        "d": -1.1,
+        "s": 0.85
+       },
+       "gb0": {
+        "thing": "koenigschwarz",
+        "x": -1.05,
+        "y": 0,
+        "d": -1.1,
+        "s": 0.85
+       }
+      }
+     },
+     {
+      "move": {
+       "qn": {
+        "y": 1.36,
+        "dur": 0.6
+       }
+      }
+     },
+     {
+      "trig": {
+       "opa": "cheer"
+      }
+     },
+     {
+      "face": {
+       "opa": "laugh",
+       "berger": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "berger": "clap"
+      }
+     },
+     {
+      "set": {
+       "lambHop": 1
+      }
+     },
+     {
+      "say": "o08"
+     }
+    ],
+    [
+     {
+      "say": "e21"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus tip",
+   "cast": [
+    "opa",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -1.25,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": 0.95,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.15,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "match": {
+        "thing": "klapptisch",
+        "x": -0.15,
+        "y": 0,
+        "d": 0.05,
+        "s": 1
+       },
+       "pp": {
+        "thing": "zeitung",
+        "x": -0.15,
+        "y": 0.84,
+        "d": 0.08,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "entscheiden",
+        {
+         "prop": {
+          "sv0": {
+           "word": "{e:entscheiden}",
+           "look": "paper",
+           "x": -0.55,
+           "y": 1.28,
+           "d": 0.1,
+           "s": 0.56,
+           "glow": 0.9
+          }
+         }
+        }
+       ],
+       [
+        "entscheiden",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "fragen",
+        {
+         "prop": {
+          "sv1": {
+           "word": "{e:fragen}",
+           "look": "paper",
+           "x": 0.35,
+           "y": 1.28,
+           "d": 0.1,
+           "s": 0.56,
+           "glow": 0.9
+          }
+         }
+        }
+       ],
+       [
+        "fragen",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e22"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Keep practising",
+   "cast": [
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -1.6,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.1,
+       1,
+       0.1
+      ]
+     },
+     {
+      "say": "e23"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "tb0": {
+        "thing": "klapptisch",
+        "x": -1.35,
+        "y": 0,
+        "d": -0.25,
+        "s": 0.65,
+        "show": false
+       },
+       "sc0": {
+        "thing": "klappstuhl",
+        "x": -1.35,
+        "y": 0,
+        "d": -0.65,
+        "s": 0.65,
+        "show": false
+       },
+       "tb1": {
+        "thing": "klapptisch",
+        "x": -0.67,
+        "y": 0,
+        "d": -0.25,
+        "s": 0.65,
+        "show": false
+       },
+       "sc1": {
+        "thing": "klappstuhl",
+        "x": -0.67,
+        "y": 0,
+        "d": -0.65,
+        "s": 0.65,
+        "show": false
+       },
+       "tb2": {
+        "thing": "klapptisch",
+        "x": 0.010000000000000009,
+        "y": 0,
+        "d": -0.25,
+        "s": 0.65,
+        "show": false
+       },
+       "sc2": {
+        "thing": "klappstuhl",
+        "x": 0.010000000000000009,
+        "y": 0,
+        "d": -0.65,
+        "s": 0.65,
+        "show": false
+       },
+       "tb3": {
+        "thing": "klapptisch",
+        "x": 0.69,
+        "y": 0,
+        "d": -0.25,
+        "s": 0.65,
+        "show": false
+       },
+       "sc3": {
+        "thing": "klappstuhl",
+        "x": 0.69,
+        "y": 0,
+        "d": -0.65,
+        "s": 0.65,
+        "show": false
+       },
+       "tb4": {
+        "thing": "klapptisch",
+        "x": 1.37,
+        "y": 0,
+        "d": -0.25,
+        "s": 0.65,
+        "show": false
+       },
+       "sc4": {
+        "thing": "klappstuhl",
+        "x": 1.37,
+        "y": 0,
+        "d": -0.65,
+        "s": 0.65,
+        "show": false
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        0.25,
+        {
+         "prop": {
+          "tb0": {
+           "show": true
+          },
+          "sc0": {
+           "show": true
+          }
+         }
+        }
+       ],
+       [
+        0.25,
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        0.5,
+        {
+         "prop": {
+          "tb1": {
+           "show": true
+          },
+          "sc1": {
+           "show": true
+          }
+         }
+        }
+       ],
+       [
+        0.5,
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        0.75,
+        {
+         "prop": {
+          "tb2": {
+           "show": true
+          },
+          "sc2": {
+           "show": true
+          }
+         }
+        }
+       ],
+       [
+        0.75,
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        1,
+        {
+         "prop": {
+          "tb3": {
+           "show": true
+          },
+          "sc3": {
+           "show": true
+          }
+         }
+        }
+       ],
+       [
+        1,
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        1.25,
+        {
+         "prop": {
+          "tb4": {
+           "show": true
+          },
+          "sc4": {
+           "show": true
+          }
+         }
+        }
+       ],
+       [
+        1.25,
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "Play along",
+        {
+         "trig": {
+          "opa": "wave"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e24"
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "dorf",
+ "cast": [
+  "opa",
+  "berger",
+  "huber"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "lambHop": 0
+ },
+ "camStart": -0.1,
+ "filmStart": [
+  {
+   "place": {
+    "opa": {
+     "x": -1.6,
+     "d": 0.05,
+     "left": false,
+     "show": true
+    },
+    "berger": {
+     "x": 1.45,
+     "d": 0.05,
+     "left": true,
+     "show": true
+    },
+    "huber": {
+     "x": -5,
+     "d": 0,
+     "left": false,
+     "show": false
+    }
+   }
+  },
+  {
+   "prop": {
+    "t1": {
+     "thing": "klapptisch",
+     "x": -1,
+     "y": 0,
+     "d": -0.2,
+     "s": 0.9
+    },
+    "ch0": {
+     "thing": "klappstuhl",
+     "x": -1.5,
+     "y": 0,
+     "d": -0.55,
+     "s": 0.92
+    },
+    "ch1": {
+     "thing": "klappstuhl",
+     "x": -0.95,
+     "y": 0,
+     "d": -0.55,
+     "s": 0.92
+    },
+    "ch2": {
+     "thing": "klappstuhl",
+     "x": -0.4,
+     "y": 0,
+     "d": -0.55,
+     "s": 0.92
+    },
+    "ch3": {
+     "thing": "klappstuhl",
+     "x": 0.15,
+     "y": 0,
+     "d": -0.55,
+     "s": 0.92
+    },
+    "ch4": {
+     "thing": "klappstuhl",
+     "x": 0.7,
+     "y": 0,
+     "d": -0.55,
+     "s": 0.92
+    },
+    "ch5": {
+     "thing": "klappstuhl",
+     "x": 1.25,
+     "y": 0,
+     "d": -0.55,
+     "s": 0.92
+    },
+    "res": {
+     "word": "reserviert",
+     "look": "paper",
+     "x": 0.7,
+     "y": 0.34,
+     "d": -0.53,
+     "s": 0.38,
+     "glow": 1
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "opa",
+   "berger"
+  ],
+  "start": [
+   {
+    "place": {
+     "opa": {
+      "x": -1.65,
+      "d": 0.06,
+      "left": false,
+      "show": true
+     },
+     "berger": {
+      "x": 1.55,
+      "d": 0.06,
+      "left": true,
+      "show": true
+     }
+    }
+   },
+   {
+    "cam": [
+     -0.05,
+     1,
+     0.8
+    ]
+   },
+   {
+    "prop": {
+     "tb0": {
+      "thing": "klapptisch",
+      "x": -1.35,
+      "y": 0,
+      "d": -0.85,
+      "s": 0.62
+     },
+     "pw0": {
+      "thing": "bauer",
+      "x": -1.35,
+      "y": 0.48,
+      "d": -0.82,
+      "s": 0.68,
+      "rot": 0
+     },
+     "tb1": {
+      "thing": "klapptisch",
+      "x": -0.68,
+      "y": 0,
+      "d": -0.85,
+      "s": 0.62
+     },
+     "pw1": {
+      "thing": "bauerschwarz",
+      "x": -0.68,
+      "y": 0.48,
+      "d": -0.82,
+      "s": 0.68,
+      "rot": 0
+     },
+     "tb2": {
+      "thing": "klapptisch",
+      "x": 0,
+      "y": 0,
+      "d": -0.85,
+      "s": 0.62
+     },
+     "pw2": {
+      "thing": "bauer",
+      "x": 0,
+      "y": 0.48,
+      "d": -0.82,
+      "s": 0.68,
+      "rot": 0
+     },
+     "tb3": {
+      "thing": "klapptisch",
+      "x": 0.68,
+      "y": 0,
+      "d": -0.85,
+      "s": 0.62
+     },
+     "pw3": {
+      "thing": "bauerschwarz",
+      "x": 0.68,
+      "y": 0.48,
+      "d": -0.82,
+      "s": 0.68,
+      "rot": 0
+     },
+     "tb4": {
+      "thing": "klapptisch",
+      "x": 1.35,
+      "y": 0,
+      "d": -0.85,
+      "s": 0.62
+     },
+     "pw4": {
+      "thing": "bauer",
+      "x": 1.35,
+      "y": 0.48,
+      "d": -0.82,
+      "s": 0.68,
+      "rot": 0
+     },
+     "ch0": {
+      "thing": "klappstuhl",
+      "x": -1.5,
+      "y": 0,
+      "d": -0.55,
+      "s": 0.92
+     },
+     "ch1": {
+      "thing": "klappstuhl",
+      "x": -0.95,
+      "y": 0,
+      "d": -0.55,
+      "s": 0.92
+     },
+     "ch2": {
+      "thing": "klappstuhl",
+      "x": -0.4,
+      "y": 0,
+      "d": -0.55,
+      "s": 0.92
+     },
+     "ch3": {
+      "thing": "klappstuhl",
+      "x": 0.15,
+      "y": 0,
+      "d": -0.55,
+      "s": 0.92
+     },
+     "ch4": {
+      "thing": "klappstuhl",
+      "x": 0.7,
+      "y": 0,
+      "d": -0.55,
+      "s": 0.92
+     },
+     "ch5": {
+      "thing": "klappstuhl",
+      "x": 1.25,
+      "y": 0,
+      "d": -0.55,
+      "s": 0.92
+     },
+     "res": {
+      "word": "reserviert",
+      "look": "paper",
+      "x": 0.7,
+      "y": 0.34,
+      "d": -0.53,
+      "s": 0.38,
+      "glow": 0
+     },
+     "gkM": {
+      "thing": "koenig",
+      "x": 1.05,
+      "y": 0,
+      "d": -1.15,
+      "s": 0.9
+     },
+     "gdM": {
+      "thing": "dameschwarz",
+      "x": -1.05,
+      "y": 0,
+      "d": -1.15,
+      "s": 0.9
+     }
+    }
+   },
+   {
+    "face": {
+     "opa": "smile",
+     "berger": "happy"
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "parts": {},
+  "ask": {
+   "who": "opa",
+   "frame": [
+    "opa",
+    "berger"
+   ]
+  },
+  "right": {
+   "*": {
+    "laugh": [
+     "opa"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "bubble": true,
+    "hold": 1.6
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "berger",
+    "say": []
+   }
+  },
+  "afterMiss": 1.8,
+  "end": [
+   {
+    "prop": {
+     "pultM": null,
+     "ppM": null,
+     "cA": null,
+     "cB": null,
+     "lamp": null,
+     "res": {
+      "glow": 0
+     },
+     "pw0": {
+      "rot": 0
+     },
+     "pw1": {
+      "rot": 0
+     },
+     "pw2": {
+      "rot": 0
+     },
+     "pw3": {
+      "rot": 0
+     },
+     "pw4": {
+      "rot": 0
+     }
+    }
+   },
+   {
+    "tint": {
+     "tone": "none",
+     "dur": 0.2
+    }
+   },
+   {
+    "dim": 0.3
+   },
+   {
+    "walk": {
+     "berger": -0.75
+    }
+   },
+   {
+    "wait": 0.8
+   },
+   {
+    "prop": {
+     "lamp": {
+      "pic": "lampen",
+      "x": 0.1,
+      "y": 1.92,
+      "d": 0.08,
+      "s": 0.85
+     },
+     "cup": {
+      "thing": "tasse",
+      "on": "opa",
+      "x": 0.26,
+      "y": 0.95,
+      "d": 0.06,
+      "s": 1.15,
+      "glow": 0.8
+     }
+    }
+   },
+   {
+    "move": {
+     "gkM": {
+      "rot": 0.25,
+      "dur": 0.4
+     },
+     "gdM": {
+      "rot": -0.25,
+      "dur": 0.4
+     }
+    }
+   },
+   {
+    "wait": 0.4
+   },
+   {
+    "move": {
+     "gkM": {
+      "rot": 0,
+      "dur": 0.4
+     },
+     "gdM": {
+      "rot": 0,
+      "dur": 0.4
+     }
+    }
+   },
+   {
+    "set": {
+     "lambHop": 1
+    }
+   },
+   {
+    "face": {
+     "opa": "laugh",
+     "berger": "laugh"
+    }
+   },
+   {
+    "trig": {
+     "opa": "cheer",
+     "berger": "clap"
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

@@ -1,0 +1,6225 @@
+{
+ "chapter": 91,
+ "level": "B2",
+ "lang": "en",
+ "title": "Negating a whole sentence or just one part with nicht",
+ "start": {
+  "title": "Monday morning at the office",
+  "text": "Where nicht goes in German: the fixed border between left and right in sentence negation (te – ka – nicht – mo – lo), and partial negation with sondern. Then help Frau Huber sort out the weekly plan."
+ },
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "Monday morning at the planning office. Frau Huber is at the weekly plan, on the phone. Herr Berger has just come in.",
+   "audio": "audio/e01.mp3",
+   "hash": "95dcc4ec127735e8"
+  },
+  "b01": {
+   "who": "berger",
+   "text": "Guten Morgen, Frau Huber. Ist Lena heute da?",
+   "gloss": "Good morning, Frau Huber. Is Lena in today?",
+   "audio": "audio/b01.mp3",
+   "hash": "3407d943dfdc9ef1"
+  },
+  "h01": {
+   "who": "huber",
+   "text": "Leider nein. Lena {v:kommt} heute {e:nicht} ins Büro. Sie ist krank.",
+   "gloss": "I'm afraid not. Lena isn't coming into the office today. She's ill.",
+   "audio": "audio/h01.mp3",
+   "hash": "5e5700a3439e4bbc"
+  },
+  "b02": {
+   "who": "berger",
+   "text": "Und der Bericht von Jonas?",
+   "gloss": "And the report from Jonas?",
+   "audio": "audio/b02.mp3",
+   "hash": "8f71796fc8c873f2"
+  },
+  "h02": {
+   "who": "huber",
+   "text": "Er {v:hat} ihn gestern {e:nicht} {t:geschickt}. Sein Laptop ist kaputt.",
+   "gloss": "He didn't send it yesterday. His laptop is broken.",
+   "audio": "audio/h02.mp3",
+   "hash": "547f91dec135393d"
+  },
+  "b03": {
+   "who": "berger",
+   "text": "Moment. {e:Nicht} Jonas sollte den Bericht schicken, sondern ich.",
+   "gloss": "Hang on. It wasn't Jonas who was supposed to send the report, it was me.",
+   "audio": "audio/b03.mp3",
+   "hash": "cd6eb5a9cecda971"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "Three times nicht, and each time it's in a different place. The last time, it even sounds quite different. Herr Berger isn't negating the whole statement. He means: someone else was supposed to send the report.",
+   "audio": "audio/e02.mp3",
+   "hash": "8b07c9a1b2b5d09f"
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "With nicht, you cancel, you complain, and you correct other people. You need it on the phone, in emails and in every conversation. And sometimes one nicht in the wrong place changes the whole meaning.",
+   "audio": "audio/e03.mp3",
+   "hash": "3516a45625fe10ca"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "Here's a question to think about. English puts not straight after the first verb: isn't coming, didn't send. So where's the right place for nicht? And why does the meaning change when it moves?",
+   "audio": "audio/e04.mp3",
+   "hash": "9eec2b9b9a9a282d"
+  },
+  "b04": {
+   "who": "berger",
+   "text": "Na wunderbar. Die Kaffeemaschine {v:funktioniert} {e:nicht}.",
+   "gloss": "Oh, wonderful. The coffee machine isn't working.",
+   "audio": "audio/b04.mp3",
+   "hash": "70811f0c324a41db"
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "Let's start with the normal case. Herr Berger negates the whole statement: the machine simply doesn't work. That's called {de:die Satznegation.} Then the red slider, our nicht, slides as far right as it can. If nothing is left on the right, its place is at the very end.",
+   "audio": "audio/e05.mp3",
+   "hash": "cc8025db886cff70"
+  },
+  "h03": {
+   "who": "huber",
+   "text": "Ich {v:kenne} den neuen Techniker {e:nicht}. Aber ich {v:rufe} ihn gleich {t:an}.",
+   "gloss": "I don't know the new technician. But I'll call him right away.",
+   "audio": "audio/h03.mp3",
+   "hash": "2690745b6b3d3a6a"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "So it's {de:den neuen Techniker nicht}, at the end. And if there's a second verb part, that part stays at the end, of course. Then the place for nicht is right before it: {de:Ich habe den Bericht nicht gelesen.}",
+   "audio": "audio/e06.mp3",
+   "hash": "ba42a7334eb40cf5"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "And when the middle is full? Then there's a fixed border. To the left of nicht go pronouns, objects with a definite article, time, and reason. Mostly, these are things we already know.",
+   "audio": "audio/e07.mp3",
+   "hash": "06ec921722ceb47f"
+  },
+  "h04": {
+   "who": "huber",
+   "text": "Und ich {v:habe} {d:Ihnen} die Rechnung gestern wegen der Panne {e:nicht} {t:geschickt}.",
+   "gloss": "And because of the breakdown, I didn't send you the invoice yesterday.",
+   "audio": "audio/h04.mp3",
+   "hash": "dc2c2c19317e9082"
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "Everything blue stays on the left. The red slider glides past it all and only stops before the second verb part.",
+   "audio": "audio/e08.mp3",
+   "hash": "6f2ec00e5be7ea10"
+  },
+  "b05": {
+   "who": "berger",
+   "text": "Und gehört die Jacke da Jonas?",
+   "gloss": "And does that jacket belong to Jonas?",
+   "audio": "audio/b05.mp3",
+   "hash": "6a7083d115190895"
+  },
+  "h05": {
+   "who": "huber",
+   "text": "Nein, die Jacke {v:gehört} {d:Jonas} {e:nicht}. Das ist meine.",
+   "gloss": "No, the jacket doesn't belong to Jonas. It's mine.",
+   "audio": "audio/h05.mp3",
+   "hash": "81c71585982f789c"
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "A Dativ like Jonas goes on the left too. That's why nicht comes right at the end here.",
+   "audio": "audio/e09.mp3",
+   "hash": "46d5530ce1592d01"
+  },
+  "b06": {
+   "who": "berger",
+   "text": "Und Lena {v:kommt} heute wegen der Erkältung {e:nicht} ins Büro. Sie {v:arbeitet} auch {e:nicht} gern von zu Hause.",
+   "gloss": "And Lena isn't coming into the office today because of her cold. She doesn't like working from home either.",
+   "audio": "audio/b06.mp3",
+   "hash": "344b5cd2fac0d133"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "To the right of nicht go manner and place. So words like {de:gern, gut, allein oder mit Absicht}: gladly, well, alone, on purpose. And places and directions like {de:im Hof, nach Wien oder ins Büro.} The slider glides right until it bumps into one of them.",
+   "audio": "audio/e10.mp3",
+   "hash": "12be001cc489325e"
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "Do you know tekamolo? Time, reason, manner, place. Then it's easy: the place for nicht is right in the middle. Te, ka, nicht, mo, lo.",
+   "audio": "audio/e11.mp3",
+   "hash": "5ec1ba850a7673bc"
+  },
+  "e12": {
+   "who": "narrator",
+   "text": "And then there are the pairs: a noun, an adjective or a preposition that goes with a verb. These close partners are called {de:die Verbgefährten.} They stand to the right of nicht too: {de:nicht Auto fahren, nicht müde sein, nicht auf den Bus warten.}",
+   "audio": "audio/e12.mp3",
+   "hash": "7ffb90e66f490b9c"
+  },
+  "h06": {
+   "who": "huber",
+   "text": "Herr Weber {v:kann} wegen seines Arms {e:nicht} Auto {t:fahren}. Und Sie {v:waren} mit dem letzten Bericht {e:nicht} {t:zufrieden}, oder?",
+   "gloss": "Herr Weber can't drive because of his arm. And you weren't happy with the last report, were you?",
+   "audio": "audio/h06.mp3",
+   "hash": "01beb109bbb60e6d"
+  },
+  "b07": {
+   "who": "berger",
+   "text": "Stimmt. Aber darüber {v:ärgere} ich mich heute {e:nicht}. Ich {v:kümmere} mich heute {e:nicht} um alte Berichte.",
+   "gloss": "True. But I'm not going to get annoyed about it today. I'm not dealing with old reports today.",
+   "audio": "audio/b07.mp3",
+   "hash": "3b3da4f50951c90f"
+  },
+  "e13": {
+   "who": "narrator",
+   "text": "Watch the little word {de:mich}. It's a pronoun, so it goes on the left. And {de:um alte Berichte} belongs firmly to {de:sich kümmern}, to deal with. So it goes on the right: {de:Ich kümmere mich heute nicht um alte Berichte.}",
+   "audio": "audio/e13.mp3",
+   "hash": "208a4fd50fb91330"
+  },
+  "h07": {
+   "who": "huber",
+   "text": "Übrigens: Ich {v:bringe} Ihnen morgen den Kuchen ins Büro. Für Lenas Geburtstag.",
+   "gloss": "By the way: I'll bring you the cake at the office tomorrow. For Lena's birthday.",
+   "audio": "audio/h07.mp3",
+   "hash": "e0a38a493d2eed54"
+  },
+  "e14": {
+   "who": "narrator",
+   "text": "Now it gets interesting. You can also negate just one single part. That's called {de:die Teilnegation.} Then the place for nicht is right before that part, wherever it is in the sentence.",
+   "audio": "audio/e14.mp3",
+   "hash": "cbb2a642bb29c60c"
+  },
+  "e15": {
+   "who": "narrator",
+   "text": "Listen: {de:Nicht ich bringe den Kuchen, sondern Herr Berger.} {de:Ich bringe ihn nicht morgen, sondern übermorgen.} {de:Ich bringe nicht den Kuchen, sondern die Torte.} Here German works just like English: not tomorrow, but the day after.",
+   "audio": "audio/e15.mp3",
+   "hash": "bbc22cdb553f30a9"
+  },
+  "e16": {
+   "who": "narrator",
+   "text": "You stress the part you're negating. And sondern, but, often follows with the right information.",
+   "audio": "audio/e16.mp3",
+   "hash": "8c0ac9ff1fe9d0e9"
+  },
+  "h08": {
+   "who": "huber",
+   "text": "Und eigentlich {v:bringe} ich ihn {e:nicht} ins Büro, sondern zu Lena nach Hause. Sie ist ja krank.",
+   "gloss": "And actually, I'm not bringing it to the office, but to Lena's home. She's ill, after all.",
+   "audio": "audio/h08.mp3",
+   "hash": "fccfac722d47c371"
+  },
+  "e17": {
+   "who": "narrator",
+   "text": "But careful. This one looks almost like a whole sentence negation, because there too, nicht goes before the place. Here, only the stress and the sondern make the difference.",
+   "audio": "audio/e17.mp3",
+   "hash": "9ddc0256a39fc3ad"
+  },
+  "b08": {
+   "who": "berger",
+   "text": "Ich bin nicht am Wochenende ins Büro gekommen. Endlich.",
+   "gloss": "I didn't come into the office at the weekend. At last. ✗",
+   "audio": "audio/b08.mp3",
+   "hash": "6bf48c5ea5bc4ed2"
+  },
+  "e18": {
+   "who": "narrator",
+   "text": "Hm, Frau Huber is waiting for a sondern. That's the English habit: not straight after the first verb. But Herr Berger means the whole statement. So the time goes to the left of nicht: {de:Ich bin am Wochenende nicht ins Büro gekommen.}",
+   "audio": "audio/e18.mp3",
+   "hash": "2db805ea3f106c0b"
+  },
+  "b09": {
+   "who": "berger",
+   "text": "Ach so. Ich {v:bin} am Wochenende {e:nicht} ins Büro {t:gekommen}. Ich war wandern.",
+   "gloss": "I see. I didn't come into the office at the weekend. I went hiking.",
+   "audio": "audio/b09.mp3",
+   "hash": "a2106c86944c64be"
+  },
+  "h09": {
+   "who": "huber",
+   "text": "Und ich konnte am Wochenende Klavier nicht üben. Mein Klavier war verstimmt.",
+   "gloss": "And I couldn't practise the piano at the weekend. My piano was out of tune. ✗",
+   "audio": "audio/h09.mp3",
+   "hash": "fe897ecbc246ae5c"
+  },
+  "e19": {
+   "who": "narrator",
+   "text": "{de:Klavier üben} is a pair, and the pair stays together. The place for nicht is in front of it: {de:nicht Klavier üben.}",
+   "audio": "audio/e19.mp3",
+   "hash": "f724cddf6aee927b"
+  },
+  "e20": {
+   "who": "narrator",
+   "text": "And two classics. An object with a definite article goes on the left: {de:Ich kenne den neuen Techniker nicht.} And gern goes on the right: {de:Ich arbeite nicht gern allein.} I don't like working alone.",
+   "audio": "audio/e20.mp3",
+   "hash": "4e464c01c08af001"
+  },
+  "e21": {
+   "who": "narrator",
+   "text": "A little rule: te, ka, nicht, mo, lo. Known things go left, how and where go right. And if you mean just one part: nicht in front, stress it, then sondern.",
+   "audio": "audio/e21.mp3",
+   "hash": "a74d540d97e7cb35"
+  },
+  "e22": {
+   "who": "narrator",
+   "text": "Let's sum up. One: in a sentence negation, nicht goes as far right as it can, and at the very end if nothing follows. Two: to the left of nicht go pronouns, definite objects, time and reason. Three: to the right go manner, place and the verb's close partner. And four: in a partial negation, nicht goes right before that one part. You stress it, and sondern often follows.",
+   "audio": "audio/e22.mp3",
+   "hash": "88e55f4f10417a21"
+  },
+  "b10": {
+   "who": "berger",
+   "text": "Wir haben diese Woche {e:nicht nur} den Bericht, {e:sondern auch} die Präsentation {t:abgeschlossen}.",
+   "gloss": "This week we finished not only the report, but also the presentation.",
+   "audio": "audio/b10.mp3",
+   "hash": "aded8786949b6094"
+  },
+  "e23": {
+   "who": "narrator",
+   "text": "A bonus tip. Partial negation also hides in a very useful phrase: {de:nicht nur, sondern auch}, not only, but also. With it, you list two things and make the second one strong. Perfect for presentations and job applications.",
+   "audio": "audio/e23.mp3",
+   "hash": "5be040e172eb77eb"
+  },
+  "e24": {
+   "who": "narrator",
+   "text": "Under {de:Üben}, the practice part, you negate whole statements and correct things with sondern. {de:Neu}, that's new, clears an exercise so you can try it again. And under {de:Sprechen}, the speaking part, you answer out loud with no: {de:Nein, ich trinke nicht gern Tee.}",
+   "audio": "audio/e24.mp3",
+   "hash": "6ffd47f53973b96d"
+  },
+  "e25": {
+   "who": "narrator",
+   "text": "But first, tap Play along. The weekly plan has got rather mixed up. Help Frau Huber slide every nicht into the right place.",
+   "audio": "audio/e25.mp3",
+   "hash": "63a462cd260c3c28"
+  },
+  "r01": {
+   "who": "huber",
+   "text": "Rechts von nicht steht hier nichts mehr.",
+   "gloss": "Here, nothing comes after nicht.",
+   "audio": "audio/r01.mp3",
+   "hash": "62a6d762f544b19b"
+  },
+  "r01b": {
+   "who": "narrator",
+   "text": "So its place is right at the end: {de:Die Kaffeemaschine funktioniert nicht.}",
+   "audio": "audio/r01b.mp3",
+   "hash": "14f6c44bbc5f0084"
+  },
+  "r02": {
+   "who": "narrator",
+   "text": "The time goes to the left of nicht, the place to the right: {de:heute nicht ins Büro.}",
+   "audio": "audio/r02.mp3",
+   "hash": "175086c88aa7650f"
+  },
+  "r03": {
+   "who": "berger",
+   "text": "Das Objekt den Bericht hat einen bestimmten Artikel.",
+   "gloss": "The object den Bericht has a definite article.",
+   "audio": "audio/r03.mp3",
+   "hash": "424afc0c4d68ac21"
+  },
+  "r03b": {
+   "who": "narrator",
+   "text": "So it goes on the left, and the place for nicht is right before gelesen: {de:den Bericht nicht gelesen.}",
+   "audio": "audio/r03b.mp3",
+   "hash": "2bf29c33e169df5f"
+  },
+  "r04": {
+   "who": "huber",
+   "text": "Gern ist die Art und Weise.",
+   "gloss": "Gern is the manner.",
+   "audio": "audio/r04.mp3",
+   "hash": "75b9c204660c07b2"
+  },
+  "r04b": {
+   "who": "narrator",
+   "text": "And manner goes to the right of nicht: {de:nicht gern allein.}",
+   "audio": "audio/r04b.mp3",
+   "hash": "77733f3fe1cef8d0"
+  },
+  "r05": {
+   "who": "narrator",
+   "text": "The pronoun, the definite object and the time all go on the left. The slider glides past them, right up to geschickt.",
+   "audio": "audio/r05.mp3",
+   "hash": "37992ac2b0a7c3d1"
+  },
+  "r06": {
+   "who": "huber",
+   "text": "Klavier üben ist ein Paar.",
+   "gloss": "Klavier üben is a pair.",
+   "audio": "audio/r06.mp3",
+   "hash": "9a372fecf5d8a861"
+  },
+  "r06b": {
+   "who": "narrator",
+   "text": "The place for nicht is in front of the pair, never in the middle of it: {de:nicht Klavier üben.}",
+   "audio": "audio/r06b.mp3",
+   "hash": "879694d605035e69"
+  },
+  "r07": {
+   "who": "berger",
+   "text": "Sich ist ein Pronomen und steht links.",
+   "gloss": "Sich is a pronoun, so it goes on the left.",
+   "audio": "audio/r07.mp3",
+   "hash": "28c2f31d7636d1f3"
+  },
+  "r07b": {
+   "who": "narrator",
+   "text": "And {de:um die Post} belongs firmly to {de:sich kümmern}, so it goes to the right of nicht.",
+   "audio": "audio/r07b.mp3",
+   "hash": "153eda9849f8cec4"
+  },
+  "r08": {
+   "who": "narrator",
+   "text": "First the time, then nicht, then the place: {de:am Freitag nicht nach Wien.}",
+   "audio": "audio/r08.mp3",
+   "hash": "f98279779731ac83"
+  },
+  "r09": {
+   "who": "huber",
+   "text": "Der Platz für nicht ist direkt vor morgen.",
+   "gloss": "Nicht sits right before morgen.",
+   "audio": "audio/r09.mp3",
+   "hash": "552f4b35c796e4ac"
+  },
+  "r09b": {
+   "who": "narrator",
+   "text": "And then comes {de:sondern übermorgen.} That's a partial negation: only the time is negated.",
+   "audio": "audio/r09b.mp3",
+   "hash": "e4383944416facc8"
+  },
+  "r10": {
+   "who": "narrator",
+   "text": "The place for nicht is right before {de:nach Wien.} Then comes sondern with the right city. And there's a comma before sondern.",
+   "audio": "audio/r10.mp3",
+   "hash": "6b94c1f65ee4360b"
+  },
+  "i01": {
+   "who": "huber",
+   "text": "Schauen wir uns den Wochenplan gemeinsam an. Schieben wir jedes nicht an seinen richtigen Platz.",
+   "gloss": "Let’s look at the weekly plan together and slide every nicht into its right place.",
+   "audio": "audio/i01.mp3",
+   "hash": "1ae34b13f43e6dd9"
+  },
+  "ok1": {
+   "who": "huber",
+   "text": "Klick – sitzt.",
+   "gloss": "Click – right in place.",
+   "audio": "audio/ok1.mp3",
+   "hash": "d31b68b113f349f5"
+  },
+  "ok2": {
+   "who": "huber",
+   "text": "Abgehakt.",
+   "gloss": "Ticked off.",
+   "audio": "audio/ok2.mp3",
+   "hash": "b2d71460f2f0e830"
+  },
+  "ok3": {
+   "who": "huber",
+   "text": "Genau richtig.",
+   "gloss": "Spot on.",
+   "audio": "audio/ok3.mp3",
+   "hash": "7009baab11ba1915"
+  },
+  "fin": {
+   "who": "huber",
+   "text": "Der Wochenplan stimmt wieder – und den Kuchen essen wir jetzt drüben im Park. Danke fürs Mitspielen!",
+   "gloss": "The weekly plan is back in order – and now we’ll eat the cake across the street in the park. Thanks for playing along!",
+   "audio": "audio/fin.mp3",
+   "hash": "db3923b5d80ae9e0"
+  }
+ },
+ "strips": {
+  "s_mitte": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "{v:habe}",
+    "v"
+   ],
+   [
+    "{d:Ihnen} die Rechnung",
+    "x"
+   ],
+   [
+    "gestern wegen der Panne",
+    "x"
+   ],
+   [
+    "{e:nicht}",
+    "x",
+    "ni"
+   ],
+   [
+    "{t:geschickt}.",
+    "t",
+    "t"
+   ]
+  ]
+ },
+ "boards": {
+  "e02": {
+   "title": "Three times nicht – three places",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "before place",
+        "Lena {v:kommt} heute {e:nicht} ins Büro."
+       ],
+       "at": "Three times"
+      },
+      {
+       "c": [
+        "before verb 2",
+        "Er {v:hat} ihn gestern {e:nicht} {t:geschickt}."
+       ],
+       "at": "different place"
+      },
+      {
+       "c": [
+        "at the front",
+        "{e:Nicht} Jonas sollte den Bericht schicken, sondern ich."
+       ],
+       "at": "last time"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "title": "Why you need nicht",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "telefonieren",
+       "t": "Ich {v:kann} heute leider {e:nicht} {t:kommen}.\nI’m afraid I can’t come today.",
+       "at": "cancel"
+      },
+      {
+       "pic": "email",
+       "t": "Die Rechnung {v:ist} {e:nicht} {t:angekommen}.\nThe invoice hasn’t arrived.",
+       "at": "complain"
+      },
+      {
+       "pic": "rede",
+       "t": "{e:Nicht} am Montag, sondern am Dienstag.\nNot on Monday, but on Tuesday.",
+       "at": "correct"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "A question to think about",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Where does {e:nicht} go?",
+       "at": "question"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "?",
+        "Why does the meaning change when nicht moves?"
+       ],
+       "at": "right place"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "title": "Satznegation · whole statement",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "whole",
+        "Die Kaffeemaschine {v:funktioniert} {e:nicht}."
+       ],
+       "at": "whole statement"
+      },
+      {
+       "c": [
+        "place",
+        "→ as far {e:right} as possible · otherwise right at the end"
+       ],
+       "at": "far right"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "Before the second verb part",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1 verb",
+        "Ich {v:kenne} den neuen Techniker {e:nicht}. · I don’t know him."
+       ],
+       "at": "Techniker"
+      },
+      {
+       "c": [
+        "verb part 2",
+        "Ich {v:habe} den Bericht {e:nicht} {t:gelesen}. · I haven’t read it."
+       ],
+       "at": "second verb part"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "title": "The fixed border in the middle",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "LEFT",
+        "pronouns · definite objects · time · reason (known)"
+       ],
+       "at": "left of nicht"
+      },
+      {
+       "c": [
+        "border",
+        "| {e:nicht} |"
+       ],
+       "at": "border"
+      },
+      {
+       "c": [
+        "RIGHT",
+        "manner · place · Verbgefährte"
+       ],
+       "at": "Mostly"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "Known things stay on the left",
+   "items": [
+    {
+     "strip": "s_mitte",
+     "steps": [
+      {
+       "at": "Everything blue",
+       "mark": "ni",
+       "label": "nicht"
+      },
+      {
+       "at": "second verb part",
+       "mark": "t",
+       "label": "verb part 2"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "left",
+        "pronoun · definite object · time · reason"
+       ],
+       "at": "left"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "Right of nicht: manner and place",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "place",
+        "Lena {v:kommt} heute wegen der Erkältung {e:nicht} ins Büro."
+       ],
+       "at": "places"
+      },
+      {
+       "c": [
+        "manner",
+        "Sie {v:arbeitet} {e:nicht} gern von zu Hause."
+       ],
+       "at": "gern"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "Right in the middle of tekamolo",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "te – ka – {e:nicht} – mo – lo",
+       "at": "tekamolo"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "middle",
+        "time · reason · {e:nicht} · manner · place"
+       ],
+       "at": "middle"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "Also RIGHT: the Verbgefährte",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "right",
+        "close partners of the verb stand to the right of {e:nicht}"
+       ],
+       "at": "close partners"
+      },
+      {
+       "c": [
+        "pairs",
+        "{e:nicht} Auto fahren · {e:nicht} müde sein · {e:nicht} auf den Bus warten"
+       ],
+       "at": "pairs"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "title": "Pronoun left – partner right",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "left",
+        "{e:mich} = pronoun → left of nicht"
+       ],
+       "at": "mich"
+      },
+      {
+       "c": [
+        "right",
+        "Ich {v:kümmere} mich heute {e:nicht} {e:um alte Berichte}. (Verbgefährte)"
+       ],
+       "at": "belongs"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "title": "Teilnegation · just one part",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "rule",
+        "{e:nicht} goes right before the part it negates – wherever it stands"
+       ],
+       "at": "Teilnegation"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Move nicht, change the meaning",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Who?",
+        "{e:Nicht ich} bringe den Kuchen, sondern Herr Berger."
+       ],
+       "at": "Nicht ich"
+      },
+      {
+       "c": [
+        "When?",
+        "Ich bringe ihn {e:nicht morgen}, sondern übermorgen."
+       ],
+       "at": "nicht morgen"
+      },
+      {
+       "c": [
+        "What?",
+        "Ich bringe {e:nicht den Kuchen}, sondern die Torte."
+       ],
+       "at": "nicht den Kuchen"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "title": "Stress + sondern",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{e:NICHT MORGEN}, sondern …",
+       "at": "stress"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "correction",
+        "stressed part + {e:sondern} with the right information"
+       ],
+       "at": "sondern"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "title": "Whole sentence vs. partial negation",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "whole",
+        "Ich bringe ihn morgen {e:nicht} ins Büro."
+       ],
+       "at": "whole sentence"
+      },
+      {
+       "c": [
+        "one part",
+        "Ich bringe ihn {e:nicht} INS BÜRO, sondern zu Lena nach Hause."
+       ],
+       "at": "only the stress"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "title": "Mistake 1: time to the right",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Ich bin {e:nicht} am Wochenende ins Büro gekommen. (sondern …?)",
+       "to": "✓ Ich {v:bin} am Wochenende {e:nicht} ins Büro {t:gekommen}.",
+       "toAt": "the time",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "title": "Mistake 2: splitting a pair",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Ich konnte am Wochenende Klavier {e:nicht} üben.",
+       "to": "✓ Ich {v:konnte} am Wochenende {e:nicht} Klavier {t:üben}.",
+       "toAt": "The place",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "title": "Two classics",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Ich kenne {e:nicht} den neuen Techniker.",
+       "to": "✓ Ich {v:kenne} den neuen Techniker {e:nicht}.",
+       "toAt": "definite article",
+       "fx": "flip"
+      },
+      {
+       "t": "✗ Ich arbeite gern {e:nicht} allein.",
+       "to": "✓ Ich {v:arbeite} {e:nicht} gern allein.",
+       "toAt": "And gern",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "Eselsbrücke · memory rule",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "te – ka – {e:nicht} – mo – lo",
+       "at": "little rule"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "border",
+        "known things left · how and where right"
+       ],
+       "at": "left"
+      },
+      {
+       "c": [
+        "1 part",
+        "Teilnegation: {e:nicht} in front + stress + sondern"
+       ],
+       "at": "just one part"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Summary",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "Satznegation: {e:nicht} as far right as possible · otherwise at the end"
+       ],
+       "at": "One"
+      },
+      {
+       "c": [
+        "2",
+        "left: pronouns · definite objects · time · reason"
+       ],
+       "at": "Two"
+      },
+      {
+       "c": [
+        "3",
+        "right: manner · place · Verbgefährte"
+       ],
+       "at": "Three"
+      },
+      {
+       "c": [
+        "4",
+        "Teilnegation: {e:nicht} right before that part · stress · sondern"
+       ],
+       "at": "four"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "title": "Bonus tip: nicht nur … sondern auch",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{e:nicht nur} …, {e:sondern auch} …",
+       "at": "not only"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "effect",
+        "not only …, but also … (makes the second part strong)"
+       ],
+       "at": "two things"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "title": "Keep practising",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · Neu",
+       "at": "Üben"
+      },
+      {
+       "t": "Sprechen",
+       "at": "Sprechen"
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Play along",
+       "at": "Play along"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "parts": {
+  "choice": "Tap the answer that fits.",
+  "act": "Tap an option – and watch what happens.",
+  "type": "Write the whole sentence with nicht in the right place."
+ },
+ "why": {
+  "form": "Te – ka – nicht – mo – lo: known things stand left of {e:nicht}; manner, place and Verbgefährte stand right.",
+  "type": "Watch the border: pronouns, definite objects, time and reason on the left – manner, place and Verbgefährte on the right.",
+  "caps": "Almost! Check your capital and small letters.",
+  "t_end": "The second verb part belongs right at the end.",
+  "v_2": "The conjugated verb goes in position 2.",
+  "first": "Start with the given beginning.",
+  "mid": "Slide {e:nicht} between the left and right halves."
+ },
+ "practice": [
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p01",
+   "cue": "Negate the whole sentence: „Die Kaffeemaschine funktioniert.“",
+   "ok": [
+    "Die Kaffeemaschine funktioniert nicht"
+   ],
+   "end": ".",
+   "chips": [
+    "Die Kaffeemaschine",
+    "funktioniert",
+    "nicht"
+   ],
+   "bad": {
+    "Nicht die Kaffeemaschine funktioniert": "That would be a partial negation (sondern …). For the whole sentence, {e:nicht} goes right at the end."
+   },
+   "hint": "Die Kaffeemaschine {v:funktioniert} {e:nicht}",
+   "react": [
+    "r01",
+    "r01b"
+   ],
+   "pic": "kaffee",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pc0": null,
+       "pc1": null,
+       "pc2": null,
+       "pc3": null,
+       "pc4": null,
+       "psl": null,
+       "plant": null,
+       "pk": null
+      }
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -5.5,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": false,
+       "berger": false
+      }
+     },
+     {
+      "dim": 0
+     },
+     {
+      "set": {
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.25
+      ]
+     },
+     {
+      "prop": {
+       "pc0": {
+        "word": "Die Kaffeemaschine",
+        "look": "paper",
+        "x": 0.718,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "pc1": {
+        "word": "{v:funktioniert}",
+        "look": "paper",
+        "x": 1.296,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "psl": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.06,
+        "y": 1.46,
+        "d": -1.395,
+        "s": 0.41,
+        "glow": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "psl": {
+        "x": 1.678,
+        "y": 1.16,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "pc0": {
+        "glow": 1
+       },
+       "pc1": {
+        "glow": 1
+       },
+       "psl": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "face": {
+       "huber": "smile",
+       "berger": "smile"
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.668,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 1.246,
+         "dur": 0.1
+        }
+       }
+      },
+      {
+       "wait": 0.11
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.768,
+         "dur": 0.12
+        },
+        "pc1": {
+         "x": 1.346,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.13
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.718,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 1.296,
+         "dur": 0.1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p02",
+   "q": "Negate the whole statement: ___",
+   "options": [
+    "Lena kommt heute nicht ins Büro.",
+    "Lena kommt nicht heute ins Büro.",
+    "Lena kommt heute ins Büro nicht."
+   ],
+   "right": 0,
+   "end": "",
+   "why": {
+    "1": "The time (heute) goes to the left of {e:nicht} – before heute it sounds like sondern morgen.",
+    "2": "The place (ins Büro) goes to the right of {e:nicht}: heute {e:nicht} ins Büro."
+   },
+   "react": "r02",
+   "pic": "plan",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pc0": null,
+       "pc1": null,
+       "pc2": null,
+       "pc3": null,
+       "pc4": null,
+       "psl": null,
+       "plant": null,
+       "pk": null
+      }
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -5.5,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": false,
+       "berger": false
+      }
+     },
+     {
+      "dim": 0
+     },
+     {
+      "set": {
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.25
+      ]
+     },
+     {
+      "prop": {
+       "pc0": {
+        "word": "Lena {v:kommt}",
+        "look": "paper",
+        "x": 0.663,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "pc1": {
+        "word": "heute",
+        "look": "paper",
+        "x": 1.004,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "psl": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.06,
+        "y": 1.46,
+        "d": -1.395,
+        "s": 0.41,
+        "glow": 1
+       },
+       "pc2": {
+        "word": "ins Büro",
+        "look": "wood",
+        "x": 1.577,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "psl": {
+        "x": 1.267,
+        "y": 1.16,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "pc0": {
+        "glow": 1
+       },
+       "pc1": {
+        "glow": 1
+       },
+       "psl": {
+        "glow": 1
+       },
+       "pc2": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "face": {
+       "huber": "smile",
+       "berger": "smile"
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.613,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 0.954,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.527,
+         "dur": 0.1
+        }
+       }
+      },
+      {
+       "wait": 0.11
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.713,
+         "dur": 0.12
+        },
+        "pc1": {
+         "x": 1.054,
+         "dur": 0.12
+        },
+        "pc2": {
+         "x": 1.627,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.13
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.663,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 1.004,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.577,
+         "dur": 0.1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p03",
+   "cue": "Negate the whole sentence: „Ich habe den Bericht gelesen.“",
+   "ok": [
+    "Ich habe den Bericht nicht gelesen"
+   ],
+   "end": ".",
+   "chips": [
+    "Ich",
+    "habe",
+    "den Bericht",
+    "nicht",
+    "gelesen"
+   ],
+   "bad": {
+    "Ich habe nicht den Bericht gelesen": "The definite object (den Bericht) goes on the left; {e:nicht} stands right before gelesen.",
+    "Ich habe den Bericht gelesen nicht": "The participle gelesen stays right at the end; {e:nicht} stands before it."
+   },
+   "hint": "Ich {v:habe} den Bericht {e:nicht} {t:gelesen}",
+   "react": [
+    "r03",
+    "r03b"
+   ],
+   "pic": "bericht",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pc0": null,
+       "pc1": null,
+       "pc2": null,
+       "pc3": null,
+       "pc4": null,
+       "psl": null,
+       "plant": null,
+       "pk": null
+      }
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -5.5,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": false,
+       "berger": false
+      }
+     },
+     {
+      "dim": 0
+     },
+     {
+      "set": {
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.25
+      ]
+     },
+     {
+      "prop": {
+       "pc0": {
+        "word": "Ich {v:habe}",
+        "look": "paper",
+        "x": 0.575,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "pc1": {
+        "word": "den Bericht",
+        "look": "paper",
+        "x": 0.98,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "psl": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.06,
+        "y": 1.46,
+        "d": -1.395,
+        "s": 0.41,
+        "glow": 1
+       },
+       "pc2": {
+        "word": "{t:gelesen}",
+        "look": "paper",
+        "x": 1.64,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "psl": {
+        "x": 1.338,
+        "y": 1.16,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "pc0": {
+        "glow": 1
+       },
+       "pc1": {
+        "glow": 1
+       },
+       "psl": {
+        "glow": 1
+       },
+       "pc2": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "face": {
+       "huber": "smile",
+       "berger": "smile"
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.525,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 0.93,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.59,
+         "dur": 0.1
+        }
+       }
+      },
+      {
+       "wait": 0.11
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.625,
+         "dur": 0.12
+        },
+        "pc1": {
+         "x": 1.03,
+         "dur": 0.12
+        },
+        "pc2": {
+         "x": 1.69,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.13
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.575,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 0.98,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.64,
+         "dur": 0.1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "act",
+   "kind": "choice",
+   "src": "p04",
+   "q": "„Herr Berger arbeitet ___ allein.“",
+   "options": [
+    "nicht gern",
+    "gern nicht"
+   ],
+   "right": 0,
+   "why": {
+    "1": "gern is the manner, so it stands to the right of {e:nicht}: {e:nicht} gern."
+   },
+   "react": [
+    "r04",
+    "r04b"
+   ],
+   "pic": "zusammen",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pc0": null,
+       "pc1": null,
+       "pc2": null,
+       "pc3": null,
+       "pc4": null,
+       "psl": null,
+       "plant": null,
+       "pk": null
+      }
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -5.5,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": false,
+       "berger": false
+      }
+     },
+     {
+      "dim": 0
+     },
+     {
+      "set": {
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.25
+      ]
+     },
+     {
+      "prop": {
+       "pc0": {
+        "word": "Herr Berger {v:arbeitet}",
+        "look": "paper",
+        "x": 0.743,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "psl": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.06,
+        "y": 1.46,
+        "d": -1.395,
+        "s": 0.41,
+        "glow": 1
+       },
+       "pc1": {
+        "word": "gern allein",
+        "look": "wood",
+        "x": 1.608,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "plant": null
+      }
+     },
+     {
+      "dim": 0
+     },
+     {
+      "sit": {
+       "berger": false
+      }
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "move": {
+       "psl": {
+        "x": 1.25,
+        "y": 1.16,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "pc0": {
+        "glow": 1
+       },
+       "psl": {
+        "glow": 1
+       },
+       "pc1": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "face": {
+       "huber": "smile",
+       "berger": "smile"
+      }
+     },
+     {
+      "walk": {
+       "berger": -0.78
+      }
+     },
+     {
+      "trig": {
+       "huber": "wave"
+      }
+     },
+     {
+      "face": {
+       "berger": "laugh",
+       "huber": "smile"
+      }
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "set": {
+        "door": 1
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "set": {
+        "door": 0
+       }
+      },
+      {
+       "sfx": "creak"
+      },
+      {
+       "place": {
+        "huber": {
+         "x": 2.05,
+         "d": 0.05,
+         "left": true,
+         "show": true
+        }
+       }
+      },
+      {
+       "sit": {
+        "berger": true
+       }
+      },
+      {
+       "dim": 0.22
+      },
+      {
+       "prop": {
+        "psl": {
+         "x": 1.608,
+         "y": 1.16
+        },
+        "pc1": {
+         "x": 1.25
+        },
+        "plant": {
+         "thing": "pflanze",
+         "x": -0.68,
+         "y": 0,
+         "d": 0.1,
+         "s": 1.08
+        }
+       }
+      },
+      {
+       "face": {
+        "berger": "sad"
+       }
+      },
+      {
+       "wait": 0.5
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p05",
+   "q": "Negate the whole statement: ___",
+   "options": [
+    "Er hat ihr die Datei gestern nicht geschickt.",
+    "Er hat nicht ihr die Datei gestern geschickt.",
+    "Er hat ihr nicht die Datei gestern geschickt."
+   ],
+   "right": 0,
+   "end": "",
+   "why": {
+    "1": "The pronoun (ihr), definite object (die Datei) and time (gestern) all stand to the left of {e:nicht}.",
+    "2": "die Datei and gestern also belong on the left of {e:nicht}, right up to geschickt."
+   },
+   "react": "r05",
+   "pic": "email",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pc0": null,
+       "pc1": null,
+       "pc2": null,
+       "pc3": null,
+       "pc4": null,
+       "psl": null,
+       "plant": null,
+       "pk": null
+      }
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -5.5,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": false,
+       "berger": false
+      }
+     },
+     {
+      "dim": 0
+     },
+     {
+      "set": {
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.25
+      ]
+     },
+     {
+      "prop": {
+       "pc0": {
+        "word": "Er {v:hat} ihr",
+        "look": "paper",
+        "x": 0.449,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "pc1": {
+        "word": "die Datei gestern",
+        "look": "paper",
+        "x": 0.98,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "psl": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.06,
+        "y": 1.46,
+        "d": -1.395,
+        "s": 0.41,
+        "glow": 1
+       },
+       "pc2": {
+        "word": "{t:geschickt}",
+        "look": "paper",
+        "x": 1.767,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "psl": {
+        "x": 1.432,
+        "y": 1.16,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "pc0": {
+        "glow": 1
+       },
+       "pc1": {
+        "glow": 1
+       },
+       "psl": {
+        "glow": 1
+       },
+       "pc2": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "face": {
+       "huber": "smile",
+       "berger": "smile"
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.399,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 0.93,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.717,
+         "dur": 0.1
+        }
+       }
+      },
+      {
+       "wait": 0.11
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.499,
+         "dur": 0.12
+        },
+        "pc1": {
+         "x": 1.03,
+         "dur": 0.12
+        },
+        "pc2": {
+         "x": 1.817,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.13
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.449,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 0.98,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.767,
+         "dur": 0.1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p06",
+   "cue": "Move only the word nicht: „Jonas konnte am Wochenende Klavier nicht üben.“",
+   "ok": [
+    "Jonas konnte am Wochenende nicht Klavier üben"
+   ],
+   "end": ".",
+   "chips": [
+    "Jonas",
+    "konnte",
+    "am Wochenende",
+    "nicht",
+    "Klavier",
+    "üben"
+   ],
+   "bad": {
+    "Jonas konnte am Wochenende Klavier nicht üben": "Klavier üben is a pair: {e:nicht} goes in front of the whole pair, never inside it.",
+    "Jonas konnte nicht am Wochenende Klavier üben": "am Wochenende (time) stays to the left of {e:nicht}."
+   },
+   "hint": "Jonas {v:konnte} am Wochenende {e:nicht} Klavier {t:üben}",
+   "react": [
+    "r06",
+    "r06b"
+   ],
+   "pic": "klavier",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pc0": null,
+       "pc1": null,
+       "pc2": null,
+       "pc3": null,
+       "pc4": null,
+       "psl": null,
+       "plant": null,
+       "pk": null
+      }
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -5.5,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": false,
+       "berger": false
+      }
+     },
+     {
+      "dim": 0
+     },
+     {
+      "set": {
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.25
+      ]
+     },
+     {
+      "prop": {
+       "pc0": {
+        "word": "Jonas {v:konnte}",
+        "look": "paper",
+        "x": 0.432,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "pc1": {
+        "word": "am Wochenende",
+        "look": "paper",
+        "x": 0.932,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "psl": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.06,
+        "y": 1.46,
+        "d": -1.395,
+        "s": 0.41,
+        "glow": 1
+       },
+       "pc2": {
+        "word": "Klavier",
+        "look": "wood",
+        "x": 1.615,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "pc3": {
+        "word": "{t:üben}",
+        "look": "paper",
+        "x": 1.894,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "psl": {
+        "x": 1.321,
+        "y": 1.16,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "pc0": {
+        "glow": 1
+       },
+       "pc1": {
+        "glow": 1
+       },
+       "psl": {
+        "glow": 1
+       },
+       "pc2": {
+        "glow": 1
+       },
+       "pc3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "face": {
+       "huber": "smile",
+       "berger": "smile"
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.382,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 0.882,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.565,
+         "dur": 0.1
+        },
+        "pc3": {
+         "x": 1.844,
+         "dur": 0.1
+        }
+       }
+      },
+      {
+       "wait": 0.11
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.482,
+         "dur": 0.12
+        },
+        "pc1": {
+         "x": 0.982,
+         "dur": 0.12
+        },
+        "pc2": {
+         "x": 1.665,
+         "dur": 0.12
+        },
+        "pc3": {
+         "x": 1.944,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.13
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.432,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 0.932,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.615,
+         "dur": 0.1
+        },
+        "pc3": {
+         "x": 1.894,
+         "dur": 0.1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p07",
+   "cue": "Move only the word nicht: „Frau Huber hat sich um die Post nicht gekümmert.“",
+   "ok": [
+    "Frau Huber hat sich nicht um die Post gekümmert"
+   ],
+   "end": ".",
+   "chips": [
+    "Frau Huber",
+    "hat",
+    "sich",
+    "nicht",
+    "um die Post",
+    "gekümmert"
+   ],
+   "bad": {
+    "Frau Huber hat sich um die Post nicht gekümmert": "um die Post belongs firmly to sich kümmern and goes to the right of {e:nicht}.",
+    "Frau Huber hat nicht sich um die Post gekümmert": "The pronoun sich goes to the left of {e:nicht}."
+   },
+   "hint": "Frau Huber {v:hat} sich {e:nicht} um die Post {t:gekümmert}",
+   "react": [
+    "r07",
+    "r07b"
+   ],
+   "pic": "post",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pc0": null,
+       "pc1": null,
+       "pc2": null,
+       "pc3": null,
+       "pc4": null,
+       "psl": null,
+       "plant": null,
+       "pk": null
+      }
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -5.5,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": false,
+       "berger": false
+      }
+     },
+     {
+      "dim": 0
+     },
+     {
+      "set": {
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.25
+      ]
+     },
+     {
+      "prop": {
+       "pc0": {
+        "word": "Frau Huber {v:hat} sich",
+        "look": "paper",
+        "x": 0.544,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "psl": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.06,
+        "y": 1.46,
+        "d": -1.395,
+        "s": 0.41,
+        "glow": 1
+       },
+       "pc1": {
+        "word": "um die Post",
+        "look": "wood",
+        "x": 1.393,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "pc2": {
+        "word": "{t:gekümmert}",
+        "look": "paper",
+        "x": 1.814,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "psl": {
+        "x": 1.036,
+        "y": 1.16,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "pc0": {
+        "glow": 1
+       },
+       "psl": {
+        "glow": 1
+       },
+       "pc1": {
+        "glow": 1
+       },
+       "pc2": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "face": {
+       "huber": "smile",
+       "berger": "smile"
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.494,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 1.343,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.764,
+         "dur": 0.1
+        }
+       }
+      },
+      {
+       "wait": 0.11
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.594,
+         "dur": 0.12
+        },
+        "pc1": {
+         "x": 1.443,
+         "dur": 0.12
+        },
+        "pc2": {
+         "x": 1.864,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.13
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.544,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 1.393,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.814,
+         "dur": 0.1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p08",
+   "cue": "Herr Berger asks: „Sind Sie am Freitag nach Wien gefahren?“ Answer with „Nein, ich“ and negate the whole statement.",
+   "ok": [
+    "Nein, ich bin am Freitag nicht nach Wien gefahren"
+   ],
+   "end": ".",
+   "chips": [
+    "Nein,",
+    "ich",
+    "bin",
+    "am Freitag",
+    "nicht",
+    "nach Wien",
+    "gefahren"
+   ],
+   "bad": {
+    "Nein, ich bin nicht am Freitag nach Wien gefahren": "The time (am Freitag) goes left of {e:nicht}, the place (nach Wien) right.",
+    "Nein, ich bin am Freitag nach Wien nicht gefahren": "The direction nach Wien stands to the right of {e:nicht}: {e:nicht} nach Wien gefahren."
+   },
+   "hint": "Nein, ich {v:bin} am Freitag {e:nicht} nach Wien {t:gefahren}",
+   "react": "r08",
+   "pic": "fahrplan",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pc0": null,
+       "pc1": null,
+       "pc2": null,
+       "pc3": null,
+       "pc4": null,
+       "psl": null,
+       "plant": null,
+       "pk": null
+      }
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -5.5,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": false,
+       "berger": false
+      }
+     },
+     {
+      "dim": 0
+     },
+     {
+      "set": {
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.25
+      ]
+     },
+     {
+      "prop": {
+       "pc0": {
+        "word": "Nein, ich {v:bin}",
+        "look": "paper",
+        "x": 0.385,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "pc1": {
+        "word": "am Freitag",
+        "look": "paper",
+        "x": 0.853,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "psl": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.06,
+        "y": 1.46,
+        "d": -1.395,
+        "s": 0.41,
+        "glow": 1
+       },
+       "pc2": {
+        "word": "nach Wien",
+        "look": "wood",
+        "x": 1.521,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "pc3": {
+        "word": "{t:gefahren}",
+        "look": "paper",
+        "x": 1.894,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "psl": {
+        "x": 1.195,
+        "y": 1.16,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "pc0": {
+        "glow": 1
+       },
+       "pc1": {
+        "glow": 1
+       },
+       "psl": {
+        "glow": 1
+       },
+       "pc2": {
+        "glow": 1
+       },
+       "pc3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "face": {
+       "huber": "smile",
+       "berger": "smile"
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.335,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 0.803,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.471,
+         "dur": 0.1
+        },
+        "pc3": {
+         "x": 1.844,
+         "dur": 0.1
+        }
+       }
+      },
+      {
+       "wait": 0.11
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.435,
+         "dur": 0.12
+        },
+        "pc1": {
+         "x": 0.903,
+         "dur": 0.12
+        },
+        "pc2": {
+         "x": 1.571,
+         "dur": 0.12
+        },
+        "pc3": {
+         "x": 1.944,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.13
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.385,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 0.853,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.521,
+         "dur": 0.1
+        },
+        "pc3": {
+         "x": 1.894,
+         "dur": 0.1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p09",
+   "q": "„Frau Huber bringt den Kuchen nicht morgen, sondern übermorgen.“ What is being negated here? ___",
+   "options": [
+    "die Zeit",
+    "der Kuchen",
+    "die ganze Aussage"
+   ],
+   "right": 0,
+   "end": "",
+   "why": {
+    "1": "{e:nicht} stands right before morgen, not before den Kuchen.",
+    "2": "With {e:nicht} morgen, sondern übermorgen, only the time is negated (partial negation)."
+   },
+   "react": [
+    "r09",
+    "r09b"
+   ],
+   "pic": "kuchen",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pc0": null,
+       "pc1": null,
+       "pc2": null,
+       "pc3": null,
+       "pc4": null,
+       "psl": null,
+       "plant": null,
+       "pk": null
+      }
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -5.5,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": false,
+       "berger": false
+      }
+     },
+     {
+      "dim": 0
+     },
+     {
+      "set": {
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.25
+      ]
+     },
+     {
+      "prop": {
+       "pc0": {
+        "word": "den Kuchen",
+        "look": "paper",
+        "x": 0.473,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "psl": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.06,
+        "y": 1.46,
+        "d": -1.395,
+        "s": 0.41,
+        "glow": 1
+       },
+       "pc1": {
+        "word": "morgen,",
+        "look": "paper",
+        "x": 1.11,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "pc2": {
+        "word": "sondern übermorgen",
+        "look": "paper",
+        "x": 1.6,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "psl": {
+        "x": 0.815,
+        "y": 1.16,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "pc0": {
+        "glow": 1
+       },
+       "psl": {
+        "glow": 1
+       },
+       "pc1": {
+        "glow": 1
+       },
+       "pc2": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "face": {
+       "huber": "smile",
+       "berger": "smile"
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.423,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 1.06,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.55,
+         "dur": 0.1
+        }
+       }
+      },
+      {
+       "wait": 0.11
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.523,
+         "dur": 0.12
+        },
+        "pc1": {
+         "x": 1.16,
+         "dur": 0.12
+        },
+        "pc2": {
+         "x": 1.65,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.13
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.473,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 1.11,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.6,
+         "dur": 0.1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p10",
+   "cue": "Herr Berger says: „Lena fährt am Montag nach Wien.“ But she’s going to Berlin. Correct him with nicht … sondern.",
+   "ok": [
+    "Lena fährt am Montag nicht nach Wien, sondern nach Berlin",
+    "Nein, Lena fährt am Montag nicht nach Wien, sondern nach Berlin",
+    "Sie fährt am Montag nicht nach Wien, sondern nach Berlin",
+    "Nein, sie fährt am Montag nicht nach Wien, sondern nach Berlin"
+   ],
+   "end": ".",
+   "chips": [
+    "Lena",
+    "fährt",
+    "am Montag",
+    "nicht",
+    "nach Wien,",
+    "sondern",
+    "nach Berlin"
+   ],
+   "bad": {
+    "Lena fährt nicht am Montag nach Wien, sondern nach Berlin": "You are correcting the city, not the day: {e:nicht} nach Wien, sondern nach Berlin.",
+    "Lena fährt am Montag nicht nach Wien sondern nach Berlin": "Almost! Put a comma before sondern."
+   },
+   "hint": "Lena {v:fährt} am Montag {e:nicht} nach Wien, sondern nach Berlin",
+   "react": "r10",
+   "pic": "karte",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pc0": null,
+       "pc1": null,
+       "pc2": null,
+       "pc3": null,
+       "pc4": null,
+       "psl": null,
+       "plant": null,
+       "pk": null
+      }
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -5.5,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": false,
+       "berger": false
+      }
+     },
+     {
+      "dim": 0
+     },
+     {
+      "set": {
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.25
+      ]
+     },
+     {
+      "prop": {
+       "pc0": {
+        "word": "Lena {v:fährt} am Montag",
+        "look": "paper",
+        "x": 0.41,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "psl": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.06,
+        "y": 1.46,
+        "d": -1.395,
+        "s": 0.41,
+        "glow": 1
+       },
+       "pc1": {
+        "word": "nach Wien,",
+        "look": "wood",
+        "x": 1.26,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "pc2": {
+        "word": "sondern nach Berlin",
+        "look": "wood",
+        "x": 1.814,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "psl": {
+        "x": 0.918,
+        "y": 1.16,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "pc0": {
+        "glow": 1
+       },
+       "psl": {
+        "glow": 1
+       },
+       "pc1": {
+        "glow": 1
+       },
+       "pc2": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "face": {
+       "huber": "smile",
+       "berger": "smile"
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.36,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 1.21,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.764,
+         "dur": 0.1
+        }
+       }
+      },
+      {
+       "wait": 0.11
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.46,
+         "dur": 0.12
+        },
+        "pc1": {
+         "x": 1.31,
+         "dur": 0.12
+        },
+        "pc2": {
+         "x": 1.864,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.13
+      },
+      {
+       "move": {
+        "pc0": {
+         "x": 0.41,
+         "dur": 0.1
+        },
+        "pc1": {
+         "x": 1.26,
+         "dur": 0.1
+        },
+        "pc2": {
+         "x": 1.814,
+         "dur": 0.1
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "acts": [
+  {
+   "name": "Monday morning at the office",
+   "cast": [
+    "huber",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -2.25,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "set": {
+       "clock": 510,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "wb": {
+        "thing": "whiteboard",
+        "x": 1.1,
+        "y": 0.97,
+        "d": -1.43,
+        "s": 1
+       },
+       "km": {
+        "thing": "kaffeemaschine",
+        "x": 4.1,
+        "y": 0.64,
+        "d": -0.95,
+        "s": 0.96
+       },
+       "ph": {
+        "thing": "handy",
+        "on": "huber",
+        "x": -0.08,
+        "y": 1.42,
+        "d": 0.04,
+        "s": 1.05
+       },
+       "cup": {
+        "thing": "tasse",
+        "on": "berger",
+        "x": 0.22,
+        "y": 0.98,
+        "d": 0.05,
+        "s": 1.05
+       },
+       "hdr": {
+        "word": "Wochenplan",
+        "look": "paper",
+        "x": 1.1,
+        "y": 1.66,
+        "d": -1.415,
+        "s": 0.46
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Herr Berger",
+        {
+         "walk": {
+          "berger": -1.22
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "berger": "wave"
+      }
+     },
+     {
+      "say": "b01"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "ph": null
+      }
+     },
+     {
+      "face": {
+       "huber": "sad"
+      }
+     },
+     {
+      "say": "h01"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "berger": "think"
+      }
+     },
+     {
+      "say": "b02"
+     }
+    ],
+    [
+     {
+      "say": "h02"
+     }
+    ],
+    [
+     {
+      "face": {
+       "berger": "surprised"
+      }
+     },
+     {
+      "trig": {
+       "berger": "point"
+      }
+     },
+     {
+      "say": "b03"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "hdr": null,
+       "r1a": {
+        "word": "Lena {v:kommt}",
+        "look": "paper",
+        "x": 0.644,
+        "y": 1.38,
+        "d": -1.415,
+        "s": 0.43,
+        "glow": 0
+       },
+       "r1b": {
+        "word": "heute",
+        "look": "paper",
+        "x": 1,
+        "y": 1.38,
+        "d": -1.415,
+        "s": 0.43,
+        "glow": 0
+       },
+       "r1n": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.08,
+        "y": 1.38,
+        "d": -1.405,
+        "s": 0.43,
+        "glow": 1
+       },
+       "r1c": {
+        "word": "ins Büro",
+        "look": "wood",
+        "x": 1.598,
+        "y": 1.38,
+        "d": -1.415,
+        "s": 0.43,
+        "glow": 0
+       },
+       "r2a": {
+        "word": "Er {v:hat}",
+        "look": "paper",
+        "x": 0.519,
+        "y": 1.1,
+        "d": -1.415,
+        "s": 0.43,
+        "glow": 0
+       },
+       "r2b": {
+        "word": "ihn gestern",
+        "look": "paper",
+        "x": 0.909,
+        "y": 1.1,
+        "d": -1.415,
+        "s": 0.43,
+        "glow": 0
+       },
+       "r2n": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.08,
+        "y": 1.1,
+        "d": -1.405,
+        "s": 0.43,
+        "glow": 1
+       },
+       "r2c": {
+        "word": "{t:geschickt}",
+        "look": "paper",
+        "x": 1.631,
+        "y": 1.1,
+        "d": -1.415,
+        "s": 0.43,
+        "glow": 0
+       },
+       "r3n": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.08,
+        "y": 0.82,
+        "d": -1.405,
+        "s": 0.41,
+        "glow": 1
+       },
+       "r3a": {
+        "word": "Jonas",
+        "look": "paper",
+        "x": 0.705,
+        "y": 0.82,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "r3b": {
+        "word": "{v:sollte} schicken,",
+        "look": "paper",
+        "x": 1.141,
+        "y": 0.82,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "r3c": {
+        "word": "sondern ich",
+        "look": "paper",
+        "x": 1.672,
+        "y": 0.82,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Three times",
+        {
+         "move": {
+          "r1n": {
+           "x": 1.275,
+           "dur": 0.7
+          }
+         }
+        }
+       ],
+       [
+        "Three times",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "different place",
+        {
+         "move": {
+          "r2n": {
+           "x": 1.282,
+           "dur": 0.7
+          }
+         }
+        }
+       ],
+       [
+        "different place",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "last time",
+        {
+         "move": {
+          "r3n": {
+           "x": 0.442,
+           "dur": 0.55
+          }
+         }
+        }
+       ],
+       [
+        "last time",
+        {
+         "prop": {
+          "r3a": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "last time",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Negating the whole statement",
+   "cast": [
+    "huber",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": 3.55,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "set": {
+       "clock": 525,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       3.65,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "wb": {
+        "thing": "whiteboard",
+        "x": 1.1,
+        "y": 0.97,
+        "d": -1.43,
+        "s": 1
+       },
+       "km": {
+        "thing": "kaffeemaschine",
+        "x": 4.1,
+        "y": 0.64,
+        "d": -0.95,
+        "s": 0.96
+       }
+      }
+     },
+     {
+      "trig": {
+       "berger": "point"
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.25
+     },
+     {
+      "trig": {
+       "berger": "point"
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "face": {
+       "berger": "sad"
+      }
+     },
+     {
+      "say": "b04"
+     }
+    ],
+    [
+     {
+      "place": {
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.6
+      ]
+     },
+     {
+      "prop": {
+       "k0": {
+        "word": "Die Kaffeemaschine",
+        "look": "paper",
+        "x": 0.676,
+        "y": 1.24,
+        "d": -1.415,
+        "s": 0.46,
+        "glow": 0
+       },
+       "k1": {
+        "word": "{v:funktioniert}",
+        "look": "paper",
+        "x": 1.32,
+        "y": 1.24,
+        "d": -1.415,
+        "s": 0.46,
+        "glow": 0
+       },
+       "kn": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.1,
+        "y": 1.24,
+        "d": -1.405,
+        "s": 0.46,
+        "glow": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "slider",
+        {
+         "move": {
+          "kn": {
+           "x": 1.744,
+           "dur": 0.8
+          }
+         }
+        }
+       ],
+       [
+        "very end",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "ph": {
+        "thing": "handy",
+        "on": "huber",
+        "x": 0.2,
+        "y": 1.05,
+        "d": 0.04,
+        "s": 1.05
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "say": "h03"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "ph": null,
+       "b0": {
+        "word": "Ich {v:habe}",
+        "look": "paper",
+        "x": 0.529,
+        "y": 0.9,
+        "d": -1.415,
+        "s": 0.45,
+        "glow": 0
+       },
+       "b1": {
+        "word": "den Bericht",
+        "look": "paper",
+        "x": 0.97,
+        "y": 0.9,
+        "d": -1.415,
+        "s": 0.45,
+        "glow": 0
+       },
+       "bn": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.1,
+        "y": 0.9,
+        "d": -1.405,
+        "s": 0.45,
+        "glow": 1
+       },
+       "b2": {
+        "word": "{t:gelesen}",
+        "look": "paper",
+        "x": 1.688,
+        "y": 0.9,
+        "d": -1.415,
+        "s": 0.45,
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "second verb part",
+        {
+         "move": {
+          "bn": {
+           "x": 1.359,
+           "dur": 0.75
+          }
+         }
+        }
+       ],
+       [
+        "right before",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e06"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "The border in the middle",
+   "cast": [
+    "huber",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "set": {
+       "clock": 545,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "wb": {
+        "thing": "whiteboard",
+        "x": 1.1,
+        "y": 0.97,
+        "d": -1.43,
+        "s": 1
+       },
+       "km": {
+        "thing": "kaffeemaschine",
+        "x": 4.1,
+        "y": 0.64,
+        "d": -0.95,
+        "s": 0.96
+       },
+       "midLine": {
+        "word": "",
+        "look": "slot",
+        "w": 0.04,
+        "x": 1.1,
+        "y": 1.42,
+        "d": -1.415,
+        "s": 0.9,
+        "glow": 1,
+        "show": false
+       },
+       "hdL": {
+        "word": "bekannt",
+        "look": "paper",
+        "x": 0.54,
+        "y": 1.62,
+        "d": -1.415,
+        "s": 0.44,
+        "show": false
+       },
+       "hdR": {
+        "word": "wie? wo? Verbgefährte",
+        "look": "wood",
+        "x": 1.6600000000000001,
+        "y": 1.62,
+        "d": -1.415,
+        "s": 0.4,
+        "show": false
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "cues": [
+       [
+        "border",
+        {
+         "prop": {
+          "midLine": {
+           "show": true
+          }
+         }
+        }
+       ],
+       [
+        "left of nicht",
+        {
+         "prop": {
+          "hdL": {
+           "show": true
+          },
+          "hdR": {
+           "show": true
+          }
+         }
+        }
+       ],
+       [
+        "left of nicht",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e07"
+     }
+    ],
+    [
+     {
+      "say": "h04"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "m0": {
+        "word": "Ich {v:habe}",
+        "look": "paper",
+        "x": 0.122,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.342,
+        "glow": 0
+       },
+       "m1": {
+        "word": "{d:Ihnen}",
+        "look": "paper",
+        "x": 0.394,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.342,
+        "glow": 0
+       },
+       "m2": {
+        "word": "die Rechnung",
+        "look": "paper",
+        "x": 0.711,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.342,
+        "glow": 0
+       },
+       "m3": {
+        "word": "gestern",
+        "look": "paper",
+        "x": 1.047,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.342,
+        "glow": 0
+       },
+       "m4": {
+        "word": "wegen der Panne",
+        "look": "paper",
+        "x": 1.423,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.342,
+        "glow": 0
+       },
+       "mn": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.08,
+        "y": 1.12,
+        "d": -1.405,
+        "s": 0.342,
+        "glow": 1
+       },
+       "m5": {
+        "word": "{t:geschickt}",
+        "look": "paper",
+        "x": 2.065,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.342,
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "glides",
+        {
+         "move": {
+          "mn": {
+           "x": 1.78,
+           "dur": 0.8
+          }
+         }
+        }
+       ],
+       [
+        "glides",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "berger": "point"
+      }
+     },
+     {
+      "say": "b05"
+     }
+    ],
+    [
+     {
+      "say": "h05"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "m0": null,
+       "m1": null,
+       "m2": null,
+       "m3": null,
+       "m4": null,
+       "mn": null,
+       "m5": null,
+       "j0": {
+        "word": "Die Jacke",
+        "look": "paper",
+        "x": 0.641,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.45,
+        "glow": 0
+       },
+       "j1": {
+        "word": "{v:gehört}",
+        "look": "paper",
+        "x": 1.013,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.45,
+        "glow": 0
+       },
+       "j2": {
+        "word": "{d:Jonas}",
+        "look": "paper",
+        "x": 1.324,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.45,
+        "glow": 0
+       },
+       "jn": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 1.619,
+        "y": 1.12,
+        "d": -1.405,
+        "s": 0.45,
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "j0": null,
+       "j1": null,
+       "j2": null,
+       "jn": null
+      }
+     },
+     {
+      "say": "b06"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "l0": {
+        "word": "Lena {v:kommt}",
+        "look": "paper",
+        "x": 0.367,
+        "y": 0.8,
+        "d": -1.415,
+        "s": 0.38,
+        "glow": 0
+       },
+       "l1": {
+        "word": "heute",
+        "look": "paper",
+        "x": 0.686,
+        "y": 0.8,
+        "d": -1.415,
+        "s": 0.38,
+        "glow": 0
+       },
+       "l2": {
+        "word": "wegen der Erkältung",
+        "look": "paper",
+        "x": 1.129,
+        "y": 0.8,
+        "d": -1.415,
+        "s": 0.38,
+        "glow": 0
+       },
+       "ln": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.08,
+        "y": 0.8,
+        "d": -1.405,
+        "s": 0.38,
+        "glow": 1
+       },
+       "l3": {
+        "word": "ins Büro",
+        "look": "wood",
+        "x": 1.87,
+        "y": 0.8,
+        "d": -1.415,
+        "s": 0.38,
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "bumps",
+        {
+         "move": {
+          "ln": {
+           "x": 1.64,
+           "dur": 0.65
+          }
+         }
+        }
+       ],
+       [
+        "bumps",
+        {
+         "sfx": "slip"
+        }
+       ],
+       [
+        "bumps",
+        {
+         "move": {
+          "ln": {
+           "x": 1.58,
+           "dur": 0.22
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "l0": null,
+       "l1": null,
+       "l2": null,
+       "ln": null,
+       "l3": null,
+       "tk0": {
+        "word": "te",
+        "look": "paper",
+        "x": 0.657,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.5,
+        "glow": 0
+       },
+       "tk1": {
+        "word": "ka",
+        "look": "paper",
+        "x": 0.845,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.5,
+        "glow": 0
+       },
+       "tkn": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 1.1,
+        "y": 1.12,
+        "d": -1.405,
+        "s": 0.5,
+        "glow": 1
+       },
+       "tk2": {
+        "word": "mo",
+        "look": "wood",
+        "x": 1.355,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.5,
+        "glow": 0
+       },
+       "tk3": {
+        "word": "lo",
+        "look": "wood",
+        "x": 1.543,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.5,
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "tekamolo",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e11"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "The Verbgefährte goes right",
+   "cast": [
+    "huber",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "set": {
+       "clock": 575,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "wb": {
+        "thing": "whiteboard",
+        "x": 1.1,
+        "y": 0.97,
+        "d": -1.43,
+        "s": 1
+       },
+       "km": {
+        "thing": "kaffeemaschine",
+        "x": 4.1,
+        "y": 0.64,
+        "d": -0.95,
+        "s": 0.96
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "think"
+      }
+     },
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "v0": {
+        "word": "Herr Weber {v:kann}",
+        "look": "paper",
+        "x": 0.417,
+        "y": 1.24,
+        "d": -1.415,
+        "s": 0.39,
+        "glow": 0
+       },
+       "v1": {
+        "word": "wegen seines Arms",
+        "look": "paper",
+        "x": 0.998,
+        "y": 1.24,
+        "d": -1.415,
+        "s": 0.39,
+        "glow": 0
+       },
+       "vn": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.08,
+        "y": 1.24,
+        "d": -1.405,
+        "s": 0.39,
+        "glow": 1
+       },
+       "v2": {
+        "word": "Auto",
+        "look": "wood",
+        "x": 1.667,
+        "y": 1.24,
+        "d": -1.415,
+        "s": 0.39,
+        "glow": 1
+       },
+       "v3": {
+        "word": "{t:fahren}",
+        "look": "paper",
+        "x": 1.918,
+        "y": 1.24,
+        "d": -1.415,
+        "s": 0.39,
+        "glow": 1
+       },
+       "z0": {
+        "word": "Sie {v:waren}",
+        "look": "paper",
+        "x": 0.481,
+        "y": 0.88,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "z1": {
+        "word": "mit dem Bericht",
+        "look": "paper",
+        "x": 0.964,
+        "y": 0.88,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 0
+       },
+       "zn": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.08,
+        "y": 0.88,
+        "d": -1.405,
+        "s": 0.41,
+        "glow": 1
+       },
+       "z2": {
+        "word": "{t:zufrieden}",
+        "look": "wood",
+        "x": 1.719,
+        "y": 0.88,
+        "d": -1.415,
+        "s": 0.41,
+        "glow": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Auto",
+        {
+         "move": {
+          "vn": {
+           "x": 1.43,
+           "dur": 0.7
+          }
+         }
+        }
+       ],
+       [
+        "Auto",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "zufrieden",
+        {
+         "move": {
+          "zn": {
+           "x": 1.385,
+           "dur": 0.7
+          }
+         }
+        }
+       ],
+       [
+        "zufrieden",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "h06"
+     }
+    ],
+    [
+     {
+      "say": "b07"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "v0": null,
+       "v1": null,
+       "vn": null,
+       "v2": null,
+       "v3": null,
+       "z0": null,
+       "z1": null,
+       "zn": null,
+       "z2": null,
+       "u0": {
+        "word": "Ich {v:kümmere}",
+        "look": "paper",
+        "x": 0.455,
+        "y": 1.08,
+        "d": -1.415,
+        "s": 0.39,
+        "glow": 0
+       },
+       "u1": {
+        "word": "mich",
+        "look": "paper",
+        "x": 0.781,
+        "y": 1.08,
+        "d": -1.415,
+        "s": 0.39,
+        "glow": 0.8
+       },
+       "u2": {
+        "word": "heute",
+        "look": "paper",
+        "x": 1.01,
+        "y": 1.08,
+        "d": -1.415,
+        "s": 0.39,
+        "glow": 0
+       },
+       "un": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 1.262,
+        "y": 1.08,
+        "d": -1.405,
+        "s": 0.39,
+        "glow": 1
+       },
+       "u3": {
+        "word": "um alte Berichte",
+        "look": "wood",
+        "x": 1.679,
+        "y": 1.08,
+        "d": -1.415,
+        "s": 0.39,
+        "glow": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "mich",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e13"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Negating just one part",
+   "cast": [
+    "huber",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "set": {
+       "clock": 615,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "wb": {
+        "thing": "whiteboard",
+        "x": 1.1,
+        "y": 0.97,
+        "d": -1.43,
+        "s": 1
+       },
+       "km": {
+        "thing": "kaffeemaschine",
+        "x": 4.1,
+        "y": 0.64,
+        "d": -0.95,
+        "s": 0.96
+       },
+       "box": {
+        "thing": "kuchenkarton",
+        "on": "huber",
+        "x": 0.24,
+        "y": 0.96,
+        "d": 0.05,
+        "s": 1
+       },
+       "cup": {
+        "thing": "tasse",
+        "on": "berger",
+        "x": 0.2,
+        "y": 1.32,
+        "d": 0.05,
+        "s": 1.05
+       },
+       "c0": {
+        "word": "Ich",
+        "look": "paper",
+        "x": 0.348,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "c1": {
+        "word": "{v:bringe} Ihnen",
+        "look": "paper",
+        "x": 0.682,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "c2": {
+        "word": "morgen",
+        "look": "paper",
+        "x": 1.062,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "c3": {
+        "word": "den Kuchen",
+        "look": "paper",
+        "x": 1.403,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "c4": {
+        "word": "ins Büro",
+        "look": "wood",
+        "x": 1.776,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "cn": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "glow": 1,
+        "x": 0.08,
+        "y": 1.38,
+        "d": -1.4000000000000001,
+        "s": 0.42
+       }
+      }
+     },
+     {
+      "face": {
+       "huber": "smile"
+      }
+     },
+     {
+      "say": "h07"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "single part",
+        {
+         "move": {
+          "cn": {
+           "x": 0.682,
+           "y": 1.36,
+           "dur": 0.35
+          },
+          "c1": {
+           "s": 0.488,
+           "glow": 1,
+           "dur": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "single part",
+        {
+         "morph": {
+          "c1": {
+           "to": "sondern dem Team",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "wherever",
+        {
+         "move": {
+          "cn": {
+           "x": 1.776,
+           "y": 1.36,
+           "dur": 0.4
+          },
+          "c1": {
+           "s": 0.4,
+           "glow": 0,
+           "dur": 0.25
+          },
+          "c4": {
+           "s": 0.488,
+           "glow": 1,
+           "dur": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "wherever",
+        {
+         "morph": {
+          "c4": {
+           "to": "sondern nach Hause",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "c0": {
+        "word": "Ich",
+        "look": "paper",
+        "x": 0.348,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "c1": {
+        "word": "{v:bringe} Ihnen",
+        "look": "paper",
+        "x": 0.682,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "c2": {
+        "word": "morgen",
+        "look": "paper",
+        "x": 1.062,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "c3": {
+        "word": "den Kuchen",
+        "look": "paper",
+        "x": 1.403,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "c4": {
+        "word": "ins Büro",
+        "look": "wood",
+        "x": 1.776,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "cn": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "glow": 1,
+        "x": 0.348,
+        "y": 1.36,
+        "d": -1.4000000000000001,
+        "s": 0.42
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Nicht ich",
+        {
+         "move": {
+          "c0": {
+           "s": 0.5,
+           "glow": 1,
+           "dur": 0.28
+          }
+         }
+        }
+       ],
+       [
+        "Herr Berger",
+        {
+         "morph": {
+          "c0": {
+           "to": "sondern Herr Berger",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "Herr Berger",
+        {
+         "face": {
+          "berger": "surprised"
+         }
+        }
+       ],
+       [
+        "Herr Berger",
+        {
+         "move": {
+          "cup": {
+           "y": 0.94,
+           "dur": 0.2
+          }
+         }
+        }
+       ],
+       [
+        "nicht morgen",
+        {
+         "move": {
+          "cn": {
+           "x": 1.062,
+           "y": 1.36,
+           "dur": 0.35
+          },
+          "c0": {
+           "s": 0.4,
+           "glow": 0,
+           "dur": 0.2
+          },
+          "c2": {
+           "s": 0.5,
+           "glow": 1,
+           "dur": 0.28
+          }
+         }
+        }
+       ],
+       [
+        "übermorgen",
+        {
+         "morph": {
+          "c2": {
+           "to": "sondern übermorgen",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "nicht den Kuchen",
+        {
+         "move": {
+          "cn": {
+           "x": 1.403,
+           "y": 1.36,
+           "dur": 0.35
+          },
+          "c2": {
+           "s": 0.4,
+           "glow": 0,
+           "dur": 0.2
+          },
+          "c3": {
+           "s": 0.5,
+           "glow": 1,
+           "dur": 0.28
+          }
+         }
+        }
+       ],
+       [
+        "Torte",
+        {
+         "morph": {
+          "c3": {
+           "to": "sondern die Torte",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "face": {
+       "berger": "smile"
+      }
+     },
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "c0": {
+        "word": "Ich",
+        "look": "paper",
+        "x": 0.348,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "c1": {
+        "word": "{v:bringe} Ihnen",
+        "look": "paper",
+        "x": 0.682,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "c2": {
+        "word": "morgen",
+        "look": "paper",
+        "x": 1.062,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "c3": {
+        "word": "den Kuchen",
+        "look": "paper",
+        "x": 1.403,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "c4": {
+        "word": "ins Büro",
+        "look": "wood",
+        "x": 1.776,
+        "y": 1.05,
+        "d": -1.415,
+        "s": 0.4,
+        "glow": 0
+       },
+       "cn": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "glow": 1,
+        "x": 1.776,
+        "y": 1.36,
+        "d": -1.4000000000000001,
+        "s": 0.42
+       }
+      }
+     },
+     {
+      "move": {
+       "c4": {
+        "s": 0.488,
+        "glow": 1,
+        "dur": 0.3
+       }
+      }
+     },
+     {
+      "morph": {
+       "c4": {
+        "to": "sondern zu Lena",
+        "fx": "flip"
+       }
+      }
+     },
+     {
+      "say": "h08"
+     }
+    ],
+    [
+     {
+      "say": "e17"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Tips & typical mistakes",
+   "cast": [
+    "huber",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "huber": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -0.55,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true
+      }
+     },
+     {
+      "set": {
+       "clock": 750,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.35,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "wb": {
+        "thing": "whiteboard",
+        "x": 1.1,
+        "y": 0.97,
+        "d": -1.43,
+        "s": 1
+       },
+       "km": {
+        "thing": "kaffeemaschine",
+        "x": 4.1,
+        "y": 0.64,
+        "d": -0.95,
+        "s": 0.96
+       },
+       "tea1": {
+        "thing": "tasse",
+        "x": -1.62,
+        "y": 0.76,
+        "d": 0.26,
+        "s": 1
+       },
+       "tea2": {
+        "thing": "tasse",
+        "x": -0.95,
+        "y": 0.76,
+        "d": 0.26,
+        "s": 1
+       },
+       "w0": {
+        "word": "Ich {v:bin}",
+        "look": "paper",
+        "x": 0.403,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.38,
+        "glow": 0
+       },
+       "wn": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.686,
+        "y": 1.16,
+        "d": -1.405,
+        "s": 0.38,
+        "glow": 1
+       },
+       "w1": {
+        "word": "am Wochenende",
+        "look": "paper",
+        "x": 1.049,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.38,
+        "glow": 1
+       },
+       "w2": {
+        "word": "ins Büro",
+        "look": "wood",
+        "x": 1.448,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.38,
+        "glow": 0
+       },
+       "w3": {
+        "word": "{t:gekommen}",
+        "look": "paper",
+        "x": 1.782,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 0.38,
+        "glow": 0
+       }
+      }
+     },
+     {
+      "sfx": "slip"
+     },
+     {
+      "say": "b08"
+     }
+    ],
+    [
+     {
+      "face": {
+       "huber": "surprised"
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 1.2
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "the time",
+        {
+         "move": {
+          "w1": {
+           "x": 0.795,
+           "glow": 0,
+           "dur": 0.55
+          },
+          "wn": {
+           "x": 1.158,
+           "dur": 0.55
+          }
+         }
+        }
+       ],
+       [
+        "the time",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "face": {
+       "huber": "smile"
+      }
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "face": {
+       "berger": "smile"
+      }
+     },
+     {
+      "say": "b09"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": null,
+       "wn": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "p0": {
+        "word": "am Wochenende",
+        "look": "paper",
+        "x": 0.677,
+        "y": 1.14,
+        "d": -1.415,
+        "s": 0.42,
+        "glow": 0
+       },
+       "p1": {
+        "word": "Klavier",
+        "look": "wood",
+        "x": 1.098,
+        "y": 1.14,
+        "d": -1.415,
+        "s": 0.42,
+        "glow": 0
+       },
+       "pn": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 1.399,
+        "y": 1.14,
+        "d": -1.405,
+        "s": 0.42,
+        "glow": 1
+       },
+       "p2": {
+        "word": "{t:üben}",
+        "look": "paper",
+        "x": 1.66,
+        "y": 1.14,
+        "d": -1.415,
+        "s": 0.42,
+        "glow": 0
+       }
+      }
+     },
+     {
+      "sfx": "slip"
+     },
+     {
+      "line": {
+       "id": "h09",
+       "pic": "klavier"
+      }
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Klavier",
+        {
+         "move": {
+          "pn": {
+           "x": 1.074,
+           "dur": 0.55
+          },
+          "p1": {
+           "x": 1.375,
+           "glow": 1,
+           "dur": 0.55
+          },
+          "p2": {
+           "x": 1.66,
+           "glow": 1,
+           "dur": 0.55
+          }
+         }
+        }
+       ],
+       [
+        "Klavier",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "say": "e20"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [
+    "huber",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": false
+      }
+     },
+     {
+      "set": {
+       "clock": 780,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "wb": {
+        "thing": "whiteboard",
+        "x": 1.1,
+        "y": 0.97,
+        "d": -1.43,
+        "s": 1
+       },
+       "km": {
+        "thing": "kaffeemaschine",
+        "x": 4.1,
+        "y": 0.64,
+        "d": -0.95,
+        "s": 0.96
+       },
+       "hs": {
+        "pic": "hafenstadt",
+        "x": 1.1,
+        "y": 1.16,
+        "d": -1.415,
+        "s": 1.12
+       },
+       "post": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 1.1,
+        "y": 1,
+        "d": -1.395,
+        "s": 0.5,
+        "glow": 1,
+        "show": false
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "nicht",
+        {
+         "prop": {
+          "post": {
+           "show": true
+          }
+         }
+        }
+       ],
+       [
+        "nicht",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e21"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Summary",
+   "cast": [
+    "huber",
+    "berger"
+   ],
+   "need": [
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "huber": {
+        "x": 2.25,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": 2.95,
+        "d": 0.04,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": -5.6,
+        "d": -0.25,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "set": {
+       "clock": 870,
+       "page": 0,
+       "press": 0,
+       "door": 1
+      }
+     },
+     {
+      "sfx": "creak"
+     },
+     {
+      "cam": [
+       2.65,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "wb": {
+        "thing": "whiteboard",
+        "x": 1.1,
+        "y": 0.97,
+        "d": -1.43,
+        "s": 1
+       },
+       "km": {
+        "thing": "kaffeemaschine",
+        "x": 4.1,
+        "y": 0.64,
+        "d": -0.95,
+        "s": 0.96
+       },
+       "kaf": {
+        "pic": "kaffee",
+        "x": 4.02,
+        "y": 1.52,
+        "d": -0.88,
+        "s": 0.72,
+        "show": false
+       }
+      }
+     },
+     {
+      "walk": {
+       "anton": 3.68
+      }
+     },
+     {
+      "cues": [
+       [
+        "Two",
+        {
+         "set": {
+          "door": 0
+         }
+        }
+       ],
+       [
+        "Two",
+        {
+         "trig": {
+          "anton": "pull"
+         }
+        }
+       ],
+       [
+        "Three",
+        {
+         "sfx": "splash"
+        }
+       ],
+       [
+        "Three",
+        {
+         "prop": {
+          "kaf": {
+           "show": true
+          }
+         }
+        }
+       ],
+       [
+        "Three",
+        {
+         "face": {
+          "berger": "smile",
+          "huber": "smile",
+          "anton": "smile"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e22"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus tip",
+   "cast": [
+    "huber",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "huber": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "set": {
+       "clock": 960,
+       "page": 1,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.42,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "wb": {
+        "thing": "whiteboard",
+        "x": 0.6800000000000002,
+        "y": 0.97,
+        "d": -1.43,
+        "s": 0.92
+       },
+       "km": {
+        "thing": "kaffeemaschine",
+        "x": 4.1,
+        "y": 0.64,
+        "d": -0.95,
+        "s": 0.96
+       },
+       "ph": {
+        "thing": "handy",
+        "on": "huber",
+        "x": 0.22,
+        "y": 1.06,
+        "d": 0.05,
+        "s": 1.08
+       },
+       "n0": {
+        "word": "{e:nicht nur}",
+        "look": "stone",
+        "x": -0.043,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.38,
+        "glow": 1
+       },
+       "n1": {
+        "word": "den Bericht,",
+        "look": "paper",
+        "x": 0.359,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.38,
+        "glow": 0
+       },
+       "n2": {
+        "word": "{e:sondern auch}",
+        "look": "stone",
+        "x": 0.805,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.38,
+        "glow": 1
+       },
+       "n3": {
+        "word": "die Präsentation",
+        "look": "paper",
+        "x": 1.309,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.38,
+        "glow": 0
+       }
+      }
+     },
+     {
+      "trig": {
+       "berger": "point"
+      }
+     },
+     {
+      "face": {
+       "berger": "smile",
+       "huber": "smile"
+      }
+     },
+     {
+      "say": "b10"
+     }
+    ],
+    [
+     {
+      "say": "e23"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Keep practising",
+   "cast": [
+    "huber",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "huber": {
+        "x": -0.35,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -1.22,
+        "d": 0.06,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "set": {
+       "clock": 1020,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "cam": [
+       0.48,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "wb": {
+        "thing": "whiteboard",
+        "x": 1.1,
+        "y": 0.97,
+        "d": -1.43,
+        "s": 1
+       },
+       "km": {
+        "thing": "kaffeemaschine",
+        "x": 4.1,
+        "y": 0.64,
+        "d": -0.95,
+        "s": 0.96
+       },
+       "cup": {
+        "thing": "tasse",
+        "on": "berger",
+        "x": 0.22,
+        "y": 0.98,
+        "d": 0.05,
+        "s": 1.05
+       }
+      }
+     },
+     {
+      "say": "e24"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "nt0": {
+        "word": "Mo: Bericht",
+        "look": "paper",
+        "x": 0.42,
+        "y": 1.44,
+        "d": -1.415,
+        "s": 0.38
+       },
+       "nt1": {
+        "word": "Di: Rechnung",
+        "look": "paper",
+        "x": 1.1,
+        "y": 1.46,
+        "d": -1.415,
+        "s": 0.38
+       },
+       "nt2": {
+        "word": "Mi: Klavier",
+        "look": "wood",
+        "x": 1.78,
+        "y": 1.43,
+        "d": -1.415,
+        "s": 0.38
+       },
+       "nt3": {
+        "word": "Do: Post",
+        "look": "wood",
+        "x": 0.65,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.38
+       },
+       "nt4": {
+        "word": "Fr: Wien?",
+        "look": "wood",
+        "x": 1.48,
+        "y": 1.12,
+        "d": -1.415,
+        "s": 0.38
+       },
+       "nsl": {
+        "word": "{e:nicht}",
+        "look": "stone",
+        "x": 0.08,
+        "y": 0.84,
+        "d": -1.395,
+        "s": 0.46,
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "e25"
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "redaktion",
+ "cast": [
+  "huber",
+  "berger",
+  "anton",
+  "lena"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "clock": 510,
+  "page": 0,
+  "press": 0,
+  "door": 0
+ },
+ "camStart": 0.48,
+ "filmStart": [
+  {
+   "place": {
+    "huber": {
+     "x": -0.35,
+     "d": 0.05,
+     "left": false,
+     "show": true
+    },
+    "berger": {
+     "x": -1.22,
+     "d": 0.06,
+     "left": false,
+     "show": true
+    },
+    "anton": {
+     "x": -5.5,
+     "d": 0,
+     "left": false,
+     "show": false
+    },
+    "lena": {
+     "x": -5.5,
+     "d": 0,
+     "left": false,
+     "show": false
+    }
+   }
+  },
+  {
+   "prop": {
+    "wb": {
+     "thing": "whiteboard",
+     "x": 1.1,
+     "y": 0.97,
+     "d": -1.43,
+     "s": 1
+    },
+    "km": {
+     "thing": "kaffeemaschine",
+     "x": 4.1,
+     "y": 0.64,
+     "d": -0.95,
+     "s": 0.96
+    },
+    "hdr": {
+     "word": "Wochenplan",
+     "look": "paper",
+     "x": 1.1,
+     "y": 1.56,
+     "d": -1.415,
+     "s": 0.48
+    },
+    "nsl": {
+     "word": "{e:nicht}",
+     "look": "stone",
+     "x": 1.1,
+     "y": 1.14,
+     "d": -1.405,
+     "s": 0.5,
+     "glow": 1
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "huber",
+   "berger",
+   "lena"
+  ],
+  "start": [
+   {
+    "place": {
+     "huber": {
+      "x": -0.35,
+      "d": 0.05,
+      "left": false,
+      "show": true
+     },
+     "berger": {
+      "x": -1.22,
+      "d": 0.06,
+      "left": false,
+      "show": true
+     },
+     "lena": {
+      "x": -5.5,
+      "d": 0,
+      "left": false,
+      "show": false
+     }
+    }
+   },
+   {
+    "set": {
+     "clock": 1020,
+     "page": 0,
+     "press": 0,
+     "door": 0
+    }
+   },
+   {
+    "cam": [
+     0.48,
+     1,
+     0.1
+    ]
+   },
+   {
+    "prop": {
+     "wb": {
+      "thing": "whiteboard",
+      "x": 1.1,
+      "y": 0.97,
+      "d": -1.43,
+      "s": 1
+     },
+     "km": {
+      "thing": "kaffeemaschine",
+      "x": 4.1,
+      "y": 0.64,
+      "d": -0.95,
+      "s": 0.96
+     },
+     "cupM": {
+      "thing": "tasse",
+      "on": "berger",
+      "x": 0.22,
+      "y": 0.98,
+      "d": 0.05,
+      "s": 1.05
+     }
+    }
+   }
+  ],
+  "parts": {
+   "type": {
+    "intro": "i01",
+    "start": []
+   },
+   "choice": {
+    "start": []
+   },
+   "act": {
+    "start": []
+   }
+  },
+  "right": {
+   "*": {
+    "who": "huber",
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ]
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "huber",
+    "say": [
+     "r01"
+    ]
+   }
+  },
+  "end": [
+   {
+    "pop": [
+     "pc0",
+     "pc1",
+     "pc2",
+     "pc3",
+     "psl"
+    ]
+   },
+   {
+    "prop": {
+     "pc0": null,
+     "pc1": null,
+     "pc2": null,
+     "pc3": null,
+     "pc4": null,
+     "psl": null,
+     "plant": null,
+     "pk": null
+    }
+   },
+   {
+    "set": {
+     "clock": 1080,
+     "door": 1
+    }
+   },
+   {
+    "dim": 0.15
+   },
+   {
+    "sfx": "creak"
+   },
+   {
+    "place": {
+     "lena": {
+      "x": -2.25,
+      "d": 0.08,
+      "left": false,
+      "show": true
+     },
+     "berger": {
+      "x": -1.42,
+      "d": 0.06,
+      "left": false,
+      "show": true
+     },
+     "huber": {
+      "x": -0.22,
+      "d": 0.05,
+      "left": false,
+      "show": true
+     }
+    }
+   },
+   {
+    "prop": {
+     "flw": {
+      "thing": "blumen",
+      "on": "lena",
+      "x": 0.22,
+      "y": 0.98,
+      "d": 0.06,
+      "s": 1.08
+     },
+     "ck": {
+      "thing": "kuchen",
+      "on": "huber",
+      "x": 0.24,
+      "y": 0.96,
+      "d": 0.06,
+      "s": 1.05
+     },
+     "pk": {
+      "pic": "park",
+      "x": 1.1,
+      "y": 1.24,
+      "d": -1.395,
+      "s": 1.15
+     }
+    }
+   },
+   {
+    "walk": {
+     "lena": -0.82
+    }
+   },
+   {
+    "wait": 0.7
+   },
+   {
+    "set": {
+     "door": 0
+    }
+   },
+   {
+    "face": {
+     "lena": "laugh",
+     "huber": "laugh",
+     "berger": "smile"
+    }
+   },
+   {
+    "trig": {
+     "lena": "wave",
+     "berger": "clap"
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

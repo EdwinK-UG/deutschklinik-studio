@@ -1,0 +1,563 @@
+{
+ "parts": [
+  {
+   "line": "e01",
+   "part": 0,
+   "lang": "en",
+   "text": "Hi, and welcome! Today we're meeting the accusative. It sounds technical, but here's a secret: you already use it in English, every day.",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e02",
+   "part": 0,
+   "lang": "en",
+   "text": "You'd never say I see he. You say I see him. He is the one doing the seeing, and him is the one being seen. That little change, from he to him, is the accusative.",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 0,
+   "lang": "en",
+   "text": "German does the same thing, and it goes one step further: it changes the word for the, too.",
+   "de": 0.01,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 1,
+   "lang": "de",
+   "text": "der Hund",
+   "de": 0.9,
+   "en": 0.06,
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 2,
+   "lang": "en",
+   "text": "becomes",
+   "de": 0.0,
+   "en": 0.96,
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 3,
+   "lang": "de",
+   "text": "den Hund",
+   "de": 0.92,
+   "en": 0.06,
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 4,
+   "lang": "en",
+   "text": "when the dog is the one being seen.",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e04",
+   "part": 0,
+   "lang": "en",
+   "text": "And here's why that matters. In English, the word order tells you who does what. The dog chases the ball is not the same as the ball chases the dog. In German, the article can tell you. Let's go to the meadow and see.",
+   "de": 0.01,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 0,
+   "lang": "en",
+   "text": "Here's Max, playing on the meadow. And look who's coming!",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 0,
+   "lang": "de",
+   "text": "Max sieht den Hund",
+   "de": 0.98,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 1,
+   "lang": "en",
+   "text": ". Who's doing the seeing? Max. He's the subject, in the nominative, so he gets the yellow ring.",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 0,
+   "lang": "en",
+   "text": "And who does Max see? The dog. The dog is the object, in the accusative, with the teal ring. Listen to the article:",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 1,
+   "lang": "de",
+   "text": "den Hund",
+   "de": 0.92,
+   "en": 0.06,
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 2,
+   "lang": "en",
+   "text": ", not",
+   "de": 0.01,
+   "en": 0.89,
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 3,
+   "lang": "de",
+   "text": "der Hund.",
+   "de": 0.94,
+   "en": 0.03,
+   "ok": true
+  },
+  {
+   "line": "e08",
+   "part": 0,
+   "lang": "en",
+   "text": "Now some good news. In the accusative, only one article changes: the masculine one. Watch the lamps.",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 0,
+   "lang": "de",
+   "text": "der Hund",
+   "de": 0.94,
+   "en": 0.04,
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 1,
+   "lang": "en",
+   "text": "became",
+   "de": 0.0,
+   "en": 0.95,
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 2,
+   "lang": "de",
+   "text": "den Hund",
+   "de": 0.96,
+   "en": 0.02,
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 3,
+   "lang": "en",
+   "text": ". But",
+   "de": 0.02,
+   "en": 0.28,
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 4,
+   "lang": "de",
+   "text": "das Lamm, die Katze",
+   "de": 0.99,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 5,
+   "lang": "en",
+   "text": "and",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 6,
+   "lang": "de",
+   "text": "die Vögel",
+   "de": 0.86,
+   "en": 0.08,
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 7,
+   "lang": "en",
+   "text": "stayed exactly the same.",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 0,
+   "lang": "en",
+   "text": "The same goes for a, no and my.",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 1,
+   "lang": "de",
+   "text": "ein Hund",
+   "de": 0.94,
+   "en": 0.04,
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 2,
+   "lang": "en",
+   "text": "becomes",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 3,
+   "lang": "de",
+   "text": "einen Hund, kein Hund",
+   "de": 0.99,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 4,
+   "lang": "en",
+   "text": "becomes",
+   "de": 0.0,
+   "en": 0.95,
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 5,
+   "lang": "de",
+   "text": "keinen Hund",
+   "de": 0.99,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 6,
+   "lang": "en",
+   "text": ", and",
+   "de": 0.0,
+   "en": 0.94,
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 7,
+   "lang": "de",
+   "text": "mein Hund",
+   "de": 0.9,
+   "en": 0.08,
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 8,
+   "lang": "en",
+   "text": "becomes",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 9,
+   "lang": "de",
+   "text": "meinen Hund.",
+   "de": 0.98,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 0,
+   "lang": "en",
+   "text": "You'll need this all the time. At a café:",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich nehme einen Kaffee",
+   "de": 1.0,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 2,
+   "lang": "en",
+   "text": ". And at home, when you're late again:",
+   "de": 0.0,
+   "en": 0.97,
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 3,
+   "lang": "de",
+   "text": "Ich suche meinen Schlüssel!",
+   "de": 0.99,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 0,
+   "lang": "de",
+   "text": "Der Hund jagt den Ball",
+   "de": 0.99,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 1,
+   "lang": "en",
+   "text": ". The dog chases the ball.",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 0,
+   "lang": "en",
+   "text": "Now watch this. German can put the object first:",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 1,
+   "lang": "de",
+   "text": "Den Ball jagt der Hund",
+   "de": 0.97,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 2,
+   "lang": "en",
+   "text": ". In English, that order would mean the ball is chasing. But",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 3,
+   "lang": "de",
+   "text": "den Ball",
+   "de": 0.89,
+   "en": 0.06,
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 4,
+   "lang": "en",
+   "text": "tells you the ball is the object. So the dog is still the one chasing!",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e14",
+   "part": 0,
+   "lang": "en",
+   "text": "But if we swap the articles:",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e14",
+   "part": 1,
+   "lang": "de",
+   "text": "Der Ball jagt den Hund!",
+   "de": 0.99,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 0,
+   "lang": "en",
+   "text": "So with masculine nouns, the article tells you who does what, not the word order. That's the big difference from English.",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 0,
+   "lang": "en",
+   "text": "To find the object, ask a question. For people and animals, the subject answers",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 1,
+   "lang": "de",
+   "text": "wer sieht?",
+   "de": 0.93,
+   "en": 0.02,
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 2,
+   "lang": "en",
+   "text": ", like who, and the object answers",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 3,
+   "lang": "de",
+   "text": "wen sieht er?",
+   "de": 0.99,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 4,
+   "lang": "en",
+   "text": ", like whom. German still uses its whom every day!",
+   "de": 0.02,
+   "en": 0.97,
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 0,
+   "lang": "en",
+   "text": "For things, there's just one question word, and it's the same for subject and object. Let's ask Max.",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 0,
+   "lang": "de",
+   "text": "Was hat der Hund?",
+   "de": 0.98,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 1,
+   "lang": "en",
+   "text": "What does the dog have?",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 2,
+   "lang": "de",
+   "text": "Den Ball",
+   "de": 0.93,
+   "en": 0.04,
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 3,
+   "lang": "en",
+   "text": ". A thing, so the question is what, and the article tells you it's the object.",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 0,
+   "lang": "en",
+   "text": "Let's wrap it up. One: the object goes in the accusative. Two: only masculine words change,",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 1,
+   "lang": "de",
+   "text": "der wird den, ein wird einen",
+   "de": 0.99,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 2,
+   "lang": "en",
+   "text": ". Three: the article, not the word order, tells you who does what.",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e20",
+   "part": 0,
+   "lang": "en",
+   "text": "Remember him from the beginning? Now you know the German version too. Your turn: make the animals play!",
+   "de": 0.01,
+   "en": 0.98,
+   "ok": true
+  }
+ ],
+ "failed": []
+}

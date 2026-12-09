@@ -1,0 +1,1480 @@
+{
+ "n": 8,
+ "level": "A1",
+ "title": "Trennbare Verben",
+ "kicker": "Wir räumen heute auf.",
+ "intro": "Bei trennbaren Verben wie <b>ein|kaufen</b> oder <b>an|rufen</b> steht der erste Teil – das Präfix – im Satz am <b>Ende</b>. Das Präfix ist immer betont: <b>EIN</b>kaufen, <b>AN</b>rufen.",
+ "hero": "Ich {v:kaufe} heute im Supermarkt {t:ein}.",
+ "lemmas": {
+  "kaufe": "einkaufen",
+  "stehe": "aufstehen",
+  "kommt": "ankommen",
+  "Rufst": "anrufen",
+  "rufe": "anrufen",
+  "laden": "einladen",
+  "sehen": "fernsehen",
+  "Kommst": "mitkommen",
+  "fängt": "anfangen",
+  "räume": "aufräumen",
+  "einkaufen": "einkaufen",
+  "aufstehe": "aufstehen"
+ },
+ "understand": [
+  {
+   "type": "slots",
+   "title": "Die Satzklammer: vorne das Verb, hinten das Präfix",
+   "rows": [
+    [
+     [
+      "Ich",
+      "n",
+      "Position 1"
+     ],
+     [
+      "rufe",
+      "v",
+      "Position 2"
+     ],
+     [
+      "an",
+      "vt",
+      "Ende"
+     ]
+    ],
+    [
+     [
+      "Ich",
+      "n",
+      "Position 1"
+     ],
+     [
+      "rufe",
+      "v",
+      "Position 2"
+     ],
+     [
+      "meine Oma",
+      "x",
+      ""
+     ],
+     [
+      "an",
+      "vt",
+      "Ende"
+     ]
+    ],
+    [
+     [
+      "Ich",
+      "n",
+      "Position 1"
+     ],
+     [
+      "rufe",
+      "v",
+      "Position 2"
+     ],
+     [
+      "heute Abend",
+      "x",
+      ""
+     ],
+     [
+      "meine Oma",
+      "x",
+      ""
+     ],
+     [
+      "an",
+      "vt",
+      "Ende"
+     ]
+    ],
+    [
+     [
+      "Heute Abend",
+      "x",
+      "Position 1"
+     ],
+     [
+      "rufe",
+      "v",
+      "Position 2"
+     ],
+     [
+      "ich",
+      "n",
+      ""
+     ],
+     [
+      "meine Oma",
+      "x",
+      ""
+     ],
+     [
+      "an",
+      "vt",
+      "Ende"
+     ]
+    ],
+    [
+     [
+      "Rufst",
+      "v",
+      "Position 1"
+     ],
+     [
+      "du",
+      "n",
+      ""
+     ],
+     [
+      "deine Oma",
+      "x",
+      ""
+     ],
+     [
+      "an",
+      "vt",
+      "Ende"
+     ]
+    ]
+   ],
+   "note": "Das Verb wird wie eine Schere geöffnet: Der konjugierte Teil (rufe, rufst) steht auf <b>Position 2</b> – in Ja/Nein-Fragen auf Position 1. Das <b>Präfix</b> (an) steht ganz am <b>Ende</b>. Alles andere kommt in die Mitte – egal, wie lang der Satz ist."
+  },
+  {
+   "type": "grid",
+   "title": "Mit Modalverb bleibt das Verb zusammen",
+   "head": [
+    "",
+    "Position 2",
+    "Mitte",
+    "Ende"
+   ],
+   "rows": [
+    [
+     "ohne Modalverb",
+     "Ich {v:räume}",
+     "am Samstag mein Zimmer",
+     "{t:auf}."
+    ],
+    [
+     "mit Modalverb",
+     "Ich {v:muss}",
+     "am Samstag mein Zimmer",
+     "{t:aufräumen}."
+    ],
+    [
+     "mit Modalverb, Frage",
+     "{v:Kannst}",
+     "du mich morgen",
+     "{t:abholen}?"
+    ]
+   ],
+   "foot": "Nach einem Modalverb steht das trennbare Verb im <b>Infinitiv</b> am Ende – in einem Wort: aufräumen, abholen, einkaufen. Im Wörterbuch ist die Trennstelle oft markiert: auf|räumen."
+  },
+  {
+   "type": "cards",
+   "title": "Trennbare Präfixe mit typischen Verben",
+   "min": "10rem",
+   "items": [
+    {
+     "t": "ab-",
+     "k": "n",
+     "ws": [
+      "abfahren",
+      "abholen",
+      "abschließen"
+     ]
+    },
+    {
+     "t": "an-",
+     "k": "n",
+     "ws": [
+      "anrufen",
+      "anfangen",
+      "anmachen"
+     ]
+    },
+    {
+     "t": "auf-",
+     "k": "d",
+     "ws": [
+      "aufstehen",
+      "aufräumen",
+      "aufhören"
+     ]
+    },
+    {
+     "t": "aus-",
+     "k": "d",
+     "ws": [
+      "aussteigen",
+      "ausgehen",
+      "ausschalten"
+     ]
+    },
+    {
+     "t": "ein-",
+     "k": "a",
+     "ws": [
+      "einkaufen",
+      "einladen",
+      "einschlafen"
+     ]
+    },
+    {
+     "t": "fern-",
+     "k": "a",
+     "ws": [
+      "fernsehen"
+     ]
+    },
+    {
+     "t": "her-",
+     "k": "ac",
+     "ws": [
+      "herkommen",
+      "herstellen"
+     ]
+    },
+    {
+     "t": "mit-",
+     "k": "ac",
+     "ws": [
+      "mitkommen",
+      "mitbringen",
+      "mitnehmen"
+     ]
+    },
+    {
+     "t": "statt-",
+     "k": "ok",
+     "ws": [
+      "stattfinden"
+     ]
+    },
+    {
+     "t": "teil-",
+     "k": "ok",
+     "ws": [
+      "teilnehmen"
+     ]
+    },
+    {
+     "t": "um-",
+     "k": "b",
+     "ws": [
+      "umsteigen",
+      "umziehen"
+     ]
+    },
+    {
+     "t": "vor-",
+     "k": "b",
+     "ws": [
+      "vorbereiten",
+      "vorstellen",
+      "vorlesen"
+     ]
+    },
+    {
+     "t": "weg-",
+     "k": "f",
+     "ws": [
+      "weggehen",
+      "wegwerfen"
+     ]
+    },
+    {
+     "t": "weiter-",
+     "k": "f",
+     "ws": [
+      "weitermachen",
+      "weiterfahren"
+     ]
+    },
+    {
+     "t": "zu-",
+     "k": "n",
+     "ws": [
+      "zumachen",
+      "zuhören"
+     ]
+    },
+    {
+     "t": "zurecht-",
+     "k": "d",
+     "ws": [
+      "zurechtkommen",
+      "sich zurechtfinden"
+     ]
+    },
+    {
+     "t": "zurück-",
+     "k": "a",
+     "ws": [
+      "zurückkommen",
+      "zurückrufen"
+     ]
+    },
+    {
+     "t": "zusammen-",
+     "k": "ac",
+     "ws": [
+      "zusammenarbeiten",
+      "zusammenpassen"
+     ]
+    }
+   ],
+   "foot": "Auch <b>hin-, los-, nach-</b> und <b>vorbei-</b> sind trennbar (hinfahren, losgehen, nachfragen, vorbeikommen). In der gesprochenen Sprache hört man oft <b>rein-</b> und <b>raus-</b> statt herein- und heraus-: Komm doch rein! Er geht raus."
+  },
+  {
+   "type": "merk",
+   "text": "Die Betonung liegt immer auf dem Präfix: {e:AN}rufen, {e:EIN}kaufen, {e:FERN}sehen, zu{e:RÜCK}kommen. Hörst du die Betonung vorne, dann ist das Verb trennbar."
+  },
+  {
+   "type": "grid",
+   "title": "A2: Im Nebensatz bleibt alles zusammen",
+   "head": [
+    "Satz",
+    "Was passiert mit dem Verb?"
+   ],
+   "rows": [
+    [
+     "Ich {v:stehe} morgen um fünf {t:auf}.",
+     "Hauptsatz: getrennt"
+    ],
+    [
+     "Ich gehe früh ins Bett, weil ich morgen um fünf {t:aufstehe}.",
+     "Nebensatz: konjugiert, nicht getrennt, am Ende"
+    ],
+    [
+     "Ich gehe früh ins Bett, weil ich morgen um fünf {t:aufstehen} {v:muss}.",
+     "Nebensatz mit Modalverb: Infinitiv + Modalverb am Ende"
+    ]
+   ],
+   "hl": [
+    1
+   ],
+   "foot": "Mehr zu Nebensätzen mit weil und dass findest du in den Kapiteln zur Satzverbindung."
+  },
+  {
+   "type": "note",
+   "title": "Drei Muster auf einen Blick",
+   "text": "Ich {v:hole} dich um acht {t:ab}. · Ich {v:kann} dich um acht {t:abholen}. · Ich warte am Bahnhof, weil ich dich um acht {t:abhole}."
+  },
+  {
+   "type": "note",
+   "title": "Häufige Frage: Wieso trennt man „einkaufen“ nach „muss“ nicht?",
+   "text": "Ohne Modalverb ist kaufe das konjugierte Verb – es muss auf Position 2, das Präfix ein bleibt am Ende. Mit Modalverb ist {v:muss} das konjugierte Verb auf Position 2. Das Verb einkaufen ist dann nur Infinitiv, steht am Ende und wird nicht getrennt."
+  },
+  {
+   "type": "note",
+   "title": "Nicht alle Präfixe sind trennbar",
+   "text": "be-, ver-, er-, ent-, emp-, ge-, zer- und miss- bleiben immer am Verb und sind nicht betont: Ich {v:bezahle} an der Kasse. Er {v:versteht} alles. Mehr dazu in Kapitel 57."
+  }
+ ],
+ "examples": [
+  "Ich {v:stehe} jeden Morgen um sechs Uhr {t:auf}.",
+  "Der Zug {v:kommt} um 9:15 Uhr in Köln {t:an}.",
+  "{v:Rufst} du mich heute Abend {t:an}?",
+  "Wir {v:laden} unsere Nachbarn zum Essen {t:ein}.",
+  "Am Abend {v:sehen} die Kinder {t:fern}.",
+  "{v:Kommst} du {t:mit}? – Ja, gern!",
+  "Ich {v:muss} heute noch {t:einkaufen}.",
+  "Ich bin müde, weil ich so früh {t:aufstehe}."
+ ],
+ "exercises": [
+  {
+   "id": "u3",
+   "type": "choice",
+   "title": "Wo ist die Betonung?",
+   "instr": "Sprich das Verb leise. Welche Silbe ist betont? Bei trennbaren Verben ist es immer das Präfix. Die letzten drei Verben sind nicht trennbar.",
+   "source": {
+    "chapter": 8,
+    "exercise": "1"
+   },
+   "note": "ex1: 9 trennbare Verben (andere als im Buch) – Betonung auf dem Präfix; zurück- ist auf der 2. Silbe betont. Dazu 3 nicht trennbare Verben als Kontrast (Kap. 57).",
+   "items": [
+    "an·ru·fen → betont: ((an|ru|fen))",
+    "auf·räu·men → betont: ((auf|räu|men))",
+    "aus·stei·gen → betont: ((aus|stei|gen))",
+    "ein·schla·fen → betont: ((ein|schla|fen))",
+    "fern·se·hen → betont: ((fern|se|hen))",
+    "mit·brin·gen → betont: ((mit|brin|gen))",
+    "zu·hö·ren → betont: ((zu|hö|ren))",
+    "ab·ho·len → betont: ((ab|ho|len))",
+    "zu·rück·kom·men → betont: ((rück|zu|kom|men))",
+    "be·zah·len → betont: ((zah|be|len))",
+    "ver·ste·hen → betont: ((ste|ver|hen))",
+    "er·klä·ren → betont: ((klä|er|ren))"
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "fill",
+   "title": "Morgens im Café",
+   "instr": "Die Besitzerin von einem Café erzählt. Ergänze das Verb in der richtigen Form und das Präfix.",
+   "source": {
+    "chapter": 8,
+    "exercise": "2"
+   },
+   "note": "ex2: 9 Items à 2 Lücken (Verb + Präfix) = 18 Punkte. Item 6 rein|kommen wie im Buch; Item 8 Frage mit du (Buch: Sie-Imperativ).",
+   "items": [
+    "(auf|schließen) Um sieben [[schließe]] ich das Café [[auf]].",
+    "(an|machen) Dann [[mache]] ich die Kaffeemaschine [[an]].",
+    "(auf|backen) Ich [[backe]] die Croissants im Ofen [[auf]].",
+    "(an|kommen) Um halb acht [[kommt]] meine Kollegin Wanjiru [[an]].",
+    "(auf|stellen) Zusammen [[stellen]] wir die Stühle auf der Terrasse [[auf]].",
+    "(rein|kommen) Um acht [[kommen]] die ersten Gäste [[rein]].",
+    "(aus|suchen) Ein Mann [[sucht]] sehr lange einen Kuchen [[aus]].",
+    "(zu|machen) Eine Frau ruft: „Es zieht! [[Machst]] du bitte die Tür [[zu]], Wanjiru?“",
+    "(an|fangen) Um neun [[fängt]] der Stress dann richtig [[an]]."
+   ]
+  },
+  {
+   "id": "u1",
+   "type": "order",
+   "title": "Sätze bauen",
+   "instr": "Verb auf Position 2, Präfix ans Ende! Bei Ja/Nein-Fragen steht das Verb auf Position 1.",
+   "source": {
+    "chapter": 8,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "tiles": [
+      "Ich",
+      "stehe",
+      "um sieben Uhr",
+      "auf"
+     ],
+     "end": ".",
+     "ok": [
+      "Ich stehe um sieben Uhr auf"
+     ],
+     "spec": "Zusatz — Satzklammer Grundform"
+    },
+    {
+     "tiles": [
+      "Wann",
+      "fängt",
+      "der Kurs",
+      "an"
+     ],
+     "end": "?",
+     "ok": [
+      "Wann fängt der Kurs an"
+     ],
+     "spec": "Zusatz — W-Frage"
+    },
+    {
+     "tiles": [
+      "Wir",
+      "kaufen",
+      "am Samstag",
+      "ein"
+     ],
+     "end": ".",
+     "ok": [
+      "Wir kaufen am Samstag ein"
+     ],
+     "spec": "Zusatz — Präfix am Ende"
+    },
+    {
+     "tiles": [
+      "Kommst",
+      "du",
+      "heute",
+      "mit"
+     ],
+     "end": "?",
+     "ok": [
+      "Kommst du heute mit"
+     ],
+     "spec": "Zusatz — Ja/Nein-Frage"
+    },
+    {
+     "tiles": [
+      "Der Bus",
+      "fährt",
+      "um acht",
+      "ab"
+     ],
+     "end": ".",
+     "ok": [
+      "Der Bus fährt um acht ab"
+     ],
+     "spec": "Zusatz — 3. Person"
+    },
+    {
+     "tiles": [
+      "Ich",
+      "muss",
+      "meine Mutter",
+      "anrufen"
+     ],
+     "end": ".",
+     "ok": [
+      "Ich muss meine Mutter anrufen"
+     ],
+     "spec": "Zusatz — Modalverb + Infinitiv"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "type",
+   "title": "Mein Wochenende",
+   "instr": "Schreib Sätze. Das Verb steht vorne in Klammern. Du kannst mit der Person oder mit der Zeitangabe beginnen.",
+   "source": {
+    "chapter": 8,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "q": "(aus|schlafen + können) ich • am Sonntag",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich kann am Sonntag ausschlafen",
+      "Am Sonntag kann ich ausschlafen"
+     ],
+     "bad": [
+      "Ich kann am Sonntag schlafen aus",
+      "Am Sonntag ich kann ausschlafen",
+      "Ich schlafe am Sonntag ausschlafen"
+     ],
+     "spec": "ex3.1 — Modalverb + trennbarer Infinitiv; beide Wortstellungen wie Key"
+    },
+    {
+     "q": "(auf|räumen) ich • die Küche • nach dem Frühstück",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich räume nach dem Frühstück die Küche auf",
+      "Ich räume die Küche nach dem Frühstück auf",
+      "Nach dem Frühstück räume ich die Küche auf"
+     ],
+     "bad": [
+      "Ich aufräume die Küche nach dem Frühstück",
+      "Nach dem Frühstück ich räume die Küche auf",
+      "Ich räume auf die Küche nach dem Frühstück"
+     ],
+     "spec": "ex3.2 — getrennt, beide Satzanfänge"
+    },
+    {
+     "q": "(ein|kaufen) wir • am Samstag",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir kaufen am Samstag ein",
+      "Am Samstag kaufen wir ein"
+     ],
+     "bad": [
+      "Wir einkaufen am Samstag",
+      "Am Samstag wir kaufen ein",
+      "Wir kaufen ein am Samstag"
+     ],
+     "spec": "ex3.3 — getrennt, beide Satzanfänge"
+    },
+    {
+     "q": "(zurück|kommen) ich • nach Hause • um 18 Uhr",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich komme um 18 Uhr nach Hause zurück",
+      "Um 18 Uhr komme ich nach Hause zurück"
+     ],
+     "bad": [
+      "Ich komme nach Hause um 18 Uhr zurück",
+      "Ich zurückkomme um 18 Uhr nach Hause",
+      "Um 18 Uhr ich komme nach Hause zurück"
+     ],
+     "spec": "ex3.4 — Richtungsangabe direkt vor dem Präfix"
+    },
+    {
+     "q": "(aus|gehen + möchten) ich • heute Abend",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich möchte heute Abend ausgehen",
+      "Heute Abend möchte ich ausgehen"
+     ],
+     "bad": [
+      "Ich möchte heute Abend gehen aus",
+      "Heute Abend ich möchte ausgehen",
+      "Ich möchte ausgehen heute Abend"
+     ],
+     "spec": "ex3.5 — möchten + trennbarer Infinitiv"
+    },
+    {
+     "q": "(mit|kommen + wollen) ihr • ?",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Wollt ihr mitkommen"
+     ],
+     "bad": [
+      "Wollt ihr kommen mit",
+      "Ihr wollt mitkommen",
+      "Wollen ihr mitkommen"
+     ],
+     "spec": "ex3.6 — Ja/Nein-Frage mit Modalverb"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "fill",
+   "title": "Die Klassenfahrt",
+   "instr": "Ergänze die Verben aus dem Kasten in der richtigen Form. Achtung: Nach müssen steht der Infinitiv. (ab|fahren · ab|holen · an|kommen · an|rufen · auf|stehen · ein|packen · mit|kommen · um|steigen · zurück|kommen)",
+   "source": {
+    "chapter": 8,
+    "exercise": "4"
+   },
+   "note": "ex4: 9 nummerierte Lücken, 15 Lücken insgesamt (Buch: 15 inkl. Beispiel). 3 Infinitive nach müssen wie im Buch (umsteigen, mitnehmen, zurückfahren).",
+   "items": [
+    "Am Montag [[stehen]] wir schon um fünf Uhr [[auf]],",
+    "… denn um sieben [[fährt]] unser Zug nach Dresden [[ab]].",
+    "Unsere Lehrerin, Frau Okafor, [[kommt]] natürlich auch [[mit]].",
+    "Im März ist es in Dresden noch kalt. Wir müssen also warme Kleidung [[einpacken]].",
+    "In Leipzig müssen wir [[umsteigen]].",
+    "Um 14 Uhr [[kommen]] wir dann in der Jugendherberge [[an]].",
+    "Am Abend [[rufe]] ich meine Eltern [[an]].",
+    "Leider müssen wir schon am Freitag [[zurückkommen|abfahren]].",
+    "Unsere Eltern [[holen]] uns am Bahnhof [[ab]]."
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "fill",
+   "title": "Mein Job im Hotel",
+   "instr": "Ergänze die Verben aus dem Kasten in der richtigen Form. (ab|schließen · ab|ziehen · an|fangen · an|rufen · auf|füllen · auf|räumen · auf|schließen · aus|schalten · ein|schalten · mit|nehmen · weg|bringen · zurück|bringen)",
+   "source": {
+    "chapter": 8,
+    "exercise": "5"
+   },
+   "note": "ex5 (A2): 12 nummerierte Lücken, 22 Lücken insgesamt (Buch: 22 inkl. Beispiel); 2 Infinitive nach müssen wie im Buch.",
+   "items": [
+    "Ich arbeite im Hotel „Seeblick“. Jeden Morgen muss ich um sechs Uhr [[anfangen]].",
+    "Zuerst [[schließe]] ich den Lagerraum [[auf]]",
+    "… und [[nehme]] frische Handtücher [[mit]].",
+    "In jedem Zimmer [[ziehe]] ich die Betten [[ab]]",
+    "… und [[räume]] den Schreibtisch [[auf]].",
+    "Dann muss ich die Minibar [[auffüllen]].",
+    "Viele Gäste [[schalten]] das Licht nicht [[aus]] – dann brennt es den ganzen Tag.",
+    "Wenn es heiß ist, [[schalte]] ich die Klimaanlage [[ein]].",
+    "Manchmal ist etwas kaputt. Dann [[rufe]] ich den Hausmeister [[an]].",
+    "Den Müll [[bringe]] ich am Ende [[weg]],",
+    "… den Wagen [[bringe]] ich in den Keller [[zurück]]",
+    "… und ich [[schließe]] den Lagerraum wieder [[ab]]. Um 14 Uhr habe ich Feierabend."
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "type",
+   "title": "Ein Tag in der Arztpraxis",
+   "instr": "Schreib die Sätze. Der Satzanfang ist vorgegeben. Benutze alle Wörter. Bei weil brauchst du ein Komma.",
+   "commas": true,
+   "source": {
+    "chapter": 8,
+    "exercise": "6"
+   },
+   "items": [
+    {
+     "q": "(auf|schließen) die Praxis • ich • Um 7.30 Uhr",
+     "pre": "Um 7.30 Uhr",
+     "end": ".",
+     "ok": [
+      "schließe ich die Praxis auf"
+     ],
+     "bad": [
+      "ich schließe die Praxis auf",
+      "schließe ich auf die Praxis",
+      "aufschließe ich die Praxis"
+     ],
+     "spec": "ex6.1 — Inversion + Präfix am Ende"
+    },
+    {
+     "q": "(an|rufen + vereinbaren müssen) ich • Patienten • und • Termine",
+     "pre": "Um 8 Uhr",
+     "end": ".",
+     "ok": [
+      "rufe ich Patienten an und muss Termine vereinbaren",
+      "rufe ich Patienten an und ich muss Termine vereinbaren",
+      "rufe ich Patienten an, und ich muss Termine vereinbaren"
+     ],
+     "bad": [
+      "rufe ich Patienten an und muss vereinbaren Termine",
+      "rufe ich an Patienten und muss Termine vereinbaren",
+      "ich rufe Patienten an und muss Termine vereinbaren"
+     ],
+     "spec": "ex6.2 — zwei Hauptsätze mit und, trennbar + Modalverb"
+    },
+    {
+     "q": "(an|kommen) die ersten Patienten",
+     "pre": "Um 8.30 Uhr",
+     "end": ".",
+     "ok": [
+      "kommen die ersten Patienten an"
+     ],
+     "bad": [
+      "die ersten Patienten kommen an",
+      "ankommen die ersten Patienten",
+      "kommt die ersten Patienten an"
+     ],
+     "spec": "ex6.3 — Inversion, Subjekt 3. Pl."
+    },
+    {
+     "q": "(auf|räumen + an|fangen) Ich • schnell • , • weil • die Sprechstunde • um 9 Uhr",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich räume schnell auf, weil die Sprechstunde um 9 Uhr anfängt"
+     ],
+     "bad": [
+      "Ich räume schnell auf, weil die Sprechstunde fängt um 9 Uhr an",
+      "Ich räume schnell auf, weil die Sprechstunde um 9 Uhr fängt an",
+      "Ich aufräume schnell, weil die Sprechstunde um 9 Uhr anfängt"
+     ],
+     "spec": "ex6.4 — trennbares Verb im weil-Satz zusammen am Ende"
+    },
+    {
+     "q": "(an|fangen + können) wir • mit der Mittagspause",
+     "pre": "Nach der Sprechstunde",
+     "end": ".",
+     "ok": [
+      "können wir mit der Mittagspause anfangen"
+     ],
+     "bad": [
+      "wir können mit der Mittagspause anfangen",
+      "können wir mit der Mittagspause fangen an",
+      "können wir anfangen mit der Mittagspause"
+     ],
+     "spec": "ex6.5 — Modalverb + Infinitiv, Inversion"
+    },
+    {
+     "q": "(zurück|rufen + müssen) ich • viele Patienten",
+     "pre": "Am Nachmittag",
+     "end": ".",
+     "ok": [
+      "muss ich viele Patienten zurückrufen"
+     ],
+     "bad": [
+      "muss ich viele Patienten rufen zurück",
+      "ich muss viele Patienten zurückrufen",
+      "muss ich zurückrufen viele Patienten"
+     ],
+     "spec": "ex6.6 — Modalverb + trennbarer Infinitiv"
+    },
+    {
+     "q": "(aus|schalten + ab|schließen) ich • das Licht • und • die Praxis",
+     "pre": "Um 18 Uhr",
+     "end": ".",
+     "ok": [
+      "schalte ich das Licht aus und schließe die Praxis ab",
+      "schalte ich das Licht aus und ich schließe die Praxis ab",
+      "schalte ich das Licht aus, und ich schließe die Praxis ab"
+     ],
+     "bad": [
+      "schalte ich das Licht aus und abschließe die Praxis",
+      "schalte ich aus das Licht und schließe ab die Praxis",
+      "ich schalte das Licht aus und schließe die Praxis ab"
+     ],
+     "spec": "ex6.7 — zwei trennbare Verben mit und"
+    },
+    {
+     "q": "(ein|kaufen + vorbei|kommen möchten) Ich • noch schnell • , • weil • meine Schwester • heute Abend",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich kaufe noch schnell ein, weil meine Schwester heute Abend vorbeikommen möchte"
+     ],
+     "bad": [
+      "Ich kaufe noch schnell ein, weil meine Schwester möchte heute Abend vorbeikommen",
+      "Ich kaufe noch schnell ein, weil meine Schwester heute Abend möchte vorbeikommen",
+      "Ich einkaufe noch schnell, weil meine Schwester heute Abend vorbeikommen möchte"
+     ],
+     "spec": "ex6.8 — weil-Satz: Infinitiv + Modalverb am Ende"
+    },
+    {
+     "q": "(kochen + mit|bringen) ich • heute • oder • du • Pizza • ?",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Koche ich heute oder bringst du Pizza mit",
+      "Koche ich heute, oder bringst du Pizza mit"
+     ],
+     "bad": [
+      "Koche ich heute oder mitbringst du Pizza",
+      "Ich koche heute oder bringst du Pizza mit",
+      "Koche ich heute oder bringst du mit Pizza"
+     ],
+     "spec": "ex6.9 — zwei Ja/Nein-Fragen mit oder"
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Sprechtraining: Nein, heute nicht!",
+   "instr": "Jemand fragt dich. Antworte mit Nein und heute … nicht. Das Präfix steht am Ende.",
+   "source": {
+    "chapter": 8,
+    "training": "Trennbare Verben 07"
+   },
+   "items": [
+    {
+     "q": "Fahren Sie ab?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "fahre heute nicht ab"
+     ],
+     "bad": [
+      "fahre nicht heute ab",
+      "abfahre heute nicht",
+      "fahre heute ab nicht"
+     ],
+     "spec": "drill 07 — Verneinung, nicht vor dem Präfix"
+    },
+    {
+     "q": "Steigen Sie um?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "steige heute nicht um"
+     ],
+     "bad": [
+      "steige heute um nicht",
+      "umsteige heute nicht"
+     ],
+     "spec": "drill 07"
+    },
+    {
+     "q": "Steigen Sie aus?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "steige heute nicht aus"
+     ],
+     "bad": [
+      "steige heute aus nicht",
+      "aussteige heute nicht"
+     ],
+     "spec": "drill 07"
+    },
+    {
+     "q": "Ziehen Sie um?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "ziehe heute nicht um"
+     ],
+     "bad": [
+      "ziehe heute um nicht",
+      "umziehe heute nicht"
+     ],
+     "spec": "drill 07"
+    },
+    {
+     "q": "Machen Sie mit?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "mache heute nicht mit"
+     ],
+     "bad": [
+      "mache heute mit nicht",
+      "mitmache heute nicht"
+     ],
+     "spec": "drill 07"
+    },
+    {
+     "q": "Hören Sie auf?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "höre heute nicht auf"
+     ],
+     "bad": [
+      "höre heute auf nicht",
+      "aufhöre heute nicht"
+     ],
+     "spec": "drill 07"
+    },
+    {
+     "q": "Schlafen Sie aus?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "schlafe heute nicht aus"
+     ],
+     "bad": [
+      "schlafe heute aus nicht",
+      "ausschlafe heute nicht"
+     ],
+     "spec": "drill 07"
+    },
+    {
+     "q": "Schließen Sie ab?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "schließe heute nicht ab"
+     ],
+     "bad": [
+      "schließe heute ab nicht",
+      "abschließe heute nicht"
+     ],
+     "spec": "drill 07"
+    },
+    {
+     "q": "Gehen Sie weg?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "gehe heute nicht weg"
+     ],
+     "bad": [
+      "gehe heute weg nicht",
+      "weggehe heute nicht"
+     ],
+     "spec": "drill 07"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "title": "Sprechtraining: Ja, mache ich!",
+   "instr": "Jemand fragt dich mit einem Modalverb. Antworte mit Ja – ohne Modalverb. Dann trennst du das Verb.",
+   "source": {
+    "chapter": 8,
+    "training": "Trennbare Verben 08"
+   },
+   "items": [
+    {
+     "q": "Möchten Sie mitspielen?",
+     "pre": "Ja, ich",
+     "end": ".",
+     "ok": [
+      "spiele mit"
+     ],
+     "bad": [
+      "mitspiele",
+      "spiele mitspielen"
+     ],
+     "spec": "drill 08 — Modalverb weg, Verb trennen"
+    },
+    {
+     "q": "Wollen Sie umziehen?",
+     "pre": "Ja, ich",
+     "end": ".",
+     "ok": [
+      "ziehe um"
+     ],
+     "bad": [
+      "umziehe",
+      "ziehe umziehen"
+     ],
+     "spec": "drill 08"
+    },
+    {
+     "q": "Müssen Sie abfahren?",
+     "pre": "Ja, ich",
+     "end": ".",
+     "ok": [
+      "fahre ab"
+     ],
+     "bad": [
+      "abfahre",
+      "fähre ab"
+     ],
+     "spec": "drill 08"
+    },
+    {
+     "q": "Können Sie zuhören?",
+     "pre": "Ja, ich",
+     "end": ".",
+     "ok": [
+      "höre zu"
+     ],
+     "bad": [
+      "zuhöre",
+      "höre zuhören"
+     ],
+     "spec": "drill 08"
+    },
+    {
+     "q": "Möchten Sie vorbeikommen?",
+     "pre": "Ja, ich",
+     "end": ".",
+     "ok": [
+      "komme vorbei"
+     ],
+     "bad": [
+      "vorbeikomme",
+      "kommt vorbei"
+     ],
+     "spec": "drill 08"
+    },
+    {
+     "q": "Wollen Sie weitermachen?",
+     "pre": "Ja, ich",
+     "end": ".",
+     "ok": [
+      "mache weiter"
+     ],
+     "bad": [
+      "weitermache",
+      "macht weiter"
+     ],
+     "spec": "drill 08"
+    },
+    {
+     "q": "Müssen Sie zurückfahren?",
+     "pre": "Ja, ich",
+     "end": ".",
+     "ok": [
+      "fahre zurück"
+     ],
+     "bad": [
+      "zurückfahre",
+      "fährt zurück"
+     ],
+     "spec": "drill 08"
+    },
+    {
+     "q": "Möchten Sie einsteigen?",
+     "pre": "Ja, ich",
+     "end": ".",
+     "ok": [
+      "steige ein"
+     ],
+     "bad": [
+      "einsteige",
+      "steigt ein"
+     ],
+     "spec": "drill 08"
+    },
+    {
+     "q": "Dürfen Sie mitfahren?",
+     "pre": "Ja, ich",
+     "end": ".",
+     "ok": [
+      "fahre mit"
+     ],
+     "bad": [
+      "mitfahre",
+      "fährt mit"
+     ],
+     "spec": "drill 08"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Sprechtraining",
+  "intro": "Antworte laut. Zuerst: Nein, heute nicht! Dann: Ja – ohne Modalverb. Prüf dich mit der Lösung.",
+  "altLabel": "Antwort",
+  "items": [
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "abfahren?"
+     ],
+     [
+      "x",
+      "x",
+      "Nein"
+     ]
+    ],
+    "say": "{v:Fahren} Sie {t:ab}?",
+    "alt": "Nein, ich {v:fahre} heute nicht {t:ab}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "umsteigen?"
+     ],
+     [
+      "x",
+      "x",
+      "Nein"
+     ]
+    ],
+    "say": "{v:Steigen} Sie {t:um}?",
+    "alt": "Nein, ich {v:steige} heute nicht {t:um}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "aussteigen?"
+     ],
+     [
+      "x",
+      "x",
+      "Nein"
+     ]
+    ],
+    "say": "{v:Steigen} Sie {t:aus}?",
+    "alt": "Nein, ich {v:steige} heute nicht {t:aus}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "umziehen?"
+     ],
+     [
+      "x",
+      "x",
+      "Nein"
+     ]
+    ],
+    "say": "{v:Ziehen} Sie {t:um}?",
+    "alt": "Nein, ich {v:ziehe} heute nicht {t:um}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "mitmachen?"
+     ],
+     [
+      "x",
+      "x",
+      "Nein"
+     ]
+    ],
+    "say": "{v:Machen} Sie {t:mit}?",
+    "alt": "Nein, ich {v:mache} heute nicht {t:mit}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "aufhören?"
+     ],
+     [
+      "x",
+      "x",
+      "Nein"
+     ]
+    ],
+    "say": "{v:Hören} Sie {t:auf}?",
+    "alt": "Nein, ich {v:höre} heute nicht {t:auf}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "ausschlafen?"
+     ],
+     [
+      "x",
+      "x",
+      "Nein"
+     ]
+    ],
+    "say": "{v:Schlafen} Sie {t:aus}?",
+    "alt": "Nein, ich {v:schlafe} heute nicht {t:aus}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "abschließen?"
+     ],
+     [
+      "x",
+      "x",
+      "Nein"
+     ]
+    ],
+    "say": "{v:Schließen} Sie {t:ab}?",
+    "alt": "Nein, ich {v:schließe} heute nicht {t:ab}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "weggehen?"
+     ],
+     [
+      "x",
+      "x",
+      "Nein"
+     ]
+    ],
+    "say": "{v:Gehen} Sie {t:weg}?",
+    "alt": "Nein, ich {v:gehe} heute nicht {t:weg}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "möchten + mitspielen?"
+     ],
+     [
+      "x",
+      "check",
+      "Ja"
+     ]
+    ],
+    "say": "{v:Möchten} Sie {t:mitspielen}?",
+    "alt": "Ja, ich {v:spiele} {t:mit}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "wollen + umziehen?"
+     ],
+     [
+      "x",
+      "check",
+      "Ja"
+     ]
+    ],
+    "say": "{v:Wollen} Sie {t:umziehen}?",
+    "alt": "Ja, ich {v:ziehe} {t:um}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "müssen + abfahren?"
+     ],
+     [
+      "x",
+      "check",
+      "Ja"
+     ]
+    ],
+    "say": "{v:Müssen} Sie {t:abfahren}?",
+    "alt": "Ja, ich {v:fahre} {t:ab}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "können + zuhören?"
+     ],
+     [
+      "x",
+      "check",
+      "Ja"
+     ]
+    ],
+    "say": "{v:Können} Sie {t:zuhören}?",
+    "alt": "Ja, ich {v:höre} {t:zu}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "möchten + vorbeikommen?"
+     ],
+     [
+      "x",
+      "check",
+      "Ja"
+     ]
+    ],
+    "say": "{v:Möchten} Sie {t:vorbeikommen}?",
+    "alt": "Ja, ich {v:komme} {t:vorbei}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "wollen + weitermachen?"
+     ],
+     [
+      "x",
+      "check",
+      "Ja"
+     ]
+    ],
+    "say": "{v:Wollen} Sie {t:weitermachen}?",
+    "alt": "Ja, ich {v:mache} {t:weiter}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "müssen + zurückfahren?"
+     ],
+     [
+      "x",
+      "check",
+      "Ja"
+     ]
+    ],
+    "say": "{v:Müssen} Sie {t:zurückfahren}?",
+    "alt": "Ja, ich {v:fahre} {t:zurück}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "möchten + einsteigen?"
+     ],
+     [
+      "x",
+      "check",
+      "Ja"
+     ]
+    ],
+    "say": "{v:Möchten} Sie {t:einsteigen}?",
+    "alt": "Ja, ich {v:steige} {t:ein}."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Sie"
+     ],
+     [
+      "v",
+      "",
+      "dürfen + mitfahren?"
+     ],
+     [
+      "x",
+      "check",
+      "Ja"
+     ]
+    ],
+    "say": "{v:Dürfen} Sie {t:mitfahren}?",
+    "alt": "Ja, ich {v:fahre} {t:mit}."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 8,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11"
+  ]
+ }
+}

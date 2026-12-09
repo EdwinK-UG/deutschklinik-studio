@@ -1,0 +1,1351 @@
+{
+ "n": 23,
+ "level": "A2",
+ "title": "Verben mit Dativ",
+ "kicker": "Ich helfe dir, und das gefällt mir.",
+ "intro": "Bei einigen Verben steht die zweite Person nicht im Akkusativ, sondern im Dativ: helfen, danken, antworten … Bei anderen ist die Sache das Subjekt und die Person steht im Dativ: Das Lied gefällt mir. Diese Verben lernst du am besten mit ihrem Fall zusammen.",
+ "hero": "{n:Lukas} hilft {d:der Nachbarin}. {n:Sie} dankt {d:ihm}.",
+ "lemmas": {
+  "hilft": "helfen",
+  "helfe": "helfen",
+  "dankt": "danken",
+  "danke": "danken",
+  "gefällt": "gefallen",
+  "gefallen": "gefallen",
+  "gehört": "gehören",
+  "schmeckt": "schmecken",
+  "passt": "passen",
+  "steht": "stehen",
+  "tut": "tun",
+  "Nachbarin": "Nachbarin",
+  "hören": "zuhören",
+  "antwortet": "antworten",
+  "gratulieren": "gratulieren"
+ },
+ "understand": [
+  {
+   "type": "cards",
+   "title": "Zwei Gruppen von Verben mit Dativ",
+   "min": "15rem",
+   "items": [
+    {
+     "t": "Person + Person",
+     "k": "d",
+     "icon": "hand-helping",
+     "s": "Subjekt (Nominativ) + Person (Dativ)",
+     "p": "Eine Person macht etwas für oder mit einer anderen Person. Für diese andere Person brauchst du den Dativ. Ein Akkusativ-Objekt gibt es nicht.",
+     "ex": "{n:Die Kinder} gratulieren {d:der Lehrerin}. {n:Ich} glaube {d:dir}."
+    },
+    {
+     "t": "Sache + Person",
+     "k": "b",
+     "icon": "heart",
+     "s": "Sache (Nominativ) + Person (Dativ)",
+     "p": "Hier ist oft eine Sache das Subjekt. Die Person, die etwas schön, lecker oder passend findet, steht im Dativ.",
+     "ex": "{n:Der Kuchen} schmeckt {d:dem Opa}. {n:Die Schuhe} passen {d:mir}."
+    }
+   ]
+  },
+  {
+   "type": "slots",
+   "title": "So sind die Sätze gebaut",
+   "rows": [
+    [
+     [
+      "Malik",
+      "n",
+      "Nominativ"
+     ],
+     [
+      "hilft",
+      "v",
+      "Position 2"
+     ],
+     [
+      "der Nachbarin",
+      "d",
+      "Dativ"
+     ]
+    ],
+    [
+     [
+      "Die Torte",
+      "n",
+      "Nominativ"
+     ],
+     [
+      "schmeckt",
+      "v",
+      "Position 2"
+     ],
+     [
+      "den Gästen",
+      "d",
+      "Dativ"
+     ]
+    ],
+    [
+     [
+      "Den Gästen",
+      "d",
+      "Position 1"
+     ],
+     [
+      "schmeckt",
+      "v",
+      "Position 2"
+     ],
+     [
+      "die Torte",
+      "n",
+      "Nominativ"
+     ]
+    ]
+   ],
+   "note": "Das Verb steht auf Position 2. Der Dativ kann auch auf Position 1 stehen, dann folgt das Subjekt nach dem Verb. Das Verb passt immer zum Subjekt: Die Torte schmeck<b>t</b> – die Kekse schmeck<b>en</b>."
+  },
+  {
+   "type": "verbs",
+   "title": "Gruppe 1: Person (Nominativ) + Person (Dativ)",
+   "pattern": "jemandem (Dativ) …",
+   "items": [
+    [
+     "antworten",
+     "Der Schüler antwortet {d:der Lehrerin}."
+    ],
+    [
+     "danken",
+     "Wir danken {d:Ihnen} für die Hilfe."
+    ],
+    [
+     "glauben",
+     "Ich glaube {d:dir} kein Wort!"
+    ],
+    [
+     "gratulieren",
+     "Alle gratulieren {d:dem Brautpaar}."
+    ],
+    [
+     "helfen",
+     "Hilfst du {d:mir} beim Umzug?"
+    ],
+    [
+     "zuhören",
+     "Die Kinder hören {d:dem Clown} zu."
+    ],
+    [
+     "folgen",
+     "Folgen Sie {d:dem Wegweiser}!"
+    ],
+    [
+     "vertrauen",
+     "Ich vertraue {d:meiner Schwester}."
+    ]
+   ]
+  },
+  {
+   "type": "verbs",
+   "title": "Gruppe 2: Sache (Nominativ) + Person (Dativ)",
+   "pattern": "etwas … jemandem (Dativ)",
+   "items": [
+    [
+     "gefallen",
+     "Die Musik gefällt {d:meinem Vater}."
+    ],
+    [
+     "gehören",
+     "Das Handy gehört {d:der Lehrerin}."
+    ],
+    [
+     "passen",
+     "Die Hose passt {d:dir} nicht mehr."
+    ],
+    [
+     "passen (Termin)",
+     "Passt {d:dir} Montag um zehn?"
+    ],
+    [
+     "schmecken",
+     "Schmeckt {d:euch} die Pizza?"
+    ],
+    [
+     "stehen",
+     "Das Grün steht {d:dir} super."
+    ],
+    [
+     "wehtun",
+     "Der Rücken tut {d:meinem Opa} weh."
+    ]
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Lernen statt raten",
+   "text": "Die Bedeutung zeigt nicht, welchen Fall ein Verb braucht: Ich frage {a:dich} (Akkusativ), aber ich antworte {d:dir} (Dativ). Ich besuche {a:dich}, aber ich helfe {d:dir}. Lerne deshalb immer: helfen + Dativ, danken + Dativ …"
+  },
+  {
+   "type": "note",
+   "title": "stehen und passen",
+   "text": "Bei Kleidung heißt stehen: Stil oder Farbe sehen an einer Person gut aus. Die Jacke steht {d:dir} = Sie sieht an dir gut aus. Passen heißt: Die Größe ist richtig. Die Jacke passt {d:dir} = Sie ist nicht zu groß und nicht zu klein."
+  },
+  {
+   "type": "grid",
+   "title": "Feste Ausdrücke mit Dativ",
+   "head": [
+    "Ausdruck",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "es tut jemandem leid",
+     "Es tut {d:mir} leid, ich komme zu spät."
+    ],
+    [
+     "es geht jemandem gut/schlecht",
+     "Wie geht es {d:Ihnen}? – Es geht {d:mir} gut."
+    ],
+    [
+     "etwas tut jemandem weh",
+     "Mein Knie tut {d:mir} weh."
+    ],
+    [
+     "es passt jemandem",
+     "Um acht? Das passt {d:uns} gut."
+    ]
+   ],
+   "foot": "Bei diesen Ausdrücken ist das Subjekt oft einfach <b>es</b> oder eine Sache. Die Person steht im Dativ."
+  },
+  {
+   "type": "merk",
+   "text": "Warum „Ich helfe {d:dir}“? Weil helfen ein Dativ-Verb ist: {n:Wer} hilft? – {n:ich}. {d:Wem} helfe ich? – {d:dir}."
+  },
+  {
+   "type": "note",
+   "title": "antworten oder beantworten?",
+   "text": "antworten + Dativ (Person): Ich antworte {d:dem Lehrer}. beantworten + Akkusativ (Sache): Ich beantworte {a:die Frage}."
+  }
+ ],
+ "examples": [
+  "{n:Ich} helfe {d:dir} gern.",
+  "{n:Der Film} hat {d:uns} gut gefallen.",
+  "Wem gehört {n:der Schlüssel}? – {n:Er} gehört {d:mir}.",
+  "{n:Alle} hören {d:dem Erzähler} zu.",
+  "{n:Das Kleid} steht {d:dir} super!",
+  "Es tut {d:mir} leid.",
+  "Wir gratulieren {d:euch} zur Hochzeit!"
+ ],
+ "exercises": [
+  {
+   "id": "u5",
+   "type": "type",
+   "title": "Wer hilft wem?",
+   "instr": "Schreib Sätze im Präsens. Die Person im Dativ steht nach dem Verb.",
+   "source": {
+    "chapter": 23,
+    "exercise": "1"
+   },
+   "items": [
+    {
+     "q": "die Schülerin • antworten • der Lehrer",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Schülerin antwortet dem Lehrer"
+     ],
+     "bad": [
+      "Die Schülerin antwortet den Lehrer",
+      "Die Schülerin antwortet der Lehrer"
+     ],
+     "spec": "ex1.1 — antworten + Dat m"
+    },
+    {
+     "q": "die Freunde (Pl.) • gratulieren • die Braut",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Freunde gratulieren der Braut"
+     ],
+     "bad": [
+      "Die Freunde gratulieren die Braut",
+      "Die Freunde gratuliert der Braut"
+     ],
+     "spec": "ex1.2 — gratulieren + Dat f"
+    },
+    {
+     "q": "der Enkel • helfen • die Oma",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Enkel hilft der Oma"
+     ],
+     "bad": [
+      "Der Enkel hilft die Oma",
+      "Der Enkel helft der Oma"
+     ],
+     "spec": "ex1.3 — helfen (e→i) + Dat f"
+    },
+    {
+     "q": "die Studenten (Pl.) • zuhören • die Professorin",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Studenten hören der Professorin zu"
+     ],
+     "bad": [
+      "Die Studenten zuhören der Professorin",
+      "Die Studenten hören die Professorin zu"
+     ],
+     "spec": "ex1.4 — separable zuhören + Dat"
+    },
+    {
+     "q": "das Mädchen • danken • der Busfahrer",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Mädchen dankt dem Busfahrer"
+     ],
+     "bad": [
+      "Das Mädchen dankt den Busfahrer",
+      "Das Mädchen dankt der Busfahrer"
+     ],
+     "spec": "ex1 extra — danken + Dat m"
+    },
+    {
+     "q": "der Polizist • glauben • das Kind",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Polizist glaubt dem Kind"
+     ],
+     "bad": [
+      "Der Polizist glaubt das Kind",
+      "Der Polizist glaubt den Kind"
+     ],
+     "spec": "ex1 extra — glauben + Dat n"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "type",
+   "title": "Mit gefallen, schmecken, passen …",
+   "instr": "Schreib Sätze im Präsens. Beginne mit der Sache (Nominativ). Achte auf die Verbform: Singular oder Plural?",
+   "source": {
+    "chapter": 23,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "das Kleid • gefallen • die Braut",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Kleid gefällt der Braut"
+     ],
+     "bad": [
+      "Das Kleid gefällt die Braut",
+      "Das Kleid gefallen der Braut"
+     ],
+     "spec": "ex2.1 — gefallen sg + Dat f"
+    },
+    {
+     "q": "der Kaffee • schmecken • der Opa • nicht",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Kaffee schmeckt dem Opa nicht"
+     ],
+     "bad": [
+      "Der Kaffee schmeckt den Opa nicht",
+      "Der Kaffee schmeckt der Opa nicht"
+     ],
+     "spec": "ex2.2 — schmecken + nicht"
+    },
+    {
+     "q": "die Stiefel (Pl.) • passen • das Kind • gut",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Stiefel passen dem Kind gut"
+     ],
+     "bad": [
+      "Die Stiefel passt dem Kind gut",
+      "Die Stiefel passen das Kind gut"
+     ],
+     "spec": "ex2.3 — plural subject → passen"
+    },
+    {
+     "q": "das Fahrrad • gehören • die Nachbarin",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Fahrrad gehört der Nachbarin"
+     ],
+     "bad": [
+      "Das Fahrrad gehört die Nachbarin",
+      "Das Fahrrad gehören der Nachbarin"
+     ],
+     "spec": "ex2.4 — gehören + Dat f"
+    },
+    {
+     "q": "der Hut • stehen • der Großvater • sehr gut",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Hut steht dem Großvater sehr gut"
+     ],
+     "bad": [
+      "Der Hut steht den Großvater sehr gut",
+      "Der Hut steht der Großvater sehr gut"
+     ],
+     "spec": "ex2.5 — stehen (style)"
+    },
+    {
+     "q": "die Bilder (Pl.) • gefallen • die Besucher (Pl.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Bilder gefallen den Besuchern"
+     ],
+     "bad": [
+      "Die Bilder gefallen den Besucher",
+      "Die Bilder gefällt den Besuchern"
+     ],
+     "spec": "ex2.6 — Dat pl -n, plural verb"
+    },
+    {
+     "q": "der Rücken • wehtun • die Lehrerin",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Rücken tut der Lehrerin weh"
+     ],
+     "bad": [
+      "Der Rücken wehtut der Lehrerin",
+      "Der Rücken tut die Lehrerin weh"
+     ],
+     "spec": "ex2.7 — separable wehtun"
+    },
+    {
+     "q": "die Pizza • schmecken • die Kinder (Pl.) • sehr",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Pizza schmeckt den Kindern sehr"
+     ],
+     "bad": [
+      "Die Pizza schmecken den Kindern sehr",
+      "Die Pizza schmeckt die Kinder sehr"
+     ],
+     "spec": "ex2 extra — sg subject, Dat pl"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "type",
+   "title": "Was machst du?",
+   "instr": "Reagiere mit antworten, danken, glauben, gratulieren, helfen oder zuhören. Schreib nur das Verb und das Pronomen im Dativ (bei zuhören auch zu).",
+   "source": {
+    "chapter": 23,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "q": "Die Lehrerin stellt mir eine Frage.",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "antworte ihr"
+     ],
+     "bad": [
+      "antworte sie",
+      "beantworte ihr"
+     ],
+     "spec": "ex3.1 — antworten + ihr"
+    },
+    {
+     "q": "Mein Nachbar hat mein Paket angenommen.",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "danke ihm"
+     ],
+     "bad": [
+      "danke ihn",
+      "danke er"
+     ],
+     "spec": "ex3.2 — danken + ihm"
+    },
+    {
+     "q": "Meine Schwester sagt nie etwas Falsches.",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "glaube ihr"
+     ],
+     "bad": [
+      "glaube sie",
+      "glaube ihm"
+     ],
+     "spec": "ex3.3 — glauben + ihr"
+    },
+    {
+     "q": "Jonas und Lena heiraten heute.",
+     "pre": "Wir",
+     "end": ".",
+     "ok": [
+      "gratulieren ihnen"
+     ],
+     "bad": [
+      "gratulieren sie",
+      "gratulieren euch"
+     ],
+     "spec": "ex3.4 — gratulieren + ihnen"
+    },
+    {
+     "q": "Dein Koffer ist zu schwer.",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "helfe dir"
+     ],
+     "bad": [
+      "helfe dich",
+      "hilfe dir"
+     ],
+     "spec": "ex3.5 — helfen + dir"
+    },
+    {
+     "q": "Die Oma liest eine Geschichte vor.",
+     "pre": "Die Enkel",
+     "end": ".",
+     "ok": [
+      "hören ihr zu"
+     ],
+     "bad": [
+      "zuhören ihr",
+      "hören sie zu"
+     ],
+     "spec": "ex3.6 — zuhören + ihr"
+    },
+    {
+     "q": "Ihr habt die Prüfung bestanden!",
+     "pre": "Wir",
+     "end": ".",
+     "ok": [
+      "gratulieren euch"
+     ],
+     "bad": [
+      "gratulieren ihr",
+      "gratulieren ihnen"
+     ],
+     "spec": "ex3 extra — gratulieren + euch"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "type",
+   "title": "Es tut … leid",
+   "instr": "Wem tut es leid? Schreib einen Satz mit „Es tut … leid“ und einem Pronomen im Dativ (mir, dir, ihm …).",
+   "source": {
+    "chapter": 23,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "Ich komme leider zu spät.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Es tut mir leid",
+      "Mir tut es leid"
+     ],
+     "bad": [
+      "Es tut mich leid",
+      "Es tut ich leid"
+     ],
+     "spec": "ex4 — es tut mir leid"
+    },
+    {
+     "q": "Mein Bruder hat dein Glas kaputt gemacht.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Es tut ihm leid",
+      "Ihm tut es leid"
+     ],
+     "bad": [
+      "Es tut ihn leid",
+      "Es tut er leid"
+     ],
+     "spec": "ex4 — es tut ihm leid"
+    },
+    {
+     "q": "Meine Kollegen haben den Termin vergessen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Es tut ihnen leid",
+      "Ihnen tut es leid"
+     ],
+     "bad": [
+      "Es tut sie leid",
+      "Es tut ihn leid"
+     ],
+     "spec": "ex4 — es tut ihnen leid"
+    },
+    {
+     "q": "Meine Nachbarin war gestern sehr laut.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Es tut ihr leid",
+      "Ihr tut es leid"
+     ],
+     "bad": [
+      "Es tut sie leid",
+      "Es tut ihm leid"
+     ],
+     "spec": "ex4 — es tut ihr leid"
+    },
+    {
+     "q": "Du hast die Tür nicht abgeschlossen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Es tut dir leid",
+      "Dir tut es leid"
+     ],
+     "bad": [
+      "Es tut dich leid",
+      "Es tut mir leid"
+     ],
+     "spec": "ex4 — es tut dir leid"
+    },
+    {
+     "q": "Wir haben deine Nachricht nicht gelesen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Es tut uns leid",
+      "Uns tut es leid"
+     ],
+     "bad": [
+      "Es tut wir leid",
+      "Es tut euch leid"
+     ],
+     "spec": "ex4 — es tut uns leid"
+    },
+    {
+     "q": "Das Kind hat deinen Ball verloren.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Es tut ihm leid",
+      "Ihm tut es leid"
+     ],
+     "bad": [
+      "Es tut es leid",
+      "Es tut ihn leid"
+     ],
+     "spec": "ex4 — es tut ihm leid"
+    },
+    {
+     "q": "Ihr habt das Fenster offen gelassen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Es tut euch leid",
+      "Euch tut es leid"
+     ],
+     "bad": [
+      "Es tut ihr leid",
+      "Es tut uns leid"
+     ],
+     "spec": "ex4 — es tut euch leid"
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "type": "type",
+   "title": "Sag es mit einem Dativ-Verb",
+   "instr": "Sag es anders mit einem Dativ-Verb: passen, gefallen, stehen, gehören, wehtun, schmecken oder schlecht gehen. Der Satzanfang ist schon da. Behalte Wörter wie super oder leider.",
+   "source": {
+    "chapter": 23,
+    "exercise": "5"
+   },
+   "items": [
+    {
+     "q": "Am Samstag habe ich leider keine Zeit.",
+     "pre": "Der Samstag",
+     "end": ".",
+     "ok": [
+      "passt mir leider nicht",
+      "passt mir nicht"
+     ],
+     "bad": [
+      "passt mich leider nicht",
+      "gefällt mir leider nicht"
+     ],
+     "spec": "ex5.1 — passen (Termin) + mir"
+    },
+    {
+     "q": "Wir finden Leipzig toll.",
+     "pre": "Leipzig",
+     "end": ".",
+     "ok": [
+      "gefällt uns",
+      "gefällt uns gut",
+      "gefällt uns sehr",
+      "gefällt uns sehr gut",
+      "gefällt uns toll"
+     ],
+     "bad": [
+      "gefällt wir",
+      "gefallen uns"
+     ],
+     "spec": "ex5.2 — gefallen + uns"
+    },
+    {
+     "q": "Malik ist krank.",
+     "pre": "Malik",
+     "end": ".",
+     "ok": [
+      "geht es schlecht",
+      "geht es sehr schlecht"
+     ],
+     "bad": [
+      "ist es schlecht",
+      "geht schlecht"
+     ],
+     "spec": "ex5.3 — es geht + Dat (name)"
+    },
+    {
+     "q": "Der Kuchen ist super!",
+     "pre": "Der Kuchen",
+     "end": "!",
+     "ok": [
+      "schmeckt super",
+      "schmeckt mir super",
+      "schmeckt uns super"
+     ],
+     "bad": [
+      "ist super",
+      "schmeckt mich super"
+     ],
+     "spec": "ex5.4 — schmecken"
+    },
+    {
+     "q": "Das ist nicht mein Schlüssel.",
+     "pre": "Der Schlüssel",
+     "end": ".",
+     "ok": [
+      "gehört mir nicht"
+     ],
+     "bad": [
+      "gehört mich nicht",
+      "gehört nicht mir"
+     ],
+     "spec": "ex5.5 — gehören + mir"
+    },
+    {
+     "q": "Die Schuhe sind mir zu groß.",
+     "pre": "Die Schuhe",
+     "end": ".",
+     "ok": [
+      "passen mir nicht",
+      "passen mir leider nicht"
+     ],
+     "bad": [
+      "passt mir nicht",
+      "passen mich nicht"
+     ],
+     "spec": "ex5.6 — passen (size), plural"
+    },
+    {
+     "q": "Ich habe Zahnschmerzen.",
+     "pre": "Der Zahn",
+     "end": ".",
+     "ok": [
+      "tut mir weh"
+     ],
+     "bad": [
+      "wehtut mir",
+      "tut mich weh"
+     ],
+     "spec": "ex5.7 — wehtun"
+    },
+    {
+     "q": "Deine Brille sieht toll aus.",
+     "pre": "Deine Brille",
+     "end": ".",
+     "ok": [
+      "steht dir",
+      "steht dir toll",
+      "steht dir gut",
+      "steht dir sehr gut",
+      "steht dir super"
+     ],
+     "bad": [
+      "steht dich",
+      "passt dich"
+     ],
+     "spec": "ex5.8 — stehen (style)"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "fill",
+   "title": "Mein Mitbewohner Femi",
+   "instr": "Nominativ, Akkusativ oder Dativ? Ergänze die Personalpronomen.",
+   "source": {
+    "chapter": 23,
+    "exercise": "6"
+   },
+   "items": [
+    "Das ist Femi. [[Er]] ist mein Mitbewohner, und ich mag [[ihn]] sehr.",
+    "Ich höre seine Musik gern – sie gefällt [[mir]] gut. Und sein Essen? Das schmeckt [[mir]] auch super.",
+    "[[Er]] kocht jeden Sonntag für uns beide. Die Küche gehört [[uns]] beiden, aber meistens räumt [[er]] sie auf.",
+    "Wenn ich Probleme habe, hilft er [[mir]], und ich danke [[ihm]] dann mit einem Kuchen.",
+    "Femi hat eine Freundin, Ama. Ich kenne [[sie]] schon lange. Am Wochenende besucht er [[sie]] in Hamburg.",
+    "Ama hat morgen Geburtstag. Ich gratuliere [[ihr]] per Video. Ein grüner Pullover steht [[ihr]] bestimmt gut – ich schicke [[ihn]] ihr heute."
+   ]
+  },
+  {
+   "id": "u9",
+   "type": "type",
+   "title": "Nominativ, Akkusativ oder Dativ?",
+   "instr": "Schreib Sätze im Präsens. Das erste Nomen ist das Subjekt. Bei zwei Objekten steht die Person (Dativ) vor der Sache (Akkusativ).",
+   "source": {
+    "chapter": 23,
+    "exercise": "7"
+   },
+   "items": [
+    {
+     "q": "der Trainer • die Spielerin • ein Ball • zuwerfen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Trainer wirft der Spielerin einen Ball zu"
+     ],
+     "bad": [
+      "Der Trainer wirft die Spielerin einen Ball zu",
+      "Der Trainer wirft der Spielerin ein Ball zu"
+     ],
+     "spec": "ex7 a — Dat + Akk, separable"
+    },
+    {
+     "q": "die Spielerin • der Trainer • zuhören",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Spielerin hört dem Trainer zu"
+     ],
+     "bad": [
+      "Die Spielerin hört den Trainer zu",
+      "Die Spielerin zuhört dem Trainer"
+     ],
+     "spec": "ex7 b — zuhören + Dat"
+    },
+    {
+     "q": "der Bäcker • die Kundin • das Brot • einpacken",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Bäcker packt der Kundin das Brot ein"
+     ],
+     "bad": [
+      "Der Bäcker packt die Kundin das Brot ein",
+      "Der Bäcker einpackt der Kundin das Brot"
+     ],
+     "spec": "ex7 a — Dat + Akk"
+    },
+    {
+     "q": "das Brot • die Kundin • schmecken",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Brot schmeckt der Kundin"
+     ],
+     "bad": [
+      "Das Brot schmeckt die Kundin",
+      "Die Kundin schmeckt das Brot"
+     ],
+     "spec": "ex7 b — schmecken, thing = subject"
+    },
+    {
+     "q": "der Gast • die Rezeptionistin • fragen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Gast fragt die Rezeptionistin"
+     ],
+     "bad": [
+      "Der Gast fragt der Rezeptionistin",
+      "Der Gast fragt den Rezeptionistin"
+     ],
+     "spec": "ex7 a — fragen + Akk"
+    },
+    {
+     "q": "die Rezeptionistin • der Gast • antworten",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Rezeptionistin antwortet dem Gast"
+     ],
+     "bad": [
+      "Die Rezeptionistin antwortet den Gast",
+      "Die Rezeptionistin antwortet der Gast"
+     ],
+     "spec": "ex7 b — antworten + Dat"
+    },
+    {
+     "q": "die Tante • das Baby • ein Lied • vorsingen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Tante singt dem Baby ein Lied vor"
+     ],
+     "bad": [
+      "Die Tante singt das Baby ein Lied vor",
+      "Die Tante vorsingt dem Baby ein Lied"
+     ],
+     "spec": "ex7 a — Dat + Akk, separable"
+    },
+    {
+     "q": "das Lied • das Baby • gefallen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Lied gefällt dem Baby"
+     ],
+     "bad": [
+      "Das Lied gefällt das Baby",
+      "Das Baby gefällt das Lied"
+     ],
+     "spec": "ex7 b — gefallen, thing = subject"
+    },
+    {
+     "q": "die Verkäuferin • der Mann • eine Krawatte • zeigen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Verkäuferin zeigt dem Mann eine Krawatte"
+     ],
+     "bad": [
+      "Die Verkäuferin zeigt den Mann eine Krawatte",
+      "Die Verkäuferin zeigt dem Mann einer Krawatte"
+     ],
+     "spec": "ex7 a — Dat + Akk"
+    },
+    {
+     "q": "die Krawatte • der Mann • stehen • gut",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Krawatte steht dem Mann gut"
+     ],
+     "bad": [
+      "Die Krawatte steht den Mann gut",
+      "Die Krawatte steht der Mann gut"
+     ],
+     "spec": "ex7 b — stehen + Dat"
+    },
+    {
+     "q": "die Studentin • der Professor • eine Frage • stellen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Studentin stellt dem Professor eine Frage"
+     ],
+     "bad": [
+      "Die Studentin stellt den Professor eine Frage",
+      "Die Studentin stellt der Professor eine Frage"
+     ],
+     "spec": "ex7 a — Dat + Akk"
+    },
+    {
+     "q": "der Professor • die Frage • beantworten",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Professor beantwortet die Frage"
+     ],
+     "bad": [
+      "Der Professor beantwortet der Frage",
+      "Der Professor antwortet die Frage"
+     ],
+     "spec": "ex7 b — beantworten + Akk"
+    },
+    {
+     "q": "der Bauch • das Kind • wehtun",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Bauch tut dem Kind weh"
+     ],
+     "bad": [
+      "Der Bauch tut das Kind weh",
+      "Der Bauch wehtut dem Kind"
+     ],
+     "spec": "ex7 a — wehtun + Dat"
+    },
+    {
+     "q": "der Vater • das Kind • ein Tee • kochen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Vater kocht dem Kind einen Tee"
+     ],
+     "bad": [
+      "Der Vater kocht das Kind einen Tee",
+      "Der Vater kocht dem Kind ein Tee"
+     ],
+     "spec": "ex7 b — Dat + Akk m"
+    },
+    {
+     "q": "die Firma • die Mitarbeiterin • ein Laptop (der) • geben",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Firma gibt der Mitarbeiterin einen Laptop"
+     ],
+     "bad": [
+      "Die Firma gibt die Mitarbeiterin einen Laptop",
+      "Die Firma gibt der Mitarbeiterin ein Laptop"
+     ],
+     "spec": "ex7 a — Dat + Akk m"
+    },
+    {
+     "q": "der Laptop • die Firma • gehören",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Laptop gehört der Firma"
+     ],
+     "bad": [
+      "Der Laptop gehört die Firma",
+      "Die Firma gehört der Laptop"
+     ],
+     "spec": "ex7 b — gehören + Dat f"
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "type": "choice",
+   "title": "Dativ oder Akkusativ?",
+   "instr": "Das Verb entscheidet. Wähle die richtige Form.",
+   "source": {
+    "chapter": 23,
+    "exercise": "7"
+   },
+   "items": [
+    "Ich besuche ((meinen|meinem)) Opa und helfe ((ihm|ihn)) im Garten.",
+    "Kannst du ((mir|mich)) bitte zuhören?",
+    "Wir fragen ((die|der)) Lehrerin, und sie antwortet ((uns|wir)) sofort.",
+    "Das Auto gehört ((meiner|meine)) Schwester.",
+    "Die neue Brille steht ((dir|dich)) gut.",
+    "Ich glaube ((dem|den)) Zeugen nicht. Er lügt!",
+    "Hast du ((deinen|deinem)) Bruder schon angerufen?",
+    "Wir danken ((Ihnen|Sie)) für die Einladung.",
+    "Die Pommes schmecken ((den|die)) Kindern super.",
+    "Ich liebe ((dich|dir)), und du gefällst ((mir|mich)) sehr."
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "cases",
+   "title": "Wer? Wem? Was?",
+   "instr": "Tippe auf jeden markierten Teil, bis der richtige Fall erscheint. Achtung: Oft ist die Sache das Subjekt!",
+   "source": {
+    "chapter": 23,
+    "exercise": "7"
+   },
+   "items": [
+    "{n:Die Suppe} schmeckt {d:dem Gast}.",
+    "{n:Der Gast} isst {a:die Suppe}.",
+    "{d:Mir} tut {n:der Kopf} weh.",
+    "{n:Wir} gratulieren {d:dem Chef}.",
+    "Gehört {n:die Tasche} {d:dir}?",
+    "{n:Ich} rufe {a:die Ärztin} an.",
+    "{n:Die Kinder} hören {d:dem Vater} zu.",
+    "{n:Das Kleid} steht {d:meiner Tante} gut."
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Sprechtraining: Wie findest du …?",
+   "instr": "Antworte mit gefallen: „… gefällt mir gut“ oder „… gefallen mir gut“.",
+   "source": {
+    "chapter": 23,
+    "training": "Verben mit Dativ"
+   },
+   "items": [
+    {
+     "q": "Wie findest du den Rucksack?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Rucksack gefällt mir gut",
+      "Er gefällt mir gut"
+     ],
+     "bad": [
+      "Der Rucksack gefällt mich gut",
+      "Der Rucksack gefallen mir gut"
+     ],
+     "spec": "drill — den Rucksack → gefällt"
+    },
+    {
+     "q": "Wie findest du die Sonnenbrille?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Sonnenbrille gefällt mir gut",
+      "Sie gefällt mir gut"
+     ],
+     "bad": [
+      "Die Sonnenbrille gefällt mich gut",
+      "Die Sonnenbrille gefallen mir gut"
+     ],
+     "spec": "drill — die Sonnenbrille → gefällt"
+    },
+    {
+     "q": "Wie findest du das Sofa?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Sofa gefällt mir gut",
+      "Es gefällt mir gut"
+     ],
+     "bad": [
+      "Das Sofa gefällt mich gut",
+      "Das Sofa gefallen mir gut"
+     ],
+     "spec": "drill — das Sofa → gefällt"
+    },
+    {
+     "q": "Wie findest du die Vorhänge?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Vorhänge gefallen mir gut",
+      "Sie gefallen mir gut"
+     ],
+     "bad": [
+      "Die Vorhänge gefallen mich gut",
+      "Die Vorhänge gefällt mir gut"
+     ],
+     "spec": "drill — die Vorhänge → gefallen"
+    },
+    {
+     "q": "Wie findest du den Teppich?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Teppich gefällt mir gut",
+      "Er gefällt mir gut"
+     ],
+     "bad": [
+      "Der Teppich gefällt mich gut",
+      "Der Teppich gefallen mir gut"
+     ],
+     "spec": "drill — den Teppich → gefällt"
+    },
+    {
+     "q": "Wie findest du die Lampe?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Lampe gefällt mir gut",
+      "Sie gefällt mir gut"
+     ],
+     "bad": [
+      "Die Lampe gefällt mich gut",
+      "Die Lampe gefallen mir gut"
+     ],
+     "spec": "drill — die Lampe → gefällt"
+    },
+    {
+     "q": "Wie findest du die Stühle?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Stühle gefallen mir gut",
+      "Sie gefallen mir gut"
+     ],
+     "bad": [
+      "Die Stühle gefallen mich gut",
+      "Die Stühle gefällt mir gut"
+     ],
+     "spec": "drill — die Stühle → gefallen"
+    },
+    {
+     "q": "Wie findest du das Bild?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Bild gefällt mir gut",
+      "Es gefällt mir gut"
+     ],
+     "bad": [
+      "Das Bild gefällt mich gut",
+      "Das Bild gefallen mir gut"
+     ],
+     "spec": "drill — das Bild → gefällt"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Wie findest du …?",
+  "intro": "Antworte laut mit gefallen. Achte auf Singular (gefällt) und Plural (gefallen).",
+  "altLabel": "Mit Pronomen",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Wie findest du …?"
+     ],
+     [
+      "n",
+      "backpack",
+      "den Rucksack"
+     ]
+    ],
+    "say": "{n:Der Rucksack} gefällt {d:mir} gut.",
+    "alt": "{n:Er} gefällt {d:mir} gut."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Wie findest du …?"
+     ],
+     [
+      "n",
+      "glasses",
+      "die Sonnenbrille"
+     ]
+    ],
+    "say": "{n:Die Sonnenbrille} gefällt {d:mir} gut.",
+    "alt": "{n:Sie} gefällt {d:mir} gut."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Wie findest du …?"
+     ],
+     [
+      "n",
+      "sofa",
+      "das Sofa"
+     ]
+    ],
+    "say": "{n:Das Sofa} gefällt {d:mir} gut.",
+    "alt": "{n:Es} gefällt {d:mir} gut."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Wie findest du …?"
+     ],
+     [
+      "n",
+      "blinds",
+      "die Vorhänge"
+     ]
+    ],
+    "say": "{n:Die Vorhänge} gefallen {d:mir} gut.",
+    "alt": "{n:Sie} gefallen {d:mir} gut."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Wie findest du …?"
+     ],
+     [
+      "n",
+      "square",
+      "den Teppich"
+     ]
+    ],
+    "say": "{n:Der Teppich} gefällt {d:mir} gut.",
+    "alt": "{n:Er} gefällt {d:mir} gut."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Wie findest du …?"
+     ],
+     [
+      "n",
+      "lamp",
+      "die Lampe"
+     ]
+    ],
+    "say": "{n:Die Lampe} gefällt {d:mir} gut.",
+    "alt": "{n:Sie} gefällt {d:mir} gut."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Wie findest du …?"
+     ],
+     [
+      "n",
+      "armchair",
+      "die Stühle"
+     ]
+    ],
+    "say": "{n:Die Stühle} gefallen {d:mir} gut.",
+    "alt": "{n:Sie} gefallen {d:mir} gut."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Wie findest du …?"
+     ],
+     [
+      "n",
+      "image",
+      "das Bild"
+     ]
+    ],
+    "say": "{n:Das Bild} gefällt {d:mir} gut.",
+    "alt": "{n:Es} gefällt {d:mir} gut."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 23,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6"
+  ]
+ }
+}

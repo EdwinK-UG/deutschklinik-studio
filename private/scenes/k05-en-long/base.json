@@ -1,0 +1,1160 @@
+{
+ "chapter": 5,
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "This is Master Anton's workshop. He builds furniture here – and today he builds sentences, too.",
+   "audio": "audio/e01.mp3",
+   "hash": "f89061f2cfed18dd"
+  },
+  "a01": {
+   "who": "anton",
+   "text": "Hallo, Liv! Komm rein!",
+   "audio": "audio/a01.mp3",
+   "hash": "4ca16cc5a8348f55",
+   "en": "Hello, Liv! Come in!"
+  },
+  "l01": {
+   "who": "liv",
+   "text": "Hallo, Anton! Ich {v:koche} heute Suppe!",
+   "audio": "audio/l01.mp3",
+   "hash": "8382585223828e51",
+   "en": "Hello, Anton! I'm cooking soup today!"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "Now Liv adds a modal verb: {de:ich will} – I want. Listen to what happens to her sentence.",
+   "audio": "audio/e02.mp3",
+   "hash": "f5efda8e5f60186d"
+  },
+  "l02": {
+   "who": "liv",
+   "text": "Ich {v:will} heute Suppe {t:kochen}!",
+   "audio": "audio/l02.mp3",
+   "hash": "132476e04be0dacb",
+   "en": "I want to cook soup today!"
+  },
+  "a02": {
+   "who": "anton",
+   "text": "Klick! Die Klammer ist zu.",
+   "audio": "audio/a02.mp3",
+   "hash": "682ae9ed56759090",
+   "en": "Click! The clamp is shut."
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "With a modal verb, the verb that was in position two goes to the end. {de:Ich koche heute Suppe} becomes {de:Ich will heute Suppe kochen}. The modal verb takes position two, and the second verb goes to the very end, in its basic form, the infinitive. Together they hold the sentence like a clamp: {de:die Satzklammer}.",
+   "audio": "audio/e03.mp3",
+   "hash": "a1eb11190cd06f4f"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "In the singular, four modal verbs change their vowel: {de:können, ich kann} – {de:müssen, ich muss} – {de:dürfen, ich darf} – {de:wollen, ich will}.",
+   "audio": "audio/e04.mp3",
+   "hash": "8a8cd29eb96a5096"
+  },
+  "a03": {
+   "who": "anton",
+   "text": "Ich {v:kann} fast alles {t:reparieren}.",
+   "audio": "audio/a03.mp3",
+   "hash": "1bfb0739a27a0229",
+   "en": "I can repair almost anything."
+  },
+  "l03": {
+   "who": "liv",
+   "text": "Und ich {v:muss} morgen früh {t:aufstehen}.",
+   "audio": "audio/l03.mp3",
+   "hash": "86770ef6d6ed089d",
+   "en": "And I have to get up early tomorrow."
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "So remember: {de:ich darf, er darf} – and {de:ich will, er will}.",
+   "audio": "audio/e05.mp3",
+   "hash": "cadc7e8074f0a3ed"
+  },
+  "n01": {
+   "who": "lena",
+   "text": "Hallo, ihr zwei!",
+   "audio": "audio/n01.mp3",
+   "hash": "761edaa5426b1fc9",
+   "en": "Hello, you two!"
+  },
+  "n02": {
+   "who": "lena",
+   "text": "Liv, wir {v:können} zusammen {t:kochen}!",
+   "audio": "audio/n02.mp3",
+   "hash": "d59575fa762596ab",
+   "en": "Liv, we can cook together!"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "In the plural, the vowel comes back: {de:wir können, ihr könnt, sie können}. And two modal verbs never change their vowel: {de:ich soll, du sollst} – {de:ich möchte, du möchtest}.",
+   "audio": "audio/e06.mp3",
+   "hash": "01a802c1ce75cb83"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "Here is something easy: {de:ich kann, er kann, sie kann} – the modal verb has no ending at all.",
+   "audio": "audio/e07.mp3",
+   "hash": "582e5e99ee08186f"
+  },
+  "a04": {
+   "who": "anton",
+   "text": "Ich {v:kann} gut {t:sägen}.",
+   "audio": "audio/a04.mp3",
+   "hash": "fbb1c546a6bf9332",
+   "en": "I can saw well."
+  },
+  "n03": {
+   "who": "lena",
+   "text": "Und Liv {v:kann} gut {t:malen}.",
+   "audio": "audio/n03.mp3",
+   "hash": "f68e6c7dbeef1651",
+   "en": "And Liv can paint well."
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "Endings only come with these two: {de:du kannst} and {de:ihr könnt}. So: {de:ich kann, du kannst, sie kann, ihr könnt}.",
+   "audio": "audio/e08.mp3",
+   "hash": "b79e909b354f4f1d"
+  },
+  "a05": {
+   "who": "anton",
+   "text": "Hier {v:darf} man nicht {t:rauchen}.",
+   "audio": "audio/a05.mp3",
+   "hash": "676ab16d5ec6400e",
+   "en": "You're not allowed to smoke here."
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "Signs often use a word that means people in general, everyone: {de:Hier darf man nicht rauchen}. Its verb looks just like the one for {de:er, sie, es}: {de:man darf, man muss}.",
+   "audio": "audio/e09.mp3",
+   "hash": "f935d610af5de232"
+  },
+  "a06": {
+   "who": "anton",
+   "text": "Und das hier: Nach der Arbeit {v:muss} man {t:aufräumen}.",
+   "audio": "audio/a06.mp3",
+   "hash": "0d6c305c05ccd0b3",
+   "en": "And this one: after work, you have to tidy up."
+  },
+  "l05": {
+   "who": "liv",
+   "text": "Oh nein!",
+   "audio": "audio/l05.mp3",
+   "hash": "4ad025fb8aa7b777",
+   "en": "Oh no!"
+  },
+  "n04": {
+   "who": "lena",
+   "text": "Puh, hier ist es warm. {v:Soll} ich das Fenster {t:aufmachen}?",
+   "audio": "audio/n04.mp3",
+   "hash": "213237698c61e4ef",
+   "en": "Phew, it's warm in here. Shall I open the window?"
+  },
+  "a07": {
+   "who": "anton",
+   "text": "Ja, gern!",
+   "audio": "audio/a07.mp3",
+   "hash": "97bb3cf1be722176",
+   "en": "Yes, please!"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "In a yes-or-no question, the modal verb moves to position one: {de:Soll ich das Fenster aufmachen?} And a separable verb, {de:das Fenster aufmachen}, stays in one piece at the end.",
+   "audio": "audio/e10.mp3",
+   "hash": "657417907137890d"
+  },
+  "l06": {
+   "who": "liv",
+   "text": "Wann {v:können} wir {t:essen}?",
+   "audio": "audio/l06.mp3",
+   "hash": "63afbd45868491e7",
+   "en": "When can we eat?"
+  },
+  "a08": {
+   "who": "anton",
+   "text": "Nach dem Aufräumen!",
+   "audio": "audio/a08.mp3",
+   "hash": "1f6643ca7eb7d3ca",
+   "en": "After tidying up!"
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "With a question word, the modal verb is back in position two: {de:Wann können wir essen?}",
+   "audio": "audio/e11.mp3",
+   "hash": "7038bdcafb4b8439"
+  },
+  "e12": {
+   "who": "narrator",
+   "text": "So remember: {de:ich koche} becomes {de:ich kann kochen}. The modal verb goes in position two, the infinitive goes to the end. Now it's your turn: build the clamp!",
+   "audio": "audio/e12.mp3",
+   "hash": "501ace8b7d0bc283"
+  },
+  "p01": {
+   "who": "anton",
+   "text": "Jetzt du! Bau den Satz.",
+   "audio": "audio/p01.mp3",
+   "hash": "9989aef10c0fa82d",
+   "en": "Your turn! Build the sentence."
+  },
+  "p02": {
+   "who": "anton",
+   "text": "Welche Form passt?",
+   "audio": "audio/p02.mp3",
+   "hash": "6ba11afc3132243a",
+   "en": "Which form fits?"
+  },
+  "p03": {
+   "who": "anton",
+   "text": "Ich brauche neue Schilder. Hilfst du mir?",
+   "audio": "audio/p03.mp3",
+   "hash": "da2913061c8c3741",
+   "en": "I need new signs. Will you help me?"
+  },
+  "p04": {
+   "who": "liv+lena",
+   "text": "Wir {v:können} nicht {t:kochen}. Und du?",
+   "audio": "audio/p04.mp3",
+   "hash": "26596af14cef4664",
+   "en": "We can't cook. And you?"
+  },
+  "p05": {
+   "who": "liv+lena",
+   "text": "Wir {v:wollen} nicht {t:schwimmen}. Und du?",
+   "audio": "audio/p05.mp3",
+   "hash": "c3210e617ceb8524",
+   "en": "We don't want to swim. And you?"
+  },
+  "p06": {
+   "who": "anton",
+   "text": "Klasse! Danke für deine Hilfe.",
+   "audio": "audio/p06.mp3",
+   "hash": "464d3f134b14a068",
+   "en": "Great! Thanks for your help."
+  },
+  "r01": {
+   "who": "anton",
+   "text": "Genau!",
+   "audio": "audio/r01.mp3",
+   "hash": "a0aab80fcc397ca5",
+   "en": "Exactly!"
+  },
+  "r02": {
+   "who": "anton",
+   "text": "Klick! Perfekt.",
+   "audio": "audio/r02.mp3",
+   "hash": "c9f1bbaf0b62f669",
+   "en": "Click! Perfect."
+  },
+  "r03": {
+   "who": "anton",
+   "text": "Sehr gut!",
+   "audio": "audio/r03.mp3",
+   "hash": "0fb661f8f16bed2c",
+   "en": "Very good!"
+  },
+  "r04": {
+   "who": "anton",
+   "text": "Hm, das klemmt.",
+   "audio": "audio/r04.mp3",
+   "hash": "48777c87b261a9cc",
+   "en": "Hm, it's stuck."
+  },
+  "r05": {
+   "who": "anton",
+   "text": "Noch einmal!",
+   "audio": "audio/r05.mp3",
+   "hash": "2b62245861f8276b",
+   "en": "Once more!"
+  },
+  "r06": {
+   "who": "liv",
+   "text": "Super!",
+   "audio": "audio/r06.mp3",
+   "hash": "bf45da5ff9ce6897",
+   "en": "Super!"
+  },
+  "r07": {
+   "who": "lena",
+   "text": "Toll!",
+   "audio": "audio/r07.mp3",
+   "hash": "85cfaeb7fa855fe4",
+   "en": "Great!"
+  },
+  "r08": {
+   "who": "liv",
+   "text": "Hm?",
+   "audio": "audio/r08.mp3",
+   "hash": "badaa4b3ac315c41",
+   "en": "Hm?"
+  }
+ },
+ "strips": {
+  "s1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "koche",
+    "v",
+    "koche"
+   ],
+   [
+    "heute",
+    "x"
+   ],
+   [
+    "Suppe",
+    "x"
+   ]
+  ],
+  "s2": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "will",
+    "v",
+    "will"
+   ],
+   [
+    "heute",
+    "x"
+   ],
+   [
+    "Suppe",
+    "x"
+   ],
+   [
+    "kochen",
+    "t",
+    "koche"
+   ]
+  ],
+  "s3": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "kann",
+    "v"
+   ],
+   [
+    "fast alles",
+    "x"
+   ],
+   [
+    "reparieren",
+    "t"
+   ]
+  ],
+  "s4": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "muss",
+    "v"
+   ],
+   [
+    "morgen früh",
+    "x"
+   ],
+   [
+    "aufstehen",
+    "t"
+   ]
+  ],
+  "s5": [
+   [
+    "Wir",
+    "n"
+   ],
+   [
+    "können",
+    "v"
+   ],
+   [
+    "zusammen",
+    "x"
+   ],
+   [
+    "kochen",
+    "t"
+   ]
+  ],
+  "s6": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "kann",
+    "v"
+   ],
+   [
+    "gut",
+    "x"
+   ],
+   [
+    "sägen",
+    "t"
+   ]
+  ],
+  "s6b": [
+   [
+    "Liv",
+    "n"
+   ],
+   [
+    "kann",
+    "v"
+   ],
+   [
+    "gut",
+    "x"
+   ],
+   [
+    "malen",
+    "t"
+   ]
+  ],
+  "s7": [
+   [
+    "Hier",
+    "x"
+   ],
+   [
+    "darf",
+    "v"
+   ],
+   [
+    "man",
+    "n"
+   ],
+   [
+    "nicht",
+    "x"
+   ],
+   [
+    "rauchen",
+    "t"
+   ]
+  ],
+  "s8": [
+   [
+    "Nach der Arbeit",
+    "x"
+   ],
+   [
+    "muss",
+    "v"
+   ],
+   [
+    "man",
+    "n"
+   ],
+   [
+    "aufräumen",
+    "t"
+   ]
+  ],
+  "s9": [
+   [
+    "Soll",
+    "v"
+   ],
+   [
+    "ich",
+    "n"
+   ],
+   [
+    "das Fenster",
+    "x"
+   ],
+   [
+    "aufmachen",
+    "t"
+   ]
+  ],
+  "s10": [
+   [
+    "Wann",
+    "x"
+   ],
+   [
+    "können",
+    "v"
+   ],
+   [
+    "wir",
+    "n"
+   ],
+   [
+    "essen",
+    "t"
+   ]
+  ]
+ },
+ "wheels": {
+  "können": [
+   "k",
+   "ö",
+   "a",
+   "nn",
+   "nnen"
+  ],
+  "müssen": [
+   "m",
+   "ü",
+   "u",
+   "ss",
+   "ssen"
+  ],
+  "dürfen": [
+   "d",
+   "ü",
+   "a",
+   "rf",
+   "rfen"
+  ],
+  "wollen": [
+   "w",
+   "o",
+   "i",
+   "ll",
+   "llen"
+  ]
+ },
+ "signs": {
+  "rauchen": "Hier {v:darf} man nicht {t:rauchen}.",
+  "aufräumen": "Nach der Arbeit {v:muss} man {t:aufräumen}."
+ },
+ "cards": {
+  "merk": "{v:Modal verb} in position 2 – {t:infinitive} at the end.",
+  "merkTitle": "Remember",
+  "vokal": "Singular: k{e:a}nn · m{e:u}ss · d{e:a}rf · w{e:i}ll",
+  "plural": "Plural: wir k{e:ö}nnen · ihr k{e:ö}nnt",
+  "ohne": "ich {v:kann} = sie {v:kann} – ohne Endung",
+  "man": "man = alle Leute → man {v:darf}, man {v:muss}",
+  "frage": "Ja/Nein-Frage: Modalverb auf Position 1",
+  "trennbar": "trennbar am Ende zusammen: {t:aufmachen}"
+ },
+ "why": {
+  "t_end": "The infinitive goes to the end. Then the clamp closes.",
+  "v_2": "The modal verb goes in position 2.",
+  "v_1": "In a yes/no question, the modal verb goes in position 1.",
+  "first": "The capital letter shows where the sentence starts.",
+  "mid": "The clamp and the start are right. Look at the middle again.",
+  "form": "Look at the person and at the vowel.",
+  "caps": "Almost! Check the capital and small letters.",
+  "type": "Modal verb in the right form in position 2, infinitive at the end."
+ },
+ "parts": {
+  "order": "Tap the pieces in the right order. Modal verb in position 2, infinitive at the end!",
+  "choice": "Fill in the modal verb from the brackets, in the right form.",
+  "sign": "Make a sign with man. The start stays the same.",
+  "type": "Answer positively, without nicht. Start with Ich."
+ },
+ "practice": [
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "u2.1",
+   "tiles": [
+    "Am Samstag",
+    "wir",
+    "früh",
+    "müssen",
+    "aufstehen"
+   ],
+   "roles": [
+    "x",
+    "n",
+    "x",
+    "v",
+    "t"
+   ],
+   "first": 0,
+   "ok": [
+    "Am Samstag müssen wir früh aufstehen"
+   ],
+   "end": ".",
+   "pic": "aufstehen",
+   "icon": "muss"
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "u2.3",
+   "tiles": [
+    "tanzen",
+    "Meine Oma",
+    "kann",
+    "sehr gut"
+   ],
+   "roles": [
+    "t",
+    "n",
+    "v",
+    "x"
+   ],
+   "first": 1,
+   "ok": [
+    "Meine Oma kann sehr gut tanzen"
+   ],
+   "end": ".",
+   "pic": "tanzen",
+   "icon": "kann"
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "u2.8",
+   "q": "yn",
+   "tiles": [
+    "helfen",
+    "du",
+    "mir",
+    "Kannst"
+   ],
+   "roles": [
+    "t",
+    "n",
+    "x",
+    "v"
+   ],
+   "first": 3,
+   "ok": [
+    "Kannst du mir helfen"
+   ],
+   "end": "?",
+   "pic": "helfen",
+   "icon": "kann"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u3.7",
+   "q": "(können) Du ___ Pfannkuchen machen, aber ich kann Brot backen.",
+   "options": [
+    "kannst",
+    "könnst",
+    "kann"
+   ],
+   "right": 0,
+   "why": {
+    "1": "In the singular the vowel changes: du k{e:a}nnst.",
+    "2": "With du the verb ends in {e:-st}."
+   },
+   "pic": "pfannkuchen",
+   "icon": "kann"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u3.12",
+   "q": "(müssen) Jonas und Lena, ihr ___ die Küche putzen.",
+   "options": [
+    "musst",
+    "müssen",
+    "müsst"
+   ],
+   "right": 2,
+   "why": {
+    "0": "In the plural the vowel comes back: ihr m{e:ü}sst.",
+    "1": "müssen goes with wir and sie/Sie. With ihr the verb ends in {e:-t}."
+   },
+   "pic": "putzen",
+   "icon": "muss"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u5.4",
+   "q": "(wollen) Doch, ich ___ fit werden!",
+   "options": [
+    "wolle",
+    "will",
+    "willst"
+   ],
+   "right": 1,
+   "why": {
+    "0": "In the singular it's w{e:i}ll – no ending.",
+    "2": "{e:-st} belongs to du. With ich: no ending."
+   },
+   "pic": "fit",
+   "icon": "will"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u5.7",
+   "q": "(dürfen) Warum ___ ich das nicht?",
+   "options": [
+    "darf",
+    "darfst",
+    "dürfe"
+   ],
+   "right": 0,
+   "why": {
+    "1": "{e:-st} belongs to du. With ich: no ending.",
+    "2": "In the singular the vowel changes: ich d{e:a}rf."
+   },
+   "icon": "darf"
+  },
+  {
+   "part": "sign",
+   "kind": "order",
+   "src": "u6.8",
+   "cue": "Man parkt hier nicht. (dürfen) – no parking here",
+   "tiles": [
+    "Man",
+    "parken",
+    "hier",
+    "darf",
+    "nicht"
+   ],
+   "roles": [
+    "n",
+    "t",
+    "x",
+    "v",
+    "x"
+   ],
+   "first": 0,
+   "ok": [
+    "Man darf hier nicht parken"
+   ],
+   "end": ".",
+   "sign": "Man {v:darf} hier nicht {t:parken}.",
+   "pic": "parken",
+   "icon": "nicht"
+  },
+  {
+   "part": "sign",
+   "kind": "order",
+   "src": "u4.4",
+   "cue": "dürfen: man • hier • nicht • telefonieren – no phoning here",
+   "tiles": [
+    "nicht",
+    "Man",
+    "telefonieren",
+    "darf",
+    "hier"
+   ],
+   "roles": [
+    "x",
+    "n",
+    "t",
+    "v",
+    "x"
+   ],
+   "first": 1,
+   "ok": [
+    "Man darf hier nicht telefonieren"
+   ],
+   "end": ".",
+   "sign": "Man {v:darf} hier nicht {t:telefonieren}.",
+   "pic": "telefonieren",
+   "icon": "nicht"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.1",
+   "ask": "p04",
+   "ok": [
+    "Ich kann kochen",
+    "Ich kann aber kochen"
+   ],
+   "end": ".",
+   "chips": [
+    "Ich",
+    "kann",
+    "können",
+    "kochen"
+   ],
+   "bad": {
+    "Ich können kochen": "In the singular the vowel changes: ich k{e:a}nn.",
+    "Ich kannst kochen": "{e:-st} belongs to du. With ich: no ending.",
+    "Ich kann kochen nicht": "No nicht – and the infinitive goes to the end."
+   },
+   "hint": "Ich + k{e:a}nn + kochen.",
+   "pic": "suppe",
+   "icon": "kann"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.3",
+   "ask": "p05",
+   "ok": [
+    "Ich will schwimmen",
+    "Ich will aber schwimmen"
+   ],
+   "end": ".",
+   "chips": [
+    "Ich",
+    "will",
+    "wolle",
+    "schwimmen"
+   ],
+   "bad": {
+    "Ich wolle schwimmen": "In the singular it's w{e:i}ll – no ending.",
+    "Ich willst schwimmen": "{e:-st} belongs to du. With ich: no ending.",
+    "Ich wollen schwimmen": "In the singular the vowel changes: ich w{e:i}ll."
+   },
+   "hint": "Ich + w{e:i}ll + schwimmen.",
+   "pic": "schwimmen",
+   "icon": "will"
+  }
+ ],
+ "boards": {
+  "e01": {
+   "title": "Master Anton's workshop",
+   "items": [
+    {
+     "pic": "reparieren"
+    },
+    {
+     "chips": [
+      {
+       "t": "furniture",
+       "at": "furniture"
+      },
+      {
+       "t": "+ sentences",
+       "at": "sentences"
+      }
+     ]
+    }
+   ]
+  },
+  "e02": {
+   "items": [
+    {
+     "strip": "s1",
+     "steps": [
+      {
+       "at": "Liv",
+       "mark": "koche",
+       "label": "verb"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "+ {v:wollen}: ich will = I want",
+       "at": "ich will"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "title": "The sentence clamp",
+   "items": [
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "The modal verb takes",
+       "mark": "will",
+       "label": "position 2"
+      },
+      {
+       "at": "the second verb goes",
+       "mark": "koche",
+       "label": "end · infinitive"
+      },
+      {
+       "at": "clamp",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "Singular: a new vowel",
+   "items": [
+    {
+     "wheels": [
+      [
+       "k",
+       "ö",
+       "a",
+       "nn",
+       "nnen"
+      ],
+      [
+       "m",
+       "ü",
+       "u",
+       "ss",
+       "ssen"
+      ],
+      [
+       "d",
+       "ü",
+       "a",
+       "rf",
+       "rfen"
+      ],
+      [
+       "w",
+       "o",
+       "i",
+       "ll",
+       "llen"
+      ]
+     ],
+     "at": [
+      "können",
+      "müssen",
+      "dürfen",
+      "wollen"
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "items": [
+    {
+     "wheels": [
+      [
+       "d",
+       "ü",
+       "a",
+       "rf",
+       "rfen"
+      ],
+      [
+       "w",
+       "o",
+       "i",
+       "ll",
+       "llen"
+      ]
+     ],
+     "at": [
+      "darf",
+      "will"
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "Plural: the vowel comes back",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ich",
+        "k{e:a}nn"
+       ]
+      },
+      {
+       "c": [
+        "wir",
+        "k{e:ö}nnen"
+       ],
+       "at": "wir"
+      },
+      {
+       "c": [
+        "ihr",
+        "k{e:ö}nnt"
+       ],
+       "at": "ihr"
+      },
+      {
+       "c": [
+        "sie",
+        "k{e:ö}nnen"
+       ],
+       "at": "sie können"
+      },
+      {
+       "c": [
+        "never changes:",
+        "s{e:o}llen → ich s{e:o}ll · m{e:ö}chten → ich m{e:ö}chte"
+       ],
+       "at": "ich soll"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "title": "No ending",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ich",
+        "kann {e:–}"
+       ],
+       "at": "ich kann"
+      },
+      {
+       "c": [
+        "er · sie · es",
+        "kann {e:–}"
+       ],
+       "at": "er kann"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ich",
+        "kann {e:–}"
+       ],
+       "at": "ich kann"
+      },
+      {
+       "c": [
+        "du",
+        "kann{e:st}"
+       ],
+       "at": "du kannst"
+      },
+      {
+       "c": [
+        "sie",
+        "kann {e:–}"
+       ],
+       "at": "sie kann"
+      },
+      {
+       "c": [
+        "ihr",
+        "könn{e:t}"
+       ],
+       "at": "ihr könnt"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "man = everyone",
+   "items": [
+    {
+     "pic": "leute"
+    },
+    {
+     "chips": [
+      {
+       "t": "man = people in general",
+       "at": "everyone"
+      },
+      {
+       "t": "er · sie · es {v:darf} → man {v:darf}",
+       "at": "man darf"
+      },
+      {
+       "t": "man {v:muss}",
+       "at": "man muss"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "Yes/no question",
+   "items": [
+    {
+     "strip": "s9",
+     "steps": [
+      {
+       "at": "position one",
+       "mark": "Soll",
+       "label": "position 1"
+      },
+      {
+       "at": "separable verb",
+       "mark": "aufmachen",
+       "label": "separable: in one piece"
+      },
+      {
+       "at": "one piece",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "Question word",
+   "items": [
+    {
+     "strip": "s10",
+     "steps": [
+      {
+       "at": "question word",
+       "mark": "Wann",
+       "label": "question word"
+      },
+      {
+       "at": "position two",
+       "mark": "können",
+       "label": "position 2"
+      },
+      {
+       "at": "position two",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "Remember",
+   "items": [
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "position two",
+       "mark": "will",
+       "label": "position 2"
+      },
+      {
+       "at": "infinitive",
+       "mark": "koche",
+       "label": "end · infinitive"
+      },
+      {
+       "at": "clamp",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "level": "A1",
+ "title": "The clamp workshop (bilingual)",
+ "start": {
+  "title": "The clamp workshop",
+  "text": "Modal verbs: können, müssen, dürfen … Master Anton shows how the sentence clamp works – explained in English, with German examples. Then you build sentences yourself."
+ }
+}

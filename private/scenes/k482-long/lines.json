@@ -1,0 +1,7432 @@
+{
+ "chapter": 482,
+ "level": "C1",
+ "title": "Die Spalte ist zu schmal",
+ "start": {
+  "title": "Die Spalte ist zu schmal",
+  "text": "Nominalstil: Aus Verben werden Nomen, aus Sätzen Satzteile. Mit Tipps, typischen Fehlern und einem Bonus. Danach hilfst du Lena, ihre Meldungen in die Spalte zu bringen."
+ },
+ "lines": {
+  "e01": {
+   "who": "elisa",
+   "text": "In der Redaktion vom Stadtanzeiger ist bald Druckschluss. Lena schreibt ihre erste Meldung.",
+   "audio": "audio/e01.mp3",
+   "hash": "433f0b59d9d438e2"
+  },
+  "l01": {
+   "who": "lena",
+   "text": "Die Stadt {v:hat} die Brücke {t:saniert}. Darum rollt der Verkehr wieder.",
+   "audio": "audio/l01.mp3",
+   "hash": "42437b23e6b2f3b8"
+  },
+  "d01": {
+   "who": "adler",
+   "text": "Stimmt alles. Aber das passt nicht in die Spalte. Mach einen Satz daraus.",
+   "audio": "audio/d01.mp3",
+   "hash": "ef2ea887368d4bee"
+  },
+  "d02": {
+   "who": "adler",
+   "text": "Nach der {e:Sanierung} {g:der Brücke} {a:durch die Stadt} rollt der Verkehr wieder.",
+   "audio": "audio/d02.mp3",
+   "hash": "80c517e72d79f490"
+  },
+  "e02": {
+   "who": "elisa",
+   "text": "Aus dem Verb sanieren ist ein Nomen geworden: die Sanierung. Und aus einem ganzen Satz wurde ein Satzteil. Das nennt man Nominalstil.",
+   "audio": "audio/e02.mp3",
+   "hash": "1776a681768002dd"
+  },
+  "e03": {
+   "who": "elisa",
+   "text": "Den Nominalstil liest du jeden Tag: in Zeitungsmeldungen, in Fachtexten und in Briefen vom Amt. Er packt viele Informationen auf wenig Platz.",
+   "audio": "audio/e03.mp3",
+   "hash": "7eff4a7fc1bfa21c"
+  },
+  "e04": {
+   "who": "elisa",
+   "text": "Und jetzt eine Frage zum Nachdenken: Im neuen Satz gibt es das Verb saniert nicht mehr. Woher weißt du trotzdem, wer was gemacht hat?",
+   "audio": "audio/e04.mp3",
+   "hash": "b8bdcd81e79df64f"
+  },
+  "e05": {
+   "who": "elisa",
+   "text": "Schritt eins: das Verb. Auch eine Handlung kann ein Nomen sein. Oft hat es die Endung ung: sanieren, die {e:Sanierung}.",
+   "audio": "audio/e05.mp3",
+   "hash": "ecb610c5ebde35cb"
+  },
+  "e06": {
+   "who": "elisa",
+   "text": "Manchmal nimmt man einfach den Infinitiv. Man schreibt ihn groß und setzt das davor: fahren, das {e:Fahren}. Und manchmal bekommt das Nomen gar keine Endung, das Wort ändert sich nur ein bisschen: abfahren, die {e:Abfahrt}. Ausbrechen, der {e:Ausbruch}.",
+   "audio": "audio/e06.mp3",
+   "hash": "1da4eedeab0ef208"
+  },
+  "e07": {
+   "who": "elisa",
+   "text": "Dann passiert das Besondere: Der ganze Satz schrumpft. Er wird zu einer Nominalgruppe, also zu einem Nomen mit allem, was dazugehört. Danach ist er nur noch ein Teil von einem neuen Satz.",
+   "audio": "audio/e07.mp3",
+   "hash": "b725aa85768b7b72"
+  },
+  "e08": {
+   "who": "elisa",
+   "text": "So passt viel in einen einzigen Satz: Wegen der starken Erwärmung der Meere kommt es zu häufigeren Stürmen.",
+   "audio": "audio/e08.mp3",
+   "hash": "53f3c4978bcc8bbf"
+  },
+  "e09": {
+   "who": "elisa",
+   "text": "Schritt zwei, und damit zu deiner Frage: Was wird aus dem Subjekt und dem Objekt? Hat das Verb kein Akkusativobjekt, wird das Subjekt zum Genitiv.",
+   "audio": "audio/e09.mp3",
+   "hash": "bca2915876f89848"
+  },
+  "l02": {
+   "who": "lena",
+   "text": "Der Vulkan {v:bricht} {t:aus}. Also: der {e:Ausbruch} {g:des Vulkans}.",
+   "audio": "audio/l02.mp3",
+   "hash": "a74a986d68397644"
+  },
+  "e10": {
+   "who": "elisa",
+   "text": "Bei einem reflexiven Verb fällt das Wort sich einfach weg. Die Kinder erholen sich: die {e:Erholung} {g:der Kinder}.",
+   "audio": "audio/e10.mp3",
+   "hash": "2642780cf67ff240"
+  },
+  "e11": {
+   "who": "elisa",
+   "text": "Auch das Akkusativobjekt wird zum Genitiv. Sie analysiert die Daten: die {e:Analyse} {g:der Daten}.",
+   "audio": "audio/e11.mp3",
+   "hash": "1de1ea4c93c09441"
+  },
+  "e12": {
+   "who": "elisa",
+   "text": "Und wenn beide da sind, Subjekt und Objekt? Dann bekommt das Objekt den Genitiv. Und wer handelt, bekommt ein durch davor. Nach durch steht immer der Akkusativ.",
+   "audio": "audio/e12.mp3",
+   "hash": "e447ac471f43ae70"
+  },
+  "d03": {
+   "who": "adler",
+   "text": "Das Labor testet den Impfstoff. Daraus wird: der {e:Test} {g:des Impfstoffs} {a:durch das Labor}.",
+   "audio": "audio/d03.mp3",
+   "hash": "9150527f4d9dfa4f"
+  },
+  "e13": {
+   "who": "elisa",
+   "text": "Genauso im Passiv: Aus von wird durch. Die Brücke wurde vom Land saniert: die Sanierung der Brücke {a:durch das Land}.",
+   "audio": "audio/e13.mp3",
+   "hash": "d2feb3add05f9602"
+  },
+  "e14": {
+   "who": "elisa",
+   "text": "Zwei Sonderfälle. Ein Plural ohne Artikel und ohne Adjektiv zeigt den Genitiv nicht. Dann hilft von: Die Stadt baut Wohnungen. Also: der Bau {d:von Wohnungen} durch die Stadt.",
+   "audio": "audio/e14.mp3",
+   "hash": "9e12fe8310d36005"
+  },
+  "e15": {
+   "who": "elisa",
+   "text": "Und manche Nomen wollen statt Genitiv eine Präposition. Die Presse kritisiert den Plan: die Kritik der Presse {d:an dem Plan}.",
+   "audio": "audio/e15.mp3",
+   "hash": "8c3f8dcda4fffc6d"
+  },
+  "e16": {
+   "who": "elisa",
+   "text": "Eine Präposition, die schon im Satz steht, bleibt einfach. Er wartet auf die Antwort: das Warten auf die Antwort. Und ein Pronomen wird zum Possessivartikel, also zu mein, sein oder ihr. Sie wartet auf die Antwort: {e:ihr} Warten auf die Antwort.",
+   "audio": "audio/e16.mp3",
+   "hash": "39a5d437a01c3413"
+  },
+  "l03": {
+   "who": "lena",
+   "text": "Das Porträt der Malerin … Hat sie das Bild gemalt? Oder ist sie darauf zu sehen?",
+   "audio": "audio/l03.mp3",
+   "hash": "4e7bdf73929ed247"
+  },
+  "e17": {
+   "who": "elisa",
+   "text": "Gute Frage. Der Genitiv kann für das alte Subjekt stehen oder für das alte Objekt. Oft hilft nur der Kontext. Oder du zeigst mit durch, wer handelt.",
+   "audio": "audio/e17.mp3",
+   "hash": "1e8fe61fa475b4c2"
+  },
+  "e18": {
+   "who": "elisa",
+   "text": "Schritt drei: die kleinen Wörter rund um das Verb. Ein Adverb wird zum Adjektiv, mit Endung. Er antwortete höflich: seine {e:höfliche} Antwort.",
+   "audio": "audio/e18.mp3",
+   "hash": "7da5d49ae61286f6"
+  },
+  "e19": {
+   "who": "elisa",
+   "text": "Bei Wörtern für die Zeit ändert sich die Form ein bisschen. Gestern wird gestrig, heute wird heutig, morgen wird morgig. Sie hat gestern gekündigt: ihre {e:gestrige} Kündigung. Und oft wird häufig: seine {e:häufigen} Fragen.",
+   "audio": "audio/e19.mp3",
+   "hash": "882dbfb9b4aaed78"
+  },
+  "e20": {
+   "who": "elisa",
+   "text": "Und was ist mit nicht oder kaum? Die dürfen nicht verloren gehen, sonst stimmt die Meldung nicht mehr. Aber vor einem Nomen haben sie keinen Platz.",
+   "audio": "audio/e20.mp3",
+   "hash": "959806c63ce50bcc"
+  },
+  "b01": {
+   "who": "berger",
+   "text": "Die Abgeordneten stimmten nicht zu.",
+   "audio": "audio/b01.mp3",
+   "hash": "25efa648a5d901dd"
+  },
+  "l04": {
+   "who": "lena",
+   "text": "Also: die {e:fehlende} Zustimmung {g:der Abgeordneten}.",
+   "audio": "audio/l04.mp3",
+   "hash": "5d071c787eb54ff6"
+  },
+  "e21": {
+   "who": "elisa",
+   "text": "Genau. Für nicht oder kein nimmst du fehlend oder mangelnd, das Fehlen oder den Mangel an. Kaum wird gering: das {e:geringe} Interesse. Und zu wenig wird unzureichend: die {e:unzureichende} Planung.",
+   "audio": "audio/e21.mp3",
+   "hash": "0a6b51d1c75635b2"
+  },
+  "e22": {
+   "who": "elisa",
+   "text": "Schritt vier: Auch ein Nebensatz kann so schrumpfen. Dann wird aus dem Konnektor, also aus Wörtern wie wenn oder weil, eine Präposition.",
+   "audio": "audio/e22.mp3",
+   "hash": "65140bc7d9ac278b"
+  },
+  "e23": {
+   "who": "elisa",
+   "text": "Wenn der Vorhang fällt: {e:beim} Fallen des Vorhangs. Weil der Zug ausfällt: {e:wegen} des Zugausfalls. Bevor die Saison beginnt: {e:vor} Beginn der Saison. Und obwohl wird zu trotz. Obwohl es regnet: {e:trotz} des Regens.",
+   "audio": "audio/e23.mp3",
+   "hash": "7e30162dfbbc15e2"
+  },
+  "b02": {
+   "who": "berger",
+   "text": "Und noch eine Meldung: Am Stadtsee darf man nicht mehr angeln.",
+   "audio": "audio/b02.mp3",
+   "hash": "dd68b8077c165bd2"
+  },
+  "d04": {
+   "who": "adler",
+   "text": "Das {e:Verbot}, hier zu angeln. Oder kurz: das Angelverbot.",
+   "audio": "audio/d04.mp3",
+   "hash": "33b65573f096f563"
+  },
+  "e24": {
+   "who": "elisa",
+   "text": "Auch für Modalverben gibt es passende Nomen. Danach kommt ein Komma und ein Infinitiv mit zu.",
+   "audio": "audio/e24.mp3",
+   "hash": "0962518d41ac5428"
+  },
+  "e25": {
+   "who": "elisa",
+   "text": "Müssen wird Pflicht: die {e:Pflicht}, sich anzumelden. Wollen wird Absicht oder Wunsch: seine {e:Absicht}, umzuziehen. Können wird Fähigkeit oder Möglichkeit, dürfen wird Erlaubnis. Und nicht dürfen wird Verbot.",
+   "audio": "audio/e25.mp3",
+   "hash": "d76e51e2f94cb5c8"
+  },
+  "l05": {
+   "who": "lena",
+   "text": "Die Feuerwehr rettet die Katze … die Rettung der Katze von der Feuerwehr.",
+   "audio": "audio/l05.mp3",
+   "hash": "634f8ef752c2e6db"
+  },
+  "e26": {
+   "who": "elisa",
+   "text": "Fast. In der Nominalgruppe heißt es durch, nicht von. Und nach durch kommt der Akkusativ: die Rettung der Katze {a:durch die Feuerwehr}.",
+   "audio": "audio/e26.mp3",
+   "hash": "e9ecbffb1d33e8fb"
+  },
+  "l06": {
+   "who": "lena",
+   "text": "Hier darf man nicht grillen … das Verbot, hier nicht zu grillen.",
+   "audio": "audio/l06.mp3",
+   "hash": "765e7023b5ece3d5"
+  },
+  "e27": {
+   "who": "elisa",
+   "text": "Da steckt ein nicht zu viel drin. Das Verbot sagt schon Nein. Also: das {e:Verbot}, hier zu grillen.",
+   "audio": "audio/e27.mp3",
+   "hash": "49b4342d0f51ef09"
+  },
+  "e28": {
+   "who": "elisa",
+   "text": "Und ein Adverb braucht als Adjektiv eine Endung. Nicht: ihre gestern Ankunft. Sondern: ihre {e:gestrige} Ankunft.",
+   "audio": "audio/e28.mp3",
+   "hash": "35685352094a6548"
+  },
+  "e29": {
+   "who": "elisa",
+   "text": "Noch ein Tipp: Nicht jedes Verb hat ein Nomen mit der Endung ung. Das Schiff sinkt: das {e:Sinken} des Schiffs. Die Senkung klingt ähnlich, gehört aber zu senken. Da macht jemand etwas niedriger, zum Beispiel die Kosten.",
+   "audio": "audio/e29.mp3",
+   "hash": "2435d3246d9b4b48"
+  },
+  "e30": {
+   "who": "elisa",
+   "text": "Zum Merken hilft ein Bild. Das Nomen steht in der Mitte. Davor passen nur Artikel, Possessivartikel und Adjektive. Dahinter passen der Genitiv und Präpositionen.",
+   "audio": "audio/e30.mp3",
+   "hash": "30374b8581d2e5c4"
+  },
+  "e31": {
+   "who": "elisa",
+   "text": "Alles aus dem alten Satz muss auf einen dieser Plätze. Ein Adverb, ein Pronomen, ein nicht – nichts davon kann so bleiben, wie es war.",
+   "audio": "audio/e31.mp3",
+   "hash": "92ad63ebb5e08c5c"
+  },
+  "e32": {
+   "who": "elisa",
+   "text": "Fassen wir zusammen. Erstens: Aus dem Verb wird ein Nomen, aus dem Satz eine Nominalgruppe. Zweitens: Subjekt und Objekt werden Genitiv. Sind beide da, bekommt der Handelnde durch. Drittens: Pronomen werden Possessivartikel, Adverbien werden Adjektive, und aus nicht oder kaum wird fehlend oder gering. Und viertens: Konnektoren werden Präpositionen, Modalverben passende Nomen mit zu.",
+   "audio": "audio/e32.mp3",
+   "hash": "b6f0c8a31bf8194d"
+  },
+  "l07": {
+   "who": "lena",
+   "text": "Aufgrund der unzureichenden Beleuchtung ist die Nutzung des Radwegs nach Einbruch der Dunkelheit untersagt.",
+   "audio": "audio/l07.mp3",
+   "hash": "87273be5a19dd360"
+  },
+  "l08": {
+   "who": "lena",
+   "text": "Also: Der Radweg ist nicht genug beleuchtet. Darum darf man ihn nicht benutzen, sobald es dunkel wird.",
+   "audio": "audio/l08.mp3",
+   "hash": "df6cc60bc4264139"
+  },
+  "e33": {
+   "who": "elisa",
+   "text": "Ein Bonus-Tipp: Wenn dir ein Satz vom Amt zu schwer ist, pack ihn aus. Mach aus den Nomen wieder Verben, dann verstehst du ihn viel leichter. Und wenn du sprichst oder Freunden schreibst, bleib beim Verb. Das klingt natürlicher.",
+   "audio": "audio/e33.mp3",
+   "hash": "7d6bf1ab4572d386"
+  },
+  "e34": {
+   "who": "elisa",
+   "text": "Unten im Kapitel findest du bei Üben passende Übungen. Sie gehen Schritt für Schritt, bis zu ganzen Zeitungsmeldungen. Mit Prüfen siehst du gleich, ob deine Nominalgruppe stimmt. Und im Wörterbuch kannst du Nomen wie den Ausbruch mit Als Karte lernen speichern und wiederholen.",
+   "audio": "audio/e34.mp3",
+   "hash": "6d2118649ae75a9f"
+  },
+  "e35": {
+   "who": "elisa",
+   "text": "Aber zuerst: Tippe auf Mitspielen. Die Zeitung muss in den Druck. Hilf Lena, ihre Meldungen in die Spalte zu bringen.",
+   "audio": "audio/e35.mp3",
+   "hash": "4c5bcedda26a34d9"
+  },
+  "r01": {
+   "who": "adler",
+   "text": "Nicht ganz! Senkung kommt von senken, da macht jemand etwas niedriger. Das Schiff sinkt von allein: das Sinken. Und das Schiff wird Genitiv: des Schiffs.",
+   "audio": "audio/r01.mp3",
+   "hash": "331bb4909bcbbd91"
+  },
+  "r02": {
+   "who": "elisa",
+   "text": "Das Verb hat kein Akkusativobjekt. Also wird das Subjekt zum Genitiv: der Ausbruch des Vulkans – nicht von dem Vulkan.",
+   "audio": "audio/r02.mp3",
+   "hash": "b559cf3901cb8e3f"
+  },
+  "r03": {
+   "who": "lena",
+   "text": "Hoppla, jetzt rettet die Katze den Feuerwehrmann! Das Objekt wird Genitiv, und wer handelt, kommt mit durch.",
+   "audio": "audio/r03.mp3",
+   "hash": "937ac6875f01a98e"
+  },
+  "r04": {
+   "who": "adler",
+   "text": "Nach durch steht immer der Akkusativ. Also: durch den Gutachter.",
+   "audio": "audio/r04.mp3",
+   "hash": "caa1bab150b97375"
+  },
+  "r05": {
+   "who": "elisa",
+   "text": "Aus er wird sein, aus sich entschuldigen die Entschuldigung. Die Präposition für bleibt einfach stehen.",
+   "audio": "audio/r05.mp3",
+   "hash": "6e0dd8c2302c0119"
+  },
+  "r06": {
+   "who": "berger",
+   "text": "Gestern kann nicht vor einem Nomen stehen. Daraus wird gestrig, mit Endung: ihre gestrige Ankunft.",
+   "audio": "audio/r06.mp3",
+   "hash": "5660657ad4d67c1c"
+  },
+  "r07": {
+   "who": "adler",
+   "text": "Vorsicht mit kaum! Es passt nicht vor ein Nomen. Aber ganz weglassen darfst du es auch nicht, sonst waren die Gäste plötzlich begeistert. Kaum wird gering.",
+   "audio": "audio/r07.mp3",
+   "hash": "39c8168c4ed6c187"
+  },
+  "r08": {
+   "who": "elisa",
+   "text": "Aus dem Konnektor weil wird die Präposition wegen. Danach kommt der Genitiv: wegen des Streiks.",
+   "audio": "audio/r08.mp3",
+   "hash": "8f6317c389fb98da"
+  },
+  "r09": {
+   "who": "berger",
+   "text": "Das Verbot sagt schon Nein! Ein zweites nicht macht daraus wieder ein Ja. Und eine Erlaubnis wäre das Gegenteil.",
+   "audio": "audio/r09.mp3",
+   "hash": "8f81f7ee695a5cec"
+  },
+  "r10": {
+   "who": "adler",
+   "text": "Drei Dinge auf einmal! Gründlich wird gründliche, der Park wird Genitiv, und aus von wird durch: durch Freiwillige.",
+   "audio": "audio/r10.mp3",
+   "hash": "cd30f56ce17355cb"
+  },
+  "i01": {
+   "who": "adler",
+   "text": "Halb sechs, und die Spalte ist noch leer. Zehn Meldungen, alle zu breit. Hilfst du Lena?",
+   "audio": "audio/i01.mp3",
+   "hash": "b6ffd41a358735e0"
+  },
+  "ok1": {
+   "who": "adler",
+   "text": "Passt in die Spalte!",
+   "audio": "audio/ok1.mp3",
+   "hash": "705ca47944943327"
+  },
+  "ok2": {
+   "who": "lena",
+   "text": "Klick! Drin.",
+   "audio": "audio/ok2.mp3",
+   "hash": "8e95f7e4c8a6a860"
+  },
+  "ok3": {
+   "who": "adler",
+   "text": "Genau so.",
+   "audio": "audio/ok3.mp3",
+   "hash": "2e17149dbc862df0"
+  },
+  "fin": {
+   "who": "adler",
+   "text": "Achtzehn Uhr, Druck! Hier, Lena: dein erstes Exemplar. Danke fürs Mitspielen!",
+   "audio": "audio/fin.mp3",
+   "hash": "1ccd0e4bc9008471"
+  }
+ },
+ "strips": {},
+ "boards": {
+  "e02": {
+   "title": "Heute: Nominalstil",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "Die Stadt {v:saniert} die Brücke.",
+       "at": "Aus dem Verb",
+       "to": "die {e:Sanierung} {g:der Brücke} {a:durch die Stadt}",
+       "toAt": "die Sanierung",
+       "fx": "fold"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Satz → Satzteil",
+       "at": "Satzteil"
+      },
+      {
+       "t": "= Nominalstil",
+       "at": "Nominalstil"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "title": "Wo du ihn liest",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "zeitung",
+       "t": "Nach Abschluss der Bauarbeiten …",
+       "at": "Zeitungsmeldungen"
+      },
+      {
+       "pic": "fachbuch",
+       "t": "Wegen der starken Erwärmung der Meere kommt es zu häufigeren Stürmen.",
+       "at": "Fachtexten"
+      },
+      {
+       "pic": "amtsbrief",
+       "t": "die Pflicht, sich anzumelden",
+       "at": "vom Amt"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "viel Information auf wenig Platz",
+       "at": "wenig Platz"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "Eine Frage",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "die Sanierung der Brücke durch die Stadt"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Wer hat saniert?",
+       "at": "wer was"
+      },
+      {
+       "t": "Was wurde saniert?",
+       "at": "gemacht"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "title": "Schritt 1: das Verb",
+   "items": [
+    {
+     "drawers": [
+      {
+       "t": "-ung",
+       "open": "Endung ung",
+       "items": [
+        {
+         "t": "sanieren → die {e:Sanierung}",
+         "at": "Sanierung"
+        }
+       ]
+      },
+      {
+       "t": "Infinitiv"
+      },
+      {
+       "t": "ohne Endung"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "Schritt 1: das Verb",
+   "items": [
+    {
+     "drawers": [
+      {
+       "t": "Infinitiv",
+       "open": "Infinitiv",
+       "items": [
+        {
+         "t": "fahren → das {e:F}ahren",
+         "at": "fahren"
+        }
+       ]
+      },
+      {
+       "t": "ohne Endung",
+       "open": "keine Endung",
+       "items": [
+        {
+         "t": "abfahren → die {e:Abfahrt}",
+         "at": "Abfahrt"
+        },
+        {
+         "t": "ausbrechen → der {e:Ausbruch}",
+         "at": "Ausbruch"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "title": "Der Satz schrumpft",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "Die Meere erwärmen sich stark.",
+       "at": "schrumpft",
+       "to": "die {e:starke} {e:Erwärmung} {g:der Meere}",
+       "toAt": "Nominalgruppe",
+       "fx": "fold"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Nominalgruppe = ein Nomen mit allem, was dazugehört",
+       "at": "mit allem"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "Viel in einem Satz",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "die {e:starke} {e:Erwärmung} {g:der Meere}"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "{e:Wegen} der starken Erwärmung der Meere kommt es zu häufigeren Stürmen."
+       ],
+       "at": "Wegen"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "Schritt 2: Wer macht was?",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{n:Subjekt}",
+       "at": "Subjekt"
+      },
+      {
+       "t": "{a:Objekt}",
+       "at": "Objekt"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "kein Akkusativobjekt: Subjekt → {g:Genitiv}",
+       "at": "zum Genitiv"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "Subjekt → Genitiv",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Der Vulkan bricht aus.",
+        "→ der Ausbruch {g:des Vulkans}"
+       ]
+      },
+      {
+       "c": [
+        "Die Kinder erholen {e:sich}.",
+        "→ die Erholung {g:der Kinder}"
+       ],
+       "at": "Wort sich"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "Objekt → Genitiv",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Sie analysiert {a:die Daten}.",
+        "→ die Analyse {g:der Daten}"
+       ],
+       "at": "Akkusativobjekt"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "Subjekt und Objekt",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Objekt → {g:Genitiv}",
+       "at": "bekommt das Objekt"
+      },
+      {
+       "t": "wer handelt → {a:durch + Akkusativ}",
+       "at": "wer handelt"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "der Test {g:des Impfstoffs} {a:durch das Labor}",
+       "at": "Akkusativ"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "title": "Passiv: aus von wird durch",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "{d:vom Land}",
+       "to": "{a:durch das Land}",
+       "toAt": "Aus von wird durch",
+       "fx": "flip"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "die Sanierung der Brücke {a:durch das Land}",
+       "at": "die Sanierung"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "title": "Kein Artikel? Dann von.",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Die Stadt baut Wohnungen.",
+       "at": "Die Stadt baut"
+      },
+      {
+       "t": "der Bau {d:von Wohnungen} durch die Stadt",
+       "at": "Also"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "{d:von + Dativ}",
+       "at": "Dann hilft von"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Manche Nomen wollen eine Präposition",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Die Presse kritisiert den Plan.",
+       "at": "Die Presse"
+      },
+      {
+       "t": "die Kritik der Presse {d:an} dem Plan",
+       "at": "die Kritik"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "title": "Präposition bleibt · Pronomen → Possessivartikel",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Er wartet auf die Antwort.",
+        "→ das Warten {e:auf die Antwort}"
+       ],
+       "at": "Er wartet"
+      },
+      {
+       "c": [
+        "Sie wartet auf die Antwort.",
+        "→ {e:ihr} Warten auf die Antwort"
+       ],
+       "at": "Sie wartet"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "ich → {e:mein} · er → {e:sein} · sie → {e:ihr}",
+       "at": "Possessivartikel"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "title": "Vorsicht, mehrdeutig",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "das Porträt {g:der Malerin}"
+      }
+     ]
+    },
+    {
+     "cards": [
+      {
+       "pic": "malerin",
+       "t": "Sie hat gemalt?",
+       "at": "alte Subjekt"
+      },
+      {
+       "pic": "portraet",
+       "t": "Sie ist zu sehen?",
+       "at": "alte Objekt"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "die Befragung {g:der Lehrerin}: Hat sie gefragt? Wurde sie befragt?",
+       "at": "Kontext"
+      },
+      {
+       "t": "{a:durch} = wer handelt",
+       "at": "mit durch"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "title": "Schritt 3: Adverb → Adjektiv mit Endung",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Er antwortete höflich.",
+        "→ seine {e:höfliche} Antwort"
+       ],
+       "at": "höflich"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "title": "Adverb → Adjektiv mit Endung",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "höflich",
+        "seine {e:höfliche} Antwort"
+       ]
+      },
+      {
+       "c": [
+        "gestern · heute · morgen",
+        "{e:gestrig-} · {e:heutig-} · {e:morgig-}"
+       ],
+       "at": "Wörtern für die Zeit"
+      },
+      {
+       "c": [
+        "gestern gekündigt",
+        "ihre {e:gestrige} Kündigung"
+       ],
+       "at": "gekündigt"
+      },
+      {
+       "c": [
+        "oft",
+        "{e:häufig-}: seine häufigen Fragen"
+       ],
+       "at": "oft wird"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "title": "nicht und kaum",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{e:nicht} · {e:kein} · {e:kaum}",
+       "at": "nicht oder kaum"
+      },
+      {
+       "t": "nicht weglassen!",
+       "at": "verloren"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "vor einem Nomen: kein Platz",
+       "at": "keinen Platz"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "Verneinung im Nominalstil",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "nicht · kein",
+        "{e:fehlend-} · {e:mangelnd-} · {e:das Fehlen} · {e:der Mangel an}: der Mangel an Personal"
+       ],
+       "at": "nicht oder kein"
+      },
+      {
+       "c": [
+        "kaum",
+        "{e:gering-}: das geringe Interesse"
+       ],
+       "at": "Kaum"
+      },
+      {
+       "c": [
+        "zu wenig",
+        "{e:unzureichend-}: die unzureichende Planung"
+       ],
+       "at": "zu wenig"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Schritt 4: Nebensatz → Präpositionalgruppe",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "wenn · weil · bevor · obwohl",
+       "at": "wenn oder weil"
+      },
+      {
+       "t": "Konnektor → {e:Präposition}",
+       "at": "eine Präposition"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "title": "Konnektor → Präposition",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "wenn → {e:bei}",
+        "beim Fallen des Vorhangs"
+       ],
+       "at": "Wenn der Vorhang"
+      },
+      {
+       "c": [
+        "weil → {e:wegen}",
+        "wegen des Zugausfalls"
+       ],
+       "at": "Weil"
+      },
+      {
+       "c": [
+        "bevor → {e:vor}",
+        "vor Beginn der Saison"
+       ],
+       "at": "Bevor"
+      },
+      {
+       "c": [
+        "obwohl → {e:trotz}",
+        "trotz des Regens"
+       ],
+       "at": "obwohl"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "title": "Modalverb → Nomen + , zu …",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "das {e:Verbot}, hier zu angeln",
+       "at": "passende Nomen"
+      },
+      {
+       "t": "Komma + Infinitiv mit zu",
+       "at": "Komma"
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "title": "Modalverb → Nomen + , zu …",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "müssen",
+        "{e:Pflicht}, Zwang: die Pflicht, sich anzumelden"
+       ],
+       "at": "Müssen"
+      },
+      {
+       "c": [
+        "wollen / möchten",
+        "{e:Absicht}, Plan, Wunsch, Wille: seine Absicht, umzuziehen"
+       ],
+       "at": "Wollen"
+      },
+      {
+       "c": [
+        "können",
+        "{e:Fähigkeit}, Möglichkeit, Kenntnis, Berechtigung: ihre Fähigkeit, zu tauchen"
+       ],
+       "at": "Können"
+      },
+      {
+       "c": [
+        "dürfen",
+        "{e:Erlaubnis}, Berechtigung, Möglichkeit"
+       ],
+       "at": "dürfen wird"
+      },
+      {
+       "c": [
+        "nicht dürfen",
+        "das {e:Verbot}: das Verbot, hier zu angeln"
+       ],
+       "at": "nicht dürfen"
+      }
+     ]
+    }
+   ]
+  },
+  "e26": {
+   "title": "durch, nicht von",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ die Rettung der Katze {d:von der Feuerwehr}",
+       "at": "Fast",
+       "to": "✓ die Rettung der Katze {a:durch die Feuerwehr}",
+       "toAt": "durch die Feuerwehr",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e27": {
+   "title": "Ein nicht zu viel",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ das Verbot, hier {e:nicht} zu grillen",
+       "at": "zu viel",
+       "to": "✓ das {e:Verbot}, hier zu grillen",
+       "toAt": "Also",
+       "fx": "cork"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Verbot = schon Nein",
+       "at": "Nein"
+      }
+     ]
+    }
+   ]
+  },
+  "e28": {
+   "title": "Das Adjektiv braucht eine Endung",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ ihre gestern Ankunft",
+       "at": "Nicht:",
+       "to": "✓ ihre {e:gestrige} Ankunft",
+       "toAt": "Sondern",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e29": {
+   "title": "Nicht jedes Verb hat -ung",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗ die Senkung des Schiffs",
+        "✓ das {e:Sinken} des Schiffs"
+       ],
+       "at": "Schiff sinkt"
+      },
+      {
+       "c": [
+        "senken",
+        "jemand macht etwas niedriger: die Senkung der Kosten"
+       ],
+       "at": "niedriger"
+      }
+     ]
+    }
+   ]
+  },
+  "e30": {
+   "title": "Eselsbrücke",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Artikel · Possessivartikel · Adjektiv",
+       "at": "Davor"
+      },
+      {
+       "t": "{e:NOMEN}",
+       "at": "in der Mitte"
+      },
+      {
+       "t": "Genitiv · durch … · Präposition …",
+       "at": "Dahinter"
+      }
+     ]
+    }
+   ]
+  },
+  "e31": {
+   "title": "Nichts bleibt, wie es war",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "sie → {e:ihre}",
+       "at": "ein Pronomen"
+      },
+      {
+       "t": "ausführlich → ausführlich{e:e}",
+       "at": "Ein Adverb"
+      },
+      {
+       "t": "erklärte → Erkl{e:ärung}",
+       "at": "dieser Plätze"
+      },
+      {
+       "t": "die Regeln → {g:der Regeln}",
+       "at": "dieser Plätze"
+      }
+     ]
+    }
+   ]
+  },
+  "e32": {
+   "title": "Zusammenfassung",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "Verb → {e:Nomen} · Satz → Nominalgruppe"
+       ],
+       "at": "Erstens"
+      },
+      {
+       "c": [
+        "2",
+        "Subjekt / Objekt → {g:Genitiv} · wer handelt → {a:durch}"
+       ],
+       "at": "Zweitens"
+      },
+      {
+       "c": [
+        "3",
+        "sie → {e:ihr} · höflich → {e:höfliche} · nicht → {e:fehlende}"
+       ],
+       "at": "Drittens"
+      },
+      {
+       "c": [
+        "4",
+        "weil → {e:wegen} · muss → {e:die Pflicht}, … zu"
+       ],
+       "at": "viertens"
+      }
+     ]
+    }
+   ]
+  },
+  "e33": {
+   "title": "Bonus-Tipp",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "zu schwer? Pack ihn aus: Nomen → Verben",
+       "at": "pack ihn aus"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "Nominalstil",
+        "lesen: Berichte, Briefe vom Amt"
+       ],
+       "at": "vom Amt"
+      },
+      {
+       "c": [
+        "Verbalstil",
+        "sprechen, Nachrichten an Freunde"
+       ],
+       "at": "Freunden"
+      }
+     ]
+    }
+   ]
+  },
+  "e34": {
+   "title": "So übst du weiter",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · Prüfen",
+       "at": "Üben"
+      },
+      {
+       "t": "Wörterbuch · Als Karte lernen",
+       "at": "Wörterbuch"
+      }
+     ]
+    }
+   ]
+  },
+  "e35": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Mitspielen",
+       "at": "Mitspielen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "parts": {
+  "choice": "Welche Nominalgruppe passt? Tippe an.",
+  "act": "Tippe an – und schau, was passiert.",
+  "gap": "Tippe die richtige Form an.",
+  "type": "Schreib die Nominalgruppe.",
+  "order": "Tippe die Teile in der richtigen Reihenfolge an."
+ },
+ "why": {
+  "form": "Frag dich: Was wird aus dem Subjekt, was aus dem Objekt? Wer handelt?",
+  "type": "Aus dem Verb ein Nomen. Subjekt oder Objekt → Genitiv. Wer handelt → durch.",
+  "caps": "Fast! Schau auf die großen und kleinen Buchstaben.",
+  "t_end": "Das Wort am Ende gehört ganz ans Ende.",
+  "v_2": "Das Verb steht auf Position 2.",
+  "first": "Schau auf den Anfang.",
+  "mid": "Anfang und Ende stimmen. Schau noch einmal auf die Mitte."
+ },
+ "practice": [
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p01",
+   "q": "Meldung: „Das Schiff sinkt.“ ___",
+   "options": [
+    "die Senkung des Schiffs",
+    "das Sinken des Schiffs",
+    "das Sinken das Schiff"
+   ],
+   "right": 1,
+   "why": {
+    "0": "Senkung kommt von senken: Da macht jemand etwas niedriger. Das Schiff sinkt von allein: das {e:Sinken}.",
+    "2": "Das Schiff wird Genitiv: {g:des Schiffs}."
+   },
+   "react": "r01",
+   "pic": "schiff",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pp": null,
+       "mp01": null,
+       "mp02": null,
+       "mp03": null,
+       "mp04": null,
+       "mp05": null,
+       "mp06": null,
+       "mp07": null,
+       "mp08": null,
+       "mp09": null,
+       "mp10": null
+      }
+     },
+     {
+      "prop": {
+       "mp01": {
+        "word": "Das Schiff sinkt.",
+        "x": 1,
+        "y": 1.166,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pp": {
+        "pic": "schiff",
+        "x": 1.2,
+        "y": 0.677,
+        "d": -1.4449999999999998,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "morph": {
+       "mp01": {
+        "to": "das {e:Sinken} {g:des Schiffs}",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 1.1
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "mp01": {
+        "x": 1.92,
+        "y": 1.18,
+        "s": 0.12,
+        "alpha": 0,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "set": {
+       "page": {
+        "to": 0.1,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "mp01": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "mp01": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp01": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp01": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp01": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp01": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p02",
+   "cue": "Meldung: „Der Vulkan bricht aus.“ Schreib die Nominalgruppe mit Artikel.",
+   "ok": [
+    "der Ausbruch des Vulkans",
+    "Der Ausbruch des Vulkans"
+   ],
+   "end": "",
+   "chips": [
+    "der",
+    "Ausbruch",
+    "des Vulkans",
+    "von dem Vulkan"
+   ],
+   "bad": {
+    "der Ausbruch von dem Vulkan": "Kein Akkusativobjekt: Das Subjekt wird Genitiv, {g:des Vulkans}.",
+    "der Ausbruch vom Vulkan": "Kein Akkusativobjekt: Das Subjekt wird Genitiv, {g:des Vulkans}.",
+    "der Ausbruch der Vulkan": "Hier braucht es den Genitiv: {g:des Vulkans}.",
+    "der Ausbruch des Vulkan": "Im Genitiv bekommt Vulkan ein s: {g:des Vulkans}.",
+    "die Ausbruch des Vulkans": "Ausbruch ist maskulin: {e:der} Ausbruch."
+   },
+   "hint": "der {e:Ausbruch} {g:des Vulkans}",
+   "react": "r02",
+   "pic": "vulkan",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pp": null,
+       "mp01": null,
+       "mp02": null,
+       "mp03": null,
+       "mp04": null,
+       "mp05": null,
+       "mp06": null,
+       "mp07": null,
+       "mp08": null,
+       "mp09": null,
+       "mp10": null
+      }
+     },
+     {
+      "prop": {
+       "mp02": {
+        "word": "Der Vulkan bricht aus.",
+        "x": 1,
+        "y": 1.166,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pp": {
+        "pic": "vulkan",
+        "x": 1.2,
+        "y": 0.677,
+        "d": -1.4449999999999998,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "morph": {
+       "mp02": {
+        "to": "der {e:Ausbruch} {g:des Vulkans}",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 1.1
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "mp02": {
+        "x": 1.92,
+        "y": 1.1,
+        "s": 0.12,
+        "alpha": 0,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "set": {
+       "page": {
+        "to": 0.2,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "mp02": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "mp02": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp02": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp02": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp02": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp02": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "act",
+   "kind": "choice",
+   "src": "p03",
+   "q": "Meldung: „Die Feuerwehr rettet die Katze.“ ___",
+   "options": [
+    "die Rettung der Feuerwehr durch die Katze",
+    "die Rettung der Katze durch die Feuerwehr"
+   ],
+   "right": 1,
+   "why": {
+    "0": "Gerettet wird die Katze: Das Objekt wird Genitiv. Wer handelt, kommt mit {a:durch}."
+   },
+   "react": "r03",
+   "pic": "katzerettung",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pp": null,
+       "mp01": null,
+       "mp02": null,
+       "mp03": null,
+       "mp04": null,
+       "mp05": null,
+       "mp06": null,
+       "mp07": null,
+       "mp08": null,
+       "mp09": null,
+       "mp10": null
+      }
+     },
+     {
+      "prop": {
+       "mp03": {
+        "word": "Die Feuerwehr rettet die Katze.",
+        "x": 1,
+        "y": 1.166,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pp": {
+        "pic": "katzerettung",
+        "x": 1.2,
+        "y": 0.677,
+        "d": -1.4449999999999998,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "morph": {
+       "mp03": {
+        "to": "die {e:Rettung} {g:der Katze} {a:durch die Feuerwehr}",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 1.1
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "mp03": {
+        "x": 1.92,
+        "y": 1.02,
+        "s": 0.12,
+        "alpha": 0,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "set": {
+       "page": {
+        "to": 0.30000000000000004,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "mp03": null
+      }
+     }
+    ],
+    "miss": {
+     "0": [
+      {
+       "prop": {
+        "pp": {
+         "pic": "katzeheld",
+         "x": 1.2,
+         "y": 0.677,
+         "d": -1.4449999999999998,
+         "s": 0.95
+        }
+       }
+      },
+      {
+       "wait": 1.6
+      },
+      {
+       "move": {
+        "mp03": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp03": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp03": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp03": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp03": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ],
+     "*": [
+      {
+       "move": {
+        "mp03": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp03": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp03": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp03": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp03": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "gap",
+   "kind": "choice",
+   "src": "p04",
+   "q": "Meldung: „Der Gutachter prüft den Antrag.“ Nominalgruppe: „die Prüfung des Antrags durch ___ Gutachter“",
+   "options": [
+    "den",
+    "dem",
+    "des"
+   ],
+   "right": 0,
+   "end": "",
+   "why": {
+    "1": "Nach {a:durch} steht immer der Akkusativ: {a:den} Gutachter.",
+    "2": "Der Genitiv ist schon da: des Antrags. Nach {a:durch} kommt der Akkusativ."
+   },
+   "react": "r04",
+   "pic": "vertrag",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pp": null,
+       "mp01": null,
+       "mp02": null,
+       "mp03": null,
+       "mp04": null,
+       "mp05": null,
+       "mp06": null,
+       "mp07": null,
+       "mp08": null,
+       "mp09": null,
+       "mp10": null
+      }
+     },
+     {
+      "prop": {
+       "mp04": {
+        "word": "Der Gutachter prüft den Antrag.",
+        "x": 1,
+        "y": 1.166,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pp": {
+        "pic": "vertrag",
+        "x": 1.2,
+        "y": 0.677,
+        "d": -1.4449999999999998,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "morph": {
+       "mp04": {
+        "to": "{a:durch den Gutachter}",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 1.1
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "mp04": {
+        "x": 1.92,
+        "y": 0.94,
+        "s": 0.12,
+        "alpha": 0,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "set": {
+       "page": {
+        "to": 0.4,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "mp04": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "mp04": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp04": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp04": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp04": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp04": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p05",
+   "cue": "Meldung: „Er entschuldigt sich für den Fehler.“ Schreib die Nominalgruppe.",
+   "ok": [
+    "seine Entschuldigung für den Fehler",
+    "Seine Entschuldigung für den Fehler"
+   ],
+   "end": "",
+   "chips": [
+    "seine",
+    "die",
+    "Entschuldigung",
+    "sich",
+    "für den Fehler",
+    "des Fehlers"
+   ],
+   "bad": {
+    "die Entschuldigung für den Fehler": "Aus dem Pronomen er wird ein Possessivartikel: {e:seine}.",
+    "seine Entschuldigung des Fehlers": "Die Präposition {e:für} bleibt einfach stehen.",
+    "sein Entschuldigung für den Fehler": "Entschuldigung ist feminin: {e:seine} Entschuldigung.",
+    "seine Entschuldigung sich für den Fehler": "Das Wort sich fällt weg.",
+    "ihre Entschuldigung für den Fehler": "Er entschuldigt sich: Aus er wird {e:sein}."
+   },
+   "hint": "{e:seine} Entschuldigung für den Fehler",
+   "react": "r05",
+   "pic": "entschuldigung",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pp": null,
+       "mp01": null,
+       "mp02": null,
+       "mp03": null,
+       "mp04": null,
+       "mp05": null,
+       "mp06": null,
+       "mp07": null,
+       "mp08": null,
+       "mp09": null,
+       "mp10": null
+      }
+     },
+     {
+      "prop": {
+       "mp05": {
+        "word": "Er entschuldigt sich für den Fehler.",
+        "x": 1,
+        "y": 1.166,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pp": {
+        "pic": "entschuldigung",
+        "x": 1.2,
+        "y": 0.677,
+        "d": -1.4449999999999998,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "morph": {
+       "mp05": {
+        "to": "{e:seine} Entschuldigung für den Fehler",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 1.1
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "mp05": {
+        "x": 1.92,
+        "y": 0.86,
+        "s": 0.12,
+        "alpha": 0,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "set": {
+       "page": {
+        "to": 0.5,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "mp05": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "mp05": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp05": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp05": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp05": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp05": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p06",
+   "cue": "Meldung über die Bürgermeisterin: „Sie kam gestern an.“ Schreib die Nominalgruppe.",
+   "ok": [
+    "ihre gestrige Ankunft",
+    "Ihre gestrige Ankunft"
+   ],
+   "end": "",
+   "chips": [
+    "ihre",
+    "seine",
+    "gestern",
+    "gestrige",
+    "Ankunft"
+   ],
+   "bad": {
+    "ihre gestern Ankunft": "gestern kann nicht vor einem Nomen stehen. Daraus wird {e:gestrige}.",
+    "die gestrige Ankunft": "Aus sie wird ein Possessivartikel: {e:ihre}.",
+    "ihre gestrig Ankunft": "Das Adjektiv braucht eine Endung: gestrig{e:e}.",
+    "seine gestrige Ankunft": "Sie kam an: Aus sie wird {e:ihre}."
+   },
+   "hint": "ihre {e:gestrige} Ankunft",
+   "react": "r06",
+   "pic": "ankommen",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pp": null,
+       "mp01": null,
+       "mp02": null,
+       "mp03": null,
+       "mp04": null,
+       "mp05": null,
+       "mp06": null,
+       "mp07": null,
+       "mp08": null,
+       "mp09": null,
+       "mp10": null
+      }
+     },
+     {
+      "prop": {
+       "mp06": {
+        "word": "Sie kam gestern an.",
+        "x": 1,
+        "y": 1.166,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pp": {
+        "pic": "ankommen",
+        "x": 1.2,
+        "y": 0.677,
+        "d": -1.4449999999999998,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "morph": {
+       "mp06": {
+        "to": "ihre {e:gestrige} Ankunft",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 1.1
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "mp06": {
+        "x": 1.92,
+        "y": 0.78,
+        "s": 0.12,
+        "alpha": 0,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "set": {
+       "page": {
+        "to": 0.6000000000000001,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "mp06": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "mp06": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp06": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp06": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp06": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp06": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p07",
+   "q": "Meldung: „Die Gäste waren kaum interessiert.“ ___",
+   "options": [
+    "das kaum Interesse der Gäste",
+    "das Interesse der Gäste",
+    "das geringe Interesse der Gäste"
+   ],
+   "right": 2,
+   "why": {
+    "0": "kaum passt nicht vor ein Nomen. Kaum wird {e:gering}.",
+    "1": "Ohne kaum waren die Gäste plötzlich begeistert! Kaum wird {e:gering}."
+   },
+   "react": "r07",
+   "pic": "gaehnen",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pp": null,
+       "mp01": null,
+       "mp02": null,
+       "mp03": null,
+       "mp04": null,
+       "mp05": null,
+       "mp06": null,
+       "mp07": null,
+       "mp08": null,
+       "mp09": null,
+       "mp10": null
+      }
+     },
+     {
+      "prop": {
+       "mp07": {
+        "word": "Die Gäste waren kaum interessiert.",
+        "x": 1,
+        "y": 1.166,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pp": {
+        "pic": "gaehnen",
+        "x": 1.2,
+        "y": 0.677,
+        "d": -1.4449999999999998,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "morph": {
+       "mp07": {
+        "to": "das {e:geringe} Interesse {g:der Gäste}",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 1.1
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "mp07": {
+        "x": 1.92,
+        "y": 0.7,
+        "s": 0.12,
+        "alpha": 0,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "set": {
+       "page": {
+        "to": 0.7000000000000001,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "mp07": null
+      }
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "prop": {
+        "pp": {
+         "pic": "begeistert",
+         "x": 1.2,
+         "y": 0.677,
+         "d": -1.4449999999999998,
+         "s": 0.95
+        }
+       }
+      },
+      {
+       "wait": 1.6
+      },
+      {
+       "move": {
+        "mp07": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp07": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp07": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp07": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp07": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ],
+     "*": [
+      {
+       "move": {
+        "mp07": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp07": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp07": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp07": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp07": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p08",
+   "cue": "Mach aus dem Nebensatz eine Präpositionalgruppe: „Weil die Gewerkschaft streikt, fallen viele Züge aus.“ Eine Kachel bleibt übrig.",
+   "tiles": [
+    "Wegen",
+    "des Streiks",
+    "der Gewerkschaft",
+    "fallen",
+    "viele Züge",
+    "aus",
+    "Weil"
+   ],
+   "roles": [
+    "x",
+    "x",
+    "x",
+    "x",
+    "x",
+    "t",
+    "x"
+   ],
+   "slots": 6,
+   "first": 0,
+   "ok": [
+    "Wegen des Streiks der Gewerkschaft fallen viele Züge aus"
+   ],
+   "end": ".",
+   "bad": {
+    "Weil des Streiks der Gewerkschaft fallen viele Züge aus": "weil ist ein Konnektor. Die Präposition heißt {e:wegen}."
+   },
+   "why": {
+    "first": "Zuerst die Präposition: {e:Wegen} …",
+    "mid": "Nach wegen der Genitiv: {g:des Streiks} {g:der Gewerkschaft}. Dann das Verb: fallen.",
+    "t_end": "aus steht ganz am Ende."
+   },
+   "react": "r08",
+   "pic": "streik",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pp": null,
+       "mp01": null,
+       "mp02": null,
+       "mp03": null,
+       "mp04": null,
+       "mp05": null,
+       "mp06": null,
+       "mp07": null,
+       "mp08": null,
+       "mp09": null,
+       "mp10": null
+      }
+     },
+     {
+      "prop": {
+       "mp08": {
+        "word": "Weil die Gewerkschaft streikt …",
+        "x": 1,
+        "y": 1.166,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pp": {
+        "pic": "streik",
+        "x": 1.2,
+        "y": 0.677,
+        "d": -1.4449999999999998,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "morph": {
+       "mp08": {
+        "to": "{e:Wegen} {g:des Streiks} {g:der Gewerkschaft} …",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 1.1
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "mp08": {
+        "x": 1.92,
+        "y": 0.62,
+        "s": 0.12,
+        "alpha": 0,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "set": {
+       "page": {
+        "to": 0.8,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "mp08": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "mp08": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp08": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp08": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp08": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp08": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "act",
+   "kind": "choice",
+   "src": "p09",
+   "q": "Meldung: „Im Stadtpark darf man nicht grillen.“ ___",
+   "options": [
+    "das Verbot, im Stadtpark nicht zu grillen",
+    "das Verbot, im Stadtpark zu grillen",
+    "die Erlaubnis, im Stadtpark zu grillen"
+   ],
+   "right": 1,
+   "why": {
+    "0": "Das Verbot sagt schon Nein. Ein zweites nicht macht daraus wieder ein Ja.",
+    "2": "Eine Erlaubnis wäre das Gegenteil: Hier darf man nicht grillen."
+   },
+   "react": "r09",
+   "pic": "grillverbot",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pp": null,
+       "mp01": null,
+       "mp02": null,
+       "mp03": null,
+       "mp04": null,
+       "mp05": null,
+       "mp06": null,
+       "mp07": null,
+       "mp08": null,
+       "mp09": null,
+       "mp10": null
+      }
+     },
+     {
+      "prop": {
+       "mp09": {
+        "word": "Im Stadtpark darf man nicht grillen.",
+        "x": 1,
+        "y": 1.166,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pp": {
+        "pic": "grillverbot",
+        "x": 1.2,
+        "y": 0.677,
+        "d": -1.4449999999999998,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "morph": {
+       "mp09": {
+        "to": "das {e:Verbot}, im Stadtpark zu grillen",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 1.1
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "mp09": {
+        "x": 1.92,
+        "y": 0.54,
+        "s": 0.12,
+        "alpha": 0,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "set": {
+       "page": {
+        "to": 0.9,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "mp09": null
+      }
+     }
+    ],
+    "miss": {
+     "0": [
+      {
+       "prop": {
+        "pp": {
+         "pic": "grillen",
+         "x": 1.2,
+         "y": 0.677,
+         "d": -1.4449999999999998,
+         "s": 0.95
+        }
+       }
+      },
+      {
+       "wait": 1.6
+      },
+      {
+       "move": {
+        "mp09": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp09": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp09": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp09": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp09": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ],
+     "2": [
+      {
+       "prop": {
+        "pp": {
+         "pic": "grillmenge",
+         "x": 1.2,
+         "y": 0.677,
+         "d": -1.4449999999999998,
+         "s": 0.95
+        }
+       }
+      },
+      {
+       "wait": 1.6
+      },
+      {
+       "move": {
+        "mp09": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp09": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp09": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp09": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp09": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ],
+     "*": [
+      {
+       "move": {
+        "mp09": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp09": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp09": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp09": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp09": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p10",
+   "cue": "Letzte Meldung, alles zusammen: „Der Park wurde von Freiwilligen gründlich gesäubert.“ Schreib die Nominalgruppe.",
+   "ok": [
+    "die gründliche Säuberung des Parks durch Freiwillige",
+    "Die gründliche Säuberung des Parks durch Freiwillige",
+    "die gründliche Säuberung des Parkes durch Freiwillige",
+    "Die gründliche Säuberung des Parkes durch Freiwillige"
+   ],
+   "end": "",
+   "chips": [
+    "die",
+    "gründliche",
+    "gründlich",
+    "Säuberung",
+    "des Parks",
+    "durch Freiwillige",
+    "von Freiwilligen"
+   ],
+   "bad": {
+    "die gründliche Säuberung des Parks von Freiwilligen": "In der Nominalgruppe heißt es {a:durch}, nicht von: {a:durch Freiwillige}.",
+    "die gründlich Säuberung des Parks durch Freiwillige": "gründlich braucht eine Endung: gründlich{e:e}.",
+    "die gründliche Säuberung der Park durch Freiwillige": "Der Park wird Genitiv: {g:des Parks}.",
+    "die Säuberung des Parks durch Freiwillige": "Fast! Das Adverb fehlt noch: die {e:gründliche} Säuberung.",
+    "die gründliche Säuberung des Parks durch Freiwilligen": "Nach durch der Akkusativ: {a:durch Freiwillige}."
+   },
+   "hint": "die {e:gründliche} Säuberung {g:des Parks} {a:durch Freiwillige}",
+   "react": "r10",
+   "pic": "park",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pp": null,
+       "mp01": null,
+       "mp02": null,
+       "mp03": null,
+       "mp04": null,
+       "mp05": null,
+       "mp06": null,
+       "mp07": null,
+       "mp08": null,
+       "mp09": null,
+       "mp10": null
+      }
+     },
+     {
+      "prop": {
+       "mp10": {
+        "word": "Der Park wurde von Freiwilligen gründlich gesäubert.",
+        "x": 1,
+        "y": 1.166,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pp": {
+        "pic": "park",
+        "x": 1.2,
+        "y": 0.677,
+        "d": -1.4449999999999998,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "morph": {
+       "mp10": {
+        "to": "die {e:gründliche Säuberung} {g:des Parks} {a:durch Freiwillige}",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 1.1
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "mp10": {
+        "x": 1.92,
+        "y": 0.45999999999999996,
+        "s": 0.12,
+        "alpha": 0,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "set": {
+       "page": {
+        "to": 1,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "mp10": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "mp10": {
+         "x": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "mp10": {
+         "rot": 0.07,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.12
+      },
+      {
+       "move": {
+        "mp10": {
+         "rot": -0.07,
+         "dur": 0.16
+        }
+       }
+      },
+      {
+       "wait": 0.16
+      },
+      {
+       "move": {
+        "mp10": {
+         "rot": 0,
+         "dur": 0.12
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "mp10": {
+         "x": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "acts": [
+  {
+   "name": "Die Spalte ist zu schmal",
+   "cast": [
+    "lena",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.45,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 1040,
+       "page": 0,
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "pen": {
+        "thing": "rotstift",
+        "on": "adler",
+        "x": 0.3,
+        "y": 1.06,
+        "d": 0.04,
+        "s": 1.7
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Druckschluss",
+        {
+         "set": {
+          "clock": {
+           "to": 1041,
+           "dur": 0.4
+          }
+         }
+        }
+       ],
+       [
+        "Druckschluss",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "cues": [
+       [
+        "Die Stadt",
+        {
+         "prop": {
+          "s1": {
+           "word": "Die Stadt {v:hat} die Brücke {t:saniert}.",
+           "x": 1.25,
+           "y": 1.166,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "Die Stadt",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "Darum",
+        {
+         "prop": {
+          "s2": {
+           "word": "Darum rollt der Verkehr wieder.",
+           "x": 1.3,
+           "y": 0.823,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "Darum",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "wieder",
+        {
+         "move": {
+          "s1": {
+           "x": 1.4,
+           "dur": 0.5
+          },
+          "s2": {
+           "x": 1.45,
+           "dur": 0.5
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "l01",
+       "pic": "sanierung"
+      }
+     }
+    ],
+    [
+     {
+      "move": {
+       "s1": {
+        "rot": 0.06,
+        "dur": 0.12
+       }
+      }
+     },
+     {
+      "wait": 0.12
+     },
+     {
+      "move": {
+       "s1": {
+        "rot": -0.06,
+        "dur": 0.16
+       }
+      }
+     },
+     {
+      "wait": 0.16
+     },
+     {
+      "move": {
+       "s1": {
+        "rot": 0,
+        "dur": 0.12
+       }
+      }
+     },
+     {
+      "move": {
+       "s2": {
+        "rot": 0.05,
+        "dur": 0.12
+       }
+      }
+     },
+     {
+      "wait": 0.12
+     },
+     {
+      "move": {
+       "s2": {
+        "rot": -0.05,
+        "dur": 0.16
+       }
+      }
+     },
+     {
+      "wait": 0.16
+     },
+     {
+      "move": {
+       "s2": {
+        "rot": 0,
+        "dur": 0.12
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Spalte",
+        {
+         "trig": {
+          "adler": "point"
+         }
+        }
+       ],
+       [
+        "Mach einen Satz",
+        {
+         "prop": {
+          "s1": null,
+          "s2": null,
+          "a0": {
+           "word": "Die Stadt",
+           "x": 0.27,
+           "y": 1.166,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          },
+          "a1": {
+           "word": "{v:hat}",
+           "x": 0.855,
+           "y": 1.166,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          },
+          "a2": {
+           "word": "die Brücke",
+           "x": 1.471,
+           "y": 1.166,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          },
+          "a3": {
+           "word": "{t:saniert}.",
+           "x": 2.243,
+           "y": 1.166,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          },
+          "b0": {
+           "word": "Darum",
+           "x": 0.426,
+           "y": 0.823,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          },
+          "b1": {
+           "word": "rollt der Verkehr wieder.",
+           "x": 1.552,
+           "y": 0.823,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "Mach einen Satz",
+        {
+         "move": {
+          "a0": {
+           "y": 1.166,
+           "dur": 0.4,
+           "arc": 0.12
+          }
+         }
+        }
+       ],
+       [
+        "Mach einen Satz",
+        {
+         "move": {
+          "a1": {
+           "y": 1.166,
+           "dur": 0.4,
+           "arc": 0.12
+          }
+         }
+        }
+       ],
+       [
+        "Mach einen Satz",
+        {
+         "move": {
+          "a2": {
+           "y": 1.166,
+           "dur": 0.4,
+           "arc": 0.12
+          }
+         }
+        }
+       ],
+       [
+        "Mach einen Satz",
+        {
+         "move": {
+          "a3": {
+           "y": 1.166,
+           "dur": 0.4,
+           "arc": 0.12
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "d01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "adler": "smile"
+      }
+     },
+     {
+      "turn": {
+       "adler": false
+      }
+     },
+     {
+      "prop": {
+       "pen": {
+        "on": null
+       }
+      }
+     },
+     {
+      "move": {
+       "pen": {
+        "x": 2.243,
+        "y": 1.3459999999999999,
+        "d": -1.41,
+        "rot": -0.5,
+        "dur": 0.55,
+        "arc": 0.35
+       }
+      }
+     },
+     {
+      "wait": 0.45
+     },
+     {
+      "morph": {
+       "a3": {
+        "to": "die {e:Sanierung}",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "pop": [
+       "a1"
+      ]
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "move": {
+       "a3": {
+        "x": 0.43,
+        "s": 0.7,
+        "dur": 0.6
+       },
+       "a2": {
+        "x": 1.246,
+        "s": 0.7,
+        "dur": 0.8,
+        "arc": 0.45
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "morph": {
+       "a2": {
+        "to": "{g:der Brücke}",
+        "fx": "flip"
+       }
+      }
+     },
+     {
+      "wait": 0.4
+     },
+     {
+      "move": {
+       "a0": {
+        "x": 2.116,
+        "s": 0.7,
+        "dur": 0.9,
+        "arc": 0.55
+       }
+      }
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "morph": {
+       "a0": {
+        "to": "{a:durch die Stadt}",
+        "fx": "flip"
+       }
+      }
+     },
+     {
+      "wait": 0.8
+     },
+     {
+      "move": {
+       "a0": {
+        "x": 1.3,
+        "s": 0.3,
+        "alpha": 0,
+        "dur": 0.45
+       },
+       "a2": {
+        "x": 1.3,
+        "s": 0.3,
+        "alpha": 0,
+        "dur": 0.45
+       },
+       "a3": {
+        "x": 1.3,
+        "s": 0.3,
+        "alpha": 0,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "prop": {
+       "a0": null,
+       "a2": null,
+       "a3": null,
+       "blk": {
+        "word": "der {e:Sanierung} {g:der Brücke} {a:durch die Stadt}",
+        "x": 1.3,
+        "y": 1.166,
+        "d": -1.44,
+        "s": 0.42,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.4
+     },
+     {
+      "morph": {
+       "b0": {
+        "to": "Nach",
+        "fx": "flip"
+       }
+      }
+     },
+     {
+      "move": {
+       "b0": {
+        "x": 0.056,
+        "s": 0.42,
+        "dur": 0.5
+       },
+       "b1": {
+        "x": 2.102,
+        "s": 0.42,
+        "dur": 0.6
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "blk": {
+        "x": 0.908,
+        "y": 0.823,
+        "dur": 0.6,
+        "arc": 0.15
+       }
+      }
+     },
+     {
+      "sfx": "slip"
+     },
+     {
+      "wait": 0.9
+     },
+     {
+      "move": {
+       "pen": {
+        "x": -0.15000000000000002,
+        "y": 1.06,
+        "d": 0.04,
+        "rot": 0,
+        "dur": 0.5,
+        "arc": 0.25
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "pen": {
+        "thing": "rotstift",
+        "on": "adler",
+        "x": 0.3,
+        "y": 1.06,
+        "d": 0.04,
+        "s": 1.7
+       }
+      }
+     },
+     {
+      "turn": {
+       "adler": true
+      }
+     },
+     {
+      "move": {
+       "b0": {
+        "x": 1.92,
+        "y": 1.2100000000000002,
+        "s": 0.1,
+        "alpha": 0,
+        "dur": 0.7
+       },
+       "blk": {
+        "x": 1.92,
+        "y": 1.2100000000000002,
+        "s": 0.1,
+        "alpha": 0,
+        "dur": 0.7
+       },
+       "b1": {
+        "x": 1.92,
+        "y": 1.2100000000000002,
+        "s": 0.1,
+        "alpha": 0,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "set": {
+       "page": {
+        "to": 0.12,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "b0": null,
+       "b1": null,
+       "blk": null
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "adler"
+      ]
+     },
+     {
+      "line": {
+       "id": "d02",
+       "pic": "sanierung"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "lena": "happy"
+      }
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "lena": "think"
+      }
+     },
+     {
+      "prop": {
+       "q1": {
+        "pic": "wer",
+        "x": 0.6,
+        "y": 0.977,
+        "d": -1.4449999999999998,
+        "s": 0.85,
+        "tone": "guess"
+       },
+       "q2": {
+        "pic": "sanierung",
+        "x": 1.65,
+        "y": 0.977,
+        "d": -1.4449999999999998,
+        "s": 0.85,
+        "tone": "guess",
+        "show": false
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Woher",
+        {
+         "prop": {
+          "q2": {
+           "show": true
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Aus dem Verb wird ein Nomen",
+   "cast": [
+    "lena",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.45,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 1046,
+       "page": 0.12,
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "pen": {
+        "thing": "rotstift",
+        "on": "adler",
+        "x": 0.3,
+        "y": 1.06,
+        "d": 0.04,
+        "s": 1.7
+       }
+      }
+     },
+     {
+      "trig": {
+       "adler": "pull"
+      }
+     },
+     {
+      "cues": [
+       [
+        "Endung ung",
+        {
+         "prop": {
+          "v0": {
+           "word": "sanieren",
+           "x": 0.55,
+           "y": 1.191,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "Sanierung",
+        {
+         "morph": {
+          "v0": {
+           "to": "die {e:Sanierung}",
+           "fx": "fold"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Infinitiv",
+        {
+         "prop": {
+          "v1": {
+           "word": "fahren",
+           "x": 1.65,
+           "y": 1.191,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "schreibt ihn groß",
+        {
+         "morph": {
+          "v1": {
+           "to": "das {e:F}ahren",
+           "fx": "grow"
+          }
+         }
+        }
+       ],
+       [
+        "abfahren",
+        {
+         "prop": {
+          "v2": {
+           "word": "abfahren",
+           "x": 0.55,
+           "y": 0.849,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "Abfahrt",
+        {
+         "morph": {
+          "v2": {
+           "to": "die {e:Abfahrt}",
+           "fx": "fold"
+          }
+         }
+        }
+       ],
+       [
+        "Ausbrechen",
+        {
+         "prop": {
+          "v3": {
+           "word": "ausbrechen",
+           "x": 1.65,
+           "y": 0.849,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "Ausbruch",
+        {
+         "morph": {
+          "v3": {
+           "to": "der {e:Ausbruch}",
+           "fx": "fold"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "v0": null,
+       "v1": null,
+       "v2": null,
+       "v3": null
+      }
+     },
+     {
+      "cam": [
+       3.5,
+       1,
+       1.4
+      ]
+     },
+     {
+      "set": {
+       "press": {
+        "to": 1,
+        "dur": 0.4
+       }
+      }
+     },
+     {
+      "sfx": "roll"
+     },
+     {
+      "prop": {
+       "m1": {
+        "word": "Die Meere erwärmen sich stark.",
+        "x": 2.35,
+        "y": 1.25,
+        "d": -1.15,
+        "s": 0.6,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "schrumpft",
+        {
+         "move": {
+          "m1": {
+           "x": 3.95,
+           "s": 0.25,
+           "alpha": 0,
+           "dur": 1.1
+          }
+         }
+        }
+       ],
+       [
+        "Nominalgruppe",
+        {
+         "prop": {
+          "m1": null,
+          "m2": {
+           "word": "die {e:starke Erwärmung} {g:der Meere}",
+           "x": 5.6,
+           "y": 1,
+           "d": -1.15,
+           "s": 0.3,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "Nominalgruppe",
+        {
+         "move": {
+          "m2": {
+           "x": 6.05,
+           "y": 1.35,
+           "s": 0.6,
+           "dur": 0.9,
+           "arc": 0.2
+          }
+         }
+        }
+       ],
+       [
+        "Nominalgruppe",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "nur noch ein Teil",
+        {
+         "set": {
+          "press": {
+           "to": 0,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "nur noch ein Teil",
+        {
+         "move": {
+          "m2": {
+           "x": 1.1,
+           "y": 1.106,
+           "d": -1.44,
+           "dur": 1.6,
+           "arc": 0.4
+          }
+         }
+        }
+       ],
+       [
+        "nur noch ein Teil",
+        {
+         "cam": [
+          0.1,
+          1,
+          1.6
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e07"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "So passt",
+        {
+         "prop": {
+          "st": {
+           "pic": "sturm",
+           "x": 1.1,
+           "y": 0.72,
+           "d": -1.4449999999999998,
+           "s": 0.75
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Wer macht was?",
+   "cast": [
+    "lena",
+    "adler",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.45,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       -0.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 1051,
+       "page": 0.25,
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "pen": {
+        "thing": "rotstift",
+        "on": "adler",
+        "x": 0.3,
+        "y": 1.06,
+        "d": 0.04,
+        "s": 1.7
+       }
+      }
+     },
+     {
+      "place": {
+       "berger": {
+        "x": -5.3,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "set": {
+       "door": {
+        "to": 1,
+        "dur": 0.6
+       }
+      }
+     },
+     {
+      "sfx": "creak"
+     },
+     {
+      "prop": {
+       "stack": {
+        "thing": "meldungen",
+        "on": "berger",
+        "x": 0.3,
+        "y": 1,
+        "d": 0.05,
+        "s": 1.4
+       }
+      }
+     },
+     {
+      "walk": {
+       "berger": -2.75
+      }
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "set": {
+       "door": {
+        "to": 0,
+        "dur": 0.6
+       }
+      }
+     },
+     {
+      "wait": 1.4
+     },
+     {
+      "prop": {
+       "stack": {
+        "on": null
+       }
+      }
+     },
+     {
+      "move": {
+       "stack": {
+        "x": -1.95,
+        "y": 0.76,
+        "d": 0.26,
+        "dur": 0.6,
+        "arc": 0.2
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 0.4
+     }
+    ],
+    [
+     {
+      "cam": [
+       0.1,
+       1,
+       1
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Subjekt",
+        {
+         "prop": {
+          "bn": {
+           "word": "{n:Subjekt}",
+           "x": 0.6,
+           "y": 1.191,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "Objekt",
+        {
+         "prop": {
+          "ba": {
+           "word": "{a:Objekt}",
+           "x": 1.6,
+           "y": 1.191,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "bn": null,
+       "ba": null,
+       "vk": {
+        "pic": "vulkan",
+        "x": 0.5,
+        "y": 1.106,
+        "d": -1.4449999999999998,
+        "s": 0.75
+       },
+       "vv": {
+        "word": "{n:der Vulkan}",
+        "x": 1.65,
+        "y": 1.191,
+        "d": -1.44,
+        "s": 0.8,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Ausbruch",
+        {
+         "prop": {
+          "vb": {
+           "word": "der {e:Ausbruch}",
+           "x": 1.15,
+           "y": 0.763,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "Ausbruch",
+        {
+         "move": {
+          "vv": {
+           "x": 1.8,
+           "y": 0.506,
+           "dur": 0.8,
+           "arc": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "Ausbruch",
+        {
+         "move": {
+          "vb": {
+           "x": 0.85,
+           "y": 0.506,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "des Vulkans",
+        {
+         "morph": {
+          "vv": {
+           "to": "{g:des Vulkans}",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "l02",
+       "pic": "vulkan"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "vk": null,
+       "vv": null,
+       "vb": null,
+       "ki": {
+        "word": "{n:Die Kinder} erholen {e:sich}",
+        "x": 1.15,
+        "y": 1.191,
+        "d": -1.44,
+        "s": 0.8,
+        "look": "paper"
+       },
+       "ep": {
+        "pic": "erholung",
+        "x": 1.1,
+        "y": 0.72,
+        "d": -1.4449999999999998,
+        "s": 0.7
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Wort sich",
+        {
+         "morph": {
+          "ki": {
+           "to": "{n:Die Kinder} erholen",
+           "fx": "cork"
+          }
+         }
+        }
+       ],
+       [
+        "Erholung",
+        {
+         "morph": {
+          "ki": {
+           "to": "die {e:Erholung} {g:der Kinder}",
+           "fx": "fold"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "ki": null,
+       "ep": null,
+       "da": {
+        "word": "Sie analysiert {a:die Daten}",
+        "x": 1.15,
+        "y": 1.191,
+        "d": -1.44,
+        "s": 0.8,
+        "look": "paper"
+       },
+       "an": {
+        "pic": "analyse",
+        "x": 1.1,
+        "y": 0.72,
+        "d": -1.4449999999999998,
+        "s": 0.7
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Analyse",
+        {
+         "morph": {
+          "da": {
+           "to": "die {e:Analyse} {g:der Daten}",
+           "fx": "fold"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "da": null,
+       "an": null
+      }
+     },
+     {
+      "turn": {
+       "adler": false
+      }
+     },
+     {
+      "trig": {
+       "adler": "point"
+      }
+     },
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "lb0": {
+        "word": "{n:Das Labor}",
+        "x": 0.503,
+        "y": 1.191,
+        "d": -1.44,
+        "s": 0.75,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "prop": {
+       "lb1": {
+        "word": "testet",
+        "x": 1.134,
+        "y": 1.191,
+        "d": -1.44,
+        "s": 0.75,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "prop": {
+       "lb2": {
+        "word": "{a:den Impfstoff}",
+        "x": 1.88,
+        "y": 1.191,
+        "d": -1.44,
+        "s": 0.75,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "prop": {
+       "im": {
+        "pic": "impfstoff",
+        "x": 1.15,
+        "y": 0.591,
+        "d": -1.4449999999999998,
+        "s": 0.6
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Daraus wird",
+        {
+         "morph": {
+          "lb1": {
+           "to": "der {e:Test}",
+           "fx": "fold"
+          }
+         }
+        }
+       ],
+       [
+        "Daraus wird",
+        {
+         "move": {
+          "lb1": {
+           "x": 0.5,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "des Impfstoffs",
+        {
+         "morph": {
+          "lb2": {
+           "to": "{g:des Impfstoffs}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "des Impfstoffs",
+        {
+         "move": {
+          "lb2": {
+           "x": 1.2,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "durch das Labor",
+        {
+         "morph": {
+          "lb0": {
+           "to": "{a:durch das Labor}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "durch das Labor",
+        {
+         "move": {
+          "lb0": {
+           "x": 2.1,
+           "dur": 0.8,
+           "arc": 0.3
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "d03"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "lb0": null,
+       "lb1": null,
+       "lb2": null,
+       "im": null,
+       "vl": {
+        "word": "{d:vom Land}",
+        "x": 1.1,
+        "y": 1.106,
+        "d": -1.44,
+        "s": 1,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Aus von wird durch",
+        {
+         "morph": {
+          "vl": {
+           "to": "{a:durch das Land}",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "vl": null,
+       "wb": {
+        "pic": "wohnungsbau",
+        "x": 0.6,
+        "y": 0.891,
+        "d": -1.4449999999999998,
+        "s": 0.8
+       },
+       "wo": {
+        "word": "der Bau {d:von Wohnungen}",
+        "x": 1.55,
+        "y": 1.234,
+        "d": -1.44,
+        "s": 0.65,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "von Wohnungen",
+        {
+         "prop": {
+          "wo": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "wb": null,
+       "wo": null,
+       "kr": {
+        "pic": "kritik",
+        "x": 0.6,
+        "y": 0.891,
+        "d": -1.4449999999999998,
+        "s": 0.8
+       },
+       "kt": {
+        "word": "die Kritik der Presse {d:an dem Plan}",
+        "x": 1.4,
+        "y": 1.277,
+        "d": -1.44,
+        "s": 0.6,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "an dem Plan",
+        {
+         "prop": {
+          "kt": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "kr": null,
+       "kt": null,
+       "wt": {
+        "word": "Er wartet {e:auf die Antwort}",
+        "x": 0.95,
+        "y": 1.234,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       },
+       "wp": {
+        "pic": "warten",
+        "x": 1.85,
+        "y": 0.72,
+        "d": -1.4449999999999998,
+        "s": 0.55
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "das Warten",
+        {
+         "morph": {
+          "wt": {
+           "to": "das {e:Warten} auf die Antwort",
+           "fx": "fold"
+          }
+         }
+        }
+       ],
+       [
+        "Sie wartet",
+        {
+         "prop": {
+          "ih": {
+           "word": "Sie wartet …",
+           "x": 0.85,
+           "y": 0.549,
+           "d": -1.44,
+           "s": 0.7,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "ihr Warten",
+        {
+         "morph": {
+          "ih": {
+           "to": "{e:ihr} Warten auf die Antwort",
+           "fx": "fold"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "wt": null,
+       "wp": null,
+       "ih": null,
+       "pt": {
+        "pic": "malerin",
+        "x": 1.1,
+        "y": 0.994,
+        "d": -1.4449999999999998,
+        "s": 1.1
+       },
+       "pc": {
+        "word": "das Porträt {g:der Malerin}",
+        "x": 1.1,
+        "y": 0.514,
+        "d": -1.44,
+        "s": 0.65,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Malerin",
+        {
+         "morph": {
+          "pt": {
+           "to": "portraet"
+          }
+         }
+        }
+       ],
+       [
+        "gemalt",
+        {
+         "morph": {
+          "pt": {
+           "to": "malerin"
+          }
+         }
+        }
+       ],
+       [
+        "zu sehen",
+        {
+         "morph": {
+          "pt": {
+           "to": "portraet"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l03"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "pt": {
+        "show": false
+       },
+       "pc": {
+        "show": false
+       }
+      }
+     },
+     {
+      "turn": {
+       "adler": false
+      }
+     },
+     {
+      "walk": {
+       "adler": 4.5
+      }
+     },
+     {
+      "say": "e17"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Adverbien und Verneinung",
+   "cast": [
+    "lena",
+    "adler",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.45,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "berger": {
+        "x": -2.75,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       -0.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 1057,
+       "page": 0.4,
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "pen": {
+        "thing": "rotstift",
+        "on": "adler",
+        "x": 0.3,
+        "y": 1.06,
+        "d": 0.04,
+        "s": 1.7
+       }
+      }
+     },
+     {
+      "prop": {
+       "rel": {
+        "thing": "meldungen",
+        "on": "berger",
+        "x": 0.3,
+        "y": 1,
+        "d": 0.05,
+        "s": 1.1
+       }
+      }
+     },
+     {
+      "wait": 0.4
+     },
+     {
+      "prop": {
+       "rel": {
+        "on": null
+       }
+      }
+     },
+     {
+      "move": {
+       "rel": {
+        "x": -1.95,
+        "y": 0.76,
+        "d": 0.26,
+        "dur": 0.6,
+        "arc": 0.2
+       }
+      }
+     },
+     {
+      "wait": 0.9
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.9
+      ]
+     }
+    ],
+    [
+     {
+      "prop": {
+       "h0": {
+        "word": "Er {v:antwortete}",
+        "x": 0.6,
+        "y": 1.149,
+        "d": -1.44,
+        "s": 0.8,
+        "look": "paper"
+       },
+       "h1": {
+        "word": "höflich",
+        "x": 1.75,
+        "y": 1.149,
+        "d": -1.44,
+        "s": 0.8,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "zum Adjektiv",
+        {
+         "prop": {
+          "h1": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "höfliche Antwort",
+        {
+         "morph": {
+          "h0": {
+           "to": "seine {e:Antwort}",
+           "fx": "fold"
+          }
+         }
+        }
+       ],
+       [
+        "höfliche Antwort",
+        {
+         "move": {
+          "h0": {
+           "x": 1.55,
+           "dur": 0.7
+          },
+          "h1": {
+           "x": 0.45,
+           "y": 1.149,
+           "dur": 0.9,
+           "arc": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "höfliche Antwort",
+        {
+         "morph": {
+          "h1": {
+           "to": "höflich{e:e}",
+           "fx": "grow"
+          }
+         }
+        }
+       ],
+       [
+        "höfliche Antwort",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "h0": null,
+       "h1": null,
+       "g0": {
+        "word": "gestern",
+        "x": 0.55,
+        "y": 1.191,
+        "d": -1.44,
+        "s": 0.8,
+        "look": "paper"
+       },
+       "g1": {
+        "word": "oft",
+        "x": 1.65,
+        "y": 1.191,
+        "d": -1.44,
+        "s": 0.8,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "gestrig",
+        {
+         "morph": {
+          "g0": {
+           "to": "gestrig{e:e}",
+           "fx": "grow"
+          }
+         }
+        }
+       ],
+       [
+        "Kündigung",
+        {
+         "prop": {
+          "k1": {
+           "word": "ihre {e:gestrige} Kündigung",
+           "x": 1.1,
+           "y": 0.763,
+           "d": -1.44,
+           "s": 0.7,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "oft wird",
+        {
+         "morph": {
+          "g1": {
+           "to": "häufig{e:en}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "häufigen Fragen",
+        {
+         "prop": {
+          "k2": {
+           "word": "seine {e:häufigen} Fragen",
+           "x": 1.1,
+           "y": 0.506,
+           "d": -1.44,
+           "s": 0.7,
+           "look": "paper"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "g0": null,
+       "g1": null,
+       "k1": null,
+       "k2": null,
+       "nz": {
+        "word": "Zustimmung",
+        "x": 1.5,
+        "y": 0.977,
+        "d": -1.44,
+        "s": 0.8,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "keinen Platz",
+        {
+         "prop": {
+          "nn": {
+           "word": "nicht",
+           "x": 0.3,
+           "y": 0.977,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e20"
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "b01",
+       "pic": "abstimmung"
+      }
+     }
+    ],
+    [
+     {
+      "move": {
+       "nn": {
+        "x": 0.95,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "move": {
+       "nn": {
+        "x": 0.2,
+        "y": 1.191,
+        "dur": 0.45,
+        "arc": 0.25
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "nn": {
+        "x": 0.9,
+        "y": 0.977,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "move": {
+       "nn": {
+        "x": 0.35,
+        "dur": 0.4,
+        "arc": 0.2
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "turn": {
+       "adler": false
+      }
+     },
+     {
+      "prop": {
+       "pen": {
+        "on": null
+       }
+      }
+     },
+     {
+      "move": {
+       "pen": {
+        "x": 0.35,
+        "y": 1.157,
+        "d": -1.41,
+        "rot": -0.5,
+        "dur": 0.55,
+        "arc": 0.35
+       }
+      }
+     },
+     {
+      "wait": 0.4
+     },
+     {
+      "morph": {
+       "nn": {
+        "to": "{e:fehlende}",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 0.9
+     },
+     {
+      "move": {
+       "nn": {
+        "x": 0.697,
+        "dur": 0.4
+       },
+       "nz": {
+        "x": 1.459,
+        "dur": 0.4
+       }
+      }
+     },
+     {
+      "wait": 0.4
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "pen": {
+        "x": -0.15000000000000002,
+        "y": 1.06,
+        "d": 0.04,
+        "rot": 0,
+        "dur": 0.5,
+        "arc": 0.25
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "pen": {
+        "thing": "rotstift",
+        "on": "adler",
+        "x": 0.3,
+        "y": 1.06,
+        "d": 0.04,
+        "s": 1.7
+       }
+      }
+     },
+     {
+      "turn": {
+       "adler": true
+      }
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "der Abgeordneten",
+        {
+         "prop": {
+          "ga": {
+           "word": "{g:der Abgeordneten}",
+           "x": 1.1,
+           "y": 0.677,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "l04",
+       "pic": "abstimmung"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "nn": null,
+       "nz": null,
+       "ga": null
+      }
+     },
+     {
+      "say": "e21"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Nebensätze und Modalverben",
+   "cast": [
+    "lena",
+    "adler",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.45,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 1061,
+       "page": 0.55,
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "pen": {
+        "thing": "rotstift",
+        "on": "adler",
+        "x": 0.3,
+        "y": 1.06,
+        "d": 0.04,
+        "s": 1.7
+       }
+      }
+     },
+     {
+      "prop": {
+       "vh": {
+        "pic": "vorhang",
+        "x": 1.4,
+        "y": 0.977,
+        "d": -1.4449999999999998,
+        "s": 1
+       },
+       "kw": {
+        "word": "Wenn",
+        "x": 0.35,
+        "y": 1.191,
+        "d": -1.44,
+        "s": 1,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "eine Präposition",
+        {
+         "morph": {
+          "kw": {
+           "to": "{e:Beim}",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e22"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "kw": {
+        "word": "Wenn"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "beim Fallen",
+        {
+         "morph": {
+          "kw": {
+           "to": "{e:Beim}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "Weil der Zug",
+        {
+         "morph": {
+          "vh": {
+           "to": "zugausfall"
+          }
+         }
+        }
+       ],
+       [
+        "Weil der Zug",
+        {
+         "prop": {
+          "kw": {
+           "word": "Weil"
+          }
+         }
+        }
+       ],
+       [
+        "wegen des",
+        {
+         "morph": {
+          "kw": {
+           "to": "{e:Wegen}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "Bevor die Saison",
+        {
+         "morph": {
+          "vh": {
+           "to": "sonnig"
+          }
+         }
+        }
+       ],
+       [
+        "Bevor die Saison",
+        {
+         "prop": {
+          "kw": {
+           "word": "Bevor"
+          }
+         }
+        }
+       ],
+       [
+        "vor Beginn",
+        {
+         "morph": {
+          "kw": {
+           "to": "{e:Vor}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "Obwohl es regnet",
+        {
+         "morph": {
+          "vh": {
+           "to": "regenschirm"
+          }
+         }
+        }
+       ],
+       [
+        "Obwohl es regnet",
+        {
+         "prop": {
+          "kw": {
+           "word": "Obwohl"
+          }
+         }
+        }
+       ],
+       [
+        "trotz des Regens",
+        {
+         "morph": {
+          "kw": {
+           "to": "{e:Trotz}",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e23"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "vh": null,
+       "kw": null
+      }
+     },
+     {
+      "place": {
+       "berger": {
+        "x": -2.75,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.6,
+       1,
+       0.8
+      ]
+     },
+     {
+      "line": {
+       "id": "b02",
+       "pic": "angelverbot"
+      }
+     }
+    ],
+    [
+     {
+      "cam": [
+       0.1,
+       1,
+       0.8
+      ]
+     },
+     {
+      "prop": {
+       "ap": {
+        "pic": "angelverbot",
+        "x": 0.55,
+        "y": 0.934,
+        "d": -1.4449999999999998,
+        "s": 0.8
+       },
+       "sg": {
+        "word": "Hier darf man nicht angeln.",
+        "x": 1.45,
+        "y": 1.191,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "turn": {
+       "adler": false
+      }
+     },
+     {
+      "prop": {
+       "pen": {
+        "on": null
+       }
+      }
+     },
+     {
+      "move": {
+       "pen": {
+        "x": 1.45,
+        "y": 1.371,
+        "d": -1.41,
+        "rot": -0.5,
+        "dur": 0.55,
+        "arc": 0.35
+       }
+      }
+     },
+     {
+      "wait": 0.4
+     },
+     {
+      "morph": {
+       "sg": {
+        "to": "das {e:Angelverbot}",
+        "fx": "fold"
+       }
+      }
+     },
+     {
+      "wait": 1
+     },
+     {
+      "move": {
+       "pen": {
+        "x": -0.15000000000000002,
+        "y": 1.06,
+        "d": 0.04,
+        "rot": 0,
+        "dur": 0.5,
+        "arc": 0.25
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "pen": {
+        "thing": "rotstift",
+        "on": "adler",
+        "x": 0.3,
+        "y": 1.06,
+        "d": 0.04,
+        "s": 1.7
+       }
+      }
+     },
+     {
+      "turn": {
+       "adler": true
+      }
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Angelverbot",
+        {
+         "prop": {
+          "sg": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "d04",
+       "pic": "angelverbot"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "sg": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "turn": {
+       "adler": false
+      }
+     },
+     {
+      "walk": {
+       "adler": 4.5
+      }
+     },
+     {
+      "cues": [
+       [
+        "Komma",
+        {
+         "prop": {
+          "ap": null,
+          "sg": null
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e24"
+     }
+    ],
+    [
+     {
+      "say": "e25"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Typische Fehler",
+   "cast": [
+    "lena",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.45,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 1065,
+       "page": 0.7,
+       "press": 0.3
+      }
+     },
+     {
+      "prop": {
+       "pen": {
+        "thing": "rotstift",
+        "on": "adler",
+        "x": 0.3,
+        "y": 1.06,
+        "d": 0.04,
+        "s": 1.7
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "happy"
+      }
+     },
+     {
+      "prop": {
+       "kp": {
+        "pic": "katzerettung",
+        "x": 0.55,
+        "y": 0.934,
+        "d": -1.4449999999999998,
+        "s": 0.8
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "von der Feuerwehr",
+        {
+         "prop": {
+          "fw": {
+           "word": "{d:von der Feuerwehr}",
+           "x": 1.65,
+           "y": 1.191,
+           "d": -1.44,
+           "s": 0.8,
+           "look": "paper"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l05"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Fast",
+        {
+         "move": {
+          "fw": {
+           "rot": 0.08,
+           "dur": 0.12
+          }
+         }
+        }
+       ],
+       [
+        "Fast",
+        {
+         "move": {
+          "fw": {
+           "rot": 0,
+           "dur": 0.2
+          }
+         }
+        }
+       ],
+       [
+        "durch die Feuerwehr",
+        {
+         "morph": {
+          "fw": {
+           "to": "{a:durch die Feuerwehr}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "durch die Feuerwehr",
+        {
+         "prop": {
+          "fw": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e26"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "kp": null,
+       "fw": null,
+       "gp": {
+        "pic": "grillen",
+        "x": 0.55,
+        "y": 0.934,
+        "d": -1.4449999999999998,
+        "s": 0.8
+       },
+       "gr": {
+        "word": "das Verbot, hier {e:nicht} zu grillen",
+        "x": 1.4,
+        "y": 1.234,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "nicht zu grillen",
+        {
+         "move": {
+          "gr": {
+           "rot": 0.06,
+           "dur": 0.2
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l06"
+     }
+    ],
+    [
+     {
+      "move": {
+       "gr": {
+        "rot": 0,
+        "dur": 0.2
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "zu viel",
+        {
+         "morph": {
+          "gr": {
+           "to": "das {e:Verbot}, hier zu grillen",
+           "fx": "cork"
+          }
+         }
+        }
+       ],
+       [
+        "Nein",
+        {
+         "morph": {
+          "gp": {
+           "to": "grillverbot"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e27"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "gp": null,
+       "gr": null,
+       "an": {
+        "word": "ihre {e:gestern} Ankunft",
+        "x": 1.1,
+        "y": 1.149,
+        "d": -1.44,
+        "s": 0.8,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Sondern",
+        {
+         "morph": {
+          "an": {
+           "to": "ihre {e:gestrige} Ankunft",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e28"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "an": null,
+       "sp": {
+        "pic": "schiff",
+        "x": 0.55,
+        "y": 0.934,
+        "d": -1.4449999999999998,
+        "s": 0.8
+       },
+       "sk": {
+        "word": "die Senkung des Schiffs",
+        "x": 1.6,
+        "y": 1.234,
+        "d": -1.44,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Nicht jedes Verb",
+        {
+         "move": {
+          "sk": {
+           "rot": 0.06,
+           "dur": 0.2
+          }
+         }
+        }
+       ],
+       [
+        "das Sinken",
+        {
+         "morph": {
+          "sk": {
+           "to": "das {e:Sinken} des Schiffs",
+           "fx": "fold"
+          }
+         }
+        }
+       ],
+       [
+        "das Sinken",
+        {
+         "move": {
+          "sk": {
+           "rot": 0,
+           "dur": 0.2
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e29"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [],
+   "beats": [
+    [
+     {
+      "cam": [
+       1.08,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 1070,
+       "page": 0.8
+      }
+     },
+     {
+      "prop": {
+       "sl0": {
+        "word": "Artikel · Possessivartikel",
+        "look": "slot",
+        "x": -0.75,
+        "y": 1.05,
+        "d": 0.35,
+        "w": 0.9,
+        "s": 1
+       },
+       "sl1": {
+        "word": "Adjektiv",
+        "look": "slot",
+        "x": 0.2,
+        "y": 1.05,
+        "d": 0.35,
+        "w": 0.9,
+        "s": 1
+       },
+       "sl2": {
+        "word": "Nomen",
+        "look": "slot",
+        "x": 1.1,
+        "y": 1.05,
+        "d": 0.35,
+        "w": 0.85,
+        "s": 1
+       },
+       "sl3": {
+        "word": "Genitiv · durch …",
+        "look": "slot",
+        "x": 2,
+        "y": 1.05,
+        "d": 0.35,
+        "w": 0.85,
+        "s": 1
+       },
+       "sl4": {
+        "word": "Präposition …",
+        "look": "slot",
+        "x": 2.92,
+        "y": 1.05,
+        "d": 0.35,
+        "w": 0.85,
+        "s": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "no": {
+        "word": "Antwort",
+        "x": 1.1,
+        "y": 1.05,
+        "d": 0.36,
+        "s": 1,
+        "look": "paper",
+        "glow": 0.6
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Davor",
+        {
+         "prop": {
+          "sl0": {
+           "glow": 1
+          },
+          "sl1": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "Dahinter",
+        {
+         "prop": {
+          "sl0": {
+           "glow": 0
+          },
+          "sl1": {
+           "glow": 0
+          },
+          "sl3": {
+           "glow": 1
+          },
+          "sl4": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e30"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "sl3": {
+        "glow": 0
+       },
+       "sl4": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Alles aus dem alten Satz",
+        {
+         "pop": [
+          "no"
+         ]
+        }
+       ],
+       [
+        "Alles aus dem alten Satz",
+        {
+         "prop": {
+          "al0": {
+           "word": "sie",
+           "x": 0.2,
+           "y": 2.05,
+           "d": 0.36,
+           "s": 0.9,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "Alles aus dem alten Satz",
+        {
+         "prop": {
+          "al1": {
+           "word": "ausführlich",
+           "x": 1.4,
+           "y": 2.05,
+           "d": 0.36,
+           "s": 0.9,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "Alles aus dem alten Satz",
+        {
+         "prop": {
+          "al2": {
+           "word": "erklärte",
+           "x": 0.8,
+           "y": 2.05,
+           "d": 0.36,
+           "s": 0.9,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "Alles aus dem alten Satz",
+        {
+         "prop": {
+          "al3": {
+           "word": "die Regeln",
+           "x": 2,
+           "y": 2.05,
+           "d": 0.36,
+           "s": 0.9,
+           "look": "paper"
+          }
+         }
+        }
+       ],
+       [
+        "dieser Plätze",
+        {
+         "move": {
+          "al0": {
+           "x": -0.75,
+           "y": 1.05,
+           "dur": 0.9,
+           "arc": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "dieser Plätze",
+        {
+         "morph": {
+          "al0": {
+           "to": "{e:ihre}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "dieser Plätze",
+        {
+         "move": {
+          "al1": {
+           "x": 0.2,
+           "y": 1.05,
+           "dur": 1.05,
+           "arc": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "dieser Plätze",
+        {
+         "morph": {
+          "al1": {
+           "to": "ausführlich{e:e}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "dieser Plätze",
+        {
+         "move": {
+          "al2": {
+           "x": 1.1,
+           "y": 1.05,
+           "dur": 1.2,
+           "arc": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "dieser Plätze",
+        {
+         "morph": {
+          "al2": {
+           "to": "Erkl{e:ärung}",
+           "fx": "fold"
+          }
+         }
+        }
+       ],
+       [
+        "dieser Plätze",
+        {
+         "move": {
+          "al3": {
+           "x": 2,
+           "y": 1.05,
+           "dur": 1.35,
+           "arc": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "dieser Plätze",
+        {
+         "morph": {
+          "al3": {
+           "to": "{g:der Regeln}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "Ein Adverb",
+        {
+         "prop": {
+          "al1": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "ein Pronomen",
+        {
+         "prop": {
+          "al0": {
+           "glow": 1
+          },
+          "al1": {
+           "glow": 0
+          }
+         }
+        }
+       ],
+       [
+        "ein nicht",
+        {
+         "prop": {
+          "al0": {
+           "glow": 0
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e31"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Zusammenfassung",
+   "cast": [
+    "lena",
+    "adler",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.45,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "berger": {
+        "x": -2.75,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       -0.19999999999999996,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 1078,
+       "page": 0.85,
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "pen": {
+        "thing": "rotstift",
+        "on": "adler",
+        "x": 0.3,
+        "y": 1.06,
+        "d": 0.04,
+        "s": 1.7
+       }
+      }
+     },
+     {
+      "set": {
+       "page": {
+        "to": 1,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "laugh",
+       "adler": "smile"
+      }
+     },
+     {
+      "wait": 1.2
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "cues": [
+       [
+        "viertens",
+        {
+         "set": {
+          "clock": {
+           "to": 1079,
+           "dur": 0.5
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e32"
+     }
+    ],
+    [
+     {
+      "set": {
+       "clock": {
+        "to": 1080,
+        "dur": 0.6
+       }
+      }
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "set": {
+       "press": {
+        "to": 1,
+        "dur": 0.4
+       }
+      }
+     },
+     {
+      "sfx": "roll"
+     },
+     {
+      "cam": [
+       2.4,
+       1,
+       1.4
+      ]
+     },
+     {
+      "face": {
+       "lena": "laugh",
+       "adler": "laugh",
+       "berger": "smile"
+      }
+     },
+     {
+      "trig": {
+       "lena": "cheer"
+      }
+     },
+     {
+      "wait": 1.8
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus-Tipp",
+   "cast": [
+    "lena",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -2.75,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       -0.9,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 1090,
+       "page": 1
+      }
+     },
+     {
+      "prop": {
+       "lt": {
+        "thing": "amtsbrief",
+        "on": "berger",
+        "x": 0.32,
+        "y": 1.05,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "lt": {
+        "on": null
+       }
+      }
+     },
+     {
+      "move": {
+       "lt": {
+        "x": -1.05,
+        "y": 1.05,
+        "d": 0.08,
+        "dur": 0.6,
+        "arc": 0.15
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "prop": {
+       "lt": {
+        "on": "lena",
+        "x": 0.38,
+        "y": 1.05,
+        "d": 0.06
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "surprised"
+      }
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Beleuchtung",
+        {
+         "prop": {
+          "wt0": {
+           "word": "{e:Beleuchtung}",
+           "on": "lena",
+           "x": 0.22,
+           "y": 0.66,
+           "d": 0.07,
+           "s": 0.72,
+           "look": "stone"
+          }
+         }
+        }
+       ],
+       [
+        "Beleuchtung",
+        {
+         "move": {
+          "lt": {
+           "y": 1,
+           "dur": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "Nutzung",
+        {
+         "prop": {
+          "wt1": {
+           "word": "{e:Nutzung}",
+           "on": "lena",
+           "x": 0.54,
+           "y": 0.51,
+           "d": 0.07,
+           "s": 0.72,
+           "look": "stone"
+          }
+         }
+        }
+       ],
+       [
+        "Nutzung",
+        {
+         "move": {
+          "lt": {
+           "y": 0.9500000000000001,
+           "dur": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "Einbruch",
+        {
+         "prop": {
+          "wt2": {
+           "word": "{e:Einbruch}",
+           "on": "lena",
+           "x": 0.22,
+           "y": 0.36000000000000004,
+           "d": 0.07,
+           "s": 0.72,
+           "look": "stone"
+          }
+         }
+        }
+       ],
+       [
+        "Einbruch",
+        {
+         "move": {
+          "lt": {
+           "y": 0.9,
+           "dur": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "Dunkelheit",
+        {
+         "prop": {
+          "wt3": {
+           "word": "{e:Dunkelheit}",
+           "on": "lena",
+           "x": 0.54,
+           "y": 0.21000000000000008,
+           "d": 0.07,
+           "s": 0.72,
+           "look": "stone"
+          }
+         }
+        }
+       ],
+       [
+        "Dunkelheit",
+        {
+         "move": {
+          "lt": {
+           "y": 0.8500000000000001,
+           "dur": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "untersagt",
+        {
+         "move": {
+          "lt": {
+           "y": 0.82,
+           "dur": 0.25
+          }
+         }
+        }
+       ],
+       [
+        "untersagt",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l07"
+     }
+    ],
+    [
+     {
+      "face": {
+       "lena": "smile"
+      }
+     },
+     {
+      "prop": {
+       "rw": {
+        "pic": "radweg",
+        "x": -0.2,
+        "y": 2.05,
+        "d": 0.1,
+        "s": 0.75
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "beleuchtet",
+        {
+         "move": {
+          "wt0": {
+           "y": -0.3,
+           "alpha": 0,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "benutzen",
+        {
+         "move": {
+          "wt1": {
+           "y": -0.3,
+           "alpha": 0,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "dunkel",
+        {
+         "move": {
+          "wt2": {
+           "y": -0.3,
+           "alpha": 0,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "dunkel",
+        {
+         "move": {
+          "wt3": {
+           "y": -0.3,
+           "alpha": 0,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "wird",
+        {
+         "move": {
+          "lt": {
+           "y": 1.35,
+           "dur": 1.2
+          }
+         }
+        }
+       ],
+       [
+        "wird",
+        {
+         "prop": {
+          "lt": {
+           "bob": 0.04
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l08"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "wt0": null,
+       "wt1": null,
+       "wt2": null,
+       "wt3": null
+      }
+     },
+     {
+      "face": {
+       "lena": "happy"
+      }
+     },
+     {
+      "say": "e33"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "So übst du weiter",
+   "cast": [
+    "lena",
+    "adler",
+    "berger"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.45,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "berger": {
+        "x": -2.75,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       -0.19999999999999996,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 1095,
+       "page": 1,
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "pen": {
+        "thing": "rotstift",
+        "on": "adler",
+        "x": 0.3,
+        "y": 1.06,
+        "d": 0.04,
+        "s": 1.7
+       }
+      }
+     },
+     {
+      "say": "e34"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Mitspielen",
+        {
+         "trig": {
+          "lena": "wave"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "face": {
+       "lena": "laugh"
+      }
+     },
+     {
+      "say": "e35"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "redaktion",
+ "cast": [
+  "lena",
+  "adler",
+  "berger"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "clock": 1040,
+  "page": 0,
+  "press": 0,
+  "door": 0
+ },
+ "camStart": 0.1,
+ "filmStart": [
+  {
+   "place": {
+    "lena": {
+     "x": -1.4,
+     "d": 0.02,
+     "left": false,
+     "show": true
+    },
+    "adler": {
+     "x": -0.45,
+     "d": 0,
+     "left": true,
+     "show": true
+    }
+   }
+  },
+  {
+   "sit": {
+    "lena": true
+   }
+  },
+  {
+   "prop": {
+    "pen": {
+     "thing": "rotstift",
+     "on": "adler",
+     "x": 0.3,
+     "y": 1.06,
+     "d": 0.04,
+     "s": 1.7
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "lena",
+   "adler"
+  ],
+  "start": [
+   {
+    "place": {
+     "lena": {
+      "x": -1.4,
+      "d": 0.02,
+      "left": false,
+      "show": true
+     },
+     "adler": {
+      "x": -0.45,
+      "d": 0,
+      "left": true,
+      "show": true
+     }
+    }
+   },
+   {
+    "sit": {
+     "lena": true
+    }
+   },
+   {
+    "cam": [
+     0.1,
+     1,
+     0.8
+    ]
+   },
+   {
+    "set": {
+     "clock": 1050,
+     "page": 0,
+     "press": 0
+    }
+   },
+   {
+    "prop": {
+     "pen": {
+      "thing": "rotstift",
+      "on": "adler",
+      "x": 0.3,
+      "y": 1.06,
+      "d": 0.04,
+      "s": 1.7
+     }
+    }
+   },
+   {
+    "face": {
+     "adler": "happy"
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "parts": {},
+  "right": {
+   "*": {
+    "laugh": [
+     "lena"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "bubble": true,
+    "hold": 1.6
+   }
+  },
+  "afterMiss": 2,
+  "end": [
+   {
+    "prop": {
+     "pp": null,
+     "mp01": null,
+     "mp02": null,
+     "mp03": null,
+     "mp04": null,
+     "mp05": null,
+     "mp06": null,
+     "mp07": null,
+     "mp08": null,
+     "mp09": null,
+     "mp10": null
+    }
+   },
+   {
+    "set": {
+     "clock": {
+      "to": 1080,
+      "dur": 1
+     }
+    }
+   },
+   {
+    "wait": 1
+   },
+   {
+    "set": {
+     "press": {
+      "to": 1,
+      "dur": 0.4
+     }
+    }
+   },
+   {
+    "sfx": "roll"
+   },
+   {
+    "cam": [
+     2.6,
+     1,
+     1.4
+    ]
+   },
+   {
+    "wait": 1.6
+   },
+   {
+    "prop": {
+     "np": {
+      "thing": "zeitung",
+      "x": 5.55,
+      "y": 1.05,
+      "d": -1.15,
+      "s": 1.2
+     }
+    }
+   },
+   {
+    "sfx": "pop"
+   },
+   {
+    "move": {
+     "np": {
+      "x": 0.3,
+      "y": 1.1,
+      "d": 0.06,
+      "dur": 1.4,
+      "arc": 0.5
+     }
+    }
+   },
+   {
+    "cam": [
+     0.1,
+     1,
+     1.4
+    ]
+   },
+   {
+    "wait": 1.4
+   },
+   {
+    "prop": {
+     "np": {
+      "on": "lena",
+      "x": 0.32,
+      "y": 0.95,
+      "d": 0.06
+     }
+    }
+   },
+   {
+    "set": {
+     "press": {
+      "to": 0,
+      "dur": 0.8
+     }
+    }
+   },
+   {
+    "face": {
+     "lena": "laugh",
+     "adler": "laugh"
+    }
+   },
+   {
+    "trig": {
+     "lena": "cheer"
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

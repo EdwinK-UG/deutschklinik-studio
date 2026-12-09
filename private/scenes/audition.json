@@ -1,0 +1,12 @@
+{
+ "anton": { "note": "Meister Anton, der Schreiner (A02): warm, ruhig, ein bisschen rau.", "text": "Hallo, Liv! Komm rein! Ich kann fast alles reparieren. Hm, das klemmt … Klick! Perfekt.",
+   "ids": ["FTNCalFNG5bRnkkaP5Ug", "z1EhmmPwF0ENGYE8dBE6", "JiW03c2Gt43XNUQAumRP", "gGjaVIGkCSfKUIBYtNT2"] },
+ "adler": { "note": "Frau Adler, die Bürgermeisterin (A06): klar, freundlich, förmlich (Sie).", "text": "Guten Tag! Ich bin Frau Adler, die Bürgermeisterin. Können Sie bitte hier unterschreiben? Vielen Dank – und herzlich willkommen im Dorf!",
+   "ids": ["7eVMgwCnXydb3CikjV7a", "ViKqgJNeCiWZlYgHiAOO", "rKiu7lQ4c5P3az3745s3", "nF7t9cuYo0u3kuVI9q4B"] },
+ "max": { "note": "Max, der freche Dorfjunge (C02). Keine Kinderstimmen bei ElevenLabs: junge Stimmen, lebhaft gespielt.", "text": "Ich will einen Kuchen! Darf ich noch ein Stück? Bitte, bitte! Juhu!",
+   "ids": ["f2yUVfK5jdm78zlpcZ8C", "SfAtBxtKeIJ5PJmhPaty", "aTTiK3YzK3dXETpuDE2h", "IeQubAjK1ujbppIdhJw4"] },
+ "mia": { "note": "Mia, Livs kleine Freundin (C03).", "text": "Hallo! Ich bin Mia. Ich bin sechs. Spielst du mit mir? Komm, wir spielen Ball!",
+   "ids": ["XqTEUeXvEbbL4e30WfT0", "NE7AIW5DoJ7lUosXV2KR", "AnvlJBAqSLDzEevYr9Ap", "ghgFyr7gmpr57xyTgX9q"] },
+ "finn": { "note": "Finn, der ruhigere Junge mit dem Ranzen (C04).", "text": "Hast du den Ball nicht? … Doch! Da ist er! Super, dann können wir jetzt spielen.",
+   "ids": ["v7QyOKVRzHDBpjhEZHqo", "XJ6WvkWn5AiImouUWf8S", "JNpQqni9iUx1Jxy9h0P1"] }
+}

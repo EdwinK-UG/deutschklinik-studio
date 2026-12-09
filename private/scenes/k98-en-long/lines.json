@@ -1,0 +1,5805 @@
+{
+ "chapter": 98,
+ "level": "B2",
+ "lang": "en",
+ "title": "Unreal comparisons with als ob, als wenn and als",
+ "start": {
+  "title": "The dress rehearsal",
+  "text": "Unreal comparisons with als ob, als wenn and als."
+ },
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "Friday evening in the village hall. Tomorrow is the drama group's opening night. The actor playing the king has fallen ill, so Meister Anton is playing him.",
+   "audio": "audio/e01.mp3",
+   "hash": "397e2c6d0c7325e1"
+  },
+  "h01": {
+   "who": "huber",
+   "text": "Anton, du stehst da, als ob du einen Schrank {t:tragen} {v:würdest}. Du bist ein König!",
+   "gloss": "Anton, you're standing there as if you were carrying a wardrobe. You're a king!",
+   "audio": "audio/h01.mp3",
+   "hash": "ee4930ce62e63092"
+  },
+  "a01": {
+   "who": "anton",
+   "text": "Ich fühle mich aber nicht wie ein König. Ich fühle mich, als {v:hätte} ich zwei linke Füße.",
+   "gloss": "But I don't feel like a king. I feel as if I had two left feet.",
+   "audio": "audio/a01.mp3",
+   "hash": "23f9bc46b3b8257a"
+  },
+  "o01": {
+   "who": "opa",
+   "text": "Und er schaut, als {v:hätte} er ein Gespenst {t:gesehen}.",
+   "gloss": "And he looks as if he'd seen a ghost.",
+   "audio": "audio/o01.mp3",
+   "hash": "bc91d528a06704f2"
+  },
+  "h02": {
+   "who": "huber",
+   "text": "Sepp, du sollst flüstern, nicht kommentieren!",
+   "gloss": "Sepp, you're supposed to whisper the lines, not comment!",
+   "audio": "audio/h02.mp3",
+   "hash": "dfc7491fc66a3c68"
+  },
+  "o02": {
+   "who": "opa",
+   "text": "Ich flüstere doch.",
+   "gloss": "I am whispering.",
+   "audio": "audio/o02.mp3",
+   "hash": "c33295f850dffe60"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "Anton isn't carrying a wardrobe. He hasn't seen a ghost either. But that's how it looks. For an impression that isn't true, you use {de:als ob, als wenn} or just als, as if, together with the Konjunktiv II.",
+   "audio": "audio/e02.mp3",
+   "hash": "737ac8274f9449ec"
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "You hear it a lot: among friends, in stories and in the news. With it, you describe how someone looks, sounds or behaves. And at the same time you show that in reality, it's different. It's only an impression.",
+   "audio": "audio/e03.mp3",
+   "hash": "dc182a86cc04d995"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "Here's a question to think about. In Frau Huber's sentence, the verb is right at the end. In Opa's, it comes straight after als. Are both correct? And why the Konjunktiv at all? Listen closely.",
+   "audio": "audio/e04.mp3",
+   "hash": "21959ae211ddcb77"
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "Let's look at Frau Huber's sentence first. After {de:als ob} comes a dependent clause. So the conjugated verb moves to the end. And it's in the Konjunktiv II, because the wardrobe isn't real. Careful: in casual English you might say as if you're carrying. German always needs the Konjunktiv here.",
+   "audio": "audio/e05.mp3",
+   "hash": "4620b3bdfc10c3ad"
+  },
+  "h03": {
+   "who": "huber",
+   "text": "Und du klingst, als wenn du erkältet {v:wärst}.",
+   "gloss": "And you sound as if you had a cold.",
+   "audio": "audio/h03.mp3",
+   "hash": "a6feecaf34c2c305"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "{de:Als wenn} means exactly the same as {de:als ob.} You can choose freely. In conversation you hear both, a bit like as if and as though.",
+   "audio": "audio/e06.mp3",
+   "hash": "73e8f2cb5bf8d00f"
+  },
+  "o03": {
+   "who": "opa",
+   "text": "Der Hund bellt, als ob er einen Fremden {t:sehen} {v:würde}.",
+   "gloss": "The dog's barking as if he saw a stranger.",
+   "audio": "audio/o03.mp3",
+   "hash": "86023bc2879882be"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "You already know the forms. With normal verbs, you mostly use würde and the infinitive: {de:als ob er einen Fremden sehen würde.} With sein, haben and the modal verbs, the short form: {de:als wenn du erkältet wärst.}",
+   "audio": "audio/e07.mp3",
+   "hash": "f2b99ccbbb545a50"
+  },
+  "h04": {
+   "who": "huber",
+   "text": "Die Bühne sieht aus, als ob ein Sturm {t:durchgezogen} {v:wäre}.",
+   "gloss": "The stage looks as if a storm had blown through.",
+   "audio": "audio/h04.mp3",
+   "hash": "651d9daf95366a36"
+  },
+  "a02": {
+   "who": "anton",
+   "text": "Und Sepp grinst, als wenn er etwas {t:angestellt} {v:hätte}.",
+   "gloss": "And Sepp is grinning as if he'd been up to something.",
+   "audio": "audio/a02.mp3",
+   "hash": "9f6c75e48e6470c6"
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "Now it's about something that happened before. First the storm, then the chaos. First the prank, then the grin. For something earlier, you use the past: hätte or wäre and the past participle. English does the same: as if a storm had blown through.",
+   "audio": "audio/e08.mp3",
+   "hash": "3d1980b83832a235"
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "So: if the thing happens at the same time as the impression, use the present. If it comes before it, use the past. You choose hätte or wäre as in the Perfekt: {de:Er hat etwas angestellt}, so hätte. {de:Ein Sturm ist durchgezogen}, so wäre.",
+   "audio": "audio/e09.mp3",
+   "hash": "3bf89857402477b1"
+  },
+  "o04": {
+   "who": "opa",
+   "text": "Und du siehst aus, als ob du gerade einen Marathon {t:gelaufen} {v:wärst}.",
+   "gloss": "And you look as if you'd just run a marathon.",
+   "audio": "audio/o04.mp3",
+   "hash": "ea90da6192daaf7a"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "Watch this: the impression is now, but the thing behind it lies before. One more example: {de:Bello schläft, als ob er seit Tagen nicht geschlafen hätte.}",
+   "audio": "audio/e10.mp3",
+   "hash": "6f7b34c26af84a41"
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "Now for our question from the start. It also works without ob and without wenn, with just als. Then the conjugated verb comes straight after als, as in a main clause: als in position one, the verb in position two. English can't drop the if like this. German can.",
+   "audio": "audio/e11.mp3",
+   "hash": "d224a5ee726441fc"
+  },
+  "e12": {
+   "who": "narrator",
+   "text": "{de:Er grinst, als hätte er etwas angestellt.} {de:Der Hund bellt, als würde er einen Fremden sehen.} The meaning stays exactly the same. So both are correct, Frau Huber's sentence and Opa's.",
+   "audio": "audio/e12.mp3",
+   "hash": "902d98e64a7496b2"
+  },
+  "a03": {
+   "who": "anton",
+   "text": "Na gut. Dann gehe ich jetzt, als {v:wäre} ich wirklich ein König.",
+   "gloss": "All right. Then I'll walk now as if I really were a king.",
+   "audio": "audio/a03.mp3",
+   "hash": "980b70c84b30664a"
+  },
+  "o05": {
+   "who": "opa",
+   "text": "Schaut mal raus. Der Himmel sieht aus, als {v:würde} es gleich {t:regnen}.",
+   "gloss": "Look outside. The sky looks as if it's about to rain.",
+   "audio": "audio/o05.mp3",
+   "hash": "cdf6a1036d87c036"
+  },
+  "e13": {
+   "who": "narrator",
+   "text": "Comparisons like these often start with the same verbs: aussehen, to look, {de:so tun}, to pretend, wirken or {de:den Eindruck machen}, to seem, {de:es scheint} or klingen, to sound, and {de:sich fühlen}, to feel. Listen to how they sound in the hall.",
+   "audio": "audio/e13.mp3",
+   "hash": "e651b53b5ee26bf3"
+  },
+  "h05": {
+   "who": "huber",
+   "text": "Ihr seht aus, als ob ihr {t:frieren} {v:würdet}. Ich mache die Heizung an.",
+   "gloss": "You all look as if you were freezing. I'll put the heating on.",
+   "audio": "audio/h05.mp3",
+   "hash": "350f712abb63bc4a"
+  },
+  "a04": {
+   "who": "anton",
+   "text": "Und Sepp tut so, als {v:wäre} nichts {t:passiert}.",
+   "gloss": "And Sepp is acting as if nothing had happened.",
+   "audio": "audio/a04.mp3",
+   "hash": "e95abe6ae0568e80"
+  },
+  "o06": {
+   "who": "opa",
+   "text": "Hört ihr das? Die Heizung klingt, als {v:würde} jemand {t:singen}.",
+   "gloss": "Can you hear that? The heating sounds as if someone were singing.",
+   "audio": "audio/o06.mp3",
+   "hash": "c36ad252223b05ee"
+  },
+  "o07": {
+   "who": "opa",
+   "text": "Ach, nach so einem Abend fühle ich mich, als ob ich hundert Jahre alt {v:wäre}.",
+   "gloss": "Oh, after an evening like this I feel as if I were a hundred years old.",
+   "audio": "audio/o07.mp3",
+   "hash": "f308a577bed0dc84"
+  },
+  "e14": {
+   "who": "narrator",
+   "text": "{de:So tun, als} means someone is putting on an act. With {de:sich fühlen, als} you describe your own feeling. And before {de:als ob, als wenn} and als, there's always a comma.",
+   "audio": "audio/e14.mp3",
+   "hash": "8c5d53e26f271eef"
+  },
+  "a05": {
+   "who": "anton",
+   "text": "Ich fühle mich, als ob ich ein echter König {e:bin}.",
+   "gloss": "I feel as if I'm a real king.",
+   "audio": "audio/a05.mp3",
+   "hash": "b39855187608fc84"
+  },
+  "e15": {
+   "who": "narrator",
+   "text": "Stop, Anton. You're not a real king; it's only an impression. In English, as if I'm sounds fine. In German, you need the Konjunktiv II: {de:als ob ich ein echter König wäre.}",
+   "audio": "audio/e15.mp3",
+   "hash": "8fb5abcfc1c90c56"
+  },
+  "h06": {
+   "who": "huber",
+   "text": "Gut! Und jetzt sprich, als {e:du würdest} das ganze Land {t:regieren}.",
+   "gloss": "Good! And now speak as if you ruled the whole country.",
+   "audio": "audio/h06.mp3",
+   "hash": "8be6696555a9183e"
+  },
+  "e16": {
+   "who": "narrator",
+   "text": "Without ob, the verb comes straight after als, not the subject first: {de:als würdest du das ganze Land regieren.}",
+   "audio": "audio/e16.mp3",
+   "hash": "1392c303e3d9edff"
+  },
+  "o08": {
+   "who": "opa",
+   "text": "Anton, du siehst aus, als ob du die ganze Nacht gefeiert {e:wärst}.",
+   "gloss": "Anton, you look as if you'd been partying all night.",
+   "audio": "audio/o08.mp3",
+   "hash": "194942457dc31e98"
+  },
+  "e17": {
+   "who": "narrator",
+   "text": "Almost, Opa. Feiern takes haben in the Perfekt: {de:ich habe gefeiert.} So: {de:als ob du die ganze Nacht gefeiert hättest.} The same with tanzen or lachen: {de:getanzt hätte, gelacht hätte.}",
+   "audio": "audio/e17.mp3",
+   "hash": "f348aa1bbc97e255"
+  },
+  "e18": {
+   "who": "narrator",
+   "text": "A rhyme to remember: {de:Ist es nur Schein, muss Konjunktiv II hinein.} If it only seems so, the Konjunktiv goes in. And for word order: with {de:als ob} or {de:als wenn}, the verb goes at the end. With just als, it comes straight after.",
+   "audio": "audio/e18.mp3",
+   "hash": "3fe980286dd96816"
+  },
+  "e19": {
+   "who": "narrator",
+   "text": "Let's sum up. One: for an impression that isn't true, say {de:als ob} or {de:als wenn}, with the Konjunktiv II and the verb at the end. Two: for something at the same time, use the present; for something earlier, hätte or wäre with the past participle. Three: with just als, the verb comes straight after it. And four: typical lead-ins are {de:aussehen, so tun, wirken, klingen und sich fühlen.}",
+   "audio": "audio/e19.mp3",
+   "hash": "b3029d6663347175"
+  },
+  "e20": {
+   "who": "narrator",
+   "text": "A bonus tip. In newspapers and books, comparisons like these sometimes use the Konjunktiv I. The review says: {de:Anton spielte, als sei er ein echter König.} That's correct. In conversation, though, you use the Konjunktiv II: {de:als wäre er ein echter König.}",
+   "audio": "audio/e20.mp3",
+   "hash": "8fa73049e3166039"
+  },
+  "e21": {
+   "who": "narrator",
+   "text": "Under {de:Üben}, the practice part, you describe how people seem, and you decide: at the same time, or earlier? You also build comparisons with just als. {de:Neu}, that's new, clears an exercise so you can try it again. Under {de:Sprechen}, the speaking part, you ask back out loud, a little surprised: {de:Sehe ich wirklich so aus, als wäre ich nervös?}",
+   "audio": "audio/e21.mp3",
+   "hash": "517f96d2e149b10b"
+  },
+  "e22": {
+   "who": "narrator",
+   "text": "But first, tap Play along. It's opening night, and Opa needs your help in the prompter's box.",
+   "audio": "audio/e22.mp3",
+   "hash": "8f6198c8ee7e9393"
+  },
+  "r01": {
+   "who": "opa",
+   "text": "Verliebt ist er nur zum Schein.",
+   "gloss": "He only looks as if he's in love.",
+   "audio": "audio/r01.mp3",
+   "hash": "b88461e660652df2"
+  },
+  "r01b": {
+   "who": "narrator",
+   "text": "So it's Konjunktiv II: {de:als ob du verliebt wärst.}",
+   "audio": "audio/r01b.mp3",
+   "hash": "f7421839440c218f"
+  },
+  "r02": {
+   "who": "narrator",
+   "text": "Without ob, the verb comes straight after als: {de:als würde er.} And sehen goes at the end.",
+   "audio": "audio/r02.mp3",
+   "hash": "da593621d83b0727"
+  },
+  "r03": {
+   "who": "huber",
+   "text": "Suchen ist ein normales Verb.",
+   "gloss": "Suchen is a normal verb.",
+   "audio": "audio/r03.mp3",
+   "hash": "f6aa97f16177e157"
+  },
+  "r03b": {
+   "who": "narrator",
+   "text": "So use würde and the infinitive. With {de:als ob}, würdest goes at the end: {de:als ob du etwas suchen würdest.} With just als, it comes straight after: {de:als würdest du etwas suchen.}",
+   "audio": "audio/r03b.mp3",
+   "hash": "bb7894b54e16c0e7"
+  },
+  "r04": {
+   "who": "narrator",
+   "text": "The dancing came before, so it's the past. And tanzen takes haben in the Perfekt: {de:getanzt hätte.}",
+   "audio": "audio/r04.mp3",
+   "hash": "7116cb0493fe7ec0"
+  },
+  "r05": {
+   "who": "opa",
+   "text": "Rennen geht im Perfekt mit sein.",
+   "gloss": "Rennen takes sein in the Perfekt.",
+   "audio": "audio/r05.mp3",
+   "hash": "acfec448cc351990"
+  },
+  "r05b": {
+   "who": "narrator",
+   "text": "{de:Er ist gerannt.} So: {de:gerannt wäre.}",
+   "audio": "audio/r05b.mp3",
+   "hash": "a6990e616acffdc5"
+  },
+  "r06": {
+   "who": "huber",
+   "text": "Er ist kein echter König.",
+   "gloss": "He isn't a real king.",
+   "audio": "audio/r06.mp3",
+   "hash": "172cf10160f17fe3"
+  },
+  "r06b": {
+   "who": "narrator",
+   "text": "It's only an impression. And with sein, you take the short form: {de:als wäre er.}",
+   "audio": "audio/r06b.mp3",
+   "hash": "3a27f8efc2045dc3"
+  },
+  "r07": {
+   "who": "narrator",
+   "text": "With just als, the verb comes straight after it: {de:als wäre er ein Filmstar.}",
+   "audio": "audio/r07.mp3",
+   "hash": "504fc793e0764601"
+  },
+  "r08": {
+   "who": "huber",
+   "text": "Auch Modalverben stehen hier im Konjunktiv II: müsstest.",
+   "gloss": "Modal verbs are in the Konjunktiv II here too: müsstest.",
+   "audio": "audio/r08.mp3",
+   "hash": "2fa1aeb70487cfa6"
+  },
+  "r08b": {
+   "who": "narrator",
+   "text": "{de:Du musst} is reality, and {de:du musstest} is the past.",
+   "audio": "audio/r08b.mp3",
+   "hash": "bd4924d81f0d9802"
+  },
+  "r09": {
+   "who": "opa",
+   "text": "Das Gehen war vorher: Vergangenheit.",
+   "gloss": "The leaving came first: that's the past.",
+   "audio": "audio/r09.mp3",
+   "hash": "5bb6bed8e03f9330"
+  },
+  "r09b": {
+   "who": "narrator",
+   "text": "And gehen takes sein: {de:wäre gegangen.}",
+   "audio": "audio/r09b.mp3",
+   "hash": "2e27f7052ffd2c32"
+  },
+  "r10": {
+   "who": "anton",
+   "text": "Ich bin doch gar nicht nervös.",
+   "gloss": "But I'm not nervous at all.",
+   "audio": "audio/r10.mp3",
+   "hash": "ee343306f2417507"
+  },
+  "r10b": {
+   "who": "narrator",
+   "text": "It's only an impression, so it's Konjunktiv II: {de:als wäre ich nervös.}",
+   "audio": "audio/r10b.mp3",
+   "hash": "c66453dcbabed682"
+  },
+  "i01": {
+   "who": "opa",
+   "text": "Heute ist Premiere! Flüsterst du mir die richtigen Sätze zu?",
+   "gloss": "It's opening night! Will you whisper the right lines to me?",
+   "audio": "audio/i01.mp3",
+   "hash": "d075533c19f2025d"
+  },
+  "ok1": {
+   "who": "opa",
+   "text": "Wunderbar gespielt!",
+   "gloss": "Wonderfully played!",
+   "audio": "audio/ok1.mp3",
+   "hash": "e5e89029942ddf1a"
+  },
+  "ok2": {
+   "who": "huber",
+   "text": "Bravo, genau so!",
+   "gloss": "Bravo, just like that!",
+   "audio": "audio/ok2.mp3",
+   "hash": "bb3ea3ec29f9d5c0"
+  },
+  "ok3": {
+   "who": "anton",
+   "text": "Das Publikum applaudiert!",
+   "gloss": "The audience is clapping!",
+   "audio": "audio/ok3.mp3",
+   "hash": "a5d614effbb0671b"
+  },
+  "fin": {
+   "who": "opa",
+   "text": "Was für eine Premiere! Danke fürs Mitspielen.",
+   "gloss": "What an opening night! Thanks for playing along.",
+   "audio": "audio/fin.mp3",
+   "hash": "76904f2a4f50ba10"
+  }
+ },
+ "strips": {
+  "nurals": [
+   [
+    "als",
+    "c",
+    "als"
+   ],
+   [
+    "hätte",
+    "v",
+    "verb"
+   ],
+   [
+    "er etwas",
+    "x",
+    "mid"
+   ],
+   [
+    "angestellt",
+    "t",
+    "end"
+   ]
+  ]
+ },
+ "boards": {
+  "e02": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "als ob · als wenn · als + {k:Konjunktiv II}",
+       "at": "impression"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "nur Schein · only an impression",
+       "at": "isn't true"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "treffen",
+       "t": "Du siehst aus, als {k:hättest} du nicht {t:geschlafen}. · You look as if you hadn't slept.",
+       "at": "friends"
+      },
+      {
+       "pic": "lesen",
+       "t": "Sie lächelte, als {k:wüsste} sie alles. · She smiled as if she knew everything.",
+       "at": "stories"
+      },
+      {
+       "pic": "zeitung",
+       "t": "Der Minister tut so, als {k:wäre} nichts {t:passiert}. · The minister acts as if nothing had happened.",
+       "at": "news"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "als ob",
+        "…, als ob du einen Schrank {t:tragen} {k:würdest}."
+       ],
+       "at": "Frau Huber"
+      },
+      {
+       "c": [
+        "als",
+        "…, als {k:hätte} er ein Gespenst {t:gesehen}."
+       ],
+       "at": "Opa"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Du stehst da, als ob du einen Schrank {t:tragen} {k:würdest}.",
+       "at": "als ob"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Nebensatz: Verb am Ende · verb at the end",
+       "at": "end"
+      },
+      {
+       "t": "{k:Konjunktiv II}",
+       "at": "Konjunktiv"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "als ob = als wenn",
+       "at": "exactly the same"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Du klingst, als wenn du erkältet {k:wärst}.",
+       "at": "choose freely"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "normale Verben · normal",
+        "{t:sehen} {k:würde} · {t:tragen} {k:würdest}"
+       ],
+       "at": "normal verbs"
+      },
+      {
+       "c": [
+        "sein · haben · Modal",
+        "{k:wäre} · {k:hätte} · {k:könnte}"
+       ],
+       "at": "sein, haben"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "jetzt · now",
+        "…, als ob er einen Fremden {t:sehen} {k:würde}."
+       ],
+       "at": "same time"
+      },
+      {
+       "c": [
+        "vorher · earlier",
+        "…, als ob ein Sturm {t:durchgezogen} {k:wäre}."
+       ],
+       "at": "before it"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "jetzt · now",
+        "Bello schläft,"
+       ],
+       "at": "impression is now"
+      },
+      {
+       "c": [
+        "vorher · before",
+        "als ob er seit Tagen nicht {t:geschlafen} {k:hätte}."
+       ],
+       "at": "lies before"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "…, als ob er etwas {t:angestellt} {k:hätte}",
+       "at": "without ob"
+      }
+     ]
+    },
+    {
+     "strip": "nurals",
+     "steps": [
+      {
+       "at": "position one",
+       "mark": "als",
+       "label": "Position 1"
+      },
+      {
+       "at": "position two",
+       "mark": "verb",
+       "label": "Position 2"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "aussehen · look",
+       "at": "aussehen"
+      },
+      {
+       "t": "so tun · pretend",
+       "at": "so tun"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "wirken · den Eindruck machen · seem",
+       "at": "wirken"
+      },
+      {
+       "t": "es scheint · klingen · sound",
+       "at": "klingen"
+      },
+      {
+       "t": "sich fühlen · feel",
+       "at": "fühlen"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "so tun, als …",
+        "etwas vorspielen · put on an act"
+       ],
+       "at": "putting on an act"
+      },
+      {
+       "c": [
+        "sich fühlen, als …",
+        "mein Gefühl · my feeling"
+       ],
+       "at": "own feeling"
+      },
+      {
+       "c": [
+        ", als ob / als",
+        "immer ein Komma · always a comma"
+       ],
+       "at": "before"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ als ob ich ein echter König {e:bin}",
+       "to": "✓ als ob ich ein echter König {k:wäre}",
+       "toAt": "only an impression",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ als {e:du würdest} regieren",
+       "to": "✓ als {k:würdest} du {t:regieren}",
+       "toAt": "straight after als",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ gefeiert {e:wärst}",
+       "to": "✓ gefeiert {k:hättest}",
+       "toAt": "ich habe gefeiert",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Ist es nur Schein, muss Konjunktiv II hinein.",
+       "at": "Schein"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "als ob · als wenn → Verb am Ende",
+       "at": "end"
+      },
+      {
+       "t": "nur als → Verb sofort danach",
+       "at": "just als"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "title": "Summary",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "als ob / als wenn + {k:Konjunktiv II}, Verb am Ende"
+       ],
+       "at": "One"
+      },
+      {
+       "c": [
+        "2",
+        "jetzt: {k:würde · wäre · hätte} · vorher: {k:hätte / wäre} + {t:Partizip II}"
+       ],
+       "at": "Two"
+      },
+      {
+       "c": [
+        "3",
+        "nur als: als {k:wäre} ich …"
+       ],
+       "at": "Three"
+      },
+      {
+       "c": [
+        "4",
+        "aussehen · so tun · wirken · klingen · sich fühlen"
+       ],
+       "at": "four"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Texte · writing",
+        "Anton spielte, als {k:sei} er ein echter König. (Konj. I)"
+       ],
+       "at": "newspapers"
+      },
+      {
+       "c": [
+        "Gespräch · spoken",
+        "…, als {k:wäre} er ein echter König. (Konj. II)"
+       ],
+       "at": "In conversation"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "Keep practising",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · Neu",
+       "at": "Üben"
+      },
+      {
+       "t": "Sprechen",
+       "at": "Sprechen"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Keep practising",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Play along",
+       "at": "Play along"
+      },
+      {
+       "t": "Üben · Neu"
+      },
+      {
+       "t": "Sprechen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "parts": {
+  "choice": "Tap the answer that fits.",
+  "act": "Tap one and watch what happens.",
+  "order": "Tap the pieces in the right order.",
+  "type": "Write the sentence."
+ },
+ "why": {
+  "first": "Look at the start.",
+  "mid": "Look at the word order.",
+  "form": "Look at the word order.",
+  "type": "Look at the task and your sentence again.",
+  "t_end": "Look at the end of the sentence.",
+  "v_1": "Look at the verb.",
+  "v_2": "Look at the verb.",
+  "caps": "Almost! Check the capital and small letters."
+ },
+ "practice": [
+  {
+   "src": "p01",
+   "react": [
+    "r01",
+    "r01b"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "Frau Huber to Anton: „Du lächelst die ganze Zeit. Du siehst aus, als ob du verliebt ___.“",
+   "q": "Frau Huber to Anton: „Du lächelst die ganze Zeit. Du siehst aus, als ob du verliebt ___.“",
+   "options": [
+    "wärst",
+    "bist",
+    "gewesen bist"
+   ],
+   "right": 0,
+   "why": {
+    "0": "So it's Konjunktiv II: {de:als ob du verliebt wärst.}",
+    "1": "So it's Konjunktiv II: {de:als ob du verliebt wärst.}",
+    "2": "So it's Konjunktiv II: {de:als ob du verliebt wärst.}"
+   },
+   "stage": {
+    "start": [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "lamp": {
+        "thing": "lampe",
+        "x": 0.32,
+        "y": 0.82,
+        "d": -0.5499999999999999,
+        "s": 1
+       },
+       "pslot": {
+        "word": "",
+        "look": "slot",
+        "x": 0.55,
+        "y": 1.65,
+        "d": -1.14,
+        "s": 0.88,
+        "w": 1.25
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "psh": {
+        "pic": "koenig",
+        "x": 0.55,
+        "y": 1.4,
+        "d": -1.1199999999999999,
+        "s": 0.85,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "huber": "clap"
+      }
+     },
+     {
+      "face": {
+       "opa": "smile",
+       "anton": "smile"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "pop": [
+       "psh"
+      ]
+     },
+     {
+      "sfx": "pop"
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "treeL": {
+         "rot": 1.4,
+         "y": 0.42,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "sfx": "plopp"
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "treeL": {
+         "rot": 0,
+         "y": 0.85,
+         "dur": 0.45
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p02",
+   "react": [
+    "r02"
+   ],
+   "part": "order",
+   "kind": "order",
+   "cue": "Build the sentence about the proud king.",
+   "tiles": [
+    "Er geht an uns vorbei,",
+    "als",
+    "würde",
+    "er",
+    "uns",
+    "nicht",
+    "sehen"
+   ],
+   "roles": [
+    "x",
+    "c",
+    "v",
+    "n",
+    "x",
+    "x",
+    "t"
+   ],
+   "seats": [
+    "",
+    "1",
+    "2",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "first": 0,
+   "ok": [
+    "Er geht an uns vorbei, als würde er uns nicht sehen"
+   ],
+   "end": ".",
+   "why": {
+    "first": "Without ob, the verb comes straight after als: {de:als würde er.} And sehen goes at the end.",
+    "mid": "Without ob, the verb comes straight after als: {de:als würde er.} And sehen goes at the end.",
+    "t_end": "Without ob, the verb comes straight after als: {de:als würde er.} And sehen goes at the end.",
+    "v_1": "Without ob, the verb comes straight after als: {de:als würde er.} And sehen goes at the end.",
+    "v_2": "Without ob, the verb comes straight after als: {de:als würde er.} And sehen goes at the end."
+   },
+   "stage": {
+    "start": [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "lamp": {
+        "thing": "lampe",
+        "x": 0.32,
+        "y": 0.82,
+        "d": -0.5499999999999999,
+        "s": 1
+       },
+       "pslot": {
+        "word": "",
+        "look": "slot",
+        "x": 0.55,
+        "y": 1.65,
+        "d": -1.14,
+        "s": 0.88,
+        "w": 1.25
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "psh": {
+        "pic": "koenig",
+        "x": 0.55,
+        "y": 1.4,
+        "d": -1.1199999999999999,
+        "s": 0.85,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "huber": "clap"
+      }
+     },
+     {
+      "face": {
+       "opa": "smile",
+       "anton": "smile"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "pop": [
+       "psh"
+      ]
+     },
+     {
+      "sfx": "pop"
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "treeL": {
+         "rot": 1.4,
+         "y": 0.42,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "sfx": "plopp"
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "treeL": {
+         "rot": 0,
+         "y": 0.85,
+         "dur": 0.45
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p03",
+   "react": [
+    "r03",
+    "r03b"
+   ],
+   "part": "type",
+   "kind": "type",
+   "cue": "„Du schaust dauernd unter den Thron. Du siehst aus, …“ (etwas suchen · present, happening now)",
+   "ok": [
+    "als ob du etwas suchen würdest",
+    "als wenn du etwas suchen würdest",
+    "als würdest du etwas suchen"
+   ],
+   "end": "",
+   "hint": "So use würde and the infinitive. With {de:als ob}, würdest goes at the end: {de:als ob du etwas suchen würdest.} With just als, it comes straight after: {de:als würdest du etwas suchen.}",
+   "why": {
+    "type": "So use würde and the infinitive. With {de:als ob}, würdest goes at the end: {de:als ob du etwas suchen würdest.} With just als, it comes straight after: {de:als würdest du etwas suchen.}"
+   },
+   "stage": {
+    "start": [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "lamp": {
+        "thing": "lampe",
+        "x": 0.32,
+        "y": 0.82,
+        "d": -0.5499999999999999,
+        "s": 1
+       },
+       "pslot": {
+        "word": "",
+        "look": "slot",
+        "x": 0.55,
+        "y": 1.65,
+        "d": -1.14,
+        "s": 0.88,
+        "w": 1.25
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "psh": {
+        "pic": "schrank",
+        "x": 0.55,
+        "y": 1.4,
+        "d": -1.1199999999999999,
+        "s": 0.85,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "huber": "clap"
+      }
+     },
+     {
+      "face": {
+       "opa": "smile",
+       "anton": "smile"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "pop": [
+       "psh"
+      ]
+     },
+     {
+      "sfx": "pop"
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "treeL": {
+         "rot": 1.4,
+         "y": 0.42,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "sfx": "plopp"
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "treeL": {
+         "rot": 0,
+         "y": 0.85,
+         "dur": 0.45
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p04",
+   "react": [
+    "r04"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "The queen comes onto the stage, tired: „Sie sieht aus, als ob sie die ganze Nacht getanzt ___.“",
+   "q": "The queen comes onto the stage, tired: „Sie sieht aus, als ob sie die ganze Nacht getanzt ___.“",
+   "options": [
+    "hätte",
+    "wäre",
+    "hat"
+   ],
+   "right": 0,
+   "why": {
+    "0": "The dancing came before, so it's the past. And tanzen takes haben in the Perfekt: {de:getanzt hätte.}",
+    "1": "The dancing came before, so it's the past. And tanzen takes haben in the Perfekt: {de:getanzt hätte.}",
+    "2": "The dancing came before, so it's the past. And tanzen takes haben in the Perfekt: {de:getanzt hätte.}"
+   },
+   "stage": {
+    "start": [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "lamp": {
+        "thing": "lampe",
+        "x": 0.32,
+        "y": 0.82,
+        "d": -0.5499999999999999,
+        "s": 1
+       },
+       "pslot": {
+        "word": "",
+        "look": "slot",
+        "x": 0.55,
+        "y": 1.65,
+        "d": -1.14,
+        "s": 0.88,
+        "w": 1.25
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "psh": {
+        "pic": "feier",
+        "x": 0.55,
+        "y": 1.4,
+        "d": -1.1199999999999999,
+        "s": 0.85,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "huber": "clap"
+      }
+     },
+     {
+      "face": {
+       "opa": "smile",
+       "anton": "smile"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "pop": [
+       "psh"
+      ]
+     },
+     {
+      "sfx": "pop"
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "treeL": {
+         "rot": 1.4,
+         "y": 0.42,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "sfx": "plopp"
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "treeL": {
+         "rot": 0,
+         "y": 0.85,
+         "dur": 0.45
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p05",
+   "react": [
+    "r05",
+    "r05b"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "The messenger rushes in, out of breath: „Er macht den Eindruck, als ob er den ganzen Weg gerannt ___.“",
+   "q": "The messenger rushes in, out of breath: „Er macht den Eindruck, als ob er den ganzen Weg gerannt ___.“",
+   "options": [
+    "wäre",
+    "hätte",
+    "ist"
+   ],
+   "right": 0,
+   "why": {
+    "0": "{de:Er ist gerannt.} So: {de:gerannt wäre.}",
+    "1": "{de:Er ist gerannt.} So: {de:gerannt wäre.}",
+    "2": "{de:Er ist gerannt.} So: {de:gerannt wäre.}"
+   },
+   "stage": {
+    "start": [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "lamp": {
+        "thing": "lampe",
+        "x": 0.32,
+        "y": 0.82,
+        "d": -0.5499999999999999,
+        "s": 1
+       },
+       "pslot": {
+        "word": "",
+        "look": "slot",
+        "x": 0.55,
+        "y": 1.65,
+        "d": -1.14,
+        "s": 0.88,
+        "w": 1.25
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "psh": {
+        "pic": "marathon",
+        "x": 0.55,
+        "y": 1.4,
+        "d": -1.1199999999999999,
+        "s": 0.85,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "huber": "clap"
+      }
+     },
+     {
+      "face": {
+       "opa": "smile",
+       "anton": "smile"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "pop": [
+       "psh"
+      ]
+     },
+     {
+      "sfx": "pop"
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "treeL": {
+         "rot": 1.4,
+         "y": 0.42,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "sfx": "plopp"
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "treeL": {
+         "rot": 0,
+         "y": 0.85,
+         "dur": 0.45
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p06",
+   "react": [
+    "r06",
+    "r06b"
+   ],
+   "part": "act",
+   "kind": "choice",
+   "cue": "„Anton spricht, als ___ er ein echter König.“",
+   "q": "„Anton spricht, als ___ er ein echter König.“",
+   "options": [
+    "wäre",
+    "ist",
+    "würde"
+   ],
+   "right": 0,
+   "why": {
+    "0": "It's only an impression. And with sein, you take the short form: {de:als wäre er.}",
+    "1": "It's only an impression. And with sein, you take the short form: {de:als wäre er.}",
+    "2": "It's only an impression. And with sein, you take the short form: {de:als wäre er.}"
+   },
+   "stage": {
+    "start": [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "lamp": {
+        "thing": "lampe",
+        "x": 0.32,
+        "y": 0.82,
+        "d": -0.5499999999999999,
+        "s": 1
+       },
+       "pslot": {
+        "word": "",
+        "look": "slot",
+        "x": 0.55,
+        "y": 1.65,
+        "d": -1.14,
+        "s": 0.88,
+        "w": 1.25
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "psh": {
+        "pic": "koenig",
+        "x": 0.55,
+        "y": 1.4,
+        "d": -1.1199999999999999,
+        "s": 0.9,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "huber": "clap",
+       "anton": "cheer"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "pop": [
+       "psh"
+      ]
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "move": {
+        "crown": {
+         "y": 0.12,
+         "rot": 1.8,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "sfx": "plopp"
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "move": {
+        "crown": {
+         "y": 1.72,
+         "rot": 0,
+         "dur": 0.4
+        }
+       }
+      }
+     ],
+     "2": [
+      {
+       "move": {
+        "treeL": {
+         "rot": 1.4,
+         "y": 0.42,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "move": {
+        "treeL": {
+         "rot": 0,
+         "y": 0.85,
+         "dur": 0.4
+        }
+       }
+      }
+     ],
+     "*": [
+      {
+       "move": {
+        "treeL": {
+         "rot": 1.4,
+         "y": 0.42,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "sfx": "plopp"
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "treeL": {
+         "rot": 0,
+         "y": 0.85,
+         "dur": 0.45
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p07",
+   "react": [
+    "r07"
+   ],
+   "part": "type",
+   "kind": "type",
+   "cue": "The knight keeps wearing sunglasses. Is he a film star, maybe? Finish with als (without ob): „Der Ritter trägt dauernd eine Sonnenbrille, …“",
+   "ok": [
+    "als wäre er ein Filmstar"
+   ],
+   "end": "",
+   "hint": "With just als, the verb comes straight after it: {de:als wäre er ein Filmstar.}",
+   "why": {
+    "type": "With just als, the verb comes straight after it: {de:als wäre er ein Filmstar.}"
+   },
+   "stage": {
+    "start": [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "lamp": {
+        "thing": "lampe",
+        "x": 0.32,
+        "y": 0.82,
+        "d": -0.5499999999999999,
+        "s": 1
+       },
+       "pslot": {
+        "word": "",
+        "look": "slot",
+        "x": 0.55,
+        "y": 1.65,
+        "d": -1.14,
+        "s": 0.88,
+        "w": 1.25
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "psh": {
+        "pic": "filmstar",
+        "x": 0.55,
+        "y": 1.4,
+        "d": -1.1199999999999999,
+        "s": 0.85,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "huber": "clap"
+      }
+     },
+     {
+      "face": {
+       "opa": "smile",
+       "anton": "smile"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "pop": [
+       "psh"
+      ]
+     },
+     {
+      "sfx": "pop"
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "treeL": {
+         "rot": 1.4,
+         "y": 0.42,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "sfx": "plopp"
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "treeL": {
+         "rot": 0,
+         "y": 0.85,
+         "dur": 0.45
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p08",
+   "react": [
+    "r08",
+    "r08b"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "Anton keeps looking at the clock. Frau Huber: „Du wirkst, als ob du gleich los ___.“",
+   "q": "Anton keeps looking at the clock. Frau Huber: „Du wirkst, als ob du gleich los ___.“",
+   "options": [
+    "müsstest",
+    "musst",
+    "musstest"
+   ],
+   "right": 0,
+   "why": {
+    "0": "{de:Du musst} is reality, and {de:du musstest} is the past.",
+    "1": "{de:Du musst} is reality, and {de:du musstest} is the past.",
+    "2": "{de:Du musst} is reality, and {de:du musstest} is the past."
+   },
+   "stage": {
+    "start": [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "lamp": {
+        "thing": "lampe",
+        "x": 0.32,
+        "y": 0.82,
+        "d": -0.5499999999999999,
+        "s": 1
+       },
+       "pslot": {
+        "word": "",
+        "look": "slot",
+        "x": 0.55,
+        "y": 1.65,
+        "d": -1.14,
+        "s": 0.88,
+        "w": 1.25
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "psh": {
+        "pic": "marathon",
+        "x": 0.55,
+        "y": 1.4,
+        "d": -1.1199999999999999,
+        "s": 0.85,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "huber": "clap"
+      }
+     },
+     {
+      "face": {
+       "opa": "smile",
+       "anton": "smile"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "pop": [
+       "psh"
+      ]
+     },
+     {
+      "sfx": "pop"
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "treeL": {
+         "rot": 1.4,
+         "y": 0.42,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "sfx": "plopp"
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "treeL": {
+         "rot": 0,
+         "y": 0.85,
+         "dur": 0.45
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p09",
+   "react": [
+    "r09",
+    "r09b"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "After the premiere, the hall is empty. „Die Bühne wirkt, als ___ gerade erst jemand ___.“",
+   "q": "After the premiere, the hall is empty. „Die Bühne wirkt, als ___ gerade erst jemand ___.“",
+   "options": [
+    "wäre … gegangen",
+    "hätte … gegangen",
+    "würde … gehen"
+   ],
+   "right": 0,
+   "why": {
+    "0": "And gehen takes sein: {de:wäre gegangen.}",
+    "1": "And gehen takes sein: {de:wäre gegangen.}",
+    "2": "And gehen takes sein: {de:wäre gegangen.}"
+   },
+   "stage": {
+    "start": [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "lamp": {
+        "thing": "lampe",
+        "x": 0.32,
+        "y": 0.82,
+        "d": -0.5499999999999999,
+        "s": 1
+       },
+       "pslot": {
+        "word": "",
+        "look": "slot",
+        "x": 0.55,
+        "y": 1.65,
+        "d": -1.14,
+        "s": 0.88,
+        "w": 1.25
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "psh": {
+        "pic": "sturmwind",
+        "x": 0.55,
+        "y": 1.4,
+        "d": -1.1199999999999999,
+        "s": 0.85,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "huber": "clap"
+      }
+     },
+     {
+      "face": {
+       "opa": "smile",
+       "anton": "smile"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "pop": [
+       "psh"
+      ]
+     },
+     {
+      "sfx": "pop"
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "treeL": {
+         "rot": 1.4,
+         "y": 0.42,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "sfx": "plopp"
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "treeL": {
+         "rot": 0,
+         "y": 0.85,
+         "dur": 0.45
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p10",
+   "react": [
+    "r10",
+    "r10b"
+   ],
+   "part": "type",
+   "kind": "type",
+   "cue": "After the premiere someone asks Anton: „Bist du nervös?“ Ask back in surprise: „Sehe ich wirklich so aus, …?“",
+   "ok": [
+    "als wäre ich nervös",
+    "als ob ich nervös wäre",
+    "als wenn ich nervös wäre"
+   ],
+   "end": "",
+   "hint": "It's only an impression, so it's Konjunktiv II: {de:als wäre ich nervös.}",
+   "why": {
+    "type": "It's only an impression, so it's Konjunktiv II: {de:als wäre ich nervös.}"
+   },
+   "stage": {
+    "start": [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "lamp": {
+        "thing": "lampe",
+        "x": 0.32,
+        "y": 0.82,
+        "d": -0.5499999999999999,
+        "s": 1
+       },
+       "pslot": {
+        "word": "",
+        "look": "slot",
+        "x": 0.55,
+        "y": 1.65,
+        "d": -1.14,
+        "s": 0.88,
+        "w": 1.25
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "psh": {
+        "pic": "erkaeltet",
+        "x": 0.55,
+        "y": 1.4,
+        "d": -1.1199999999999999,
+        "s": 0.85,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "huber": "clap"
+      }
+     },
+     {
+      "face": {
+       "opa": "smile",
+       "anton": "smile"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "pop": [
+       "psh"
+      ]
+     },
+     {
+      "sfx": "pop"
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "treeL": {
+         "rot": 1.4,
+         "y": 0.42,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "sfx": "plopp"
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "treeL": {
+         "rot": 0,
+         "y": 0.85,
+         "dur": 0.45
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "acts": [
+  {
+   "name": "The dress rehearsal",
+   "cast": [
+    "huber",
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       }
+      }
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "sc": {
+        "pic": "schrank",
+        "x": 0.55,
+        "y": 1.38,
+        "d": -1.14,
+        "s": 0.82,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "cues": [
+       [
+        "König",
+        {
+         "trig": {
+          "huber": "clap"
+         }
+        },
+        {
+         "pop": [
+          "sc"
+         ]
+        },
+        {
+         "sfx": "plopp"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "h01"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "st": {
+        "pic": "stiefel",
+        "x": -0.55,
+        "y": 1.25,
+        "d": -1.14,
+        "s": 0.78,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "a01"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "st"
+      ]
+     },
+     {
+      "say": "o01"
+     }
+    ],
+    [
+     {
+      "say": "h02"
+     }
+    ],
+    [
+     {
+      "face": {
+       "opa": "smile"
+      }
+     },
+     {
+      "say": "o02"
+     }
+    ],
+    [
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "als ob and als wenn",
+   "cast": [
+    "huber",
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       }
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "als ob",
+        "look": "paper",
+        "x": -1.76,
+        "y": 1.42,
+        "d": -1.15,
+        "s": 0.74
+       },
+       "w1": {
+        "word": "du",
+        "look": "paper",
+        "x": -1.08,
+        "y": 1.42,
+        "d": -1.15,
+        "s": 0.74
+       },
+       "w2": {
+        "word": "{k:würdest}",
+        "look": "paper",
+        "x": -0.32,
+        "y": 1.42,
+        "d": -1.15,
+        "s": 0.74
+       },
+       "w3": {
+        "word": "Schrank",
+        "look": "paper",
+        "x": 0.65,
+        "y": 1.42,
+        "d": -1.15,
+        "s": 0.74
+       },
+       "w4": {
+        "word": "tragen",
+        "look": "paper",
+        "x": 1.64,
+        "y": 1.42,
+        "d": -1.15,
+        "s": 0.74
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "als ob",
+        {
+         "move": {
+          "w0": {
+           "glow": 1,
+           "dur": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "end",
+        {
+         "move": {
+          "w2": {
+           "x": 1.64,
+           "arc": 0.25,
+           "dur": 0.7
+          },
+          "w3": {
+           "x": -0.32,
+           "dur": 0.6
+          },
+          "w4": {
+           "x": 0.65,
+           "dur": 0.6
+          }
+         }
+        },
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "w4": null
+      }
+     },
+     {
+      "prop": {
+       "erk": {
+        "pic": "erkaeltet",
+        "x": 0.55,
+        "y": 1.38,
+        "d": -1.14,
+        "s": 0.8,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "h03"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "erk"
+      ]
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "hop": "bello"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "prop": {
+       "fr": {
+        "pic": "fremder",
+        "x": 0.55,
+        "y": 1.38,
+        "d": -1.14,
+        "s": 0.8,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "o03"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "fr"
+      ]
+     },
+     {
+      "say": "e07"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Now or before?",
+   "cast": [
+    "huber",
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       }
+      }
+     },
+     {
+      "move": {
+       "treeL": {
+        "rot": 1.35,
+        "y": 0.42,
+        "dur": 0.45
+       },
+       "castle": {
+        "rot": 0.22,
+        "dur": 0.45
+       },
+       "pot": {
+        "x": -0.5,
+        "rot": 4.5,
+        "dur": 0.6
+       }
+      }
+     },
+     {
+      "sfx": "slip"
+     },
+     {
+      "prop": {
+       "rope": {
+        "thing": "seil",
+        "on": "opa",
+        "x": 0.28,
+        "y": 1.12,
+        "s": 0.9
+       }
+      }
+     },
+     {
+      "face": {
+       "opa": "smile"
+      }
+     },
+     {
+      "say": "h04"
+     }
+    ],
+    [
+     {
+      "say": "a02"
+     }
+    ],
+    [
+     {
+      "tint": {
+       "tone": "wish",
+       "to": 0.35,
+       "dur": 0.4
+      }
+     },
+     {
+      "prop": {
+       "sw": {
+        "pic": "sturmwind",
+        "x": 0,
+        "y": 1.35,
+        "d": -1.1199999999999999,
+        "s": 0.92,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "cues": [
+       [
+        "past",
+        {
+         "pop": [
+          "sw"
+         ]
+        },
+        {
+         "tint": {
+          "tone": null,
+          "dur": 0.4
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "move": {
+       "treeL": {
+        "rot": 0,
+        "y": 0.85,
+        "dur": 0.5
+       },
+       "castle": {
+        "rot": 0,
+        "dur": 0.5
+       },
+       "pot": {
+        "x": -1.25,
+        "rot": 0,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "prop": {
+       "rope": null,
+       "mar": {
+        "pic": "marathon",
+        "x": 0.55,
+        "y": 1.38,
+        "d": -1.14,
+        "s": 0.8,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "o04"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "mar"
+      ]
+     },
+     {
+      "place": {
+       "bello": {
+        "x": 1.35,
+        "d": -1.16,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "mue": {
+        "pic": "muede",
+        "x": 1.15,
+        "y": 1.15,
+        "d": -1.1199999999999999,
+        "s": 0.78,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "e10"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Just als: the verb moves forward",
+   "cast": [
+    "huber",
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "set": {}
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "hook": {
+        "thing": "haken",
+        "on": "opa",
+        "x": 0.35,
+        "y": 1.38,
+        "s": 1.05
+       },
+       "w0": {
+        "word": "als",
+        "look": "paper",
+        "x": -1.8,
+        "y": 1.12,
+        "d": -1.15,
+        "s": 0.68
+       },
+       "w1": {
+        "word": "ob",
+        "look": "paper",
+        "x": -1.31,
+        "y": 1.12,
+        "d": -1.15,
+        "s": 0.68
+       },
+       "w2": {
+        "word": "er",
+        "look": "paper",
+        "x": -0.84,
+        "y": 1.12,
+        "d": -1.15,
+        "s": 0.68
+       },
+       "w3": {
+        "word": "etwas",
+        "look": "paper",
+        "x": -0.21,
+        "y": 1.12,
+        "d": -1.15,
+        "s": 0.68
+       },
+       "w4": {
+        "word": "angestellt",
+        "look": "paper",
+        "x": 0.75,
+        "y": 1.12,
+        "d": -1.15,
+        "s": 0.68
+       },
+       "w5": {
+        "word": "{k:hätte}",
+        "look": "paper",
+        "x": 1.69,
+        "y": 1.12,
+        "d": -1.15,
+        "s": 0.68
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "without ob",
+        {
+         "move": {
+          "w1": {
+           "y": 0.65,
+           "alpha": 0,
+           "dur": 0.5
+          }
+         }
+        },
+        {
+         "sfx": "plopp"
+        }
+       ],
+       [
+        "straight after als",
+        {
+         "move": {
+          "w0": {
+           "x": -1.59,
+           "dur": 0.6
+          },
+          "w5": {
+           "x": -0.94,
+           "arc": 0.25,
+           "dur": 0.7,
+           "glow": 1
+          },
+          "w2": {
+           "x": -0.33,
+           "dur": 0.6
+          },
+          "w3": {
+           "x": 0.31,
+           "dur": 0.6
+          },
+          "w4": {
+           "x": 1.29,
+           "dur": 0.6
+          }
+         }
+        },
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "hook": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "w4": null,
+       "w5": null
+      }
+     },
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "place": {
+       "anton": {
+        "x": -0.9,
+        "d": -1.2,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "kg": {
+        "pic": "koenig",
+        "x": -0.25,
+        "y": 1.42,
+        "d": -1.14,
+        "s": 0.84,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "walk": {
+       "anton": 0.65
+      }
+     },
+     {
+      "move": {
+       "kg": {
+        "x": 1.15,
+        "dur": 1.4
+       }
+      }
+     },
+     {
+      "say": "a03"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "kg"
+      ]
+     },
+     {
+      "set": {
+       "clouds": 1
+      }
+     },
+     {
+      "cam": [
+       -4.2,
+       1,
+       0.9
+      ]
+     },
+     {
+      "prop": {
+       "rn": {
+        "pic": "regennacht",
+        "x": -4.2,
+        "y": 1.45,
+        "d": -0.5,
+        "s": 0.82,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "cues": [
+       [
+        "gleich",
+        {
+         "pop": [
+          "rn"
+         ]
+        },
+        {
+         "sfx": "plopp"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "o05"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Typical lead-ins",
+   "cast": [
+    "huber",
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       }
+      }
+     },
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "frz": {
+        "pic": "leute",
+        "x": 0.55,
+        "y": 1.38,
+        "d": -1.14,
+        "s": 0.8,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "h05"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "frz"
+      ]
+     },
+     {
+      "sit": {
+       "opa": true
+      }
+     },
+     {
+      "move": {
+       "castle": {
+        "rot": 0.25,
+        "dur": 0.4
+       }
+      }
+     },
+     {
+      "sfx": "slip"
+     },
+     {
+      "say": "a04"
+     }
+    ],
+    [
+     {
+      "sit": {
+       "opa": false
+      }
+     },
+     {
+      "move": {
+       "castle": {
+        "rot": 0,
+        "dur": 0.4
+       }
+      }
+     },
+     {
+      "say": "o06"
+     }
+    ],
+    [
+     {
+      "face": {
+       "opa": "sad"
+      }
+     },
+     {
+      "say": "o07"
+     }
+    ],
+    [
+     {
+      "face": {
+       "opa": "smile"
+      }
+     },
+     {
+      "say": "e14"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Tips & typical mistakes",
+   "cast": [
+    "huber",
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "set": {}
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 1.35,
+        "d": -1.16,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "kg": {
+        "pic": "koenig",
+        "x": 1.1,
+        "y": 1.42,
+        "d": -1.14,
+        "s": 0.8,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sit": {
+       "anton": true,
+       "huber": true,
+       "opa": false
+      }
+     },
+     {
+      "say": "a05"
+     }
+    ],
+    [
+     {
+      "move": {
+       "kg": {
+        "alpha": 0,
+        "dur": 0.6
+       }
+      }
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "kg": null,
+       "hook": {
+        "thing": "haken",
+        "on": "opa",
+        "x": 0.35,
+        "y": 1.38,
+        "s": 1.05
+       },
+       "w0": {
+        "word": "als",
+        "look": "paper",
+        "x": -1.38,
+        "y": 1.42,
+        "d": -1.15,
+        "s": 0.76
+       },
+       "w1": {
+        "word": "du",
+        "look": "paper",
+        "x": -0.81,
+        "y": 1.42,
+        "d": -1.15,
+        "s": 0.76
+       },
+       "w2": {
+        "word": "{k:würdest}",
+        "look": "paper",
+        "x": 0.01,
+        "y": 1.42,
+        "d": -1.15,
+        "s": 0.76
+       },
+       "w3": {
+        "word": "regieren",
+        "look": "paper",
+        "x": 1.12,
+        "y": 1.42,
+        "d": -1.15,
+        "s": 0.76
+       }
+      }
+     },
+     {
+      "say": "h06"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "straight after als",
+        {
+         "move": {
+          "w0": {
+           "x": -1.38,
+           "dur": 0.6
+          },
+          "w2": {
+           "x": -0.53,
+           "arc": -0.18,
+           "dur": 0.6,
+           "glow": 1
+          },
+          "w1": {
+           "x": 0.29,
+           "arc": 0.22,
+           "dur": 0.6
+          },
+          "w3": {
+           "x": 1.12,
+           "dur": 0.6
+          }
+         }
+        },
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "hook": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null
+      }
+     },
+     {
+      "sit": {
+       "anton": false
+      }
+     },
+     {
+      "say": "o08"
+     }
+    ],
+    [
+     {
+      "say": "e17"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [
+    "huber",
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -3.8,
+        "d": 0.8,
+        "left": false,
+        "show": false
+       },
+       "bello": {
+        "x": -3.8,
+        "d": 0.85,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       }
+      }
+     },
+     {
+      "set": {
+       "curtain": {
+        "to": 1,
+        "dur": 1.4
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Schein",
+        {
+         "tint": {
+          "tone": "wish",
+          "to": 0.42,
+          "dur": 0.5
+         }
+        }
+       ],
+       [
+        "just als",
+        {
+         "tint": {
+          "tone": null,
+          "dur": 0.5
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Summary",
+   "cast": [
+    "huber",
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "set": {
+       "curtain": 1,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.5,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": 0.05,
+        "d": -1.18,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       }
+      }
+     },
+     {
+      "set": {
+       "curtain": {
+        "to": 0,
+        "dur": 1.1
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "cheer"
+      }
+     },
+     {
+      "face": {
+       "anton": "smile",
+       "huber": "smile",
+       "opa": "smile"
+      }
+     },
+     {
+      "mood": {
+       "bello": "happy"
+      }
+     },
+     {
+      "say": "e19"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus tip",
+   "cast": [
+    "huber",
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       -3.5,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -3.5,
+        "d": 0.4,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 3.5,
+        "d": -1.2,
+        "left": true,
+        "show": false
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": false
+       },
+       "bello": {
+        "x": -2.9,
+        "d": 0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "prop": {
+       "tbl": {
+        "thing": "klapptisch",
+        "x": -3.5,
+        "y": 0,
+        "d": 0.55,
+        "s": 1
+       },
+       "chr": {
+        "thing": "klappstuhl",
+        "x": -3.5,
+        "y": 0,
+        "d": 0.35,
+        "s": 0.95
+       },
+       "np": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.85,
+        "s": 0.8
+       },
+       "hl": {
+        "word": "Premiere im Dorfsaal",
+        "look": "paper",
+        "x": -3.5,
+        "y": 1.55,
+        "d": 0.6,
+        "s": 0.78
+       }
+      }
+     },
+     {
+      "say": "e20"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Keep practising",
+   "cast": [
+    "huber",
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "set": {
+       "curtain": 0,
+       "clouds": 0
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": 0.6,
+        "d": -1.2,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.55,
+        "d": 0.8,
+        "left": false,
+        "show": true
+       },
+       "bello": {
+        "x": -1.1,
+        "d": 0.85,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "huber",
+       "anton",
+       "opa"
+      ]
+     },
+     {
+      "mood": {
+       "bello": "idle"
+      }
+     },
+     {
+      "prop": {
+       "castle": {
+        "thing": "pappschloss",
+        "x": -1.05,
+        "y": 0.95,
+        "d": -1.65,
+        "s": 0.72
+       },
+       "treeL": {
+        "thing": "pappbaum",
+        "x": -2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "treeR": {
+        "thing": "pappbaum",
+        "x": 2.15,
+        "y": 0.85,
+        "d": -1.5,
+        "s": 0.82
+       },
+       "pot": {
+        "thing": "blumentopf",
+        "x": -1.55,
+        "y": 0.14,
+        "d": -1.18,
+        "s": 0.82
+       },
+       "throne": {
+        "thing": "thron",
+        "x": 1.45,
+        "y": 0.72,
+        "d": -1.38,
+        "s": 0.82
+       },
+       "chair": {
+        "thing": "klappstuhl",
+        "x": -1.55,
+        "y": 0,
+        "d": 0.78,
+        "s": 0.95
+       },
+       "crown": {
+        "thing": "krone",
+        "on": "anton",
+        "x": 0,
+        "y": 1.72,
+        "s": 0.95
+       },
+       "scriptp": {
+        "thing": "zeitung",
+        "on": "huber",
+        "x": 0.25,
+        "y": 0.82,
+        "s": 0.65
+       },
+       "aud": {
+        "pic": "leute",
+        "x": 1.35,
+        "y": 0.95,
+        "d": 0.9,
+        "s": 0.75
+       }
+      }
+     },
+     {
+      "say": "e21"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "lamp": {
+        "thing": "lampe",
+        "x": 0.32,
+        "y": 0.82,
+        "d": -0.5499999999999999,
+        "s": 1.05
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "face": {
+       "opa": "smile"
+      }
+     },
+     {
+      "say": "e22"
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "saal",
+ "cast": [
+  "huber",
+  "anton",
+  "opa"
+ ],
+ "animals": {
+  "bello": "dog"
+ },
+ "cases": false,
+ "setStart": {
+  "curtain": 0,
+  "clouds": 0
+ },
+ "camStart": 0,
+ "filmStart": [],
+ "practiceStage": {
+  "cast": [
+   "huber",
+   "anton",
+   "opa"
+  ],
+  "ask": {
+   "who": "opa",
+   "frame": [
+    "huber",
+    "anton",
+    "opa"
+   ]
+  },
+  "start": [
+   {
+    "set": {
+     "curtain": 0,
+     "clouds": 0
+    }
+   },
+   {
+    "cam": [
+     0,
+     1,
+     0
+    ]
+   },
+   {
+    "place": {
+     "anton": {
+      "x": 0.6,
+      "d": -1.2,
+      "left": true,
+      "show": true
+     },
+     "opa": {
+      "x": 0,
+      "d": -0.6,
+      "left": false,
+      "show": true
+     },
+     "huber": {
+      "x": -1.55,
+      "d": 0.8,
+      "left": false,
+      "show": true
+     },
+     "bello": {
+      "x": -1.1,
+      "d": 0.85,
+      "left": false,
+      "show": true
+     }
+    }
+   },
+   {
+    "sit": {
+     "huber": true,
+     "anton": false,
+     "opa": false
+    }
+   },
+   {
+    "calm": [
+     "huber",
+     "anton",
+     "opa"
+    ]
+   },
+   {
+    "mood": {
+     "bello": "idle"
+    }
+   },
+   {
+    "prop": {
+     "castle": {
+      "thing": "pappschloss",
+      "x": -1.05,
+      "y": 0.95,
+      "d": -1.65,
+      "s": 0.72
+     },
+     "treeL": {
+      "thing": "pappbaum",
+      "x": -2.15,
+      "y": 0.85,
+      "d": -1.5,
+      "s": 0.82
+     },
+     "treeR": {
+      "thing": "pappbaum",
+      "x": 2.15,
+      "y": 0.85,
+      "d": -1.5,
+      "s": 0.82
+     },
+     "pot": {
+      "thing": "blumentopf",
+      "x": -1.55,
+      "y": 0.14,
+      "d": -1.18,
+      "s": 0.82
+     },
+     "throne": {
+      "thing": "thron",
+      "x": 1.45,
+      "y": 0.72,
+      "d": -1.38,
+      "s": 0.82
+     },
+     "chair": {
+      "thing": "klappstuhl",
+      "x": -1.55,
+      "y": 0,
+      "d": 0.78,
+      "s": 0.95
+     },
+     "crown": {
+      "thing": "krone",
+      "on": "anton",
+      "x": 0,
+      "y": 1.72,
+      "s": 0.95
+     },
+     "scriptp": {
+      "thing": "zeitung",
+      "on": "huber",
+      "x": 0.25,
+      "y": 0.82,
+      "s": 0.65
+     },
+     "lamp": {
+      "thing": "lampe",
+      "x": 0.32,
+      "y": 0.82,
+      "d": -0.5499999999999999,
+      "s": 1
+     },
+     "pslot": {
+      "word": "",
+      "look": "slot",
+      "x": 0.55,
+      "y": 1.65,
+      "d": -1.14,
+      "s": 0.88,
+      "w": 1.25
+     }
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "right": {
+   "*": {
+    "laugh": [
+     "opa",
+     "huber",
+     "anton"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "hold": 0.8
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "opa",
+    "say": []
+   }
+  },
+  "afterMiss": 1.8,
+  "end": [
+   {
+    "prop": {
+     "pslot": null
+    }
+   },
+   {
+    "set": {
+     "curtain": {
+      "to": 1,
+      "dur": 0.9
+     }
+    }
+   },
+   {
+    "wait": 0.4
+   },
+   {
+    "set": {
+     "curtain": {
+      "to": 0,
+      "dur": 0.9
+     }
+    }
+   },
+   {
+    "trig": {
+     "anton": "cheer",
+     "huber": "cheer",
+     "opa": "cheer"
+    }
+   },
+   {
+    "face": {
+     "anton": "laugh",
+     "huber": "laugh",
+     "opa": "laugh"
+    }
+   },
+   {
+    "hop": "bello"
+   },
+   {
+    "mood": {
+     "bello": "happy"
+    }
+   },
+   {
+    "sfx": "bark"
+   },
+   {
+    "prop": {
+     "kf1": {
+      "thing": "konfetti",
+      "x": -0.6,
+      "y": 2,
+      "d": -1.1199999999999999,
+      "s": 1.1
+     },
+     "kf2": {
+      "thing": "konfetti",
+      "x": 0.7,
+      "y": 2.1,
+      "d": -1.1199999999999999,
+      "s": 1.1
+     }
+    }
+   },
+   {
+    "move": {
+     "kf1": {
+      "y": 0.7,
+      "dur": 1.2
+     },
+     "kf2": {
+      "y": 0.75,
+      "dur": 1.2
+     }
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

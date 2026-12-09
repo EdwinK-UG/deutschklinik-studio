@@ -1,0 +1,3402 @@
+{
+ "chapter": 5,
+ "wheels": {
+  "können": [
+   "k",
+   "ö",
+   "a",
+   "nn",
+   "nnen"
+  ],
+  "müssen": [
+   "m",
+   "ü",
+   "u",
+   "ss",
+   "ssen"
+  ],
+  "dürfen": [
+   "d",
+   "ü",
+   "a",
+   "rf",
+   "rfen"
+  ],
+  "wollen": [
+   "w",
+   "o",
+   "i",
+   "ll",
+   "llen"
+  ]
+ },
+ "signs": {
+  "rauchen": "Hier {v:darf} man nicht {t:rauchen}.",
+  "aufräumen": "Nach der Arbeit {v:muss} man {t:aufräumen}."
+ },
+ "cards": {
+  "merk": "{v:Kitenzi saidizi} nafasi ya 2 – {t:Infinitiv} mwishoni.",
+  "merkTitle": "Kumbuka",
+  "vokal": "Singular: k{e:a}nn · m{e:u}ss · d{e:a}rf · w{e:i}ll",
+  "plural": "Plural: wir k{e:ö}nnen · ihr k{e:ö}nnt",
+  "ohne": "ich {v:kann} = sie {v:kann} – ohne Endung",
+  "man": "man = alle Leute → man {v:darf}, man {v:muss}",
+  "frage": "Ja/Nein-Frage: Modalverb auf Position 1",
+  "trennbar": "trennbar am Ende zusammen: {t:aufmachen}"
+ },
+ "why": {
+  "t_end": "Infinitiv inakwenda mwisho. Hapo kibano kinafungika.",
+  "v_2": "Kitenzi saidizi kinakaa nafasi ya 2.",
+  "v_1": "Katika swali la ndiyo/hapana, kitenzi saidizi kinakaa nafasi ya 1.",
+  "first": "Herufi kubwa inaonyesha sentensi inapoanzia.",
+  "mid": "Kibano na mwanzo ni sahihi. Angalia katikati tena.",
+  "form": "Angalia nafsi na irabu.",
+  "caps": "Karibu! Angalia herufi kubwa na ndogo.",
+  "type": "Kitenzi saidizi katika umbo sahihi nafasi ya 2, Infinitiv mwishoni."
+ },
+ "parts": {
+  "order": "Bonyeza vipande kwa mpangilio sahihi. Kitenzi saidizi nafasi ya 2, Infinitiv mwishoni!",
+  "choice": "Jaza kitenzi saidizi kilicho kwenye mabano, katika umbo sahihi.",
+  "sign": "Tengeneza bango kwa kutumia man. Mwanzo unabaki vilevile.",
+  "type": "Jibu kwa ndiyo, bila nicht. Anza na Ich."
+ },
+ "practice": [
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "u2.1",
+   "tiles": [
+    "Am Samstag",
+    "wir",
+    "früh",
+    "müssen",
+    "aufstehen"
+   ],
+   "roles": [
+    "x",
+    "n",
+    "x",
+    "v",
+    "t"
+   ],
+   "first": 0,
+   "ok": [
+    "Am Samstag müssen wir früh aufstehen"
+   ],
+   "end": ".",
+   "pic": "aufstehen",
+   "icon": "muss"
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "u2.3",
+   "tiles": [
+    "tanzen",
+    "Meine Oma",
+    "kann",
+    "sehr gut"
+   ],
+   "roles": [
+    "t",
+    "n",
+    "v",
+    "x"
+   ],
+   "first": 1,
+   "ok": [
+    "Meine Oma kann sehr gut tanzen"
+   ],
+   "end": ".",
+   "pic": "tanzen",
+   "icon": "kann"
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "u2.8",
+   "q": "yn",
+   "tiles": [
+    "helfen",
+    "du",
+    "mir",
+    "Kannst"
+   ],
+   "roles": [
+    "t",
+    "n",
+    "x",
+    "v"
+   ],
+   "first": 3,
+   "ok": [
+    "Kannst du mir helfen"
+   ],
+   "end": "?",
+   "pic": "helfen",
+   "icon": "kann"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u3.7",
+   "q": "(können) Du ___ Pfannkuchen machen, aber ich kann Brot backen.",
+   "options": [
+    "kannst",
+    "könnst",
+    "kann"
+   ],
+   "right": 0,
+   "why": {
+    "1": "Katika umoja irabu inabadilika: du k{e:a}nnst.",
+    "2": "Na du, kitenzi kinaishia na {e:-st}."
+   },
+   "pic": "pfannkuchen",
+   "icon": "kann"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u3.12",
+   "q": "(müssen) Jonas und Lena, ihr ___ die Küche putzen.",
+   "options": [
+    "musst",
+    "müssen",
+    "müsst"
+   ],
+   "right": 2,
+   "why": {
+    "0": "Katika wingi irabu inarudi: ihr m{e:ü}sst.",
+    "1": "müssen ni ya wir na sie/Sie. Na ihr, kitenzi kinaishia na {e:-t}."
+   },
+   "pic": "putzen",
+   "icon": "muss"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u5.4",
+   "q": "(wollen) Doch, ich ___ fit werden!",
+   "options": [
+    "wolle",
+    "will",
+    "willst"
+   ],
+   "right": 1,
+   "why": {
+    "0": "Katika umoja ni w{e:i}ll – bila kiishio.",
+    "2": "{e:-st} ni ya du. Na ich: hakuna kiishio."
+   },
+   "pic": "fit",
+   "icon": "will"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u5.7",
+   "q": "(dürfen) Warum ___ ich das nicht?",
+   "options": [
+    "darf",
+    "darfst",
+    "dürfe"
+   ],
+   "right": 0,
+   "why": {
+    "1": "{e:-st} ni ya du. Na ich: hakuna kiishio.",
+    "2": "Katika umoja irabu inabadilika: ich d{e:a}rf."
+   },
+   "icon": "darf"
+  },
+  {
+   "part": "sign",
+   "kind": "order",
+   "src": "u6.8",
+   "cue": "Man parkt hier nicht. (dürfen) – hapa si ruhusa kuegesha",
+   "tiles": [
+    "Man",
+    "parken",
+    "hier",
+    "darf",
+    "nicht"
+   ],
+   "roles": [
+    "n",
+    "t",
+    "x",
+    "v",
+    "x"
+   ],
+   "first": 0,
+   "ok": [
+    "Man darf hier nicht parken"
+   ],
+   "end": ".",
+   "sign": "Man {v:darf} hier nicht {t:parken}.",
+   "pic": "parken",
+   "icon": "nicht"
+  },
+  {
+   "part": "sign",
+   "kind": "order",
+   "src": "u4.4",
+   "cue": "dürfen: man • hier • nicht • telefonieren – hapa si ruhusa kupiga simu",
+   "tiles": [
+    "nicht",
+    "Man",
+    "telefonieren",
+    "darf",
+    "hier"
+   ],
+   "roles": [
+    "x",
+    "n",
+    "t",
+    "v",
+    "x"
+   ],
+   "first": 1,
+   "ok": [
+    "Man darf hier nicht telefonieren"
+   ],
+   "end": ".",
+   "sign": "Man {v:darf} hier nicht {t:telefonieren}.",
+   "pic": "telefonieren",
+   "icon": "nicht"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.1",
+   "ask": "p04",
+   "ok": [
+    "Ich kann kochen",
+    "Ich kann aber kochen"
+   ],
+   "end": ".",
+   "chips": [
+    "Ich",
+    "kann",
+    "können",
+    "kochen"
+   ],
+   "bad": {
+    "Ich können kochen": "Katika umoja irabu inabadilika: ich k{e:a}nn.",
+    "Ich kannst kochen": "{e:-st} ni ya du. Na ich: hakuna kiishio.",
+    "Ich kann kochen nicht": "Bila nicht – na Infinitiv inakwenda mwisho."
+   },
+   "hint": "Ich + k{e:a}nn + kochen.",
+   "pic": "suppe",
+   "icon": "kann"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.3",
+   "ask": "p05",
+   "ok": [
+    "Ich will schwimmen",
+    "Ich will aber schwimmen"
+   ],
+   "end": ".",
+   "chips": [
+    "Ich",
+    "will",
+    "wolle",
+    "schwimmen"
+   ],
+   "bad": {
+    "Ich wolle schwimmen": "Katika umoja ni w{e:i}ll – bila kiishio.",
+    "Ich willst schwimmen": "{e:-st} ni ya du. Na ich: hakuna kiishio.",
+    "Ich wollen schwimmen": "Katika umoja irabu inabadilika: ich w{e:i}ll."
+   },
+   "hint": "Ich + w{e:i}ll + schwimmen.",
+   "pic": "schwimmen",
+   "icon": "will"
+  }
+ ],
+ "level": "A1",
+ "title": "Karakana ya kibano",
+ "start": {
+  "title": "Karakana ya kibano",
+  "text": "Maana ya vitenzi saidizi, utavikuta wapi, na jinsi vinavyounda sentensi ya Kijerumani – kwa maelezo ya Kiswahili na mifano ya Kijerumani, mbinu, makosa ya kawaida na dokezo la ziada. Kisha wewe mwenyewe unajenga sentensi."
+ },
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "Habari, na karibu! Mada ya leo ni kitu utakachotumia kila siku kwa Kijerumani: vitenzi saidizi. Maneno madogo kama {de:ich kann, ich muss und ich will}.",
+   "audio": "audio/e01.mp3",
+   "hash": "8c833f1d7e8fe2c5"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "Habari njema kwanza: unavitumia tayari kwa Kiswahili. Kuweza, kulazimika, kutaka. Huyu hapa Liv. Sikiliza anavyosema kujihusu.",
+   "audio": "audio/e02.mp3",
+   "hash": "91c1bcc39add4ad0"
+  },
+  "i01": {
+   "who": "liv",
+   "text": "Ich {v:kann} richtig gut {t:tanzen}!",
+   "audio": "audio/i01.mp3",
+   "hash": "6d73661dbcb806af",
+   "gloss": "Ninaweza kucheza vizuri sana!"
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "Kwa Kiswahili, ninaweza na kucheza vinakaa pamoja: mimi ninaweza kucheza vizuri sana. Kwa Kijerumani vinatengana. {de:Ich kann} kinakaa mbele, na kucheza, {de:gut tanzen}, kinahamia mwisho kabisa wa sentensi.",
+   "audio": "audio/e03.mp3",
+   "hash": "dc8f42c7302c63be"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "Weka picha hiyo akilini. Hiyo ndiyo kanuni kubwa ya leo, na tutairudia baada ya dakika moja.",
+   "audio": "audio/e04.mp3",
+   "hash": "966611a2fb1340da"
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "Lakini kwanza, vitenzi hivi vinamaanisha nini hasa? {de:Ich kann} ni ninaweza. {de:Ich muss} ni lazima nifanye. {de:Ich darf} ni nimeruhusiwa. {de:Ich will} ni nataka, au nimepanga. {de:Ich soll} ni ninapaswa, kwa sababu mtu mwingine anataka nifanye hivyo. Na {de:ich möchte} ni ningependa. Hiyo ndiyo ya adabu.",
+   "audio": "audio/e05.mp3",
+   "hash": "3da8ddd00d834a8b"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "Utavisikia kila mahali. Kwenye mkahawa: {de:Ich möchte einen Kaffee}. Kwenye bango: {de:Hier darf man nicht parken}. Na darasani mwa Kijerumani, unaweza kuuliza: {de:Kann ich das Fenster aufmachen?}",
+   "audio": "audio/e06.mp3",
+   "hash": "d7d232045af4ff18"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "Sasa tuone kanuni kubwa ikifanya kazi, katika karakana ya Fundi Anton.",
+   "audio": "audio/e07.mp3",
+   "hash": "fc6bd94a973edd4c"
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "Huyu ni Fundi Anton. Anatengeneza samani, na leo anatengeneza sentensi pia.",
+   "audio": "audio/e08.mp3",
+   "hash": "2e426aa63d99b808"
+  },
+  "a01": {
+   "who": "anton",
+   "text": "Hallo, Liv! Komm rein!",
+   "audio": "audio/a01.mp3",
+   "hash": "4ca16cc5a8348f55",
+   "gloss": "Habari, Liv! Karibu ndani!"
+  },
+  "l01": {
+   "who": "liv",
+   "text": "Hallo, Anton! Ich {v:koche} heute Suppe!",
+   "audio": "audio/l01.mp3",
+   "hash": "8382585223828e51",
+   "gloss": "Habari, Anton! Leo ninapika supu!"
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "Sentensi ya kawaida ya Kijerumani. Kitenzi, {de:ich koche}, kiko nafasi ya pili.",
+   "audio": "audio/e09.mp3",
+   "hash": "43c2b7c9b3be5286"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "Sasa Liv anataka kusema kwamba huu ndio mpango wake wa leo, kwa hiyo anaongeza {de:ich will}.",
+   "audio": "audio/e10.mp3",
+   "hash": "e23178053d1745c4"
+  },
+  "l02": {
+   "who": "liv",
+   "text": "Ich {v:will} heute Suppe {t:kochen}!",
+   "audio": "audio/l02.mp3",
+   "hash": "132476e04be0dacb",
+   "gloss": "Leo nataka kupika supu!"
+  },
+  "a02": {
+   "who": "anton",
+   "text": "Klick! Die Klammer ist zu.",
+   "audio": "audio/a02.mp3",
+   "hash": "682ae9ed56759090",
+   "gloss": "Kli! Kibano kimefungika."
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "Hiki ndicho kilichotokea. Kitenzi saidizi, {de:ich will}, kinachukua nafasi ya pili. Kitenzi kikuu kinaruka hadi mwisho kabisa na kurudi kwenye umbo lake la kamusi, Infinitiv: {de:Suppe kochen}.",
+   "audio": "audio/e11.mp3",
+   "hash": "f85252cd3119ec22"
+  },
+  "e12": {
+   "who": "narrator",
+   "text": "Vitenzi hivi viwili vinashika sentensi kama kibano, na kila kitu kingine kimebanwa katikati. Kwa Kijerumani kinaitwa {de:die Satzklammer}. Ni sawa kabisa na kilichotokea katika {de:Ich kann richtig gut tanzen}.",
+   "audio": "audio/e12.mp3",
+   "hash": "e278c8a567099e4b"
+  },
+  "e13": {
+   "who": "narrator",
+   "text": "Na inafanya kazi vivyo hivyo kwa kila kitenzi saidizi. {de:Ich kann heute Suppe kochen}. {de:Ich muss heute Suppe kochen}. {de:Ich möchte heute Suppe kochen}.",
+   "audio": "audio/e13.mp3",
+   "hash": "a96f9fd764db59f2"
+  },
+  "a09": {
+   "who": "anton",
+   "text": "Und ich {v:möchte} jetzt einen Kaffee {t:trinken}.",
+   "audio": "audio/a09.mp3",
+   "hash": "e0ba31ec9da388f8",
+   "gloss": "Na mimi ningependa kunywa kahawa sasa."
+  },
+  "t01": {
+   "who": "narrator",
+   "text": "Hii hapa mbinu ndogo kwa kila sentensi: hesabu vitenzi. Kama kimojawapo ni kitenzi saidizi, kinachukua nafasi ya pili, na kitenzi kingine kinakwenda mpaka mwisho kabisa.",
+   "audio": "audio/t01.mp3",
+   "hash": "983668595f01986d"
+  },
+  "e14": {
+   "who": "narrator",
+   "text": "Sasa tuangalie maumbo. Vitenzi saidizi vinne hubadilisha irabu unapozungumza kujihusu, kumhusu mtu unayeongea naye, au kuhusu mtu mwingine mmoja: {de:können, müssen, dürfen und wollen}.",
+   "audio": "audio/e14.mp3",
+   "hash": "5f4bc25aae7d7522"
+  },
+  "a03": {
+   "who": "anton",
+   "text": "Ich {v:kann} fast alles {t:reparieren}.",
+   "audio": "audio/a03.mp3",
+   "hash": "1bfb0739a27a0229",
+   "gloss": "Ninaweza kutengeneza karibu kila kitu."
+  },
+  "l03": {
+   "who": "liv",
+   "text": "Und ich {v:muss} morgen früh {t:aufstehen}.",
+   "audio": "audio/l03.mp3",
+   "hash": "86770ef6d6ed089d",
+   "gloss": "Na mimi lazima niamke mapema kesho."
+  },
+  "e15": {
+   "who": "narrator",
+   "text": "Kwa hiyo {de:wir können} inakuwa {de:ich kann}, na pia {de:wir müssen} inakuwa {de:ich muss}. Hali ni hiyo hiyo kwa {de:ich darf und ich will}.",
+   "audio": "audio/e15.mp3",
+   "hash": "37fc8cf6d6c46d1e"
+  },
+  "n01": {
+   "who": "lena",
+   "text": "Hallo, ihr zwei!",
+   "audio": "audio/n01.mp3",
+   "hash": "761edaa5426b1fc9",
+   "gloss": "Hamjambo, nyinyi wawili!"
+  },
+  "n02": {
+   "who": "lena",
+   "text": "Liv, wir {v:können} zusammen {t:kochen}!",
+   "audio": "audio/n02.mp3",
+   "hash": "d59575fa762596ab",
+   "gloss": "Liv, tunaweza kupika pamoja!"
+  },
+  "e16": {
+   "who": "narrator",
+   "text": "Umesikia? {de:Wir können}. Katika wingi, irabu ya asili inarudi: {de:wir können, ihr könnt, sie können}.",
+   "audio": "audio/e16.mp3",
+   "hash": "72d74fbe7beea999"
+  },
+  "e17": {
+   "who": "narrator",
+   "text": "Na viwili kati yake havibadilishi irabu kamwe – hiyo ni habari njema kwako: {de:ich soll, wir sollen}, na pia {de:ich möchte, wir möchten}.",
+   "audio": "audio/e17.mp3",
+   "hash": "293fb199849b01bc"
+  },
+  "t02": {
+   "who": "narrator",
+   "text": "Mbinu ya kukumbuka: {de:ich kann, ich muss, ich darf, ich will}. Maneno manne mafupi, kila moja na irabu yake mpya. Yaseme kwa sauti mara tatu, nayo yatakaa kichwani.",
+   "audio": "audio/t02.mp3",
+   "hash": "b80a493f3b795108"
+  },
+  "e18": {
+   "who": "narrator",
+   "text": "Hapa kuna kitu rahisi. Ukizungumza kujihusu au kuhusu mtu mwingine mmoja, hakuna kiishio chochote: {de:ich kann, er kann}. Kwa Kiswahili tunabadilisha mwanzo wa kitenzi: ninaweza, anaweza. Kwa Kijerumani hakuna kinachobadilika: {de:ich kann, sie kann}.",
+   "audio": "audio/e18.mp3",
+   "hash": "79886d9d5598f011"
+  },
+  "a04": {
+   "who": "anton",
+   "text": "Ich {v:kann} gut {t:sägen}.",
+   "audio": "audio/a04.mp3",
+   "hash": "fbb1c546a6bf9332",
+   "gloss": "Ninaweza kukata kwa msumeno vizuri."
+  },
+  "n03": {
+   "who": "lena",
+   "text": "Und Liv {v:kann} gut {t:malen}.",
+   "audio": "audio/n03.mp3",
+   "hash": "f68e6c7dbeef1651",
+   "gloss": "Na Liv anaweza kuchora vizuri."
+  },
+  "e19": {
+   "who": "narrator",
+   "text": "Viishio vinakuja tu na wewe, {de:du kannst}, na nyinyi, {de:ihr könnt}.",
+   "audio": "audio/e19.mp3",
+   "hash": "d5fb2f35664b40e8"
+  },
+  "e20": {
+   "who": "narrator",
+   "text": "Hili hapa jedwali zima mahali pamoja. Chukua muda kidogo kuliangalia.",
+   "audio": "audio/e20.mp3",
+   "hash": "4948f0b6387c6fed"
+  },
+  "t03": {
+   "who": "narrator",
+   "text": "Kosa la kawaida: {de:er kannt}, au {de:ich kanne}. Maumbo hayo hayapo! Ukizungumza kujihusu au kuhusu mtu mwingine mmoja, kitenzi saidizi kinabaki kifupi, bila kiishio.",
+   "audio": "audio/t03.mp3",
+   "hash": "d2b93673b885289e"
+  },
+  "a05": {
+   "who": "anton",
+   "text": "Hier {v:darf} man nicht {t:rauchen}.",
+   "audio": "audio/a05.mp3",
+   "hash": "676ab16d5ec6400e",
+   "gloss": "Hapa hairuhusiwi kuvuta sigara."
+  },
+  "e21": {
+   "who": "narrator",
+   "text": "Utaliona hili kwenye mabango kote Ujerumani. {de:Man darf}, {de:man muss}. Linamaanisha watu kwa jumla, kama tunavyosema: hairuhusiwi kuvuta sigara hapa. Na umbo lake ni sawa na la yeye: {de:er darf, man darf}.",
+   "audio": "audio/e21.mp3",
+   "hash": "d2b435a2fdd2e38d"
+  },
+  "a06": {
+   "who": "anton",
+   "text": "Und das hier: Nach der Arbeit {v:muss} man {t:aufräumen}.",
+   "audio": "audio/a06.mp3",
+   "hash": "0d6c305c05ccd0b3",
+   "gloss": "Na hili: baada ya kazi, ni lazima kupanga kila kitu."
+  },
+  "l05": {
+   "who": "liv",
+   "text": "Oh nein!",
+   "audio": "audio/l05.mp3",
+   "hash": "4ad025fb8aa7b777",
+   "gloss": "Lo, hapana!"
+  },
+  "e21b": {
+   "who": "narrator",
+   "text": "Utaona mabango kama haya kila mahali. {de:Hier darf man nicht parken}. {de:Hier darf man nicht telefonieren}. Na baada ya kazi: {de:Man muss aufräumen}.",
+   "audio": "audio/e21b.mp3",
+   "hash": "31588578143ad244"
+  },
+  "n04": {
+   "who": "lena",
+   "text": "Puh, hier ist es warm. {v:Soll} ich das Fenster {t:aufmachen}?",
+   "audio": "audio/n04.mp3",
+   "hash": "213237698c61e4ef",
+   "gloss": "Pu, kuna joto humu. Nifungue dirisha?"
+  },
+  "a07": {
+   "who": "anton",
+   "text": "Ja, gern!",
+   "audio": "audio/a07.mp3",
+   "hash": "97bb3cf1be722176",
+   "gloss": "Ndiyo, tafadhali!"
+  },
+  "e22": {
+   "who": "narrator",
+   "text": "Kuuliza swali la ndiyo au hapana, kitenzi saidizi kinaruka hadi mbele kabisa, na Infinitiv bado inasubiri mwishoni: {de:Soll ich das Fenster aufmachen?} Kwa Kiswahili hatubadilishi mpangilio, tunabadilisha sauti tu: nifungue dirisha?",
+   "audio": "audio/e22.mp3",
+   "hash": "08292f68d147b91a"
+  },
+  "l06": {
+   "who": "liv",
+   "text": "Wann {v:können} wir {t:essen}?",
+   "audio": "audio/l06.mp3",
+   "hash": "63afbd45868491e7",
+   "gloss": "Tunaweza kula lini?"
+  },
+  "a08": {
+   "who": "anton",
+   "text": "Nach dem Aufräumen!",
+   "audio": "audio/a08.mp3",
+   "hash": "1f6643ca7eb7d3ca",
+   "gloss": "Baada ya kupanga vitu!"
+  },
+  "e23": {
+   "who": "narrator",
+   "text": "Kukiwa na neno la swali kama {de:wann, wo oder was}, neno la swali linakuja kwanza, na kitenzi saidizi kinarudi nafasi ya pili: {de:Wann können wir essen?}",
+   "audio": "audio/e23.mp3",
+   "hash": "f13e50a178185fdb"
+  },
+  "l07": {
+   "who": "liv",
+   "text": "Ich {v:will} {t:gehen} nach Hause!",
+   "audio": "audio/l07.mp3",
+   "hash": "5601a83d69881191",
+   "gloss": "Nataka kwenda nyumbani! (mpangilio si sahihi)"
+  },
+  "m01": {
+   "who": "narrator",
+   "text": "Hm, karibu! Huo ni mpangilio wa Kiswahili: nataka kwenda nyumbani. Lakini kwa Kijerumani, kitenzi cha pili hakikai karibu na kitenzi saidizi. Kinakwenda wapi?",
+   "audio": "audio/m01.mp3",
+   "hash": "763281ee199706b2"
+  },
+  "l08": {
+   "who": "liv",
+   "text": "Ich {v:will} nach Hause {t:gehen}!",
+   "audio": "audio/l08.mp3",
+   "hash": "6592c4d220c673dd",
+   "gloss": "Nataka kwenda nyumbani!"
+  },
+  "a10": {
+   "who": "anton",
+   "text": "Genau! Die Klammer ist zu.",
+   "audio": "audio/a10.mp3",
+   "hash": "15d445387b19f88e",
+   "gloss": "Kabisa! Kibano kimefungika."
+  },
+  "m02": {
+   "who": "narrator",
+   "text": "Basi kumbuka: kitenzi saidizi kinakaa nafasi ya pili, na Infinitiv inasubiri mwisho kabisa. Kila kitu kingine kinakaa katikati: {de:nach Hause}, {de:heute Abend}, {de:morgen früh}.",
+   "audio": "audio/m02.mp3",
+   "hash": "46b96f53ded50fe3"
+  },
+  "a11": {
+   "who": "anton",
+   "text": "Heute {v:musst} du nicht {t:putzen}, Liv.",
+   "audio": "audio/a11.mp3",
+   "hash": "4a7513d8980a9a3c",
+   "gloss": "Leo si lazima usafishe, Liv."
+  },
+  "l09": {
+   "who": "liv",
+   "text": "Juhu!",
+   "audio": "audio/l09.mp3",
+   "hash": "5244d1bd99a0e09d",
+   "gloss": "Hurra!"
+  },
+  "b01": {
+   "who": "narrator",
+   "text": "Na hili hapa ni dokezo la ziada: marafiki wawili wa uongo, hasa kama unajua Kiingereza. {de:Du musst nicht putzen} haimaanishi kwamba umekatazwa kusafisha. Inamaanisha si lazima. Kitu kikiwa kimekatazwa, Kijerumani kinasema {de:darf nicht}: {de:Hier darf man nicht rauchen}. Na {de:ich will} daima ni nataka, kamwe si I will ya Kiingereza.",
+   "audio": "audio/b01.mp3",
+   "hash": "d12a8c0a08915211"
+  },
+  "e24": {
+   "who": "narrator",
+   "text": "Tufunge kwa hatua nne. Moja: kitenzi saidizi nafasi ya pili, Infinitiv mwishoni. Mbili: ukizungumza kujihusu au kuhusu mtu mwingine mmoja, mara nyingi kuna irabu mpya, na kamwe hakuna kiishio. Tatu: katika swali la ndiyo au hapana, kitenzi saidizi kinakuja kwanza. Na nne: {de:muss nicht} ni si lazima, {de:darf nicht} ni marufuku.",
+   "audio": "audio/e24.mp3",
+   "hash": "95af8e50b787054c"
+  },
+  "e25": {
+   "who": "narrator",
+   "text": "Sasa fikiria siku yako mwenyewe. Unataka kufanya nini leo? Lazima ufanye nini? Sema kwa sauti, pamoja na kibano: {de:Ich will heute}, na mpango wako mwisho kabisa.",
+   "audio": "audio/e25.mp3",
+   "hash": "443fabe908983b8d"
+  },
+  "f01": {
+   "who": "narrator",
+   "text": "Sasa ni zamu yako! Bonyeza Cheza pamoja na ujenge kibano mwenyewe. Chini kwenye sura, katika Jizoeze, utapata mazoezi zaidi, na Upya inakupa sentensi mpya kila mara. Na kwenye kamusi, unaweza kujifunza kila kitenzi saidizi kwa Study as a card.",
+   "audio": "audio/f01.mp3",
+   "hash": "e3738f3b55813d2f"
+  },
+  "p01": {
+   "who": "anton",
+   "text": "Jetzt du! Bau den Satz.",
+   "audio": "audio/p01.mp3",
+   "hash": "9989aef10c0fa82d",
+   "gloss": "Zamu yako! Jenga sentensi."
+  },
+  "p02": {
+   "who": "anton",
+   "text": "Welche Form passt?",
+   "audio": "audio/p02.mp3",
+   "hash": "6ba11afc3132243a",
+   "gloss": "Umbo lipi linafaa?"
+  },
+  "p03": {
+   "who": "anton",
+   "text": "Ich brauche neue Schilder. Hilfst du mir?",
+   "audio": "audio/p03.mp3",
+   "hash": "da2913061c8c3741",
+   "gloss": "Nahitaji mabango mapya. Utanisaidia?"
+  },
+  "p04": {
+   "who": "liv+lena",
+   "text": "Wir {v:können} nicht {t:kochen}. Und du?",
+   "audio": "audio/p04.mp3",
+   "hash": "26596af14cef4664",
+   "gloss": "Sisi hatuwezi kupika. Na wewe?"
+  },
+  "p05": {
+   "who": "liv+lena",
+   "text": "Wir {v:wollen} nicht {t:schwimmen}. Und du?",
+   "audio": "audio/p05.mp3",
+   "hash": "c3210e617ceb8524",
+   "gloss": "Sisi hatutaki kuogelea. Na wewe?"
+  },
+  "p06": {
+   "who": "anton",
+   "text": "Klasse! Danke für deine Hilfe.",
+   "audio": "audio/p06.mp3",
+   "hash": "464d3f134b14a068",
+   "gloss": "Safi! Asante kwa msaada wako."
+  },
+  "r01": {
+   "who": "anton",
+   "text": "Genau!",
+   "audio": "audio/r01.mp3",
+   "hash": "a0aab80fcc397ca5",
+   "gloss": "Kabisa!"
+  },
+  "r02": {
+   "who": "anton",
+   "text": "Klick! Perfekt.",
+   "audio": "audio/r02.mp3",
+   "hash": "c9f1bbaf0b62f669",
+   "gloss": "Kli! Barabara."
+  },
+  "r03": {
+   "who": "anton",
+   "text": "Sehr gut!",
+   "audio": "audio/r03.mp3",
+   "hash": "0fb661f8f16bed2c",
+   "gloss": "Vizuri sana!"
+  },
+  "r04": {
+   "who": "anton",
+   "text": "Hm, das klemmt.",
+   "audio": "audio/r04.mp3",
+   "hash": "48777c87b261a9cc",
+   "gloss": "Hm, imekwama."
+  },
+  "r05": {
+   "who": "anton",
+   "text": "Noch einmal!",
+   "audio": "audio/r05.mp3",
+   "hash": "2b62245861f8276b",
+   "gloss": "Mara moja tena!"
+  },
+  "r06": {
+   "who": "liv",
+   "text": "Super!",
+   "audio": "audio/r06.mp3",
+   "hash": "bf45da5ff9ce6897",
+   "gloss": "Safi sana!"
+  },
+  "r07": {
+   "who": "lena",
+   "text": "Toll!",
+   "audio": "audio/r07.mp3",
+   "hash": "85cfaeb7fa855fe4",
+   "gloss": "Hongera!"
+  },
+  "r08": {
+   "who": "liv",
+   "text": "Hm?",
+   "audio": "audio/r08.mp3",
+   "hash": "badaa4b3ac315c41",
+   "gloss": "Hm?"
+  }
+ },
+ "strips": {
+  "s1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "koche",
+    "v",
+    "koche"
+   ],
+   [
+    "heute",
+    "x"
+   ],
+   [
+    "Suppe",
+    "x"
+   ]
+  ],
+  "s2": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "will",
+    "v",
+    "will"
+   ],
+   [
+    "heute",
+    "x"
+   ],
+   [
+    "Suppe",
+    "x"
+   ],
+   [
+    "kochen",
+    "t",
+    "koche"
+   ]
+  ],
+  "s3": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "kann",
+    "v"
+   ],
+   [
+    "fast alles",
+    "x"
+   ],
+   [
+    "reparieren",
+    "t"
+   ]
+  ],
+  "s4": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "muss",
+    "v"
+   ],
+   [
+    "morgen früh",
+    "x"
+   ],
+   [
+    "aufstehen",
+    "t"
+   ]
+  ],
+  "s5": [
+   [
+    "Wir",
+    "n"
+   ],
+   [
+    "können",
+    "v"
+   ],
+   [
+    "zusammen",
+    "x"
+   ],
+   [
+    "kochen",
+    "t"
+   ]
+  ],
+  "s6": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "kann",
+    "v"
+   ],
+   [
+    "gut",
+    "x"
+   ],
+   [
+    "sägen",
+    "t"
+   ]
+  ],
+  "s6b": [
+   [
+    "Liv",
+    "n"
+   ],
+   [
+    "kann",
+    "v"
+   ],
+   [
+    "gut",
+    "x"
+   ],
+   [
+    "malen",
+    "t"
+   ]
+  ],
+  "s7": [
+   [
+    "Hier",
+    "x"
+   ],
+   [
+    "darf",
+    "v"
+   ],
+   [
+    "man",
+    "n"
+   ],
+   [
+    "nicht",
+    "x"
+   ],
+   [
+    "rauchen",
+    "t"
+   ]
+  ],
+  "s8": [
+   [
+    "Nach der Arbeit",
+    "x"
+   ],
+   [
+    "muss",
+    "v"
+   ],
+   [
+    "man",
+    "n"
+   ],
+   [
+    "aufräumen",
+    "t"
+   ]
+  ],
+  "s9": [
+   [
+    "Soll",
+    "v"
+   ],
+   [
+    "ich",
+    "n"
+   ],
+   [
+    "das Fenster",
+    "x"
+   ],
+   [
+    "aufmachen",
+    "t"
+   ]
+  ],
+  "s10": [
+   [
+    "Wann",
+    "x"
+   ],
+   [
+    "können",
+    "v"
+   ],
+   [
+    "wir",
+    "n"
+   ],
+   [
+    "essen",
+    "t"
+   ]
+  ],
+  "en1": [
+   [
+    "Mimi",
+    "n"
+   ],
+   [
+    "ninaweza",
+    "v",
+    "kann"
+   ],
+   [
+    "kucheza",
+    "t",
+    "tanzen"
+   ],
+   [
+    "vizuri sana",
+    "x"
+   ]
+  ],
+  "i1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "kann",
+    "v"
+   ],
+   [
+    "richtig gut",
+    "x"
+   ],
+   [
+    "tanzen",
+    "t"
+   ]
+  ],
+  "k1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "möchte",
+    "v"
+   ],
+   [
+    "jetzt",
+    "x"
+   ],
+   [
+    "einen Kaffee",
+    "x"
+   ],
+   [
+    "trinken",
+    "t"
+   ]
+  ],
+  "w1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "will",
+    "v"
+   ],
+   [
+    "gehen",
+    "t",
+    "gehen"
+   ],
+   [
+    "nach Hause",
+    "x",
+    "haus"
+   ]
+  ],
+  "w2": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "will",
+    "v"
+   ],
+   [
+    "nach Hause",
+    "x",
+    "haus"
+   ],
+   [
+    "gehen",
+    "t",
+    "gehen"
+   ]
+  ],
+  "b1": [
+   [
+    "Heute",
+    "x"
+   ],
+   [
+    "musst",
+    "v"
+   ],
+   [
+    "du",
+    "n"
+   ],
+   [
+    "nicht",
+    "x"
+   ],
+   [
+    "putzen",
+    "t"
+   ]
+  ]
+ },
+ "boards": {
+  "e01": {
+   "title": "Leo: vitenzi saidizi",
+   "items": [
+    {
+     "cards": [
+      {
+       "icon": "kann",
+       "t": "ich {v:kann}",
+       "at": "ich kann"
+      },
+      {
+       "icon": "muss",
+       "t": "ich {v:muss}",
+       "at": "ich muss"
+      },
+      {
+       "icon": "will",
+       "t": "ich {v:will}",
+       "at": "ich will"
+      }
+     ]
+    }
+   ]
+  },
+  "e02": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "-weza",
+       "at": "Kuweza"
+      },
+      {
+       "t": "lazima",
+       "at": "kulazimika"
+      },
+      {
+       "t": "-taka",
+       "at": "kutaka"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "title": "Kiswahili na Kijerumani",
+   "items": [
+    {
+     "strip": "en1",
+     "steps": [
+      {
+       "at": "ninaweza na kucheza",
+       "mark": "kann",
+       "label": "-weza"
+      },
+      {
+       "at": "vinakaa pamoja",
+       "mark": "tanzen",
+       "label": "pamoja"
+      }
+     ]
+    },
+    {
+     "strip": "i1",
+     "steps": [
+      {
+       "at": "Ich kann",
+       "mark": "kann",
+       "label": "mbele"
+      },
+      {
+       "at": "mwisho kabisa",
+       "mark": "tanzen",
+       "label": "mwisho"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "items": [
+    {
+     "strip": "i1",
+     "steps": [
+      {
+       "at": "picha",
+       "mark": "kann",
+       "label": "nafasi ya 2"
+      },
+      {
+       "at": "kanuni kubwa",
+       "mark": "tanzen",
+       "label": "mwisho"
+      },
+      {
+       "at": "kanuni kubwa",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "title": "Vinamaanisha nini?",
+   "items": [
+    {
+     "cards": [
+      {
+       "icon": "kann",
+       "t": "{de:ich kann}\nninaweza",
+       "at": "Ich kann"
+      },
+      {
+       "icon": "muss",
+       "t": "{de:ich muss}\nlazima",
+       "at": "Ich muss"
+      },
+      {
+       "icon": "darf",
+       "t": "{de:ich darf}\nnimeruhusiwa",
+       "at": "Ich darf"
+      },
+      {
+       "icon": "will",
+       "t": "{de:ich will}\nnataka",
+       "at": "Ich will"
+      },
+      {
+       "icon": "soll",
+       "t": "{de:ich soll}\nninapaswa",
+       "at": "Ich soll"
+      },
+      {
+       "icon": "moechte",
+       "t": "{de:ich möchte}\nningependa",
+       "at": "ich möchte"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "Kila mahali",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "kaffee",
+       "icon": "moechte",
+       "t": "Ich {v:möchte} einen Kaffee.",
+       "at": "mkahawa"
+      },
+      {
+       "pic": "parken",
+       "icon": "darf",
+       "t": "Hier {v:darf} man nicht {t:parken}.",
+       "at": "bango"
+      },
+      {
+       "pic": "fenster",
+       "icon": "kann",
+       "t": "{v:Kann} ich das Fenster {t:aufmachen}?",
+       "at": "darasani"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "Karakana ya Fundi Anton",
+   "items": [
+    {
+     "pic": "reparieren"
+    },
+    {
+     "chips": [
+      {
+       "t": "samani",
+       "at": "samani"
+      },
+      {
+       "t": "+ sentensi",
+       "at": "sentensi"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "items": [
+    {
+     "strip": "s1",
+     "steps": [
+      {
+       "at": "ich koche",
+       "mark": "koche",
+       "label": "nafasi ya 2"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "items": [
+    {
+     "strip": "s1",
+     "steps": [
+      {
+       "at": "Liv",
+       "mark": "koche",
+       "label": "kitenzi"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "+ {v:wollen}: ich will = nataka",
+       "at": "ich will"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "Kibano cha sentensi",
+   "items": [
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "kinachukua nafasi ya pili",
+       "mark": "will",
+       "label": "nafasi ya 2"
+      },
+      {
+       "at": "mwisho kabisa",
+       "mark": "koche",
+       "label": "mwisho · Infinitiv"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "Die Satzklammer",
+   "items": [
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "Vitenzi hivi viwili",
+       "mark": "will",
+       "label": "nafasi ya 2"
+      },
+      {
+       "at": "kibano",
+       "mark": "koche",
+       "label": "mwisho"
+      },
+      {
+       "at": "kibano",
+       "clamp": true
+      }
+     ]
+    },
+    {
+     "strip": "i1",
+     "steps": [
+      {
+       "at": "sawa kabisa",
+       "mark": "kann",
+       "label": ""
+      },
+      {
+       "at": "sawa kabisa",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "title": "Kila kitenzi saidizi",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Ich {v:kann} heute Suppe {t:kochen}.",
+       "at": "Ich kann"
+      },
+      {
+       "t": "Ich {v:muss} heute Suppe {t:kochen}.",
+       "at": "Ich muss"
+      },
+      {
+       "t": "Ich {v:möchte} heute Suppe {t:kochen}.",
+       "at": "Ich möchte"
+      }
+     ]
+    }
+   ]
+  },
+  "t01": {
+   "title": "Mbinu: hesabu vitenzi",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Kitenzi 1: Ich {v:koche} Suppe.",
+       "at": "hesabu vitenzi"
+      },
+      {
+       "t": "Vitenzi 2: Ich {v:will} Suppe {t:kochen}.",
+       "at": "kitenzi saidizi"
+      }
+     ]
+    },
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "nafasi ya pili",
+       "mark": "will",
+       "label": "nafasi ya 2"
+      },
+      {
+       "at": "mwisho kabisa",
+       "mark": "koche",
+       "label": "mwisho"
+      },
+      {
+       "at": "mwisho kabisa",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "title": "Umoja: irabu mpya",
+   "items": [
+    {
+     "wheels": [
+      [
+       "k",
+       "ö",
+       "a",
+       "nn",
+       "nnen"
+      ],
+      [
+       "m",
+       "ü",
+       "u",
+       "ss",
+       "ssen"
+      ],
+      [
+       "d",
+       "ü",
+       "a",
+       "rf",
+       "rfen"
+      ],
+      [
+       "w",
+       "o",
+       "i",
+       "ll",
+       "llen"
+      ]
+     ],
+     "at": [
+      "können",
+      "müssen",
+      "dürfen",
+      "wollen"
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Umoja: irabu mpya",
+   "items": [
+    {
+     "wheels": [
+      [
+       "k",
+       "ö",
+       "a",
+       "nn",
+       "nnen"
+      ],
+      [
+       "m",
+       "ü",
+       "u",
+       "ss",
+       "ssen"
+      ],
+      [
+       "d",
+       "ü",
+       "a",
+       "rf",
+       "rfen"
+      ],
+      [
+       "w",
+       "o",
+       "i",
+       "ll",
+       "llen"
+      ]
+     ],
+     "at": [
+      "ich kann",
+      "ich muss",
+      "ich darf",
+      "ich will"
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "title": "Wingi: irabu inarudi",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ich",
+        "k{e:a}nn"
+       ]
+      },
+      {
+       "c": [
+        "wir",
+        "k{e:ö}nnen"
+       ],
+       "at": "wingi"
+      },
+      {
+       "c": [
+        "ihr",
+        "k{e:ö}nnt"
+       ],
+       "at": "ihr"
+      },
+      {
+       "c": [
+        "sie",
+        "k{e:ö}nnen"
+       ],
+       "at": "sie können"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "title": "Haibadiliki kamwe",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ich · wir",
+        "s{e:o}ll · s{e:o}llen"
+       ],
+       "at": "ich soll"
+      },
+      {
+       "c": [
+        "ich · wir",
+        "m{e:ö}chte · m{e:ö}chten"
+       ],
+       "at": "ich möchte"
+      }
+     ]
+    }
+   ]
+  },
+  "t02": {
+   "title": "Kukumbuka",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "ich k{e:a}nn",
+       "at": "ich kann"
+      },
+      {
+       "t": "ich m{e:u}ss",
+       "at": "ich muss"
+      },
+      {
+       "t": "ich d{e:a}rf",
+       "at": "ich darf"
+      },
+      {
+       "t": "ich w{e:i}ll",
+       "at": "ich will"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Mara 3 kwa sauti!",
+       "at": "mara tatu"
+      }
+     ]
+    }
+   ]
+  },
+  "t03": {
+   "title": "Kosa la kawaida",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "er kann{e:t}"
+       ],
+       "at": "er kannt"
+      },
+      {
+       "c": [
+        "✗",
+        "ich kann{e:e}"
+       ],
+       "at": "ich kanne"
+      },
+      {
+       "c": [
+        "✓",
+        "ich · er · sie · es {v:kann}"
+       ],
+       "at": "kinabaki kifupi"
+      }
+     ]
+    }
+   ]
+  },
+  "e21b": {
+   "title": "Mabango",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "parken",
+       "icon": "nicht",
+       "t": "Hier {v:darf} man nicht {t:parken}.",
+       "at": "nicht parken"
+      },
+      {
+       "pic": "telefonieren",
+       "icon": "nicht",
+       "t": "Hier {v:darf} man nicht {t:telefonieren}.",
+       "at": "telefonieren"
+      },
+      {
+       "pic": "aufraeumen",
+       "icon": "muss",
+       "t": "Man {v:muss} {t:aufräumen}.",
+       "at": "aufräumen"
+      }
+     ]
+    }
+   ]
+  },
+  "m02": {
+   "title": "Die Satzklammer",
+   "items": [
+    {
+     "strip": "w2",
+     "steps": [
+      {
+       "at": "nafasi ya pili",
+       "mark": "will",
+       "label": "nafasi ya 2"
+      },
+      {
+       "at": "mwisho kabisa",
+       "mark": "gehen",
+       "label": "mwisho"
+      },
+      {
+       "at": "katikati",
+       "mark": "haus",
+       "label": "katikati"
+      },
+      {
+       "at": "katikati",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "b01": {
+   "title": "Dokezo la ziada: marafiki wa uongo",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "putzen",
+       "icon": "muss",
+       "t": "{v:muss} nicht = si lazima",
+       "at": "si lazima"
+      },
+      {
+       "pic": "rauchen",
+       "icon": "nicht",
+       "t": "{v:darf} nicht = marufuku",
+       "at": "kimekatazwa"
+      },
+      {
+       "icon": "will",
+       "t": "ich {v:will} = nataka",
+       "at": "daima"
+      }
+     ]
+    }
+   ]
+  },
+  "f01": {
+   "title": "Endelea kujizoeza",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Cheza pamoja",
+       "at": "Cheza pamoja"
+      },
+      {
+       "t": "Jizoeze · Upya",
+       "at": "Jizoeze"
+      },
+      {
+       "t": "Kamusi · Study as a card",
+       "at": "Study as a card"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "title": "Hakuna kiishio",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ich",
+        "kann {e:–}"
+       ],
+       "at": "ich kann"
+      },
+      {
+       "c": [
+        "er · sie · es",
+        "kann {e:–}"
+       ],
+       "at": "er kann"
+      },
+      {
+       "c": [
+        "mimi · yeye",
+        "ninaweza · anaweza"
+       ],
+       "at": "Kwa Kiswahili"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "du",
+        "kann{e:st}"
+       ],
+       "at": "du kannst"
+      },
+      {
+       "c": [
+        "ihr",
+        "könn{e:t}"
+       ],
+       "at": "ihr könnt"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "title": "können",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ich",
+        "kann"
+       ]
+      },
+      {
+       "c": [
+        "du",
+        "kann{e:st}"
+       ]
+      },
+      {
+       "c": [
+        "er · sie · es · man",
+        "kann"
+       ]
+      },
+      {
+       "c": [
+        "wir",
+        "können"
+       ]
+      },
+      {
+       "c": [
+        "ihr",
+        "könn{e:t}"
+       ]
+      },
+      {
+       "c": [
+        "sie · Sie",
+        "können"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "man",
+   "items": [
+    {
+     "pic": "leute"
+    },
+    {
+     "chips": [
+      {
+       "t": "man {v:darf}",
+       "at": "Man darf"
+      },
+      {
+       "t": "man {v:muss}",
+       "at": "man muss"
+      },
+      {
+       "t": "man = watu kwa jumla",
+       "at": "watu kwa jumla"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Swali la ndiyo/hapana",
+   "items": [
+    {
+     "strip": "s9",
+     "steps": [
+      {
+       "at": "mbele kabisa",
+       "mark": "Soll",
+       "label": "nafasi ya 1"
+      },
+      {
+       "at": "inasubiri mwishoni",
+       "mark": "aufmachen",
+       "label": "mwisho"
+      },
+      {
+       "at": "Soll ich",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "title": "Neno la swali",
+   "items": [
+    {
+     "strip": "s10",
+     "steps": [
+      {
+       "at": "neno la swali",
+       "mark": "Wann",
+       "label": "neno la swali"
+      },
+      {
+       "at": "nafasi ya pili",
+       "mark": "können",
+       "label": "nafasi ya 2"
+      },
+      {
+       "at": "nafasi ya pili",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "title": "Muhtasari",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "{v:kitenzi saidizi} nafasi ya 2 · {t:Infinitiv} mwishoni"
+       ],
+       "at": "Moja"
+      },
+      {
+       "c": [
+        "2",
+        "ich · er · sie · es: k{e:a}nn, hakuna kiishio"
+       ],
+       "at": "Mbili"
+      },
+      {
+       "c": [
+        "3",
+        "swali la ndiyo/hapana: {v:kitenzi saidizi} kwanza"
+       ],
+       "at": "Tatu"
+      },
+      {
+       "c": [
+        "4",
+        "{v:muss} nicht = si lazima · {v:darf} nicht = marufuku"
+       ],
+       "at": "Na nne"
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "items": [
+    {
+     "cards": [
+      {
+       "icon": "will",
+       "t": "Ich {v:will} heute …",
+       "at": "Unataka kufanya"
+      },
+      {
+       "icon": "muss",
+       "t": "Ich {v:muss} heute …",
+       "at": "Lazima ufanye"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "acts": [
+  {
+   "name": "Mada ya leo",
+   "cast": [
+    "liv"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "liv": {
+        "x": 0.9,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0.9,
+       1,
+       0.1
+      ]
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "happy"
+      }
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "liv": "cheer"
+      }
+     },
+     {
+      "line": {
+       "id": "i01",
+       "pic": "tanzen",
+       "icon": "kann",
+       "strip": "i1"
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "say": "e04"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "liv": "think"
+      }
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "liv": "wave"
+      }
+     },
+     {
+      "say": "e07"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Kibano",
+   "cast": [
+    "anton",
+    "liv"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "liv": {
+        "x": -2.6,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       2.5
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "anton": "wave"
+      }
+     },
+     {
+      "face": {
+       "anton": "happy"
+      }
+     },
+     {
+      "run": {
+       "liv": 0.8
+      }
+     },
+     {
+      "say": {
+       "id": "a01",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "happy"
+      }
+     },
+     {
+      "line": {
+       "id": "l01",
+       "pic": "suppe",
+       "strip": "s1"
+      }
+     }
+    ],
+    [
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "line": {
+       "id": "l02",
+       "pic": "suppe",
+       "icon": "will",
+       "strip": "s2",
+       "kind": "think"
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "face": {
+       "anton": "laugh"
+      }
+     },
+     {
+      "say": "a02"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "happy"
+      }
+     },
+     {
+      "line": {
+       "id": "a09",
+       "pic": "kaffee",
+       "icon": "moechte",
+       "strip": "k1"
+      }
+     }
+    ],
+    [
+     {
+      "say": "t01"
+     }
+    ],
+    [
+     {
+      "card": "merk"
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 2.2
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Gurudumu la irabu",
+   "cast": [
+    "anton",
+    "liv"
+   ],
+   "need": [
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "liv": {
+        "x": 0.8,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       1
+      ]
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "anton": "pull"
+      }
+     },
+     {
+      "line": {
+       "id": "a03",
+       "pic": "reparieren",
+       "icon": "kann",
+       "strip": "s3"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "sad"
+      }
+     },
+     {
+      "line": {
+       "id": "l03",
+       "pic": "aufstehen",
+       "icon": "muss",
+       "strip": "s4",
+       "kind": "think"
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -6.1,
+        "d": -0.25,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.6,
+       1,
+       1.6
+      ]
+     },
+     {
+      "turn": {
+       "liv": true
+      }
+     },
+     {
+      "walk": {
+       "lena": -0.2
+      }
+     }
+    ],
+    [
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "trig": {
+       "lena": "wave"
+      }
+     },
+     {
+      "face": {
+       "lena": "happy"
+      }
+     },
+     {
+      "say": "n01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "line": {
+       "id": "n02",
+       "pic": "zusammen",
+       "icon": "kann",
+       "strip": "s5"
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "cam": [
+       1.5,
+       1,
+       1.2
+      ]
+     },
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "say": "e17"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh",
+       "lena": "laugh"
+      }
+     },
+     {
+      "say": "t02"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv",
+       "lena"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Hakuna kiishio",
+   "cast": [
+    "anton",
+    "liv",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -0.2,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "liv": {
+        "x": 0.9,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.5,
+       1,
+       1
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        0,
+        {
+         "trig": {
+          "anton": "pull"
+         }
+        }
+       ],
+       [
+        1.6,
+        {
+         "trig": {
+          "anton": "pull"
+         }
+        }
+       ],
+       [
+        3.2,
+        {
+         "trig": {
+          "anton": "pull"
+         }
+        }
+       ],
+       [
+        4.8,
+        {
+         "wait": 0
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "a04",
+       "pic": "saegen",
+       "icon": "kann",
+       "strip": "s6"
+      }
+     }
+    ],
+    [
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "turn": {
+       "liv": true
+      }
+     },
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "line": {
+       "id": "n03",
+       "pic": "malen",
+       "icon": "kann",
+       "strip": "s6b",
+       "frame": [
+        "lena",
+        "liv"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "say": "e20"
+     },
+     {
+      "wait": 2.5
+     }
+    ],
+    [
+     {
+      "say": "t03"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "man",
+   "cast": [
+    "anton",
+    "liv"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "liv": {
+        "x": -2.9,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "anton": {
+        "x": -4.2,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -4,
+       1,
+       1.2
+      ]
+     }
+    ],
+    [
+     {
+      "trig": {
+       "anton": "point"
+      }
+     },
+     {
+      "line": {
+       "id": "a05",
+       "pic": "rauchen",
+       "icon": "nicht",
+       "strip": "s7",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "say": "e21"
+     }
+    ],
+    [
+     {
+      "set": {
+       "sign": "aufräumen",
+       "signPic": "aufraeumen",
+       "signGlow": {
+        "from": 1,
+        "to": 0,
+        "dur": 1.4
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "anton": "point"
+      }
+     },
+     {
+      "line": {
+       "id": "a06",
+       "pic": "aufraeumen",
+       "icon": "muss",
+       "strip": "s8",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "sfx": "roll"
+     },
+     {
+      "set": {
+       "sweep": {
+        "from": -8,
+        "to": 7,
+        "dur": 6,
+        "ease": "linear"
+       }
+      }
+     },
+     {
+      "face": {
+       "liv": "sad"
+      }
+     },
+     {
+      "say": {
+       "id": "l05",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "say": "e21b"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Maswali",
+   "cast": [
+    "anton",
+    "liv",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.3,
+        "d": -0.1,
+        "left": true,
+        "show": true
+       },
+       "liv": {
+        "x": -0.8,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -1.9,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.5,
+       1,
+       1.2
+      ]
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "n04",
+       "pic": "fenster",
+       "icon": "soll",
+       "strip": "s9"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "laugh"
+      }
+     },
+     {
+      "say": "a07"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "walk": {
+       "lena": -3.05
+      }
+     }
+    ],
+    [
+     {
+      "turn": {
+       "lena": true
+      }
+     },
+     {
+      "trig": {
+       "lena": "pull"
+      }
+     },
+     {
+      "wait": 0.5
+     }
+    ],
+    [
+     {
+      "sfx": "roll"
+     },
+     {
+      "set": {
+       "win": {
+        "to": 1,
+        "dur": 1
+       }
+      }
+     },
+     {
+      "turn": {
+       "lena": false
+      }
+     }
+    ],
+    [
+     {
+      "say": "e22"
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "l06",
+       "pic": "essen",
+       "icon": "kann",
+       "strip": "s10",
+       "kind": "think"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "laugh"
+      }
+     },
+     {
+      "say": "a08"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "say": "e23"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Makosa ya kawaida",
+   "cast": [
+    "anton",
+    "liv"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "liv": {
+        "x": 0.9,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.5,
+       1,
+       1
+      ]
+     },
+     {
+      "face": {
+       "liv": "happy"
+      }
+     },
+     {
+      "line": {
+       "id": "l07",
+       "strip": "w1"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "surprised"
+      }
+     },
+     {
+      "trig": {
+       "liv": "think"
+      }
+     },
+     {
+      "say": "m01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "line": {
+       "id": "l08",
+       "strip": "w2"
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "face": {
+       "anton": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "anton": "clap"
+      }
+     },
+     {
+      "say": "a10"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "say": "m02"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Dokezo la ziada",
+   "cast": [
+    "anton",
+    "liv"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "liv": {
+        "x": 0.9,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.5,
+       1,
+       1
+      ]
+     },
+     {
+      "face": {
+       "anton": "happy"
+      }
+     },
+     {
+      "line": {
+       "id": "a11",
+       "pic": "putzen",
+       "icon": "muss",
+       "strip": "b1"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "liv": "cheer"
+      }
+     },
+     {
+      "say": "l09"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "say": "b01"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Muhtasari",
+   "cast": [
+    "anton",
+    "liv",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -0.2,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "liv": {
+        "x": 0.9,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.5,
+       1,
+       1
+      ]
+     },
+     {
+      "say": "e24"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "say": "e25"
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "laugh",
+       "liv": "laugh",
+       "lena": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "anton": "clap"
+      }
+     },
+     {
+      "say": "f01"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton",
+       "liv",
+       "lena"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "werkstatt",
+ "cast": [
+  "anton",
+  "liv",
+  "lena"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "win": 0,
+  "sign": "rauchen",
+  "signPic": "rauchen",
+  "signGlow": 0,
+  "sweep": null
+ },
+ "camStart": 1.6,
+ "filmStart": [
+  {
+   "place": {
+    "anton": {
+     "x": 3.2,
+     "d": -0.5,
+     "left": true,
+     "show": true
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "anton",
+   "liv",
+   "lena"
+  ],
+  "start": [
+   {
+    "place": {
+     "anton": {
+      "x": 3.2,
+      "d": -0.5,
+      "left": true,
+      "show": true
+     },
+     "liv": {
+      "x": 0.8,
+      "d": 0,
+      "left": false,
+      "show": true
+     },
+     "lena": {
+      "x": -0.3,
+      "d": 0.05,
+      "left": false,
+      "show": true
+     }
+    }
+   },
+   {
+    "cam": [
+     1.5,
+     1,
+     1
+    ]
+   }
+  ],
+  "parts": {
+   "order": {
+    "intro": "p01"
+   },
+   "choice": {
+    "intro": "p02"
+   },
+   "sign": {
+    "intro": "p03",
+    "start": [
+     {
+      "place": {
+       "anton": {
+        "x": -4.2,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "liv": {
+        "x": -2.9,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "lena": {
+        "x": -2.2,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "set": {
+       "sign": ""
+      }
+     },
+     {
+      "cam": [
+       -4,
+       1.05,
+       1.2
+      ]
+     }
+    ]
+   },
+   "type": {
+    "start": [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       },
+       "liv": {
+        "x": 0.8,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -0.3,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.5,
+       1,
+       1
+      ]
+     }
+    ]
+   }
+  },
+  "ask": {
+   "who": "liv",
+   "frame": [
+    "liv",
+    "lena"
+   ]
+  },
+  "right": {
+   "type": {
+    "laugh": [
+     "liv",
+     "lena"
+    ],
+    "say": [
+     "r07"
+    ],
+    "bubble": true,
+    "hold": 2.2
+   },
+   "choice": {
+    "laugh": [
+     "liv"
+    ],
+    "say": [
+     "r06"
+    ],
+    "bubble": true,
+    "hold": 2.2
+   },
+   "*": {
+    "laugh": [
+     "anton"
+    ],
+    "say": [
+     "r01",
+     "r02",
+     "r03"
+    ],
+    "bubble": true,
+    "hold": 2.2
+   }
+  },
+  "miss": {
+   "order": {
+    "who": "anton",
+    "say": [
+     "r04",
+     "r05"
+    ]
+   },
+   "sign": {
+    "who": "anton",
+    "say": [
+     "r04",
+     "r05"
+    ]
+   },
+   "*": {
+    "who": "liv",
+    "say": [
+     "r08"
+    ]
+   }
+  },
+  "end": [
+   {
+    "trig": {
+     "anton": "clap"
+    }
+   },
+   {
+    "face": {
+     "anton": "laugh",
+     "liv": "laugh",
+     "lena": "laugh"
+    }
+   },
+   {
+    "say": {
+     "id": "p06",
+     "frame": false
+    }
+   }
+  ]
+ },
+ "lang": "sw"
+}

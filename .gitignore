@@ -5,3 +5,6 @@ __pycache__/
 config.local.json
 .env*
 .dev.vars*
+
+# studio: the link to private/ made by private/codex-setup.sh
+/.local

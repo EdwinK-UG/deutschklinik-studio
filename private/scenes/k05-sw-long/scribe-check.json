@@ -1,0 +1,605 @@
+[
+ {
+  "line": "e01",
+  "part": 0,
+  "text": "Habari, na karibu! Mada ya leo ni kitu utakachotumia kila siku kwa Kijerumani: vitenzi saidizi. Maneno madogo kama",
+  "heard": "Habari na karibu. Mada ya leo ni kitu utakachotumia kila siku kwa Kijerumani, vitenzi saidizi. Maneno madogo kama",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e02",
+  "part": 0,
+  "text": "Habari njema kwanza: unavitumia tayari kwa Kiswahili. Kuweza, kulazimika, kutaka. Huyu hapa Liv. Sikiliza anavyosema kujihusu.",
+  "heard": "Habari njema kwanza unavitumia tayari kwa Kiswahili. Kuweza, kulazimika, kutaka. Huyu hapa Liv sikiliza anavyosema kujihusu",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e03",
+  "part": 0,
+  "text": "Kwa Kiswahili, ninaweza na kucheza vinakaa pamoja: mimi ninaweza kucheza vizuri sana. Kwa Kijerumani vinatengana.",
+  "heard": "Kwa Kiswahili ninaweza na kucheza vinakaa pamoja. Mimi ninaweza kucheza vizuri sana. Kwa Kijerumani vinatengana",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e03",
+  "part": 2,
+  "text": "kinakaa mbele, na kucheza,",
+  "heard": "Kinakaa mbere na kucheza",
+  "lang_detected": "swa",
+  "share": 0.75,
+  "ok": true
+ },
+ {
+  "line": "e03",
+  "part": 4,
+  "text": ", kinahamia mwisho kabisa wa sentensi.",
+  "heard": "Kinahamia mwisho kabisa wa sentensi",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e04",
+  "part": 0,
+  "text": "Weka picha hiyo akilini. Hiyo ndiyo kanuni kubwa ya leo, na tutairudia baada ya dakika moja.",
+  "heard": "Weka picha hiyo akirini. Hiyo ndio kanuni kubwa ya leo na tutairudia baada ya dakika moja",
+  "lang_detected": "swa",
+  "share": 0.88,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 0,
+  "text": "Lakini kwanza, vitenzi hivi vinamaanisha nini hasa?",
+  "heard": "Lakini kwanza, vitenzi hivi vina maanisha nini hasa?",
+  "lang_detected": "swa",
+  "share": 0.86,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 2,
+  "text": "ni ninaweza.",
+  "heard": "Ni minaweza",
+  "lang_detected": "swa",
+  "share": 0.5,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 4,
+  "text": "ni lazima nifanye.",
+  "heard": "Nilazima nifanye",
+  "lang_detected": "swa",
+  "share": 0.33,
+  "ok": false
+ },
+ {
+  "line": "e05",
+  "part": 6,
+  "text": "ni nimeruhusiwa.",
+  "heard": "Ni nimeruhusiwa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 8,
+  "text": "ni nataka, au nimepanga.",
+  "heard": "Ninataka au nimepanga",
+  "lang_detected": "swa",
+  "share": 0.5,
+  "ok": false
+ },
+ {
+  "line": "e05",
+  "part": 10,
+  "text": "ni ninapaswa, kwa sababu mtu mwingine anataka nifanye hivyo. Na",
+  "heard": "Ninapaswa kwa sababu mtu mwingine anataka nifanye hivi. Na",
+  "lang_detected": "swa",
+  "share": 0.8,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 12,
+  "text": "ni ningependa. Hiyo ndiyo ya adabu.",
+  "heard": "Nin ingependa. Hiyo ndiyo ya adabu",
+  "lang_detected": "swa",
+  "share": 0.67,
+  "ok": false
+ },
+ {
+  "line": "e06",
+  "part": 0,
+  "text": "Utavisikia kila mahali. Kwenye mkahawa:",
+  "heard": "Utavisikia kila mahali kwenye mkahawa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e06",
+  "part": 2,
+  "text": ". Kwenye bango:",
+  "heard": "Kwenye bango",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e06",
+  "part": 4,
+  "text": ". Na darasani mwa Kijerumani, unaweza kuuliza:",
+  "heard": "Na darasa ni kwa Kijerumani, unaweza kuuliza",
+  "lang_detected": "swa",
+  "share": 0.83,
+  "ok": true
+ },
+ {
+  "line": "e07",
+  "part": 0,
+  "text": "Sasa tuone kanuni kubwa ikifanya kazi, katika karakana ya Fundi Anton.",
+  "heard": "Sasa tuone kanuni kubwa ikifanya kazi katika karakana ya Fundi Anton",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e08",
+  "part": 0,
+  "text": "Huyu ni Fundi Anton. Anatengeneza samani, na leo anatengeneza sentensi pia.",
+  "heard": "Huyu ni fundi Anton. Anatengeneza samani na leo anatengeneza sentensi pia",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e09",
+  "part": 0,
+  "text": "Sentensi ya kawaida ya Kijerumani. Kitenzi,",
+  "heard": "Sentensi ya kawaida ya Kijerumani, kitenzi",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e09",
+  "part": 2,
+  "text": ", kiko nafasi ya pili.",
+  "heard": "Kiko nafasi ya pili",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e10",
+  "part": 0,
+  "text": "Sasa Liv anataka kusema kwamba huu ndio mpango wake wa leo, kwa hiyo anaongeza",
+  "heard": "Sasa Levan antaka kusema kwamba huu ndio mpango wake wa leo. Kwa hiyo anaongeza",
+  "lang_detected": "swa",
+  "share": 0.86,
+  "ok": true
+ },
+ {
+  "line": "e11",
+  "part": 0,
+  "text": "Hiki ndicho kilichotokea. Kitenzi saidizi,",
+  "heard": "Hiki ndicho kilichotokea. Kitenzi saidizi",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e11",
+  "part": 2,
+  "text": ", kinachukua nafasi ya pili. Kitenzi kikuu kinaruka hadi mwisho kabisa na kurudi kwenye umbo lake la kamusi, Infinitiv:",
+  "heard": "Kinachukua nafasi ya pili, kitenzi kikuu kinaruka hadi mwisho kabisa na kurudi kwenye umbo lake la kamusi infinitive",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e12",
+  "part": 0,
+  "text": "Vitenzi hivi viwili vinashika sentensi kama kibano, na kila kitu kingine kimebanwa katikati. Kwa Kijerumani kinaitwa",
+  "heard": "Vitenzi hivi viwili vinashika sentensi kama kibano na kila kitu kingine kimebanwa katikati. Kwa Kijerumani kinaitwa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e12",
+  "part": 2,
+  "text": ". Ni sawa kabisa na kilichotokea katika",
+  "heard": "Ni sawa kabisa na kilichotokea katika",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e13",
+  "part": 0,
+  "text": "Na inafanya kazi vivyo hivyo kwa kila kitenzi saidizi.",
+  "heard": "Na inafanya kazi vivyo hivyo kwa kila kitenzi saidizi",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "t01",
+  "part": 0,
+  "text": "Hii hapa mbinu ndogo kwa kila sentensi: hesabu vitenzi. Kama kimojawapo ni kitenzi saidizi, kinachukua nafasi ya pili, na kitenzi kingine kinakwenda mpaka mwisho kabisa.",
+  "heard": "Hii hapa mbinu ndogo kwa kila sentensi. Hesabu vitenzi. Kama kimoja hapo ni kitenzi saidizi kinachukua nafasi ya pili na kitenzi kingine kinakwenda mpaka mwisho kabisa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e14",
+  "part": 0,
+  "text": "Sasa tuangalie maumbo. Vitenzi saidizi vinne hubadilisha irabu unapozungumza kujihusu, kumhusu mtu unayeongea naye, au kuhusu mtu mwingine mmoja:",
+  "heard": "Sasa tuangalie maumbo. Vitenzi saidizi vinne hubadilisha irabu unapozungumza kujihusu, kumhusu mtu unayeongea naye au kuhusu mtu mwingine mmoja",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e15",
+  "part": 0,
+  "text": "Kwa hiyo",
+  "heard": "Kwa hiyo",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e15",
+  "part": 2,
+  "text": "inakuwa",
+  "heard": "Inakuwa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e15",
+  "part": 4,
+  "text": ", na pia",
+  "heard": "Na pia",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e15",
+  "part": 6,
+  "text": "inakuwa",
+  "heard": "Inakuwa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e15",
+  "part": 8,
+  "text": ". Hali ni hiyo hiyo kwa",
+  "heard": "Hali ni hiyo hiyo kwa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e16",
+  "part": 0,
+  "text": "Umesikia?",
+  "heard": "Umesikia?",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e16",
+  "part": 2,
+  "text": ". Katika wingi, irabu ya asili inarudi:",
+  "heard": "Katika wingi, irabu ya asidi inarudi",
+  "lang_detected": "swa",
+  "share": 0.83,
+  "ok": true
+ },
+ {
+  "line": "e17",
+  "part": 0,
+  "text": "Na viwili kati yake havibadilishi irabu kamwe – hiyo ni habari njema kwako:",
+  "heard": "Na viviri kati yake havibadilishi irabu kamwe. Hio ni habari njema kwako",
+  "lang_detected": "swa",
+  "share": 0.83,
+  "ok": true
+ },
+ {
+  "line": "e17",
+  "part": 2,
+  "text": ", na pia",
+  "heard": "Na pia",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "t02",
+  "part": 0,
+  "text": "Mbinu ya kukumbuka:",
+  "heard": "Binu ya kukumbuka",
+  "lang_detected": "swa",
+  "share": 0.67,
+  "ok": false
+ },
+ {
+  "line": "t02",
+  "part": 2,
+  "text": ". Maneno manne mafupi, kila moja na irabu yake mpya. Yaseme kwa sauti mara tatu, nayo yatakaa kichwani.",
+  "heard": "Maneno manne mafupi kila moja na irabu yake mpya yaseme kwa sauti mara tatu nayo yataka kichwani",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e18",
+  "part": 0,
+  "text": "Hapa kuna kitu rahisi. Ukizungumza kujihusu au kuhusu mtu mwingine mmoja, hakuna kiishio chochote:",
+  "heard": "Hapa kuna kitu rahisi. Ukizungumza kujihusu au kuhusu mtu mwingine mmoja hakuna kiishio chochote",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e18",
+  "part": 2,
+  "text": ". Kwa Kiswahili tunabadilisha mwanzo wa kitenzi: ninaweza, anaweza. Kwa Kijerumani hakuna kinachobadilika:",
+  "heard": "Kwa Kiswahili tunabadilisha mwanzo wa kitenzi. Ninaweza, anaweza. Kwa Kijerumani hakuna kinachobadilika",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e19",
+  "part": 0,
+  "text": "Viishio vinakuja tu na wewe,",
+  "heard": "Viisho vinakuja tu na wewe",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e19",
+  "part": 2,
+  "text": ", na nyinyi,",
+  "heard": "Na nini",
+  "lang_detected": "swa",
+  "share": 0.5,
+  "ok": true
+ },
+ {
+  "line": "e20",
+  "part": 0,
+  "text": "Hili hapa jedwali zima mahali pamoja. Chukua muda kidogo kuliangalia.",
+  "heard": "Hili hapa jedwali zima mahali pamoja. Chukua muda kidogo kuliangalia",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "t03",
+  "part": 0,
+  "text": "Kosa la kawaida:",
+  "heard": "Kosa la kawaida",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "t03",
+  "part": 2,
+  "text": ", au",
+  "heard": "Ao",
+  "lang_detected": "swa",
+  "share": 0,
+  "ok": false
+ },
+ {
+  "line": "t03",
+  "part": 4,
+  "text": ". Maumbo hayo hayapo! Ukizungumza kujihusu au kuhusu mtu mwingine mmoja, kitenzi saidizi kinabaki kifupi, bila kiishio.",
+  "heard": "Maumbo hayo hayapo. Ukizungumza kujihusu au kuhusu mtu mwingine mmoja, kitenzi sahihi kinabaki kifupi bila kiishio",
+  "lang_detected": "swa",
+  "share": 0.94,
+  "ok": true
+ },
+ {
+  "line": "e21",
+  "part": 0,
+  "text": "Utaliona hili kwenye mabango kote Ujerumani.",
+  "heard": "Utaliona hili kwenye mabango kote Ujerumani",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e21",
+  "part": 2,
+  "text": ". Linamaanisha watu kwa jumla, kama tunavyosema: hairuhusiwi kuvuta sigara hapa. Na umbo lake ni sawa na la yeye:",
+  "heard": "Inamaanisha watu kwa jumla. Kama tunavyosema hairuhusiwi kuvuta sigara hapa. Na umbo lake ni sawa na la e",
+  "lang_detected": "swa",
+  "share": 0.89,
+  "ok": true
+ },
+ {
+  "line": "e21b",
+  "part": 0,
+  "text": "Utaona mabango kama haya kila mahali.",
+  "heard": "Utaona mabango kama haya kila mahali",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e21b",
+  "part": 2,
+  "text": ". Na baada ya kazi:",
+  "heard": "Na baada ya kazi",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e22",
+  "part": 0,
+  "text": "Kuuliza swali la ndiyo au hapana, kitenzi saidizi kinaruka hadi mbele kabisa, na Infinitiv bado inasubiri mwishoni:",
+  "heard": "Kuuliza swali la ndiyo au hapana, kitenzi saidizi kinaruka hadi mbele kabisa na infinitive bado inasubiri mwishoni.",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e22",
+  "part": 2,
+  "text": "Kwa Kiswahili hatubadilishi mpangilio, tunabadilisha sauti tu: nifungue dirisha?",
+  "heard": "Kwa Kiswahili hatubadilisha mpangilio tunabadilisha sauti tu. Nifungue dirisha",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e23",
+  "part": 0,
+  "text": "Kukiwa na neno la swali kama",
+  "heard": "Kukiwa na neno la swali kama",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e23",
+  "part": 2,
+  "text": ", neno la swali linakuja kwanza, na kitenzi saidizi kinarudi nafasi ya pili:",
+  "heard": "Neno la swali linakuja kwanza na kitenzi saidizi kinarudi nafasi ya pili",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "m01",
+  "part": 0,
+  "text": "Hm, karibu! Huo ni mpangilio wa Kiswahili: nataka kwenda nyumbani. Lakini kwa Kijerumani, kitenzi cha pili hakikai karibu na kitenzi saidizi. Kinakwenda wapi?",
+  "heard": "Karibu. Huo ni mpangilio wa Kiswahili nataka kwenda nyumbani. Lakini kwa Kijerumani kitenzi cha pili hakikai karibu na kitenzi saidizi kinakwenda wapi?",
+  "lang_detected": "swa",
+  "share": 0.96,
+  "ok": true
+ },
+ {
+  "line": "m02",
+  "part": 0,
+  "text": "Basi kumbuka: kitenzi saidizi kinakaa nafasi ya pili, na Infinitiv inasubiri mwisho kabisa. Kila kitu kingine kinakaa katikati:",
+  "heard": "Basi kumbuka kiteli saidizi kinakaa nafasi ya pili na infinitive inasubiri mwisho kabisa. Kila kitu kingine kinakaa katikati",
+  "lang_detected": "swa",
+  "share": 0.94,
+  "ok": true
+ },
+ {
+  "line": "b01",
+  "part": 0,
+  "text": "Na hili hapa ni dokezo la ziada: marafiki wawili wa uongo, hasa kama unajua Kiingereza.",
+  "heard": "Na hili hapa ni dovezo la ziada. Marafiki wawili wa uongo, hasa kama unajua Kiingereza",
+  "lang_detected": "swa",
+  "share": 0.93,
+  "ok": true
+ },
+ {
+  "line": "b01",
+  "part": 2,
+  "text": "haimaanishi kwamba umekatazwa kusafisha. Inamaanisha si lazima. Kitu kikiwa kimekatazwa, Kijerumani kinasema",
+  "heard": "Haimaanishi kwamba umekatazwa kusafisha. Inamaanishi si lazima. Kitu kikiwa kimekatazwa, Kijerumani kinasema",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "b01",
+  "part": 4,
+  "text": ". Na",
+  "heard": "Na",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "b01",
+  "part": 6,
+  "text": "daima ni nataka, kamwe si I will ya Kiingereza.",
+  "heard": "Daimani nataka kamwe si I will ya Kiingereza",
+  "lang_detected": "swa",
+  "share": 0.89,
+  "ok": true
+ },
+ {
+  "line": "e24",
+  "part": 0,
+  "text": "Tufunge kwa hatua nne. Moja: kitenzi saidizi nafasi ya pili, Infinitiv mwishoni. Mbili: ukizungumza kujihusu au kuhusu mtu mwingine mmoja, mara nyingi kuna irabu mpya, na kamwe hakuna kiishio. Tatu: katika swali la ndiyo au hapana, kitenzi saidizi kinakuja kwanza. Na nne:",
+  "heard": "Tufunge kwa hatua nne. Moja, kitenzi saibizi nafasi ya pili infinitive mshoni. Mbili, ukizungumza kujihusu au kuhusu mtu mwingine mmoja, mara nyingi kuna irabu mpya na kamwe hakuna kiishio. Tatu, katika swali la ndiyo au hapana, kitenzi saibizi kinakuja kwanza. Na nne",
+  "lang_detected": "swa",
+  "share": 0.93,
+  "ok": true
+ },
+ {
+  "line": "e24",
+  "part": 2,
+  "text": "ni si lazima,",
+  "heard": "Ni si lazima",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e24",
+  "part": 4,
+  "text": "ni marufuku.",
+  "heard": "Ni marufuku",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e25",
+  "part": 0,
+  "text": "Sasa fikiria siku yako mwenyewe. Unataka kufanya nini leo? Lazima ufanye nini? Sema kwa sauti, pamoja na kibano:",
+  "heard": "Sasa fikiria siku yako mwenyewe. Unataka kufanya nini leo? Lazima ufanye nini? Sema kwa sauti pamoja na kibano",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e25",
+  "part": 2,
+  "text": ", na mpango wako mwisho kabisa.",
+  "heard": "na mpango wako mwisho kabisa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "f01",
+  "part": 0,
+  "text": "Sasa ni zamu yako! Bonyeza Cheza pamoja na ujenge kibano mwenyewe. Chini kwenye sura, katika Jizoeze, utapata mazoezi zaidi, na Upya inakupa sentensi mpya kila mara. Na kwenye kamusi, unaweza kujifunza kila kitenzi saidizi kwa Study as a card.",
+  "heard": "Sasa ni zamu yako. Bonyeza cheza pamoja na ujenge kibano mwenyewe. Chini kwenye sura katika jizoeezi utapata mazoezi zaidi na upya inakupa sentensi mpya kila mara. Na kwenye kamusi unaweza kujifunza kila kitenzi saidizi kwa study as a card",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ }
+]

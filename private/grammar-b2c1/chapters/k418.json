@@ -1,0 +1,169 @@
+{
+  "n": 418, "level": "C1",
+  "title": "Das unpersönliche Passiv",
+  "kicker": "Bei uns wird viel gesungen!",
+  "intro": "Auch Verben ohne Akkusativobjekt haben ein Passiv – nur hat der Satz dann kein Subjekt. Du lernst, wann dieses unpersönliche Passiv vorkommt, wie es mit es und dem Vorfeld funktioniert und warum manche Formen wie ein strenger Befehl klingen.",
+  "hero": "Im Chorraum wird zweimal pro Woche bis spät abends gesungen.",
+  "scene": {"kind": "party", "bubble": "Bei uns *wird* viel *gesungen*!", "label": "Passiv ohne Subjekt", "alt": "Bei uns wird viel gesungen! Passiv ohne Subjekt"},
+  "understand": [
+    {"type": "grid", "title": "Mit Akkusativobjekt oder ohne?",
+     "head": ["Verb", "Aktiv", "Passiv"],
+     "rows": [
+      ["mit Akkusativobjekt", "{n:Die Gärtnerin} schneidet {a:die Hecke}.", "{n:Die Hecke} {v:wird} (von der Gärtnerin) {t:geschnitten}."],
+      ["ohne Akkusativobjekt", "Am Sonntag schlafen {n:wir} lange.", "Am Sonntag {v:wird} lange {t:geschlafen}."]
+     ],
+     "foot": "Im gewöhnlichen Passiv wird das Akkusativobjekt zum Subjekt; der Handelnde kann mit von folgen. Gibt es kein Akkusativobjekt, bekommt der Passivsatz auch kein Subjekt: Das nennt man unpersönliches Passiv. Es bedeutet dasselbe wie ein Aktivsatz mit man: Am Sonntag schläft man lange.",
+     "scene": {"kind": "passive", "bubble": "Am Sonntag *wird* lange *geschlafen*.", "label": "Kein Akkusativ → kein Subjekt", "alt": "Am Sonntag wird lange geschlafen. Kein Akkusativ → kein Subjekt"}},
+    {"type": "cards", "title": "Vier Regeln für den Satzbau",
+     "items": [
+      {"t": "Immer 3. Person Singular", "icon": "hash", "p": "Weil es kein Subjekt gibt, steht das konjugierte Verb immer im Singular – auch wenn viele Menschen beteiligt sind.", "ex": "Die Gäste tanzten. → Auf dem Fest {v:wurde} bis zum Morgen {t:getanzt}."},
+      {"t": "es als Platzhalter", "icon": "circle-dot", "p": "Steht kein anderes Satzglied vor dem Verb, füllt es die Position 1. Mehr dazu im Kapitel über es.", "ex": "{n:Es} {v:wird} hier nicht {t:geraucht}."},
+      {"t": "Kein es im Nebensatz", "icon": "scissors", "p": "Im Nebensatz mit Einleitewort gibt es keine Position 1 zu füllen; es fällt weg.", "ex": "Ich hoffe, dass morgen nicht {t:gestreikt} {v:wird}."},
+      {"t": "Stil: lieber ohne es", "icon": "sparkles", "p": "Kann eine Angabe auf Position 1 stehen, klingt der Satz ohne es meist besser.", "ex": "Hier {v:wird} nicht {t:geraucht}. (besser als: Es wird hier nicht geraucht.)"}
+     ],
+     "scene": {"kind": "clause-zero", "bubble": "*Es* wird hier nicht geraucht.", "label": "es nur auf Position 1", "alt": "Es wird hier nicht geraucht. es nur auf Position 1"}},
+    {"type": "cards", "title": "Wann kommt das unpersönliche Passiv vor?",
+     "items": [
+      {"t": "1 Verben mit Dativobjekt", "icon": "gift", "p": "Bei Verben wie helfen, danken, folgen, widersprechen, vertrauen (siehe Kapitel über Verben mit Dativ) bleibt das Dativobjekt im Dativ. Dasselbe gilt für Präpositionalobjekte.", "ex": "{d:Den Kindern} {v:wurde} sofort {t:geholfen}. Über die Kosten {v:wird} {t:gestritten}."},
+      {"t": "2 Verben ohne Akkusativobjekt", "icon": "footprints", "p": "Intransitive Verben wie arbeiten, schlafen, tanzen, lachen, streiken bilden nur dieses Passiv.", "ex": "Am Feiertag {v:wird} nicht {t:gearbeitet}."},
+      {"t": "3 Reflexive Verben", "icon": "megaphone", "p": "Das Reflexivpronomen sich bleibt stehen. Solche Sätze sind umgangssprachlich und unhöflich; sie wirken wie ein Befehl, oft mit aber oder aber mal.", "ex": "Jetzt {v:wird} {e:sich} aber {t:beeilt}!"}
+     ],
+     "scene": {"kind": "command", "bubble": "Jetzt wird *sich* aber beeilt!", "label": "Aufforderung mit sich", "alt": "Jetzt wird sich aber beeilt! Aufforderung mit sich"}},
+    {"type": "note", "title": "Wo hört man es, wo liest man es?",
+     "text": "Das unpersönliche Passiv ist vor allem in der gesprochenen Sprache zu Hause; in sehr formellen oder schriftlichen Texten wählt man oft andere Formulierungen. Ganz sachliche Mitteilungen kommen aber auch in Nachrichten vor: Über den Antrag {v:wird} morgen {t:entschieden}. Die Befehlsform mit sich (Jetzt wird sich aber hingesetzt!) bleibt immer umgangssprachlich."},
+    {"type": "merk", "text": "Kein Akkusativ – kein Subjekt – Verb im Singular. Position 1 leer? Dann {n:es}. Nebensatz? Dann kein {n:es}."}
+  ],
+  "examples": [
+    "In der Werkstatt {v:wird} samstags nicht {t:gearbeitet}.",
+    "{d:Der Nachbarin} {v:wurde} beim Umzug {t:geholfen}.",
+    "Es {v:wurde} die ganze Nacht {t:diskutiert}.",
+    "Ich glaube, dass dort viel {t:gelacht} {v:wird}.",
+    "Jetzt {v:wird} sich aber {t:angezogen}!"
+  ],
+  "exercises": [
+    {"id": "ga18-u1", "type": "type", "title": "Was wird wo gemacht? Sätze bauen",
+     "instr": "Bilde einen Satz im Passiv ohne Subjekt (Präsens). Beginne mit der ersten Angabe und behalte die Reihenfolge der Angaben.",
+     "source": {"chapter": 18, "exercise": "1"},
+     "items": [
+      {"q": "in den Niederlanden · bei jedem Wetter · Rad fahren", "pre": "", "end": ".", "ok": ["In den Niederlanden wird bei jedem Wetter Rad gefahren"], "bad": ["In den Niederlanden werden bei jedem Wetter Rad gefahren", "Es wird in den Niederlanden bei jedem Wetter Rad gefahren"], "spec": "ex1.1 — unpersönliches Passiv Präsens, Ortsangabe auf Position 1"},
+      {"q": "in Spanien · abends · spät · essen", "pre": "", "end": ".", "ok": ["In Spanien wird abends spät gegessen"], "bad": ["In Spanien wird abends spät geessen", "In Spanien isst man abends spät"], "spec": "ex1.2 — unpersönliches Passiv, unregelmäßiges Partizip"},
+      {"q": "in vielen Familien · beim Abendessen · über den Tag · sprechen", "pre": "", "end": ".", "ok": ["In vielen Familien wird beim Abendessen über den Tag gesprochen"], "bad": ["In vielen Familien werden beim Abendessen über den Tag gesprochen", "In vielen Familien wird beim Abendessen über den Tag gesprecht"], "spec": "ex1.3 — Präpositionalobjekt bleibt, Verb Singular"},
+      {"q": "auf Geburtstagsfeiern · meistens · laut · singen", "pre": "", "end": ".", "ok": ["Auf Geburtstagsfeiern wird meistens laut gesungen"], "bad": ["Auf Geburtstagsfeiern werden meistens laut gesungen", "Auf Geburtstagsfeiern wird meistens laut gesingt"], "spec": "ex1.4 — Plural im Ort, Verb trotzdem Singular"},
+      {"q": "im Chor · zweimal pro Woche · proben", "pre": "", "end": ".", "ok": ["Im Chor wird zweimal pro Woche geprobt"], "bad": ["Im Chor wird zweimal pro Woche proben", "Im Chor ist zweimal pro Woche geprobt"], "spec": "ex1.5 — werden + Partizip II"},
+      {"q": "in der Nachbarschaft · am Samstag · gemeinsam · grillen", "pre": "", "end": ".", "ok": ["In der Nachbarschaft wird am Samstag gemeinsam gegrillt"], "bad": ["In der Nachbarschaft wird am Samstag gemeinsam grillt", "In der Nachbarschaft werden am Samstag gemeinsam gegrillt"], "spec": "extra — unpersönliches Passiv Präsens"}
+     ]},
+    {"id": "ga18-u2", "type": "type", "title": "Markt, Fitnessstudio oder Bibliothek?",
+     "instr": "Wo passt die Tätigkeit: auf dem Wochenmarkt, im Fitnessstudio oder in der Bibliothek? Schreibe einen Satz im Passiv ohne Subjekt (Präsens) und beginne mit dem Ort. Manchmal passen zwei Orte.",
+     "source": {"chapter": 18, "exercise": "2"},
+     "items": [
+      {"q": "um den Preis feilschen", "pre": "", "end": ".", "ok": ["Auf dem Wochenmarkt wird um den Preis gefeilscht"], "bad": ["In der Bibliothek wird um den Preis gefeilscht", "Auf dem Wochenmarkt werden um den Preis gefeilscht"], "spec": "ex2 — Zuordnung Markt, Präpositionalobjekt"},
+      {"q": "an Geräten trainieren", "pre": "", "end": ".", "ok": ["Im Fitnessstudio wird an Geräten trainiert"], "bad": ["Auf dem Wochenmarkt wird an Geräten trainiert", "Im Fitnessstudio wird an Geräten trainieren"], "spec": "ex2 — Zuordnung Fitnessstudio"},
+      {"q": "leise flüstern", "pre": "", "end": ".", "ok": ["In der Bibliothek wird leise geflüstert"], "bad": ["Im Fitnessstudio wird leise geflüstert", "In der Bibliothek wird leise geflüstern"], "spec": "ex2 — Zuordnung Bibliothek"},
+      {"q": "viel schwitzen", "pre": "", "end": ".", "ok": ["Im Fitnessstudio wird viel geschwitzt"], "bad": ["In der Bibliothek wird viel geschwitzt", "Im Fitnessstudio wird viel schwitzt"], "spec": "ex2 — Zuordnung Fitnessstudio"},
+      {"q": "im Internet recherchieren", "pre": "", "end": ".", "ok": ["In der Bibliothek wird im Internet recherchiert"], "bad": ["Auf dem Wochenmarkt wird im Internet recherchiert", "In der Bibliothek wird im Internet gerecherchiert"], "spec": "ex2 — Zuordnung Bibliothek, Verb auf -ieren ohne ge-"},
+      {"q": "an den Ständen probieren", "pre": "", "end": ".", "ok": ["Auf dem Wochenmarkt wird an den Ständen probiert"], "bad": ["Im Fitnessstudio wird an den Ständen probiert", "Auf dem Wochenmarkt wird an den Ständen geprobiert"], "spec": "ex2 — Zuordnung Markt, -ieren"},
+      {"q": "auf dem Laufband rennen", "pre": "", "end": ".", "ok": ["Im Fitnessstudio wird auf dem Laufband gerannt"], "bad": ["In der Bibliothek wird auf dem Laufband gerannt", "Im Fitnessstudio wird auf dem Laufband gerennt"], "spec": "ex2 — Zuordnung Fitnessstudio, gemischtes Verb"},
+      {"q": "in Ruhe lesen", "pre": "", "end": ".", "ok": ["In der Bibliothek wird in Ruhe gelesen"], "bad": ["Auf dem Wochenmarkt wird in Ruhe gelesen", "In der Bibliothek wird in Ruhe gelest"], "spec": "ex2 — Zuordnung Bibliothek"},
+      {"q": "laut für das Gemüse werben", "pre": "", "end": ".", "ok": ["Auf dem Wochenmarkt wird laut für das Gemüse geworben"], "bad": ["In der Bibliothek wird laut für das Gemüse geworben", "Auf dem Wochenmarkt wird laut für das Gemüse gewerbt"], "spec": "ex2 — Zuordnung Markt, starkes Partizip"},
+      {"q": "für Prüfungen lernen", "pre": "", "end": ".", "ok": ["In der Bibliothek wird für Prüfungen gelernt"], "bad": ["Im Fitnessstudio wird für Prüfungen gelernt", "In der Bibliothek werden für Prüfungen gelernt"], "spec": "ex2 — Zuordnung Bibliothek"},
+      {"q": "viel plaudern", "pre": "", "end": ".", "ok": ["Auf dem Wochenmarkt wird viel geplaudert", "Im Fitnessstudio wird viel geplaudert"], "bad": ["In der Bibliothek wird viel geplaudert", "Auf dem Wochenmarkt wird viel plaudert"], "spec": "ex2 — zwei passende Orte (mehrere Möglichkeiten)"},
+      {"q": "nach dem Training duschen", "pre": "", "end": ".", "ok": ["Im Fitnessstudio wird nach dem Training geduscht"], "bad": ["Auf dem Wochenmarkt wird nach dem Training geduscht", "Im Fitnessstudio wird nach dem Training duscht"], "spec": "ex2 — Zuordnung Fitnessstudio"},
+      {"q": "mit Bargeld bezahlen", "pre": "", "end": ".", "ok": ["Auf dem Wochenmarkt wird mit Bargeld bezahlt"], "bad": ["In der Bibliothek wird mit Bargeld bezahlt", "Auf dem Wochenmarkt wird mit Bargeld gebezahlt"], "spec": "ex2 — Zuordnung Markt, untrennbares Verb ohne ge-"},
+      {"q": "nicht laut sprechen", "pre": "", "end": ".", "ok": ["In der Bibliothek wird nicht laut gesprochen"], "bad": ["Auf dem Wochenmarkt wird nicht laut gesprochen", "In der Bibliothek wird nicht laut gesprecht"], "spec": "ex2 — Zuordnung Bibliothek, Negation"},
+      {"q": "zu lauter Musik tanzen", "pre": "", "end": ".", "ok": ["Im Fitnessstudio wird zu lauter Musik getanzt"], "bad": ["In der Bibliothek wird zu lauter Musik getanzt", "Im Fitnessstudio werden zu lauter Musik getanzt"], "spec": "ex2 — Zuordnung Fitnessstudio"},
+      {"q": "in Lexika nachschlagen", "pre": "", "end": ".", "ok": ["In der Bibliothek wird in Lexika nachgeschlagen"], "bad": ["Im Fitnessstudio wird in Lexika nachgeschlagen", "In der Bibliothek wird in Lexika nachschlagt"], "spec": "ex2 — Zuordnung Bibliothek, trennbares Verb"}
+     ]},
+    {"id": "ga18-u3", "type": "type", "title": "Dativ und Präposition bleiben",
+     "instr": "Forme den Satz mit man ins Passiv um. Beginne mit dem Dativobjekt oder dem Präpositionalobjekt.",
+     "source": {"chapter": 18, "exercise": "3"},
+     "items": [
+      {"q": "Man widerspricht der Chefin selten.", "pre": "", "end": ".", "ok": ["Der Chefin wird selten widersprochen"], "bad": ["Die Chefin wird selten widersprochen", "Der Chefin werden selten widersprochen"], "spec": "ex3.1 — Dativverb, Dativ bleibt"},
+      {"q": "Man applaudiert den Musikern lange.", "pre": "", "end": ".", "ok": ["Den Musikern wird lange applaudiert"], "bad": ["Die Musiker werden lange applaudiert", "Den Musikern werden lange applaudiert"], "spec": "ex3.2 — Dativ Plural, Verb trotzdem Singular"},
+      {"q": "Man vertraut dem neuen Kollegen noch nicht.", "pre": "", "end": ".", "ok": ["Dem neuen Kollegen wird noch nicht vertraut"], "bad": ["Der neue Kollege wird noch nicht vertraut", "Dem neuen Kollegen wird noch nicht gevertraut"], "spec": "ex3.3 — Dativverb mit Negation"},
+      {"q": "Man folgt den Anweisungen des Personals.", "pre": "", "end": ".", "ok": ["Den Anweisungen des Personals wird gefolgt"], "bad": ["Die Anweisungen des Personals werden gefolgt", "Den Anweisungen des Personals werden gefolgt"], "spec": "ex3.4 — Dativverb, Plural-Objekt"},
+      {"q": "Man streitet oft über die Kosten.", "pre": "", "end": ".", "ok": ["Über die Kosten wird oft gestritten"], "bad": ["Die Kosten werden oft gestritten", "Über die Kosten werden oft gestritten"], "spec": "ex3.5 — Präpositionalobjekt bleibt"},
+      {"q": "Man wartet schon lange auf eine Antwort der Behörde.", "pre": "", "end": ".", "ok": ["Auf eine Antwort der Behörde wird schon lange gewartet"], "bad": ["Eine Antwort der Behörde wird schon lange gewartet", "Auf eine Antwort der Behörde wird schon lange warten"], "spec": "extra — Präpositionalobjekt im Vorfeld"}
+     ]},
+    {"id": "ga18-u4", "type": "type", "title": "Jetzt wird aber …! Weniger höfliche Aufforderungen",
+     "instr": "Mach aus der Bitte eine strenge Aufforderung im Passiv ohne Subjekt. Beginne mit Jetzt und verwende die Partikel aber (oder aber mal). Solche Befehle gehören zur gesprochenen Sprache.",
+     "source": {"chapter": 18, "exercise": "4"},
+     "items": [
+      {"q": "Bitte räumt jetzt auf.", "pre": "", "end": "!", "ok": ["Jetzt wird aber aufgeräumt", "Jetzt wird aber mal aufgeräumt"], "bad": ["Jetzt wird aber aufräumt", "Jetzt werdet aber aufgeräumt"], "spec": "ex4.1 — trennbares Verb, Partikel aber"},
+      {"q": "Bitte hört jetzt zu.", "pre": "", "end": "!", "ok": ["Jetzt wird aber zugehört", "Jetzt wird aber mal zugehört"], "bad": ["Jetzt wird aber gezuhört", "Jetzt werden aber zugehört"], "spec": "ex4.2 — trennbares Verb, ge- nach Präfix"},
+      {"q": "Ihr müsst sofort ins Bett gehen.", "pre": "", "end": "!", "ok": ["Jetzt wird aber sofort ins Bett gegangen", "Jetzt wird aber mal sofort ins Bett gegangen", "Jetzt wird aber ins Bett gegangen", "Jetzt wird aber mal ins Bett gegangen"], "bad": ["Jetzt wird aber sofort ins Bett gegeht", "Jetzt wird sofort aber ins Bett gegangen"], "spec": "ex4.3 — müssen-Aufforderung, Richtungsangabe"},
+      {"q": "Bitte lernt jetzt.", "pre": "", "end": "!", "ok": ["Jetzt wird aber gelernt", "Jetzt wird aber mal gelernt"], "bad": ["Jetzt wird aber lernt", "Jetzt wird gelernt aber"], "spec": "ex4.4 — einfaches Verb"},
+      {"q": "Ihr müsst euch jetzt beeilen.", "pre": "", "end": "!", "ok": ["Jetzt wird sich aber beeilt", "Jetzt wird sich aber mal beeilt"], "bad": ["Jetzt wird euch aber beeilt", "Jetzt wird aber beeilt"], "spec": "ex4.5 — reflexives Verb: sich bleibt"},
+      {"q": "Bitte setzt euch jetzt hin.", "pre": "", "end": "!", "ok": ["Jetzt wird sich aber hingesetzt", "Jetzt wird sich aber mal hingesetzt"], "bad": ["Jetzt wird euch aber hingesetzt", "Jetzt wird aber sich hingesetzt"], "spec": "extra — reflexives trennbares Verb"}
+     ]},
+    {"id": "ga18-u5", "type": "type", "title": "Zeitform und Subjekt prüfen",
+     "instr": "Forme ins Passiv um und behalte die Zeitform. Beginne mit den Wörtern nach dem Pfeil. Achtung: Wenn ein Akkusativobjekt da ist, wird es Subjekt.",
+     "source": {"chapter": 18, "exercise": "5"},
+     "items": [
+      {"q": "Man dankt den Freiwilligen für ihren Einsatz. → Den Freiwilligen …", "pre": "", "end": ".", "ok": ["Den Freiwilligen wird für ihren Einsatz gedankt"], "bad": ["Den Freiwilligen werden für ihren Einsatz gedankt", "Die Freiwilligen werden für ihren Einsatz gedankt"], "spec": "ex5.1 — Präsens, Dativverb"},
+      {"q": "Man hat den Mietern eine Entschädigung angeboten. → Den Mietern …", "pre": "", "end": ".", "ok": ["Den Mietern ist eine Entschädigung angeboten worden"], "bad": ["Den Mietern hat eine Entschädigung angeboten worden", "Den Mietern ist eine Entschädigung angeboten geworden"], "spec": "ex5.2 — Perfekt, Akkusativobjekt wird Subjekt (persönliches Passiv)"},
+      {"q": "Man hatte dem Antrag bereits zugestimmt. → Dem Antrag …", "pre": "", "end": ".", "ok": ["Dem Antrag war bereits zugestimmt worden"], "bad": ["Dem Antrag ist bereits zugestimmt worden", "Dem Antrag hatte bereits zugestimmt worden"], "spec": "ex5.3 — Plusquamperfekt Passiv"},
+      {"q": "Man hat bei der Planung nicht an die Radfahrer gedacht. → Bei der Planung …", "pre": "", "end": ".", "ok": ["Bei der Planung ist nicht an die Radfahrer gedacht worden"], "bad": ["Bei der Planung wurde nicht an die Radfahrer gedacht", "Bei der Planung ist nicht an die Radfahrer gedenkt worden"], "spec": "ex5.4 — Perfekt Passiv, Präpositionalobjekt"},
+      {"q": "Man kündigte an, die Preise zu senken. → Es …", "pre": "", "end": ".", "ok": ["Es wurde angekündigt, die Preise zu senken"], "bad": ["Es wird angekündigt, die Preise zu senken", "Es wurde angekündigt die Preise zu senken"], "spec": "ex5.5 — Präteritum, es + Infinitivsatz"},
+      {"q": "Man wird morgen über den Haushalt abstimmen. → Über den Haushalt …", "pre": "", "end": ".", "ok": ["Über den Haushalt wird morgen abgestimmt werden"], "bad": ["Über den Haushalt wird morgen abgestimmt", "Über den Haushalt werden morgen abgestimmt werden"], "spec": "extra — Futur I Passiv"}
+     ], "commas": true},
+    {"id": "ga18-u6a", "type": "type", "title": "Ohne es: das Vorfeld anders besetzen",
+     "instr": "Stelle ein anderes Satzglied auf Position 1, sodass es wegfällt. Jedes Satzglied auf Position 1 ist richtig.",
+     "source": {"chapter": 18, "exercise": "6a"},
+     "items": [
+      {"q": "Es wurde bis spät in die Nacht gefeiert.", "pre": "", "end": ".", "ok": ["Bis spät in die Nacht wurde gefeiert"], "bad": ["Bis spät in die Nacht wurde es gefeiert", "Bis spät in die Nacht es wurde gefeiert"], "spec": "ex6a.1 — Zeitangabe ins Vorfeld, es entfällt"},
+      {"q": "Es wird am Montag über die neuen Dienstpläne informiert.", "pre": "", "end": ".", "ok": ["Am Montag wird über die neuen Dienstpläne informiert", "Über die neuen Dienstpläne wird am Montag informiert"], "bad": ["Am Montag wird es über die neuen Dienstpläne informiert", "Am Montag werden über die neuen Dienstpläne informiert"], "spec": "ex6a.2 — zwei mögliche Vorfeldbesetzungen"},
+      {"q": "Es ist in diesem Haus nie laut gestritten worden.", "pre": "", "end": ".", "ok": ["In diesem Haus ist nie laut gestritten worden", "Nie ist in diesem Haus laut gestritten worden"], "bad": ["In diesem Haus ist es nie laut gestritten worden", "In diesem Haus hat nie laut gestritten worden"], "spec": "ex6a.3 — Perfekt Passiv, Ortsangabe ins Vorfeld"},
+      {"q": "Es wurde lange über die Farbe der Wände diskutiert.", "pre": "", "end": ".", "ok": ["Über die Farbe der Wände wurde lange diskutiert", "Lange wurde über die Farbe der Wände diskutiert"], "bad": ["Über die Farbe der Wände wurde es lange diskutiert", "Über die Farbe der Wände wurden lange diskutiert"], "spec": "ex6a.4 — Präpositionalobjekt ins Vorfeld"},
+      {"q": "Es wird in der Kantine nicht geraucht.", "pre": "", "end": ".", "ok": ["In der Kantine wird nicht geraucht"], "bad": ["In der Kantine wird es nicht geraucht", "In der Kantine werden nicht geraucht"], "spec": "ex6a.5 — Ortsangabe ins Vorfeld, Negation bleibt im Mittelfeld"},
+      {"q": "Es wurde den Opfern sofort geholfen.", "pre": "", "end": ".", "ok": ["Den Opfern wurde sofort geholfen", "Sofort wurde den Opfern geholfen"], "bad": ["Die Opfer wurden sofort geholfen", "Den Opfern wurde es sofort geholfen"], "spec": "extra — Dativobjekt ins Vorfeld"}
+     ]},
+    {"id": "ga18-u6b", "type": "type", "title": "Dieselben Sätze im Aktiv mit man",
+     "instr": "Forme die Sätze aus der vorigen Übung in Aktivsätze mit man um. Behalte die Zeitform.",
+     "source": {"chapter": 18, "exercise": "6b"},
+     "items": [
+      {"q": "Es wurde bis spät in die Nacht gefeiert.", "pre": "", "end": ".", "ok": ["Man feierte bis spät in die Nacht", "Bis spät in die Nacht feierte man"], "bad": ["Man hat bis spät in die Nacht gefeiert worden", "Man feiert bis spät in die Nacht"], "spec": "ex6b.1 — Präteritum Aktiv mit man"},
+      {"q": "Es wird am Montag über die neuen Dienstpläne informiert.", "pre": "", "end": ".", "ok": ["Man informiert am Montag über die neuen Dienstpläne", "Am Montag informiert man über die neuen Dienstpläne", "Über die neuen Dienstpläne informiert man am Montag"], "bad": ["Man wird am Montag über die neuen Dienstpläne informiert", "Man informieren am Montag über die neuen Dienstpläne"], "spec": "ex6b.2 — Präsens Aktiv mit man"},
+      {"q": "Es ist in diesem Haus nie laut gestritten worden.", "pre": "", "end": ".", "ok": ["Man hat in diesem Haus nie laut gestritten", "In diesem Haus hat man nie laut gestritten", "Nie hat man in diesem Haus laut gestritten"], "bad": ["Man ist in diesem Haus nie laut gestritten", "Man hat in diesem Haus nie laut gestreitet"], "spec": "ex6b.3 — Perfekt Aktiv mit haben"},
+      {"q": "Es wurde lange über die Farbe der Wände diskutiert.", "pre": "", "end": ".", "ok": ["Man diskutierte lange über die Farbe der Wände", "Lange diskutierte man über die Farbe der Wände", "Über die Farbe der Wände diskutierte man lange"], "bad": ["Man diskutiert lange über die Farbe der Wände", "Man wurde lange über die Farbe der Wände diskutiert"], "spec": "ex6b.4 — Präteritum Aktiv"},
+      {"q": "Es wird in der Kantine nicht geraucht.", "pre": "", "end": ".", "ok": ["Man raucht in der Kantine nicht", "In der Kantine raucht man nicht"], "bad": ["Man raucht nicht in der Kantine nicht", "Man wird in der Kantine nicht geraucht"], "spec": "ex6b.5 — Präsens Aktiv, Negation am Ende des Mittelfelds"},
+      {"q": "Es wurde den Opfern sofort geholfen.", "pre": "", "end": ".", "ok": ["Man half den Opfern sofort", "Den Opfern half man sofort", "Sofort half man den Opfern"], "bad": ["Man helfte den Opfern sofort", "Man half die Opfer sofort"], "spec": "extra — Präteritum stark, Dativ bleibt"}
+     ]},
+    {"id": "ga18-u7", "type": "choice", "title": "es oder nichts?",
+     "instr": "Braucht der Satz ein es? Wähle es oder — (kein Wort).",
+     "source": {"chapter": 18, "exercise": "7"},
+     "items": [
+      "Ich vermute, dass ((—|es)) gestern noch lange über den Fahrplan gestritten wurde.",
+      "((Es|—)) wird in diesem Viertel zurzeit viel gebaut.",
+      "Meinst du, ((es|—)) wird bald über eine Lösung verhandelt?",
+      "Falls ((—|es)) morgen gestreikt wird, bleibe ich zu Hause.",
+      "((Es|—)) wird seit Monaten darüber gesprochen, die Brücke zu sanieren.",
+      "Hier wird ((—|es)) nicht geraucht.",
+      "Ob ((—|es)) heute noch gearbeitet wird, weiß ich nicht."
+     ]},
+    {"id": "ga18-uwritten15", "type": "type", "title": "Wie läuft es bei dir? Sprechtraining schriftlich", "commas": true,
+     "instr": "Antworte mit Ja und dem Passiv ohne Subjekt. Beginne mit Ja, in meinem/meiner … und ersetze dein durch mein.",
+     "source": {"chapter": 18, "training": 14},
+     "items": [
+      {"q": "Kocht man in deinem Wohnheim oft zusammen?", "pre": "", "end": ".", "ok": ["Ja, in meinem Wohnheim wird oft zusammen gekocht"], "bad": ["Ja, in meinem Wohnheim werden oft zusammen gekocht", "Ja, in meinem Wohnheim kocht man oft zusammen"], "spec": "training 14.1 — Frage mit man → unpersönliches Passiv"},
+      {"q": "Feiert man in deinem Wohnheim viel?", "pre": "", "end": ".", "ok": ["Ja, in meinem Wohnheim wird viel gefeiert"], "bad": ["Ja, in meinem Wohnheim wird viel feiert", "Ja in meinem Wohnheim wird viel gefeiert"], "spec": "training 14.2"},
+      {"q": "Putzt man in deinem Wohnheim regelmäßig?", "pre": "", "end": ".", "ok": ["Ja, in meinem Wohnheim wird regelmäßig geputzt"], "bad": ["Ja, in deinem Wohnheim wird regelmäßig geputzt", "Ja, in meinem Wohnheim ist regelmäßig geputzt"], "spec": "training 14.3"},
+      {"q": "Streitet man in deinem Verein oft über Geld?", "pre": "", "end": ".", "ok": ["Ja, in meinem Verein wird oft über Geld gestritten"], "bad": ["Ja, in meinem Verein wird oft über Geld gestreitet", "Ja, in meinem Verein werden oft über Geld gestritten"], "spec": "training 14.4 — Präpositionalobjekt"},
+      {"q": "Trainiert man in deinem Verein auch im Winter draußen?", "pre": "", "end": ".", "ok": ["Ja, in meinem Verein wird auch im Winter draußen trainiert"], "bad": ["Ja, in meinem Verein wird auch im Winter draußen getrainiert", "Ja, in meinem Verein trainiert man auch im Winter draußen"], "spec": "training 14.5 — -ieren"},
+      {"q": "Hilft man in deinem Verein den neuen Mitgliedern?", "pre": "", "end": ".", "ok": ["Ja, in meinem Verein wird den neuen Mitgliedern geholfen"], "bad": ["Ja, in meinem Verein werden die neuen Mitglieder geholfen", "Ja, in meinem Verein wird den neuen Mitgliedern gehilft"], "spec": "training 14.6 — Dativverb"},
+      {"q": "Lacht man in deinem Kurs viel?", "pre": "", "end": ".", "ok": ["Ja, in meinem Kurs wird viel gelacht"], "bad": ["Ja, in meinem Kurs wird es viel gelacht", "Ja, in meinem Kurs wird viel lacht"], "spec": "training 14.7"},
+      {"q": "Telefoniert man in deinem Büro sehr laut?", "pre": "", "end": ".", "ok": ["Ja, in meinem Büro wird sehr laut telefoniert"], "bad": ["Ja, in meinem Büro wird sehr laut getelefoniert", "Ja, in meinem Büro werden sehr laut telefoniert"], "spec": "training 14.8"}
+     ]}
+  ],
+  "speak": {"title": "Sprich ohne Subjekt", "intro": "Antworte mit Ja und dem unpersönlichen Passiv.", "altLabel": "Lösung",
+   "items": [
+    {"cue": [["x", "message-circle", "Tanzt man in deinem Tanzkurs auch Tango?"], ["e", "", "Passiv ohne Subjekt"]], "say": "Ja, in meinem Tanzkurs {v:wird} auch Tango {t:getanzt}."},
+    {"cue": [["x", "message-circle", "Arbeitet man in deinem Team oft nachts?"], ["e", "", "Passiv ohne Subjekt"]], "say": "Ja, in meinem Team {v:wird} oft nachts {t:gearbeitet}."},
+    {"cue": [["x", "message-circle", "Wandert man in deiner Gegend viel?"], ["e", "", "Passiv ohne Subjekt"]], "say": "Ja, in meiner Gegend {v:wird} viel {t:gewandert}."},
+    {"cue": [["x", "message-circle", "Diskutiert man in deiner Familie viel über Politik?"], ["e", "", "Passiv ohne Subjekt"]], "say": "Ja, in meiner Familie {v:wird} viel über Politik {t:diskutiert}."},
+    {"cue": [["x", "message-circle", "Hilft man in deiner Straße den älteren Leuten?"], ["d", "", "den älteren Leuten"]], "say": "Ja, in meiner Straße {v:wird} den älteren Leuten {t:geholfen}."},
+    {"cue": [["x", "message-circle", "Frühstückt man in deiner WG zusammen?"], ["e", "", "Passiv ohne Subjekt"]], "say": "Ja, in meiner WG {v:wird} zusammen {t:gefrühstückt}."},
+    {"cue": [["x", "message-circle", "Wartet man in deiner Praxis lange?"], ["e", "", "Passiv ohne Subjekt"]], "say": "Ja, in meiner Praxis {v:wird} lange {t:gewartet}."},
+    {"cue": [["x", "message-circle", "Bitte zieht euch jetzt an!"], ["e", "", "Jetzt … aber"]], "say": "Jetzt {v:wird} sich aber {t:angezogen}!"}
+   ]},
+  "source": {"chapter": 18, "concepts": ["e1", "e2", "e3", "e4", "e5", "e6", "e7", "e8", "e9", "e10"]}
+}

@@ -1,0 +1,1352 @@
+{
+ "n": 2,
+ "level": "A1",
+ "title": "Präsens: regelmäßige Verben konjugieren",
+ "kicker": "Wir kochen, ihr tanzt.",
+ "intro": "Im Präsens hat jede Person eine eigene Endung: ich koch-e, du koch-st, sie koch-t … Du nimmst den Stamm vom Verb und hängst die passende Endung an. Bei manchen Stämmen brauchst du ein extra -e- oder ein -s- fällt weg.",
+ "hero": "– Woher komm{e:st} du? – Ich komm{e:e} aus Uganda.",
+ "lemmas": {
+  "komm": "kommen",
+  "wohn": "wohnen",
+  "lern": "lernen",
+  "spiel": "spielen",
+  "mach": "machen",
+  "arbeit": "arbeiten",
+  "heiß": "heißen",
+  "tanz": "tanzen",
+  "red": "reden",
+  "öffn": "öffnen"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Stamm + Endung",
+   "head": [
+    "Person",
+    "Endung",
+    "wohnen → wohn-"
+   ],
+   "rows": [
+    [
+     "ich",
+     "-{e:e}",
+     "ich wohn{e:e}"
+    ],
+    [
+     "du",
+     "-{e:st}",
+     "du wohn{e:st}"
+    ],
+    [
+     "er · sie · es",
+     "-{e:t}",
+     "sie wohn{e:t}"
+    ],
+    [
+     "wir",
+     "-{e:en}",
+     "wir wohn{e:en}"
+    ],
+    [
+     "ihr",
+     "-{e:t}",
+     "ihr wohn{e:t}"
+    ],
+    [
+     "sie · Sie",
+     "-{e:en}",
+     "Sie wohn{e:en}"
+    ]
+   ],
+   "foot": "Den <b>Stamm</b> findest du so: Nimm den Infinitiv und streich <b>-en</b> weg: koch<s>en</s> → koch-, spiel<s>en</s> → spiel-. Dann kommt die Endung dazu."
+  },
+  {
+   "type": "cards",
+   "title": "Fragen und Antworten",
+   "min": "12rem",
+   "items": [
+    {
+     "t": "eine Person, informell",
+     "k": "ac",
+     "icon": "smile",
+     "p": "Mit Freunden, Familie, Kindern: Endung <b>-st</b>.",
+     "ex": "Koch{e:st} du heute? – Ja, ich koch{e:e}."
+    },
+    {
+     "t": "mehrere Personen, informell",
+     "k": "n",
+     "icon": "users",
+     "p": "Mit mehreren Freunden: Endung <b>-t</b>.",
+     "ex": "Koch{e:t} ihr heute? – Ja, wir koch{e:en}."
+    },
+    {
+     "t": "formell: eine oder mehrere Personen",
+     "k": "f",
+     "icon": "briefcase",
+     "p": "Höflich mit <b>Sie</b>: Endung <b>-en</b>, wie im Plural.",
+     "ex": "Koch{e:en} Sie heute? – Ja, ich koch{e:e}."
+    }
+   ],
+   "foot": "In der Ja/Nein-Frage steht das Verb vorne: <b>Kochst</b> du? In der W-Frage steht es nach dem Fragewort: Was <b>kochst</b> du?"
+  },
+  {
+   "type": "conj",
+   "title": "Verben zum Ausprobieren",
+   "intro": "Wähle ein Verb. Achte auf die markierten Formen.",
+   "verbs": {
+    "spielen": [
+     "spiele",
+     "spielst",
+     "spielt",
+     "spielen",
+     "spielt",
+     "spielen"
+    ],
+    "trinken": [
+     "trinke",
+     "trinkst",
+     "trinkt",
+     "trinken",
+     "trinkt",
+     "trinken"
+    ],
+    "arbeiten": {
+     "f": [
+      "arbeite",
+      "arbeit{e:e}st",
+      "arbeit{e:e}t",
+      "arbeiten",
+      "arbeit{e:e}t",
+      "arbeiten"
+     ],
+     "n": "Stamm auf <b>-t</b>: Vor <b>-st</b> und <b>-t</b> kommt ein <b>-e-</b>. Sonst kann man die Form kaum sprechen: arbeit-t?"
+    },
+    "reden": {
+     "f": [
+      "rede",
+      "red{e:e}st",
+      "red{e:e}t",
+      "reden",
+      "red{e:e}t",
+      "reden"
+     ],
+     "n": "Stamm auf <b>-d</b>: genauso wie arbeiten. Auch: finden, baden, senden."
+    },
+    "warten": {
+     "f": [
+      "warte",
+      "wart{e:e}st",
+      "wart{e:e}t",
+      "warten",
+      "wart{e:e}t",
+      "warten"
+     ],
+     "n": "Auch: antworten, beantworten, testen, kosten (es kostet)."
+    },
+    "öffnen": {
+     "f": [
+      "öffne",
+      "öffn{e:e}st",
+      "öffn{e:e}t",
+      "öffnen",
+      "öffn{e:e}t",
+      "öffnen"
+     ],
+     "n": "Stamm auf Konsonant + <b>n</b> oder <b>m</b>: auch hier kommt ein <b>-e-</b>. Auch: rechnen (du rechnest), atmen (sie atmet)."
+    },
+    "heißen": {
+     "f": [
+      "heiße",
+      "heiß{e:t}",
+      "heißt",
+      "heißen",
+      "heißt",
+      "heißen"
+     ],
+     "n": "Stamm auf <b>-ß</b>: Bei du kommt nur <b>-t</b>, nicht -st: du heißt (nicht: heißst)."
+    },
+    "tanzen": {
+     "f": [
+      "tanze",
+      "tanz{e:t}",
+      "tanzt",
+      "tanzen",
+      "tanzt",
+      "tanzen"
+     ],
+     "n": "Stamm auf <b>-z</b>, <b>-s</b>, <b>-ss</b>: auch nur <b>-t</b>: du tanzt, du reist, du küsst."
+    },
+    "telefonieren": {
+     "f": [
+      "telefoniere",
+      "telefonierst",
+      "telefoniert",
+      "telefonieren",
+      "telefoniert",
+      "telefonieren"
+     ],
+     "n": "Verben auf <b>-ieren</b> sind ganz regelmäßig: studieren, reparieren, fotografieren."
+    }
+   }
+  },
+  {
+   "type": "grid",
+   "title": "Drei Gruppen im Vergleich",
+   "head": [
+    "",
+    "normal: kochen",
+    "-t/-d am Ende: finden",
+    "-s/-ß/-z am Ende: reisen"
+   ],
+   "rows": [
+    [
+     "ich",
+     "koche",
+     "finde",
+     "reise"
+    ],
+    [
+     "du",
+     "kochst",
+     "find{e:est}",
+     "reis{e:t}"
+    ],
+    [
+     "er · sie · es",
+     "kocht",
+     "find{e:et}",
+     "reist"
+    ],
+    [
+     "wir",
+     "kochen",
+     "finden",
+     "reisen"
+    ],
+    [
+     "ihr",
+     "kocht",
+     "find{e:et}",
+     "reist"
+    ],
+    [
+     "sie · Sie",
+     "kochen",
+     "finden",
+     "reisen"
+    ]
+   ],
+   "foot": "Genauso wie <b>finden</b>: arbeiten, antworten, reden, warten. Genauso wie <b>reisen</b>: heißen, tanzen, sitzen."
+  },
+  {
+   "type": "merk",
+   "text": "-t oder -d am Ende vom Stamm: ein -{e:e}- dazwischen (du arbeit{e:est}). -s, -ß oder -z am Ende: bei du nur -{e:t} (du heiß{e:t})."
+  },
+  {
+   "type": "note",
+   "title": "Gleiche Form – andere Person",
+   "text": "Manche Formen sind gleich: er koch{e:t} = ihr koch{e:t}. Wir koch{e:en} = sie koch{e:en} = Sie koch{e:en} = Infinitiv. Und bei heißen ist sogar du heiß{e:t} = er heiß{e:t} = ihr heiß{e:t}. Darum braucht man im Deutschen immer das Pronomen oder ein Nomen vor dem Verb."
+  },
+  {
+   "type": "note",
+   "title": "Verben auf -eln und -ern",
+   "text": "Bei wandern und lächeln ist der Infinitiv nur -n: wir wander{e:n}, sie lächel{e:n}. Bei ich heißt es: ich wandere, ich lächle."
+  }
+ ],
+ "examples": [
+  "Ich wohn{e:e} in Mbarara.",
+  "Woher komm{e:st} du?",
+  "Tim arbeit{e:et} im Supermarkt.",
+  "Wir trink{e:en} Tee mit Milch.",
+  "Was mach{e:t} ihr am Wochenende?",
+  "Wie heiß{e:en} Sie?",
+  "Du heiß{e:t} Wanjiru, oder?",
+  "Er öffn{e:et} das Fenster."
+ ],
+ "exercises": [
+  {
+   "id": "u1",
+   "type": "fill",
+   "title": "Zwei kurze Gespräche",
+   "instr": "Ergänze die Endungen.",
+   "source": {
+    "chapter": 2,
+    "exercise": "1"
+   },
+   "note": "ex1 dialogue 1 (informal, 7 gaps) and dialogue 2 (formal, 6 gaps); mine 8 + 8",
+   "items": [
+    "Kato: Hallo! Woher komm[[st]] du?",
+    "Ines: Ich komm[[e]] aus Portugal. Rui hier komm[[t]] aus Angola.",
+    "Kato: Wohn[[t]] ihr hier in Leipzig?",
+    "Ines und Rui: Ja, wir wohn[[en]] im Zentrum. Und du? Arbeit[[est]] du hier?",
+    "Kato: Ja, ich arbeit[[e]] in einem Hotel. Ich red[[e]] den ganzen Tag mit Gästen.",
+    "Herr Mbeki: Guten Morgen! Ich heiß[[e]] Mbeki. Ich such[[e]] den Kurs A1.",
+    "Frau Berger: Gern. Woher komm[[en]] Sie, Herr Mbeki?",
+    "Herr Mbeki: Ich komm[[e]] aus Südafrika. Meine Frau und ich wohn[[en]] jetzt in Köln.",
+    "Frau Berger: Und Ihre Frau? Lern[[t]] sie auch Deutsch?",
+    "Herr Mbeki: Ja, sie lern[[t]] schon im Kurs A2. Sie heiß[[t]] Thandi."
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "select",
+   "title": "Wer passt zur Verbform?",
+   "instr": "Welche Pronomen passen zum Satz? Wähle alle passenden Pronomen. Achtung: Oft passen mehrere!",
+   "source": {
+    "chapter": 2,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "… wohnst in Bern.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "du"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… koche heute.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "ich"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… spielt Klavier.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "er / sie / es",
+      "ihr"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… lernen Spanisch.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "wir",
+      "sie / Sie"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… arbeitest am Wochenende.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "du"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… arbeitet in einer Bäckerei.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "er / sie / es",
+      "ihr"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… heißt Weber.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "du",
+      "er / sie / es",
+      "ihr"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… tanzt sehr gut.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "du",
+      "er / sie / es",
+      "ihr"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… finde den Film langweilig.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "ich"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… reden zu laut.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "wir",
+      "sie / Sie"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… findet den Weg nicht.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "er / sie / es",
+      "ihr"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… sitzt im Bus.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "du",
+      "er / sie / es",
+      "ihr"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… kommen aus Kenia.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "wir",
+      "sie / Sie"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    },
+    {
+     "q": "… wartest schon lange.",
+     "options": [
+      "ich",
+      "du",
+      "er / sie / es",
+      "wir",
+      "ihr",
+      "sie / Sie"
+     ],
+     "ok": [
+      "du"
+     ],
+     "spec": "ex2 — one form, several possible subjects"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "fill",
+   "title": "Fragen und Antworten",
+   "instr": "Ergänze die Endungen in den Fragen und in den Antworten.",
+   "source": {
+    "chapter": 2,
+    "exercise": "3"
+   },
+   "note": "ex3 13 ending gaps in 5 questions + 5 answers; mine 6 questions + 6 answers, 15 gaps",
+   "items": [
+    "Frage: Wie heiß[[t]] deine Schwester?",
+    "Frage: Arbeit[[et]] ihr heute im Garten?",
+    "Frage: Herr Ruiz komm[[t]] am Montag. Wart[[en]] Sie am Bahnhof auf ihn?",
+    "Frage: Warum red[[est]] du so leise?",
+    "Frage: Tanz[[t]] du gern Salsa?",
+    "Frage: Was mach[[t]] ihr am Samstag?",
+    "Antwort: Sie heiß[[t]] Leila.",
+    "Antwort: Nein, wir arbeit[[en]] erst morgen. Heute besuch[[en]] wir Oma.",
+    "Antwort: Ja, sein Zug komm[[t]] um zehn, dann wart[[e]] ich am Gleis.",
+    "Antwort: Mein Hals tut weh. Ich red[[e]] heute nicht viel.",
+    "Antwort: Nein, aber meine Freundin tanz[[t]] sehr gern.",
+    "Antwort: Wir spiel[[en]] Fußball im Park."
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "match",
+   "title": "Welche Antwort passt?",
+   "instr": "Welche Antwort passt zu welcher Frage? Kombiniere.",
+   "source": {
+    "chapter": 2,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "l": "Wie heißt deine Schwester?",
+     "r": "Sie heißt Leila.",
+     "spec": "ex3 matching part"
+    },
+    {
+     "l": "Arbeitet ihr heute im Garten?",
+     "r": "Nein, wir arbeiten erst morgen.",
+     "spec": "ex3 matching part"
+    },
+    {
+     "l": "Warten Sie am Bahnhof auf Herrn Ruiz?",
+     "r": "Ja, sein Zug kommt um zehn.",
+     "spec": "ex3 matching part"
+    },
+    {
+     "l": "Warum redest du so leise?",
+     "r": "Mein Hals tut weh.",
+     "spec": "ex3 matching part"
+    },
+    {
+     "l": "Tanzt du gern Salsa?",
+     "r": "Nein, aber meine Freundin tanzt sehr gern.",
+     "spec": "ex3 matching part"
+    },
+    {
+     "l": "Was macht ihr am Samstag?",
+     "r": "Wir spielen Fußball im Park.",
+     "spec": "ex3 matching part"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "order",
+   "title": "Fragen und Sätze bauen",
+   "instr": "Tippe die Teile in der richtigen Reihenfolge an. Der große Anfangsbuchstabe zeigt den Satzanfang.",
+   "source": {
+    "chapter": 2,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "tiles": [
+      "Woher",
+      "kommt",
+      "ihr"
+     ],
+     "ok": [
+      "Woher kommt ihr"
+     ],
+     "end": "?",
+     "spec": "extra to ex3: W-question, verb 2nd"
+    },
+    {
+     "tiles": [
+      "Arbeitest",
+      "du",
+      "heute"
+     ],
+     "ok": [
+      "Arbeitest du heute"
+     ],
+     "end": "?",
+     "spec": "extra to ex3: yes/no question, verb 1st, -est"
+    },
+    {
+     "tiles": [
+      "Wir",
+      "wohnen",
+      "in Graz"
+     ],
+     "ok": [
+      "Wir wohnen in Graz"
+     ],
+     "end": ".",
+     "spec": "extra: statement"
+    },
+    {
+     "tiles": [
+      "Wie",
+      "heißen",
+      "Sie"
+     ],
+     "ok": [
+      "Wie heißen Sie"
+     ],
+     "end": "?",
+     "spec": "extra: formal Sie -en"
+    },
+    {
+     "tiles": [
+      "Meine Schwester",
+      "tanzt",
+      "sehr gern"
+     ],
+     "ok": [
+      "Meine Schwester tanzt sehr gern"
+     ],
+     "end": ".",
+     "spec": "extra: z-stem"
+    },
+    {
+     "tiles": [
+      "Was",
+      "macht",
+      "ihr",
+      "am Sonntag"
+     ],
+     "ok": [
+      "Was macht ihr am Sonntag"
+     ],
+     "end": "?",
+     "spec": "extra: ihr -t"
+    },
+    {
+     "tiles": [
+      "Heute",
+      "arbeite",
+      "ich",
+      "nicht"
+     ],
+     "ok": [
+      "Heute arbeite ich nicht"
+     ],
+     "end": ".",
+     "spec": "extra: verb 2nd after time"
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "type": "fill",
+   "title": "Im Sportverein",
+   "instr": "Ergänze die Endungen.",
+   "source": {
+    "chapter": 2,
+    "exercise": "4"
+   },
+   "note": "ex4: 12 gaps, mostly 3rd person sg/pl incl. reden, tanzen; mine 14",
+   "items": [
+    "Yusuf komm[[t]] aus Ägypten. Lina und Paula komm[[en]] aus Dänemark.",
+    "Yusuf, Lina und Paula trainier[[en]] zusammen im Basketballverein.",
+    "Lina spiel[[t]] sehr schnell. Paula wart[[et]] gern unter dem Korb.",
+    "Yusuf erklär[[t]] den Neuen die Regeln und der Trainer lach[[t]] viel.",
+    "Nach dem Training geh[[en]] die drei in ein Café.",
+    "Paula bestell[[t]] einen Tee, Lina und Yusuf trink[[en]] eine Limo.",
+    "Sie red[[en]] über das Spiel am Sonntag. Yusuf find[[et]] das Café super.",
+    "Am Abend tanz[[t]] Lina noch in einem Club, aber Paula und Yusuf tanz[[en]] nicht gern."
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "fill",
+   "title": "Eine Nachricht aus Graz",
+   "instr": "Wanjiru schreibt ihrer Cousine Nuru. Ergänze die Endungen.",
+   "source": {
+    "chapter": 2,
+    "exercise": "5"
+   },
+   "note": "ex5 (A2) e-mail, 13 gaps, all persons incl. ihr and 'ich freue mich'; mine 14",
+   "items": [
+    "Liebe Nuru, vielen Dank für deine Nachricht! Ich antwort[[e]] erst heute, denn ich arbeit[[e]] zurzeit sehr viel.",
+    "Du frag[[st]], wie es mir in Graz geht. Gut! Ich wohn[[e]] jetzt mit zwei Studentinnen zusammen.",
+    "Sie heiß[[en]] Ilse und Yara. Ilse studier[[t]] Medizin und Yara lern[[t]] Deutsch wie ich.",
+    "Am Abend koch[[en]] wir oft zusammen und manchmal tanz[[en]] wir in der Küche.",
+    "Kenn[[st]] du Yara noch? Sie komm[[t]] auch aus Mombasa!",
+    "Und ihr? Was mach[[t]] ihr im Sommer? Besuch[[t]] ihr uns in Österreich?",
+    "Ich freu[[e]] mich auf deine Antwort! Liebe Grüße, Wanjiru"
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "fill",
+   "title": "Ein Tag in der Apotheke",
+   "instr": "Schreib das Verb in der richtigen Form.",
+   "source": {
+    "chapter": 2,
+    "exercise": "6"
+   },
+   "note": "ex6 (A2) 15 gaps: komme, schalte (an), öffne, beantworte, kommt, bringt, reden, telefonieren, schreiben, gehen, trinken, macht, erzählen, frage, arbeitet; mine 17 whole forms",
+   "items": [
+    "(kommen / öffnen) Ich [[komme]] jeden Tag um halb acht in die Apotheke und [[öffne]] zuerst die Fenster.",
+    "(schalten) Dann [[schalte]] ich die Kasse und den Computer an.",
+    "(kommen / bringen) Meine Kollegin Frau Demir [[kommt]] um acht. Sie [[bringt]] meistens Brötchen mit.",
+    "(öffnen) Um halb neun [[öffnen]] wir die Tür für die Kunden.",
+    "(fragen / beantworten / erklären) Viele Kunden [[fragen]] nach Tabletten gegen Husten. Ich [[beantworte]] ihre Fragen und [[erkläre]] die Medikamente.",
+    "(telefonieren / bestellen) Frau Demir [[telefoniert]] mit Ärzten und [[bestellt]] Medikamente.",
+    "(machen / reden) Mittags [[machen]] wir eine Pause und [[reden]] über unsere Familien.",
+    "(erzählen / zeigen) Frau Demir [[erzählt]] gern von ihren Enkeln und ich [[zeige]] Fotos von meinem Hund.",
+    "(machen / warten) Um sechs [[macht]] Frau Demir die Kasse zu und ich [[warte]] auf den Bus."
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Ich auch!",
+   "instr": "Antworte mit ich und auch. Beispiel: Sie kocht gern. Und du? → Ich koche auch gern.",
+   "source": {
+    "chapter": 2,
+    "training": "Konjugation Präsens 1"
+   },
+   "items": [
+    {
+     "q": "Meine Nachbarn wohnen in Linz. Und du?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich wohne auch in Linz",
+      "Auch ich wohne in Linz"
+     ],
+     "bad": [
+      "Ich wohnen auch in Linz"
+     ],
+     "spec": "training 1 line 1 — other person → ich-form + auch"
+    },
+    {
+     "q": "Er spielt Schach. Und du?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich spiele auch Schach",
+      "Auch ich spiele Schach"
+     ],
+     "bad": [
+      "Ich spielt auch Schach"
+     ],
+     "spec": "training 1 line 2 — other person → ich-form + auch"
+    },
+    {
+     "q": "Wir arbeiten im Krankenhaus. Und du?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich arbeite auch im Krankenhaus",
+      "Auch ich arbeite im Krankenhaus"
+     ],
+     "bad": [
+      "Ich arbeitest auch im Krankenhaus"
+     ],
+     "spec": "training 1 line 3 — other person → ich-form + auch"
+    },
+    {
+     "q": "Lena lernt Spanisch. Und du?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich lerne auch Spanisch",
+      "Auch ich lerne Spanisch"
+     ],
+     "bad": [
+      "Ich lernst auch Spanisch"
+     ],
+     "spec": "training 1 line 4 — other person → ich-form + auch"
+    },
+    {
+     "q": "Die Kinder tanzen gern. Und du?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich tanze auch gern",
+      "Auch ich tanze gern"
+     ],
+     "bad": [
+      "Ich tanzen auch gern"
+     ],
+     "spec": "training 1 line 5 — other person → ich-form + auch"
+    },
+    {
+     "q": "Mein Vater trinkt viel Wasser. Und du?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich trinke auch viel Wasser",
+      "Auch ich trinke viel Wasser"
+     ],
+     "bad": [
+      "Ich trinkt auch viel Wasser"
+     ],
+     "spec": "training 1 line 6 — other person → ich-form + auch"
+    },
+    {
+     "q": "Wir reden viel. Und du?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich rede auch viel",
+      "Auch ich rede viel"
+     ],
+     "bad": [
+      "Ich redest auch viel"
+     ],
+     "spec": "training 1 line 7 — other person → ich-form + auch"
+    },
+    {
+     "q": "Amara wartet auf den Bus. Und du?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich warte auch auf den Bus",
+      "Auch ich warte auf den Bus"
+     ],
+     "bad": [
+      "Ich wartet auch auf den Bus"
+     ],
+     "spec": "training 1 line 8 — other person → ich-form + auch"
+    },
+    {
+     "q": "Meine Freunde reisen oft. Und du?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich reise auch oft",
+      "Auch ich reise oft"
+     ],
+     "bad": [
+      "Ich reist auch oft"
+     ],
+     "spec": "training 1 line 9 — other person → ich-form + auch"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "title": "Er nicht!",
+   "instr": "Sag: Er macht das nicht. Beginne mit Er. Beispiel: Wir singen im Chor. → Er singt nicht im Chor.",
+   "source": {
+    "chapter": 2,
+    "training": "Konjugation Präsens 2"
+   },
+   "items": [
+    {
+     "q": "Wir wohnen in Bremen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er wohnt nicht in Bremen"
+     ],
+     "bad": [
+      "Er wohnen nicht in Bremen",
+      "Er nicht wohnt in Bremen"
+     ],
+     "spec": "training 2 line 1 — any person → er-form + nicht"
+    },
+    {
+     "q": "Ich arbeite im Büro.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er arbeitet nicht im Büro"
+     ],
+     "bad": [
+      "Er arbeit nicht im Büro",
+      "Er arbeitt nicht im Büro"
+     ],
+     "spec": "training 2 line 2 — any person → er-form + nicht"
+    },
+    {
+     "q": "Du kochst jeden Tag.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er kocht nicht jeden Tag"
+     ],
+     "bad": [
+      "Er kochst nicht jeden Tag"
+     ],
+     "spec": "training 2 line 3 — any person → er-form + nicht"
+    },
+    {
+     "q": "Ihr redet zu schnell.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er redet nicht zu schnell"
+     ],
+     "bad": [
+      "Er redt nicht zu schnell",
+      "Er redet zu schnell nicht"
+     ],
+     "spec": "training 2 line 4 — any person → er-form + nicht"
+    },
+    {
+     "q": "Ich verstehe alles.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er versteht nicht alles"
+     ],
+     "bad": [
+      "Er verstehe nicht alles",
+      "Er versteht alles nicht"
+     ],
+     "spec": "training 2 line 5 — any person → er-form + nicht"
+    },
+    {
+     "q": "Die Kinder tanzen gern.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er tanzt nicht gern",
+      "Er tanzt nicht gerne"
+     ],
+     "bad": [
+      "Er tanzen nicht gern",
+      "Er tanzst nicht gern"
+     ],
+     "spec": "training 2 line 6 — any person → er-form + nicht"
+    },
+    {
+     "q": "Du heißt Kemal.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er heißt nicht Kemal"
+     ],
+     "bad": [
+      "Er heißen nicht Kemal",
+      "Er heißst nicht Kemal"
+     ],
+     "spec": "training 2 line 7 — any person → er-form + nicht"
+    },
+    {
+     "q": "Wir gehen ins Kino.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er geht nicht ins Kino"
+     ],
+     "bad": [
+      "Er gehen nicht ins Kino",
+      "Er geht ins Kino nicht"
+     ],
+     "spec": "training 2 line 8 — any person → er-form + nicht"
+    },
+    {
+     "q": "Sie wartet am Bahnhof.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er wartet nicht am Bahnhof"
+     ],
+     "bad": [
+      "Er wartt nicht am Bahnhof",
+      "Er wart nicht am Bahnhof"
+     ],
+     "spec": "training 2 line 9 — any person → er-form + nicht"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Ich auch – er nicht",
+  "intro": "Hör dir den Satz an und antworte schnell. Zuerst: Ich mache das auch. Dann: Er macht das nicht. Sag die Antwort laut, dann prüf dich.",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Meine Nachbarn wohnen in Linz. Und du?"
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich … auch"
+     ]
+    ],
+    "say": "Ich wohne auch in Linz."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Er spielt Schach. Und du?"
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich … auch"
+     ]
+    ],
+    "say": "Ich spiele auch Schach."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wir arbeiten im Krankenhaus. Und du?"
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich … auch"
+     ]
+    ],
+    "say": "Ich arbeite auch im Krankenhaus."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Lena lernt Spanisch. Und du?"
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich … auch"
+     ]
+    ],
+    "say": "Ich lerne auch Spanisch."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Die Kinder tanzen gern. Und du?"
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich … auch"
+     ]
+    ],
+    "say": "Ich tanze auch gern."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Mein Vater trinkt viel Wasser. Und du?"
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich … auch"
+     ]
+    ],
+    "say": "Ich trinke auch viel Wasser."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wir reden viel. Und du?"
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich … auch"
+     ]
+    ],
+    "say": "Ich rede auch viel."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Amara wartet auf den Bus. Und du?"
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich … auch"
+     ]
+    ],
+    "say": "Ich warte auch auf den Bus."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Meine Freunde reisen oft. Und du?"
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich … auch"
+     ]
+    ],
+    "say": "Ich reise auch oft."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wir wohnen in Bremen."
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "er … nicht"
+     ]
+    ],
+    "say": "Er wohnt nicht in Bremen."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Ich arbeite im Büro."
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "er … nicht"
+     ]
+    ],
+    "say": "Er arbeitet nicht im Büro."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Du kochst jeden Tag."
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "er … nicht"
+     ]
+    ],
+    "say": "Er kocht nicht jeden Tag."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Ihr redet zu schnell."
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "er … nicht"
+     ]
+    ],
+    "say": "Er redet nicht zu schnell."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Ich verstehe alles."
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "er … nicht"
+     ]
+    ],
+    "say": "Er versteht nicht alles."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Die Kinder tanzen gern."
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "er … nicht"
+     ]
+    ],
+    "say": "Er tanzt nicht gern."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Du heißt Kemal."
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "er … nicht"
+     ]
+    ],
+    "say": "Er heißt nicht Kemal."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wir gehen ins Kino."
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "er … nicht"
+     ]
+    ],
+    "say": "Er geht nicht ins Kino."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Sie wartet am Bahnhof."
+     ],
+     [
+      "arr"
+     ],
+     [
+      "n",
+      "user-round",
+      "er … nicht"
+     ]
+    ],
+    "say": "Er wartet nicht am Bahnhof."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 2,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6"
+  ]
+ }
+}

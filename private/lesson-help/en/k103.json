@@ -1,0 +1,25 @@
+{
+ "n": 103,
+ "lang": "en",
+ "map": {
+  "Verben mit Dativ und Akkusativ": "Verbs with the Dativ and Akkusativ",
+  "Nachschlagen und trainieren": "Look up and practise",
+  "Diese Verben haben zwei Objekte: meistens eine <b>Person im Dativ</b> (wem?) und eine <b>Sache im Akkusativ</b> (was?). Bei zwei Nomen steht der Dativ zuerst. Ist ein Objekt ein Pronomen, steht das Pronomen vorne. Bei zwei Pronomen kommt der Akkusativ vor dem Dativ (Kapitel 22).": "These verbs have two objects: usually a <b>person in the Dativ</b> (wem?) and a <b>thing in the Akkusativ</b> (was?). With two nouns the Dativ comes first. If one object is a pronoun, the pronoun comes first. With two pronouns the Akkusativ comes before the Dativ (chapter 22).",
+  "Die Reihenfolge der Objekte": "The order of the objects",
+  "Kurz gesagt: Pronomen vor Nomen. Und bei zwei Pronomen erst Akkusativ, dann Dativ – wie in „Gib es mir!“": "In short: pronoun before noun. And with two pronouns first Akkusativ, then Dativ – as in „Gib es mir!“",
+  "Beispiel": "Example",
+  "zwei Nomen": "two nouns",
+  "Dativ als Pronomen": "Dativ as a pronoun",
+  "Akkusativ als Pronomen": "Akkusativ as a pronoun",
+  "zwei Pronomen": "two pronouns",
+  "Der Dativ kann fehlen": "The Dativ can be left out",
+  "Bei vielen Verben ist die Person im Dativ nicht nötig: {n:Ich} koche {a:eine Suppe}. Statt Dativ geht oft auch {e:für} + Akkusativ: Ich koche {a:für meine Freunde} eine Suppe. – Ich koche {d:meinen Freunden} eine Suppe.": "With many verbs the person in the Dativ is not necessary: {n:Ich} koche {a:eine Suppe}. Instead of the Dativ you can often use {e:für} + Akkusativ: Ich koche {a:für meine Freunde} eine Suppe. – Ich koche {d:meinen Freunden} eine Suppe.",
+  "Alle Verben": "All verbs",
+  "Wer? = Nominativ · Wem? = Dativ · Was? = Akkusativ. Tippe auf ein Verb, um es im Wörterbuch zu sehen.": "Wer? = Nominativ · Wem? = Dativ · Was? = Akkusativ. Tap a verb to see it in the dictionary.",
+  "Tippe auf die markierten Satzteile, bis die richtige Farbe erscheint. Bei „Neu“ kommen andere Sätze.": "Tap the highlighted parts of the sentence until the right colour appears. Press “New” to get different sentences.",
+  "Mit Pronomen": "With pronouns",
+  "Ersetze die markierten Teile durch Pronomen. Achte auf die Reihenfolge!": "Replace the highlighted parts with pronouns. Pay attention to the order!",
+  "Lernkarten": "Flashcards",
+  "Bilde einen Satz mit dem Verb – Wer? Wem? Was?": "Make a sentence with the verb – Wer? Wem? Was?"
+ }
+}

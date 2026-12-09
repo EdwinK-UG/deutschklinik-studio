@@ -1,0 +1,4888 @@
+{
+ "chapter": 94,
+ "level": "B2",
+ "lang": "de",
+ "title": "Konjunktiv II: würde-Form und einfache Formen",
+ "start": {
+  "title": "Der würde-Bus",
+  "text": "Konjunktiv II: würde + Infinitiv, einfache Formen und Passiv."
+ },
+ "lines": {
+  "e01": {
+   "who": "elisa",
+   "text": "Samstagvormittag auf dem Dorfplatz. Frau Adler schreibt für die Dorfzeitung. Heute macht sie eine kleine Umfrage.",
+   "audio": "audio/e01.mp3",
+   "hash": "e02c40f6355ff905"
+  },
+  "d01": {
+   "who": "adler",
+   "text": "Sepp, Anton, eine Frage für die Zeitung: Was {v:würdet} ihr {t:machen}, wenn ihr ein ganzes Jahr frei {v:hättet}?",
+   "audio": "audio/d01.mp3",
+   "hash": "142baa648c9f9b1b"
+  },
+  "o01": {
+   "who": "opa",
+   "text": "Ich? Ich {v:würde} mit einem Segelboot um die Welt {t:segeln}.",
+   "audio": "audio/o01.mp3",
+   "hash": "841591425bc11a85"
+  },
+  "a01": {
+   "who": "anton",
+   "text": "Und ich {v:hätte} endlich Zeit für meine Werkstatt. Ich {v:könnte} dir das Boot {t:bauen}.",
+   "audio": "audio/a01.mp3",
+   "hash": "343279dfec9f466b"
+  },
+  "o02": {
+   "who": "opa",
+   "text": "Na, das {v:wäre} was!",
+   "audio": "audio/o02.mp3",
+   "hash": "4f39e8d040c8f10f"
+  },
+  "e02": {
+   "who": "elisa",
+   "text": "Die beiden reden über Dinge, die nicht wirklich sind. Kein freies Jahr, kein Boot, keine Weltreise. Dafür gibt es den Konjunktiv II.",
+   "audio": "audio/e02.mp3",
+   "hash": "eee7478639b1f4bd"
+  },
+  "e03": {
+   "who": "elisa",
+   "text": "Mit ihm sprichst du über Träume und Gedankenspiele, und du klingst damit höflich. Du brauchst ihn beim Plaudern mit Freunden, im Vorstellungsgespräch und in der Zeitung, wenn es um Möglichkeiten geht.",
+   "audio": "audio/e03.mp3",
+   "hash": "e2b4b78904fba4f0"
+  },
+  "e04": {
+   "who": "elisa",
+   "text": "Eine Frage zum Nachdenken: Opa sagt ich würde segeln. Anton sagt aber nicht ich würde Zeit haben, sondern einfach ich hätte Zeit. Warum zwei verschiedene Formen? Behalte die Frage im Kopf.",
+   "audio": "audio/e04.mp3",
+   "hash": "a578e3c8aad6a92e"
+  },
+  "e05": {
+   "who": "elisa",
+   "text": "Opas Satz zeigt den Normalfall. Die passende Form von würde steht auf Position 2, der Infinitiv ganz am Ende. Zusammen bilden sie eine Klammer, wie bei den Modalverben. Dazwischen steht alles andere.",
+   "audio": "audio/e05.mp3",
+   "hash": "0edd0df329779a82"
+  },
+  "e06": {
+   "who": "elisa",
+   "text": "Würde ist übrigens selbst der Konjunktiv II von werden. Die Formen kennst du sicher: ich würde, du würdest, wir würden, ihr würdet.",
+   "audio": "audio/e06.mp3",
+   "hash": "d4b5097fcf631109"
+  },
+  "d02": {
+   "who": "adler",
+   "text": "Und ich {v:würde} mit dem Nachtzug nach Rom {t:fahren}.",
+   "audio": "audio/d02.mp3",
+   "hash": "43d02020e0218737"
+  },
+  "a02": {
+   "who": "anton",
+   "text": "Und du, Sepp, {v:würdest} jeden Morgen im Meer {t:schwimmen}.",
+   "audio": "audio/a02.mp3",
+   "hash": "56475994ba2e03f8"
+  },
+  "e07": {
+   "who": "elisa",
+   "text": "So bildest du den Konjunktiv II der Gegenwart für fast alle Verben: würde und der Infinitiv. Das ist der Normalfall.",
+   "audio": "audio/e07.mp3",
+   "hash": "14033132a5d64f43"
+  },
+  "e08": {
+   "who": "elisa",
+   "text": "Oft steckt so ein Traum in einem Satz mit wenn: Wenn ich ein Jahr frei {v:hätte}, {v:würde} ich um die Welt {t:segeln}. Beide Teile stehen im Konjunktiv II. Und nach dem Komma kommt sofort das Verb: hätte, Komma, würde ich.",
+   "audio": "audio/e08.mp3",
+   "hash": "92c832532f89ebc7"
+  },
+  "e09": {
+   "who": "elisa",
+   "text": "Und jetzt zu unserer Frage. Manche Verben fahren nicht mit dem würde-Bus. Sie haben ein eigenes, kurzes Wort. Das nennt man die einfache Form.",
+   "audio": "audio/e09.mp3",
+   "hash": "0471f008cad60d5d"
+  },
+  "e10": {
+   "who": "elisa",
+   "text": "Das gilt für sein und haben: ich wäre, ich hätte. Und für die Modalverben: ich könnte, ich müsste, ich dürfte. Bei wollen und sollen sieht die Form genauso aus wie das Präteritum: ich wollte, ich sollte.",
+   "audio": "audio/e10.mp3",
+   "hash": "db313c9a442a7131"
+  },
+  "e11": {
+   "who": "elisa",
+   "text": "Mit würde klingen diese Verben umständlich. Sag also: Wir {v:hätten} mehr Platz, nicht wir würden mehr Platz haben. Du {v:könntest} mitkommen. Ich {v:wäre} gern am Meer. Nur bei Wünschen mit gerne hört man manchmal auch: Ich würde gerne am Meer sein.",
+   "audio": "audio/e11.mp3",
+   "hash": "22d3f0a3f79bd5cb"
+  },
+  "e12": {
+   "who": "elisa",
+   "text": "Da ist auch die Antwort auf die Frage vom Anfang. Haben hat eine eigene Form. Darum sagt Anton ich {v:hätte} Zeit. Noch ein Detail zu wäre: Bei du und ihr darf das e fehlen. Du wärest oder du wärst, beides ist richtig.",
+   "audio": "audio/e12.mp3",
+   "hash": "6537eb038d95d7ce"
+  },
+  "e13": {
+   "who": "elisa",
+   "text": "Wie entsteht so eine Form? Schau mal in Frau Adlers Schreibmaschine. Du nimmst das Präteritum, zum Beispiel kam. Du hängst ein e an. Und aus a, o oder u wird meistens ein Umlaut: käme.",
+   "audio": "audio/e13.mp3",
+   "hash": "7633c596dc1a45ea"
+  },
+  "e14": {
+   "who": "elisa",
+   "text": "So wird aus war wäre, aus hatte hätte und aus ging ginge. Die Endungen sind immer dieselben, du siehst sie auf der Tafel: ich käme, du kämest, wir kämen.",
+   "audio": "audio/e14.mp3",
+   "hash": "4e9045ab654509a6"
+  },
+  "e15": {
+   "who": "elisa",
+   "text": "Jetzt tippt sie machte. Und? Nichts passiert. Bei regelmäßigen Verben sieht die einfache Form genauso aus wie das Präteritum. Niemand hört, dass du träumst. Darum nimmst du hier würde: Ich {v:würde} das {t:machen}.",
+   "audio": "audio/e15.mp3",
+   "hash": "7d99a81e2cab4e68"
+  },
+  "a03": {
+   "who": "anton",
+   "text": "Ohne Holz {v:gäbe} es kein Boot. Aber mit gutem Holz {v:ginge} das ganz schnell.",
+   "audio": "audio/a03.mp3",
+   "hash": "062b4fa6f78cc4cc"
+  },
+  "o03": {
+   "who": "opa",
+   "text": "Und mit dem Boot {v:käme} ich bis nach Afrika.",
+   "audio": "audio/o03.mp3",
+   "hash": "a3b0a5817f836389"
+  },
+  "e16": {
+   "who": "elisa",
+   "text": "Einige häufige Verben haben auch im Alltag eine einfache Form: ginge, käme, fände, bräuchte, bliebe. Bei ihnen sind beide Formen richtig: Das {v:ginge}, oder: Das {v:würde} {t:gehen}. Bei es gibt und bei wissen nimmst du aber fast immer die kurze Form: es {v:gäbe}, ich {v:wüsste}.",
+   "audio": "audio/e16.mp3",
+   "hash": "7d4e1acd75f34c74"
+  },
+  "e17": {
+   "who": "elisa",
+   "text": "Und dann gibt es alte Formen, wie im Museum: flöge, sänge, hülfe, zöge. Du findest sie in Romanen und Gedichten. Verstehen solltest du sie. Selbst sagst du aber: ich würde fliegen, ich würde singen.",
+   "audio": "audio/e17.mp3",
+   "hash": "74a5c617275908fc"
+  },
+  "d03": {
+   "who": "adler",
+   "text": "Und das ist meine Schlagzeile: Die Brücke {v:würde} schneller {t:gebaut}, wenn die Gemeinde mehr Geld {v:hätte}.",
+   "audio": "audio/d03.mp3",
+   "hash": "1e044bf962ec282a"
+  },
+  "e18": {
+   "who": "elisa",
+   "text": "Wer baut, ist hier egal. Es geht nur darum, was mit der Brücke passieren würde. Das ist Passiv. Im Konjunktiv II nimmst du dafür würde und das Partizip II.",
+   "audio": "audio/e18.mp3",
+   "hash": "c35dcb68159b19d1"
+  },
+  "e19": {
+   "who": "elisa",
+   "text": "Vergleich mal. Die Gemeinde {v:würde} die Brücke {t:bauen}: mit Infinitiv, das ist Aktiv. Die Brücke {v:würde} {t:gebaut}: mit Partizip, das ist Passiv. Du hörst auch die längere Form mit werden am Ende: Die Brücke {v:würde} schneller {t:gebaut werden}. Beides ist richtig.",
+   "audio": "audio/e19.mp3",
+   "hash": "90f4fecca8cb5303"
+  },
+  "a04": {
+   "who": "anton",
+   "text": "Und die Bänke am Brunnen {v:würden} endlich {t:gestrichen}.",
+   "audio": "audio/a04.mp3",
+   "hash": "862fb7b273bd3650"
+  },
+  "o04": {
+   "who": "opa",
+   "text": "Wenn ich ein Boot {e:haben würde}, {v:würde} ich jetzt nicht auf den Bus {t:warten}.",
+   "audio": "audio/o04.mp3",
+   "hash": "90a6b96d50331a5e"
+  },
+  "e20": {
+   "who": "elisa",
+   "text": "Fast, Opa. Haben hat sein eigenes Auto: Wenn ich ein Boot {v:hätte}, {v:würde} ich jetzt nicht {t:warten}.",
+   "audio": "audio/e20.mp3",
+   "hash": "0d0fe9e8774566d9"
+  },
+  "a05": {
+   "who": "anton",
+   "text": "Mit dem Boot {v:würde} ich viel schneller in Hamburg {t:kommen} {e:an}.",
+   "audio": "audio/a05.mp3",
+   "hash": "c80369cc67369137"
+  },
+  "e21": {
+   "who": "elisa",
+   "text": "Und ankommen ist ein trennbares Verb. Mit würde bleibt es zusammen, ganz am Ende: {v:würde} ich schneller {t:ankommen}.",
+   "audio": "audio/e21.mp3",
+   "hash": "46a5732c8026c5af"
+  },
+  "e22": {
+   "who": "elisa",
+   "text": "Mit dem Infinitiv baut die Brücke selbst. Im Passiv braucht würde das Partizip: Die Brücke {v:würde} schneller {t:gebaut}.",
+   "audio": "audio/e22.mp3",
+   "hash": "bbc93868d1903962"
+  },
+  "e23": {
+   "who": "elisa",
+   "text": "Zum Merken: Der würde-Bus nimmt fast alle Verben mit. Sein, haben und die Modalverben fahren immer im eigenen Auto: wäre, hätte, könnte, auch wollte und sollte. Und von allen anderen gilt: Wer genauso aussieht wie das Präteritum, steigt in den Bus.",
+   "audio": "audio/e23.mp3",
+   "hash": "a36416d4ec298aa8"
+  },
+  "e24": {
+   "who": "elisa",
+   "text": "Fassen wir zusammen. Erstens: Im Normalfall nimmst du würde und den Infinitiv, als Klammer. Zweitens: Sein, haben und die Modalverben haben eine einfache Form: wäre, hätte, könnte. Drittens: Die einfache Form kommt vom Präteritum, mit e und oft mit Umlaut. Bei regelmäßigen Verben sieht sie aus wie das Präteritum, dann nimm würde. Und viertens: Im Passiv sagst du würde und Partizip II.",
+   "audio": "audio/e24.mp3",
+   "hash": "14028429604659c4"
+  },
+  "e25": {
+   "who": "elisa",
+   "text": "Noch ein Bonus-Tipp. Ein Wort kennst du schon lange: ich möchte. Das ist eigentlich der Konjunktiv II von mögen. Aus mochte wird mit Umlaut und e: möchte. Darum klingt Ich {v:möchte} eine Brezel so höflich.",
+   "audio": "audio/e25.mp3",
+   "hash": "ee6024e7a1d18697"
+  },
+  "e26": {
+   "who": "elisa",
+   "text": "Bei Üben im Kapitel setzt du die richtigen Formen ein, und du bringst alte Formen in heutiges Deutsch. Mit Neu setzt du eine Übung zurück und versuchst es noch einmal. Unter Sprechen erzählst du laut von deinen Träumen: Wenn ich mehr Zeit {v:hätte}, {v:würde} ich Gitarre {t:lernen}.",
+   "audio": "audio/e26.mp3",
+   "hash": "ac52b3f78fc459c4"
+  },
+  "e27": {
+   "who": "elisa",
+   "text": "Aber zuerst tippst du auf Mitspielen. Anton baut Opas Traumboot, und jede richtige Antwort bringt ein neues Stück.",
+   "audio": "audio/e27.mp3",
+   "hash": "f2e69572504a6209"
+  },
+  "r01": {
+   "who": "anton",
+   "text": "Haben hat eine eigene Form, ohne würde: hätte. Und habe ist die Wirklichkeit, kein Traum.",
+   "audio": "audio/r01.mp3",
+   "hash": "3ffe5e3930ce9bca"
+  },
+  "r02": {
+   "who": "elisa",
+   "text": "Würde steht auf Position 2, der Infinitiv segeln ganz am Ende. Alles andere kommt in die Mitte.",
+   "audio": "audio/r02.mp3",
+   "hash": "71b398b07a398c5f"
+  },
+  "r03": {
+   "who": "adler",
+   "text": "Präteritum kam, dazu ein e. Und aus a wird ä: käme.",
+   "audio": "audio/r03.mp3",
+   "hash": "d9f541820e2e696c"
+  },
+  "r04": {
+   "who": "anton",
+   "text": "Baute klingt wie Präteritum. Da hört keiner den Traum. Bei regelmäßigen Verben nimmst du würde.",
+   "audio": "audio/r04.mp3",
+   "hash": "7489164de814ec16"
+  },
+  "r05": {
+   "who": "opa",
+   "text": "Modalverben nehmen kein würde. Und konnten ist Präteritum. Also: wir könnten.",
+   "audio": "audio/r05.mp3",
+   "hash": "7415be426e19728b"
+  },
+  "r06": {
+   "who": "elisa",
+   "text": "Bei gehen sind beide Formen richtig: Das ginge, oder: Das würde gehen.",
+   "audio": "audio/r06.mp3",
+   "hash": "88d5889e680a9f68"
+  },
+  "r07": {
+   "who": "opa",
+   "text": "Bei wissen nimmt man meistens die kurze Form. Also: du wüsstest. Wusstest ist Präteritum.",
+   "audio": "audio/r07.mp3",
+   "hash": "f1a44eff597a6c1e"
+  },
+  "r08": {
+   "who": "anton",
+   "text": "Mit bauen baut das Boot sich selbst. Im Passiv sagst du würde und Partizip: würde gebaut. Und wurde ist die Vergangenheit, kein Traum.",
+   "audio": "audio/r08.mp3",
+   "hash": "367ffee1dc92aa9e"
+  },
+  "r09": {
+   "who": "adler",
+   "text": "Nach dem Komma kommt sofort würde. Das Partizip gebaut steht ganz am Ende.",
+   "audio": "audio/r09.mp3",
+   "hash": "3310f6aac94b7541"
+  },
+  "r10": {
+   "who": "opa",
+   "text": "Flöge ist eine alte Form. Man liest sie nur noch. Heute sagst du würde, und fliegen kommt ans Ende.",
+   "audio": "audio/r10.mp3",
+   "hash": "9222f31d1886c1f6"
+  },
+  "i01": {
+   "who": "anton",
+   "text": "Auf geht's, Sepp! Hilfst du uns beim Traumboot?",
+   "audio": "audio/i01.mp3",
+   "hash": "7f5ee4bde7a6b5e3"
+  },
+  "ok1": {
+   "who": "anton",
+   "text": "Das sitzt.",
+   "audio": "audio/ok1.mp3",
+   "hash": "aaca2caa2fe58719"
+  },
+  "ok2": {
+   "who": "opa",
+   "text": "Wunderbar.",
+   "audio": "audio/ok2.mp3",
+   "hash": "a31997a11221580b"
+  },
+  "ok3": {
+   "who": "adler",
+   "text": "Genau richtig.",
+   "audio": "audio/ok3.mp3",
+   "hash": "0606caba3a58cae7"
+  },
+  "fin": {
+   "who": "anton",
+   "text": "Das Traumboot ist fertig. Danke fürs Mitspielen.",
+   "audio": "audio/fin.mp3",
+   "hash": "6ee1ab410dfb4305"
+  }
+ },
+ "strips": {
+  "segeln": [
+   [
+    "Ich",
+    "n",
+    "sub"
+   ],
+   [
+    "würde",
+    "v",
+    "verb"
+   ],
+   [
+    "mit einem Segelboot …",
+    "x",
+    "mid"
+   ],
+   [
+    "segeln.",
+    "t",
+    "end"
+   ]
+  ]
+ },
+ "boards": {
+  "e03": {
+   "title": "Konjunktiv II",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Träume",
+       "at": "Träume"
+      },
+      {
+       "t": "Was wäre, wenn …?",
+       "at": "Gedankenspiele"
+      },
+      {
+       "t": "höflich",
+       "at": "höflich"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Opa",
+        "Ich {k:würde} … {t:segeln}."
+       ]
+      },
+      {
+       "c": [
+        "Anton",
+        "Ich {k:hätte} Zeit."
+       ]
+      },
+      {
+       "c": [
+        "?",
+        "Warum zwei verschiedene Formen?"
+       ],
+       "at": "Warum"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "items": [
+    {
+     "strip": "segeln",
+     "steps": [
+      {
+       "at": "Position 2",
+       "mark": "verb",
+       "label": "Position 2"
+      },
+      {
+       "at": "ganz am Ende",
+       "mark": "end",
+       "label": "Ende"
+      },
+      {
+       "at": "Klammer",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{k:würde} = Konjunktiv II von werden",
+       "at": "werden"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "ich {k:würde} · du {k:würdest} · er/sie/es {k:würde} · wir {k:würden} · ihr {k:würdet}",
+       "at": "Formen"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Wenn ich ein Jahr frei {k:hätte}, {k:würde} ich {t:segeln}."
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "beide Teile: Konjunktiv II",
+       "at": "Beide Teile"
+      },
+      {
+       "t": "Komma – Verb",
+       "at": "Komma"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "Konjunktiv II",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "die einfache Form",
+       "at": "kurzes Wort"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "sein / haben",
+        "{k:wäre} · {k:hätte}"
+       ],
+       "at": "sein und haben"
+      },
+      {
+       "c": [
+        "Modalverben",
+        "{k:könnte} · {k:müsste} · {k:dürfte}"
+       ],
+       "at": "Modalverben"
+      },
+      {
+       "c": [
+        "wollen / sollen",
+        "{k:wollte} · {k:sollte} (wie Präteritum)"
+       ],
+       "at": "wollen"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "wir würden mehr Platz haben (umständlich)"
+       ],
+       "at": "umständlich"
+      },
+      {
+       "c": [
+        "✓",
+        "Wir {k:hätten} mehr Platz."
+       ],
+       "at": "Wir hätten"
+      },
+      {
+       "c": [
+        "✓",
+        "Du {k:könntest} mitkommen. · Ich {k:wäre} gern am Meer."
+       ],
+       "at": "mitkommen"
+      },
+      {
+       "c": [
+        "Info",
+        "Ich {k:würde} gerne am Meer sein."
+       ],
+       "at": "gerne"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Ich {k:hätte} Zeit.",
+        "haben → eigene Form"
+       ],
+       "at": "Antwort"
+      },
+      {
+       "c": [
+        "wäre",
+        "du {k:wär(e)st} · ihr {k:wär(e)t}"
+       ],
+       "at": "das e"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "kam",
+       "to": "{k:käme}",
+       "toAt": "Umlaut",
+       "fx": "grow"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "title": "So entsteht die einfache Form",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Infinitiv",
+        "Präteritum",
+        "Konjunktiv II"
+       ]
+      },
+      {
+       "c": [
+        "sein",
+        "war",
+        "{k:wäre}"
+       ],
+       "at": "war"
+      },
+      {
+       "c": [
+        "haben",
+        "hatte",
+        "{k:hätte}"
+       ],
+       "at": "hatte"
+      },
+      {
+       "c": [
+        "gehen",
+        "ging",
+        "{k:ginge}"
+       ],
+       "at": "ging"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "-e · -est · -e · -en · -et · -en",
+       "at": "Endungen"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Regelmäßige Verben: gleich wie Präteritum",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "machte",
+       "to": "machte",
+       "toAt": "regelmäßigen",
+       "twin": "= Präteritum",
+       "twinAt": "Präteritum",
+       "fx": "flip"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "→ Ich {k:würde} das {t:machen}.",
+       "at": "Darum"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "gehen → {k:ginge} · kommen → {k:käme} · finden → {k:fände} · brauchen → {k:bräuchte} · bleiben → {k:bliebe}",
+       "at": "ginge"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "es gibt → {k:gäbe} · wissen → {k:wüsste} (fast immer kurz)",
+       "at": "es gibt"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "flöge → {k:würde} fliegen · sänge → {k:würde} singen · hülfe → {k:würde} helfen",
+       "at": "Selbst sagst du"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "title": "Passiv im Konjunktiv II",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Passiv: {k:würde} + {t:Partizip II}",
+       "at": "Passiv"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Aktiv",
+        "Die Gemeinde {k:würde} die Brücke {t:bauen}."
+       ],
+       "at": "Aktiv"
+      },
+      {
+       "c": [
+        "Passiv",
+        "Die Brücke {k:würde} {t:gebaut}."
+       ],
+       "at": "Passiv"
+      },
+      {
+       "c": [
+        "auch",
+        "Die Brücke {k:würde} schneller {t:gebaut werden}."
+       ],
+       "at": "längere Form"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Wenn ich ein Boot {e:haben würde} …",
+       "to": "✓ Wenn ich ein Boot {k:hätte} …",
+       "toAt": "eigenes Auto",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ … würde ich schneller {e:kommen an}",
+       "to": "✓ … {k:würde} ich schneller {t:ankommen}",
+       "toAt": "trennbares",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Die Brücke würde schneller {e:bauen}.",
+       "to": "✓ Die Brücke {k:würde} schneller {t:gebaut}.",
+       "toAt": "Partizip",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Bus",
+        "Der würde-Bus nimmt fast alle mit."
+       ],
+       "at": "Bus"
+      },
+      {
+       "c": [
+        "Auto",
+        "sein · haben · Modalverben: {k:wäre}, {k:hätte}, {k:könnte}"
+       ],
+       "at": "eigenen Auto"
+      },
+      {
+       "c": [
+        "Tipp",
+        "sieht aus wie Präteritum? → Bus!"
+       ],
+       "at": "Präteritum"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "title": "Zusammenfassung",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "Normalfall: {k:würde} … {t:Infinitiv} – Klammer"
+       ],
+       "at": "Erstens"
+      },
+      {
+       "c": [
+        "2",
+        "sein, haben, Modalverben: {k:wäre} · {k:hätte} · {k:könnte}"
+       ],
+       "at": "Zweitens"
+      },
+      {
+       "c": [
+        "3",
+        "Präteritum + e + Umlaut · regelmäßig → {k:würde}"
+       ],
+       "at": "Drittens"
+      },
+      {
+       "c": [
+        "4",
+        "Passiv: {k:würde} … {t:Partizip II}"
+       ],
+       "at": "viertens"
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "title": "Bonus-Tipp: mögen → möchte",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "mögen → mochte",
+       "to": "{k:möchte}",
+       "toAt": "Umlaut",
+       "fx": "grow"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Ich {k:möchte} eine Brezel, bitte.",
+       "at": "Brezel"
+      }
+     ]
+    }
+   ]
+  },
+  "e26": {
+   "title": "So übst du weiter",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · Neu",
+       "at": "Üben"
+      },
+      {
+       "t": "Sprechen",
+       "at": "Sprechen"
+      }
+     ]
+    }
+   ]
+  },
+  "e27": {
+   "title": "So übst du weiter",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Mitspielen",
+       "at": "Mitspielen"
+      },
+      {
+       "t": "Üben · Neu"
+      },
+      {
+       "t": "Sprechen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "parts": {
+  "choice": "Tippe die passende Antwort an.",
+  "act": "Tippe an und schau, was passiert.",
+  "order": "Tippe die Teile in der richtigen Reihenfolge an.",
+  "type": "Schreib den Satz."
+ },
+ "why": {
+  "first": "Schau auf den Anfang.",
+  "mid": "Schau auf die Wortstellung.",
+  "form": "Schau auf die Wortstellung.",
+  "type": "Schau dir die Aufgabe und deinen Satz noch einmal an.",
+  "t_end": "Schau auf das Satzende.",
+  "v_1": "Schau auf das Verb.",
+  "v_2": "Schau auf das Verb.",
+  "caps": "Fast! Schau auf die großen und kleinen Buchstaben."
+ },
+ "practice": [
+  {
+   "src": "p01",
+   "react": [
+    "r01"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "Anton: „Wenn ich mehr Zeit ___, würde ich das Boot in einem Monat bauen.“",
+   "q": "Anton: „Wenn ich mehr Zeit ___, würde ich das Boot in einem Monat bauen.“",
+   "options": [
+    "hätte",
+    "haben würde",
+    "habe"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Haben hat eine eigene Form, ohne würde: hätte. Und habe ist die Wirklichkeit, kein Traum.",
+    "1": "Haben hat eine eigene Form, ohne würde: hätte. Und habe ist die Wirklichkeit, kein Traum.",
+    "2": "Haben hat eine eigene Form, ohne würde: hätte. Und habe ist die Wirklichkeit, kein Traum."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     },
+     {
+      "prop": {
+       "bframe": {
+        "thing": "bootgeruest",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.1,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -0.65,
+        "y": 0.32,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "opa": "cheer"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badp": {
+         "thing": "brett",
+         "x": -0.65,
+         "y": 1.25,
+         "d": 0.2,
+         "s": 0.65,
+         "rot": 0.2
+        }
+       }
+      },
+      {
+       "move": {
+        "badp": {
+         "x": -0.85,
+         "y": 0.38,
+         "rot": 1.2,
+         "arc": 0.2,
+         "dur": 0.65
+        }
+       }
+      },
+      {
+       "wait": 0.7
+      },
+      {
+       "sfx": "splash"
+      },
+      {
+       "prop": {
+        "badp": null
+       }
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p02",
+   "react": [
+    "r02"
+   ],
+   "part": "order",
+   "kind": "order",
+   "cue": "Opa träumt. Bau seinen Satz.",
+   "tiles": [
+    "Ich",
+    "würde",
+    "jeden Sommer",
+    "mit dem Boot",
+    "segeln"
+   ],
+   "roles": [
+    "n",
+    "v",
+    "x",
+    "x",
+    "t"
+   ],
+   "seats": [
+    "1",
+    "2",
+    "",
+    "",
+    ""
+   ],
+   "first": 0,
+   "ok": [
+    "Ich würde jeden Sommer mit dem Boot segeln",
+    "Ich würde mit dem Boot jeden Sommer segeln"
+   ],
+   "end": ".",
+   "why": {
+    "first": "Würde steht auf Position 2, der Infinitiv segeln ganz am Ende. Alles andere kommt in die Mitte.",
+    "mid": "Würde steht auf Position 2, der Infinitiv segeln ganz am Ende. Alles andere kommt in die Mitte.",
+    "t_end": "Würde steht auf Position 2, der Infinitiv segeln ganz am Ende. Alles andere kommt in die Mitte.",
+    "v_1": "Würde steht auf Position 2, der Infinitiv segeln ganz am Ende. Alles andere kommt in die Mitte.",
+    "v_2": "Würde steht auf Position 2, der Infinitiv segeln ganz am Ende. Alles andere kommt in die Mitte."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     },
+     {
+      "prop": {
+       "bframe": {
+        "thing": "bootgeruest",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.1,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -0.65,
+        "y": 0.32,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "bplanks": {
+        "thing": "bootplanken",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.09,
+        "s": 0.8,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "opa": "cheer"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badp": {
+         "thing": "brett",
+         "x": -0.65,
+         "y": 1.25,
+         "d": 0.2,
+         "s": 0.65,
+         "rot": 0.2
+        }
+       }
+      },
+      {
+       "move": {
+        "badp": {
+         "x": -0.85,
+         "y": 0.38,
+         "rot": 1.2,
+         "arc": 0.2,
+         "dur": 0.65
+        }
+       }
+      },
+      {
+       "wait": 0.7
+      },
+      {
+       "sfx": "splash"
+      },
+      {
+       "prop": {
+        "badp": null
+       }
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p03",
+   "react": [
+    "r03"
+   ],
+   "part": "type",
+   "kind": "type",
+   "cue": "Frau Adlers Schreibmaschine: Präteritum kam → Konjunktiv II, einfache Form? „Mit dem Boot ___ ich bis nach Afrika.“",
+   "ok": [
+    "käme"
+   ],
+   "end": "",
+   "hint": "Präteritum kam, dazu ein e. Und aus a wird ä: käme.",
+   "why": {
+    "type": "Präteritum kam, dazu ein e. Und aus a wird ä: käme."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     },
+     {
+      "prop": {
+       "bframe": {
+        "thing": "bootgeruest",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.1,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bplanks": {
+        "thing": "bootplanken",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.09,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -0.65,
+        "y": 0.32,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "opa": "cheer"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badp": {
+         "thing": "brett",
+         "x": -0.65,
+         "y": 1.25,
+         "d": 0.2,
+         "s": 0.65,
+         "rot": 0.2
+        }
+       }
+      },
+      {
+       "move": {
+        "badp": {
+         "x": -0.85,
+         "y": 0.38,
+         "rot": 1.2,
+         "arc": 0.2,
+         "dur": 0.65
+        }
+       }
+      },
+      {
+       "wait": 0.7
+      },
+      {
+       "sfx": "splash"
+      },
+      {
+       "prop": {
+        "badp": null
+       }
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p04",
+   "react": [
+    "r04"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "Anton: „Ein Boot aus Pappe? ___“",
+   "q": "Anton: „Ein Boot aus Pappe? ___“",
+   "options": [
+    "Das baute ich nie.",
+    "Das würde ich nie bauen."
+   ],
+   "right": 1,
+   "why": {
+    "0": "Baute klingt wie Präteritum. Da hört keiner den Traum. Bei regelmäßigen Verben nimmst du würde.",
+    "1": "Baute klingt wie Präteritum. Da hört keiner den Traum. Bei regelmäßigen Verben nimmst du würde."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     },
+     {
+      "prop": {
+       "bframe": {
+        "thing": "bootgeruest",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.1,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bplanks": {
+        "thing": "bootplanken",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.09,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -0.65,
+        "y": 0.32,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "opa": "cheer"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badp": {
+         "thing": "brett",
+         "x": -0.65,
+         "y": 1.25,
+         "d": 0.2,
+         "s": 0.65,
+         "rot": 0.2
+        }
+       }
+      },
+      {
+       "move": {
+        "badp": {
+         "x": -0.85,
+         "y": 0.38,
+         "rot": 1.2,
+         "arc": 0.2,
+         "dur": 0.65
+        }
+       }
+      },
+      {
+       "wait": 0.7
+      },
+      {
+       "sfx": "splash"
+      },
+      {
+       "prop": {
+        "badp": null
+       }
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p05",
+   "react": [
+    "r05"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "Opa: „Mit dem Boot ___ wir jeden Tag zur Insel fahren.“",
+   "q": "Opa: „Mit dem Boot ___ wir jeden Tag zur Insel fahren.“",
+   "options": [
+    "könnten",
+    "würden können",
+    "konnten"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Modalverben nehmen kein würde. Und konnten ist Präteritum. Also: wir könnten.",
+    "1": "Modalverben nehmen kein würde. Und konnten ist Präteritum. Also: wir könnten.",
+    "2": "Modalverben nehmen kein würde. Und konnten ist Präteritum. Also: wir könnten."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     },
+     {
+      "prop": {
+       "bframe": {
+        "thing": "bootgeruest",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.1,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bplanks": {
+        "thing": "bootplanken",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.09,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -0.65,
+        "y": 0.32,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "bmast": {
+        "thing": "bootmast",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.08,
+        "s": 0.8,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "opa": "cheer"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badp": {
+         "thing": "brett",
+         "x": -0.65,
+         "y": 1.25,
+         "d": 0.2,
+         "s": 0.65,
+         "rot": 0.2
+        }
+       }
+      },
+      {
+       "move": {
+        "badp": {
+         "x": -0.85,
+         "y": 0.38,
+         "rot": 1.2,
+         "arc": 0.2,
+         "dur": 0.65
+        }
+       }
+      },
+      {
+       "wait": 0.7
+      },
+      {
+       "sfx": "splash"
+      },
+      {
+       "prop": {
+        "badp": null
+       }
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p06",
+   "react": [
+    "r06"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "Anton fragt: „Morgen um acht weiterbauen?“ Opa: „Ja, das ___.“",
+   "q": "Anton fragt: „Morgen um acht weiterbauen?“ Opa: „Ja, das ___.“",
+   "options": [
+    "ginge",
+    "würde gehen",
+    "beides ist richtig"
+   ],
+   "right": 2,
+   "why": {
+    "0": "Bei gehen sind beide Formen richtig: Das ginge, oder: Das würde gehen.",
+    "1": "Bei gehen sind beide Formen richtig: Das ginge, oder: Das würde gehen.",
+    "2": "Bei gehen sind beide Formen richtig: Das ginge, oder: Das würde gehen."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     },
+     {
+      "prop": {
+       "bframe": {
+        "thing": "bootgeruest",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.1,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bplanks": {
+        "thing": "bootplanken",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.09,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bmast": {
+        "thing": "bootmast",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.08,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -0.65,
+        "y": 0.32,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "opa": "cheer"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badp": {
+         "thing": "brett",
+         "x": -0.65,
+         "y": 1.25,
+         "d": 0.2,
+         "s": 0.65,
+         "rot": 0.2
+        }
+       }
+      },
+      {
+       "move": {
+        "badp": {
+         "x": -0.85,
+         "y": 0.38,
+         "rot": 1.2,
+         "arc": 0.2,
+         "dur": 0.65
+        }
+       }
+      },
+      {
+       "wait": 0.7
+      },
+      {
+       "sfx": "splash"
+      },
+      {
+       "prop": {
+        "badp": null
+       }
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p07",
+   "react": [
+    "r07"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "Opa zu Anton: „Wenn du Seemann wärst, ___ du, wie man ein Segel näht.“",
+   "q": "Opa zu Anton: „Wenn du Seemann wärst, ___ du, wie man ein Segel näht.“",
+   "options": [
+    "wüsstest",
+    "würdest wissen",
+    "wusstest"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Bei wissen nimmt man meistens die kurze Form. Also: du wüsstest. Wusstest ist Präteritum.",
+    "1": "Bei wissen nimmt man meistens die kurze Form. Also: du wüsstest. Wusstest ist Präteritum.",
+    "2": "Bei wissen nimmt man meistens die kurze Form. Also: du wüsstest. Wusstest ist Präteritum."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     },
+     {
+      "prop": {
+       "bframe": {
+        "thing": "bootgeruest",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.1,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bplanks": {
+        "thing": "bootplanken",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.09,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bmast": {
+        "thing": "bootmast",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.08,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -0.65,
+        "y": 0.32,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "bsail": {
+        "thing": "bootsegel",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.07,
+        "s": 0.8,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "opa": "cheer"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badp": {
+         "thing": "brett",
+         "x": -0.65,
+         "y": 1.25,
+         "d": 0.2,
+         "s": 0.65,
+         "rot": 0.2
+        }
+       }
+      },
+      {
+       "move": {
+        "badp": {
+         "x": -0.85,
+         "y": 0.38,
+         "rot": 1.2,
+         "arc": 0.2,
+         "dur": 0.65
+        }
+       }
+      },
+      {
+       "wait": 0.7
+      },
+      {
+       "sfx": "splash"
+      },
+      {
+       "prop": {
+        "badp": null
+       }
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p08",
+   "react": [
+    "r08"
+   ],
+   "part": "act",
+   "kind": "choice",
+   "cue": "„Das Boot ___ schneller ___, wenn wir mehr Holz hätten.“",
+   "q": "„Das Boot ___ schneller ___, wenn wir mehr Holz hätten.“",
+   "options": [
+    "würde … gebaut",
+    "würde … bauen",
+    "wurde … gebaut"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Mit bauen baut das Boot sich selbst. Im Passiv sagst du würde und Partizip: würde gebaut. Und wurde ist die Vergangenheit, kein Traum.",
+    "1": "Mit bauen baut das Boot sich selbst. Im Passiv sagst du würde und Partizip: würde gebaut. Und wurde ist die Vergangenheit, kein Traum.",
+    "2": "Mit bauen baut das Boot sich selbst. Im Passiv sagst du würde und Partizip: würde gebaut. Und wurde ist die Vergangenheit, kein Traum."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     },
+     {
+      "prop": {
+       "bframe": {
+        "thing": "bootgeruest",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.1,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bplanks": {
+        "thing": "bootplanken",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.09,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bmast": {
+        "thing": "bootmast",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.08,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bsail": {
+        "thing": "bootsegel",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.07,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -0.65,
+        "y": 0.32,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "flt": {
+        "thing": "brett",
+        "x": -1.9000000000000001,
+        "y": 1.25,
+        "d": 0.1,
+        "s": 0.75,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "move": {
+       "flt": {
+        "x": -0.65,
+        "y": 1.38,
+        "arc": 0.25,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.75
+     },
+     {
+      "pop": [
+       "flt"
+      ]
+     },
+     {
+      "prop": {
+       "bplanks": {
+        "thing": "bootplanken",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.09,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bmast": {
+        "thing": "bootmast",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.08,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bsail": {
+        "thing": "bootsegel",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.07,
+        "s": 0.8,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "trig": {
+       "opa": "cheer"
+      }
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "selfh": {
+         "thing": "hobel",
+         "x": -1,
+         "y": 1.38,
+         "d": 0.15,
+         "s": 1.2
+        }
+       }
+      },
+      {
+       "move": {
+        "selfh": {
+         "x": -0.30000000000000004,
+         "rot": 0.25,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "move": {
+        "selfh": {
+         "x": -1,
+         "rot": -0.25,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "trig": {
+        "anton": "think"
+       }
+      },
+      {
+       "prop": {
+        "selfh": null
+       }
+      }
+     ],
+     "2": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "cal": {
+         "thing": "kalender",
+         "x": -0.65,
+         "y": 1.48,
+         "d": 0.15,
+         "s": 1.2,
+         "tone": "sepia"
+        }
+       }
+      },
+      {
+       "move": {
+        "cal": {
+         "rot": -0.35,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.7
+      },
+      {
+       "prop": {
+        "cal": null
+       }
+      }
+     ],
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badp": {
+         "thing": "brett",
+         "x": -0.65,
+         "y": 1.25,
+         "d": 0.2,
+         "s": 0.65,
+         "rot": 0.2
+        }
+       }
+      },
+      {
+       "move": {
+        "badp": {
+         "x": -0.85,
+         "y": 0.38,
+         "rot": 1.2,
+         "arc": 0.2,
+         "dur": 0.65
+        }
+       }
+      },
+      {
+       "wait": 0.7
+      },
+      {
+       "sfx": "splash"
+      },
+      {
+       "prop": {
+        "badp": null
+       }
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p09",
+   "react": [
+    "r09"
+   ],
+   "part": "order",
+   "kind": "order",
+   "cue": "Frau Adlers Schlagzeile. Bau den Satz.",
+   "tiles": [
+    "Wenn die Gemeinde mehr Geld hätte,",
+    "würde",
+    "die Brücke",
+    "schneller",
+    "gebaut"
+   ],
+   "roles": [
+    "x",
+    "v",
+    "n",
+    "x",
+    "t"
+   ],
+   "seats": [
+    "1",
+    "2",
+    "",
+    "",
+    ""
+   ],
+   "first": 0,
+   "ok": [
+    "Wenn die Gemeinde mehr Geld hätte, würde die Brücke schneller gebaut"
+   ],
+   "end": ".",
+   "why": {
+    "first": "Nach dem Komma kommt sofort würde. Das Partizip gebaut steht ganz am Ende.",
+    "mid": "Nach dem Komma kommt sofort würde. Das Partizip gebaut steht ganz am Ende.",
+    "t_end": "Nach dem Komma kommt sofort würde. Das Partizip gebaut steht ganz am Ende.",
+    "v_1": "Nach dem Komma kommt sofort würde. Das Partizip gebaut steht ganz am Ende.",
+    "v_2": "Nach dem Komma kommt sofort würde. Das Partizip gebaut steht ganz am Ende."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     },
+     {
+      "prop": {
+       "bframe": {
+        "thing": "bootgeruest",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.1,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bplanks": {
+        "thing": "bootplanken",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.09,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bmast": {
+        "thing": "bootmast",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.08,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bsail": {
+        "thing": "bootsegel",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.07,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -0.65,
+        "y": 0.32,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "bflag": {
+        "thing": "bootflagge",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.06,
+        "s": 0.8,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "opa": "cheer"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badp": {
+         "thing": "brett",
+         "x": -0.65,
+         "y": 1.25,
+         "d": 0.2,
+         "s": 0.65,
+         "rot": 0.2
+        }
+       }
+      },
+      {
+       "move": {
+        "badp": {
+         "x": -0.85,
+         "y": 0.38,
+         "rot": 1.2,
+         "arc": 0.2,
+         "dur": 0.65
+        }
+       }
+      },
+      {
+       "wait": 0.7
+      },
+      {
+       "sfx": "splash"
+      },
+      {
+       "prop": {
+        "badp": null
+       }
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p10",
+   "react": [
+    "r10"
+   ],
+   "part": "type",
+   "kind": "type",
+   "cue": "Ein altes Gedicht: „Ich flöge mit dir übers Meer.“ Sag es in heutigem Deutsch, mit würde.",
+   "ok": [
+    "Ich würde mit dir übers Meer fliegen",
+    "Ich würde mit dir über das Meer fliegen"
+   ],
+   "end": ".",
+   "hint": "Flöge ist eine alte Form. Man liest sie nur noch. Heute sagst du würde, und fliegen kommt ans Ende.",
+   "why": {
+    "type": "Flöge ist eine alte Form. Man liest sie nur noch. Heute sagst du würde, und fliegen kommt ans Ende."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     },
+     {
+      "prop": {
+       "bframe": {
+        "thing": "bootgeruest",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.1,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bplanks": {
+        "thing": "bootplanken",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.09,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bmast": {
+        "thing": "bootmast",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.08,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bsail": {
+        "thing": "bootsegel",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.07,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "bflag": {
+        "thing": "bootflagge",
+        "x": -0.65,
+        "y": 1.48,
+        "d": -0.06,
+        "s": 0.8,
+        "tone": "wish"
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -0.65,
+        "y": 0.32,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "opa": "cheer"
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "prop": {
+       "pslot": null,
+       "pans": null,
+       "badp": null,
+       "flt": null,
+       "selfh": null,
+       "cal": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badp": {
+         "thing": "brett",
+         "x": -0.65,
+         "y": 1.25,
+         "d": 0.2,
+         "s": 0.65,
+         "rot": 0.2
+        }
+       }
+      },
+      {
+       "move": {
+        "badp": {
+         "x": -0.85,
+         "y": 0.38,
+         "rot": 1.2,
+         "arc": 0.2,
+         "dur": 0.65
+        }
+       }
+      },
+      {
+       "wait": 0.7
+      },
+      {
+       "sfx": "splash"
+      },
+      {
+       "prop": {
+        "badp": null
+       }
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "acts": [
+  {
+   "name": "Was wäre, wenn …?",
+   "cast": [
+    "adler",
+    "opa",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -1.85,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": -1.15,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": 0.25,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": false,
+       "anton": false,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       -0.8,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "lambHop": 0
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "thing": "haltestelle",
+        "x": -2.45,
+        "y": 1,
+        "d": -0.35,
+        "s": 1
+       },
+       "fount": {
+        "thing": "brunnen",
+        "x": -0.85,
+        "y": 0,
+        "d": -0.85,
+        "s": 0.95
+       },
+       "table": {
+        "thing": "zeitungstisch",
+        "x": 0.55,
+        "y": 0,
+        "d": 0.25,
+        "s": 0.95
+       },
+       "sign": {
+        "word": "Dorfzeitung: Was wäre, wenn …?",
+        "look": "paper",
+        "x": -0.45000000000000007,
+        "y": 0.25,
+        "d": 0.45,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "adler": "point"
+      }
+     },
+     {
+      "say": "d01"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "sign": null
+      }
+     },
+     {
+      "face": {
+       "opa": "smile"
+      }
+     },
+     {
+      "line": {
+       "id": "o01",
+       "kind": "wish",
+       "pic": "segelboot"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "bframe": {
+        "thing": "bootgeruest",
+        "x": -0.8499999999999999,
+        "y": 1.95,
+        "d": 0.05,
+        "s": 0.55,
+        "tone": "wish",
+        "bob": 0.03
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "bauen",
+        {
+         "move": {
+          "bframe": {
+           "glow": 1,
+           "dur": 0.6
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "a01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "opa": "laugh"
+      }
+     },
+     {
+      "say": "o02"
+     }
+    ],
+    [
+     {
+      "bubble": "pop"
+     },
+     {
+      "pop": [
+       "bframe"
+      ]
+     },
+     {
+      "calm": [
+       "opa"
+      ]
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Der Normalfall: würde + Infinitiv",
+   "cast": [
+    "adler",
+    "opa",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -1.85,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": -1.15,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": 0.25,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": false,
+       "anton": false,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       -0.8,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "lambHop": 0
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "thing": "haltestelle",
+        "x": -2.45,
+        "y": 1,
+        "d": -0.35,
+        "s": 1
+       },
+       "fount": {
+        "thing": "brunnen",
+        "x": -0.85,
+        "y": 0,
+        "d": -0.85,
+        "s": 0.95
+       },
+       "table": {
+        "thing": "zeitungstisch",
+        "x": 0.55,
+        "y": 0,
+        "d": 0.25,
+        "s": 0.95
+       },
+       "p0": {
+        "word": "Ich",
+        "look": "wood",
+        "x": -2.623,
+        "y": 0.16,
+        "d": 0.45,
+        "s": 0.85,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "p1": {
+        "word": "{k:würde}",
+        "look": "wood",
+        "x": -1.827,
+        "y": 0.16,
+        "d": 0.45,
+        "s": 0.85,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 0
+       },
+       "p2": {
+        "word": "… um die Welt",
+        "look": "wood",
+        "x": -0.495,
+        "y": 0.16,
+        "d": 0.45,
+        "s": 0.85,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "p3": {
+        "word": "{t:segeln}.",
+        "look": "wood",
+        "x": 0.866,
+        "y": 0.16,
+        "d": 0.45,
+        "s": 0.85,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 0
+       },
+       "bus": {
+        "thing": "wuerdebus",
+        "x": -2.3,
+        "y": 0.65,
+        "d": -0.5,
+        "s": 0.85,
+        "alpha": 1
+       },
+       "bplate": {
+        "word": "{k:würde}",
+        "look": "paper",
+        "x": -2.3,
+        "y": 0.72,
+        "d": -0.45,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Position 2",
+        {
+         "move": {
+          "bus": {
+           "x": -1.827,
+           "dur": 0.8
+          },
+          "bplate": {
+           "x": -1.827,
+           "dur": 0.8
+          },
+          "p1": {
+           "alpha": 1,
+           "glow": 0.8,
+           "dur": 0.4
+          }
+         }
+        }
+       ],
+       [
+        "Position 2",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "ganz am Ende",
+        {
+         "move": {
+          "bus": {
+           "x": 0.866,
+           "dur": 0.8
+          },
+          "bplate": {
+           "x": 0.866,
+           "dur": 0.8
+          },
+          "p3": {
+           "alpha": 1,
+           "glow": 0.8,
+           "dur": 0.4
+          }
+         }
+        }
+       ],
+       [
+        "ganz am Ende",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "p0": null,
+       "p1": null,
+       "p2": null,
+       "p3": null,
+       "bus": null,
+       "bplate": null
+      }
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "face": {
+       "adler": "smile"
+      }
+     },
+     {
+      "line": {
+       "id": "d02",
+       "kind": "wish",
+       "pic": "nachtzug"
+      }
+     }
+    ],
+    [
+     {
+      "bubble": "pop"
+     },
+     {
+      "calm": [
+       "adler"
+      ]
+     },
+     {
+      "cues": [
+       [
+        "schwimmen",
+        {
+         "trig": {
+          "opa": "think"
+         }
+        }
+       ],
+       [
+        "schwimmen",
+        {
+         "face": {
+          "opa": "sad"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "a02",
+       "kind": "wish",
+       "pic": "badeanzug"
+      }
+     }
+    ],
+    [
+     {
+      "bubble": "pop"
+     },
+     {
+      "calm": [
+       "opa"
+      ]
+     },
+     {
+      "say": "e07"
+     }
+    ],
+    [
+     {
+      "say": "e08"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "wäre, hätte, könnte: die einfachen Formen",
+   "cast": [
+    "adler",
+    "opa",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -1.85,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": -1.15,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": 0.25,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": false,
+       "anton": false,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       -0.8,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "lambHop": 0
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "thing": "haltestelle",
+        "x": -2.45,
+        "y": 1,
+        "d": -0.35,
+        "s": 1
+       },
+       "fount": {
+        "thing": "brunnen",
+        "x": -0.85,
+        "y": 0,
+        "d": -0.85,
+        "s": 0.95
+       },
+       "table": {
+        "thing": "zeitungstisch",
+        "x": 0.55,
+        "y": 0,
+        "d": 0.25,
+        "s": 0.95
+       },
+       "bus": {
+        "thing": "wuerdebus",
+        "x": -2.4000000000000004,
+        "y": 0.65,
+        "d": -0.5,
+        "s": 0.85,
+        "alpha": 1
+       },
+       "bplate": {
+        "word": "{k:würde}",
+        "look": "paper",
+        "x": -2.4000000000000004,
+        "y": 0.72,
+        "d": -0.45,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "v0": {
+        "word": "sein",
+        "look": "paper",
+        "x": -2.05,
+        "y": 0.92,
+        "d": 0.45,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "v1": {
+        "word": "haben",
+        "look": "paper",
+        "x": -0.8,
+        "y": 0.92,
+        "d": 0.45,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "v2": {
+        "word": "können",
+        "look": "paper",
+        "x": 0.44999999999999996,
+        "y": 0.92,
+        "d": 0.45,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "kurzes Wort",
+        {
+         "move": {
+          "bus": {
+           "x": 2.4000000000000004,
+           "alpha": 0,
+           "dur": 1
+          },
+          "bplate": {
+           "x": 2.4000000000000004,
+           "alpha": 0,
+           "dur": 1
+          }
+         }
+        }
+       ],
+       [
+        "kurzes Wort",
+        {
+         "prop": {
+          "c0": {
+           "thing": "lilaauto",
+           "x": -2.05,
+           "y": 0,
+           "d": -0.35,
+           "s": 0.82,
+           "alpha": 0
+          },
+          "c1": {
+           "thing": "lilaauto",
+           "x": -0.8,
+           "y": 0,
+           "d": -0.35,
+           "s": 0.82,
+           "alpha": 0
+          },
+          "c2": {
+           "thing": "lilaauto",
+           "x": 0.44999999999999996,
+           "y": 0,
+           "d": -0.35,
+           "s": 0.82,
+           "alpha": 0
+          },
+          "cp0": {
+           "word": "{k:wäre}",
+           "look": "paper",
+           "x": -2.05,
+           "y": 0.22,
+           "d": 0.45,
+           "s": 0.78,
+           "rot": 0,
+           "glow": 0,
+           "alpha": 0
+          },
+          "cp1": {
+           "word": "{k:hätte}",
+           "look": "paper",
+           "x": -0.8,
+           "y": 0.22,
+           "d": 0.45,
+           "s": 0.78,
+           "rot": 0,
+           "glow": 0,
+           "alpha": 0
+          },
+          "cp2": {
+           "word": "{k:könnte}",
+           "look": "paper",
+           "x": 0.44999999999999996,
+           "y": 0.22,
+           "d": 0.45,
+           "s": 0.78,
+           "rot": 0,
+           "glow": 0,
+           "alpha": 0
+          }
+         }
+        }
+       ],
+       [
+        "kurzes Wort",
+        {
+         "move": {
+          "c0": {
+           "alpha": 1,
+           "dur": 0.5
+          },
+          "c1": {
+           "alpha": 1,
+           "dur": 0.5
+          },
+          "c2": {
+           "alpha": 1,
+           "dur": 0.5
+          },
+          "cp0": {
+           "alpha": 1,
+           "dur": 0.5
+          },
+          "cp1": {
+           "alpha": 1,
+           "dur": 0.5
+          },
+          "cp2": {
+           "alpha": 1,
+           "dur": 0.5
+          },
+          "v0": {
+           "y": 0.52,
+           "alpha": 0,
+           "dur": 0.6
+          },
+          "v1": {
+           "y": 0.52,
+           "alpha": 0,
+           "dur": 0.6
+          },
+          "v2": {
+           "y": 0.52,
+           "alpha": 0,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "kurzes Wort",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "bus": null,
+       "bplate": null,
+       "v0": null,
+       "v1": null,
+       "v2": null
+      }
+     },
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "c0": null,
+       "c1": null,
+       "c2": null,
+       "cp0": null,
+       "cp1": null,
+       "cp2": null
+      }
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "say": "e12"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "So entsteht die einfache Form",
+   "cast": [
+    "adler",
+    "opa",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -1.85,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": -1.15,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": 0.25,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": false,
+       "anton": false,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       -0.8,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "lambHop": 0
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "thing": "haltestelle",
+        "x": -2.45,
+        "y": 1,
+        "d": -0.35,
+        "s": 1
+       },
+       "fount": {
+        "thing": "brunnen",
+        "x": -0.85,
+        "y": 0,
+        "d": -0.85,
+        "s": 0.95
+       },
+       "table": {
+        "thing": "zeitungstisch",
+        "x": 0.55,
+        "y": 0,
+        "d": 0.25,
+        "s": 0.95
+       },
+       "tw": {
+        "word": "kam",
+        "look": "paper",
+        "x": 0.45,
+        "y": 1.02,
+        "d": 0.45,
+        "s": 0.85,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Umlaut",
+        {
+         "morph": {
+          "tw": {
+           "to": "{k:käme}",
+           "fx": "grow"
+          }
+         }
+        }
+       ],
+       [
+        "Umlaut",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "tw": null
+      }
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "tw": {
+        "word": "machte",
+        "look": "paper",
+        "x": 0.45,
+        "y": 1.02,
+        "d": 0.45,
+        "s": 0.82,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "bus": {
+        "thing": "wuerdebus",
+        "x": -2.1,
+        "y": 0.65,
+        "d": -0.5,
+        "s": 0.85,
+        "alpha": 1
+       },
+       "bplate": {
+        "word": "{k:würde}",
+        "look": "paper",
+        "x": -2.1,
+        "y": 0.72,
+        "d": -0.45,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Darum",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "Darum",
+        {
+         "morph": {
+          "tw": {
+           "to": "machen",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "Darum",
+        {
+         "move": {
+          "tw": {
+           "x": -1.15,
+           "y": 0.72,
+           "arc": 0.35,
+           "dur": 0.8
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "tw": null,
+       "bus": null,
+       "bplate": null
+      }
+     },
+     {
+      "trig": {
+       "anton": "point"
+      }
+     },
+     {
+      "say": "a03"
+     }
+    ],
+    [
+     {
+      "face": {
+       "opa": "smile"
+      }
+     },
+     {
+      "say": "o03"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "opa"
+      ]
+     },
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "vit": {
+        "thing": "vitrine",
+        "x": -0.8,
+        "y": 0.7,
+        "d": -0.45,
+        "s": 1.05
+       },
+       "mc0": {
+        "thing": "lilaauto",
+        "x": -1.15,
+        "y": 0.56,
+        "d": -0.44,
+        "s": 0.45,
+        "alpha": 0.6
+       },
+       "mc1": {
+        "thing": "lilaauto",
+        "x": -0.45000000000000007,
+        "y": 0.56,
+        "d": -0.44,
+        "s": 0.45,
+        "alpha": 0.6
+       },
+       "m0": {
+        "word": "flöge",
+        "look": "paper",
+        "x": -2.056,
+        "y": 0.25,
+        "d": 0.45,
+        "s": 0.9,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "m1": {
+        "word": "sänge",
+        "look": "paper",
+        "x": -1.202,
+        "y": 0.25,
+        "d": 0.45,
+        "s": 0.9,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "m2": {
+        "word": "hülfe",
+        "look": "paper",
+        "x": -0.334,
+        "y": 0.25,
+        "d": 0.45,
+        "s": 0.9,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "m3": {
+        "word": "zöge",
+        "look": "paper",
+        "x": 0.472,
+        "y": 0.25,
+        "d": 0.45,
+        "s": 0.9,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "lupe": {
+        "thing": "lupe",
+        "on": "adler",
+        "x": 0.24,
+        "y": 1.15,
+        "d": 0.05,
+        "s": 1.2
+       }
+      }
+     },
+     {
+      "say": "e17"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Passiv: würde + Partizip II",
+   "cast": [
+    "adler",
+    "opa",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "adler": {
+        "x": 0.65,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 2.45,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 0.05,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "adler": false,
+       "anton": false,
+       "opa": false
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "lambHop": 0
+      }
+     },
+     {
+      "prop": {
+       "fence": {
+        "thing": "bauzaun",
+        "x": 1.55,
+        "y": 0,
+        "d": 0.2,
+        "s": 0.95
+       },
+       "bsign": {
+        "word": "Baustelle – Geld fehlt",
+        "look": "paper",
+        "x": 1.55,
+        "y": 0.22,
+        "d": 0.45,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "plk": {
+        "thing": "brett",
+        "x": 2.35,
+        "y": 0.12,
+        "d": 0.3,
+        "s": 0.9
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "gebaut",
+        {
+         "prop": {
+          "bwish": {
+           "pic": "bruecke",
+           "x": 1.55,
+           "y": 1.55,
+           "d": 0.1,
+           "s": 0.78,
+           "tone": "wish",
+           "bob": 0.02
+          },
+          "flt": {
+           "thing": "brett",
+           "x": 0.85,
+           "y": 1.35,
+           "d": 0.15,
+           "s": 0.8,
+           "tone": "wish"
+          }
+         }
+        }
+       ],
+       [
+        "gebaut",
+        {
+         "move": {
+          "flt": {
+           "x": 1.55,
+           "y": 1.48,
+           "arc": 0.25,
+           "dur": 0.9
+          }
+         }
+        }
+       ],
+       [
+        "gebaut",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "d03"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "bwish",
+       "flt"
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "bsign": null
+      }
+     },
+     {
+      "line": {
+       "id": "a04",
+       "kind": "wish",
+       "pic": "baenke"
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Tipps & typische Fehler",
+   "cast": [
+    "adler",
+    "opa",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -1.85,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": -1.15,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": 0.25,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": false,
+       "anton": false,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       -0.8,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "lambHop": 0
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "thing": "haltestelle",
+        "x": -2.45,
+        "y": 1,
+        "d": -0.35,
+        "s": 1
+       },
+       "fount": {
+        "thing": "brunnen",
+        "x": -0.85,
+        "y": 0,
+        "d": -0.85,
+        "s": 0.95
+       },
+       "table": {
+        "thing": "zeitungstisch",
+        "x": 0.55,
+        "y": 0,
+        "d": 0.25,
+        "s": 0.95
+       },
+       "bus": {
+        "thing": "wuerdebus",
+        "x": -2.3,
+        "y": 0.65,
+        "d": -0.5,
+        "s": 0.85,
+        "alpha": 1
+       },
+       "bplate": {
+        "word": "{k:würde}",
+        "look": "paper",
+        "x": -2.3,
+        "y": 0.72,
+        "d": -0.45,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "car": {
+        "thing": "lilaauto",
+        "x": -3.0999999999999996,
+        "y": 0,
+        "d": -0.35,
+        "s": 0.82,
+        "alpha": 0
+       },
+       "cplate": {
+        "word": "{k:hätte}",
+        "look": "paper",
+        "x": -3.0999999999999996,
+        "y": 0.28,
+        "d": 0.45,
+        "s": 0.8,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 0
+       }
+      }
+     },
+     {
+      "trig": {
+       "opa": "think"
+      }
+     },
+     {
+      "cues": [
+       [
+        "haben würde",
+        {
+         "move": {
+          "bus": {
+           "x": -1.3,
+           "dur": 0.8
+          },
+          "bplate": {
+           "x": -1.3,
+           "dur": 0.8
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "o04"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "eigenes Auto",
+        {
+         "move": {
+          "car": {
+           "x": -0.25,
+           "alpha": 1,
+           "dur": 0.6
+          },
+          "cplate": {
+           "x": -0.25,
+           "alpha": 1,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "eigenes Auto",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e20"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "bus": null,
+       "bplate": null,
+       "car": null,
+       "cplate": null
+      }
+     },
+     {
+      "say": "a05"
+     }
+    ],
+    [
+     {
+      "say": "e21"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "head": {
+        "word": "Die Brücke würde schneller bauen",
+        "look": "paper",
+        "x": -0.7000000000000001,
+        "y": 0.35,
+        "d": 0.45,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Partizip",
+        {
+         "morph": {
+          "head": {
+           "to": "Die Brücke {k:würde} schneller {t:gebaut}.",
+           "fx": "stamp",
+           "stamp": "✗"
+          }
+         }
+        }
+       ],
+       [
+        "Partizip",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e22"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [
+    "adler",
+    "opa",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -1.85,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": -1.15,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": 0.25,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": false,
+       "anton": false,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       -0.8,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "lambHop": 0
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "thing": "haltestelle",
+        "x": -2.45,
+        "y": 1,
+        "d": -0.35,
+        "s": 1
+       },
+       "fount": {
+        "thing": "brunnen",
+        "x": -0.85,
+        "y": 0,
+        "d": -0.85,
+        "s": 0.95
+       },
+       "table": {
+        "thing": "zeitungstisch",
+        "x": 0.55,
+        "y": 0,
+        "d": 0.25,
+        "s": 0.95
+       },
+       "bus": {
+        "thing": "wuerdebus",
+        "x": -1.1,
+        "y": 0.65,
+        "d": -0.5,
+        "s": 0.85,
+        "alpha": 1
+       },
+       "bplate": {
+        "word": "{k:würde}",
+        "look": "paper",
+        "x": -1.1,
+        "y": 0.72,
+        "d": -0.45,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "i0": {
+        "word": "spielen",
+        "look": "paper",
+        "x": -2.353,
+        "y": 0.2,
+        "d": 0.45,
+        "s": 0.9,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 0
+       },
+       "i1": {
+        "word": "kaufen",
+        "look": "paper",
+        "x": -1.323,
+        "y": 0.2,
+        "d": 0.45,
+        "s": 0.9,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 0
+       },
+       "i2": {
+        "word": "machen",
+        "look": "paper",
+        "x": -0.255,
+        "y": 0.2,
+        "d": 0.45,
+        "s": 0.9,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 0
+       },
+       "i3": {
+        "word": "segeln",
+        "look": "paper",
+        "x": 0.785,
+        "y": 0.2,
+        "d": 0.45,
+        "s": 0.9,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 0
+       },
+       "c0": {
+        "thing": "lilaauto",
+        "x": 0,
+        "y": 0,
+        "d": -0.35,
+        "s": 0.82,
+        "alpha": 1
+       },
+       "cp0": {
+        "word": "{k:wäre}",
+        "look": "paper",
+        "x": 0,
+        "y": 0.25,
+        "d": 0.45,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Bus",
+        {
+         "move": {
+          "i0": {
+           "alpha": 1,
+           "dur": 0.4
+          },
+          "i1": {
+           "alpha": 1,
+           "dur": 0.4
+          },
+          "i2": {
+           "alpha": 1,
+           "dur": 0.4
+          },
+          "i3": {
+           "alpha": 1,
+           "dur": 0.4
+          }
+         }
+        }
+       ],
+       [
+        "Bus",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "eigenen Auto",
+        {
+         "move": {
+          "c0": {
+           "x": 1.5999999999999999,
+           "alpha": 0,
+           "dur": 0.8
+          }
+         }
+        }
+       ],
+       [
+        "eigenen Auto",
+        {
+         "sfx": "roll"
+        }
+       ],
+       [
+        "Präteritum",
+        {
+         "move": {
+          "i2": {
+           "y": 1.05,
+           "arc": 0.3,
+           "dur": 0.7,
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "Präteritum",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e23"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Zusammenfassung",
+   "cast": [
+    "adler",
+    "opa",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -1.85,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": -1.15,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": 0.25,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": false,
+       "anton": false,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       -0.8,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "lambHop": 0
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "thing": "haltestelle",
+        "x": -2.45,
+        "y": 1,
+        "d": -0.35,
+        "s": 1
+       },
+       "fount": {
+        "thing": "brunnen",
+        "x": -0.85,
+        "y": 0,
+        "d": -0.85,
+        "s": 0.95
+       },
+       "table": {
+        "thing": "zeitungstisch",
+        "x": 0.55,
+        "y": 0,
+        "d": 0.25,
+        "s": 0.95
+       },
+       "bus": {
+        "thing": "wuerdebus",
+        "x": -3.4000000000000004,
+        "y": 0.65,
+        "d": -0.5,
+        "s": 0.85,
+        "alpha": 1
+       },
+       "bplate": {
+        "word": "{k:würde}",
+        "look": "paper",
+        "x": -3.4000000000000004,
+        "y": 0.72,
+        "d": -0.45,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "move": {
+       "bus": {
+        "x": -1.15,
+        "dur": 1.4
+       },
+       "bplate": {
+        "x": -1.15,
+        "dur": 1.4
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Erstens",
+        {
+         "walk": {
+          "opa": -1.65,
+          "anton": -0.9
+         }
+        }
+       ],
+       [
+        "Erstens",
+        {
+         "trig": {
+          "adler": "wave"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e24"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus-Tipp",
+   "cast": [
+    "adler",
+    "opa",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "adler": {
+        "x": -0.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.6,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 0.9,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "adler": false,
+       "opa": false,
+       "anton": false
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "lambHop": 0
+      }
+     },
+     {
+      "prop": {
+       "stall": {
+        "thing": "klapptisch",
+        "x": 0.25,
+        "y": 0,
+        "d": 0.15,
+        "s": 1
+       },
+       "prpic": {
+        "pic": "brezel",
+        "x": 0.35,
+        "y": 1.48,
+        "d": 0.1,
+        "s": 0.65
+       }
+      }
+     },
+     {
+      "trig": {
+       "adler": "point"
+      }
+     },
+     {
+      "say": "e25"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "So übst du weiter",
+   "cast": [
+    "adler",
+    "opa",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -1.85,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": -1.15,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": 0.25,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": false,
+       "anton": false,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       -0.8,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "lambHop": 0
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "thing": "haltestelle",
+        "x": -2.45,
+        "y": 1,
+        "d": -0.35,
+        "s": 1
+       },
+       "fount": {
+        "thing": "brunnen",
+        "x": -0.85,
+        "y": 0,
+        "d": -0.85,
+        "s": 0.95
+       },
+       "table": {
+        "thing": "zeitungstisch",
+        "x": 0.55,
+        "y": 0,
+        "d": 0.25,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "say": "e26"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "frame": {
+        "thing": "bootgeruest",
+        "x": -0.7000000000000001,
+        "y": 1.42,
+        "d": 0.05,
+        "s": 0.78,
+        "tone": "wish",
+        "bob": 0.02
+       },
+       "s0": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -1.55,
+        "y": 0.35,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       },
+       "s1": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -0.8,
+        "y": 0.35,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       },
+       "s2": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": -0.050000000000000044,
+        "y": 0.35,
+        "d": 0.45,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "e27"
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "dorf",
+ "cast": [
+  "adler",
+  "opa",
+  "anton"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "lambHop": 0
+ },
+ "camStart": -0.8,
+ "filmStart": [
+  {
+   "place": {
+    "opa": {
+     "x": -1.85,
+     "d": 0.05,
+     "left": false,
+     "show": true
+    },
+    "anton": {
+     "x": -1.15,
+     "d": 0.05,
+     "left": false,
+     "show": true
+    },
+    "adler": {
+     "x": 0.25,
+     "d": 0.05,
+     "left": true,
+     "show": true
+    }
+   }
+  },
+  {
+   "prop": {
+    "stop": {
+     "thing": "haltestelle",
+     "x": -2.45,
+     "y": 1,
+     "d": -0.35,
+     "s": 1
+    },
+    "fount": {
+     "thing": "brunnen",
+     "x": -0.85,
+     "y": 0,
+     "d": -0.85,
+     "s": 0.95
+    },
+    "table": {
+     "thing": "zeitungstisch",
+     "x": 0.55,
+     "y": 0,
+     "d": 0.25,
+     "s": 0.95
+    },
+    "sign": {
+     "word": "Dorfzeitung: Was wäre, wenn …?",
+     "look": "paper",
+     "x": -0.45000000000000007,
+     "y": 0.25,
+     "d": 0.45,
+     "s": 0.78,
+     "rot": 0,
+     "glow": 0,
+     "alpha": 1
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "adler",
+   "opa",
+   "anton"
+  ],
+  "ask": {
+   "who": "anton",
+   "frame": [
+    "adler",
+    "opa",
+    "anton"
+   ]
+  },
+  "start": [
+   {
+    "place": {
+     "opa": {
+      "x": -1.85,
+      "d": 0.05,
+      "left": false,
+      "show": true
+     },
+     "anton": {
+      "x": -1.15,
+      "d": 0.05,
+      "left": false,
+      "show": true
+     },
+     "adler": {
+      "x": 0.25,
+      "d": 0.05,
+      "left": true,
+      "show": true
+     }
+    }
+   },
+   {
+    "sit": {
+     "opa": false,
+     "anton": false,
+     "adler": false
+    }
+   },
+   {
+    "cam": [
+     -0.8,
+     1,
+     0.01
+    ]
+   },
+   {
+    "set": {
+     "lambHop": 0
+    }
+   },
+   {
+    "prop": {
+     "stop": {
+      "thing": "haltestelle",
+      "x": -2.45,
+      "y": 1,
+      "d": -0.35,
+      "s": 1
+     },
+     "fount": {
+      "thing": "brunnen",
+      "x": -0.85,
+      "y": 0,
+      "d": -0.85,
+      "s": 0.95
+     },
+     "table": {
+      "thing": "zeitungstisch",
+      "x": 0.55,
+      "y": 0,
+      "d": 0.25,
+      "s": 0.95
+     },
+     "bframe": {
+      "thing": "bootgeruest",
+      "x": -0.65,
+      "y": 1.48,
+      "d": -0.1,
+      "s": 0.8,
+      "tone": "wish"
+     }
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "right": {
+   "*": {
+    "laugh": [
+     "opa",
+     "anton"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "hold": 0.8
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "anton",
+    "say": []
+   }
+  },
+  "afterMiss": 1.8,
+  "end": [
+   {
+    "prop": {
+     "pslot": null,
+     "pans": null,
+     "badp": null,
+     "flt": null,
+     "selfh": null,
+     "cal": null
+    }
+   },
+   {
+    "prop": {
+     "bframe": {
+      "thing": "bootgeruest",
+      "x": -0.65,
+      "y": 1.48,
+      "d": -0.1,
+      "s": 0.8,
+      "tone": "wish"
+     },
+     "bplanks": {
+      "thing": "bootplanken",
+      "x": -0.65,
+      "y": 1.48,
+      "d": -0.09,
+      "s": 0.8,
+      "tone": "wish"
+     },
+     "bmast": {
+      "thing": "bootmast",
+      "x": -0.65,
+      "y": 1.48,
+      "d": -0.08,
+      "s": 0.8,
+      "tone": "wish"
+     },
+     "bsail": {
+      "thing": "bootsegel",
+      "x": -0.65,
+      "y": 1.48,
+      "d": -0.07,
+      "s": 0.8,
+      "tone": "wish"
+     },
+     "bflag": {
+      "thing": "bootflagge",
+      "x": -0.65,
+      "y": 1.48,
+      "d": -0.06,
+      "s": 0.8,
+      "tone": "wish"
+     }
+    }
+   },
+   {
+    "tint": {
+     "tone": "wish",
+     "to": 0.38,
+     "dur": 0.8
+    }
+   },
+   {
+    "trig": {
+     "opa": "wave",
+     "anton": "cheer",
+     "adler": "point"
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

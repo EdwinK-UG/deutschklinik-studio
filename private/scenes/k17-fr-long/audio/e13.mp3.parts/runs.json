@@ -1,0 +1,22 @@
+[
+ {
+  "lang": "fr",
+  "t": "Maintenant, regarde bien. L’allemand peut mettre l’objet en premier : "
+ },
+ {
+  "lang": "de",
+  "t": "Den Ball jagt der Hund"
+ },
+ {
+  "lang": "fr",
+  "t": ". En français, cet ordre voudrait dire que c’est la balle qui chasse. Mais "
+ },
+ {
+  "lang": "de",
+  "t": "den Ball"
+ },
+ {
+  "lang": "fr",
+  "t": " te dit que la balle est l’objet. Donc c’est toujours le chien qui chasse !"
+ }
+]

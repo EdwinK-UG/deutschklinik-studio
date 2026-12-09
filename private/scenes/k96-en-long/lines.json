@@ -1,0 +1,4365 @@
+{
+ "chapter": 96,
+ "level": "B2",
+ "lang": "en",
+ "title": "Konjunktiv II in everyday life: asking, suggesting, advising, criticising",
+ "start": {
+  "title": "Lena's first day",
+  "text": "Polite requests, suggestions, advice, regret and reproach."
+ },
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "Thursday afternoon in the newsroom of the local paper. Lena is doing an internship here; it's her first week. Frau Adler runs the newsroom. The paper has to be finished by six.",
+   "audio": "audio/e01.mp3",
+   "hash": "937bafe62d7e84e9"
+  },
+  "l01": {
+   "who": "lena",
+   "text": "Entschuldigung, Frau Adler. {v:Könnten} Sie mir kurz den Drucker {t:zeigen}?",
+   "gloss": "Excuse me, Frau Adler. Could you quickly show me the printer?",
+   "audio": "audio/l01.mp3",
+   "hash": "867f4cbd0b3c2373"
+  },
+  "d01": {
+   "who": "adler",
+   "text": "Gleich. {v:Hätten} Sie vielleicht zehn Minuten Geduld?",
+   "gloss": "In a moment. Could you be patient for ten minutes?",
+   "audio": "audio/d01.mp3",
+   "hash": "e55f0273edf717f3"
+  },
+  "l02": {
+   "who": "lena",
+   "text": "Äh … {v:Würden} Sie bitte etwas langsamer {t:sprechen}?",
+   "gloss": "Er … would you speak a bit more slowly, please?",
+   "audio": "audio/l02.mp3",
+   "hash": "9587fd5c3b003041"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "Lena is new, and she's polite. So she uses the Konjunktiv II. With it, you ask nicely, you make suggestions, you give advice, and you say what someone should have done differently.",
+   "audio": "audio/e02.mp3",
+   "hash": "ba05a52b3f8db4e0"
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "You need this every day: at the office, in a restaurant, on the phone to an authority. Anywhere you want to be friendly and still clear.",
+   "audio": "audio/e03.mp3",
+   "hash": "fb08ac483a9bac8d"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "But here's a question to think about. Lena says könnten. Yet she isn't dreaming, and she isn't imagining anything. So why the Konjunktiv II?",
+   "audio": "audio/e04.mp3",
+   "hash": "9f782165a1f7eb18"
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "Here's the answer. The Konjunktiv II turns a command into a question. And that question leaves the other person a choice: yes or no. It sounds much friendlier than the imperative, the command form: {de:Zeigen Sie mir den Drucker!} English does exactly the same with could you and would you.",
+   "audio": "audio/e05.mp3",
+   "hash": "825c821b5e942e5a"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "Five verbs help you: {de:können, werden, dürfen, sein und haben.} {de:Könnten Sie …? Würden Sie bitte …? Dürfte ich hier parken?} And: {de:Hätten Sie heute Nachmittag zehn Minuten für mich?}",
+   "audio": "audio/e06.mp3",
+   "hash": "7bae348f14ba323c"
+  },
+  "l03": {
+   "who": "lena",
+   "text": "Und {v:dürfte} ich mein Fahrrad im Hof {t:abstellen}?",
+   "gloss": "And might I leave my bike in the yard?",
+   "audio": "audio/l03.mp3",
+   "hash": "9a26ecf4e12b0b4e"
+  },
+  "d02": {
+   "who": "adler",
+   "text": "Natürlich. Am Ständer, nicht an der Wand.",
+   "gloss": "Of course. In the rack, not against the wall.",
+   "audio": "audio/d02.mp3",
+   "hash": "fac09ff5766c514c"
+  },
+  "d03": {
+   "who": "adler",
+   "text": "Lena, {v:würden} Sie mir einen Gefallen {t:tun} und den Hausmeister {t:anrufen}?",
+   "gloss": "Lena, would you do me a favour and call the caretaker?",
+   "audio": "audio/d03.mp3",
+   "hash": "850436480dc1326a"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "There are a few fixed phrases you can use ready-made. The first: {de:Würden Sie mir einen Gefallen tun und …} It works the same with könnten. After und, the infinitive comes without zu, just like in English, do me a favour and call: {de:und den Hausmeister anrufen.}",
+   "audio": "audio/e07.mp3",
+   "hash": "390b9aeb7b68d655"
+  },
+  "l04": {
+   "who": "lena",
+   "text": "Und Sie, Frau Adler … {v:Wären} Sie so nett, mir das Passwort {t:aufzuschreiben}?",
+   "gloss": "And you, Frau Adler … would you be so kind as to write down the password for me?",
+   "audio": "audio/l04.mp3",
+   "hash": "f232179e14da65f4"
+  },
+  "d04": {
+   "who": "adler",
+   "text": "Gern. Und {v:würde} es Ihnen etwas {t:ausmachen}, die Tür {t:zuzumachen}? Hier zieht es.",
+   "gloss": "Sure. And would you mind shutting the door? There's a draught.",
+   "audio": "audio/d04.mp3",
+   "hash": "b54d4a799840b29e"
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "The other three phrases have a comma, then zu with the infinitive. {de:Wären Sie so nett, mir das Passwort aufzuschreiben?} {de:Würde es Ihnen etwas ausmachen, die Tür zuzumachen?} That's would you mind, and it means: would that be a problem for you? And very formally, on the phone or at an office: {de:Dürfte ich Sie bitten, kurz zu warten?} Among friends, all this works with du, the informal you, as well: {de:Wärst du so nett, meine Blumen zu gießen?}",
+   "audio": "audio/e08.mp3",
+   "hash": "3a5815d4f925edaa"
+  },
+  "d05": {
+   "who": "adler",
+   "text": "Übrigens, Lena: Hier in der Redaktion sagen alle du.",
+   "gloss": "By the way, Lena: everyone in the newsroom says du.",
+   "audio": "audio/d05.mp3",
+   "hash": "272336053774074b"
+  },
+  "l05": {
+   "who": "lena",
+   "text": "Oh. Gern!",
+   "gloss": "Oh. Happy to!",
+   "audio": "audio/l05.mp3",
+   "hash": "8a3e7510437d4d05"
+  },
+  "d06": {
+   "who": "adler",
+   "text": "Also, dein Text ist gut. Aber er ist zu lang. Wir {v:könnten} den Anfang zusammen {t:kürzen}.",
+   "gloss": "So, your article is good. But it's too long. We could shorten the beginning together.",
+   "audio": "audio/d06.mp3",
+   "hash": "4d10656822b21e30"
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "Now the two of them say du to each other. And Frau Adler makes a suggestion. For that, you use könnte, could, and the infinitive: {de:Wir könnten den Anfang zusammen kürzen.} That's how you make suggestions in private life too: {de:Am Sonntag könnten wir in den Zoo gehen.}",
+   "audio": "audio/e09.mp3",
+   "hash": "fb4d82c7e80b6d13"
+  },
+  "d07": {
+   "who": "adler",
+   "text": "Und noch etwas: Du {v:solltest} weniger Kaffee {t:trinken}.",
+   "gloss": "And one more thing: you should drink less coffee.",
+   "audio": "audio/d07.mp3",
+   "hash": "ec8da84cf4688203"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "Advice goes with sollte, should: {de:Du solltest weniger Kaffee trinken.} It sounds friendly, not like an order. Frau Adler is only saying what would do Lena good.",
+   "audio": "audio/e10.mp3",
+   "hash": "02e8962ae628e1f2"
+  },
+  "d08": {
+   "who": "adler",
+   "text": "An deiner Stelle {v:würde} ich zuerst eine kleine Pause {t:machen}.",
+   "gloss": "If I were you, I'd take a short break first.",
+   "audio": "audio/d08.mp3",
+   "hash": "ea00531553ed72b4"
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "Even more personal is advice with {de:an deiner Stelle}, in your place, or with {de:wenn ich du wäre}, if I were you. Frau Adler sits in Lena's chair in her mind. Watch the word order: after {de:an deiner Stelle}, the verb comes straight away, in position two. {de:An deiner Stelle würde ich}, not {de:an deiner Stelle ich würde.} It works this way too: {de:Ich würde eine Pause machen, wenn ich du wäre.}",
+   "audio": "audio/e11.mp3",
+   "hash": "6ab2496eba05daf7"
+  },
+  "l06": {
+   "who": "lena",
+   "text": "Nein! Mein Text ist weg.",
+   "gloss": "No! My article's gone.",
+   "audio": "audio/l06.mp3",
+   "hash": "77a67be200d4af8c"
+  },
+  "d09": {
+   "who": "adler",
+   "text": "Oh je. Du {v:hättest} die Datei zwischendurch {t:speichern sollen}.",
+   "gloss": "Oh dear. You should have saved the file now and then.",
+   "audio": "audio/d09.mp3",
+   "hash": "b408fca98c720ad7"
+  },
+  "l07": {
+   "who": "lena",
+   "text": "Ich weiß. Wir {v:hätten} auch früher {t:anfangen können}.",
+   "gloss": "I know. We could have started earlier, too.",
+   "audio": "audio/l07.mp3",
+   "hash": "7c29fa8ebfd947f6"
+  },
+  "e12": {
+   "who": "narrator",
+   "text": "Now it's too late. You can't change the past. The advice turns into a reproach, and the suggestion turns into regret.",
+   "audio": "audio/e12.mp3",
+   "hash": "3eda8a7e726cbb0f"
+  },
+  "e13": {
+   "who": "narrator",
+   "text": "The form: hätte, then the infinitive, and sollen or können at the end. English says should have saved. German says {de:hättest speichern sollen.} That sounds like a reproach. {de:Wir hätten früher anfangen können} sounds more like regret, like what a shame. And {de:an deiner Stelle} becomes: {de:An deiner Stelle hätte ich angerufen.} With verbs that take sein, like gehen, it's wäre: {de:An deiner Stelle wäre ich nicht ohne Jacke rausgegangen.}",
+   "audio": "audio/e13.mp3",
+   "hash": "daf45161a5703301"
+  },
+  "d10": {
+   "who": "adler",
+   "text": "Dann {v:wärst} du jetzt schon fertig.",
+   "gloss": "Then you'd already be finished now.",
+   "audio": "audio/d10.mp3",
+   "hash": "158555bda6bb086f"
+  },
+  "e14": {
+   "who": "narrator",
+   "text": "Often the result for today comes too: {de:dann wärst du jetzt …} For example: {de:Du hättest dich ausruhen sollen, dann wärst du jetzt nicht krank.}",
+   "audio": "audio/e14.mp3",
+   "hash": "e953955be218d2f2"
+  },
+  "l08": {
+   "who": "lena",
+   "text": "{v:Könntest} du mir einen Gefallen tun und mir morgen deine Notizen {e:zu} {t:geben}?",
+   "gloss": "Could you do me a favour and give me your notes tomorrow?",
+   "audio": "audio/l08.mp3",
+   "hash": "9d2c809c4fea6a98"
+  },
+  "e15": {
+   "who": "narrator",
+   "text": "Almost. After und, there's no zu: {de:und mir deine Notizen geben.}",
+   "audio": "audio/e15.mp3",
+   "hash": "7dfff7493738961c"
+  },
+  "d11": {
+   "who": "adler",
+   "text": "An deiner Stelle {e:ich würde} jetzt nach Hause gehen.",
+   "gloss": "If I were you, I'd go home now.",
+   "audio": "audio/d11.mp3",
+   "hash": "54a33f1b32e10bc9"
+  },
+  "e16": {
+   "who": "narrator",
+   "text": "Even professionals slip up, especially when English says if I were you, I'd. After {de:an deiner Stelle}, the verb comes first: {de:An deiner Stelle würde ich nach Hause gehen.}",
+   "audio": "audio/e16.mp3",
+   "hash": "47c20335e3aaebcb"
+  },
+  "e17": {
+   "who": "narrator",
+   "text": "Three small things. With sein, it's better to use the short form: {de:Wären Sie so freundlich.} It's shorter and more usual than {de:würden Sie so freundlich sein.} Next: bitten, to ask someone, takes the Akkusativ: {de:Dürfte ich Sie bitten}, not Ihnen. And in a reproach, there are two infinitives at the end: {de:hättest speichern sollen}, never a participle.",
+   "audio": "audio/e17.mp3",
+   "hash": "863708baabd6490c"
+  },
+  "e18": {
+   "who": "narrator",
+   "text": "To remember it: advice looks ahead, a reproach looks back. Ahead: {de:Du solltest …} Back: {de:Du hättest … sollen.}",
+   "audio": "audio/e18.mp3",
+   "hash": "d7a33f919615a516"
+  },
+  "e19": {
+   "who": "narrator",
+   "text": "Let's sum up. One: with {de:Könnten Sie, Würden Sie} or {de:Dürfte ich}, you turn a command into a polite question. Two: fixed phrases help you, and after und, there's no zu. Three: you make suggestions with könnte, and give advice with sollte or {de:an deiner Stelle.} And four: when it's over, you say {de:hätte … können} or {de:hätte … sollen.}",
+   "audio": "audio/e19.mp3",
+   "hash": "b6afe4c9973eb326"
+  },
+  "d12": {
+   "who": "adler",
+   "text": "Ich {v:würde} {t:sagen}, wir {v:fangen} mit Seite eins {t:an}.",
+   "gloss": "I'd say we start with page one.",
+   "audio": "audio/d12.mp3",
+   "hash": "ac0d4c794285812c"
+  },
+  "e20": {
+   "who": "narrator",
+   "text": "A bonus tip for meetings. With {de:ich würde sagen}, I'd say, your opinion sounds softer, not like an order. And with {de:ich hätte da eine Frage}, you ask to speak in a very friendly way. English simply says I have a question. German makes it softer with hätte.",
+   "audio": "audio/e20.mp3",
+   "hash": "bd6940332dd86859"
+  },
+  "e21": {
+   "who": "narrator",
+   "text": "Under {de:Üben}, the practice part, you turn requests into polite questions, and you give advice and make reproaches. {de:Neu}, that's new, clears an exercise so you can try it again. Under {de:Sprechen}, the speaking part, you admit out loud what you forgot: {de:Stimmt, ich hätte den Müll rausbringen sollen.}",
+   "audio": "audio/e21.mp3",
+   "hash": "72c52e6e28002488"
+  },
+  "e22": {
+   "who": "narrator",
+   "text": "But first, tap Play along. Lena's second week is starting, and she needs your help.",
+   "audio": "audio/e22.mp3",
+   "hash": "f4dac64956d6c613"
+  },
+  "r01": {
+   "who": "adler",
+   "text": "Kannst du ist die normale Form.",
+   "gloss": "Kannst du is the plain form.",
+   "audio": "audio/r01.mp3",
+   "hash": "48f56a7e73a0b503"
+  },
+  "r01b": {
+   "who": "narrator",
+   "text": "The Konjunktiv II sounds more polite: {de:Könntest du}, with zeigen at the end.",
+   "audio": "audio/r01b.mp3",
+   "hash": "eb5a0f3bf0e5b6fe"
+  },
+  "r02": {
+   "who": "narrator",
+   "text": "After {de:etwas ausmachen} comes a comma, then zu with the infinitive: {de:das Fenster zu schließen.}",
+   "audio": "audio/r02.mp3",
+   "hash": "1a71fc2bc2e34153"
+  },
+  "r03": {
+   "who": "lena",
+   "text": "Nach und kommt der Infinitiv ohne zu.",
+   "gloss": "After und, the infinitive comes without zu.",
+   "audio": "audio/r03.mp3",
+   "hash": "41c3e89e636f3b75"
+  },
+  "r03b": {
+   "who": "narrator",
+   "text": "{de:Und mir eine Zeitung holen}, just like do me a favour and get me a paper.",
+   "audio": "audio/r03b.mp3",
+   "hash": "c324029c20673fce"
+  },
+  "r04": {
+   "who": "adler",
+   "text": "Jemanden bitten – das ist Akkusativ.",
+   "gloss": "Asking someone takes the Akkusativ.",
+   "audio": "audio/r04.mp3",
+   "hash": "1b924c8f106b9179"
+  },
+  "r04b": {
+   "who": "narrator",
+   "text": "So: {de:Dürfte ich Sie bitten.}",
+   "audio": "audio/r04b.mp3",
+   "hash": "951fc4e0f7a378e4"
+  },
+  "r05": {
+   "who": "narrator",
+   "text": "A suggestion: könntest in position two, and gehen right at the end.",
+   "audio": "audio/r05.mp3",
+   "hash": "3cbd94426fc069c8"
+  },
+  "r06": {
+   "who": "adler",
+   "text": "Nach an deiner Stelle kommt sofort das Verb.",
+   "gloss": "After an deiner Stelle, the verb comes straight away.",
+   "audio": "audio/r06.mp3",
+   "hash": "8680813dd89b2c0b"
+  },
+  "r06b": {
+   "who": "narrator",
+   "text": "{de:Würde ich.} And annehmen goes at the end.",
+   "audio": "audio/r06b.mp3",
+   "hash": "37cf75d3da403b60"
+  },
+  "r07": {
+   "who": "narrator",
+   "text": "The interview is tomorrow, so it's advice looking ahead: {de:du solltest.} {de:Du sollst} sounds like an order, and hättest only fits when it's already over.",
+   "audio": "audio/r07.mp3",
+   "hash": "d940860101e26960"
+  },
+  "r08": {
+   "who": "adler",
+   "text": "Es ist vorbei, darum ein Vorwurf: hättest … sollen.",
+   "gloss": "It's over, so it's a reproach: hättest … sollen.",
+   "audio": "audio/r08.mp3",
+   "hash": "d46d8bf2a2ffc763"
+  },
+  "r08b": {
+   "who": "narrator",
+   "text": "With a modal verb, you always take hätte, never wäre.",
+   "audio": "audio/r08b.mp3",
+   "hash": "0343fbfb107b1d72"
+  },
+  "r09": {
+   "who": "lena",
+   "text": "Der Termin ist erst morgen.",
+   "gloss": "The appointment isn't until tomorrow.",
+   "audio": "audio/r09.mp3",
+   "hash": "4aaef5d16bd58bad"
+  },
+  "r09b": {
+   "who": "narrator",
+   "text": "So you can still do it. Then you use würde and the infinitive: {de:würde ich den Termin absagen.}",
+   "audio": "audio/r09b.mp3",
+   "hash": "949946a499c60429"
+  },
+  "r10": {
+   "who": "narrator",
+   "text": "Regret about the past: hätten, and two infinitives at the end: {de:früher anfangen können.}",
+   "audio": "audio/r10.mp3",
+   "hash": "1dd01d7c677e6843"
+  },
+  "i01": {
+   "who": "adler",
+   "text": "Lenas zweite Woche fängt an. Hilfst du ihr in der Redaktion?",
+   "gloss": "Lena's second week is starting. Will you help her in the newsroom?",
+   "audio": "audio/i01.mp3",
+   "hash": "29de742a530f6ed2"
+  },
+  "ok1": {
+   "who": "adler",
+   "text": "Genau so.",
+   "gloss": "Just like that.",
+   "audio": "audio/ok1.mp3",
+   "hash": "2e17149dbc862df0"
+  },
+  "ok2": {
+   "who": "lena",
+   "text": "Das klingt viel freundlicher.",
+   "gloss": "That sounds much friendlier.",
+   "audio": "audio/ok2.mp3",
+   "hash": "31d4ee4dcac54576"
+  },
+  "ok3": {
+   "who": "adler",
+   "text": "Richtig getroffen.",
+   "gloss": "Spot on.",
+   "audio": "audio/ok3.mp3",
+   "hash": "9135ecb01e729479"
+  },
+  "fin": {
+   "who": "adler",
+   "text": "Die Zeitung ist fertig. Danke fürs Mitspielen.",
+   "gloss": "The paper is ready. Thanks for playing along.",
+   "audio": "audio/fin.mp3",
+   "hash": "c9b9007ab2d35fc0"
+  }
+ },
+ "strips": {
+  "stelle": [
+   [
+    "An deiner Stelle",
+    "x",
+    "pos1"
+   ],
+   [
+    "würde",
+    "v",
+    "verb"
+   ],
+   [
+    "ich",
+    "n",
+    "sub"
+   ]
+  ]
+ },
+ "boards": {
+  "e02": {
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "helfen",
+       "t": "bitten · ask",
+       "at": "ask nicely"
+      },
+      {
+       "pic": "plan",
+       "t": "vorschlagen · suggest",
+       "at": "suggestions"
+      },
+      {
+       "pic": "karte",
+       "t": "raten · advise",
+       "at": "advice"
+      },
+      {
+       "pic": "streit",
+       "t": "kritisieren · criticise",
+       "at": "should have"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{k:Könnten} Sie mir den Drucker {t:zeigen}?"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Not dreaming – why Konjunktiv II?",
+       "at": "dreaming"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "können",
+        "{k:Könnten} Sie …? · Could you …?"
+       ],
+       "at": "können"
+      },
+      {
+       "c": [
+        "werden",
+        "{k:Würden} Sie …? · Would you …?"
+       ],
+       "at": "werden"
+      },
+      {
+       "c": [
+        "dürfen",
+        "{k:Dürfte} ich …? · Might I …?"
+       ],
+       "at": "dürfen"
+      },
+      {
+       "c": [
+        "sein",
+        "{k:Wären} Sie so nett …?"
+       ],
+       "at": "sein"
+      },
+      {
+       "c": [
+        "haben",
+        "{k:Hätten} Sie zehn Minuten?"
+       ],
+       "at": "haben"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "einen Gefallen tun {e:und} + Infinitiv · no zu",
+       "at": "favour"
+      },
+      {
+       "t": "ohne zu · without zu",
+       "at": "without zu"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "{k:Wären} Sie so freundlich / nett, … {e:zu} …?"
+       ],
+       "at": "so nett"
+      },
+      {
+       "c": [
+        "{k:Würde} es Ihnen etwas {t:ausmachen}, … {e:zu} …?",
+        "= Would you mind?"
+       ],
+       "at": "ausmachen"
+      },
+      {
+       "c": [
+        "{k:Dürfte} ich Sie bitten, … {e:zu} …?",
+        "sehr formell · very formal"
+       ],
+       "at": "Dürfte ich"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Vorschlag · suggestion",
+        "{k:könnte} + Infinitiv"
+       ],
+       "at": "suggestion"
+      },
+      {
+       "c": [
+        "",
+        "Wir {k:könnten} den Anfang {t:kürzen}."
+       ],
+       "at": "suggestion"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Rat · advice",
+        "{k:sollte} + Infinitiv"
+       ],
+       "at": "Advice"
+      },
+      {
+       "c": [
+        "",
+        "Du {k:solltest} weniger Kaffee {t:trinken}."
+       ],
+       "at": "Advice"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "An deiner Stelle {k:würde} ich … · Ich {k:würde} …, wenn ich du {k:wäre}."
+      }
+     ]
+    },
+    {
+     "strip": "stelle",
+     "steps": [
+      {
+       "at": "position two",
+       "mark": "verb",
+       "label": "Position 2"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "noch möglich · still possible",
+        "schon vorbei · already over"
+       ]
+      },
+      {
+       "c": [
+        "Du {k:solltest} {t:speichern}.",
+        "Du {k:hättest} {t:speichern sollen}. (Vorwurf · reproach)"
+       ],
+       "at": "reproach"
+      },
+      {
+       "c": [
+        "Wir {k:könnten} {t:anfangen}.",
+        "Wir {k:hätten} {t:anfangen können}. (Bedauern · regret)"
+       ],
+       "at": "what a shame"
+      },
+      {
+       "c": [
+        "An deiner Stelle {k:würde} ich …",
+        "… {k:hätte} ich {t:angerufen} / {k:wäre} ich {t:rausgegangen}."
+       ],
+       "at": "becomes"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Du {k:hättest} dich {t:ausruhen sollen},"
+      },
+      {
+       "t": "dann {k:wärst} du jetzt nicht krank. (heute · today)",
+       "at": "result for today"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ … einen Gefallen tun und … {e:zu} geben",
+       "to": "✓ … und mir deine Notizen {t:geben}",
+       "toAt": "After und",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ An deiner Stelle {e:ich würde} …",
+       "to": "✓ An deiner Stelle {k:würde} ich {t:gehen}.",
+       "toAt": "the verb comes first",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "würden Sie so freundlich sein",
+       "to": "✓ {k:Wären} Sie so freundlich, …",
+       "toAt": "short form",
+       "fx": "flip"
+      }
+     ]
+    },
+    {
+     "morph": [
+      {
+       "t": "✗ Dürfte ich {e:Ihnen} bitten …",
+       "at": "bitten",
+       "to": "✓ {k:Dürfte} ich {e:Sie} bitten …",
+       "toAt": "Akkusativ",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    },
+    {
+     "morph": [
+      {
+       "t": "✗ Du hättest speichern {e:gesollt}",
+       "at": "reproach",
+       "to": "✓ Du {k:hättest} {t:speichern sollen}.",
+       "toAt": "two infinitives",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Rat: {k:sollte} … · Advice looks ahead",
+       "at": "looks ahead"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Vorwurf: {k:hätte} … {t:sollen} · Looks back",
+       "at": "looks back"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "title": "Summary",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "Bitte: {k:Könnten} / {k:Würden} Sie …? {k:Dürfte} ich …?"
+       ],
+       "at": "One"
+      },
+      {
+       "c": [
+        "2",
+        "Gefallen tun und … · so nett, … zu · ausmachen, … zu"
+       ],
+       "at": "Two"
+      },
+      {
+       "c": [
+        "3",
+        "Vorschlag: {k:könnte} · Rat: {k:sollte} · An deiner Stelle {k:würde} ich …"
+       ],
+       "at": "Three"
+      },
+      {
+       "c": [
+        "4",
+        "vorbei: {k:hätte} … {t:können / sollen}"
+       ],
+       "at": "four"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "Wir fangen an!",
+       "to": "Ich {k:würde} sagen, wir fangen an.",
+       "toAt": "I'd say",
+       "fx": "flip"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Ich {k:hätte} da eine Frage. · I'd have a question.",
+       "at": "question"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "Keep practising",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · Neu",
+       "at": "Üben"
+      },
+      {
+       "t": "Sprechen",
+       "at": "Sprechen"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Keep practising",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Play along",
+       "at": "Play along"
+      },
+      {
+       "t": "Üben · Neu"
+      },
+      {
+       "t": "Sprechen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "parts": {
+  "choice": "Tap the answer that fits.",
+  "act": "Tap one and watch what happens.",
+  "order": "Tap the pieces in the right order.",
+  "type": "Write the sentence."
+ },
+ "why": {
+  "first": "Look at the start.",
+  "mid": "Look at the word order.",
+  "form": "Look at the word order.",
+  "type": "Look at the task and your sentence again.",
+  "t_end": "Look at the end of the sentence.",
+  "v_1": "Look at the verb.",
+  "v_2": "Look at the verb.",
+  "caps": "Almost! Check the capital and small letters."
+ },
+ "practice": [
+  {
+   "src": "p01",
+   "react": [
+    "r01",
+    "r01b"
+   ],
+   "part": "type",
+   "kind": "type",
+   "cue": "Lena doesn't want to just say: „Zeig mir die neue Kaffeemaschine.“ Turn it into a polite question with können (du).",
+   "ok": [
+    "Könntest du mir die neue Kaffeemaschine zeigen",
+    "Könntest du mir bitte die neue Kaffeemaschine zeigen",
+    "Könntest du mir die neue Kaffeemaschine bitte zeigen",
+    "Könntest du mir mal die neue Kaffeemaschine zeigen",
+    "Könntest du mir die neue Kaffeemaschine mal zeigen",
+    "Könntest du mir kurz die neue Kaffeemaschine zeigen",
+    "Könntest du mir die neue Kaffeemaschine kurz zeigen"
+   ],
+   "end": "?",
+   "hint": "The Konjunktiv II sounds more polite: {de:Könntest du}, with zeigen at the end.",
+   "why": {
+    "type": "The Konjunktiv II sounds more polite: {de:Könntest du}, with zeigen at the end."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     },
+     {
+      "set": {
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "sitpic": {
+        "pic": "kaffee",
+        "x": 0.6500000000000001,
+        "y": 0.874,
+        "d": -1.44,
+        "s": 0.62
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.2000000000000002,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": {
+        "word": "{k:Könntest} du mir die Kaffeemaschine {t:zeigen}?",
+        "look": "paper",
+        "x": 1.1,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0.6,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "set": {
+       "press": {
+        "to": 1,
+        "dur": 0.3
+       }
+      }
+     },
+     {
+      "wait": 1
+     },
+     {
+      "set": {
+       "press": {
+        "to": 0,
+        "dur": 0.2
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badx": {
+         "word": "✗",
+         "look": "paper",
+         "x": 2,
+         "y": 0.513,
+         "d": -1.44,
+         "s": 0.85,
+         "rot": 0.25,
+         "glow": 0,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "badx": {
+         "y": 0.184,
+         "rot": 0.6,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.55
+      },
+      {
+       "pop": [
+        "badx"
+       ]
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p02",
+   "react": [
+    "r02"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "Lena to a visitor: „Würde es Ihnen etwas ausmachen, das Fenster ___?“",
+   "q": "Lena to a visitor: „Würde es Ihnen etwas ausmachen, das Fenster ___?“",
+   "options": [
+    "zu schließen",
+    "schließen",
+    "geschlossen"
+   ],
+   "right": 0,
+   "why": {
+    "0": "After {de:etwas ausmachen} comes a comma, then zu with the infinitive: {de:das Fenster zu schließen.}",
+    "1": "After {de:etwas ausmachen} comes a comma, then zu with the infinitive: {de:das Fenster zu schließen.}",
+    "2": "After {de:etwas ausmachen} comes a comma, then zu with the infinitive: {de:das Fenster zu schließen.}"
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     },
+     {
+      "set": {
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "sitpic": {
+        "pic": "fenster",
+        "x": 0.6500000000000001,
+        "y": 0.874,
+        "d": -1.44,
+        "s": 0.62
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.2000000000000002,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": {
+        "word": "…, das Fenster {t:zu schließen}?",
+        "look": "paper",
+        "x": 1.1,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0.6,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "set": {
+       "press": {
+        "to": 1,
+        "dur": 0.3
+       }
+      }
+     },
+     {
+      "wait": 1
+     },
+     {
+      "set": {
+       "press": {
+        "to": 0,
+        "dur": 0.2
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badx": {
+         "word": "✗",
+         "look": "paper",
+         "x": 2,
+         "y": 0.513,
+         "d": -1.44,
+         "s": 0.85,
+         "rot": 0.25,
+         "glow": 0,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "badx": {
+         "y": 0.184,
+         "rot": 0.6,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.55
+      },
+      {
+       "pop": [
+        "badx"
+       ]
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p03",
+   "react": [
+    "r03",
+    "r03b"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "„Könntest du mir einen Gefallen tun und mir eine Zeitung ___?“",
+   "q": "„Könntest du mir einen Gefallen tun und mir eine Zeitung ___?“",
+   "options": [
+    "holen",
+    "zu holen",
+    "geholt"
+   ],
+   "right": 0,
+   "why": {
+    "0": "{de:Und mir eine Zeitung holen}, just like do me a favour and get me a paper.",
+    "1": "{de:Und mir eine Zeitung holen}, just like do me a favour and get me a paper.",
+    "2": "{de:Und mir eine Zeitung holen}, just like do me a favour and get me a paper."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     },
+     {
+      "set": {
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "sitpic": {
+        "pic": "zeitung",
+        "x": 0.6500000000000001,
+        "y": 0.874,
+        "d": -1.44,
+        "s": 0.62
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.2000000000000002,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": {
+        "word": "… und mir eine Zeitung {t:holen}?",
+        "look": "paper",
+        "x": 1.1,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0.6,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "set": {
+       "press": {
+        "to": 1,
+        "dur": 0.3
+       }
+      }
+     },
+     {
+      "wait": 1
+     },
+     {
+      "set": {
+       "press": {
+        "to": 0,
+        "dur": 0.2
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badx": {
+         "word": "✗",
+         "look": "paper",
+         "x": 2,
+         "y": 0.513,
+         "d": -1.44,
+         "s": 0.85,
+         "rot": 0.25,
+         "glow": 0,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "badx": {
+         "y": 0.184,
+         "rot": 0.6,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.55
+      },
+      {
+       "pop": [
+        "badx"
+       ]
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p04",
+   "react": [
+    "r04",
+    "r04b"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "On the phone, very formally: „Dürfte ich ___ bitten, kurz zu warten?“",
+   "q": "On the phone, very formally: „Dürfte ich ___ bitten, kurz zu warten?“",
+   "options": [
+    "Sie",
+    "Ihnen",
+    "Ihr"
+   ],
+   "right": 0,
+   "why": {
+    "0": "So: {de:Dürfte ich Sie bitten.}",
+    "1": "So: {de:Dürfte ich Sie bitten.}",
+    "2": "So: {de:Dürfte ich Sie bitten.}"
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     },
+     {
+      "set": {
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "sitpic": {
+        "pic": "telefonieren",
+        "x": 0.6500000000000001,
+        "y": 0.874,
+        "d": -1.44,
+        "s": 0.62
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.2000000000000002,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": {
+        "word": "{k:Dürfte} ich {e:Sie} bitten, kurz zu warten?",
+        "look": "paper",
+        "x": 1.1,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0.6,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "set": {
+       "press": {
+        "to": 1,
+        "dur": 0.3
+       }
+      }
+     },
+     {
+      "wait": 1
+     },
+     {
+      "set": {
+       "press": {
+        "to": 0,
+        "dur": 0.2
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badx": {
+         "word": "✗",
+         "look": "paper",
+         "x": 2,
+         "y": 0.513,
+         "d": -1.44,
+         "s": 0.85,
+         "rot": 0.25,
+         "glow": 0,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "badx": {
+         "y": 0.184,
+         "rot": 0.6,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.55
+      },
+      {
+       "pop": [
+        "badx"
+       ]
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p05",
+   "react": [
+    "r05"
+   ],
+   "part": "type",
+   "kind": "type",
+   "cue": "Lena's cousin Tim is new in town and likes reading. Make a suggestion with „Du könntest …“ (in die Stadtbibliothek gehen)",
+   "ok": [
+    "Du könntest in die Stadtbibliothek gehen"
+   ],
+   "end": ".",
+   "hint": "A suggestion: könntest in position two, and gehen right at the end.",
+   "why": {
+    "type": "A suggestion: könntest in position two, and gehen right at the end."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     },
+     {
+      "set": {
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "sitpic": {
+        "pic": "lesen",
+        "x": 0.6500000000000001,
+        "y": 0.874,
+        "d": -1.44,
+        "s": 0.62
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.2000000000000002,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": {
+        "word": "Du {k:könntest} in die Stadtbibliothek {t:gehen}.",
+        "look": "paper",
+        "x": 1.1,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0.6,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "set": {
+       "press": {
+        "to": 1,
+        "dur": 0.3
+       }
+      }
+     },
+     {
+      "wait": 1
+     },
+     {
+      "set": {
+       "press": {
+        "to": 0,
+        "dur": 0.2
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badx": {
+         "word": "✗",
+         "look": "paper",
+         "x": 2,
+         "y": 0.513,
+         "d": -1.44,
+         "s": 0.85,
+         "rot": 0.25,
+         "glow": 0,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "badx": {
+         "y": 0.184,
+         "rot": 0.6,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.55
+      },
+      {
+       "pop": [
+        "badx"
+       ]
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p06",
+   "react": [
+    "r06",
+    "r06b"
+   ],
+   "part": "order",
+   "kind": "order",
+   "cue": "Lena gets a job offer. Frau Adler gives advice.",
+   "tiles": [
+    "An deiner Stelle",
+    "würde",
+    "ich",
+    "das Angebot",
+    "annehmen"
+   ],
+   "roles": [
+    "x",
+    "v",
+    "n",
+    "x",
+    "t"
+   ],
+   "seats": [
+    "1",
+    "2",
+    "",
+    "",
+    ""
+   ],
+   "first": 0,
+   "ok": [
+    "An deiner Stelle würde ich das Angebot annehmen"
+   ],
+   "end": ".",
+   "why": {
+    "first": "{de:Würde ich.} And annehmen goes at the end.",
+    "mid": "{de:Würde ich.} And annehmen goes at the end.",
+    "t_end": "{de:Würde ich.} And annehmen goes at the end.",
+    "v_1": "{de:Würde ich.} And annehmen goes at the end.",
+    "v_2": "{de:Würde ich.} And annehmen goes at the end."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     },
+     {
+      "set": {
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "sitpic": {
+        "pic": "plan",
+        "x": 0.6500000000000001,
+        "y": 0.874,
+        "d": -1.44,
+        "s": 0.62
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.2000000000000002,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": {
+        "word": "An deiner Stelle {k:würde} ich das Angebot {t:annehmen}.",
+        "look": "paper",
+        "x": 1.1,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0.6,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "set": {
+       "press": {
+        "to": 1,
+        "dur": 0.3
+       }
+      }
+     },
+     {
+      "wait": 1
+     },
+     {
+      "set": {
+       "press": {
+        "to": 0,
+        "dur": 0.2
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badx": {
+         "word": "✗",
+         "look": "paper",
+         "x": 2,
+         "y": 0.513,
+         "d": -1.44,
+         "s": 0.85,
+         "rot": 0.25,
+         "glow": 0,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "badx": {
+         "y": 0.184,
+         "rot": 0.6,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.55
+      },
+      {
+       "pop": [
+        "badx"
+       ]
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p07",
+   "react": [
+    "r07"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "Tomorrow Lena interviews the mayor. Frau Adler gives her advice in the Konjunktiv II: „Du ___ dich gut vorbereiten.“",
+   "q": "Tomorrow Lena interviews the mayor. Frau Adler gives her advice in the Konjunktiv II: „Du ___ dich gut vorbereiten.“",
+   "options": [
+    "solltest",
+    "sollst",
+    "hättest"
+   ],
+   "right": 0,
+   "why": {
+    "0": "The interview is tomorrow, so it's advice looking ahead: {de:du solltest.} {de:Du sollst} sounds like an order, and hättest only fits when it's already over.",
+    "1": "The interview is tomorrow, so it's advice looking ahead: {de:du solltest.} {de:Du sollst} sounds like an order, and hättest only fits when it's already over.",
+    "2": "The interview is tomorrow, so it's advice looking ahead: {de:du solltest.} {de:Du sollst} sounds like an order, and hättest only fits when it's already over."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     },
+     {
+      "set": {
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "sitpic": {
+        "pic": "interview",
+        "x": 0.6500000000000001,
+        "y": 0.874,
+        "d": -1.44,
+        "s": 0.62
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.2000000000000002,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": {
+        "word": "Du {k:solltest} dich gut {t:vorbereiten}.",
+        "look": "paper",
+        "x": 1.1,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0.6,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "set": {
+       "press": {
+        "to": 1,
+        "dur": 0.3
+       }
+      }
+     },
+     {
+      "wait": 1
+     },
+     {
+      "set": {
+       "press": {
+        "to": 0,
+        "dur": 0.2
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badx": {
+         "word": "✗",
+         "look": "paper",
+         "x": 2,
+         "y": 0.513,
+         "d": -1.44,
+         "s": 0.85,
+         "rot": 0.25,
+         "glow": 0,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "badx": {
+         "y": 0.184,
+         "rot": 0.6,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.55
+      },
+      {
+       "pop": [
+        "badx"
+       ]
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p08",
+   "react": [
+    "r08",
+    "r08b"
+   ],
+   "part": "act",
+   "kind": "choice",
+   "cue": "The interview is over, and it didn't go well. „Du ___ dich besser vorbereiten sollen.“",
+   "q": "The interview is over, and it didn't go well. „Du ___ dich besser vorbereiten sollen.“",
+   "options": [
+    "hättest",
+    "solltest",
+    "wärst"
+   ],
+   "right": 0,
+   "why": {
+    "0": "With a modal verb, you always take hätte, never wäre.",
+    "1": "With a modal verb, you always take hätte, never wäre.",
+    "2": "With a modal verb, you always take hätte, never wäre."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     },
+     {
+      "set": {
+       "clock": 600,
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "sitpic": {
+        "pic": "interview",
+        "x": 0.5000000000000001,
+        "y": 0.874,
+        "d": -1.44,
+        "s": 0.62
+       },
+       "zimg": {
+        "thing": "zettel",
+        "x": 1.6500000000000001,
+        "y": 0.874,
+        "d": -1.44,
+        "s": 2.2
+       },
+       "pnote": {
+        "word": "Vorbereiten!",
+        "look": "paper",
+        "x": 1.1500000000000001,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.8,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "morph": {
+       "pnote": {
+        "to": "Du {k:hättest} dich besser {t:vorbereiten sollen}.",
+        "fx": "flip"
+       }
+      }
+     },
+     {
+      "prop": {
+       "pnote": {
+        "glow": 0.7
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "set": {
+       "press": {
+        "to": 1,
+        "dur": 0.3
+       }
+      }
+     },
+     {
+      "wait": 0.9
+     },
+     {
+      "set": {
+       "press": {
+        "to": 0,
+        "dur": 0.2
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "set": {
+        "clock": {
+         "to": 1110,
+         "dur": 0.7
+        }
+       }
+      },
+      {
+       "move": {
+        "pnote": {
+         "rot": 0.22,
+         "y": 0.466,
+         "dur": 0.6
+        }
+       }
+      },
+      {
+       "wait": 0.9
+      },
+      {
+       "move": {
+        "pnote": {
+         "rot": 0,
+         "y": 0.546,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "set": {
+        "clock": 600
+       }
+      }
+     ],
+     "2": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badx": {
+         "word": "✗",
+         "look": "paper",
+         "x": 2,
+         "y": 0.513,
+         "d": -1.44,
+         "s": 0.85,
+         "rot": 0.25,
+         "glow": 0,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "badx": {
+         "y": 0.184,
+         "rot": 0.6,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.55
+      },
+      {
+       "pop": [
+        "badx"
+       ]
+      },
+      {
+       "wait": 0.25
+      }
+     ],
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badx": {
+         "word": "✗",
+         "look": "paper",
+         "x": 2,
+         "y": 0.513,
+         "d": -1.44,
+         "s": 0.85,
+         "rot": 0.25,
+         "glow": 0,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "badx": {
+         "y": 0.184,
+         "rot": 0.6,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.55
+      },
+      {
+       "pop": [
+        "badx"
+       ]
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p09",
+   "react": [
+    "r09",
+    "r09b"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "Lena has a fever, and the appointment is tomorrow. Frau Adler: „An deiner Stelle ___.“",
+   "q": "Lena has a fever, and the appointment is tomorrow. Frau Adler: „An deiner Stelle ___.“",
+   "options": [
+    "würde ich den Termin absagen",
+    "hätte ich den Termin abgesagt"
+   ],
+   "right": 0,
+   "why": {
+    "0": "So you can still do it. Then you use würde and the infinitive: {de:würde ich den Termin absagen.}",
+    "1": "So you can still do it. Then you use würde and the infinitive: {de:würde ich den Termin absagen.}"
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     },
+     {
+      "set": {
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "sitpic": {
+        "pic": "karte",
+        "x": 0.6500000000000001,
+        "y": 0.874,
+        "d": -1.44,
+        "s": 0.62
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.2000000000000002,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": {
+        "word": "An deiner Stelle {k:würde} ich den Termin {t:absagen}.",
+        "look": "paper",
+        "x": 1.1,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0.6,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "set": {
+       "press": {
+        "to": 1,
+        "dur": 0.3
+       }
+      }
+     },
+     {
+      "wait": 1
+     },
+     {
+      "set": {
+       "press": {
+        "to": 0,
+        "dur": 0.2
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badx": {
+         "word": "✗",
+         "look": "paper",
+         "x": 2,
+         "y": 0.513,
+         "d": -1.44,
+         "s": 0.85,
+         "rot": 0.25,
+         "glow": 0,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "badx": {
+         "y": 0.184,
+         "rot": 0.6,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.55
+      },
+      {
+       "pop": [
+        "badx"
+       ]
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p10",
+   "react": [
+    "r10"
+   ],
+   "part": "type",
+   "kind": "type",
+   "cue": "What a shame, too late! Lena regrets something: (wir · früher anfangen können) „___, aber das Telefon hat dauernd geklingelt.“",
+   "ok": [
+    "Wir hätten früher anfangen können"
+   ],
+   "end": "",
+   "hint": "Regret about the past: hätten, and two infinitives at the end: {de:früher anfangen können.}",
+   "why": {
+    "type": "Regret about the past: hätten, and two infinitives at the end: {de:früher anfangen können.}"
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     },
+     {
+      "set": {
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "sitpic": {
+        "pic": "telefonieren",
+        "x": 0.6500000000000001,
+        "y": 0.874,
+        "d": -1.44,
+        "s": 0.62
+       },
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.2000000000000002,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "pans": {
+        "word": "Wir {k:hätten} früher {t:anfangen können}.",
+        "look": "paper",
+        "x": 1.1,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0.6,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "set": {
+       "press": {
+        "to": 1,
+        "dur": 0.3
+       }
+      }
+     },
+     {
+      "wait": 1
+     },
+     {
+      "set": {
+       "press": {
+        "to": 0,
+        "dur": 0.2
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "sitpic": null,
+       "pslot": null,
+       "pans": null,
+       "pnote": null,
+       "zimg": null,
+       "badx": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "badx": {
+         "word": "✗",
+         "look": "paper",
+         "x": 2,
+         "y": 0.513,
+         "d": -1.44,
+         "s": 0.85,
+         "rot": 0.25,
+         "glow": 0,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "badx": {
+         "y": 0.184,
+         "rot": 0.6,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.55
+      },
+      {
+       "pop": [
+        "badx"
+       ]
+      },
+      {
+       "wait": 0.25
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "acts": [
+  {
+   "name": "First day in the newsroom",
+   "cast": [
+    "adler",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "adler": {
+        "x": 2.15,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": 3.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       3.1,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "clock": 990,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "handy": {
+        "thing": "handy",
+        "on": "adler",
+        "x": 0.18,
+        "y": 1.48,
+        "d": 0.04,
+        "s": 1.25
+       }
+      }
+     },
+     {
+      "trig": {
+       "adler": "think"
+      }
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "say": "l01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "adler": "smile"
+      }
+     },
+     {
+      "say": "d01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "lena": "surprised"
+      }
+     },
+     {
+      "say": "l02"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena",
+       "adler"
+      ]
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Asking politely",
+   "cast": [
+    "adler",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "clock": 995,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "dial": {
+        "thing": "regler",
+        "x": -0.95,
+        "y": 1.55,
+        "d": 0.15,
+        "s": 1.15,
+        "rot": -0.9
+       },
+       "cmd": {
+        "word": "Zeigen Sie mir den Drucker!",
+        "look": "stone",
+        "x": 0.44999999999999996,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.8,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "a question",
+        {
+         "move": {
+          "dial": {
+           "rot": 0.9,
+           "dur": 0.8
+          }
+         }
+        }
+       ],
+       [
+        "a question",
+        {
+         "morph": {
+          "cmd": {
+           "to": "{k:Könnten} Sie mir den Drucker {t:zeigen}?",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "a question",
+        {
+         "prop": {
+          "cmd": {
+           "look": "paper",
+           "glow": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "a question",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "a choice",
+        {
+         "prop": {
+          "ja": {
+           "word": "Ja",
+           "look": "paper",
+           "x": 0.45,
+           "y": 0.918,
+           "d": -1.44,
+           "s": 0.82,
+           "rot": 0,
+           "glow": 0,
+           "alpha": 1
+          },
+          "nein": {
+           "word": "Nein",
+           "look": "paper",
+           "x": 1.05,
+           "y": 0.918,
+           "d": -1.44,
+           "s": 0.82,
+           "rot": 0,
+           "glow": 0,
+           "alpha": 1
+          }
+         }
+        }
+       ],
+       [
+        "a choice",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "cmd": null,
+       "ja": null,
+       "nein": null
+      }
+     },
+     {
+      "move": {
+       "dial": {
+        "alpha": 0,
+        "dur": 0.4
+       }
+      }
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "dial": null
+      }
+     },
+     {
+      "cam": [
+       -0.95,
+       1,
+       0.01
+      ]
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "turn": {
+       "lena": true
+      }
+     },
+     {
+      "line": {
+       "id": "l03",
+       "pic": "parken"
+      }
+     }
+    ],
+    [
+     {
+      "bubble": false
+     },
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "face": {
+       "adler": "smile"
+      }
+     },
+     {
+      "say": "d02"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Fixed phrases",
+   "cast": [
+    "adler",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "adler": {
+        "x": 2.15,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": 3.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       3.1,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "clock": 1010,
+       "page": 0,
+       "press": 0.4,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "handy": {
+        "thing": "handy",
+        "on": "adler",
+        "x": 0.18,
+        "y": 1.48,
+        "d": 0.04,
+        "s": 1.25
+       },
+       "jam": {
+        "word": "Papierstau",
+        "look": "paper",
+        "x": 4.15,
+        "y": 0.908,
+        "d": -1.18,
+        "s": 0.82,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "slip"
+     },
+     {
+      "face": {
+       "lena": "surprised"
+      }
+     },
+     {
+      "say": "d03"
+     }
+    ],
+    [
+     {
+      "set": {
+       "press": 0
+      }
+     },
+     {
+      "prop": {
+       "jam": null,
+       "handy": null
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "clock": 1012,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "phr": {
+        "word": "Gefallen tun {e:und} …",
+        "look": "paper",
+        "x": 0.30000000000000004,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.82,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "zu": {
+        "word": "zu",
+        "look": "paper",
+        "x": 1.4500000000000002,
+        "y": 0.874,
+        "d": -1.44,
+        "s": 0.82,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "without zu",
+        {
+         "move": {
+          "zu": {
+           "x": 0.82,
+           "y": 0.546,
+           "alpha": 1,
+           "dur": 0.45
+          }
+         }
+        }
+       ],
+       [
+        "without zu",
+        {
+         "wait": 0.5
+        }
+       ],
+       [
+        "without zu",
+        {
+         "sfx": "slip"
+        }
+       ],
+       [
+        "without zu",
+        {
+         "move": {
+          "zu": {
+           "x": 1.55,
+           "y": 0.918,
+           "rot": 0.5,
+           "alpha": 0,
+           "dur": 0.5
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e07"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "phr": null,
+       "zu": null,
+       "dial": {
+        "thing": "regler",
+        "x": -0.95,
+        "y": 1.55,
+        "d": 0.15,
+        "s": 1,
+        "rot": 0.9
+       },
+       "rib1": {
+        "word": "{k:Wären} Sie so nett, … {e:zu} …?",
+        "look": "paper",
+        "x": 0.44999999999999996,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.82,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "say": "l04"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "rib1": null,
+       "rib2": {
+        "word": "{k:Würde} es Ihnen {t:ausmachen}, … {e:zu} …?",
+        "look": "paper",
+        "x": 0.44999999999999996,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "say": "d04"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "rib2": null,
+       "dial": null
+      }
+     },
+     {
+      "say": "e08"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Suggestions and advice",
+   "cast": [
+    "adler",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "clock": 1035,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "cup1": {
+        "thing": "tasse",
+        "x": -1.95,
+        "y": 0.76,
+        "d": 0.26,
+        "s": 0.9
+       },
+       "cup2": {
+        "thing": "tasse",
+        "x": -1.72,
+        "y": 0.76,
+        "d": 0.26,
+        "s": 0.9
+       },
+       "cup3": {
+        "thing": "tasse",
+        "x": -1.15,
+        "y": 0.76,
+        "d": 0.26,
+        "s": 0.9
+       },
+       "cup4": {
+        "thing": "tasse",
+        "x": -0.92,
+        "y": 0.76,
+        "d": 0.26,
+        "s": 0.9
+       }
+      }
+     },
+     {
+      "place": {
+       "adler": {
+        "x": 0.6,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "walk": {
+       "adler": -0.35
+      }
+     },
+     {
+      "face": {
+       "adler": "smile"
+      }
+     },
+     {
+      "say": "d05"
+     }
+    ],
+    [
+     {
+      "face": {
+       "lena": "happy"
+      }
+     },
+     {
+      "say": "l05"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "adler": "point"
+      }
+     },
+     {
+      "say": "d06"
+     }
+    ],
+    [
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "adler": "point"
+      }
+     },
+     {
+      "say": "d07"
+     }
+    ],
+    [
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "walk": {
+       "adler": -1.25
+      }
+     },
+     {
+      "ghost": {
+       "adler": {
+        "to": 0.6,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "sit": {
+       "adler": true
+      }
+     },
+     {
+      "cues": [
+       [
+        "Pause",
+        {
+         "sit": {
+          "adler": false
+         }
+        }
+       ],
+       [
+        "Pause",
+        {
+         "ghost": {
+          "adler": {
+           "to": 0,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "Pause",
+        {
+         "walk": {
+          "adler": -0.35
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "d08"
+     }
+    ],
+    [
+     {
+      "sit": {
+       "adler": false
+      }
+     },
+     {
+      "ghost": {
+       "adler": {
+        "to": 0,
+        "dur": 0.2
+       }
+      }
+     },
+     {
+      "place": {
+       "adler": {
+        "x": -0.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "say": "e11"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Too late: regret and reproach",
+   "cast": [
+    "adler",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "clock": 1075,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "crash": {
+        "word": "Das Programm wurde beendet.",
+        "look": "paper",
+        "x": 0.35,
+        "y": 1.071,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "n1": {
+        "word": "Speichern!",
+        "look": "paper",
+        "x": 0.44999999999999996,
+        "y": 0.699,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "n2": {
+        "word": "Pause machen",
+        "look": "paper",
+        "x": 0.44999999999999996,
+        "y": 0.327,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "n3": {
+        "word": "Früher anfangen",
+        "look": "paper",
+        "x": 0.44999999999999996,
+        "y": -0.045,
+        "d": -1.44,
+        "s": 0.76,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "sad"
+      }
+     },
+     {
+      "sfx": "slip"
+     },
+     {
+      "say": "l06"
+     }
+    ],
+    [
+     {
+      "face": {
+       "adler": "sad"
+      }
+     },
+     {
+      "say": "d09"
+     }
+    ],
+    [
+     {
+      "say": "l07"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "crash": null
+      }
+     },
+     {
+      "set": {
+       "clock": {
+        "to": 1080,
+        "dur": 0.8
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "morph": {
+       "n1": {
+        "to": "{k:hättest} {t:speichern sollen}",
+        "fx": "flip"
+       },
+       "n2": {
+        "to": "{k:hättest} Pause {t:machen sollen}",
+        "fx": "flip"
+       },
+       "n3": {
+        "to": "{k:hätten} früher {t:anfangen können}",
+        "fx": "flip"
+       }
+      }
+     },
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "n1": null,
+       "n2": null,
+       "n3": null
+      }
+     },
+     {
+      "calm": [
+       "adler"
+      ]
+     },
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "say": "d10"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "nicht krank",
+        {
+         "prop": {
+          "okmsg": {
+           "word": "Text wiederhergestellt",
+           "look": "paper",
+           "x": 0.44999999999999996,
+           "y": 0.546,
+           "d": -1.44,
+           "s": 0.82,
+           "rot": 0,
+           "glow": 0.8,
+           "alpha": 1
+          }
+         }
+        }
+       ],
+       [
+        "nicht krank",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "nicht krank",
+        {
+         "face": {
+          "lena": "laugh",
+          "adler": "laugh"
+         }
+        }
+       ],
+       [
+        "nicht krank",
+        {
+         "trig": {
+          "lena": "cheer"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e14"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Tips & typical mistakes",
+   "cast": [
+    "adler",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "clock": 1100,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "face": {
+       "lena": "happy",
+       "adler": "smile"
+      }
+     },
+     {
+      "say": "l08"
+     }
+    ],
+    [
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "t0": {
+        "word": "An deiner Stelle",
+        "look": "paper",
+        "x": -1.284,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.83,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "t1": {
+        "word": "ich",
+        "look": "paper",
+        "x": -0.1,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.83,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "t2": {
+        "word": "{k:würde}",
+        "look": "paper",
+        "x": 0.671,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.83,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "t3": {
+        "word": "… {t:gehen}",
+        "look": "paper",
+        "x": 1.722,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 0.83,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "d11"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "the verb comes first",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "the verb comes first",
+        {
+         "move": {
+          "t2": {
+           "x": 0.09,
+           "dur": 0.7,
+           "arc": 0.35,
+           "glow": 1
+          },
+          "t1": {
+           "x": 0.861,
+           "dur": 0.7
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "t0": null,
+       "t1": null,
+       "t2": null,
+       "t3": null
+      }
+     },
+     {
+      "say": "e17"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [
+    "adler",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "clock": 1105,
+       "page": 0,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "esel": {
+        "word": "Du {k:solltest} speichern",
+        "look": "paper",
+        "x": 0.2,
+        "y": 0.403,
+        "d": -1.44,
+        "s": 0.8,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "epic": {
+        "pic": "sonne",
+        "x": 1.25,
+        "y": 0.918,
+        "d": -1.44,
+        "s": 0.62
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "looks back",
+        {
+         "morph": {
+          "esel": {
+           "to": "Du {k:hättest} {t:speichern sollen}",
+           "fx": "flip"
+          },
+          "epic": {
+           "to": "regennacht",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "looks back",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Summary",
+   "cast": [
+    "adler",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "clock": 540,
+       "page": 1,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "paper": {
+        "thing": "zeitung",
+        "x": -1.65,
+        "y": 0.76,
+        "d": 0.26,
+        "s": 1
+       },
+       "tea": {
+        "thing": "tasse",
+        "x": -1,
+        "y": 0.76,
+        "d": 0.26,
+        "s": 1
+       },
+       "teapic": {
+        "pic": "tee",
+        "x": 1,
+        "y": 0.458,
+        "d": -1.44,
+        "s": 0.58
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "smile",
+       "adler": "smile"
+      }
+     },
+     {
+      "say": "e19"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus tip",
+   "cast": [
+    "adler",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "clock": 555,
+       "page": 1,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "wb": {
+        "thing": "whiteboard",
+        "x": 1.1,
+        "y": 0.97,
+        "d": -1.3599999999999999,
+        "s": 0.88
+       }
+      }
+     },
+     {
+      "place": {
+       "adler": {
+        "x": -0.15,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "trig": {
+       "adler": "point"
+      }
+     },
+     {
+      "say": "d12"
+     }
+    ],
+    [
+     {
+      "say": "e20"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Keep practising",
+   "cast": [
+    "adler",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.35,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true,
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "clock": 560,
+       "page": 1,
+       "press": 0,
+       "door": 0
+      }
+     },
+     {
+      "say": "e21"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "note": {
+        "thing": "zettel",
+        "x": 0.7500000000000001,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 2.2
+       },
+       "sl": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.35,
+        "y": 0.546,
+        "d": -1.44,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "e22"
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "redaktion",
+ "cast": [
+  "adler",
+  "lena"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "clock": 990,
+  "page": 0,
+  "press": 0,
+  "door": 0
+ },
+ "camStart": 3.1,
+ "filmStart": [
+  {
+   "place": {
+    "adler": {
+     "x": 2.15,
+     "d": 0,
+     "left": false,
+     "show": true
+    },
+    "lena": {
+     "x": 3.35,
+     "d": 0,
+     "left": true,
+     "show": true
+    }
+   }
+  },
+  {
+   "sit": {
+    "lena": false,
+    "adler": false
+   }
+  },
+  {
+   "prop": {
+    "handy": {
+     "thing": "handy",
+     "on": "adler",
+     "x": 0.18,
+     "y": 1.48,
+     "d": 0.04,
+     "s": 1.25
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "adler",
+   "lena"
+  ],
+  "ask": {
+   "who": "adler",
+   "frame": [
+    "adler",
+    "lena"
+   ]
+  },
+  "start": [
+   {
+    "place": {
+     "lena": {
+      "x": -1.4,
+      "d": 0.02,
+      "left": false,
+      "show": true
+     },
+     "adler": {
+      "x": -0.35,
+      "d": 0,
+      "left": true,
+      "show": true
+     }
+    }
+   },
+   {
+    "sit": {
+     "lena": true,
+     "adler": false
+    }
+   },
+   {
+    "cam": [
+     0.1,
+     1,
+     0.01
+    ]
+   },
+   {
+    "set": {
+     "clock": 600,
+     "page": 0.2,
+     "press": 0,
+     "door": 0
+    }
+   },
+   {
+    "prop": {
+     "zimg": {
+      "thing": "zettel",
+      "x": 1.1,
+      "y": 0.546,
+      "d": -1.44,
+      "s": 2
+     }
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "right": {
+   "*": {
+    "laugh": [
+     "adler",
+     "lena"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "hold": 0.8
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "adler",
+    "say": []
+   }
+  },
+  "afterMiss": 1.8,
+  "end": [
+   {
+    "prop": {
+     "sitpic": null,
+     "pslot": null,
+     "pans": null,
+     "pnote": null,
+     "zimg": null,
+     "badx": null
+    }
+   },
+   {
+    "set": {
+     "page": 1,
+     "press": {
+      "to": 1,
+      "dur": 0.4
+     }
+    }
+   },
+   {
+    "prop": {
+     "finalpaper": {
+      "thing": "zeitung",
+      "x": 1.9000000000000001,
+      "y": 0.458,
+      "d": 0.05,
+      "s": 1
+     }
+    }
+   },
+   {
+    "move": {
+     "finalpaper": {
+      "x": -1.15,
+      "y": 0.95,
+      "dur": 0.9,
+      "arc": 0.2
+     }
+    }
+   },
+   {
+    "wait": 0.95
+   },
+   {
+    "prop": {
+     "finalpaper": {
+      "thing": "zeitung",
+      "on": "lena",
+      "x": 0.22,
+      "y": 0.95,
+      "d": 0.05,
+      "s": 1
+     },
+     "adlercup": {
+      "thing": "tasse",
+      "on": "adler",
+      "x": 0.22,
+      "y": 0.98,
+      "d": 0.05,
+      "s": 1
+     }
+    }
+   },
+   {
+    "set": {
+     "press": {
+      "to": 0,
+      "dur": 0.3
+     }
+    }
+   },
+   {
+    "trig": {
+     "lena": "cheer",
+     "adler": "wave"
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1049 @@
+{
+ "parts": [
+  {
+   "line": "e01",
+   "part": 0,
+   "lang": "fr",
+   "text": "Bonjour et bienvenue ! Le sujet d’aujourd’hui, tu vas t’en servir tous les jours en allemand : les verbes de modalité. De petits mots comme",
+   "want": 1.0,
+   "top_other": [
+    "de",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e01",
+   "part": 1,
+   "lang": "de",
+   "text": "ich kann, ich muss und ich will.",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e02",
+   "part": 0,
+   "lang": "fr",
+   "text": "D’abord, une bonne nouvelle : tu les utilises déjà en français. Pouvoir, devoir, vouloir. Voici Liv. Écoute ce qu’elle dit d’elle-même.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 0,
+   "lang": "fr",
+   "text": "En français, peux et danser restent côte à côte : je peux danser toute la nuit. En allemand, ils se séparent.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich kann",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 2,
+   "lang": "fr",
+   "text": "reste devant, et la danse,",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 3,
+   "lang": "de",
+   "text": "gut tanzen",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 4,
+   "lang": "fr",
+   "text": ", part tout au bout de la phrase.",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e04",
+   "part": 0,
+   "lang": "fr",
+   "text": "Garde bien cette image en tête. C’est la grande règle du jour, et on y revient dans une minute.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 0,
+   "lang": "fr",
+   "text": "Mais d’abord, que veulent dire ces verbes ?",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich kann",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 2,
+   "lang": "fr",
+   "text": ", c’est je peux, je suis capable.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 3,
+   "lang": "de",
+   "text": "Ich muss",
+   "want": 0.64,
+   "top_other": [
+    "en",
+    0.18
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 4,
+   "lang": "fr",
+   "text": ", je dois.",
+   "want": 0.96,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 5,
+   "lang": "de",
+   "text": "Ich darf",
+   "want": 0.96,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 6,
+   "lang": "fr",
+   "text": ", j’ai le droit.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 7,
+   "lang": "de",
+   "text": "Ich will",
+   "want": 0.72,
+   "top_other": [
+    "en",
+    0.21
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 8,
+   "lang": "fr",
+   "text": ", je veux, ou j’ai l’intention de.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 9,
+   "lang": "de",
+   "text": "Ich soll",
+   "want": 0.92,
+   "top_other": [
+    "en",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 10,
+   "lang": "fr",
+   "text": ", quelqu’un d’autre veut que je le fasse. Et",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 11,
+   "lang": "de",
+   "text": "ich möchte",
+   "want": 0.83,
+   "top_other": [
+    "ja",
+    0.08
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 12,
+   "lang": "fr",
+   "text": ", je voudrais, j’aimerais bien. C’est la forme polie.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 0,
+   "lang": "fr",
+   "text": "Tu vas les entendre partout. Au café :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich möchte einen Kaffee",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 2,
+   "lang": "fr",
+   "text": ". Sur un panneau :",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 3,
+   "lang": "de",
+   "text": "Hier darf man nicht parken",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 4,
+   "lang": "fr",
+   "text": ". Et en cours d’allemand, tu peux demander :",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 5,
+   "lang": "de",
+   "text": "Kann ich das Fenster aufmachen?",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 0,
+   "lang": "fr",
+   "text": "Voyons maintenant la grande règle en action, dans l’atelier de maître Anton.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e08",
+   "part": 0,
+   "lang": "fr",
+   "text": "Voici maître Anton. Il fabrique des meubles, et aujourd’hui, il fabrique aussi des phrases.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 0,
+   "lang": "fr",
+   "text": "Une phrase allemande normale. Le verbe,",
+   "want": 0.99,
+   "top_other": [
+    "de",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 1,
+   "lang": "de",
+   "text": "ich koche",
+   "want": 0.94,
+   "top_other": [
+    "pl",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 2,
+   "lang": "fr",
+   "text": ", est en position deux.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 0,
+   "lang": "fr",
+   "text": "Maintenant, Liv veut dire que c’est son programme du jour, alors elle ajoute",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 1,
+   "lang": "de",
+   "text": "ich will.",
+   "want": 0.76,
+   "top_other": [
+    "en",
+    0.1
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 0,
+   "lang": "fr",
+   "text": "Voilà ce qui s’est passé. Le verbe de modalité,",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 1,
+   "lang": "de",
+   "text": "ich will",
+   "want": 0.77,
+   "top_other": [
+    "en",
+    0.11
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 2,
+   "lang": "fr",
+   "text": ", prend la position deux. Le verbe principal saute tout à la fin et reprend sa forme du dictionnaire, l’infinitif :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 3,
+   "lang": "de",
+   "text": "Suppe kochen.",
+   "want": 0.99,
+   "top_other": [
+    "tr",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 0,
+   "lang": "fr",
+   "text": "Les deux verbes tiennent la phrase comme une pince, avec tout le reste serré entre les deux. En allemand, on appelle ça",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 1,
+   "lang": "de",
+   "text": "die Satzklammer",
+   "want": 0.94,
+   "top_other": [
+    "fr",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 2,
+   "lang": "fr",
+   "text": ". C’est exactement ce qui s’est passé avec",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 3,
+   "lang": "de",
+   "text": "Ich kann richtig gut tanzen.",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 0,
+   "lang": "fr",
+   "text": "Et ça marche de la même façon avec tous les verbes de modalité.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich muss heute Suppe kochen. Ich möchte heute Suppe kochen.",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e14",
+   "part": 0,
+   "lang": "fr",
+   "text": "Passons aux formes. Quatre verbes de modalité changent de voyelle quand tu parles de toi, de la personne à qui tu parles, ou d’une autre personne :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e14",
+   "part": 1,
+   "lang": "de",
+   "text": "können, müssen, dürfen und wollen.",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 0,
+   "lang": "fr",
+   "text": "Ainsi,",
+   "want": 0.95,
+   "top_other": [
+    "en",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 1,
+   "lang": "de",
+   "text": "wir können",
+   "want": 0.8,
+   "top_other": [
+    "en",
+    0.11
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 2,
+   "lang": "fr",
+   "text": "devient",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 3,
+   "lang": "de",
+   "text": "ich kann",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 4,
+   "lang": "fr",
+   "text": ", et aussi",
+   "want": 0.99,
+   "top_other": [
+    "de",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 5,
+   "lang": "de",
+   "text": "wir müssen",
+   "want": 0.77,
+   "top_other": [
+    "sv",
+    0.05
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 6,
+   "lang": "fr",
+   "text": "devient",
+   "want": 0.93,
+   "top_other": [
+    "tr",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 7,
+   "lang": "de",
+   "text": "ich muss",
+   "want": 0.79,
+   "top_other": [
+    "en",
+    0.06
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 8,
+   "lang": "fr",
+   "text": ". Même chose avec",
+   "want": 0.99,
+   "top_other": [
+    "de",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 9,
+   "lang": "de",
+   "text": "ich darf und ich will.",
+   "want": 0.96,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 0,
+   "lang": "fr",
+   "text": "Tu as remarqué ?",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 1,
+   "lang": "de",
+   "text": "Wir können",
+   "want": 0.79,
+   "top_other": [
+    "fr",
+    0.04
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 2,
+   "lang": "fr",
+   "text": ". Au pluriel, la voyelle d’origine revient :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 3,
+   "lang": "de",
+   "text": "wir können, ihr könnt, sie können.",
+   "want": 0.93,
+   "top_other": [
+    "en",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 0,
+   "lang": "fr",
+   "text": "Et deux d’entre eux ne changent jamais de voyelle – bonne nouvelle pour toi :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 1,
+   "lang": "de",
+   "text": "ich soll, wir sollen",
+   "want": 0.94,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 2,
+   "lang": "fr",
+   "text": ", et aussi",
+   "want": 0.97,
+   "top_other": [
+    "ja",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 3,
+   "lang": "de",
+   "text": "ich möchte, wir möchten.",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 0,
+   "lang": "fr",
+   "text": "Voilà quelque chose de familier pour toi. Quand tu parles de toi ou d’une autre personne, il n’y a aucune terminaison :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 1,
+   "lang": "de",
+   "text": "ich kann, er kann",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 2,
+   "lang": "fr",
+   "text": ". Un peu comme en français à l’oral : je peux, il peut – ça se prononce presque pareil.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 0,
+   "lang": "fr",
+   "text": "Les seules terminaisons arrivent avec tu,",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 1,
+   "lang": "de",
+   "text": "du kannst",
+   "want": 0.66,
+   "top_other": [
+    "en",
+    0.12
+   ],
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 2,
+   "lang": "fr",
+   "text": ", et avec vous,",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 3,
+   "lang": "de",
+   "text": "ihr könnt.",
+   "want": 0.88,
+   "top_other": [
+    "en",
+    0.07
+   ],
+   "ok": true
+  },
+  {
+   "line": "e20",
+   "part": 0,
+   "lang": "fr",
+   "text": "Voici tout le tableau d’un coup d’œil. Prends un moment pour le regarder.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e21",
+   "part": 0,
+   "lang": "fr",
+   "text": "Tu verras ça sur les panneaux partout en Allemagne.",
+   "want": 1.0,
+   "top_other": [
+    "de",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e21",
+   "part": 1,
+   "lang": "de",
+   "text": "Man darf, man muss",
+   "want": 0.74,
+   "top_other": [
+    "ar",
+    0.14
+   ],
+   "ok": true
+  },
+  {
+   "line": "e21",
+   "part": 2,
+   "lang": "fr",
+   "text": ". Ça veut dire les gens en général – exactement comme notre « on » : on ne fume pas ici. Et il prend la même forme que il ou elle.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e22",
+   "part": 0,
+   "lang": "fr",
+   "text": "Pour poser une question à laquelle on répond par oui ou non, le verbe de modalité saute tout devant, et l’infinitif attend toujours à la fin :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e22",
+   "part": 1,
+   "lang": "de",
+   "text": "Soll ich das Fenster aufmachen?",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e22",
+   "part": 2,
+   "lang": "fr",
+   "text": "En français soutenu, on inverse aussi : dois-je ouvrir la fenêtre ?",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e23",
+   "part": 0,
+   "lang": "fr",
+   "text": "Avec un mot interrogatif comme",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e23",
+   "part": 1,
+   "lang": "de",
+   "text": "wann, wo oder was",
+   "want": 0.96,
+   "top_other": [
+    "en",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e23",
+   "part": 2,
+   "lang": "fr",
+   "text": ", le mot interrogatif vient en premier, et le verbe de modalité revient en position deux :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e23",
+   "part": 3,
+   "lang": "de",
+   "text": "Wann können wir essen?",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e24",
+   "part": 0,
+   "lang": "fr",
+   "text": "Résumons en trois étapes. Un : le verbe de modalité en position deux, l’infinitif à la fin. Deux : quand tu parles de toi ou d’une autre personne, souvent une nouvelle voyelle, et jamais de terminaison. Trois : dans une question oui ou non, le verbe de modalité vient en premier.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e25",
+   "part": 0,
+   "lang": "fr",
+   "text": "Avant de t’exercer, dis à voix haute une phrase sur ta journée. Qu’est-ce que tu veux faire aujourd’hui ?",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e25",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich will heute",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e25",
+   "part": 2,
+   "lang": "fr",
+   "text": ", puis ton programme, à la fin. Maintenant, à toi : construis la pince !",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  }
+ ],
+ "failed": []
+}

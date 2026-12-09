@@ -1,0 +1,128 @@
+# Start, end, deadline and duration — B2 · id 113 · en
+Ort: new, as in the German film: the town library (tall shelves, a lending counter with a stamp, a glass door with notices, a return box next to it, a big wall clock; an extra-long shelf that can serve as a "time shelf": each book is one day) · Figuren: Herr Berger (head of the library), Lena (intern, her first internship), Frau Huber (reader) · Dauer: ~7 min · Wörter: {{WORDS}}
+Kern:
+- Start and end: ab + Dativ (without an article also Akkusativ) = von … an · zu only with Beginn/Anfang, Schluss, Mal · bis without an article (bis Freitag, bis nächsten Sommer) – bis zu + Dativ with an article (bis zum 30. April)
+- Periods: von … bis (von März bis Mai) – vom … bis zum with a date · zwischen 13 und 15 Uhr = some time in that window
+- Deadlines: innerhalb + Genitiv, without an article innerhalb von + Dativ · binnen (rather formal, mostly Dativ, never binnen von) · außerhalb + Genitiv
+- Duration: die ganzen Ferien über · zwei Jahre lang · zwei Jahre · zeit seines Lebens (long periods only) · als + Nominativ (role, stage of life), mit + number (age) · bonus: unter der Woche, zwischen den Jahren, übers Wochenende
+
+Note for this version: character lines stay German; after " ‖ en: " comes the English subtitle (shown on screen, not spoken).
+
+## 1 · Fifty years too late
+=B1
+e01 ERZÄHLER: Friday afternoon at the town library. In August, it's going to be renovated. Herr Berger, the head of the library, is writing a notice. Lena, the new intern, is helping him.
+b01 BERGER: Schreiben Sie bitte: Die Bibliothek ist {e:vom} 4. {e:bis zum} 18. August geschlossen. ‖ en: Please write: the library is closed from the 4th to the 18th of August.
+l01 LENA: Und danach? ‖ en: And after that?
+b02 BERGER: {e:Ab dem} 19. August sind wir wieder da, {e:von} Dienstag {e:bis} Samstag. ‖ en: From the 19th of August we're back, Tuesday to Saturday.
+=B2
+h01 HUBER: Guten Tag. Ich bringe ein Buch zurück. Ich hatte es nur … fünfzig Jahre {e:lang}. ‖ en: Hello. I'm bringing back a book. I only had it for … fifty years.
+=B3
+[Tafel: four question chips appear: "Ab wann? · From when?" (at "start") · "Bis wann? · Until when?" (at "stop") · "Frist? · Deadline?" (at "finished") · "Wie lange? · How long?" (at "last")]
+e02 ERZÄHLER: {de:Ab dem, bis zum,} lang … Today is about four questions. When does something start? When does it stop? By when does it have to be finished? And how long does it last?
+[Tafel: three small cards: a notice on a door (at "notice") · an invoice with a date (at "bill") · a holiday calendar (at "holiday")]
+e03 ERZÄHLER: You read these on every notice, on every bill, in contracts and timetables. And you need them when you plan your holiday.
+[Tafel: question card: "{e:bis zum} 18. August … {e:bis} Samstag – warum einmal mit zum? · why zum only once?" (at "question")]
+e04 ERZÄHLER: Here's a question to think about. Herr Berger says {de:bis zum 18. August}, but {de:bis Samstag.} Why zum one time, and not the other?
+
+## 2 · Start and end
+=B4
+b03 BERGER: Kommen Sie eigentlich mit dem Rad, Lena? ‖ en: Do you actually come by bike, Lena?
+l02 LENA: {e:Ab} nächster Woche. Versprochen. ‖ en: From next week on. Promise.
+=B5
+[Tafel: "Beginn · start: {e:ab} + Dativ – {e:Ab} nächster Woche fahre ich mit dem Rad." (at "starting point") · "= {e:Von} nächster Woche {e:an} …" (at "von … an")]
+e05 ERZÄHLER: Let's start with the start. For the starting point, you use ab, with the Dativ, like from … on in English: {de:Ab nächster Woche fahre ich mit dem Rad.} You can say the same with von … an. The an goes after the time: {de:von nächster Woche an.}
+[Tafel: "ohne Artikel · no article: ab nächster Woche = ab nächste Woche" (at "also hear") · "mit Artikel · with an article: immer Dativ – {e:ab dem} 1. Mai" (at "always")]
+e06 ERZÄHLER: Without an article, you'll also hear the Akkusativ after ab: {de:ab nächste Woche.} But with an article, it's always the Dativ: {de:ab dem 1. Mai.}
+h02 HUBER: Wissen Sie, ich bin heute {e:zum} ersten Mal seit fünfzig Jahren hier. ‖ en: You know, today I'm here for the first time in fifty years.
+[Tafel: "{e:zu} + Dativ nur bei · only with: {e:zu} Beginn · {e:zum} Schluss · {e:zum} ersten Mal" (at "only")]
+e07 ERZÄHLER: Here, you only use zu before three words: Beginn or Anfang, Schluss, and Mal. {de:Zu Beginn}, at the start. {de:Zum Schluss}, at the end. {de:Zum ersten Mal}, for the first time.
+=B6
+[Tafel: "Ende ohne Artikel · end, no article: {e:bis} + Akkusativ – {e:bis} Freitag · {e:bis} {a:nächsten Sommer}" (at "Without an article") · "Ende mit Artikel · end, with an article: {e:bis zu} + Dativ – {e:bis zum} 30. April · {e:bis zur} Pause" (at "an article")]
+e08 ERZÄHLER: And the end? Bis is until, or by. Without an article, you just say bis: {de:bis Freitag, bis nächsten Sommer.} With an article, you say bis zu, with the Dativ: {de:bis zum 30. April, bis zur Pause.}
+[Tafel: the question card returns: "der 18. August" gets an article tag (at "A date"), "Samstag" none (at "Weekdays"); the question mark becomes a check mark]
+e09 ERZÄHLER: Now Herr Berger makes sense. A date has an article: {de:der 18. August.} That's why it's bis zum. Weekdays, months and clock times don't have one. So it's just {de:bis Samstag.}
+
+## 3 · Von … bis and zwischen
+=B7
+[Tafel: "{e:von} … {e:bis}: {e:von} Dienstag {e:bis} Samstag · {e:von} 10 {e:bis} 19 Uhr" (at "Without an article") · "{e:vom} … {e:bis zum}: {e:vom} 4. {e:bis zum} 18. August" (at "a date")]
+e10 ERZÄHLER: For a whole period, from start to end, you put both together, like from … to. Without an article: {de:von Dienstag bis Samstag, von 10 bis 19 Uhr.} With a date: {de:vom 4. bis zum 18. August.}
+b04 BERGER: Ach ja, und die neuen Computer. Der Techniker kommt am Montag {e:zwischen} 13 und 15 Uhr. ‖ en: Oh yes, and the new computers. The technician is coming on Monday between 1 and 3 pm.
+=B8
+[Tafel: "{e:zwischen} + Dativ = irgendwann in diesem Fenster · some time in this window: {e:zwischen} 13 und 15 Uhr" (at "some time")]
+e11 ERZÄHLER: Zwischen means something else. The technician won't stay for two hours. He'll come some time in this window. Maybe at one, maybe at ten to three.
+l03 LENA: Also wartet man im Zweifel zwei Stunden. ‖ en: So, worst case, you wait two hours.
+b05 BERGER: Leider ja. ‖ en: I'm afraid so.
+
+## 4 · Deadlines
+=B9
+b06 BERGER: Sehen Sie, Frau Huber: Unsere Bücher bringen Sie bitte {e:innerhalb von} drei Wochen zurück. ‖ en: You see, Frau Huber: please bring our books back within three weeks.
+[Tafel: "Frist = nicht später als · deadline = no later than" (at "no later") · "{e:innerhalb} + Genitiv: {e:innerhalb eines} Monat{e:s}" (at "Genitiv") · "ohne Artikel · no article: {e:innerhalb von} + Dativ: {e:innerhalb von} drei Wochen" (at "no article")]
+e12 ERZÄHLER: A deadline, {de:eine Frist}, means no later than. For that, you use innerhalb, within, with the Genitiv: {de:innerhalb eines Monats.} When there's no article, as with three weeks, you use innerhalb von, with the Dativ.
+b07 BERGER: Die Gebühr zahlen Sie dann bitte {e:binnen} einer Woche. ‖ en: And then please pay the fee within one week.
+l04 LENA: Binnen? Ist das so etwas wie innerhalb? ‖ en: Binnen? Is that something like innerhalb?
+[Tafel: "{e:binnen} = innerhalb, eher formell · rather formal: {e:binnen} einer Woche (Dativ) · {e:binnen} eines Monats (Genitiv, gehoben · elevated)" (at "formal") · "✗ binnen von" (at "doesn't exist")]
+e13 ERZÄHLER: Exactly. Binnen means the same, but it sounds more formal, like a letter from the authorities. Today, it usually takes the Dativ: {de:binnen einer Woche.} The Genitiv sounds elevated. And binnen von doesn't exist.
+=B10
+[Tafel: "{e:außerhalb} + Genitiv: {e:Außerhalb der} Öffnungszeiten ist niemand da. · Outside opening hours, nobody's there." (at "Außerhalb")]
+e14 ERZÄHLER: The opposite is außerhalb, outside, also with the Genitiv. It means not during this time. {de:Außerhalb der Öffnungszeiten ist niemand da.} Then only the return box can help.
+
+## 5 · How long? Duration, role and age
+=B11
+h03 HUBER: Ich habe es {a:die ganzen Ferien} {e:über} gelesen. Und danach immer wieder. {a:Fünfzig Jahre} {e:lang}. ‖ en: I read it all through the holidays. And again and again after that. For fifty years.
+=B12
+[Tafel: "Dauer · duration: Akkusativ + {e:über}: {a:die ganzen Ferien} {e:über} · {a:das Wochenende} {e:über}" (at "über and lang") · "Akkusativ + {e:lang}: {a:zwei Jahre} {e:lang}" (at "fünfzig Jahre lang") · "nur Akkusativ · just the Akkusativ: Sie hat {a:zwei Jahre} in Accra gelebt." (at "without them")]
+e15 ERZÄHLER: For duration, there are two words that go after the noun: über and lang. English uses for, in front. The noun before them is in the Akkusativ: {de:die ganzen Ferien über, fünfzig Jahre lang.} Über goes with weekend, week, holidays and time. And it also works without them: {de:Sie hat zwei Jahre in Accra gelebt.}
+h04 HUBER: Ich habe dieses Buch {e:zeit} mein{e:es} Leben{e:s} geliebt. ‖ en: I've loved this book all my life.
+[Tafel: "{e:zeit} + Genitiv = die ganze lange Zeit hindurch · all through a long time: {e:zeit} sein{e:es} Leben{e:s} · {e:zeit} ihrer Karriere" (at "zeit") · "kurz · short → {e:während}" (at "short ones")]
+e16 ERZÄHLER: Here, zeit is written small, and it means all through a long time. It takes the Genitiv. It only fits long periods, like a life, a career or a term in office. For short ones, you use während.
+l05 LENA: Und wann haben Sie es ausgeliehen? ‖ en: And when did you borrow it?
+h05 HUBER: {e:Als} {n:junge Lehrerin}. {e:Mit} fünfundzwanzig. ‖ en: As a young teacher. At twenty-five.
+[Tafel: "{e:als} + Nominativ: Rolle, Status, Lebensphase · role, status, stage of life – {e:Als} {n:junger Lehrer} hatte er wenig Geld." (at "role") · "{e:mit} + Zahl · number: Alter · age – {e:Mit} 18 darf man in Deutschland wählen." (at "age")]
+e17 ERZÄHLER: For a role or a stage of life, you use als, just like English as. After it comes the same case as for the person, usually the Nominativ: {de:als junge Lehrerin.} And for age, English says at eighteen, but German says mit: {de:Mit 18 darf man in Deutschland wählen.}
+
+## 6 · Tips & typical mistakes
+=B13
+l06 LENA: So, fertig! ‖ en: There, done!
+=B14
+[Tafel: "✗ von 4. August → ✓ {e:vom} 4. August" (at "A date") · "✗ innerhalb drei Wochen → ✓ {e:innerhalb von} drei Wochen" (at "no article") · "✗ binnen von → ✓ {e:binnen} einer Woche" (at "binnen von")]
+e18 ERZÄHLER: Almost, Lena. A date has an article, so it's {de:vom vierten August}, not {de:von vierten.} And with three weeks, there's no article. Then you need von: {de:innerhalb von drei Wochen.} A third mistake often comes along too: binnen von. That doesn't exist.
+b08 BERGER: Ist das eigentlich Ihr erstes Praktikum, Lena? ‖ en: Is this actually your first internship, Lena?
+l07 LENA: Ja, ich mache so etwas {e:am} ersten Mal. ‖ en: Yes, I'm doing this kind of thing on the first time. ✗
+[Tafel: "✗ am ersten Mal → ✓ {e:zum} ersten Mal" (at "Mal")]
+e19 ERZÄHLER: Not quite. English says for the first time. German says zum. Mal is one of the three words with zu: Beginn, Schluss and Mal. So: {de:zum ersten Mal.}
+
+## 7 · Eselsbrücke
+=B15
+[Tafel: "über und lang = Lesezeichen: hinten raus · bookmarks sticking out at the back" (at "bookmarks") · "Artikel da? · article there? → bis {e:zum} / bis {e:zur}" (at "article")]
+e20 ERZÄHLER: Here's a picture to remember. Über and lang are like bookmarks. They stick out at the back of the book. And bis needs a helper as soon as an article comes along: {de:bis zum, bis zur.}
+
+## 8 · Summary
+=B16
+[Tafel: "Summary" – "1 · {e:ab} / {e:von} … {e:an} · {e:bis} Freitag · {e:bis zum} 30. April · {e:zum} Schluss" (at "One") · "2 · {e:von} … {e:bis} · {e:zwischen} 13 und 15 Uhr" (at "Two") · "3 · {e:innerhalb} + Gen. · {e:innerhalb von} + Dat. · {e:binnen}" (at "Three") · "4 · … {e:über} · … {e:lang} · {e:zeit} · {e:als} · {e:mit}" (at "four")]
+e21 ERZÄHLER: Let's sum up. One: the start is ab, or von … an. The end is bis, and with an article, bis zum or bis zur. Two: von … bis is the whole period, and zwischen means some time inside it. Three: deadlines take innerhalb, without an article innerhalb von, and in formal German binnen. And four: for duration, über and lang go at the back. For role and age, you use als and mit.
+
+## 9 · Bonus tip
+=B17
+b09 BERGER: Ach ja: {e:Zwischen den Jahren} haben wir auch zu. ‖ en: Oh yes: we're also closed between Christmas and New Year.
+[Tafel: "{e:zwischen den Jahren} = nach Weihnachten bis Silvester · between Christmas and New Year" (at "Christmas") · "{e:unter der Woche} = an normalen Arbeitstagen · on normal working days" (at "working days") · "{e:übers Wochenende} (= über das Wochenende) = von Freitagabend bis Sonntag · from Friday evening to Sunday" (at "Friday evening")]
+e22 ERZÄHLER: A bonus tip: three fixed phrases. {de:Zwischen den Jahren}, literally between the years, means the days from Christmas to New Year's Eve. {de:Unter der Woche} means on normal working days. And {de:übers Wochenende} means from Friday evening to Sunday, without a break. Here, über comes in front for once: {de:Wir fahren übers Wochenende weg.}
+
+## 10 · Keep practising
+[Tafel: "Keep practising" – chips "▶ Play along" (at "Play along") · "Üben · Neu" (at "Üben") · "Sprechen" (at "Sprechen")]
+e23 ERZÄHLER: Under {de:Üben}, the practice part, you also complete a notice for the library door. And right at the end, you mix prepositions for place, time and reason. {de:Neu}, that's new, gives you fresh sentences. And under {de:Sprechen}, the speaking part, you answer out loud. When does your holiday start? {de:Ab dem 1. Juli.}
+=B18
+e24 ERZÄHLER: But now, tap Play along. Herr Berger has a few more notices for Lena.
+
+## Mitspielen
+=B19 | and the learner tries again.] => and the learner tries again. A character reaction (r..) is a short German line with its English subtitle after " ‖ en: "; the explanation after " → r..b" is the narrator in English.]
+p01 (choice: Ab dem / Ab den / Bis zum) After the renovation, the library opens again: „___ 19. August ist die Bibliothek wieder geöffnet.“ → Antwort: Ab dem | falsch → r01 BERGER: Hier geht es um den Anfang. ‖ en: This is about the start. → r01b ERZÄHLER: A date has an article, and after ab with an article, it's always the Dativ: {de:ab dem 19. August.}
+p02 (choice: bis / bis zur / bis zu) „Die Fotoausstellung läuft noch ___ Freitag.“ → Antwort: bis | falsch → r02 LENA: Freitag hat keinen Artikel. ‖ en: Freitag has no article. → r02b ERZÄHLER: Then bis on its own is enough: {de:bis Freitag.}
+p03 (act; choice: vom … bis zum / von … bis / ab dem … bis den) „Wegen Renovierung geschlossen: ___ 4. ___ 18. August.“ → Antwort: vom … bis zum | richtig: a green bookend at the 4th, a red one at the 18th, all the books in between turn grey: closed. | falsch (von … bis): the bookends cannot find their place and wobble – the dates have no article. · falsch (ab dem … bis den): the green bookend lands correctly, but the red one tumbles off the shelf – bis den does not exist. → r03 BERGER: Ein Datum hat einen Artikel, also vom 4. bis zum 18. ‖ en: A date has an article, so it's from the 4th to the 18th. → r03b ERZÄHLER: With an article, the end is bis zum, with the Dativ.
+p04 (act; choice: zwischen 13 und 15 Uhr / von 13 bis 15 Uhr) „Der Techniker kommt ___. Wann genau, weiß noch niemand.“ → Antwort: zwischen 13 und 15 Uhr | richtig: the little lamp jumps around in the time window; the technician arrives at 14:52. | falsch: the technician arrives at 13:00 sharp and works without a break for two hours; Herr Berger looks at him in surprise. → r04 ERZÄHLER: He's coming some time in this window. That's zwischen. {de:Von 13 bis 15 Uhr} would mean the whole time.
+p05 (type) Frau Huber asks: „Bis wann muss ich die Gebühr zahlen?“ Answer in German with innerhalb and zwei Wochen. → Antwort: Innerhalb von zwei Wochen. (auch richtig: Sie müssen sie innerhalb von zwei Wochen zahlen. · Sie müssen die Gebühr innerhalb von zwei Wochen zahlen.) | falsch → r05 BERGER: Bei zwei Wochen steht kein Artikel. ‖ en: There's no article with zwei Wochen. → r05b ERZÄHLER: Then you say innerhalb von, with the Dativ.
+p06 (choice: binnen einer Woche / binnen von einer Woche / binnen eine Woche) „Bitte zahlen Sie die Gebühr ___.“ → Antwort: binnen einer Woche | falsch → r06 LENA: Binnen von gibt es nicht. ‖ en: There's no such thing as binnen von. → r06b ERZÄHLER: And today, binnen usually takes the Dativ: {de:binnen einer Woche.}
+p07 (order: Frau Huber · hat · das Buch · die ganzen Ferien · über · gelesen) Build the sentence: Frau Huber read the book all through the holidays. → Antwort: Frau Huber hat das Buch die ganzen Ferien über gelesen. (auch richtig: Die ganzen Ferien über hat Frau Huber das Buch gelesen. · Das Buch hat Frau Huber die ganzen Ferien über gelesen.) | falsch → r07 HUBER: Über steht hinter dem Nomen, wie ein Lesezeichen. ‖ en: Über goes after the noun, like a bookmark. → r07b ERZÄHLER: So: {de:die ganzen Ferien über.}
+p08 (choice: lang / über / zeit) „Sie hat das Buch fünfzig Jahre ___ behalten.“ → Antwort: lang | falsch → r08 ERZÄHLER: For a duration like fifty years, you use lang. Über only goes with words like weekend, holidays or time. And zeit comes before the noun, with the Genitiv.
+p09 (choice: Als / Mit / Zu) „___ junge Lehrerin hat Frau Huber viel gelesen.“ → Antwort: Als | falsch → r09 HUBER: Junge Lehrerin ist eine Rolle, eine Lebensphase. ‖ en: Young teacher is a role, a stage of life. → r09b ERZÄHLER: For that, you use als, with the Nominativ.
+p10 (type) Lena asks: „Wann darf man in Deutschland wählen?“ Answer in German with mit and 18. → Antwort: Mit 18. (auch richtig: Mit 18 darf man wählen. · Man darf mit 18 wählen. · Mit 18 darf man in Deutschland wählen. · Ab 18. · Ab 18 darf man wählen.) | falsch → r10 BERGER: Für das Alter nimmst du mit und die Zahl. ‖ en: For age, you use mit and the number. → r10b ERZÄHLER: English says at eighteen, German says {de:mit 18.}
+=B20

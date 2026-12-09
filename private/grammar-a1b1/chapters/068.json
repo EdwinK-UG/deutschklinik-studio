@@ -1,0 +1,1344 @@
+{
+ "n": 68,
+ "level": "B1",
+ "title": "Der Genitiv: Wessen …?",
+ "kicker": "die Jacke meiner Schwester",
+ "intro": "Mit dem <b>Genitiv</b> sagst du, zu wem oder was etwas gehört: <b>Selins</b> Rad, das Dach <b>des Hauses</b>. Die Frage heißt <b>Wessen?</b> Im Alltag sagt man oft <b>von + Dativ</b>, in Texten und in formeller Sprache brauchst du den Genitiv.",
+ "hero": "Das ist der Wagen {e:meines Vaters}.",
+ "lemmas": {
+  "meines": "mein",
+  "meiner": "mein",
+  "deines": "dein",
+  "deiner": "dein",
+  "des": "der",
+  "eines": "ein",
+  "einer": "ein",
+  "unseres": "unser",
+  "unserer": "unser",
+  "wessen": "wer",
+  "Wessen": "wer",
+  "Vaters": "Vater",
+  "Hauses": "Haus",
+  "Platzes": "Platz"
+ },
+ "understand": [
+  {
+   "type": "dialog",
+   "title": "Wem gehört das Rad?",
+   "lines": [
+    [
+     "Kato",
+     "Schau mal, da ist Selin. Ist das ihr neues Rad?"
+    ],
+    [
+     "Amara",
+     "Nein, das ist nicht {e:Selins} Rad. Das ist das Rad {e:ihres Bruders}."
+    ],
+    [
+     "Kato",
+     "Und der Helm? Ist das der Helm {e:ihres Bruders}?"
+    ],
+    [
+     "Amara",
+     "Nein, der Helm gehört {e:Selin}. Das ist {e:Selins} Helm."
+    ]
+   ],
+   "foot": "Zwei Arten: Bei einem <b>Namen</b> kommt -s an den Namen (Selin<b>s</b> Rad). Bei einem <b>Nomen</b> steht der Genitiv <b>hinter</b> dem Nomen, mit Artikel (das Rad <b>ihres Bruders</b>)."
+  },
+  {
+   "type": "grid",
+   "title": "Die Formen im Genitiv",
+   "head": [
+    "",
+    "maskulin",
+    "neutral",
+    "feminin",
+    "Plural"
+   ],
+   "rows": [
+    [
+     "bestimmter Artikel",
+     "de{e:s} Opa{e:s}",
+     "de{e:s} Kind{e:es}",
+     "de{e:r} Oma",
+     "de{e:r} Großeltern"
+    ],
+    [
+     "unbestimmter Artikel",
+     "eine{e:s} Opa{e:s}",
+     "eine{e:s} Kind{e:es}",
+     "eine{e:r} Oma",
+     "– (von Großeltern)"
+    ],
+    [
+     "Possessivartikel",
+     "meine{e:s} Opa{e:s}",
+     "unsere{e:s} Kind{e:es}",
+     "ihre{e:r} Oma",
+     "deine{e:r} Großeltern"
+    ],
+    [
+     "mit Adjektiv",
+     "des nett{e:en} Opas",
+     "des klein{e:en} Kindes",
+     "der nett{e:en} Oma",
+     "der nett{e:en} Großeltern"
+    ]
+   ],
+   "foot": "Maskulin und neutral: Artikel auf <b>-es</b>, Nomen auf <b>-(e)s</b>. Feminin und Plural: Artikel auf <b>-er</b>, das Nomen bleibt gleich. Adjektive enden im Genitiv immer auf <b>-en</b>."
+  },
+  {
+   "type": "merk",
+   "text": "Hat der Artikel ein s (de{e:s}, eine{e:s}, meine{e:s}), dann bekommt auch das Nomen ein s: des Bruder{e:s}, meines Onkel{e:s}."
+  },
+  {
+   "type": "cards",
+   "title": "-s oder -es?",
+   "min": "13rem",
+   "items": [
+    {
+     "t": "-s",
+     "k": "n",
+     "icon": "type",
+     "p": "Bei den meisten Nomen mit zwei oder mehr Silben.",
+     "ex": "des Lehrer{e:s}, des Computer{e:s}, des Restaurant{e:s}"
+    },
+    {
+     "t": "-es (Pflicht)",
+     "k": "ac",
+     "icon": "triangle-alert",
+     "p": "Nach <b>s, ß, sch, x, z</b> braucht man ein zusätzliches <b>e</b>.",
+     "ex": "des Haus{e:es}, des Fuß{e:es}, des Tisch{e:es}, des Reflex{e:es}, des Platz{e:es}"
+    },
+    {
+     "t": "-es (meistens)",
+     "k": "d",
+     "icon": "ruler",
+     "p": "Bei vielen kurzen Nomen mit nur einer Silbe. Oft geht auch -s.",
+     "ex": "des Mann{e:es}, des Kind{e:es}, des Hund{e:es} (auch: des Hunds)"
+    },
+    {
+     "t": "-(e)n: n-Deklination",
+     "k": "b",
+     "icon": "link",
+     "p": "Einige maskuline Nomen bekommen -n oder -en, kein -s. Mehr dazu in Kapitel 69.",
+     "ex": "des Kolleg{e:en}, des Nachbar{e:n}, des Herr{e:n}"
+    }
+   ],
+   "foot": "Bus und Kurs enden auf s, also kommt -es dazu. Bei Bus wird das s dabei verdoppelt: des Bus<b>ses</b>. Bei Kurs nicht: des Kurs<b>es</b>."
+  },
+  {
+   "type": "cards",
+   "title": "Wo steht der Genitiv?",
+   "min": "15rem",
+   "items": [
+    {
+     "t": "Nomen + Genitiv",
+     "k": "a",
+     "icon": "arrow-right",
+     "s": "mit Artikel, danach",
+     "p": "Der Genitiv steht <b>hinter</b> dem Nomen. Er hat einen Artikel.",
+     "ex": "die Tür {e:des Hauses}, der Name {e:meiner Lehrerin}"
+    },
+    {
+     "t": "Name + s + Nomen",
+     "k": "n",
+     "icon": "user-round",
+     "s": "ohne Artikel, davor",
+     "p": "Der Name mit <b>-s</b> steht <b>vor</b> dem Nomen. Das Nomen hat <b>keinen</b> Artikel.",
+     "ex": "{e:Kofis} Gitarre, {e:Lenas} Eltern, {e:Deutschlands} Hauptstadt"
+    }
+   ],
+   "foot": "Normalerweise kein Apostroph vor dem -s: Lenas Eltern (besser nicht: Lena’s Eltern)."
+  },
+  {
+   "type": "note",
+   "title": "Namen auf -s, -ß, -x, -z",
+   "text": "Hier kommt kein zweites s, sondern nur ein Apostroph: Jonas' Wohnung, Felix' Hund, Agnes' Freund, Fritz' Garten."
+  },
+  {
+   "type": "note",
+   "title": "Achtung: Plural ohne Artikel",
+   "text": "Ohne Artikel sieht man den Genitiv im Plural nicht. Dann nimmst du von + Dativ: die Sorgen {e:von Eltern}, die Meinung {e:von Experten}. Mit Artikel geht der Genitiv: die Sorgen {e:der Eltern}."
+  },
+  {
+   "type": "grid",
+   "title": "Genitiv oder von + Dativ?",
+   "head": [
+    "",
+    "Genitiv",
+    "von + Dativ"
+   ],
+   "rows": [
+    [
+     "Name",
+     "Selins Rad",
+     "das Rad von Selin"
+    ],
+    [
+     "Nomen",
+     "das Rad {e:ihres Bruders}",
+     "das Rad {e:von ihrem Bruder}"
+    ],
+    [
+     "Plural",
+     "die Zimmer {e:der Kinder}",
+     "die Zimmer {e:von den Kindern}"
+    ]
+   ],
+   "foot": "Den Genitiv kann man <b>immer</b> durch <b>von + Dativ</b> ersetzen. Beim Sprechen ist von + Dativ viel häufiger. Den Genitiv bei Nomen hörst du im Alltag selten – du liest ihn aber in Zeitungen, Briefen und Formularen."
+  },
+  {
+   "type": "cards",
+   "title": "Die Frage: Wessen?",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "Wessen …?",
+     "k": "f",
+     "icon": "circle-help",
+     "p": "Nach dem Genitiv fragst du mit <b>wessen</b>. Danach kommt das Nomen ohne Artikel.",
+     "ex": "{e:Wessen} Schlüssel ist das? – Das ist der Schlüssel {e:des Hausmeisters}."
+    },
+    {
+     "t": "Im Alltag",
+     "k": "ok",
+     "icon": "message-circle",
+     "p": "Gesprochen fragt man meistens anders.",
+     "ex": "Wem gehört der Schlüssel? – Dem Hausmeister."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  "Das ist das Büro {e:meiner Chefin}.",
+  "Der Name {e:des Hotels} ist ziemlich lang.",
+  "{e:Kofis} Schwester wohnt in Accra.",
+  "Kennst du die Telefonnummer {e:des Arztes}?",
+  "Am Ende {e:des Kurses} machen wir eine Party.",
+  "Die Hälfte {e:der Gäste} kommt aus Kenia.",
+  "{e:Jonas'} Fahrrad steht im Hof.",
+  "{e:Wessen} Tasche ist das?"
+ ],
+ "exercises": [
+  {
+   "id": "u2",
+   "type": "fill",
+   "title": "Ergänze den Genitiv",
+   "instr": "Ergänze die Endung des Artikels und schreib das Nomen – mit oder ohne -s/-es.",
+   "source": {
+    "chapter": 68,
+    "exercise": "1"
+   },
+   "items": [
+    "(meine Kollegin) Dort hängt die Jacke mein[[er]] [[Kollegin]].",
+    "(die Praktikantin) Das ist der Schreibtisch d[[er]] [[Praktikantin]].",
+    "(der alte Hausmeister) Wir sitzen in der Werkstatt d[[es]] alten [[Hausmeisters]].",
+    "(mein Bruder) Frau Ito ist die Chefin mein[[es]] [[Bruders]].",
+    "(das Haus) Das Dach d[[es]] [[Hauses]] ist kaputt.",
+    "(die Hotels, Plural) Die Zimmer d[[er]] Hotels sind hier alle klein.",
+    "(die Stadt) Der Bürgermeister d[[er]] [[Stadt]] heißt Herr Kühn."
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "type",
+   "title": "Wem gehört das?",
+   "instr": "In der Familie Bauer liegen viele Sachen herum: von Opa Hans, Mama Lucia, Jonas (16) und Emma (4). Schreib, wem es gehört. Benutze den Namen mit Genitiv. Schreib einen ganzen Satz mit Das ist … oder Das sind ….",
+   "source": {
+    "chapter": 68,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "die Lesebrille → Hans",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das ist Hans' Lesebrille",
+      "Das ist Hans’ Lesebrille"
+     ],
+     "bad": [
+      "Das ist Hanss Lesebrille",
+      "Das ist Hans's Lesebrille",
+      "Das ist die Lesebrille Hans",
+      "Das ist Hans Lesebrille"
+     ],
+     "spec": "ex2.1 — name ending in -s → apostrophe"
+    },
+    {
+     "q": "die Handtasche → Lucia",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das ist Lucias Handtasche"
+     ],
+     "bad": [
+      "Das ist Lucia Handtasche",
+      "Das ist die Lucias Handtasche"
+     ],
+     "spec": "ex2.2 — name + s, no article"
+    },
+    {
+     "q": "das Skateboard → Jonas",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das ist Jonas' Skateboard",
+      "Das ist Jonas’ Skateboard"
+     ],
+     "bad": [
+      "Das ist Jonass Skateboard",
+      "Das ist Jonas's Skateboard",
+      "Das ist Jonas Skateboard"
+     ],
+     "spec": "ex2.3 — name in -s → apostrophe"
+    },
+    {
+     "q": "der Teddybär → Emma",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das ist Emmas Teddybär"
+     ],
+     "bad": [
+      "Das ist Emma Teddybär",
+      "Das ist der Emmas Teddybär"
+     ],
+     "spec": "ex2.4 — name + s"
+    },
+    {
+     "q": "die Kopfhörer (Plural) → Jonas",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das sind Jonas' Kopfhörer",
+      "Das sind Jonas’ Kopfhörer"
+     ],
+     "bad": [
+      "Das ist Jonas' Kopfhörer",
+      "Das sind Jonass Kopfhörer",
+      "Das sind Jonas Kopfhörer"
+     ],
+     "spec": "ex2.5 — plural object: Das sind …, apostrophe"
+    },
+    {
+     "q": "der Hut → Hans",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das ist Hans' Hut",
+      "Das ist Hans’ Hut"
+     ],
+     "bad": [
+      "Das ist Hanses Hut",
+      "Das ist Hans's Hut",
+      "Das ist Hans Hut"
+     ],
+     "spec": "ex2.6 — apostrophe"
+    },
+    {
+     "q": "die Gummistiefel (Plural) → Emma",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das sind Emmas Gummistiefel"
+     ],
+     "bad": [
+      "Das ist Emmas Gummistiefel",
+      "Das sind Emma Gummistiefel"
+     ],
+     "spec": "ex2.7 — plural object, name + s"
+    }
+   ],
+   "apostrophe": true
+  },
+  {
+   "id": "u1",
+   "type": "type",
+   "title": "Bilde den Genitiv",
+   "instr": "Verbinde die beiden Nomen mit dem Genitiv.",
+   "source": {
+    "chapter": 68,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "q": "der Deckel / die Dose",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "der Deckel der Dose"
+     ],
+     "bad": [
+      "der Deckel des Dose",
+      "der Deckel der Doses"
+     ],
+     "spec": "ex3.1 — feminine: der, no noun ending"
+    },
+    {
+     "q": "das Dach / das Haus",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "das Dach des Hauses"
+     ],
+     "bad": [
+      "das Dach des Haus",
+      "das Dach des Hauss"
+     ],
+     "spec": "ex3.2 — neuter after s: -es"
+    },
+    {
+     "q": "die Trainerin / die Spieler (Plural)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "die Trainerin der Spieler"
+     ],
+     "bad": [
+      "die Trainerin der Spielern",
+      "die Trainerin des Spielers"
+     ],
+     "spec": "ex3.3 — plural: der, no ending"
+    },
+    {
+     "q": "die Meinung / Leute (Plural, mit Artikel)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "die Meinung der Leute"
+     ],
+     "bad": [
+      "die Meinung Leute",
+      "die Meinung der Leuten"
+     ],
+     "spec": "ex3.4 — plural prompt without article → der"
+    },
+    {
+     "q": "der Hund / eine Nachbarin",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "der Hund einer Nachbarin"
+     ],
+     "bad": [
+      "der Hund eines Nachbarin",
+      "der Hund einer Nachbarins"
+     ],
+     "spec": "ex3.5 — indefinite feminine: einer"
+    },
+    {
+     "q": "die Krone / der König",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "die Krone des Königs"
+     ],
+     "bad": [
+      "die Krone des König",
+      "die Krone der König"
+     ],
+     "spec": "ex3.6 — masculine -s"
+    },
+    {
+     "q": "eine Kollegin / der Direktor",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "eine Kollegin des Direktors"
+     ],
+     "bad": [
+      "eine Kollegin des Direktor",
+      "eine Kollegin der Direktors"
+     ],
+     "spec": "ex3.7 — masculine multi-syllable -s"
+    },
+    {
+     "q": "der Anfang / die Ferien (Plural)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "der Anfang der Ferien"
+     ],
+     "bad": [
+      "der Anfang des Ferien",
+      "der Anfang der Feriens"
+     ],
+     "spec": "ex3.8 — plural der"
+    },
+    {
+     "q": "die Farbe / der Stuhl",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "die Farbe des Stuhls",
+      "die Farbe des Stuhles"
+     ],
+     "bad": [
+      "die Farbe des Stuhl",
+      "die Farbe der Stuhls"
+     ],
+     "spec": "ex3.9 — one-syllable masculine -s/-es"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "type",
+   "title": "Genitiv statt von",
+   "instr": "Schreib die Sätze neu. Benutze den Genitiv statt von + Dativ. Bei Namen steht der Name mit -s vorne.",
+   "source": {
+    "chapter": 68,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "Die Schwester von meinem Freund hat tolle Locken.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Schwester meines Freundes hat tolle Locken",
+      "Die Schwester meines Freunds hat tolle Locken"
+     ],
+     "bad": [
+      "Die Schwester meinem Freundes hat tolle Locken",
+      "Die Schwester meines Freund hat tolle Locken"
+     ],
+     "spec": "ex4.1 — von meinem → meines …es"
+    },
+    {
+     "q": "Das Fahrrad von Selin ist neuer als meins.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Selins Fahrrad ist neuer als meins"
+     ],
+     "bad": [
+      "Das Selins Fahrrad ist neuer als meins",
+      "Selin Fahrrad ist neuer als meins"
+     ],
+     "spec": "ex4.2 — name genitive before noun, no article"
+    },
+    {
+     "q": "Die Wohnung von Jonas ist größer als mein Zimmer.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Jonas' Wohnung ist größer als mein Zimmer",
+      "Jonas’ Wohnung ist größer als mein Zimmer"
+     ],
+     "bad": [
+      "Jonass Wohnung ist größer als mein Zimmer",
+      "Die Jonas' Wohnung ist größer als mein Zimmer",
+      "Jonas Wohnung ist größer als mein Zimmer"
+     ],
+     "spec": "ex4.3 — name in -s, apostrophe"
+    },
+    {
+     "q": "Die Eltern von meinen Kollegen sind jünger als meine.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Eltern meiner Kollegen sind jünger als meine"
+     ],
+     "bad": [
+      "Die Eltern meinen Kollegen sind jünger als meine",
+      "Die Eltern meiner Kollegens sind jünger als meine"
+     ],
+     "spec": "ex4.4 — plural: meiner"
+    },
+    {
+     "q": "Der Garten von meiner Tante war schöner als unserer.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Garten meiner Tante war schöner als unserer"
+     ],
+     "bad": [
+      "Der Garten meines Tante war schöner als unserer",
+      "Der Garten meiner Tantes war schöner als unserer"
+     ],
+     "spec": "ex4.5 — feminine: meiner"
+    },
+    {
+     "q": "Das Fenster von seinem Büro ist größer als das Fenster von unserem Büro.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Fenster seines Büros ist größer als das Fenster unseres Büros",
+      "Das Fenster seines Büros ist größer als das unseres Büros"
+     ],
+     "bad": [
+      "Das Fenster seines Büro ist größer als das Fenster unseres Büro",
+      "Das Fenster seinem Büros ist größer als das Fenster unserem Büros"
+     ],
+     "spec": "ex4.6 — two neuter genitives"
+    },
+    {
+     "q": "Die Rente von meinem Opa ist höher als die von meiner Oma.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Rente meines Opas ist höher als die meiner Oma",
+      "Die Rente meines Opas ist höher als die Rente meiner Oma"
+     ],
+     "bad": [
+      "Die Rente meines Opa ist höher als die meiner Oma",
+      "Die Rente meines Opas ist höher als die meines Omas"
+     ],
+     "spec": "ex4.7 — masc. + fem., die (Rente) optional"
+    },
+    {
+     "q": "Die Kirschen von unseren Nachbarn sind süßer als unsere.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Kirschen unserer Nachbarn sind süßer als unsere"
+     ],
+     "bad": [
+      "Die Kirschen unseren Nachbarn sind süßer als unsere",
+      "Die Kirschen unserer Nachbars sind süßer als unsere"
+     ],
+     "spec": "ex4.8 — plural unserer"
+    },
+    {
+     "q": "Aber der Hund von unseren Nachbarn ist lauter als unserer.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Aber der Hund unserer Nachbarn ist lauter als unserer"
+     ],
+     "bad": [
+      "Aber der Hund unseres Nachbarn ist lauter als unserer",
+      "Aber der Hund unseren Nachbarn ist lauter als unserer"
+     ],
+     "spec": "ex4.9 — plural (not singular unseres)"
+    }
+   ],
+   "apostrophe": true
+  },
+  {
+   "id": "u5",
+   "type": "type",
+   "title": "Wer ist das?",
+   "instr": "Antworte mit dem Genitiv. Benutze die Wörter in Klammern. Bei Namen steht der Name mit -s (oder mit Apostroph) vor dem Nomen.",
+   "source": {
+    "chapter": 68,
+    "exercise": "5"
+   },
+   "items": [
+    {
+     "q": "Lio? Wer ist das? (der Sohn / meine Nachbarin)",
+     "pre": "Das ist",
+     "end": ".",
+     "ok": [
+      "der Sohn meiner Nachbarin"
+     ],
+     "bad": [
+      "der Sohn meines Nachbarin",
+      "der Sohn von meiner Nachbarins"
+     ],
+     "spec": "ex5.1 — fem. possessive genitive"
+    },
+    {
+     "q": "Wer ist dieser Herr? (der Besitzer / das Restaurant)",
+     "pre": "Das ist",
+     "end": ".",
+     "ok": [
+      "der Besitzer des Restaurants"
+     ],
+     "bad": [
+      "der Besitzer des Restaurant",
+      "der Besitzer der Restaurants"
+     ],
+     "spec": "ex5.2 — neuter -s"
+    },
+    {
+     "q": "Paula? Wer ist das? (die Tochter / Tarik)",
+     "pre": "Das ist",
+     "end": ".",
+     "ok": [
+      "Tariks Tochter"
+     ],
+     "bad": [
+      "die Tariks Tochter",
+      "Tarik Tochter"
+     ],
+     "spec": "ex5.3 — name genitive"
+    },
+    {
+     "q": "Wer ist diese Frau? (die Trainerin / die Mannschaft)",
+     "pre": "Das ist",
+     "end": ".",
+     "ok": [
+      "die Trainerin der Mannschaft"
+     ],
+     "bad": [
+      "die Trainerin des Mannschaft",
+      "die Trainerin der Mannschafts"
+     ],
+     "spec": "ex5.4 — fem. definite"
+    },
+    {
+     "q": "Wer ist Herr Okafor? (der Vermieter / meine Eltern)",
+     "pre": "Das ist",
+     "end": ".",
+     "ok": [
+      "der Vermieter meiner Eltern"
+     ],
+     "bad": [
+      "der Vermieter meinen Eltern",
+      "der Vermieter meines Eltern"
+     ],
+     "spec": "ex5.5 — plural possessive"
+    },
+    {
+     "q": "Mo? Wer ist das? (der Freund / Agnes)",
+     "pre": "Das ist",
+     "end": ".",
+     "ok": [
+      "Agnes' Freund",
+      "Agnes’ Freund"
+     ],
+     "bad": [
+      "Agness Freund",
+      "Agnes's Freund",
+      "Agnes Freund"
+     ],
+     "spec": "ex5.6 — name in -s, apostrophe"
+    },
+    {
+     "q": "Wer ist Frau Lind? (die Chefin / mein Bruder)",
+     "pre": "Das ist",
+     "end": ".",
+     "ok": [
+      "die Chefin meines Bruders"
+     ],
+     "bad": [
+      "die Chefin meines Bruder",
+      "die Chefin meinem Bruders"
+     ],
+     "spec": "ex5.7 — masc. possessive -s"
+    },
+    {
+     "q": "Wer ist der Junge da? (der Enkel / unser Hausmeister)",
+     "pre": "Das ist",
+     "end": ".",
+     "ok": [
+      "der Enkel unseres Hausmeisters"
+     ],
+     "bad": [
+      "der Enkel unser Hausmeisters",
+      "der Enkel unseres Hausmeister"
+     ],
+     "spec": "ex5.8 (personal item made guided) — unseres …s"
+    }
+   ],
+   "apostrophe": true
+  },
+  {
+   "id": "u6",
+   "type": "type",
+   "title": "Wörter erklären",
+   "instr": "Was bedeutet das zusammengesetzte Wort? Erklär es mit dem Genitiv: der Bahnhofseingang → der Eingang des Bahnhofs.",
+   "source": {
+    "chapter": 68,
+    "exercise": "6"
+   },
+   "items": [
+    {
+     "q": "die Zimmertür (das Zimmer)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "die Tür des Zimmers"
+     ],
+     "bad": [
+      "die Tür des Zimmer",
+      "die Tür der Zimmers"
+     ],
+     "spec": "ex6.1 — neuter -s"
+    },
+    {
+     "q": "der Firmenchef (die Firma)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "der Chef der Firma"
+     ],
+     "bad": [
+      "der Chef des Firmas",
+      "der Chef der Firmas"
+     ],
+     "spec": "ex6.2 — feminine"
+    },
+    {
+     "q": "die Stuhllehne (der Stuhl)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "die Lehne des Stuhls",
+      "die Lehne des Stuhles"
+     ],
+     "bad": [
+      "die Lehne des Stuhl",
+      "die Lehne der Stuhls"
+     ],
+     "spec": "ex6.3 — masc. one syllable, -s/-es"
+    },
+    {
+     "q": "das Schulfest (die Schule)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "das Fest der Schule"
+     ],
+     "bad": [
+      "das Fest des Schules",
+      "das Fest der Schules"
+     ],
+     "spec": "ex6.4 — feminine"
+    },
+    {
+     "q": "der Busfahrer (der Bus)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "der Fahrer des Busses"
+     ],
+     "bad": [
+      "der Fahrer des Buses",
+      "der Fahrer des Bus"
+     ],
+     "spec": "ex6.5 — Bus → Busses"
+    },
+    {
+     "q": "der Hundename (der Hund)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "der Name des Hundes",
+      "der Name des Hunds"
+     ],
+     "bad": [
+      "der Name des Hund",
+      "der Name der Hundes"
+     ],
+     "spec": "ex6.6 — one syllable -es/-s"
+    },
+    {
+     "q": "die Augenfarbe (die Augen, Plural)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "die Farbe der Augen"
+     ],
+     "bad": [
+      "die Farbe des Auges",
+      "die Farbe der Augens"
+     ],
+     "spec": "ex6.7 — plural"
+    },
+    {
+     "q": "die Bergspitze (der Berg)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "die Spitze des Berges",
+      "die Spitze des Bergs"
+     ],
+     "bad": [
+      "die Spitze des Berg",
+      "die Spitze der Berges"
+     ],
+     "spec": "ex6.8 — one syllable"
+    },
+    {
+     "q": "der Hoteleingang (das Hotel)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "der Eingang des Hotels"
+     ],
+     "bad": [
+      "der Eingang des Hoteles",
+      "der Eingang des Hotel"
+     ],
+     "spec": "ex6.9 — two syllables, -s only"
+    },
+    {
+     "q": "das Kursende (der Kurs)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "das Ende des Kurses"
+     ],
+     "bad": [
+      "das Ende des Kurss",
+      "das Ende des Kurs"
+     ],
+     "spec": "ex6.10 — after s: -es"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "type",
+   "title": "Alles vergessen!",
+   "instr": "Antworte mit dem Nomen in Klammern und dem Genitiv. Achte auch auf den Akkusativ (vergessen + Akkusativ).",
+   "source": {
+    "chapter": 68,
+    "exercise": "7"
+   },
+   "items": [
+    {
+     "q": "Weißt du, wann das Konzert anfängt? (der Beginn)",
+     "pre": "Nein, ich habe",
+     "end": "vergessen.",
+     "ok": [
+      "den Beginn des Konzerts",
+      "den Beginn des Konzertes"
+     ],
+     "bad": [
+      "der Beginn des Konzerts",
+      "den Beginn des Konzert"
+     ],
+     "spec": "ex7.1 — Akk object + neuter genitive"
+    },
+    {
+     "q": "Wisst ihr, wie viel die Tickets kosten? (der Preis)",
+     "pre": "Nein, ich habe",
+     "end": "vergessen.",
+     "ok": [
+      "den Preis der Tickets"
+     ],
+     "bad": [
+      "den Preis des Tickets",
+      "der Preis der Tickets"
+     ],
+     "spec": "ex7.2 — plural genitive"
+    },
+    {
+     "q": "Wissen Sie, wie hoch der Turm ist? (die Höhe)",
+     "pre": "Nein, ich habe",
+     "end": "vergessen.",
+     "ok": [
+      "die Höhe des Turms",
+      "die Höhe des Turmes"
+     ],
+     "bad": [
+      "die Höhe des Turm",
+      "die Höhe der Turms"
+     ],
+     "spec": "ex7.3 — masc. one syllable"
+    },
+    {
+     "q": "Weißt du, wie das Restaurant heißt? (der Name)",
+     "pre": "Nein, ich habe",
+     "end": "vergessen.",
+     "ok": [
+      "den Namen des Restaurants"
+     ],
+     "bad": [
+      "den Name des Restaurants",
+      "den Namen des Restaurant"
+     ],
+     "spec": "ex7.4 — den Namen (n-Dekl.) + neuter -s"
+    },
+    {
+     "q": "Wisst ihr, wo unsere Trainerin wohnt? (die Adresse)",
+     "pre": "Nein, ich habe",
+     "end": "vergessen.",
+     "ok": [
+      "die Adresse unserer Trainerin"
+     ],
+     "bad": [
+      "die Adresse unseres Trainerin",
+      "die Adresse unsere Trainerin"
+     ],
+     "spec": "ex7.5 — fem. possessive genitive"
+    },
+    {
+     "q": "Wissen Sie, wie breit das Sofa ist? (die Breite)",
+     "pre": "Nein, ich habe",
+     "end": "vergessen.",
+     "ok": [
+      "die Breite des Sofas"
+     ],
+     "bad": [
+      "die Breite des Sofa",
+      "die Breite des Sofaes"
+     ],
+     "spec": "ex7.6 — neuter in -a: -s"
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "type": "match",
+   "title": "Was passt zusammen?",
+   "instr": "Welcher Satzanfang passt zu welchem Satzende?",
+   "source": {
+    "chapter": 68,
+    "exercise": "8"
+   },
+   "items": [
+    {
+     "l": "Am Anfang (der Film) …",
+     "r": "… war die Musik sehr laut."
+    },
+    {
+     "l": "Gegen Ende (die Woche) …",
+     "r": "… bin ich immer total müde."
+    },
+    {
+     "l": "Auf der Rückseite (das Formular) …",
+     "r": "… musst du unterschreiben."
+    },
+    {
+     "l": "Die Hälfte (die Schüler, Plural) …",
+     "r": "… fährt mit dem Bus zur Schule."
+    },
+    {
+     "l": "Am Rand (der Wald) …",
+     "r": "… steht eine kleine Hütte."
+    },
+    {
+     "l": "Der schönste Tag (der Urlaub) …",
+     "r": "… war der Ausflug zum See."
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "type": "type",
+   "title": "Sätze mit Genitiv",
+   "instr": "Schreib den ganzen Satz. Setz das Nomen in Klammern in den Genitiv.",
+   "source": {
+    "chapter": 68,
+    "exercise": "8"
+   },
+   "items": [
+    {
+     "q": "Am Anfang (der Film) – war die Musik sehr laut.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Anfang des Films war die Musik sehr laut",
+      "Am Anfang des Filmes war die Musik sehr laut"
+     ],
+     "bad": [
+      "Am Anfang der Film war die Musik sehr laut",
+      "Am Anfang des Films die Musik war sehr laut"
+     ],
+     "spec": "ex8.1 — masc. genitive after time phrase, verb 2nd"
+    },
+    {
+     "q": "Gegen Ende (die Woche) – bin ich immer total müde.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Gegen Ende der Woche bin ich immer total müde"
+     ],
+     "bad": [
+      "Gegen Ende des Woche bin ich immer total müde",
+      "Gegen Ende der Woche ich bin immer total müde"
+     ],
+     "spec": "ex8.2 — fem."
+    },
+    {
+     "q": "Auf der Rückseite (das Formular) – musst du unterschreiben.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Auf der Rückseite des Formulars musst du unterschreiben"
+     ],
+     "bad": [
+      "Auf der Rückseite des Formular musst du unterschreiben",
+      "Auf der Rückseite der Formulars musst du unterschreiben"
+     ],
+     "spec": "ex8.3 — neuter -s"
+    },
+    {
+     "q": "Die Hälfte (die Schüler, Plural) – fährt mit dem Bus zur Schule.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Hälfte der Schüler fährt mit dem Bus zur Schule"
+     ],
+     "bad": [
+      "Die Hälfte des Schülers fährt mit dem Bus zur Schule",
+      "Die Hälfte der Schülern fährt mit dem Bus zur Schule"
+     ],
+     "spec": "ex8.4 — plural"
+    },
+    {
+     "q": "Am Rand (der Wald) – steht eine kleine Hütte.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Rand des Waldes steht eine kleine Hütte",
+      "Am Rand des Walds steht eine kleine Hütte"
+     ],
+     "bad": [
+      "Am Rand des Wald steht eine kleine Hütte",
+      "Am Rand der Wald steht eine kleine Hütte"
+     ],
+     "spec": "ex8.5 — one-syllable -es"
+    },
+    {
+     "q": "Der schönste Tag (der Urlaub) – war der Ausflug zum See.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der schönste Tag des Urlaubs war der Ausflug zum See",
+      "Der schönste Tag des Urlaubes war der Ausflug zum See"
+     ],
+     "bad": [
+      "Der schönste Tag des Urlaub war der Ausflug zum See",
+      "Der schönste Tag der Urlaub war der Ausflug zum See"
+     ],
+     "spec": "ex8.6 — masc. -s"
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Sprechtraining: Wow, … deines …!",
+   "instr": "Dein Freund zeigt dir Sachen. Reagiere mit dem Genitiv. Achtung: mein → dein.",
+   "source": {
+    "chapter": 68,
+    "training": "Genitiv (Oh, … deines …)"
+   },
+   "items": [
+    {
+     "q": "Das ist ein Gedicht von meiner Schwester.",
+     "pre": "Wow,",
+     "end": "!",
+     "ok": [
+      "ein Gedicht deiner Schwester",
+      "das ist ein Gedicht deiner Schwester"
+     ],
+     "bad": [
+      "ein Gedicht meiner Schwester",
+      "ein Gedicht deines Schwester"
+     ],
+     "spec": "drill 1 — von meiner → deiner"
+    },
+    {
+     "q": "Das ist ein Kuchen von meinem Opa.",
+     "pre": "Wow,",
+     "end": "!",
+     "ok": [
+      "ein Kuchen deines Opas",
+      "das ist ein Kuchen deines Opas"
+     ],
+     "bad": [
+      "ein Kuchen deines Opa",
+      "ein Kuchen deinem Opas"
+     ],
+     "spec": "drill 2 — masc. -s"
+    },
+    {
+     "q": "Das ist eine Zeichnung von meinem Sohn.",
+     "pre": "Wow,",
+     "end": "!",
+     "ok": [
+      "eine Zeichnung deines Sohnes",
+      "eine Zeichnung deines Sohns",
+      "das ist eine Zeichnung deines Sohnes",
+      "das ist eine Zeichnung deines Sohns"
+     ],
+     "bad": [
+      "eine Zeichnung deines Sohn",
+      "eine Zeichnung deiner Sohnes"
+     ],
+     "spec": "drill 3 — one syllable -es/-s"
+    },
+    {
+     "q": "Das ist ein Foto von meinen Großeltern.",
+     "pre": "Wow,",
+     "end": "!",
+     "ok": [
+      "ein Foto deiner Großeltern",
+      "das ist ein Foto deiner Großeltern"
+     ],
+     "bad": [
+      "ein Foto deinen Großeltern",
+      "ein Foto deines Großeltern"
+     ],
+     "spec": "drill 4 — plural deiner"
+    },
+    {
+     "q": "Das ist das Fahrrad von meinem Nachbarn.",
+     "pre": "Wow,",
+     "end": "!",
+     "ok": [
+      "das Fahrrad deines Nachbarn",
+      "das ist das Fahrrad deines Nachbarn"
+     ],
+     "bad": [
+      "das Fahrrad deines Nachbars",
+      "das Fahrrad deinem Nachbarn"
+     ],
+     "spec": "drill 5 — n-Deklination Nachbar → Nachbarn"
+    },
+    {
+     "q": "Das ist das Boot von meinem Onkel.",
+     "pre": "Wow,",
+     "end": "!",
+     "ok": [
+      "das Boot deines Onkels",
+      "das ist das Boot deines Onkels"
+     ],
+     "bad": [
+      "das Boot deines Onkel",
+      "das Boot deines Onkeles"
+     ],
+     "spec": "drill 6 — two syllables -s"
+    },
+    {
+     "q": "Das ist die Gitarre von meinem Cousin.",
+     "pre": "Wow,",
+     "end": "!",
+     "ok": [
+      "die Gitarre deines Cousins",
+      "das ist die Gitarre deines Cousins"
+     ],
+     "bad": [
+      "die Gitarre deines Cousin",
+      "die Gitarre deiner Cousins"
+     ],
+     "spec": "drill 7 — masc. -s"
+    },
+    {
+     "q": "Das ist der Garten meiner Eltern.",
+     "pre": "Wow,",
+     "end": "!",
+     "ok": [
+      "der Garten deiner Eltern",
+      "das ist der Garten deiner Eltern"
+     ],
+     "bad": [
+      "der Garten meiner Eltern",
+      "der Garten deinen Eltern"
+     ],
+     "spec": "drill 8 — already genitive, only mein → dein"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Wow, deines …!",
+  "intro": "Dein Freund zeigt dir Sachen. Reagiere laut mit dem Genitiv. Dann deck die Lösung auf.",
+  "altLabel": "Mit von",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "feather",
+      "ein Gedicht von meiner Schwester"
+     ]
+    ],
+    "say": "Wow, ein Gedicht {e:deiner Schwester}!",
+    "alt": "Wow, ein Gedicht von deiner Schwester!"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "cake",
+      "ein Kuchen von meinem Opa"
+     ]
+    ],
+    "say": "Wow, ein Kuchen {e:deines Opas}!",
+    "alt": "Wow, ein Kuchen von deinem Opa!"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "pencil",
+      "eine Zeichnung von meinem Sohn"
+     ]
+    ],
+    "say": "Wow, eine Zeichnung {e:deines Sohnes}!",
+    "alt": "Wow, eine Zeichnung von deinem Sohn!"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "image",
+      "ein Foto von meinen Großeltern"
+     ]
+    ],
+    "say": "Wow, ein Foto {e:deiner Großeltern}!",
+    "alt": "Wow, ein Foto von deinen Großeltern!"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "bike",
+      "das Fahrrad von meinem Nachbarn"
+     ]
+    ],
+    "say": "Wow, das Fahrrad {e:deines Nachbarn}!",
+    "alt": "Wow, das Fahrrad von deinem Nachbarn!"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "sailboat",
+      "das Boot von meinem Onkel"
+     ]
+    ],
+    "say": "Wow, das Boot {e:deines Onkels}!",
+    "alt": "Wow, das Boot von deinem Onkel!"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "guitar",
+      "die Gitarre von meinem Cousin"
+     ]
+    ],
+    "say": "Wow, die Gitarre {e:deines Cousins}!",
+    "alt": "Wow, die Gitarre von deinem Cousin!"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "trees",
+      "der Garten meiner Eltern"
+     ]
+    ],
+    "say": "Wow, der Garten {e:deiner Eltern}!",
+    "alt": "Wow, der Garten von deinen Eltern!"
+   }
+  ]
+ },
+ "source": {
+  "chapter": 68,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11"
+  ]
+ }
+}

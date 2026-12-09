@@ -1,0 +1,123 @@
+TITLE Viwakilishi vya Genitiv na misemo ya hadhi ya juu
+NAMES Frau Adler=Bi Adler;Herr Berger=Bw. Berger
+KERN wegen + kiwakilishi vinakuwa neno moja, na t kabla ya wegen (meinetwegen … euretwegen, Ihretwegen; vivyo hivyo um meinetwillen = kwa ajili yangu); meinetwegen kama jibu = sawa tu, sina neno; katika Relativsatz derentwegen / dessentwegen. (Kama Kiswahili: kwa sababu yangu.)
+KERN Viwakilishi rejeshi katika Genitiv: dessen (nomino za der na das), deren (nomino za die na wingi), kama ambalo … lake; baada ya kihusishi chenye Genitiv bila nomino (innerhalb deren, während dessen) au pamoja na nomino (von deren Turm); baada ya kitenzi chenye Genitiv (deren man gedenkt); kiwakilishi rejeshi ni deren tu, derer ni kiwakilishi kionyeshi.
+KERN Viwakilishi nafsi katika Genitiv (meiner, deiner, seiner, ihrer, unserer, eurer, ihrer, Ihrer) baada ya vitenzi, vivumishi na vihusishi vyenye Genitiv: hadhi ya juu au ya kizamani, kila siku miundo mingine; pia nomino baada ya vitenzi na vivumishi vyenye Genitiv.
+KERN Misemo maalum yenye Genitiv: der Ansicht sein, meines Wissens, meines Erachtens, eines Tages, letzten Endes, guter Laune, schweren Herzens (kama kwa moyo mzito).
+A1 Mwanzo: mnara unafungwa saa nne
+A2 wegen na kiwakilishi: neno moja
+A3 Viwakilishi rejeshi katika Genitiv
+A4 meiner, deiner, seiner: viwakilishi nafsi katika Genitiv
+A5 Misemo maalum yenye Genitiv
+A6 Vidokezo na makosa ya kawaida
+A7 Mbinu ya kukumbuka
+A8 Muhtasari
+A9 Dokezo la ziada
+A10 Jinsi ya kuendelea kujizoeza
+
+e01 Mji wa zamani wa bandari, kaskazini mwa Ujerumani. Leo Bi Adler anawatembeza wageni wawili katika sehemu ya zamani ya mji: Lena na Bwana Berger.
+d01 Tunaweza kuanza na bandari au na kanisa. Mngependa lipi?
+l01 Kwangu sawa tu, tuanze na kanisa.
+d02 Lo. Mnara unafungwa saa nne.
+l02 Kwa sababu yake, sasa hatuwezi kupanda tena.
+b01 Samahani. Lakini kwa maoni yangu, kila picha ilistahili.
+e02 {de:Meinetwegen, seinetwegen, meines Erachtens.} Ndani ya maneno haya yote kuna Genitiv. Hiyo ndiyo mada ya leo: Genitiv katika viwakilishi, na katika misemo maalum.
+T1 [Tafel: title "Leo: Genitiv katika viwakilishi na misemo" (at "mada ya leo"). Chips "{g:Meinetwegen} zuerst die Kirche." · "{g:Seinetwegen} kommen wir nicht hinauf." · "{g:Meines Erachtens} hat es sich gelohnt." (each at its word in "Meinetwegen, seinetwegen, meines Erachtens").]
+e03 Mengi kati ya haya yanasikika ya hadhi ya juu. Utayakuta katika vitabu vya kuwaongoza watalii, katika hotuba na katika barua rasmi. Lakini mengine utayasikia kila siku, kwa mfano meinetwegen.
+T2 [Tafel: three cards. Guidebook: "die Mauern, {g:innerhalb deren} die Altstadt liegt" (at "watalii"). Microphone: "Wir {v:gedenken} {g:der Opfer}." (at "hotuba"). Speech bubble: "Kino? – {g:Meinetwegen}." (at "kila siku").]
+e04 Na swali la kufikiria: Lena amesema maneno mawili yenye wegen, meinetwegen na seinetwegen. Je, mara zote mbili anataja sababu?
+T3 [Tafel: "{g:Meinetwegen} zuerst die Kirche." = sababu? · "{g:Seinetwegen} kommen wir nicht hinauf." = sababu? – a big question mark between them (at "anataja sababu").]
+e05 Tuanze na wegen. Baada ya wegen kunakuja Genitiv. Ukiweka kiwakilishi, vinakuwa neno moja tu. Na kabla ya wegen kila mara kuna t ndogo. Sikiliza: {de:meine, t, wegen. Meinetwegen.}
+T4 [Tafel: "meine + {e:t} + wegen = {g:meinetwegen}" (at "t ndogo").]
+e06 Ni hivyo kwa nafsi zote: {de:meinetwegen, deinetwegen, seinetwegen, ihretwegen.} Kwa wingi: {de:unseretwegen, euretwegen, ihretwegen.} Na kwa heshima, Ihretwegen, kwa I kubwa.
+T5 [Tafel: grid, two columns. Left "{g:meinetwegen} = kwa sababu yangu · {g:deinetwegen} = kwa sababu yako · {g:seinetwegen} = kwa sababu yake (yeye, mwanamume) · {g:ihretwegen} = kwa sababu yake (yeye, mwanamke)" (at "nafsi zote"); right "{g:unseretwegen} = kwa sababu yetu · {g:euretwegen} = kwa sababu yenu · {g:ihretwegen} = kwa sababu yao · {g:Ihretwegen} = kwa sababu yako (heshima)" (at "Kwa wingi").]
+e07 Maana ni rahisi, na Kiswahili kinasaidia. Seinetwegen ni kwa sababu yake. Katika Kijerumani cha kila siku utasikia pia {de:wegen ihm.} Yeye ndiye sababu: kwa sababu yake, hatupandi mnara tena.
+e08 Um … willen inajengwa vivyo hivyo. Kiwakilishi kinakaa katikati: {de:um meinetwillen, um deinetwillen.} Maana yake ni kwa ajili yangu, kwa ajili yako. {de:Du musst nicht um meinetwillen bleiben.} Si lazima ubaki kwa ajili yangu.
+T6 [Tafel: "um meine{e:t}willen = kwa ajili yangu" (at "Um … willen"); example "Du musst nicht {g:um meinetwillen} bleiben." with a small heart icon (at "ubaki kwa ajili yangu").]
+e09 Sasa jibu la swali lako: hapana, ni mara moja tu. Meinetwegen ina maana ya pili. Ukiitumia kama jibu, inamaanisha: sawa tu, sina neno. Hivyo ndivyo Lena alivyomaanisha mwanzoni. Ni katika seinetwegen tu ndipo anapotaja sababu.
+T7 [Tafel: two rows. "Jibu: {g:Meinetwegen}. = sawa tu, sina neno" (at "sina neno") · "{g:Seinetwegen} … = kwa sababu yake: yeye ndiye sababu" (at "mwanzoni").]
+e10 Umbo hili lipo pia katika Relativsatz, yaani kishazi kinachoeleza nomino, kama vishazi vyetu vyenye amba. Hapo tunapata {de:derentwegen und dessentwegen.}
+d03 Hapa mnaona kiwanda cha zamani cha kujenga meli, ambacho kwa sababu yake mji ulitajirika. Na hii ndiyo bandari, ambayo kwa sababu yake mji ulianzishwa.
+e11 Werft ni nomino ya die, ya kike, kwa hiyo derentwegen. Hafen ni nomino ya der, ya kiume, kwa hiyo dessentwegen.
+T8 [Tafel: "die Werft → {g:derentwegen}" (at "ya kike") · "der Hafen → {g:dessentwegen}" (at "ya kiume").]
+e12 Tukumbushane kidogo. Katika Relativsatz, kiwakilishi rejeshi dessen kinarudi kwenye nomino ya der au ya das. Deren kinarudi kwenye nomino ya die au kwenye wingi. Ni kama Kiswahili: ghala ambalo paa lake. Dessen ni ambalo na lake kwa neno moja.
+d04 Hili ni ghala ambalo paa lake ni la kijani. Na pale ni kanisa ambalo mnara wake unaonekana kutoka mbali.
+T9 [Tafel: "der · das → {g:dessen}" (at "der au ya das") · "die · wingi → {g:deren}" (at "nomino ya die"); then "das Lagerhaus, {g:dessen} Dach …" and "die Kirche, {g:deren} Turm …", a rope running from each pronoun back to its noun (at "Lagerhaus" / "Kirche").]
+e13 Sasa tuingie ndani zaidi. Kabla ya dessen au deren kunaweza kuwa na kihusishi kinachotaka Genitiv, kwa mfano innerhalb, yaani ndani ya, au während, yaani wakati wa.
+T10 [Tafel: "kihusishi chenye Genitiv + {g:dessen} / {g:deren}" (at "kihusishi"); chips "innerhalb = ndani ya" · "während = wakati wa" (at "innerhalb").]
+d05 Hapa ndipo zinapoanza kuta za zamani, ambazo ndani yake mna mji wa zamani.
+e14 {de:Innerhalb der Mauern liegt die Altstadt.} Ndani ya kuta kuna mji wa zamani. Inakuwa: {de:die Mauern, innerhalb deren die Altstadt liegt.} Hapa, baada ya deren hakuna nomino.
+T11 [Tafel: "Innerhalb {g:der Mauern} liegt die Altstadt." → "die Mauern, {g:innerhalb deren} die Altstadt liegt" (at "Inakuwa"); label "kihusishi + deren, bila nomino" (at "hakuna nomino").]
+e15 Na während ni vivyo hivyo. Hafenfest ni nomino ya das, kwa hiyo: {de:das Hafenfest, während dessen niemand schläft.}
+T12 [Tafel: "das Hafenfest, {g:während dessen} niemand schläft" with a moon and a "3:00" clock (at "während dessen").]
+e16 Lakini mara nyingi nomino inafuata. Hapo kihusishi ni cha nomino hiyo, na kinaweza kuwa kihusishi chochote: {de:die Kirche, von deren Turm man den Hafen sieht.} Yaani: {de:vom Turm der Kirche.}
+T13 [Tafel: "die Kirche, {g:von deren} Turm man den Hafen sieht"; label "kihusishi + deren + nomino" (at "nomino inafuata"); below it "= {d:vom Turm} {g:der Kirche}" (at "vom Turm der Kirche").]
+e17 Na vitenzi vingine vyenyewe vinataka Genitiv. Kwa mfano gedenken: kuwakumbuka watu kwa heshima, kama tunavyowakumbuka mashujaa wetu.
+d06 Mnara huu wa kumbukumbu ni wa wavuvi, ambao kila mwaka mwezi Mei tunawakumbuka kwa heshima.
+T14 [Tafel: "Man {v:gedenkt} {g:der Fischer}." → "die Fischer, {g:deren} man im Mai {v:gedenkt}" (at "gedenken"); label "kitenzi chenye Genitiv + deren" (at "Fischer").]
+e18 Muhimu: katika Kijerumani sanifu, kiwakilishi rejeshi sahihi ni deren tu. Utasikia mara nyingi derer, lakini haihesabiwi kuwa sahihi.
+T15 [Tafel: "kiwakilishi rejeshi: ✓ {g:deren} · ✗ derer" (at "deren tu").]
+e19 Hata hivyo derer ipo, ila ina kazi nyingine. Ni kiwakilishi kionyeshi, kwa Kijerumani Demonstrativpronomen. Kwenye bamba hili la shaba kuna majina {de:derer, die beim großen Sturm geholfen haben.}
+T16 [Tafel: "kiwakilishi kionyeshi: die Namen {g:derer}, die geholfen haben" (at "kionyeshi").]
+b02 Bi Adler … zamani ulikuwa mwalimu, sivyo? Je, wanikumbuka?
+l03 „Wanikumbuka?“ Nani anaongea hivyo siku hizi?
+d07 Bila shaka nakukumbuka. Yule Berger mdogo mwenye maswali mengi.
+e20 Meiner ni Genitiv ya ich. Kwa hiyo {de:Erinnern Sie sich meiner?} maana yake ni {de:Erinnern Sie sich an mich?} Unanikumbuka?
+T17 [Tafel: "Erinnern Sie sich {g:meiner}? = … an mich?" (at "Genitiv ya ich").]
+e21 Kila kiwakilishi nafsi, kwa Kijerumani Personalpronomen, kina umbo kama hili: {de:meiner, deiner, seiner, ihrer, unserer, eurer, ihrer.} Na kwa heshima, Ihrer.
+T18 [Tafel: grid "ich – du: {g:meiner} – {g:deiner}" · "er / es – sie: {g:seiner} – {g:ihrer}" · "wir – ihr: {g:unserer} – {g:eurer}" · "sie – Sie: {g:ihrer} – {g:Ihrer}" – the rows appear as the forms are spoken (at "meiner").]
+e22 Maumbo haya yanakuja baada ya vitenzi, vivumishi na vihusishi vinavyotaka Genitiv. Leo yanasikika ya hadhi ya juu sana, hata ya kizamani. Kama wanikumbuka kwa Kiswahili.
+T19 [Tafel: under the grid: "baada ya kitenzi · kivumishi · kihusishi chenye Genitiv" (at "vitenzi, vivumishi") · label "leo: hadhi ya juu au ya kizamani" (at "kizamani").]
+b03 Wakati huo nilikuwa mgeni kabisa darasani. Na wewe ukanishughulikia.
+e23 {de:Sie nahm sich seiner an} maana yake {de:sie kümmerte sich um ihn:} alimshughulikia, alimtunza. Katika maisha ya kila siku karibu kila mara tunasema hivyo, kwa um au an.
+T20 [Tafel: two columns "hadhi ya juu" | "kila siku" (at "maisha ya kila siku"). Rows "Sie nahm sich {g:seiner} an." | "Sie kümmerte sich {a:um ihn}." (at "kümmerte sich") · "Erinnern Sie sich {g:meiner}?" | "Erinnern Sie sich {a:an mich}?" (at "um au an").]
+e24 Baada ya vitenzi na vivumishi kama hivi, hata nomino zinakuja katika Genitiv.
+b04 Najivunia picha zangu, basi. Na Bi Adler hata anaijua vizuri lugha ya Plattdeutsch.
+e25 {de:Sich rühmen} ni kujivunia. {de:Einer Sprache mächtig sein} ni kuijua lugha vizuri. Na katika hadithi za zamani za bandari unasoma: {de:Man bezichtigte den Kapitän des Schmuggels.} Bezichtigen ni kumshtaki mtu: walimshtaki nahodha kwa magendo. Lakini yeye {de:war sich keines Fehlers bewusst,} hakujiona na kosa lolote.
+T21 [Tafel: "kitenzi + Genitiv: sich {g:meiner Fotos} rühmen (= kujivunia) · jemanden {g:des Schmuggels} bezichtigen (= kumshtaki)" (at "rühmen" / "bezichtigte") · "kivumishi + Genitiv: {g:des Plattdeutschen} mächtig sein (= kuijua vizuri) · sich {g:keines Fehlers} bewusst sein (= kujua)" (at "mächtig" / "keines Fehlers").]
+e26 Mwisho wa matembezi, hazina ndogo: misemo maalum yenye Genitiv. Ni bora kuijifunza kama kipande kimoja kizima.
+b05 Kwa maoni yangu, haya yalikuwa matembezi bora zaidi maishani mwangu.
+e27 {de:Meines Erachtens} ni kwa maoni yangu. Unaofanana nao ni {de:meines Wissens:} kwa ninavyojua.
+l04 Kwa ninavyojua, feri ya mwisho inaondoka saa kumi na mbili jioni.
+e28 Kwa kutoa maoni kuna pia {de:der Ansicht sein.} {de:Ich bin der Ansicht, dass wir wiederkommen sollten.}
+T22 [Tafel: coins "maoni: {g:der Ansicht} sein" (at "der Ansicht") · "makadirio: {g:meines Erachtens} = kwa maoni yangu · {g:meines Wissens} = kwa ninavyojua" (at "Meines Erachtens" / "meines Wissens").]
+d08 Mwishowe, mmeona karibu kila kitu.
+l05 Karibu. Mnara tutauona siku moja.
+e29 Basi wote wanapanda feri {de:guter Laune,} wakiwa na furaha. Bwana Berger peke yake anaondoka {de:schweren Herzens.} Kiswahili kinasema vivyo hivyo: kwa moyo mzito.
+T23 [Tafel: coins "wakati: {g:eines Tages} (= siku moja) · {g:letzten Endes} (= mwishowe)" (at "eines Tages") · "namna: {g:guter Laune} (= kwa furaha) · {g:schweren Herzens} (= kwa moyo mzito)" (at "guter Laune" / "schweren Herzens").]
+l06 (si sahihi) Mia mpendwa, leo tulikuwa katika mji wa zamani, ambao vichochoro vyake …
+e30 Ngoja, fikiria kidogo. Altstadt ni nomino ya die. Kwa hiyo: {de:die Altstadt, in deren Gassen es nach Fisch riecht.} Dessen ni kwa nomino za der na das tu.
+T24 [Tafel: "✗ die Altstadt, in dessen Gassen" → "✓ die Altstadt, in {g:deren} Gassen" (at "nomino ya die").]
+b06 (si sahihi) Wavuvi, ambao tunawakumbuka mwezi Mei …
+e31 Inasikika ya kifahari sana, Bwana Berger. Lakini kama kiwakilishi rejeshi, ni deren tu iliyo sahihi. Wala si denen, kwa sababu gedenken inataka Genitiv: {de:die Fischer, deren man gedenkt.}
+T25 [Tafel: "✗ derer · ✗ denen" → "✓ die Fischer, {g:deren} man {v:gedenkt}" (at "deren tu").]
+l07 (si sahihi) Na kuta, ambazo ndani yake mna mji wa zamani.
+e32 Umekaribia. Innerhalb na während zinataka Genitiv. Kwa hiyo: {de:innerhalb deren, während dessen.} Si denen, wala si dem.
+T26 [Tafel: "✗ innerhalb denen · ✗ während dem" → "✓ {g:innerhalb deren} · ✓ {g:während dessen}" (at "zinataka Genitiv").]
+e33 Kukumbuka: t katika meinetwegen ni kama daraja dogo. Meine, daraja, wegen.
+T27 [Tafel: "meine ⌒{e:t}⌒ wegen" – the t drawn as a little bridge (at "daraja dogo").]
+e34 Na kwa deren na derer: deren inaangalia nyuma, kwenye neno lililotangulia: {de:die Kirche, deren Turm.} Derer inaangalia mbele, kwenye kishazi kinachofuata: {de:die Namen derer, die geholfen haben.}
+T28 [Tafel: "{g:deren} ← inaangalia nyuma: die Kirche, {g:deren} Turm" – an arrow bends back to "Kirche" (at "inaangalia nyuma") · "{g:derer} → inaangalia mbele: die Namen {g:derer}, die geholfen haben" – an arrow points forward to "die geholfen haben" (at "inaangalia mbele").]
+e35 Basi, tufupishe mambo manne. Kwanza: wegen na kiwakilishi vinakuwa neno moja, pamoja na t: meinetwegen. Kama jibu, meinetwegen pia ni sawa tu, sina neno. Pili: katika Relativsatz kuna dessen au deren, hata baada ya innerhalb, während au gedenken. Derer hapa si sahihi. Tatu: meiner, deiner, seiner zinasikika za hadhi ya juu; kila siku unasema {de:an mich} au {de:um ihn.} Na la nne: misemo kama meines Erachtens unaijifunza kama kipande kizima.
+T29 [Tafel: title "Muhtasari". Rows "1 meine + {e:t} + wegen = {g:meinetwegen} · jibu: sawa tu, sina neno" (at "Kwanza") · "2 {g:dessen} / {g:deren}: {g:innerhalb deren}, {g:während dessen}, {g:deren} man gedenkt · ✗ derer" (at "Pili") · "3 {g:meiner}, {g:seiner} … hadhi ya juu · kila siku: an mich, um ihn" (at "Tatu") · "4 {g:meines Erachtens}, {g:letzten Endes}, {g:schweren Herzens}" (at "nne").]
+b07 Twende pia kwenye makumbusho ya meli?
+l08 Hmm. Haya, sawa tu.
+d09 Na baadaye aiskrimu bandarini?
+l09 Ndiyo, kwa furaha!
+e36 Dokezo la ziada. Meinetwegen kama jibu mara nyingi haionyeshi hamu kubwa. Ni kama sawa tu yetu tunayoisema kwa uchovu: haya basi, kama ni lazima. Ukifurahia kweli, sema: {de:Ja, gern!}
+T30 [Tafel: title "Dokezo la ziada". "{g:Meinetwegen}. = haya basi, sawa tu" with a shrugging face (at "hamu kubwa") · "Gern! = nafurahi kweli" with a smiling face (at "Ja, gern").]
+e37 Chini kwenye ukurasa wa sura, katika {de:Üben}, yaani mazoezi, utatembea mjini kwa Relativsatz zenye Genitiv. Mwishoni utakisia ulikuwa mji gani. Na katika {de:Sprechen}, yaani kuzungumza, sema kwa sauti misemo kama {de:meines Wissens.} Hivyo Genitiv itaanza kusikika ya kawaida kabisa.
+T31 [Tafel: title "Endelea kujizoeza". Chips "Üben · Prüfen" (at "Üben") · "Sprechen" (at "Sprechen").]
+e38 Lakini kwanza, bonyeza Cheza pamoja. Bi Adler amepanga mzunguko mmoja wa mwisho bandarini.
+T32 [Tafel: chip "▶ Cheza pamoja" glows (at "Cheza pamoja").]
+
+p01 (choice: Deinetwegen / Deinwegen / Deinerwegen) Lena anaongea na kaka yake kwa simu. Chagua neno moja lenye wegen, maana yake kwa sababu yako: „Du hast mir die falschen Tickets geschickt! ___ stehen wir jetzt am Schalter.“ → Antwort: Deinetwegen | falsch → r01 ADLER: Wegen und das Pronomen werden ein Wort. ‖ sw: Wegen na kiwakilishi vinakuwa neno moja. → r01b ERZÄHLER: Na kabla ya wegen kuna t ndogo: {de:deine, t, wegen. Deinetwegen.}
+p02 (choice: von mir aus, ich habe nichts dagegen / wegen mir, ich bin der Grund) Bw. Berger: „Wollen wir zu Fuß zum Hafen gehen?“ Lena: „Meinetwegen.“ Lena anamaanisha nini? → Antwort: von mir aus, ich habe nichts dagegen | falsch → r02 ERZÄHLER: Kama jibu, meinetwegen ni sawa tu, sina neno. Hapa Lena si sababu ya kitu chochote; hana pingamizi tu.
+p03 (type) Sema kwa neno moja linaloishia na wegen: „Wegen uns muss niemand früher aufstehen.“ → Antwort: Unseretwegen muss niemand früher aufstehen. (auch richtig: Niemand muss unseretwegen früher aufstehen. / die selteneren Formen unsertwegen und unsretwegen in beiden Sätzen) | falsch → r03 LENA: Wegen uns wird ein Wort: unsere, t, wegen. ‖ sw: Wegen uns inakuwa neno moja: unsere, t, wegen. → r03b ERZÄHLER: Kwa hiyo: {de:Unseretwegen muss niemand früher aufstehen.}
+p04 (choice: dessen / deren / denen) Bi Adler: „Das ist das Lagerhaus, ___ Dach so grün ist.“ → Antwort: dessen | [[BILD]] falsch → r04 ADLER: Lagerhaus ist neutral, ein das-Wort. ‖ sw: Lagerhaus ni nomino ya das. → r04b ERZÄHLER: Kwa nomino za der na das tunatumia dessen. Deren ni kwa nomino za die na kwa wingi.
+p05 (act: deren / dessen / derer) Bi Adler: „Das ist die Kirche, von ___ Turm man den Hafen sieht.“ → Antwort: deren | [[BILD]] falsch → r05 ERZÄHLER: Kirche ni nomino ya die, kwa hiyo deren: {de:von deren Turm.} Dessen ni kwa nomino za der au das, na derer si kiwakilishi rejeshi.
+p06 (choice: deren / denen / derer) „Das sind die Mauern, innerhalb ___ die Altstadt liegt.“ → Antwort: deren | falsch → r06 ADLER: Innerhalb will den Genitiv, und Mauern ist Plural. ‖ sw: Innerhalb inataka Genitiv, na Mauern ni wingi. → r06b ERZÄHLER: Kwa hiyo: {de:innerhalb deren.} Si denen, wala si derer.
+p07 (order) Jenga Relativsatz kuhusu sikukuu ya bandari. Kacheln: Das ist das Hafenfest, / während / dessen / niemand / schläft / dem (kipande kimoja kinabaki) → Antwort: Das ist das Hafenfest, während dessen niemand schläft. | falsch → r07 ERZÄHLER: Während inataka Genitiv, na Fest ni nomino ya das: {de:während dessen.} Dem kinabaki nje. Na kitenzi schläft kinakaa mwishoni.
+p08 (choice: deren / denen / die) Kwenye mnara wa kumbukumbu: „Das sind die Fischer, ___ man jedes Jahr im Mai gedenkt.“ → Antwort: deren | falsch → r08 BERGER: Gedenken verlangt den Genitiv. ‖ sw: Gedenken inataka Genitiv. → r08b ERZÄHLER: Tunasema {de:man gedenkt der Fischer,} kwa hiyo: {de:die Fischer, deren man gedenkt.}
+p09 (choice: meiner / mir / mich) Bw. Berger, kwa lugha ya hadhi ya juu kabisa, bila an: „Frau Adler, erinnern Sie sich ___?“ → Antwort: meiner | falsch → r09 ADLER: In der gehobenen Form steht der Genitiv. ‖ sw: Katika lugha ya hadhi ya juu, inakuja Genitiv. → r09b ERZÄHLER: Bila an, baada ya {de:sich erinnern} tunasema meiner. Katika maisha ya kila siku unasema tu: {de:an mich.}
+p10 (type) Lena hana uhakika kabisa: „Die letzte Fähre fährt um sechs.“ Sema hivyo ukianza na „Meines Wissens“. → Antwort: Meines Wissens fährt die letzte Fähre um sechs. | falsch → r10 LENA: Meines Wissens, dann gleich das Verb! ‖ sw: Meines Wissens, kisha kitenzi mara moja! → r10b ERZÄHLER: Meines Wissens inakaa mbele, na kitenzi kinafuata mara moja, katika nafasi ya pili: {de:Meines Wissens fährt die letzte Fähre um sechs.}

@@ -1,0 +1,22 @@
+[
+ {
+  "lang": "en",
+  "t": "German does the same thing, and it goes one step further: it changes the word for the, too. "
+ },
+ {
+  "lang": "de",
+  "t": "der Hund"
+ },
+ {
+  "lang": "en",
+  "t": " becomes "
+ },
+ {
+  "lang": "de",
+  "t": "den Hund"
+ },
+ {
+  "lang": "en",
+  "t": " when the dog is the one being seen."
+ }
+]

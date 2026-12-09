@@ -1,0 +1,1270 @@
+{
+ "n": 11,
+ "level": "A1",
+ "title": "Ja/Nein-Fragen: Verb vorn, Antwort mit ja, nein oder doch",
+ "kicker": "Kommst du mit? – Ja, gern!",
+ "intro": "Bei einer Ja/Nein-Frage steht das <b>konjugierte Verb auf Position 1</b>, das Subjekt direkt dahinter. Die Antwort beginnt mit <b>ja</b> oder <b>nein</b> – und mit <b>doch</b>, wenn die Frage <b>nicht</b> oder <b>kein</b> enthält und du positiv antwortest.",
+ "hero": "{v:Lernst} du Deutsch? – Ja, jeden Tag!",
+ "lemmas": {
+  "Lernst": "lernen",
+  "Wohnst": "wohnen",
+  "Kommst": "kommen",
+  "Sprechen": "sprechen",
+  "Hast": "haben",
+  "Bist": "sein",
+  "Ist": "sein",
+  "Spielt": "spielen",
+  "spielt": "spielen",
+  "Habt": "haben",
+  "Kannst": "können",
+  "anrufen": "anrufen",
+  "Fährt": "fahren",
+  "Könnten": "können",
+  "Würdest": "werden",
+  "Würden": "werden",
+  "bringen": "bringen",
+  "warten": "warten",
+  "Spielst": "spielen",
+  "Isst": "essen",
+  "esse": "essen",
+  "aufhalten": "aufhalten",
+  "anmachen": "anmachen"
+ },
+ "understand": [
+  {
+   "type": "slots",
+   "title": "Aus der Aussage wird eine Frage",
+   "rows": [
+    [
+     [
+      "Tariq",
+      "n",
+      "Subjekt · Position 1"
+     ],
+     [
+      "spielt",
+      "v",
+      "Verb · Position 2"
+     ],
+     [
+      "Gitarre",
+      "x",
+      ""
+     ]
+    ],
+    [
+     [
+      "Spielt",
+      "v",
+      "Verb · Position 1"
+     ],
+     [
+      "Tariq",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "Gitarre",
+      "x",
+      ""
+     ]
+    ],
+    [
+     [
+      "Kann",
+      "v",
+      "Verb · Position 1"
+     ],
+     [
+      "Tariq",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "gut",
+      "x",
+      ""
+     ],
+     [
+      "singen",
+      "vt",
+      "Ende"
+     ]
+    ]
+   ],
+   "note": "Verb und Subjekt tauschen die Plätze: Das konjugierte Verb springt auf <b>Position 1</b>, das Subjekt folgt <b>direkt dahinter</b>. Alles andere bleibt, wo es war. Am Ende steht ein <b>Fragezeichen</b>."
+  },
+  {
+   "type": "grid",
+   "title": "So wird jede Aussage zur Frage",
+   "head": [
+    "Verb",
+    "Aussage",
+    "Ja/Nein-Frage"
+   ],
+   "rows": [
+    [
+     "normales Verb",
+     "Du {v:spielst} Tennis.",
+     "{v:Spielst} du Tennis?"
+    ],
+    [
+     "sein",
+     "Das {v:ist} Frau Nowak.",
+     "{v:Ist} das Frau Nowak?"
+    ],
+    [
+     "haben",
+     "Ihr {v:habt} heute Zeit.",
+     "{v:Habt} ihr heute Zeit?"
+    ],
+    [
+     "Modalverb",
+     "Sie {v:kann} gut {t:kochen}.",
+     "{v:Kann} sie gut {t:kochen}?"
+    ],
+    [
+     "trennbares Verb",
+     "Der Zug {v:fährt} gleich {t:ab}.",
+     "{v:Fährt} der Zug gleich {t:ab}?"
+    ]
+   ],
+   "foot": "Nur das <b>konjugierte</b> Verb wandert nach vorn. Ein Infinitiv oder eine abgetrennte Vorsilbe bleibt am Satzende."
+  },
+  {
+   "type": "grid",
+   "title": "Ja, nein oder doch?",
+   "head": [
+    "Die Frage",
+    "Antwort positiv",
+    "Antwort negativ"
+   ],
+   "rows": [
+    [
+     "ohne nicht/kein: Isst du Fisch?",
+     "{e:Ja}, ich esse Fisch.",
+     "{e:Nein}, ich esse keinen Fisch."
+    ],
+    [
+     "mit kein: Isst du keinen Fisch?",
+     "{e:Doch}, ich esse Fisch.",
+     "{e:Nein}, ich esse keinen Fisch."
+    ],
+    [
+     "mit nicht: Hast du heute nicht frei?",
+     "{e:Doch}, ich habe heute frei.",
+     "{e:Nein}, ich habe heute nicht frei."
+    ]
+   ],
+   "hl": [
+    1,
+    2
+   ],
+   "foot": "Auf eine Frage <b>ohne</b> Negation antwortest du mit <b>ja</b> oder <b>nein</b>. Auf eine Frage <b>mit nicht oder kein</b> antwortest du mit <b>doch</b> (positiv) oder <b>nein</b> (negativ)."
+  },
+  {
+   "type": "merk",
+   "text": "Die Frage hat {e:nicht} oder {e:kein}, aber deine Antwort ist positiv? Dann sagst du {e:doch} – nicht ja!"
+  },
+  {
+   "type": "note",
+   "title": "Vorsicht bei nein",
+   "text": "Nach einer negativen Frage heißt {e:nein}: Ja, das stimmt so. Bist du nicht müde? – Nein. (= Ich bin nicht müde.) Und {e:doch} widerspricht: Bist du nicht müde? – Doch! (= Ich bin müde.)"
+  },
+  {
+   "type": "cards",
+   "title": "Kurz antworten",
+   "min": "12rem",
+   "items": [
+    {
+     "t": "Ja, gern.",
+     "k": "ok",
+     "s": "positive Frage",
+     "ex": "{v:Kommst} du heute mit? – Ja, gern."
+    },
+    {
+     "t": "Nein, leider nicht.",
+     "k": "b",
+     "s": "positive oder negative Frage",
+     "ex": "{v:Hast} du am Montag Zeit? – Nein, leider nicht."
+    },
+    {
+     "t": "Doch, natürlich!",
+     "k": "ac",
+     "s": "negative Frage",
+     "ex": "{v:Hast} du keine Zeit? – Doch, natürlich!"
+    }
+   ],
+   "foot": "In Gesprächen reicht oft eine kurze Antwort. Ein ganzer Satz ist aber nie falsch."
+  },
+  {
+   "type": "slots",
+   "title": "Höflich bitten: Könnten Sie …? Würden Sie …?",
+   "rows": [
+    [
+     [
+      "Könnten",
+      "v",
+      "Position 1"
+     ],
+     [
+      "Sie",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "mir bitte",
+      "x",
+      ""
+     ],
+     [
+      "die Tür",
+      "x",
+      ""
+     ],
+     [
+      "aufhalten",
+      "vt",
+      "Infinitiv am Ende"
+     ]
+    ],
+    [
+     [
+      "Würden",
+      "v",
+      "Position 1"
+     ],
+     [
+      "Sie",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "bitte",
+      "x",
+      ""
+     ],
+     [
+      "das Licht",
+      "x",
+      ""
+     ],
+     [
+      "anmachen",
+      "vt",
+      "Infinitiv am Ende"
+     ]
+    ]
+   ],
+   "note": "Eine höfliche Bitte ist auch eine Ja/Nein-Frage: <b>Könnten</b> oder <b>Würden</b> steht auf Position 1, der Infinitiv ganz am Ende. Mit <b>bitte</b> klingt es noch freundlicher. Beide Formen bedeuten dasselbe und sind gleich höflich."
+  },
+  {
+   "type": "cards",
+   "title": "Die Bitte für du, ihr und Sie",
+   "min": "12rem",
+   "items": [
+    {
+     "t": "du",
+     "k": "n",
+     "ex": "{v:Könntest} du bitte kurz {t:warten}? · {v:Würdest} du bitte kurz {t:warten}?"
+    },
+    {
+     "t": "ihr",
+     "k": "d",
+     "ex": "{v:Könntet} ihr bitte leise {t:sein}? · {v:Würdet} ihr bitte leise {t:sein}?"
+    },
+    {
+     "t": "Sie",
+     "k": "a",
+     "ex": "{v:Könnten} Sie mir bitte {t:helfen}? · {v:Würden} Sie mir bitte {t:helfen}?"
+    }
+   ],
+   "foot": "Typische Antworten: Ja, gern. · Natürlich. · Kein Problem. · Tut mir leid, das geht leider nicht."
+  },
+  {
+   "type": "note",
+   "title": "Die Melodie",
+   "text": "Bei einer Ja/Nein-Frage geht die Stimme am Ende nach oben ↗: Spielst du Tennis? ↗ Bei einer W-Frage (Kapitel 10) geht sie meistens nach unten ↘: Was spielst du? ↘"
+  }
+ ],
+ "examples": [
+  "{v:Wohnst} du schon lange in Kiel? – Ja, seit fünf Jahren.",
+  "{v:Spielt} Amara Volleyball? – Nein, sie spielt Basketball.",
+  "{v:Habt} ihr keinen Hunger? – {e:Doch}, einen Riesenhunger!",
+  "{v:Ist} das nicht dein Schal? – Nein, meiner ist blau.",
+  "{v:Kannst} du mich morgen {t:anrufen}? – Ja, klar.",
+  "{v:Fährt} der Bus auch am Sonntag? – Ja, aber nur einmal pro Stunde.",
+  "{v:Könnten} Sie mir bitte die Speisekarte {t:bringen}? – Natürlich, sofort.",
+  "{v:Würdest} du bitte kurz {t:warten}? – Klar, kein Problem."
+ ],
+ "exercises": [
+  {
+   "id": "u1",
+   "type": "type",
+   "title": "Fragen aus Bausteinen",
+   "instr": "Schreib die Ja/Nein-Frage mit Sie. Das Verb steht als Infinitiv da – konjugiere es und stell es auf Position 1.",
+   "source": {
+    "chapter": 11,
+    "exercise": "1a"
+   },
+   "items": [
+    {
+     "q": "Sie · Okafor · heißen · ?",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Heißen Sie Okafor"
+     ],
+     "bad": [
+      "Sie heißen Okafor",
+      "Heißt Sie Okafor"
+     ],
+     "spec": "ex1.1 — Sie-question, verb first: heißen + name"
+    },
+    {
+     "q": "Sie · in Salzburg · wohnen · ?",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Wohnen Sie in Salzburg"
+     ],
+     "bad": [
+      "Sie wohnen in Salzburg",
+      "Wohnen in Salzburg Sie"
+     ],
+     "spec": "ex1.2 — Sie-question with place phrase (book: kommen aus)"
+    },
+    {
+     "q": "Sie · Portugiesisch · sprechen · ?",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Sprechen Sie Portugiesisch"
+     ],
+     "bad": [
+      "Sprichst Sie Portugiesisch",
+      "Sie sprechen Portugiesisch"
+     ],
+     "spec": "ex1.3 — Sie-question: sprechen + language"
+    },
+    {
+     "q": "Sie · Studentin · sind · ?",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Sind Sie Studentin"
+     ],
+     "bad": [
+      "Sie sind Studentin",
+      "Ist Sie Studentin"
+     ],
+     "spec": "ex1.4 — Sie-question with sein"
+    },
+    {
+     "q": "Sie · ein Auto · haben · ?",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Haben Sie ein Auto"
+     ],
+     "bad": [
+      "Sie haben ein Auto",
+      "Hat Sie ein Auto"
+     ],
+     "spec": "ex1.5 — Sie-question with haben"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "type",
+   "title": "Antworte im ganzen Satz",
+   "instr": "Antworte mit Ja oder Nein und dann im ganzen Satz mit ich. (+) heißt: positive Antwort. (–) heißt: negative Antwort mit nicht oder kein.",
+   "source": {
+    "chapter": 11,
+    "exercise": "1b"
+   },
+   "items": [
+    {
+     "q": "Heißen Sie Okafor? (+)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ja, ich heiße Okafor"
+     ],
+     "bad": [
+      "Doch, ich heiße Okafor",
+      "Ja, ich heißen Okafor"
+     ],
+     "spec": "ex1.1 answer — ja + full sentence"
+    },
+    {
+     "q": "Wohnen Sie in Salzburg? (–)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich wohne nicht in Salzburg"
+     ],
+     "bad": [
+      "Doch, ich wohne nicht in Salzburg",
+      "Nein, ich nicht wohne in Salzburg"
+     ],
+     "spec": "ex1.2 answer — nein + nicht"
+    },
+    {
+     "q": "Sprechen Sie Portugiesisch? (–)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich spreche kein Portugiesisch"
+     ],
+     "bad": [
+      "Nein, ich spreche Portugiesisch",
+      "Nein, ich spreche keine Portugiesisch"
+     ],
+     "spec": "ex1.3 answer — nein + kein (language)"
+    },
+    {
+     "q": "Sind Sie Studentin? (+)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ja, ich bin Studentin"
+     ],
+     "bad": [
+      "Doch, ich bin Studentin",
+      "Ja, ich ist Studentin"
+     ],
+     "spec": "ex1.4 answer — ja + sein"
+    },
+    {
+     "q": "Haben Sie ein Auto? (–)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich habe kein Auto"
+     ],
+     "bad": [
+      "Nein, ich habe nicht ein Auto",
+      "Doch, ich habe kein Auto"
+     ],
+     "spec": "ex1.5 answer — nein + kein"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "type",
+   "title": "Welche Frage passt zur Antwort?",
+   "instr": "Hier siehst du nur die Antwort. Schreib die passende Ja/Nein-Frage. Du kannst du oder Sie benutzen (bei wir auch ihr).",
+   "source": {
+    "chapter": 11,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "… – Nein, ich trinke keinen Kaffee.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Trinken Sie Kaffee",
+      "Trinkst du Kaffee",
+      "Trinken Sie keinen Kaffee",
+      "Trinkst du keinen Kaffee"
+     ],
+     "bad": [
+      "Du trinkst Kaffee",
+      "Trinken du Kaffee"
+     ],
+     "spec": "ex2.1 — question to 'nein + kein': Sie/du; negative question also fits nein"
+    },
+    {
+     "q": "… – Nein, ich bin kein Österreicher, ich bin Schweizer.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Sind Sie Österreicher",
+      "Bist du Österreicher",
+      "Sind Sie kein Österreicher",
+      "Bist du kein Österreicher"
+     ],
+     "bad": [
+      "Du bist Österreicher",
+      "Ist du Österreicher"
+     ],
+     "spec": "ex2.2 — nationality with sein, Sie/du"
+    },
+    {
+     "q": "… – Ja, sie ist Ärztin.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Ist sie Ärztin"
+     ],
+     "bad": [
+      "Sie ist Ärztin",
+      "Ist sie keine Ärztin"
+     ],
+     "spec": "ex2.3 — 3rd person sg with sein, profession"
+    },
+    {
+     "q": "… – Ja, wir spielen jeden Samstag Fußball.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Spielt ihr jeden Samstag Fußball",
+      "Spielen Sie jeden Samstag Fußball"
+     ],
+     "bad": [
+      "Ihr spielt jeden Samstag Fußball",
+      "Spielen ihr jeden Samstag Fußball"
+     ],
+     "spec": "ex2.4 — answer with wir → ihr or Sie (key lists both)"
+    },
+    {
+     "q": "… – Nein, sie haben kein Auto.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Haben sie ein Auto",
+      "Haben sie kein Auto"
+     ],
+     "bad": [
+      "Hat sie ein Auto",
+      "Sie haben ein Auto"
+     ],
+     "spec": "ex2.5 — 3rd person plural with haben"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "select",
+   "title": "Wo ist das Verb?",
+   "instr": "Wähle das konjugierte Verb im Satz.",
+   "source": {
+    "chapter": 11,
+    "exercise": "3a"
+   },
+   "items": [
+    {
+     "q": "Das ist dein Fahrrad.",
+     "options": [
+      "Das",
+      "ist",
+      "dein",
+      "Fahrrad"
+     ],
+     "ok": [
+      "ist"
+     ],
+     "spec": "ex3.1 — mark verb: sein"
+    },
+    {
+     "q": "Der Film beginnt um acht.",
+     "options": [
+      "Der",
+      "Film",
+      "beginnt",
+      "um",
+      "acht"
+     ],
+     "ok": [
+      "beginnt"
+     ],
+     "spec": "ex3.2 — mark verb: regular"
+    },
+    {
+     "q": "Mia lernt Klavier.",
+     "options": [
+      "Mia",
+      "lernt",
+      "Klavier"
+     ],
+     "ok": [
+      "lernt"
+     ],
+     "spec": "ex3.3 — mark verb"
+    },
+    {
+     "q": "Ihr seid sehr müde.",
+     "options": [
+      "Ihr",
+      "seid",
+      "sehr",
+      "müde"
+     ],
+     "ok": [
+      "seid"
+     ],
+     "spec": "ex3.4 — mark verb: sein (ihr)"
+    },
+    {
+     "q": "Dein Bruder heißt Malik.",
+     "options": [
+      "Dein",
+      "Bruder",
+      "heißt",
+      "Malik"
+     ],
+     "ok": [
+      "heißt"
+     ],
+     "spec": "ex3.5 — mark verb: heißen"
+    },
+    {
+     "q": "Du hast einen Hund.",
+     "options": [
+      "Du",
+      "hast",
+      "einen",
+      "Hund"
+     ],
+     "ok": [
+      "hast"
+     ],
+     "spec": "ex3.6 — mark verb: haben"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "type",
+   "title": "Aus der Aussage wird eine Frage",
+   "instr": "Schreib die Ja/Nein-Frage. Das Verb kommt auf Position 1.",
+   "source": {
+    "chapter": 11,
+    "exercise": "3b"
+   },
+   "items": [
+    {
+     "q": "Das ist dein Fahrrad.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Ist das dein Fahrrad"
+     ],
+     "bad": [
+      "Das ist dein Fahrrad",
+      "Ist dein Fahrrad das"
+     ],
+     "spec": "ex3.1 — Ist das …?"
+    },
+    {
+     "q": "Der Film beginnt um acht.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Beginnt der Film um acht"
+     ],
+     "bad": [
+      "Der Film beginnt um acht",
+      "Beginnt um acht der Film"
+     ],
+     "spec": "ex3.2 — subject with article after verb"
+    },
+    {
+     "q": "Mia lernt Klavier.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Lernt Mia Klavier"
+     ],
+     "bad": [
+      "Mia lernt Klavier",
+      "Lernt Klavier Mia"
+     ],
+     "spec": "ex3.3 — name as subject"
+    },
+    {
+     "q": "Ihr seid sehr müde.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Seid ihr sehr müde"
+     ],
+     "bad": [
+      "Ihr seid sehr müde",
+      "Sind ihr sehr müde"
+     ],
+     "spec": "ex3.4 — sein, ihr"
+    },
+    {
+     "q": "Dein Bruder heißt Malik.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Heißt dein Bruder Malik"
+     ],
+     "bad": [
+      "Dein Bruder heißt Malik",
+      "Heißt Malik dein Bruder"
+     ],
+     "spec": "ex3.5 — possessive subject after verb"
+    },
+    {
+     "q": "Du hast einen Hund.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Hast du einen Hund"
+     ],
+     "bad": [
+      "Du hast einen Hund",
+      "Hast einen Hund du"
+     ],
+     "spec": "ex3.6 — haben, du"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "match",
+   "title": "Welche Antwort passt?",
+   "instr": "Ordne jeder Frage die passende Antwort zu. Achte auf ja, nein und doch.",
+   "source": {
+    "chapter": 11,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "l": "Spielst du Schach?",
+     "r": "Ja, aber ich verliere immer gegen meinen Opa.",
+     "spec": "ex4.1 — positive question → ja"
+    },
+    {
+     "l": "Tanzt du gern?",
+     "r": "Na ja, es geht. Ich singe lieber.",
+     "spec": "ex4.2 — neither ja nor nein (es geht)"
+    },
+    {
+     "l": "Hast du ein Haustier?",
+     "r": "Nein, meine Wohnung ist zu klein.",
+     "spec": "ex4.3 — positive question → nein"
+    },
+    {
+     "l": "Arbeitest du nicht bei der Post?",
+     "r": "Doch, schon seit fünf Jahren – als Briefträger.",
+     "spec": "ex4.4 — negative question → doch"
+    },
+    {
+     "l": "Bist du Frau Lindqvist?",
+     "r": "Nein, ich heiße Okonkwo.",
+     "spec": "ex4.5 — identity question → nein + correction"
+    },
+    {
+     "l": "Kommst du nicht mit ins Schwimmbad?",
+     "r": "Doch, aber erst um drei.",
+     "spec": "ex4.6 — negative question → doch"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "choice",
+   "title": "Ja, nein oder doch?",
+   "instr": "Lies den Text. Dann wähle für jede Frage die richtige Antwort: ja, nein oder doch.",
+   "source": {
+    "chapter": 11,
+    "exercise": "5"
+   },
+   "before": {
+    "type": "cards",
+    "title": "Neu in Leipzig",
+    "items": [
+     {
+      "t": "Wanjiru Kamau",
+      "k": "d",
+      "icon": "user-round",
+      "p": "Wanjiru ist 29 und kommt aus Nairobi. Seit drei Wochen wohnt sie in Leipzig, in einer kleinen Wohnung im Zentrum. Sie ist Köchin und arbeitet in einem Hotelrestaurant. Sie spricht Englisch, Suaheli und ein bisschen Deutsch. Ein Auto hat sie nicht: Sie fährt jeden Tag mit dem Fahrrad zur Arbeit. Abends geht sie oft im Park joggen. Ihre Eltern und Geschwister leben in Kenia."
+     }
+    ]
+   },
+   "items": [
+    "Spricht Wanjiru kein Englisch? – ((Doch|Ja|Nein)).",
+    "Wohnt sie im Zentrum? – ((Ja|Nein|Doch)).",
+    "Fährt sie nicht mit dem Bus zur Arbeit? – ((Nein|Ja|Doch)).",
+    "Hat sie keine Arbeit? – ((Doch|Ja|Nein)).",
+    "Wohnt ihre Familie in Leipzig? – ((Nein|Ja|Doch)).",
+    "Geht sie abends oft joggen? – ((Ja|Nein|Doch)).",
+    "Lebt sie schon lange in Leipzig? – ((Nein|Ja|Doch))."
+   ]
+  },
+  {
+   "id": "u8",
+   "type": "type",
+   "title": "Höfliche Bitten",
+   "instr": "Schreib eine höfliche Bitte mit Sie und bitte. Benutze das Verb in Klammern: würden oder könnten.",
+   "source": {
+    "chapter": 11,
+    "exercise": "6"
+   },
+   "items": [
+    {
+     "q": "(mir das Salz reichen) – würden",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Würden Sie mir bitte das Salz reichen",
+      "Würden Sie mir das Salz bitte reichen",
+      "Würden Sie mir das Salz reichen, bitte"
+     ],
+     "bad": [
+      "Würden Sie mir bitte reichen das Salz",
+      "Sie würden mir bitte das Salz reichen"
+     ],
+     "spec": "ex6.1 — Würden Sie mir bitte + object + infinitive"
+    },
+    {
+     "q": "(mir das Salz reichen) – könnten",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Könnten Sie mir bitte das Salz reichen",
+      "Könnten Sie mir das Salz bitte reichen",
+      "Könnten Sie mir das Salz reichen, bitte"
+     ],
+     "bad": [
+      "Können Sie mir bitte das Salz reichen",
+      "Könnten Sie mir bitte das Salz reicht"
+     ],
+     "spec": "ex6.1 — Könnten Sie mir bitte …"
+    },
+    {
+     "q": "(die Tür aufmachen) – würden",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Würden Sie bitte die Tür aufmachen",
+      "Würden Sie die Tür bitte aufmachen",
+      "Würden Sie die Tür aufmachen, bitte"
+     ],
+     "bad": [
+      "Würden Sie bitte die Tür machen auf",
+      "Würden Sie bitte aufmachen die Tür"
+     ],
+     "spec": "ex6.2 — without mir, separable infinitive at the end"
+    },
+    {
+     "q": "(die Tür aufmachen) – könnten",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Könnten Sie bitte die Tür aufmachen",
+      "Könnten Sie die Tür bitte aufmachen",
+      "Könnten Sie die Tür aufmachen, bitte"
+     ],
+     "bad": [
+      "Könnten Sie bitte die Tür machen auf",
+      "Könnten bitte Sie die Tür aufmachen"
+     ],
+     "spec": "ex6.2 — könnten, no dative"
+    },
+    {
+     "q": "(mir Ihren Kuli leihen) – würden",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Würden Sie mir bitte Ihren Kuli leihen",
+      "Würden Sie mir Ihren Kuli bitte leihen",
+      "Würden Sie mir Ihren Kuli leihen, bitte"
+     ],
+     "bad": [
+      "Würden Sie mir bitte leihen Ihren Kuli",
+      "Würden Sie mir bitte Ihren Kuli geliehen"
+     ],
+     "spec": "ex6.3 — mir + object (book: Stift geben)"
+    },
+    {
+     "q": "(mir Ihren Kuli leihen) – könnten",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Könnten Sie mir bitte Ihren Kuli leihen",
+      "Könnten Sie mir Ihren Kuli bitte leihen",
+      "Könnten Sie mir Ihren Kuli leihen, bitte"
+     ],
+     "bad": [
+      "Könnten Sie mir bitte leihen Ihren Kuli",
+      "Können Sie mir bitte Ihren Kuli leihen"
+     ],
+     "spec": "ex6.3 — könnten"
+    },
+    {
+     "q": "(das Radio leiser stellen) – würden",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Würden Sie bitte das Radio leiser stellen",
+      "Würden Sie das Radio bitte leiser stellen",
+      "Würden Sie das Radio leiser stellen, bitte"
+     ],
+     "bad": [
+      "Würden Sie bitte das Radio stellen leiser",
+      "Würden Sie bitte stellen das Radio leiser"
+     ],
+     "spec": "ex6.4 — adjective + infinitive at end (book: leiser machen)"
+    },
+    {
+     "q": "(das Radio leiser stellen) – könnten",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Könnten Sie bitte das Radio leiser stellen",
+      "Könnten Sie das Radio bitte leiser stellen",
+      "Könnten Sie das Radio leiser stellen, bitte"
+     ],
+     "bad": [
+      "Könnten Sie bitte das Radio stellen leiser",
+      "Sie könnten bitte das Radio leiser stellen"
+     ],
+     "spec": "ex6.4 — könnten"
+    },
+    {
+     "q": "(mir den Weg zum Bahnhof zeigen) – würden",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Würden Sie mir bitte den Weg zum Bahnhof zeigen",
+      "Würden Sie mir den Weg zum Bahnhof bitte zeigen",
+      "Würden Sie mir den Weg zum Bahnhof zeigen, bitte"
+     ],
+     "bad": [
+      "Würden Sie mir bitte zeigen den Weg zum Bahnhof",
+      "Würden Sie mir bitte den Weg zum Bahnhof zeigt"
+     ],
+     "spec": "ex6.5 — mir + object + infinitive (book: Buch geben)"
+    },
+    {
+     "q": "(mir den Weg zum Bahnhof zeigen) – könnten",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Könnten Sie mir bitte den Weg zum Bahnhof zeigen",
+      "Könnten Sie mir den Weg zum Bahnhof bitte zeigen",
+      "Könnten Sie mir den Weg zum Bahnhof zeigen, bitte"
+     ],
+     "bad": [
+      "Könnten Sie mir bitte zeigen den Weg zum Bahnhof",
+      "Können Sie mir bitte den Weg zum Bahnhof zeigen"
+     ],
+     "spec": "ex6.5 — könnten"
+    },
+    {
+     "q": "(mir Ihren Namen buchstabieren) – würden",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Würden Sie mir bitte Ihren Namen buchstabieren",
+      "Würden Sie mir Ihren Namen bitte buchstabieren",
+      "Würden Sie mir Ihren Namen buchstabieren, bitte"
+     ],
+     "bad": [
+      "Würden Sie mir bitte buchstabieren Ihren Namen",
+      "Würden Sie mir bitte Ihren Namen buchstabiert"
+     ],
+     "spec": "ex6.6 — mir + object + infinitive (book: Rechnung erklären)"
+    },
+    {
+     "q": "(mir Ihren Namen buchstabieren) – könnten",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Könnten Sie mir bitte Ihren Namen buchstabieren",
+      "Könnten Sie mir Ihren Namen bitte buchstabieren",
+      "Könnten Sie mir Ihren Namen buchstabieren, bitte"
+     ],
+     "bad": [
+      "Könnten Sie mir bitte buchstabieren Ihren Namen",
+      "Könntest Sie mir bitte Ihren Namen buchstabieren"
+     ],
+     "spec": "ex6.6 — könnten"
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Echt? Frag nach!",
+   "instr": "Jemand erzählt dir etwas über Tomasz. Du kannst es kaum glauben und fragst nach. Schreib die Ja/Nein-Frage.",
+   "source": {
+    "chapter": 11,
+    "training": "Ja-/Nein-Fragen und Antworten"
+   },
+   "items": [
+    {
+     "q": "Er hat vier Schwestern.",
+     "pre": "Echt?",
+     "end": "?",
+     "ok": [
+      "Hat er vier Schwestern",
+      "Hat er wirklich vier Schwestern"
+     ],
+     "bad": [
+      "Er hat vier Schwestern",
+      "Hat vier Schwestern er"
+     ],
+     "spec": "drill 1 — statement → question: haben"
+    },
+    {
+     "q": "Er fährt jeden Tag dreißig Kilometer Rad.",
+     "pre": "Echt?",
+     "end": "?",
+     "ok": [
+      "Fährt er jeden Tag dreißig Kilometer Rad",
+      "Fährt er wirklich jeden Tag dreißig Kilometer Rad"
+     ],
+     "bad": [
+      "Er fährt jeden Tag dreißig Kilometer Rad",
+      "Fahrt er jeden Tag dreißig Kilometer Rad"
+     ],
+     "spec": "drill 2 — vowel change verb a→ä"
+    },
+    {
+     "q": "Er wohnt auf einem Schiff.",
+     "pre": "Echt?",
+     "end": "?",
+     "ok": [
+      "Wohnt er auf einem Schiff",
+      "Wohnt er wirklich auf einem Schiff"
+     ],
+     "bad": [
+      "Er wohnt auf einem Schiff",
+      "Wohnt auf einem Schiff er"
+     ],
+     "spec": "drill 3 — regular verb + place"
+    },
+    {
+     "q": "Er spricht Japanisch.",
+     "pre": "Echt?",
+     "end": "?",
+     "ok": [
+      "Spricht er Japanisch",
+      "Spricht er wirklich Japanisch"
+     ],
+     "bad": [
+      "Er spricht Japanisch",
+      "Sprecht er Japanisch"
+     ],
+     "spec": "drill 4 — e→i verb + language"
+    },
+    {
+     "q": "Er ist erst neunzehn.",
+     "pre": "Echt?",
+     "end": "?",
+     "ok": [
+      "Ist er erst neunzehn",
+      "Ist er wirklich erst neunzehn"
+     ],
+     "bad": [
+      "Er ist erst neunzehn",
+      "Ist erst neunzehn er"
+     ],
+     "spec": "drill 5 — sein"
+    },
+    {
+     "q": "Er isst jeden Morgen Fisch.",
+     "pre": "Echt?",
+     "end": "?",
+     "ok": [
+      "Isst er jeden Morgen Fisch",
+      "Isst er wirklich jeden Morgen Fisch"
+     ],
+     "bad": [
+      "Er isst jeden Morgen Fisch",
+      "Esst er jeden Morgen Fisch"
+     ],
+     "spec": "drill 6 — essen"
+    },
+    {
+     "q": "Er schläft nur vier Stunden.",
+     "pre": "Echt?",
+     "end": "?",
+     "ok": [
+      "Schläft er nur vier Stunden",
+      "Schläft er wirklich nur vier Stunden"
+     ],
+     "bad": [
+      "Er schläft nur vier Stunden",
+      "Schlaft er nur vier Stunden"
+     ],
+     "spec": "drill 7 — schlafen"
+    },
+    {
+     "q": "Er arbeitet als Clown.",
+     "pre": "Echt?",
+     "end": "?",
+     "ok": [
+      "Arbeitet er als Clown",
+      "Arbeitet er wirklich als Clown"
+     ],
+     "bad": [
+      "Er arbeitet als Clown",
+      "Arbeit er als Clown"
+     ],
+     "spec": "drill 8 — arbeiten als + job"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Echt? Frag nach!",
+  "intro": "Jemand erzählt dir etwas Unglaubliches über Tomasz. Frag mit einer Ja/Nein-Frage nach – dann hörst du eine mögliche Antwort.",
+  "altLabel": "Antwort",
+  "items": [
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "er"
+     ],
+     [
+      "x",
+      "users",
+      "vier Schwestern haben"
+     ]
+    ],
+    "say": "Echt? {v:Hat} er vier Schwestern?",
+    "alt": "Ja, und einen Bruder."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "er"
+     ],
+     [
+      "x",
+      "bike",
+      "jeden Tag dreißig Kilometer Rad fahren"
+     ]
+    ],
+    "say": "Echt? {v:Fährt} er jeden Tag dreißig Kilometer Rad?",
+    "alt": "Ja, zur Arbeit und zurück."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "er"
+     ],
+     [
+      "x",
+      "ship",
+      "auf einem Schiff wohnen"
+     ]
+    ],
+    "say": "Echt? {v:Wohnt} er auf einem Schiff?",
+    "alt": "Ja, auf einem Hausboot."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "er"
+     ],
+     [
+      "x",
+      "languages",
+      "Japanisch sprechen"
+     ]
+    ],
+    "say": "Echt? {v:Spricht} er Japanisch?",
+    "alt": "Ja, ziemlich gut."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "er"
+     ],
+     [
+      "x",
+      "cake",
+      "erst neunzehn sein"
+     ]
+    ],
+    "say": "Echt? {v:Ist} er erst neunzehn?",
+    "alt": "Ja, er sieht nur älter aus."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "er"
+     ],
+     [
+      "x",
+      "fish",
+      "jeden Morgen Fisch essen"
+     ]
+    ],
+    "say": "Echt? {v:Isst} er jeden Morgen Fisch?",
+    "alt": "Ja, mit Reis."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "er"
+     ],
+     [
+      "x",
+      "moon",
+      "nur vier Stunden schlafen"
+     ]
+    ],
+    "say": "Echt? {v:Schläft} er nur vier Stunden?",
+    "alt": "Nein, das stimmt nicht. Er schläft acht Stunden."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "er"
+     ],
+     [
+      "x",
+      "party-popper",
+      "als Clown arbeiten"
+     ]
+    ],
+    "say": "Echt? {v:Arbeitet} er als Clown?",
+    "alt": "Ja, im Zirkus."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "er"
+     ],
+     [
+      "b",
+      "car",
+      "kein Auto haben"
+     ]
+    ],
+    "say": "{v:Hat} er wirklich kein Auto?",
+    "alt": "{e:Doch}, aber er fährt lieber Rad."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 11,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4"
+  ]
+ }
+}

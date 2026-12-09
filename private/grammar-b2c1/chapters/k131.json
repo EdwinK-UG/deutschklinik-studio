@@ -1,0 +1,896 @@
+{
+ "n": 131,
+ "level": "B2",
+ "title": "Vermutungen über die Gegenwart mit Modalverben",
+ "kicker": "Das müsste der Paketbote sein.",
+ "intro": "Mit muss, müsste, dürfte, kann und könnte zeigst du, wie sicher du dir bei einer Vermutung bist. Dasselbe Modalverb kann aber auch seine Grundbedeutung haben – der Zusammenhang entscheidet.",
+ "hero": "Es klingelt um acht: Das müsste der Paketbote sein.",
+ "scene": {
+  "kind": "certainty",
+  "bubble": "Sie *dürfte* noch im Zug *sitzen*.",
+  "label": "Ziemlich sicher, aber nicht ganz",
+  "alt": "Sie dürfte noch im Zug sitzen. Ziemlich sicher, aber nicht ganz"
+ },
+ "understand": [
+  {
+   "type": "dialog",
+   "title": "Zwei Einschätzungen, eine Lage",
+   "lines": [
+    [
+     "Wanjiru",
+     "Wo bleibt denn Jonas? Der Film fängt gleich an."
+    ],
+    [
+     "Mehdi",
+     "Keine Sorge, er hat vor zehn Minuten geschrieben. Er {v:muss} jeden Moment {t:auftauchen}."
+    ],
+    [
+     "Wanjiru",
+     "Hm. Um diese Zeit {v:könnte} er aber auch noch einen Parkplatz {t:suchen}."
+    ]
+   ],
+   "foot": "Mehdi ist sich fast sicher, Wanjiru hält nur etwas für möglich. Beide sprechen über die Gegenwart; das Modalverb zeigt, wie sicher sie sich sind."
+  },
+  {
+   "type": "grid",
+   "title": "Die Skala der Sicherheit",
+   "head": [
+    "Modalverb",
+    "ungefähr",
+    "gleichbedeutendes Adverb",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "muss",
+     "99 %",
+     "bestimmt, sicher",
+     "Das Licht brennt. Sie {v:muss} zu Hause {t:sein}."
+    ],
+    [
+     "müsste",
+     "85 %",
+     "sehr wahrscheinlich",
+     "Der Kuchen {v:müsste} jetzt fertig {t:sein}."
+    ],
+    [
+     "dürfte",
+     "75 %",
+     "wahrscheinlich, vermutlich",
+     "Das Konzert {v:dürfte} ausverkauft {t:sein}."
+    ],
+    [
+     "kann / könnte / mag",
+     "50–30 %",
+     "vielleicht, möglicherweise",
+     "Der Akku {v:könnte} leer {t:sein}."
+    ]
+   ],
+   "foot": "Je weiter oben, desto sicherer ist sich die sprechende Person; ganz unten ist sie unsicher. Die Prozentzahlen sind nur eine Orientierung, keine Messung.",
+   "scene": {
+    "kind": "certainty",
+    "bubble": "Der Kuchen *müsste* fertig *sein*.",
+    "label": "Sehr wahrscheinlich",
+    "alt": "Der Kuchen müsste fertig sein. Sehr wahrscheinlich"
+   }
+  },
+  {
+   "type": "grid",
+   "title": "So bildest du die Vermutung",
+   "head": [
+    "Form",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "Modalverb im Präsens + Infinitiv (muss, kann)",
+     "Es {v:kann} {t:schneien}."
+    ],
+    [
+     "Modalverb im Konjunktiv II Gegenwart + Infinitiv (müsste, dürfte, könnte)",
+     "Es {v:dürfte} bald {t:schneien}."
+    ],
+    [
+     "Zustand schon eingetreten: Infinitiv Perfekt",
+     "Die Sicherung {v:muss} {t:herausgesprungen sein}."
+    ],
+    [
+     "Zum Vergleich: werden + Infinitiv (oft mit wohl)",
+     "Er {v:wird} wohl im Stau {t:stehen}."
+    ]
+   ],
+   "foot": "dürfen drückt eine Vermutung nur im Konjunktiv II aus: Sie dürfte recht haben – nicht: Sie darf recht haben. mögen als Vermutung klingt gehoben und wird oft eingeräumt: Das mag sein, aber …",
+   "scene": {
+    "kind": "token-path",
+    "bubble": "Es *dürfte* bald *schneien*.",
+    "label": "Modalverb und Infinitiv",
+    "alt": "Es dürfte bald schneien. Modalverb und Infinitiv",
+    "tokens": [
+     "Es",
+     "dürfte",
+     "bald",
+     "schneien"
+    ]
+   }
+  },
+  {
+   "type": "grid",
+   "title": "Grundbedeutung oder Vermutung?",
+   "head": [
+    "Satz mit Zusammenhang",
+    "Bedeutung"
+   ],
+   "rows": [
+    [
+     "Du {v:musst} die Rechnung heute {t:bezahlen}. Morgen ist die Frist vorbei.",
+     "Notwendigkeit"
+    ],
+    [
+     "Draußen {v:muss} es eiskalt {t:sein}. Alle tragen dicke Mützen.",
+     "Vermutung (sehr sicher)"
+    ],
+    [
+     "Selin {v:kann} sehr gut {t:zeichnen}. Sie hat Grafik studiert.",
+     "Fähigkeit"
+    ],
+    [
+     "Selin {v:könnte} noch im Atelier {t:sein}. Dort arbeitet sie oft bis spät.",
+     "Vermutung (möglich)"
+    ]
+   ],
+   "foot": "Frag dich: Spricht die Person über eine Pflicht, eine Fähigkeit oder eine Erlaubnis – oder schätzt sie ein, ob etwas wahr ist? Oft hilft der Begründungssatz: Er nennt bei der Vermutung ein Indiz (Alle tragen Mützen).",
+   "scene": {
+    "kind": "impression",
+    "bubble": "Draußen *muss* es eiskalt *sein*.",
+    "label": "Ein Schluss aus einem Indiz",
+    "alt": "Draußen muss es eiskalt sein. Ein Schluss aus einem Indiz"
+   }
+  },
+  {
+   "type": "note",
+   "title": "Achtung bei der Verneinung",
+   "text": "Er {v:muss} nicht zu Hause {t:sein}. heißt: Es ist nicht sicher, dass er da ist. Willst du ausdrücken, dass etwas fast sicher nicht stimmt, nimm können + nicht: Das {v:kann} nicht {t:stimmen}! Für eine vorsichtige negative Vermutung passt dürfte + nicht: Das {v:dürfte} nicht so einfach {t:sein}."
+  },
+  {
+   "type": "note",
+   "title": "Ausblick: sollen und wollen",
+   "text": "Daneben kennen sollen und wollen noch eine weitere Verwendung: Mit ihnen gibt man wieder, was andere behaupten oder was jemand über sich selbst sagt, und zeigt zugleich Distanz dazu (Der Schauspieler {v:soll} sehr reich {t:sein}.). Das lernst du in der C1-Lektion zur Wiedergabe von Behauptungen und Gerüchten."
+  }
+ ],
+ "examples": [
+  "Die Bäckerei {v:müsste} schon {t:geöffnet haben}.",
+  "Das Spiel {v:dürfte} spannend {t:werden}.",
+  "Die Schlüssel {v:können} im Auto {t:liegen}.",
+  "So viele Leute vor dem Laden – da {v:muss} es etwas umsonst {t:geben}.",
+  "Das Paket {v:könnte} beim Nachbarn {t:sein}."
+ ],
+ "exercises": [
+  {
+   "id": "ga42-u1a",
+   "type": "select",
+   "title": "Wie sicher ist die Aussage?",
+   "instr": "Welches Adverb drückt dasselbe aus wie das Modalverb? Kreuze alle passenden Adverbien an.",
+   "source": {
+    "chapter": 42,
+    "exercise": "1a"
+   },
+   "items": [
+    {
+     "q": "Das Paket müsste morgen ankommen.",
+     "options": [
+      "bestimmt",
+      "sehr wahrscheinlich",
+      "wahrscheinlich",
+      "vielleicht",
+      "möglicherweise"
+     ],
+     "ok": [
+      "sehr wahrscheinlich"
+     ],
+     "spec": "ex1a.1 — müsste = sehr wahrscheinlich"
+    },
+    {
+     "q": "Im Moment scheint die Sonne, aber am Nachmittag könnte es ein Gewitter geben.",
+     "options": [
+      "bestimmt",
+      "sehr wahrscheinlich",
+      "wahrscheinlich",
+      "vielleicht",
+      "möglicherweise"
+     ],
+     "ok": [
+      "vielleicht",
+      "möglicherweise"
+     ],
+     "spec": "ex1a.2 — könnte = vielleicht / möglicherweise (beide)"
+    },
+    {
+     "q": "Er hat die ganze Nacht am Projekt gesessen. Er dürfte jetzt ziemlich erschöpft sein.",
+     "options": [
+      "bestimmt",
+      "sehr wahrscheinlich",
+      "wahrscheinlich",
+      "vielleicht",
+      "möglicherweise"
+     ],
+     "ok": [
+      "wahrscheinlich"
+     ],
+     "spec": "ex1a.3 — dürfte = wahrscheinlich"
+    },
+    {
+     "q": "Ich weiß nicht, wo Tomasz ist. Er kann noch in der Mensa sein.",
+     "options": [
+      "bestimmt",
+      "sehr wahrscheinlich",
+      "wahrscheinlich",
+      "vielleicht",
+      "möglicherweise"
+     ],
+     "ok": [
+      "vielleicht",
+      "möglicherweise"
+     ],
+     "spec": "ex1a.4 — kann = vielleicht / möglicherweise (beide)"
+    },
+    {
+     "q": "Überall liegt dicker Schnee. Draußen muss es eiskalt sein.",
+     "options": [
+      "bestimmt",
+      "sehr wahrscheinlich",
+      "wahrscheinlich",
+      "vielleicht",
+      "möglicherweise"
+     ],
+     "ok": [
+      "bestimmt"
+     ],
+     "spec": "zusätzlich — muss = bestimmt (99 %)"
+    }
+   ]
+  },
+  {
+   "id": "ga42-u1b",
+   "type": "type",
+   "title": "Vom Adverb zum Modalverb",
+   "instr": "Schreib den Satz mit einem Modalverb statt des Adverbs. vielleicht → kann/könnte, vermutlich → dürfte, bestimmt → muss.",
+   "commas": true,
+   "source": {
+    "chapter": 42,
+    "exercise": "1b"
+   },
+   "items": [
+    {
+     "q": "Sie ist vielleicht noch beim Arzt.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie könnte noch beim Arzt sein",
+      "Sie kann noch beim Arzt sein",
+      "Sie mag noch beim Arzt sein"
+     ],
+     "bad": [
+      "Sie muss noch beim Arzt sein",
+      "Sie könnte noch beim Arzt"
+     ],
+     "spec": "ex1b.1 — vielleicht → könnte/kann (mag)"
+    },
+    {
+     "q": "Die Reparatur dauert vermutlich zwei Stunden.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Reparatur dürfte zwei Stunden dauern"
+     ],
+     "bad": [
+      "Die Reparatur darf zwei Stunden dauern",
+      "Die Reparatur dürfte dauern zwei Stunden"
+     ],
+     "spec": "ex1b.2 — vermutlich → dürfte"
+    },
+    {
+     "q": "Die Brille liegt bestimmt im Auto.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Brille muss im Auto liegen"
+     ],
+     "bad": [
+      "Die Brille müsste im Auto liegen",
+      "Die Brille muss liegen im Auto"
+     ],
+     "spec": "ex1b.3 — bestimmt → muss"
+    },
+    {
+     "q": "Pass auf! Du verbrennst dich vielleicht an der Kanne.",
+     "pre": "Pass auf!",
+     "end": ".",
+     "ok": [
+      "Du könntest dich an der Kanne verbrennen",
+      "Du kannst dich an der Kanne verbrennen"
+     ],
+     "bad": [
+      "Du musst dich an der Kanne verbrennen",
+      "Du könntest an der Kanne dich verbrennen"
+     ],
+     "spec": "ex1b.4 — Warnung: vielleicht → könntest/kannst, Reflexivpronomen"
+    }
+   ]
+  },
+  {
+   "id": "ga42-u2",
+   "type": "type",
+   "title": "Prognosen für Bus und Bahn",
+   "instr": "Ein Bericht über den Nahverkehr der Zukunft. Ersetze die Wahrscheinlichkeitsangabe durch ein Modalverb: sehr wahrscheinlich → müsste, wahrscheinlich oder vermutlich → dürfte, vielleicht → kann/könnte. Ergänze den Satz.",
+   "commas": true,
+   "source": {
+    "chapter": 42,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "Bis zum Ende des Jahrzehnts nutzen vermutlich immer mehr Menschen Bus und Bahn.",
+     "pre": "Bis zum Ende des Jahrzehnts",
+     "end": ".",
+     "ok": [
+      "dürften immer mehr Menschen Bus und Bahn nutzen"
+     ],
+     "bad": [
+      "dürfen immer mehr Menschen Bus und Bahn nutzen",
+      "immer mehr Menschen dürften Bus und Bahn nutzen"
+     ],
+     "spec": "ex2.1 — vermutlich → dürften (Plural), Inversion"
+    },
+    {
+     "q": "Die Ticketpreise bleiben wahrscheinlich stabil.",
+     "pre": "Die Ticketpreise",
+     "end": ".",
+     "ok": [
+      "dürften stabil bleiben"
+     ],
+     "bad": [
+      "dürfen stabil bleiben",
+      "müssen stabil bleiben"
+     ],
+     "spec": "ex2.2 — wahrscheinlich → dürften"
+    },
+    {
+     "q": "Kleinere Gemeinden haben vielleicht Schwierigkeiten, genug Personal für die Busse zu finden.",
+     "pre": "Kleinere Gemeinden",
+     "end": ".",
+     "ok": [
+      "könnten Schwierigkeiten haben, genug Personal für die Busse zu finden",
+      "können Schwierigkeiten haben, genug Personal für die Busse zu finden"
+     ],
+     "bad": [
+      "könnten Schwierigkeiten haben genug Personal für die Busse zu finden",
+      "dürften Schwierigkeiten haben, genug Personal für die Busse zu finden"
+     ],
+     "spec": "ex2.3 — vielleicht → können/könnten, Infinitivsatz mit Komma"
+    },
+    {
+     "q": "Der Anteil der Elektrobusse wird wahrscheinlich deutlich zunehmen.",
+     "pre": "Der Anteil der Elektrobusse",
+     "end": ".",
+     "ok": [
+      "dürfte deutlich zunehmen"
+     ],
+     "bad": [
+      "wird deutlich zunehmen dürfen",
+      "dürfte deutlich zunehmen werden"
+     ],
+     "spec": "ex2.4 — werden + wahrscheinlich → dürfte (werden fällt weg)"
+    },
+    {
+     "q": "Laut den Verkehrsplanern sinkt die Zahl der Staus in der Innenstadt bis 2030 sehr wahrscheinlich.",
+     "pre": "Laut den Verkehrsplanern",
+     "end": ".",
+     "ok": [
+      "müsste die Zahl der Staus in der Innenstadt bis 2030 sinken",
+      "müsste bis 2030 die Zahl der Staus in der Innenstadt sinken"
+     ],
+     "bad": [
+      "muss die Zahl der Staus in der Innenstadt bis 2030 sinken",
+      "die Zahl der Staus in der Innenstadt müsste bis 2030 sinken"
+     ],
+     "spec": "ex2.5 — sehr wahrscheinlich → müsste, Inversion nach Laut …"
+    },
+    {
+     "q": "Pendler auf dem Land brauchen wahrscheinlich weiterhin ein Auto.",
+     "pre": "Pendler auf dem Land",
+     "end": ".",
+     "ok": [
+      "dürften weiterhin ein Auto brauchen"
+     ],
+     "bad": [
+      "dürfen weiterhin ein Auto brauchen",
+      "dürften brauchen weiterhin ein Auto"
+     ],
+     "spec": "ex2.6 — wahrscheinlich → dürften"
+    }
+   ]
+  },
+  {
+   "id": "ga42-u3",
+   "type": "type",
+   "title": "Ganz sicher oder nur möglich?",
+   "instr": "Wie sicher ist sich die Person? Schreib die Vermutung (den letzten Teil) als Satz mit kann oder muss.",
+   "commas": true,
+   "source": {
+    "chapter": 42,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "q": "Der Hund bellt wie verrückt. Ich bin mir sicher: Da steht jemand vor der Tür.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Da muss jemand vor der Tür stehen",
+      "Jemand muss vor der Tür stehen",
+      "Es muss jemand vor der Tür stehen"
+     ],
+     "bad": [
+      "Da kann jemand vor der Tür stehen",
+      "Da muss jemand vor der Tür steht"
+     ],
+     "spec": "ex3.1 — Indiz + sicher → muss"
+    },
+    {
+     "q": "Ganz sicher bin ich mir nicht, aber ich glaube, dass das Konzert bis Mitternacht dauert.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Konzert kann bis Mitternacht dauern"
+     ],
+     "bad": [
+      "Das Konzert muss bis Mitternacht dauern",
+      "Das Konzert kann dauern bis Mitternacht"
+     ],
+     "spec": "ex3.2 — ich glaube (unsicher) → kann"
+    },
+    {
+     "q": "Bei Lisa geht niemand ans Telefon. Sie ist bestimmt schon beim Training.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie muss schon beim Training sein"
+     ],
+     "bad": [
+      "Sie kann schon beim Training sein",
+      "Sie muss schon beim Training"
+     ],
+     "spec": "ex3.3 — bestimmt → muss"
+    },
+    {
+     "q": "Es ist möglich, dass die Batterie leer ist.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Batterie kann leer sein"
+     ],
+     "bad": [
+      "Die Batterie muss leer sein",
+      "Die Batterie kann leer ist"
+     ],
+     "spec": "ex3.4 — es ist möglich → kann"
+    },
+    {
+     "q": "Im ganzen Haus ist es dunkel. Ich bin sicher, die Sicherung ist herausgesprungen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Sicherung muss herausgesprungen sein"
+     ],
+     "bad": [
+      "Die Sicherung kann herausgesprungen sein",
+      "Die Sicherung muss herausspringen sein"
+     ],
+     "spec": "ex3.5 — sicher → muss + Infinitiv Perfekt (Zustand)"
+    },
+    {
+     "q": "Die Baustelle bleibt möglicherweise bis zum Sommer.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Baustelle kann bis zum Sommer bleiben"
+     ],
+     "bad": [
+      "Die Baustelle muss bis zum Sommer bleiben",
+      "Die Baustelle kann bleiben bis zum Sommer"
+     ],
+     "spec": "ex3.6 — möglicherweise → kann"
+    }
+   ]
+  },
+  {
+   "id": "ga42-u4",
+   "type": "select",
+   "title": "müssen: Notwendigkeit oder Vermutung?",
+   "instr": "Lies beide Sätze. Welche Bedeutung hat müssen hier?",
+   "source": {
+    "chapter": 42,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "Das muss der Postbote sein. Ich habe gerade die Klingel gehört.",
+     "options": [
+      "Notwendigkeit",
+      "Vermutung"
+     ],
+     "ok": [
+      "Vermutung"
+     ],
+     "spec": "ex4 — muss + Indiz = Vermutung"
+    },
+    {
+     "q": "Du musst sofort zurückrufen. Der Kunde wartet auf deine Antwort.",
+     "options": [
+      "Notwendigkeit",
+      "Vermutung"
+     ],
+     "ok": [
+      "Notwendigkeit"
+     ],
+     "spec": "ex4 — muss = Notwendigkeit"
+    },
+    {
+     "q": "Wenn ich jeden Tag zwei Stunden pendeln müsste, würde ich umziehen.",
+     "options": [
+      "Notwendigkeit",
+      "Vermutung"
+     ],
+     "ok": [
+      "Notwendigkeit"
+     ],
+     "spec": "ex4 — müsste im irrealen Bedingungssatz = Notwendigkeit"
+    },
+    {
+     "q": "Er müsste jetzt schon in Rom sein. Sein Flug ist vor drei Stunden gestartet.",
+     "options": [
+      "Notwendigkeit",
+      "Vermutung"
+     ],
+     "ok": [
+      "Vermutung"
+     ],
+     "spec": "ex4 — müsste + Begründung = Vermutung"
+    },
+    {
+     "q": "Die Unterlagen müssen spätestens am Freitag beim Amt sein, sonst verfällt der Antrag.",
+     "options": [
+      "Notwendigkeit",
+      "Vermutung"
+     ],
+     "ok": [
+      "Notwendigkeit"
+     ],
+     "spec": "ex4 — muss als Frist/Bedingung = Notwendigkeit"
+    },
+    {
+     "q": "Draußen muss es sehr stürmisch sein. Die Bäume biegen sich.",
+     "options": [
+      "Notwendigkeit",
+      "Vermutung"
+     ],
+     "ok": [
+      "Vermutung"
+     ],
+     "spec": "ex4 — muss + Indiz = Vermutung"
+    }
+   ]
+  },
+  {
+   "id": "ga42-u5",
+   "type": "select",
+   "title": "können: Fähigkeit oder Vermutung?",
+   "instr": "Lies beide Sätze. Bezeichnet können eine Fähigkeit oder Möglichkeit (Grundbedeutung) oder eine Vermutung?",
+   "source": {
+    "chapter": 42,
+    "exercise": "5"
+   },
+   "items": [
+    {
+     "q": "Sie kann uns morgen zum Flughafen fahren. Sie hat jetzt einen Führerschein.",
+     "options": [
+      "Fähigkeit / Möglichkeit",
+      "Vermutung"
+     ],
+     "ok": [
+      "Fähigkeit / Möglichkeit"
+     ],
+     "spec": "ex5 — kann = Fähigkeit/Möglichkeit"
+    },
+    {
+     "q": "Sie kann schon zu Hause sein. In ihrer Wohnung brennt Licht.",
+     "options": [
+      "Fähigkeit / Möglichkeit",
+      "Vermutung"
+     ],
+     "ok": [
+      "Vermutung"
+     ],
+     "spec": "ex5 — kann + Indiz = Vermutung"
+    },
+    {
+     "q": "Er könnte gerade in einer Besprechung sein. Er geht nicht ans Telefon.",
+     "options": [
+      "Fähigkeit / Möglichkeit",
+      "Vermutung"
+     ],
+     "ok": [
+      "Vermutung"
+     ],
+     "spec": "ex5 — könnte = Vermutung"
+    },
+    {
+     "q": "Sie könnte das Regal selbst aufbauen, aber ihr fehlt das Werkzeug.",
+     "options": [
+      "Fähigkeit / Möglichkeit",
+      "Vermutung"
+     ],
+     "ok": [
+      "Fähigkeit / Möglichkeit"
+     ],
+     "spec": "ex5 — könnte = Fähigkeit (irreal)"
+    },
+    {
+     "q": "Wenn sie mehr üben würde, könnte sie im Orchester mitspielen. Sie hat großes Talent.",
+     "options": [
+      "Fähigkeit / Möglichkeit",
+      "Vermutung"
+     ],
+     "ok": [
+      "Fähigkeit / Möglichkeit"
+     ],
+     "spec": "ex5 — könnte im Bedingungssatz = Fähigkeit"
+    },
+    {
+     "q": "Sie könnte Musikerin sein. Schau mal, wie vorsichtig sie den Geigenkasten trägt.",
+     "options": [
+      "Fähigkeit / Möglichkeit",
+      "Vermutung"
+     ],
+     "ok": [
+      "Vermutung"
+     ],
+     "spec": "ex5 — könnte + Beobachtung = Vermutung"
+    }
+   ]
+  },
+  {
+   "id": "ga42-u6",
+   "type": "type",
+   "title": "Künstliche Intelligenz im Beruf: Einschätzungen",
+   "instr": "Mach aus jeder Aussage eine Vermutung – entweder mit dürfte oder mit könnte. Wo jemand etwas erwartet (davon ausgehen, annehmen, damit rechnen), nimm dürfte; wo nur eine Möglichkeit genannt wird, nimm könnte. Beginne wie in Klammern.",
+   "commas": true,
+   "source": {
+    "chapter": 42,
+    "exercise": "6"
+   },
+   "items": [
+    {
+     "q": "Fachleute gehen davon aus, dass künstliche Intelligenz in den nächsten Jahren viele Büroabläufe verändert. (Künstliche Intelligenz …)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Künstliche Intelligenz dürfte in den nächsten Jahren viele Büroabläufe verändern",
+      "Künstliche Intelligenz dürfte viele Büroabläufe in den nächsten Jahren verändern"
+     ],
+     "bad": [
+      "Künstliche Intelligenz könnte in den nächsten Jahren viele Büroabläufe verändern",
+      "Künstliche Intelligenz dürfte in den nächsten Jahren viele Büroabläufe verändert"
+     ],
+     "spec": "ex6.1 — davon ausgehen → dürfte"
+    },
+    {
+     "q": "Denkbar ist, dass Computerprogramme bald auch Verträge prüfen. (Bald …)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Bald könnten Computerprogramme auch Verträge prüfen",
+      "Bald könnten auch Computerprogramme Verträge prüfen"
+     ],
+     "bad": [
+      "Bald dürften Computerprogramme auch Verträge prüfen",
+      "Bald Computerprogramme könnten auch Verträge prüfen"
+     ],
+     "spec": "ex6.2 — denkbar (bloße Möglichkeit) → könnten, Inversion"
+    },
+    {
+     "q": "Viele Beobachter nehmen an, dass man diese Entwicklung kaum noch bremsen kann. (Diese Entwicklung …)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Diese Entwicklung dürfte kaum noch zu bremsen sein",
+      "Diese Entwicklung dürfte sich kaum noch bremsen lassen",
+      "Diese Entwicklung dürfte kaum noch gebremst werden können",
+      "Diese Entwicklung dürfte man kaum noch bremsen können"
+     ],
+     "bad": [
+      "Diese Entwicklung könnte kaum noch zu bremsen sein",
+      "Diese Entwicklung dürfte kaum noch bremsen sein"
+     ],
+     "spec": "ex6.3 — annehmen → dürfte + sein zu (passivische Möglichkeit)"
+    },
+    {
+     "q": "Man rechnet damit, dass durch die Automatisierung einige Berufe verschwinden. (Durch die Automatisierung …)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Durch die Automatisierung dürften einige Berufe verschwinden"
+     ],
+     "bad": [
+      "Durch die Automatisierung könnten einige Berufe verschwinden",
+      "Durch die Automatisierung dürfte einige Berufe verschwinden"
+     ],
+     "spec": "ex6.4 — damit rechnen → dürften, Subjekt im Plural"
+    },
+    {
+     "q": "Möglicherweise hat die neue Technik auch große Folgen für die Ausbildung junger Menschen. (Die neue Technik …)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die neue Technik könnte auch große Folgen für die Ausbildung junger Menschen haben",
+      "Die neue Technik könnte auch für die Ausbildung junger Menschen große Folgen haben"
+     ],
+     "bad": [
+      "Die neue Technik dürfte auch große Folgen für die Ausbildung junger Menschen haben",
+      "Die neue Technik könnte auch große Folgen für die Ausbildung junger Menschen hat"
+     ],
+     "spec": "ex6.5 — möglicherweise → könnte"
+    },
+    {
+     "q": "Es besteht die Möglichkeit, die Risiken durch strenge Gesetze zu begrenzen. (Passiv: Die Risiken …)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Risiken könnten durch strenge Gesetze begrenzt werden"
+     ],
+     "bad": [
+      "Die Risiken dürften durch strenge Gesetze begrenzt werden",
+      "Die Risiken könnten durch strenge Gesetze begrenzen"
+     ],
+     "spec": "ex6.6 — Möglichkeit → könnten + Passiv"
+    },
+    {
+     "q": "Einige Fachleute halten es für denkbar, dass Firmen bestimmte Aufgaben komplett an Maschinen abgeben. (Passiv: Bestimmte Aufgaben …)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Bestimmte Aufgaben könnten komplett an Maschinen abgegeben werden",
+      "Bestimmte Aufgaben könnten von Firmen komplett an Maschinen abgegeben werden"
+     ],
+     "bad": [
+      "Bestimmte Aufgaben dürften komplett an Maschinen abgegeben werden",
+      "Bestimmte Aufgaben könnten komplett an Maschinen abgeben werden"
+     ],
+     "spec": "ex6.7 — für denkbar halten → könnten + Passiv"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Sprechen: Wie sicher bist du?",
+  "intro": "Lies die Situation und das Stichwort. Formuliere die Vermutung mit dem passenden Modalverb.",
+  "altLabel": "Lösung",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wo ist Amara? (bestimmt: in der Bibliothek)"
+     ],
+     [
+      "e",
+      "",
+      "muss"
+     ]
+    ],
+    "say": "Sie {v:muss} in der Bibliothek {t:sein}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wann kommt der Zug? (sehr wahrscheinlich: gleich)"
+     ],
+     [
+      "e",
+      "",
+      "müsste"
+     ]
+    ],
+    "say": "Er {v:müsste} gleich {t:kommen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wie teuer ist die Wohnung? (vermutlich: sehr teuer)"
+     ],
+     [
+      "e",
+      "",
+      "dürfte"
+     ]
+    ],
+    "say": "Sie {v:dürfte} sehr teuer {t:sein}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Warum antwortet Kato nicht? (vielleicht: schlafen)"
+     ],
+     [
+      "e",
+      "",
+      "könnte"
+     ]
+    ],
+    "say": "Er {v:könnte} {t:schlafen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Alle haben nasse Jacken. (sicher: es regnet)"
+     ],
+     [
+      "e",
+      "",
+      "muss"
+     ]
+    ],
+    "say": "Es {v:muss} {t:regnen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Der Laptop startet nicht. (möglicherweise: Akku leer)"
+     ],
+     [
+      "e",
+      "",
+      "kann"
+     ]
+    ],
+    "say": "Der Akku {v:kann} leer {t:sein}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wird das Spiel spannend? (wahrscheinlich ja)"
+     ],
+     [
+      "e",
+      "",
+      "dürfte"
+     ]
+    ],
+    "say": "Das Spiel {v:dürfte} spannend {t:werden}."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 42,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5"
+  ]
+ }
+}

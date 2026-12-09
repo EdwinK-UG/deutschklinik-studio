@@ -1,0 +1,805 @@
+{
+ "chapter": 17,
+ "lines": {
+  "e01": {
+   "who": "elisa",
+   "text": "Max spielt auf der Wiese. Und da kommt ein Hund!",
+   "audio": "audio/e01.mp3",
+   "hash": "0c15fa85e64afc59"
+  },
+  "m01": {
+   "who": "max",
+   "text": "Oh! Ich sehe {a:den Hund}!",
+   "audio": "audio/m01.mp3",
+   "hash": "083720532d4e538c"
+  },
+  "e02": {
+   "who": "elisa",
+   "text": "{n:Max} sieht {a:den Hund}. Wer sieht? Max – das Subjekt, im Nominativ. Wen sieht Max? Den Hund – das Objekt, im Akkusativ.",
+   "audio": "audio/e02.mp3",
+   "hash": "4a123b3985085fcf"
+  },
+  "e03": {
+   "who": "elisa",
+   "text": "Im Akkusativ ändert sich nur ein Artikel: der von maskulinen Nomen.",
+   "audio": "audio/e03.mp3",
+   "hash": "3f083a2c74daa446"
+  },
+  "m02": {
+   "who": "max",
+   "text": "Ich sehe {a:den Hund} …",
+   "audio": "audio/m02.mp3",
+   "hash": "1bfd48d75520cae9"
+  },
+  "m03": {
+   "who": "max",
+   "text": "… {a:das Lamm} …",
+   "audio": "audio/m03.mp3",
+   "hash": "795ba1b58f961b55"
+  },
+  "m04": {
+   "who": "max",
+   "text": "… {a:die Katze} …",
+   "audio": "audio/m04.mp3",
+   "hash": "7bb6a0a0d712e867"
+  },
+  "m05": {
+   "who": "max",
+   "text": "… und {a:die Vögel}!",
+   "audio": "audio/m05.mp3",
+   "hash": "11b0bb1bad5d8942"
+  },
+  "e04": {
+   "who": "elisa",
+   "text": "Aus der wird {a:den}. Das, die und die im Plural bleiben gleich. Genauso: ein wird {a:einen}, kein wird {a:keinen}, mein wird {a:meinen}.",
+   "audio": "audio/e04.mp3",
+   "hash": "dea2fbc67e7e5b35"
+  },
+  "m06": {
+   "who": "max",
+   "text": "Hol den Ball!",
+   "audio": "audio/m06.mp3",
+   "hash": "e93c5e74ac578730"
+  },
+  "e05": {
+   "who": "elisa",
+   "text": "{n:Der Hund} jagt {a:den Ball}.",
+   "audio": "audio/e05.mp3",
+   "hash": "f1571c85ac9d19be"
+  },
+  "e06": {
+   "who": "elisa",
+   "text": "Jetzt steht der Ball vorne: {a:Den Ball} jagt {n:der Hund}. Wer jagt? Immer noch der Hund!",
+   "audio": "audio/e06.mp3",
+   "hash": "6f560d021aea6432"
+  },
+  "e07": {
+   "who": "elisa",
+   "text": "Aber jetzt: {n:Der Ball} jagt {a:den Hund}!",
+   "audio": "audio/e07.mp3",
+   "hash": "56a4ab57da6de5c1"
+  },
+  "m07": {
+   "who": "max",
+   "text": "Hahaha! Der Ball jagt den Hund!",
+   "audio": "audio/m07.mp3",
+   "hash": "dd8d3ac3857e5d70"
+  },
+  "e08": {
+   "who": "elisa",
+   "text": "Bei maskulinen Nomen zeigt der Artikel, wer was macht – nicht die Position im Satz.",
+   "audio": "audio/e08.mp3",
+   "hash": "aa738d3fcf8be2fa"
+  },
+  "e09": {
+   "who": "elisa",
+   "text": "Bei Personen fragst du: Wer? – das Subjekt. Und: Wen? – das Objekt.",
+   "audio": "audio/e09.mp3",
+   "hash": "a3eeb11fa26a9d5f"
+  },
+  "m08": {
+   "who": "max",
+   "text": "Wen sieht der Hund? Mich!",
+   "audio": "audio/m08.mp3",
+   "hash": "dfd6d3698ed854a3"
+  },
+  "e10": {
+   "who": "elisa",
+   "text": "Bei Sachen fragst du immer: Was?",
+   "audio": "audio/e10.mp3",
+   "hash": "70926e42a03b1f8e"
+  },
+  "m09": {
+   "who": "max",
+   "text": "Was hat der Hund? {a:Den Ball}!",
+   "audio": "audio/m09.mp3",
+   "hash": "69b90103f72c557f"
+  },
+  "e11": {
+   "who": "elisa",
+   "text": "Akkusativ? Schau nur auf maskulin. Jetzt bist du dran: Lass die Tiere spielen!",
+   "audio": "audio/e11.mp3",
+   "hash": "9c80e27e285ca3af"
+  },
+  "p01": {
+   "who": "max",
+   "text": "Jetzt du! Die Tiere machen genau, was dein Satz sagt.",
+   "audio": "audio/p01.mp3",
+   "hash": "c0030c97df547368"
+  },
+  "p02": {
+   "who": "max",
+   "text": "Ich packe meinen Rucksack. Hilfst du mir?",
+   "audio": "audio/p02.mp3",
+   "hash": "015a723df0e47778"
+  },
+  "p03": {
+   "who": "max",
+   "text": "Hast du keinen Kalender?",
+   "audio": "audio/p03.mp3",
+   "hash": "05001c053c78357a"
+  },
+  "p04": {
+   "who": "max",
+   "text": "Hast du keine Brille?",
+   "audio": "audio/p04.mp3",
+   "hash": "79e7cad3b2b4506e"
+  },
+  "p05": {
+   "who": "max",
+   "text": "Hast du kein Wörterbuch?",
+   "audio": "audio/p05.mp3",
+   "hash": "40710f863e3fc2da"
+  },
+  "p06": {
+   "who": "max",
+   "text": "Danke! Das war super!",
+   "audio": "audio/p06.mp3",
+   "hash": "ece90008df5fcbab"
+  },
+  "r01": {
+   "who": "max",
+   "text": "Super!",
+   "audio": "audio/r01.mp3",
+   "hash": "07dc6ac8262f1d3b"
+  },
+  "r02": {
+   "who": "max",
+   "text": "Genau!",
+   "audio": "audio/r02.mp3",
+   "hash": "2e168802900fc55c"
+  },
+  "r03": {
+   "who": "max",
+   "text": "Ha! Das ist lustig – aber falsch!",
+   "audio": "audio/r03.mp3",
+   "hash": "db9a32e1528ccbb1"
+  },
+  "r04": {
+   "who": "max",
+   "text": "Hm?",
+   "audio": "audio/r04.mp3",
+   "hash": "593f572d8f2a57d1"
+  }
+ },
+ "strips": {
+  "s1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "sehe",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "s2": [
+   [
+    "Max",
+    "n"
+   ],
+   [
+    "sieht",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "s3": [
+   [
+    "Der Hund",
+    "n",
+    "hund"
+   ],
+   [
+    "jagt",
+    "v"
+   ],
+   [
+    "den Ball",
+    "a",
+    "ball"
+   ]
+  ],
+  "s4": [
+   [
+    "Den Ball",
+    "a",
+    "ball"
+   ],
+   [
+    "jagt",
+    "v"
+   ],
+   [
+    "der Hund",
+    "n",
+    "hund"
+   ]
+  ],
+  "s5": [
+   [
+    "Der Ball",
+    "n",
+    "ball"
+   ],
+   [
+    "jagt",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "s6": [
+   [
+    "Wen",
+    "a"
+   ],
+   [
+    "sieht",
+    "v"
+   ],
+   [
+    "der Hund",
+    "n",
+    "hund"
+   ]
+  ],
+  "s7": [
+   [
+    "Was",
+    "a"
+   ],
+   [
+    "hat",
+    "v"
+   ],
+   [
+    "der Hund",
+    "n",
+    "hund"
+   ]
+  ]
+ },
+ "lamps": [
+  [
+   "maskulin",
+   "der",
+   "den"
+  ],
+  [
+   "neutral",
+   "das",
+   "das"
+  ],
+  [
+   "feminin",
+   "die",
+   "die"
+  ],
+  [
+   "Plural",
+   "die",
+   "die"
+  ]
+ ],
+ "cards": {
+  "merkTitle": "Merksatz",
+  "merk": "Akkusativ? Schau nur auf maskulin: der → {a:den}, ein → {a:einen}, kein → {a:keinen}, mein → {a:meinen}.",
+  "nur": "nur maskulin: der → {a:den}",
+  "ein": "ein → {a:einen} · kein → {a:keinen} · mein → {a:meinen}",
+  "wer": "Wer? → {n:Subjekt} (Person)",
+  "wen": "Wen? → {a:Objekt} (Person)",
+  "was": "Was? → Sache"
+ },
+ "names": {
+  "dog": {
+   "n": "der Hund",
+   "a": "den Hund"
+  },
+  "ball": {
+   "n": "der Ball",
+   "a": "den Ball"
+  },
+  "cat": {
+   "n": "die Katze",
+   "a": "die Katze"
+  }
+ },
+ "why": {
+  "v_2": "Das Verb steht auf Position 2.",
+  "two_n": "Zweimal Nominativ – wer jagt hier wen? Nur einer ist das Subjekt.",
+  "no_n": "Kein Nominativ – wer jagt denn? Ein Tier braucht der oder die.",
+  "same": "Ein Tier jagt sich nicht selbst.",
+  "folge": "Dein Satz sagt: {n} jagt {a}. Schau auf die Artikel!",
+  "form": "Maskulin im Akkusativ: der → den. Das und die bleiben gleich.",
+  "caps": "Fast! Schau auf die großen und kleinen Buchstaben.",
+  "type": "Schau auf das Nomen: maskulin, neutral, feminin oder Plural?",
+  "first": "Fang mit dem großen Wort an – so steht es in der Aufgabe."
+ },
+ "parts": {
+  "regie": "Bau den Satz. Die Tiere machen genau, was dein Satz sagt!",
+  "choice": "Ergänze den Artikel im Akkusativ: den, das oder die.",
+  "type": "Antworte mit Doch. Schreib nur Artikel und Nomen."
+ },
+ "practice": [
+  {
+   "part": "regie",
+   "kind": "regie",
+   "src": "film",
+   "cue": "Lass den Hund den Ball jagen!",
+   "want": [
+    "dog",
+    "ball"
+   ],
+   "slots": 3,
+   "tiles": [
+    {
+     "w": "der Hund",
+     "who": "dog",
+     "c": "n"
+    },
+    {
+     "w": "den Hund",
+     "who": "dog",
+     "c": "a"
+    },
+    {
+     "w": "der Ball",
+     "who": "ball",
+     "c": "n"
+    },
+    {
+     "w": "den Ball",
+     "who": "ball",
+     "c": "a"
+    },
+    {
+     "w": "jagt",
+     "v": 1
+    }
+   ],
+   "ok": [
+    "Der Hund jagt den Ball"
+   ]
+  },
+  {
+   "part": "regie",
+   "kind": "regie",
+   "src": "film",
+   "cue": "Lass die Katze den Hund jagen!",
+   "want": [
+    "cat",
+    "dog"
+   ],
+   "slots": 3,
+   "tiles": [
+    {
+     "w": "die Katze",
+     "who": "cat",
+     "c": "?"
+    },
+    {
+     "w": "der Hund",
+     "who": "dog",
+     "c": "n"
+    },
+    {
+     "w": "den Hund",
+     "who": "dog",
+     "c": "a"
+    },
+    {
+     "w": "jagt",
+     "v": 1
+    }
+   ],
+   "ok": [
+    "Die Katze jagt den Hund"
+   ]
+  },
+  {
+   "part": "regie",
+   "kind": "regie",
+   "src": "film",
+   "cue": "Lass den Hund die Katze jagen – aber fang mit „Die Katze“ an!",
+   "want": [
+    "dog",
+    "cat"
+   ],
+   "slots": 3,
+   "first": 0,
+   "tiles": [
+    {
+     "w": "Die Katze",
+     "who": "cat",
+     "c": "?"
+    },
+    {
+     "w": "der Hund",
+     "who": "dog",
+     "c": "n"
+    },
+    {
+     "w": "den Hund",
+     "who": "dog",
+     "c": "a"
+    },
+    {
+     "w": "jagt",
+     "v": 1
+    }
+   ],
+   "ok": [
+    "Die Katze jagt der Hund"
+   ]
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.1",
+   "thing": "schlafsack",
+   "q": "Max packt ___ Schlafsack ein. (der)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 0,
+   "why": {
+    "1": "das passt zu neutralen Nomen. Schlafsack ist maskulin: der → den.",
+    "2": "die passt zu feminin und Plural. Schlafsack ist maskulin: der → den."
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.1",
+   "thing": "zelt",
+   "q": "Max packt ___ Zelt ein. (das)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 1,
+   "why": {
+    "0": "Nur maskulin wird zu den. Zelt ist neutral: das bleibt das.",
+    "2": "Zelt ist neutral: das bleibt das."
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.1",
+   "thing": "taschenlampe",
+   "q": "Er nimmt auch ___ Taschenlampe mit. (die)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 2,
+   "why": {
+    "0": "Nur maskulin wird zu den. Taschenlampe ist feminin: die bleibt die.",
+    "1": "Taschenlampe ist feminin: die bleibt die."
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.2",
+   "thing": "schuhe",
+   "q": "Dann packt er ___ Wanderschuhe ein. (Pl.)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 2,
+   "why": {
+    "0": "Plural: die bleibt die – auch im Akkusativ.",
+    "1": "Plural: die bleibt die."
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.1",
+   "ask": "p03",
+   "pre": "Doch, ich habe",
+   "ok": [
+    "einen Kalender"
+   ],
+   "end": ".",
+   "chips": [
+    "ein",
+    "einen",
+    "eine",
+    "Kalender"
+   ],
+   "bad": {
+    "ein Kalender": "Kalender ist maskulin: ein → einen.",
+    "keinen Kalender": "Doch heißt: Ich habe einen! Ohne kein."
+   },
+   "hint": "maskulin: ein → {a:einen}"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.3",
+   "ask": "p04",
+   "pre": "Doch, ich habe",
+   "ok": [
+    "eine Brille"
+   ],
+   "end": ".",
+   "chips": [
+    "ein",
+    "einen",
+    "eine",
+    "Brille"
+   ],
+   "bad": {
+    "einen Brille": "Brille ist feminin: eine bleibt eine.",
+    "ein Brille": "Brille ist feminin: eine Brille."
+   },
+   "hint": "feminin: {a:eine} bleibt eine"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.7",
+   "ask": "p05",
+   "pre": "Doch, ich habe",
+   "ok": [
+    "ein Wörterbuch"
+   ],
+   "end": ".",
+   "chips": [
+    "ein",
+    "einen",
+    "eine",
+    "Wörterbuch"
+   ],
+   "bad": {
+    "einen Wörterbuch": "Wörterbuch ist neutral: ein bleibt ein.",
+    "eine Wörterbuch": "Wörterbuch ist neutral: ein Wörterbuch."
+   },
+   "hint": "neutral: {a:ein} bleibt ein"
+  }
+ ],
+ "boards": {
+  "e02": {
+   "items": [
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "Wer sieht",
+       "mark": "Max",
+       "label": "Wer? · Subjekt"
+      },
+      {
+       "at": "Wen sieht",
+       "mark": "hund",
+       "label": "Wen? · Objekt"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "Akkusativ: nur maskulin",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "der",
+        "→ {a:den}"
+       ],
+       "at": "der wird"
+      },
+      {
+       "c": [
+        "das · die · die",
+        "bleiben gleich"
+       ],
+       "at": "Das, die"
+      },
+      {
+       "c": [
+        "ein",
+        "→ {a:einen}"
+       ],
+       "at": "ein wird"
+      },
+      {
+       "c": [
+        "kein",
+        "→ {a:keinen}"
+       ],
+       "at": "kein wird"
+      },
+      {
+       "c": [
+        "mein",
+        "→ {a:meinen}"
+       ],
+       "at": "mein wird"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "items": [
+    {
+     "strip": "s3",
+     "steps": [
+      {
+       "at": "Hund",
+       "mark": "hund",
+       "label": "Subjekt"
+      },
+      {
+       "at": "Ball",
+       "mark": "ball",
+       "label": "Objekt"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "items": [
+    {
+     "strip": "s4",
+     "steps": [
+      {
+       "at": "Den Ball",
+       "mark": "ball",
+       "label": "Objekt · vorne"
+      },
+      {
+       "at": "Wer jagt",
+       "mark": "hund",
+       "label": "Subjekt · jagt"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "items": [
+    {
+     "strip": "s5",
+     "steps": [
+      {
+       "at": "Der Ball",
+       "mark": "ball",
+       "label": "Subjekt"
+      },
+      {
+       "at": "den Hund",
+       "mark": "hund",
+       "label": "Objekt"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "Der Artikel zeigt, wer jagt",
+   "items": [
+    {
+     "strip": "s3",
+     "steps": [
+      {
+       "at": "Artikel",
+       "mark": "hund",
+       "label": "der = Subjekt"
+      }
+     ]
+    },
+    {
+     "strip": "s4",
+     "steps": [
+      {
+       "at": "nicht die Position",
+       "mark": "hund",
+       "label": "der = Subjekt"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Wer? → Subjekt",
+       "at": "Wer?",
+       "c": "n"
+      },
+      {
+       "t": "Wen? → Objekt",
+       "at": "Wen?",
+       "c": "a"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Wer? → Subjekt",
+       "c": "n"
+      },
+      {
+       "t": "Wen? → Objekt",
+       "c": "a"
+      },
+      {
+       "t": "Was? → Sache",
+       "at": "Was?"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "Merksatz",
+   "items": [
+    {
+     "strip": "s3",
+     "steps": [
+      {
+       "at": "maskulin",
+       "mark": "ball",
+       "label": "der → den"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "level": "A1",
+ "title": "Wer jagt wen?"
+}

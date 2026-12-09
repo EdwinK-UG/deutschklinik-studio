@@ -1,0 +1,1756 @@
+{
+ "n": 26,
+ "level": "A1",
+ "title": "Vergangenes erzählen: haben + Partizip",
+ "kicker": "Ich habe Pizza gemacht.",
+ "intro": "Was war gestern, letzte Woche, vor einem Jahr? Beim Erzählen nimmt man meistens das <b>Perfekt</b>. Fast alle Verben bilden es mit <b>haben</b> + <b>Partizip</b>: haben steht auf Position 2, das Partizip ganz am Ende.",
+ "hero": "Gestern {v:habe} ich Pizza {t:gemacht}.",
+ "lemmas": {
+  "gemacht": "machen",
+  "gearbeitet": "arbeiten",
+  "gegessen": "essen",
+  "gesehen": "sehen",
+  "gelesen": "lesen",
+  "gelernt": "lernen",
+  "geschrieben": "schreiben",
+  "getrunken": "trinken",
+  "gekauft": "kaufen",
+  "gekocht": "kochen",
+  "gespielt": "spielen",
+  "gehört": "hören",
+  "bestellt": "bestellen",
+  "gefunden": "finden",
+  "gemalt": "malen",
+  "vergessen": "vergessen",
+  "gesucht": "suchen",
+  "besucht": "besuchen",
+  "getestet": "testen",
+  "geredet": "reden",
+  "bezahlt": "bezahlen",
+  "gesagt": "sagen",
+  "benutzt": "benutzen",
+  "kennengelernt": "kennenlernen",
+  "gebeten": "bitten",
+  "getragen": "tragen",
+  "erzählt": "erzählen",
+  "geschlafen": "schlafen",
+  "gesprochen": "sprechen",
+  "genommen": "nehmen",
+  "geholfen": "helfen",
+  "telefoniert": "telefonieren",
+  "fotografiert": "fotografieren",
+  "getanzt": "tanzen",
+  "gelacht": "lachen",
+  "geputzt": "putzen",
+  "gebacken": "backen",
+  "gezeigt": "zeigen",
+  "unterschrieben": "unterschreiben",
+  "angerufen": "anrufen",
+  "gewaschen": "waschen",
+  "gesungen": "singen",
+  "gebracht": "bringen",
+  "gewartet": "warten",
+  "geantwortet": "antworten",
+  "geöffnet": "öffnen",
+  "habe": "haben",
+  "hast": "haben",
+  "hat": "haben",
+  "habt": "haben"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Heute oder schon vorbei?",
+   "head": [
+    "",
+    "Präsens: jetzt, heute",
+    "Perfekt: vorbei"
+   ],
+   "rows": [
+    [
+     "Frage",
+     "Was {v:machst} du heute?",
+     "Was {v:hast} du am Samstag {t:gemacht}?"
+    ],
+    [
+     "Arbeit",
+     "Heute {v:arbeite} ich zu Hause.",
+     "Am Samstag {v:habe} ich im Laden {t:gearbeitet}."
+    ],
+    [
+     "Essen",
+     "Ich {v:koche} Bohnen mit Reis.",
+     "Mittags {v:habe} ich nur einen Apfel {t:gegessen}."
+    ],
+    [
+     "Freizeit",
+     "Am Abend {v:spiele} ich Gitarre.",
+     "Am Abend {v:habe} ich eine Serie {t:gesehen}."
+    ],
+    [
+     "Schlaf",
+     "Ich {v:schlafe} heute lange.",
+     "Danach {v:habe} ich sofort {t:geschlafen}."
+    ]
+   ],
+   "foot": "Links: Das passiert jetzt. Rechts: Das ist schon passiert – Wanjiru erzählt vom Samstag. Zeitwörter helfen: {e:heute}, {e:jetzt} → Präsens; {e:gestern}, {e:vor drei Tagen} → Perfekt."
+  },
+  {
+   "type": "cards",
+   "title": "Diese Wörter zeigen die Zeit",
+   "min": "13rem",
+   "items": [
+    {
+     "t": "Jetzt → Präsens",
+     "k": "n",
+     "icon": "clock",
+     "p": "jetzt · heute · gerade · im Moment",
+     "ex": "Jetzt {v:trinke} ich einen Tee."
+    },
+    {
+     "t": "Vorbei → Perfekt",
+     "k": "ac",
+     "icon": "history",
+     "p": "vor zehn Minuten · vor einer Stunde · gestern · vorgestern · letzte Woche · vor drei Monaten · vor vielen Jahren",
+     "ex": "Vor einer Stunde {v:habe} ich Tee {t:getrunken}."
+    }
+   ]
+  },
+  {
+   "type": "merk",
+   "text": "Über Vergangenes spricht man meistens im Perfekt – und die meisten Verben brauchen dafür {v:haben} + {t:Partizip}."
+  },
+  {
+   "type": "conj",
+   "title": "haben + Partizip",
+   "intro": "Nur <b>haben</b> ändert sich. Das Partizip bleibt immer gleich.",
+   "verbs": {
+    "kaufen": {
+     "f": [
+      "habe … {e:gekauft}",
+      "hast … {e:gekauft}",
+      "hat … {e:gekauft}",
+      "haben … {e:gekauft}",
+      "habt … {e:gekauft}",
+      "haben … {e:gekauft}"
+     ],
+     "n": "Regelmäßig: ge- + Stamm + -t."
+    },
+    "essen": {
+     "f": [
+      "habe … {e:gegessen}",
+      "hast … {e:gegessen}",
+      "hat … {e:gegessen}",
+      "haben … {e:gegessen}",
+      "habt … {e:gegessen}",
+      "haben … {e:gegessen}"
+     ],
+     "n": "Unregelmäßig: ge- + Stamm + -en."
+    }
+   }
+  },
+  {
+   "type": "slots",
+   "title": "Die Satzklammer: haben vorn, Partizip am Ende",
+   "rows": [
+    [
+     [
+      "Ich",
+      "n",
+      "Position 1"
+     ],
+     [
+      "habe",
+      "v",
+      "Position 2 · haben"
+     ],
+     [
+      "drei Stunden",
+      "x",
+      "Mitte"
+     ],
+     [
+      "gelernt",
+      "vt",
+      "Ende · Partizip"
+     ]
+    ],
+    [
+     [
+      "Danach",
+      "x",
+      "Position 1"
+     ],
+     [
+      "habe",
+      "v",
+      "Position 2 · haben"
+     ],
+     [
+      "ich eine Pause",
+      "x",
+      "Subjekt nach dem Verb"
+     ],
+     [
+      "gemacht",
+      "vt",
+      "Ende · Partizip"
+     ]
+    ],
+    [
+     [
+      "Wen",
+      "q",
+      "Position 1 · W-Wort"
+     ],
+     [
+      "hast",
+      "v",
+      "Position 2 · haben"
+     ],
+     [
+      "du im Bus",
+      "x",
+      "Mitte"
+     ],
+     [
+      "getroffen",
+      "vt",
+      "Ende · Partizip"
+     ]
+    ],
+    [
+     [
+      "Habt",
+      "v",
+      "Position 1 · haben"
+     ],
+     [
+      "ihr den Brief",
+      "x",
+      "Mitte"
+     ],
+     [
+      "gelesen",
+      "vt",
+      "Ende · Partizip"
+     ]
+    ],
+    [
+     [
+      "Ich",
+      "n",
+      "Position 1"
+     ],
+     [
+      "habe",
+      "v",
+      "Position 2"
+     ],
+     [
+      "die Frage nicht",
+      "x",
+      "nicht vor dem Partizip"
+     ],
+     [
+      "verstanden",
+      "vt",
+      "Ende · Partizip"
+     ]
+    ]
+   ],
+   "note": "In Aussagen und W-Fragen steht <b>haben</b> auf Position 2 – auch wenn ein Zeitwort wie <i>danach</i> vorn steht. Dann kommt das Subjekt direkt nach haben. Nur in Ja/Nein-Fragen steht haben auf Position 1. Das Partizip steht immer am Ende."
+  },
+  {
+   "type": "grid",
+   "title": "Wichtige Partizipien aus diesem Kapitel",
+   "head": [
+    "Typ",
+    "Infinitiv → Partizip"
+   ],
+   "rows": [
+    [
+     "regelmäßig: ge- … -t",
+     "fragen → {e:ge}frag{e:t} · sagen → {e:ge}sag{e:t} · kaufen → {e:ge}kauf{e:t} · spielen → {e:ge}spiel{e:t}"
+    ],
+    [
+     "Stamm auf -t/-d: ge- … -et",
+     "arbeiten → {e:ge}arbeit{e:et} · testen → {e:ge}test{e:et} · reden → {e:ge}red{e:et}"
+    ],
+    [
+     "unregelmäßig: ge- … -en",
+     "lesen → {e:ge}les{e:en} · essen → {e:ge}gess{e:en} · schlafen → {e:ge}schlaf{e:en} · treffen → {e:ge}troff{e:en} · trinken → {e:ge}trunk{e:en} · schreiben → {e:ge}schrieb{e:en}"
+    ],
+    [
+     "ohne ge-: -ieren, be-, er-, ver-",
+     "telefonieren → telefonier{e:t} · bezahlen → bezahl{e:t} · erzählen → erzähl{e:t} · verstehen → verstand{e:en}"
+    ],
+    [
+     "trennbar: ge in der Mitte",
+     "kennenlernen → kennen{e:ge}lern{e:t} · wiedersehen → wieder{e:ge}seh{e:en}"
+    ]
+   ],
+   "foot": "Unregelmäßige Partizipien lernst du am besten zusammen mit dem Infinitiv. Alle Regeln zum Partizip findest du in Kapitel 28."
+  },
+  {
+   "type": "note",
+   "title": "Nicht alle Verben nehmen haben",
+   "text": "Einige Verben bilden das Perfekt mit sein, zum Beispiel fahren, gehen, kommen und einschlafen: Ich {v:bin} nach Hause {t:gegangen}. Mehr dazu in Kapitel 27. Bei sein und haben selbst sagt man in der Vergangenheit meistens war und hatte (Kapitel 25 und 30)."
+  }
+ ],
+ "examples": [
+  "Ich {v:habe} gestern drei Stunden {t:gelernt}.",
+  "Was {v:hast} du am Wochenende {t:gekocht}?",
+  "Danach {v:haben} wir lange {t:geredet}.",
+  "{v:Habt} ihr die Nachricht {t:gelesen}?",
+  "Kato {v:hat} vor zwei Jahren Deutsch {t:gelernt}.",
+  "Ich {v:habe} die Hausaufgabe nicht {t:verstanden}.",
+  "Wann {v:haben} Sie das Paket {t:bekommen}?"
+ ],
+ "exercises": [
+  {
+   "id": "u2",
+   "type": "choice",
+   "title": "haben und Partizip",
+   "instr": "Wähle die richtige Form von haben – und, wo es eine zweite Lücke gibt, das richtige Partizip.",
+   "source": {
+    "chapter": 26,
+    "exercise": "1"
+   },
+   "items": [
+    "Ich ((habe|hat|hast)) heute Morgen Brot ((gebacken|backen|gebackt)).",
+    "((Hast|Habt|Hat)) du die Nachricht von Wanjiru gelesen?",
+    "Kato ((hat|habe|haben)) den ganzen Tag im Garten ((gearbeitet|gearbeit|arbeitet)).",
+    "Wir ((haben|habt|hat)) am Abend Karten gespielt.",
+    "Was ((habt|haben|hast)) ihr im Urlaub ((fotografiert|gefotografiert|fotografieren))?",
+    "Frau Okafor, ((haben|hat|habt)) Sie das Formular schon unterschrieben?",
+    "Die Kinder ((haben|hat|habt)) im Kino laut ((gelacht|gelachen|lachen)).",
+    "Lena ((hat|haben|hast)) gestern ihre Tante angerufen."
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "order",
+   "title": "Sätze bauen",
+   "instr": "Bring die Wörter in die richtige Reihenfolge: haben auf Position 2 (bei Ja/Nein-Fragen auf Position 1), das Partizip ans Ende.",
+   "source": {
+    "chapter": 26,
+    "exercise": "1"
+   },
+   "items": [
+    {
+     "tiles": [
+      "viel",
+      "Jonas",
+      "letzte Woche",
+      "gearbeitet",
+      "hat"
+     ],
+     "end": ".",
+     "ok": [
+      "Jonas hat letzte Woche viel gearbeitet"
+     ],
+     "spec": "ex1.1 — Aussage, Subjekt vorn, Zeitangabe im Mittelfeld"
+    },
+    {
+     "tiles": [
+      "gekauft",
+      "Ich",
+      "habe",
+      "die Fahrkarte",
+      "nicht"
+     ],
+     "end": ".",
+     "ok": [
+      "Ich habe die Fahrkarte nicht gekauft"
+     ],
+     "spec": "ex1.2 — Negation nicht vor dem Partizip"
+    },
+    {
+     "tiles": [
+      "Was",
+      "ihr",
+      "gegessen",
+      "im Café",
+      "habt"
+     ],
+     "end": "?",
+     "ok": [
+      "Was habt ihr im Café gegessen"
+     ],
+     "spec": "ex1.3 — W-Frage, haben Position 2"
+    },
+    {
+     "tiles": [
+      "du",
+      "Hast",
+      "gehört",
+      "schon das neue Lied"
+     ],
+     "end": "?",
+     "ok": [
+      "Hast du schon das neue Lied gehört"
+     ],
+     "spec": "ex1.4 — Ja/Nein-Frage, haben Position 1"
+    },
+    {
+     "tiles": [
+      "bestellt",
+      "das Taxi",
+      "Sie",
+      "Haben"
+     ],
+     "end": "?",
+     "ok": [
+      "Haben Sie das Taxi bestellt"
+     ],
+     "spec": "ex1.5 — Ja/Nein-Frage mit Sie"
+    },
+    {
+     "tiles": [
+      "Die Kinder",
+      "gezeigt",
+      "haben",
+      "uns",
+      "ihre Bilder"
+     ],
+     "end": ".",
+     "ok": [
+      "Die Kinder haben uns ihre Bilder gezeigt"
+     ],
+     "spec": "ex1.6 — zwei Ergänzungen im Mittelfeld"
+    },
+    {
+     "tiles": [
+      "Dann",
+      "wir",
+      "haben",
+      "getanzt",
+      "lange"
+     ],
+     "end": ".",
+     "ok": [
+      "Dann haben wir lange getanzt"
+     ],
+     "spec": "extra — Zeitwort vorn, Subjekt nach haben"
+    },
+    {
+     "tiles": [
+      "Wann",
+      "Sie",
+      "den Brief",
+      "haben",
+      "geschrieben"
+     ],
+     "end": "?",
+     "ok": [
+      "Wann haben Sie den Brief geschrieben"
+     ],
+     "spec": "extra — W-Frage mit Sie"
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "type": "fill",
+   "title": "Wie heißt der Infinitiv?",
+   "instr": "Lies den Satz im Perfekt und schreib den Infinitiv.",
+   "source": {
+    "chapter": 26,
+    "exercise": "2a"
+   },
+   "items": [
+    "Kato hat seiner Mutter eine Karte geschrieben. → [[schreiben]]",
+    "Wir haben im Park Fußball gespielt. → [[spielen]]",
+    "Hast du meinen Schlüssel gefunden? → [[finden]]",
+    "Die Ärztin hat lange mit mir gesprochen. → [[sprechen]]",
+    "Ich habe den Bus um acht genommen. → [[nehmen]]",
+    "Lena und Tom haben zusammen gekocht und gegessen. → [[kochen]] und [[essen]]",
+    "Habt ihr den Nachbarn geholfen? → [[helfen]]",
+    "Ich habe Wanjiru im Deutschkurs kennengelernt. → [[kennenlernen]]",
+    "Er hat die Rechnung schon bezahlt. → [[bezahlen]]"
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "type",
+   "title": "Und heute?",
+   "instr": "Das war früher – und heute ist es genauso. Schreib den Satz im Präsens und beginne mit „Heute“.",
+   "source": {
+    "chapter": 26,
+    "exercise": "2b"
+   },
+   "items": [
+    {
+     "q": "Kato hat seiner Mutter eine Karte geschrieben.",
+     "pre": "Heute",
+     "end": ".",
+     "ok": [
+      "schreibt Kato seiner Mutter eine Karte",
+      "Heute schreibt Kato seiner Mutter eine Karte"
+     ],
+     "bad": [
+      "Kato schreibt seiner Mutter eine Karte",
+      "hat Kato seiner Mutter eine Karte"
+     ],
+     "spec": "ex2b.1 — 3. Sg. regelmäßig, Inversion nach Heute"
+    },
+    {
+     "q": "Wir haben im Park Fußball gespielt.",
+     "pre": "Heute",
+     "end": ".",
+     "ok": [
+      "spielen wir im Park Fußball",
+      "Heute spielen wir im Park Fußball"
+     ],
+     "bad": [
+      "wir spielen im Park Fußball",
+      "hat wir im Park Fußball"
+     ],
+     "spec": "ex2b.2 — 1. Pl."
+    },
+    {
+     "q": "Die Ärztin hat lange mit mir gesprochen.",
+     "pre": "Heute",
+     "end": ".",
+     "ok": [
+      "spricht die Ärztin lange mit mir",
+      "Heute spricht die Ärztin lange mit mir"
+     ],
+     "bad": [
+      "sprecht die Ärztin lange mit mir",
+      "hat die Ärztin lange mit mir"
+     ],
+     "spec": "ex2b.3 — Vokalwechsel e→i"
+    },
+    {
+     "q": "Ich habe den Bus um acht genommen.",
+     "pre": "Heute",
+     "end": ".",
+     "ok": [
+      "nehme ich den Bus um acht",
+      "Heute nehme ich den Bus um acht"
+     ],
+     "bad": [
+      "nimme ich den Bus um acht",
+      "hat ich den Bus um acht"
+     ],
+     "spec": "ex2b.4 — 1. Sg. nehmen"
+    },
+    {
+     "q": "Lena und Tom haben zusammen gekocht und gegessen.",
+     "pre": "Heute",
+     "end": ".",
+     "ok": [
+      "kochen und essen Lena und Tom zusammen",
+      "Heute kochen und essen Lena und Tom zusammen"
+     ],
+     "bad": [
+      "Lena und Tom kochen und essen zusammen",
+      "hat und essen Lena und Tom zusammen"
+     ],
+     "spec": "ex2b.5 — zwei Verben, 3. Pl."
+    },
+    {
+     "q": "Ihr habt den Nachbarn geholfen.",
+     "pre": "Heute",
+     "end": ".",
+     "ok": [
+      "helft ihr den Nachbarn",
+      "Heute helft ihr den Nachbarn"
+     ],
+     "bad": [
+      "hilft ihr den Nachbarn",
+      "hat ihr den Nachbarn"
+     ],
+     "spec": "ex2b.6 — 2. Pl. helfen (kein Vokalwechsel)"
+    },
+    {
+     "q": "Du hast viel Wasser getrunken.",
+     "pre": "Heute",
+     "end": ".",
+     "ok": [
+      "trinkst du viel Wasser",
+      "Heute trinkst du viel Wasser"
+     ],
+     "bad": [
+      "du trinkst viel Wasser",
+      "hat du viel Wasser"
+     ],
+     "spec": "extra — 2. Sg."
+    },
+    {
+     "q": "Sie hat einen Roman gelesen.",
+     "pre": "Heute",
+     "end": ".",
+     "ok": [
+      "liest sie einen Roman",
+      "Heute liest sie einen Roman"
+     ],
+     "bad": [
+      "lest sie einen Roman",
+      "hat sie einen Roman"
+     ],
+     "spec": "extra — 3. Sg. e→ie"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "type",
+   "title": "Antworte mit dem Wortkasten",
+   "instr": "Antworte im Perfekt mit einem ganzen Satz. Nimm ein Wort aus dem Kasten. Beginne mit „Ich“ oder „Wir“.",
+   "source": {
+    "chapter": 26,
+    "exercise": "3"
+   },
+   "bank": [
+    "eine Suppe",
+    "einen Orangensaft",
+    "eine E-Mail",
+    "eine Jacke",
+    "den Schlüssel",
+    "Schach",
+    "ein Hörbuch",
+    "ein Bild"
+   ],
+   "items": [
+    {
+     "q": "Was hast du gekocht?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe eine Suppe gekocht"
+     ],
+     "bad": [
+      "Ich habe eine Suppe kochen",
+      "Ich habe gekocht eine Suppe"
+     ],
+     "spec": "ex3.1 — ich habe + Akk. + Partizip"
+    },
+    {
+     "q": "Was hast du bestellt?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe einen Orangensaft bestellt"
+     ],
+     "bad": [
+      "Ich habe einen Orangensaft gebestellt",
+      "Ich hat einen Orangensaft bestellt"
+     ],
+     "spec": "ex3.2 — Partizip ohne ge- (be-)"
+    },
+    {
+     "q": "Was hast du geschrieben?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe eine E-Mail geschrieben"
+     ],
+     "bad": [
+      "Ich habe eine E-Mail geschreibt",
+      "Ich bin eine E-Mail geschrieben"
+     ],
+     "spec": "ex3.3 — unregelmäßig"
+    },
+    {
+     "q": "Was hast du gekauft?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe eine Jacke gekauft"
+     ],
+     "bad": [
+      "Ich habe gekauft eine Jacke"
+     ],
+     "spec": "ex3.4 — Partizip am Ende"
+    },
+    {
+     "q": "Was hast du nicht gefunden?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe den Schlüssel nicht gefunden"
+     ],
+     "bad": [
+      "Ich habe nicht den Schlüssel gefunden",
+      "Ich habe den Schlüssel gefunden nicht"
+     ],
+     "spec": "ex3.5 — nicht vor dem Partizip"
+    },
+    {
+     "q": "Was habt ihr gespielt?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir haben Schach gespielt"
+     ],
+     "bad": [
+      "Wir habt Schach gespielt",
+      "Ich habe Schach gespielt"
+     ],
+     "spec": "ex3.6 — wir haben"
+    },
+    {
+     "q": "Was hast du gehört?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe ein Hörbuch gehört"
+     ],
+     "bad": [
+      "Ich habe ein Hörbuch gehören"
+     ],
+     "spec": "ex3.7 — regelmäßig"
+    },
+    {
+     "q": "Was habt ihr gemalt?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir haben ein Bild gemalt"
+     ],
+     "bad": [
+      "Wir haben ein Bild gemalen"
+     ],
+     "spec": "extra — wir haben, regelmäßig"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "type",
+   "title": "Amaras Fahrrad",
+   "instr": "Erzähl die Geschichte im Perfekt. Beginne jeden Satz mit dem Subjekt. Die Partizipien: gesucht, geschrieben, besucht, getestet, getrunken, geredet, bezahlt, gesagt, benutzt, gekauft.",
+   "source": {
+    "chapter": 26,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "suchen: Amara • ein gebrauchtes Fahrrad",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Amara hat ein gebrauchtes Fahrrad gesucht"
+     ],
+     "bad": [
+      "Amara hat gesucht ein gebrauchtes Fahrrad",
+      "Amara ist ein gebrauchtes Fahrrad gesucht"
+     ],
+     "spec": "ex4.1 — 3. Sg. hat + Partizip"
+    },
+    {
+     "q": "schreiben: sie • dem Verkäufer eine Nachricht",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie hat dem Verkäufer eine Nachricht geschrieben"
+     ],
+     "bad": [
+      "Sie hat dem Verkäufer eine Nachricht geschreibt"
+     ],
+     "spec": "ex4.2 — unregelmäßig, Dativ + Akkusativ"
+    },
+    {
+     "q": "besuchen: sie • am Sonntag • den Verkäufer",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie hat am Sonntag den Verkäufer besucht",
+      "Sie hat den Verkäufer am Sonntag besucht"
+     ],
+     "bad": [
+      "Sie hat am Sonntag den Verkäufer gebesucht"
+     ],
+     "spec": "ex4.3 — Zeitangabe beweglich, be- ohne ge-"
+    },
+    {
+     "q": "testen: sie • das Fahrrad im Hof",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie hat das Fahrrad im Hof getestet",
+      "Sie hat im Hof das Fahrrad getestet"
+     ],
+     "bad": [
+      "Sie hat das Fahrrad im Hof getestt",
+      "Sie hat das Fahrrad im Hof testet"
+     ],
+     "spec": "ex4.3 — -et nach Stamm auf -t"
+    },
+    {
+     "q": "trinken: sie (Plural) • zusammen einen Tee",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie haben zusammen einen Tee getrunken",
+      "Sie haben einen Tee zusammen getrunken"
+     ],
+     "bad": [
+      "Sie hat zusammen einen Tee getrunken",
+      "Sie haben zusammen einen Tee getrinkt"
+     ],
+     "spec": "ex4.4 — 3. Pl. haben"
+    },
+    {
+     "q": "reden: sie (Plural) • lange über den Preis",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie haben lange über den Preis geredet",
+      "Sie haben über den Preis lange geredet"
+     ],
+     "bad": [
+      "Sie hat lange über den Preis geredet",
+      "Sie haben lange über den Preis geredt"
+     ],
+     "spec": "ex4.5 — 3. Pl., -et"
+    },
+    {
+     "q": "bezahlen: Amara • 80 Euro",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Amara hat 80 Euro bezahlt",
+      "Amara hat achtzig Euro bezahlt"
+     ],
+     "bad": [
+      "Amara hat 80 Euro gebezahlt"
+     ],
+     "spec": "ex4.6 — be- ohne ge-"
+    },
+    {
+     "q": "sagen: der Verkäufer • „Viel Spaß!“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Verkäufer hat „Viel Spaß!“ gesagt",
+      "Der Verkäufer hat gesagt: „Viel Spaß!“"
+     ],
+     "bad": [
+      "Der Verkäufer hat „Viel Spaß!“ gesagen",
+      "Der Verkäufer ist „Viel Spaß!“ gesagt"
+     ],
+     "spec": "ex4.7 — direkte Rede"
+    },
+    {
+     "q": "benutzen: Amara • das Fahrrad • jeden Tag",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Amara hat das Fahrrad jeden Tag benutzt",
+      "Amara hat jeden Tag das Fahrrad benutzt"
+     ],
+     "bad": [
+      "Amara hat das Fahrrad jeden Tag gebenutzt"
+     ],
+     "spec": "ex4.8 — Zeitangabe beweglich"
+    },
+    {
+     "q": "kaufen: sie • kein Busticket mehr",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie hat kein Busticket mehr gekauft"
+     ],
+     "bad": [
+      "Sie hat kein Busticket mehr kauft",
+      "Sie hat nicht ein Busticket mehr gekauft"
+     ],
+     "spec": "ex4.9 — kein … mehr"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "fill",
+   "title": "Eine Nachricht an Jonas",
+   "instr": "Ergänze die Verben im Perfekt: zuerst die Form von haben, dann das Partizip. Die Verben: kennenlernen, bitten (gebeten), tragen (getragen), bestellen, erzählen, machen, schlafen.",
+   "source": {
+    "chapter": 26,
+    "exercise": "5"
+   },
+   "frame": "mail",
+   "subject": "Mein Wochenende",
+   "flow": true,
+   "items": [
+    "Am Samstag [[habe]] ich meine neue Nachbarin [[kennengelernt]].",
+    "Sie [[hat]] mich um Hilfe [[gebeten]] – ihr Sofa war sehr schwer!",
+    "Wir [[haben]] das Sofa zusammen in den dritten Stock [[getragen]].",
+    "Danach [[haben]] wir Pizza [[bestellt]].",
+    "Beim Essen [[hat]] sie mir viel über Ghana [[erzählt]].",
+    "[[Hast]] du am Wochenende auch etwas Schönes [[gemacht]]?",
+    "Ich [[habe]] am Sonntag bis zwölf Uhr [[geschlafen]]! Viele Grüße, Kato"
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Nichts!",
+   "instr": "Antworte auf die Frage im Perfekt mit „nichts“. Aus du wird ich, aus ihr wird wir.",
+   "source": {
+    "chapter": 26,
+    "training": "Perfekt mit haben 1"
+   },
+   "items": [
+    {
+     "q": "Was hast du gekauft?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe nichts gekauft"
+     ],
+     "bad": [
+      "Ich habe gekauft nichts",
+      "Ich bin nichts gekauft"
+     ],
+     "spec": "training 1 — kaufen: Partizip nach nichts am Ende"
+    },
+    {
+     "q": "Was habt ihr gekocht?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir haben nichts gekocht"
+     ],
+     "bad": [
+      "Wir haben gekocht nichts",
+      "Wir bin nichts gekocht"
+     ],
+     "spec": "training 1 — kochen: Partizip nach nichts am Ende"
+    },
+    {
+     "q": "Was hast du gehört?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe nichts gehört"
+     ],
+     "bad": [
+      "Ich habe gehört nichts",
+      "Ich bin nichts gehört"
+     ],
+     "spec": "training 1 — hören: Partizip nach nichts am Ende"
+    },
+    {
+     "q": "Was habt ihr bestellt?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir haben nichts bestellt"
+     ],
+     "bad": [
+      "Wir haben bestellt nichts",
+      "Wir bin nichts bestellt"
+     ],
+     "spec": "training 1 — bestellen: Partizip nach nichts am Ende"
+    },
+    {
+     "q": "Was hast du geschrieben?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe nichts geschrieben"
+     ],
+     "bad": [
+      "Ich habe geschrieben nichts",
+      "Ich bin nichts geschrieben"
+     ],
+     "spec": "training 1 — schreiben: Partizip nach nichts am Ende"
+    },
+    {
+     "q": "Was hast du gefunden?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe nichts gefunden"
+     ],
+     "bad": [
+      "Ich habe gefunden nichts",
+      "Ich bin nichts gefunden"
+     ],
+     "spec": "training 1 — finden: Partizip nach nichts am Ende"
+    },
+    {
+     "q": "Was habt ihr gelernt?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir haben nichts gelernt"
+     ],
+     "bad": [
+      "Wir haben gelernt nichts",
+      "Wir bin nichts gelernt"
+     ],
+     "spec": "training 1 — lernen: Partizip nach nichts am Ende"
+    },
+    {
+     "q": "Was hast du gemalt?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe nichts gemalt"
+     ],
+     "bad": [
+      "Ich habe gemalt nichts",
+      "Ich bin nichts gemalt"
+     ],
+     "spec": "training 1 — malen: Partizip nach nichts am Ende"
+    },
+    {
+     "q": "Was hast du vergessen?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe nichts vergessen"
+     ],
+     "bad": [
+      "Ich habe vergessen nichts",
+      "Ich bin nichts vergessen"
+     ],
+     "spec": "training 1 — vergessen: Partizip nach nichts am Ende"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "title": "Nein, nie!",
+   "instr": "Antworte im Präsens mit „nie“: Nein, ich … nie … Aus du wird ich, aus ihr wird wir.",
+   "source": {
+    "chapter": 26,
+    "training": "Perfekt mit haben 2"
+   },
+   "items": [
+    {
+     "q": "Hast du am Wochenende Sport gemacht?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich mache nie Sport",
+      "Ich mache nie Sport"
+     ],
+     "bad": [
+      "Nein, ich habe nie Sport gemacht"
+     ],
+     "spec": "training 2 — Perfekt-Frage → Präsens mit nie"
+    },
+    {
+     "q": "Habt ihr gestern Karten gespielt?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, wir spielen nie Karten",
+      "Wir spielen nie Karten"
+     ],
+     "bad": [
+      "Nein, wir spielt nie Karten"
+     ],
+     "spec": "training 2 — Perfekt-Frage → Präsens mit nie"
+    },
+    {
+     "q": "Hast du heute Radio gehört?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich höre nie Radio",
+      "Ich höre nie Radio"
+     ],
+     "bad": [
+      "Nein, ich hörst nie Radio"
+     ],
+     "spec": "training 2 — Perfekt-Frage → Präsens mit nie"
+    },
+    {
+     "q": "Hast du schon mal Fisch gekocht?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich koche nie Fisch",
+      "Ich koche nie Fisch"
+     ],
+     "bad": [
+      "Nein, ich nie koche Fisch"
+     ],
+     "spec": "training 2 — Perfekt-Frage → Präsens mit nie"
+    },
+    {
+     "q": "Hast du deine Oma besucht?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich besuche nie meine Oma",
+      "Ich besuche nie meine Oma",
+      "Nein, ich besuche meine Oma nie",
+      "Ich besuche meine Oma nie"
+     ],
+     "bad": [
+      "Nein, ich besuche nie deine Oma"
+     ],
+     "spec": "training 2 — Perfekt-Frage → Präsens mit nie"
+    },
+    {
+     "q": "Habt ihr im Kurs gesungen?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, wir singen nie im Kurs",
+      "Wir singen nie im Kurs",
+      "Nein, wir singen im Kurs nie",
+      "Wir singen im Kurs nie"
+     ],
+     "bad": [
+      "Nein, wir haben nie im Kurs gesungen"
+     ],
+     "spec": "training 2 — Perfekt-Frage → Präsens mit nie"
+    },
+    {
+     "q": "Hast du das Auto gewaschen?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich wasche nie das Auto",
+      "Ich wasche nie das Auto",
+      "Nein, ich wasche das Auto nie",
+      "Ich wasche das Auto nie"
+     ],
+     "bad": [
+      "Nein, ich wäscht nie das Auto"
+     ],
+     "spec": "training 2 — Perfekt-Frage → Präsens mit nie"
+    },
+    {
+     "q": "Hast du ein Taxi bestellt?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich bestelle nie ein Taxi",
+      "Ich bestelle nie ein Taxi"
+     ],
+     "bad": [
+      "Nein, ich bestellt nie ein Taxi"
+     ],
+     "spec": "training 2 — Perfekt-Frage → Präsens mit nie"
+    },
+    {
+     "q": "Hast du heute E-Mails geschrieben?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich schreibe nie E-Mails",
+      "Ich schreibe nie E-Mails"
+     ],
+     "bad": [
+      "Nein, ich schreibst nie E-Mails"
+     ],
+     "spec": "training 2 — Perfekt-Frage → Präsens mit nie"
+    },
+    {
+     "q": "Hast du schon mal im Zug gearbeitet?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich arbeite nie im Zug",
+      "Ich arbeite nie im Zug",
+      "Nein, ich arbeite im Zug nie",
+      "Ich arbeite im Zug nie"
+     ],
+     "bad": [
+      "Nein, ich arbeitet nie im Zug"
+     ],
+     "spec": "training 2 — Perfekt-Frage → Präsens mit nie"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "title": "Doch, schon oft!",
+   "instr": "Widersprich mit „Doch“ und antworte im Perfekt mit „schon oft“.",
+   "source": {
+    "chapter": 26,
+    "training": "Perfekt mit haben 3"
+   },
+   "items": [
+    {
+     "q": "Kochst du nie?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Doch, ich habe schon oft gekocht"
+     ],
+     "bad": [
+      "Doch, ich habe schon oft gekochen"
+     ],
+     "spec": "training 3 — Präsens-Frage → Perfekt mit Doch"
+    },
+    {
+     "q": "Tanzt ihr nie?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Doch, wir haben schon oft getanzt"
+     ],
+     "bad": [
+      "Doch, wir sind schon oft getanzt"
+     ],
+     "spec": "training 3 — Präsens-Frage → Perfekt mit Doch"
+    },
+    {
+     "q": "Spielst du nie Gitarre?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Doch, ich habe schon oft Gitarre gespielt"
+     ],
+     "bad": [
+      "Doch, ich habe schon oft gespielt Gitarre"
+     ],
+     "spec": "training 3 — Präsens-Frage → Perfekt mit Doch"
+    },
+    {
+     "q": "Malst du nie?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Doch, ich habe schon oft gemalt"
+     ],
+     "bad": [
+      "Doch, ich habe schon oft malt"
+     ],
+     "spec": "training 3 — Präsens-Frage → Perfekt mit Doch"
+    },
+    {
+     "q": "Lacht ihr nie?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Doch, wir haben schon oft gelacht"
+     ],
+     "bad": [
+      "Doch, ihr habt schon oft gelacht"
+     ],
+     "spec": "training 3 — Präsens-Frage → Perfekt mit Doch"
+    },
+    {
+     "q": "Lernst du nie mit Musik?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Doch, ich habe schon oft mit Musik gelernt"
+     ],
+     "bad": [
+      "Doch, ich habe schon oft mit Musik lernt"
+     ],
+     "spec": "training 3 — Präsens-Frage → Perfekt mit Doch"
+    },
+    {
+     "q": "Fotografierst du nie?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Doch, ich habe schon oft fotografiert"
+     ],
+     "bad": [
+      "Doch, ich habe schon oft gefotografiert"
+     ],
+     "spec": "training 3 — Präsens-Frage → Perfekt mit Doch"
+    },
+    {
+     "q": "Putzt du nie das Bad?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Doch, ich habe schon oft das Bad geputzt",
+      "Doch, ich habe das Bad schon oft geputzt"
+     ],
+     "bad": [
+      "Doch, ich habe schon oft das Bad putzt"
+     ],
+     "spec": "training 3 — Präsens-Frage → Perfekt mit Doch"
+    },
+    {
+     "q": "Hilfst du nie deinem Bruder?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Doch, ich habe schon oft meinem Bruder geholfen",
+      "Doch, ich habe meinem Bruder schon oft geholfen"
+     ],
+     "bad": [
+      "Doch, ich habe schon oft deinem Bruder geholfen"
+     ],
+     "spec": "training 3 — Präsens-Frage → Perfekt mit Doch"
+    },
+    {
+     "q": "Backt ihr nie Brot?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Doch, wir haben schon oft Brot gebacken"
+     ],
+     "bad": [
+      "Doch, wir haben schon oft Brot gebackt"
+     ],
+     "spec": "training 3 — Präsens-Frage → Perfekt mit Doch"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Was hast du gemacht?",
+  "intro": "Lies die Frage, antworte laut und deck dann die Lösung auf. Drei Runden: nichts – nie – doch, schon oft.",
+  "altLabel": "Antwort",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Was hast du gekauft?"
+     ],
+     [
+      "e",
+      "",
+      "nichts"
+     ]
+    ],
+    "say": "Ich {v:habe} nichts {t:gekauft}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Was habt ihr gekocht?"
+     ],
+     [
+      "e",
+      "",
+      "nichts"
+     ]
+    ],
+    "say": "Wir {v:haben} nichts {t:gekocht}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Was hast du gehört?"
+     ],
+     [
+      "e",
+      "",
+      "nichts"
+     ]
+    ],
+    "say": "Ich {v:habe} nichts {t:gehört}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Was habt ihr bestellt?"
+     ],
+     [
+      "e",
+      "",
+      "nichts"
+     ]
+    ],
+    "say": "Wir {v:haben} nichts {t:bestellt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Was hast du geschrieben?"
+     ],
+     [
+      "e",
+      "",
+      "nichts"
+     ]
+    ],
+    "say": "Ich {v:habe} nichts {t:geschrieben}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Was hast du gefunden?"
+     ],
+     [
+      "e",
+      "",
+      "nichts"
+     ]
+    ],
+    "say": "Ich {v:habe} nichts {t:gefunden}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Was habt ihr gelernt?"
+     ],
+     [
+      "e",
+      "",
+      "nichts"
+     ]
+    ],
+    "say": "Wir {v:haben} nichts {t:gelernt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Was hast du gemalt?"
+     ],
+     [
+      "e",
+      "",
+      "nichts"
+     ]
+    ],
+    "say": "Ich {v:habe} nichts {t:gemalt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Was hast du vergessen?"
+     ],
+     [
+      "e",
+      "",
+      "nichts"
+     ]
+    ],
+    "say": "Ich {v:habe} nichts {t:vergessen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Hast du am Wochenende Sport gemacht?"
+     ],
+     [
+      "e",
+      "",
+      "nie"
+     ]
+    ],
+    "say": "Nein, ich {v:mache} nie Sport."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Habt ihr gestern Karten gespielt?"
+     ],
+     [
+      "e",
+      "",
+      "nie"
+     ]
+    ],
+    "say": "Nein, wir {v:spielen} nie Karten."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Hast du heute Radio gehört?"
+     ],
+     [
+      "e",
+      "",
+      "nie"
+     ]
+    ],
+    "say": "Nein, ich {v:höre} nie Radio."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Hast du schon mal Fisch gekocht?"
+     ],
+     [
+      "e",
+      "",
+      "nie"
+     ]
+    ],
+    "say": "Nein, ich {v:koche} nie Fisch."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Hast du deine Oma besucht?"
+     ],
+     [
+      "e",
+      "",
+      "nie"
+     ]
+    ],
+    "say": "Nein, ich {v:besuche} nie meine Oma."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Habt ihr im Kurs gesungen?"
+     ],
+     [
+      "e",
+      "",
+      "nie"
+     ]
+    ],
+    "say": "Nein, wir {v:singen} nie im Kurs."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Hast du das Auto gewaschen?"
+     ],
+     [
+      "e",
+      "",
+      "nie"
+     ]
+    ],
+    "say": "Nein, ich {v:wasche} nie das Auto."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Hast du ein Taxi bestellt?"
+     ],
+     [
+      "e",
+      "",
+      "nie"
+     ]
+    ],
+    "say": "Nein, ich {v:bestelle} nie ein Taxi."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Hast du heute E-Mails geschrieben?"
+     ],
+     [
+      "e",
+      "",
+      "nie"
+     ]
+    ],
+    "say": "Nein, ich {v:schreibe} nie E-Mails."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Hast du schon mal im Zug gearbeitet?"
+     ],
+     [
+      "e",
+      "",
+      "nie"
+     ]
+    ],
+    "say": "Nein, ich {v:arbeite} nie im Zug."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Kochst du nie?"
+     ],
+     [
+      "e",
+      "",
+      "Doch, schon oft"
+     ]
+    ],
+    "say": "Doch, ich {v:habe} schon oft {t:gekocht}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Tanzt ihr nie?"
+     ],
+     [
+      "e",
+      "",
+      "Doch, schon oft"
+     ]
+    ],
+    "say": "Doch, wir {v:haben} schon oft {t:getanzt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Spielst du nie Gitarre?"
+     ],
+     [
+      "e",
+      "",
+      "Doch, schon oft"
+     ]
+    ],
+    "say": "Doch, ich {v:habe} schon oft Gitarre {t:gespielt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Malst du nie?"
+     ],
+     [
+      "e",
+      "",
+      "Doch, schon oft"
+     ]
+    ],
+    "say": "Doch, ich {v:habe} schon oft {t:gemalt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Lacht ihr nie?"
+     ],
+     [
+      "e",
+      "",
+      "Doch, schon oft"
+     ]
+    ],
+    "say": "Doch, wir {v:haben} schon oft {t:gelacht}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Lernst du nie mit Musik?"
+     ],
+     [
+      "e",
+      "",
+      "Doch, schon oft"
+     ]
+    ],
+    "say": "Doch, ich {v:habe} schon oft mit Musik {t:gelernt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Fotografierst du nie?"
+     ],
+     [
+      "e",
+      "",
+      "Doch, schon oft"
+     ]
+    ],
+    "say": "Doch, ich {v:habe} schon oft {t:fotografiert}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Putzt du nie das Bad?"
+     ],
+     [
+      "e",
+      "",
+      "Doch, schon oft"
+     ]
+    ],
+    "say": "Doch, ich {v:habe} schon oft das Bad {t:geputzt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Hilfst du nie deinem Bruder?"
+     ],
+     [
+      "e",
+      "",
+      "Doch, schon oft"
+     ]
+    ],
+    "say": "Doch, ich {v:habe} schon oft meinem Bruder {t:geholfen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle-question",
+      "Backt ihr nie Brot?"
+     ],
+     [
+      "e",
+      "",
+      "Doch, schon oft"
+     ]
+    ],
+    "say": "Doch, wir {v:haben} schon oft Brot {t:gebacken}."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 26,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7"
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "n": 104,
+ "lang": "en",
+ "map": {
+  "Verben mit Präpositionen": "Verbs with prepositions",
+  "Nachschlagen und trainieren": "Look up and practise",
+  "Viele Verben haben eine feste Präposition. Lerne sie immer als Paket: <b>Verb + Präposition + Fall</b>. Nach Sachen fragst du mit <b>wo(r) + Präposition</b> (Worauf wartest du?), nach Personen mit <b>Präposition + wen/wem</b> (Auf wen wartest du?). Die Trainer bringen bei jedem „Neu“ andere Verben, bis die ganze Liste dran war.": "Many verbs have a fixed preposition. Always learn them as a package: <b>verb + preposition + case</b>. To ask about things you use <b>wo(r) + preposition</b> (Worauf wartest du?), to ask about people <b>preposition + wen/wem</b> (Auf wen wartest du?). Each time you press “New”, the trainers bring different verbs, until the whole list has had a turn.",
+  "Fragen": "Questions",
+  "Die Antwort ohne Nomen: dar- + Präposition für Sachen (Ich warte darauf.), Präposition + Pronomen für Personen (Ich warte auf sie.). Mehr in Kapitel 58 und 59.": "The answer without a noun: dar- + preposition for things (Ich warte darauf.), preposition + pronoun for people (Ich warte auf sie.). More in chapters 58 and 59.",
+  "Sache": "Thing",
+  "wo + Präposition, vor Vokal wor-": "wo + preposition, before a vowel wor-",
+  "Präposition + wen (Akkusativ) / wem (Dativ)": "preposition + wen (Akkusativ) / wem (Dativ)",
+  "Der Fall ist fest": "The case is fixed",
+  "Auch an, auf, in, über und vor haben bei diesen Verben immer denselben Fall – egal ob man „wo?“ oder „wohin?“ fragt: warten {a:auf + Akkusativ}, teilnehmen {d:an + Dativ}, Angst haben {d:vor + Dativ}. Oft wird die Präposition mit dem Artikel kurz: zu dem → {e:zum}, von dem → {e:vom}, an dem → {e:am}, zu der → {e:zur}, bei dem → {e:beim}.": "With these verbs an, auf, in, über and vor also always have the same case – no matter whether you ask „wo?“ or „wohin?“: warten {a:auf + Akkusativ}, teilnehmen {d:an + Dativ}, Angst haben {d:vor + Dativ}. Often the preposition and the article are shortened: zu dem → {e:zum}, von dem → {e:vom}, an dem → {e:am}, zu der → {e:zur}, bei dem → {e:beim}.",
+  "Ein Verb – zwei Präpositionen": "One verb – two prepositions",
+  "Manche Verben haben zwei Präpositionen mit verschiedener Bedeutung: sich freuen {a:auf} (etwas kommt noch) und sich freuen {a:über} (etwas ist schon da) · sprechen {d:mit} (die Person) und sprechen {a:über} (das Thema) · sich entschuldigen {d:bei} (die Person) und sich entschuldigen {a:für} (der Grund).": "Some verbs have two prepositions with different meanings: sich freuen {a:auf} (something is still to come) and sich freuen {a:über} (something is already here) · sprechen {d:mit} (the person) and sprechen {a:über} (the topic) · sich entschuldigen {d:bei} (the person) and sich entschuldigen {a:für} (the reason).",
+  "Alle Verben mit Präposition": "All verbs with a preposition",
+  "A = Akkusativ, D = Dativ. Tippe auf ein Verb, um es im Wörterbuch zu sehen.": "A = Akkusativ, D = Dativ. Tap a verb to see it in the dictionary.",
+  "Präposition": "Preposition",
+  "Beispiel": "Example",
+  "Welche Präposition?": "Which preposition?",
+  "Wähle die feste Präposition. Bei „Neu“ kommen andere Verben.": "Choose the fixed preposition. Press “New” to get different verbs.",
+  "Akkusativ oder Dativ?": "Akkusativ or Dativ?",
+  "Welchen Fall hat die Präposition bei diesem Verb?": "Which case does the preposition have with this verb?",
+  "Im Satz": "In the sentence",
+  "Schreib die Präposition in die Lücke – manchmal mit Artikel (zum, am, beim, vom).": "Write the preposition in the gap – sometimes with the article (zum, am, beim, vom).",
+  "Schreib das Fragewort: wo(r) + Präposition für Sachen, Präposition + wen/wem für Personen.": "Write the question word: wo(r) + preposition for things, preposition + wen/wem for people.",
+  "Lernkarten": "Flashcards",
+  "Sag Verb + Präposition + Fall – und einen Beispielsatz.": "Say verb + preposition + case – and an example sentence."
+ }
+}

@@ -1,0 +1,98 @@
+TITLE Superlativ ya maneno mawili na Komparativ isiyolinganisha
+NAMES Herr Berger=Bw. Berger;Opa Sepp=Babu Sepp
+KERN Superlativ iliyounganishwa: kipande bila kiishio (nächst-, best-, höchst-, meist-, größt-, geringst-, kleinst-) + kivumishi au Partizip chenye kiishio, yote neno moja: die nächstgelegene Apotheke, der nächstmögliche Zug, mit größtmöglicher Sorgfalt, die Höchstbietende.
+KERN Sehemu ya pili tu inapata kiishio (si meistegelesene); hakuna kulinganisha mara mbili (si bestmöglichste).
+KERN Komparativ isiyolinganisha (absoluter Komparativ): hakuna als, hakuna ulinganisho, inapunguza makali (kiasi, kidogo): eine ältere Dame ni mdogo kuliko eine alte Dame. Ya adabu (älterer Herr badala ya alter Mann), hasa kwa wakati na kiasi (seit längerer Zeit, eine größere Summe, ein neueres Handy).
+KERN Kutambua: kukiwa na cha kulinganisha (als, kati ya viwili, mein älterer Bruder) ni Komparativ ya kawaida; vinginevyo mara nyingi ni absoluter Komparativ.
+A1 Mwanzo: asubuhi mapokezi ya hoteli
+A2 Tukumbushane: vipande vya kujenga
+A3 Superlativ ya maneno mawili
+A4 Komparativ isiyolinganisha: kupunguza makali
+A5 Kulinganisha au kupunguza makali?
+A6 Vidokezo na makosa ya kawaida
+A7 Mbinu ya kukumbuka
+A8 Muhtasari
+A9 Dokezo la ziada
+A10 Jinsi ya kuendelea kujizoeza
+
+e01 Hoteli ndogo mkabala na kituo cha treni. Lena yuko zamu ya asubuhi mapokezi, na tayari kengele inalia.
+b01 Habari za asubuhi. Nahitaji treni ya kwanza inayowezekana kwenda Hamburg. Na duka la dawa lililo karibu zaidi liko wapi, tafadhali?
+l01 Treni inaondoka saa tatu. Na duka la dawa liko pale ng'ambo tu.
+l02 Unaweza kuja kidogo? Kuna mzee mmoja anasubiri hapa.
+o01 Mzee? Tafadhali bwana. Mtu mzima wa makamo, kama ni hivyo.
+e02 Maumbo mawili maalum ya kulinganisha. {de:Die nächstgelegene Apotheke} ni Superlativ, yaani umbo la juu kabisa, lililojengwa kwa maneno mawili. Na älter hapa hailinganishi chochote. Hiyo ni Komparativ isiyolinganisha, kwa Kijerumani {de:absoluter Komparativ.} Leo tunajifunza maumbo haya mawili.
+T1 [Tafel: title "Leo: maumbo mawili maalum ya kulinganisha" (at "maumbo mawili maalum"). Card 1 "die {e:nächst}gelegene Apotheke: Superlativ ya maneno mawili" (at "lililojengwa kwa maneno mawili"). Card 2 "ein {e:älterer} Herr: absoluter Komparativ" (at "Komparativ isiyolinganisha").]
+e03 Superlativ ya maneno mawili utaisoma kwenye mabango, katika vipeperushi na katika habari. Komparativ isiyolinganisha unaihitaji unapotaka kuwa na adabu.
+T2 [Tafel: three cards. Sign: "{e:nächst}gelegene Haltestelle →" (at "mabango"). Brochure: "das {e:meist}besuchte Museum der Stadt" (at "vipeperushi"). Speech bubble with a smile: "ein {e:älterer} Herr" (at "adabu").]
+e04 Na swali la kufikiria: Babu Sepp anapendelea kuitwa älter kuliko alt. Lakini je, älter si zaidi ya alt?
+T3 [Tafel: "alt < älter ?" with a big question mark (at "zaidi ya alt").]
+e05 Kwanza tukumbushane kidogo. Nah inakuwa näher na {de:am nächsten.} Gut inakuwa besser na {de:am besten.} Kabla ya nomino tunasema: {de:das nächste Ziel, die beste Lösung.}
+T4 [Tafel: grid "Komparativ: näher · besser · mehr" (at "näher") · "Superlativ: am nächsten · am besten · am meisten" (at "am nächsten") · "kabla ya nomino: das nächste Ziel · die beste Lösung" (at "Kabla ya nomino").]
+e06 Kutoka kwa maumbo haya yasiyo ya kawaida tunapata vipande vya kujenga vya leo: {de:nächst, best, höchst, meist und größt.}
+T5 [Tafel: five blocks light up one by one: "nächst- · best- · höchst- · meist- · größt-" (at "vipande vya kujenga").]
+e07 Bwana Berger anamaanisha duka la dawa lililo karibu zaidi, {de:die Apotheke, die am nächsten liegt.} Anasema kwa ufupi, kwa neno moja: {de:die nächstgelegene Apotheke.}
+e08 Kipande kinakaa mbele, kisha kinakuja kivumishi au Partizip. Unaandika vyote pamoja. Na kiishio kinapata sehemu ya pili tu, mwisho kabisa.
+T6 [Tafel: "die Apotheke, die am nächsten liegt → die {e:nächst}gelegen{e:e} Apotheke" (at "kwa ufupi"); labels "kipande bila kiishio" under "nächst" and "kiishio nyuma tu" under "-e" (at "sehemu ya pili tu").]
+l03 Ndiyo, karibu na kona hapa kuna jumba la makumbusho linalotembelewa zaidi mjini. Na kanisani mtaona mchoro wa ukutani uliohifadhiwa vizuri kuliko yote katika eneo hili.
+e09 {de:Das meistbesuchte Museum:} unatembelewa zaidi kuliko yote. {de:Das besterhaltene Fresko:} umehifadhiwa vizuri kuliko yote.
+T7 [Tafel: rows "{e:meist} + besucht → das meistbesuchte Museum (= unatembelewa zaidi)" (at "meistbesuchte") · "{e:best} + erhalten → das besterhaltene Fresko (= umehifadhiwa vizuri zaidi)" (at "besterhaltene").]
+e10 Kwa möglich, yaani inayowezekana, kuna maneno mengi kama haya: {de:der nächstmögliche Termin, mit größtmöglicher Sorgfalt.} Au {de:mit geringstmöglichem Aufwand,} yaani kwa kazi ndogo kabisa iwezekanavyo. Na klein inakuwa kleinst: {de:der kleinstmögliche Beitrag.}
+T8 [Tafel: "+ möglich: der {e:nächst}mögliche Termin · mit {e:größt}möglicher Sorgfalt · mit {e:geringst}möglichem Aufwand (= kazi ndogo kabisa)" (at "möglich") · "klein → {e:kleinst}: der {e:kleinst}mögliche Beitrag" (at "klein inakuwa").]
+l04 Mnapenda kutembea milimani? Basi nendeni kwenye kibanda kilicho juu zaidi katika eneo hili. Njia ina alama nzuri, na kutoka pale mtaona mandhari nzuri kuliko zote.
+e11 {de:Die höchstgelegene Hütte} iko juu kuliko vyote. Hivyo unaweza kujenga maneno mengi: {de:die bestbezahlte Stelle, das meistverkaufte Buch, die nächstfolgende Seite.} Maana yake unaipata ukilitenganisha neno tena.
+T9 [Tafel: "{e:höchst}gelegen = am höchsten gelegen" (at "juu kuliko vyote") · chips "die {e:best}bezahlte Stelle" · "das {e:meist}verkaufte Buch" · "die {e:nächst}folgende Seite" (at "maneno mengi") · label "tenganisha neno → maana" (at "ukilitenganisha").]
+l05 Na leo jioni kuna mnada. Mchoro mkubwa utakwenda kwa atakayetoa bei ya juu zaidi.
+e12 {de:Der Höchstbietende} ndiye anayetoa pesa nyingi zaidi. Hapa neno ni nomino, kwa hiyo linaandikwa kwa herufi kubwa: {de:der Höchstbietende, die Höchstbietende.} Vivyo hivyo kuna {de:der höchstdotierte Preis,} tuzo yenye pesa nyingi zaidi.
+T10 [Tafel: "{e:höchst} + bietend → der / die {e:Höchst}bietende (nomino: herufi kubwa)" (at "herufi kubwa") · "der {e:höchst}dotierte Preis" (at "höchstdotierte").]
+l06 Samahani. Naweza kukusaidia nini, eh … mzee wa makamo?
+o02 Afadhali sasa.
+e13 Sasa swali lako. Kwa kawaida Komparativ, yaani umbo la kulinganisha, inalinganisha: {de:Opa ist älter als Lena.} Babu ni mzee kuliko Lena. Lakini kwa Babu Sepp, als haipo: {de:ein älterer Herr.} Mzee kuliko nani? Hakuna ulinganisho.
+e14 Hapo Komparativ inapunguza makali. {de:Ein älterer Herr} ni mtu mzima kiasi, lakini si mzee kabisa bado. Hii inaitwa {de:absoluter Komparativ.}
+T11 [Tafel: "kawaida: Opa ist {e:älter} als Lena." (at "älter als Lena") · "absolut: ein {e:älterer} Herr – hakuna als" (at "als haipo") · "= kiasi, kidogo, si kabisa" (at "mtu mzima kiasi").]
+e15 Na sasa jambo la kuchekesha. {de:Eine ältere Dame} ana karibu miaka sitini na tano. {de:Eine alte Dame} labda ana tisini. Kwa hiyo ältere Dame ni mdogo kuliko alte Dame.
+T12 [Tafel: the ruler: "kijana … eine {e:ältere} Dame (karibu 65) … eine alte Dame (karibu 90)" (at "sitini na tano" / "tisini"); label "ältere < alte" (at "mdogo kuliko").]
+o03 Mnaona. Na ndiyo maana mimi ni mtu mzima wa makamo.
+e16 Babu Sepp yuko sahihi. Komparativ isiyolinganisha ni ya adabu. Kwa Kiswahili, mzee ni neno la heshima. Lakini kwa Kijerumani, {de:ein alter Mann} mara nyingi inasikika moja kwa moja mno. {de:Ein älterer Herr} inasikika ya upole zaidi. Vivyo hivyo tunasema {de:eine kräftigere Figur,} si mnene.
+T13 [Tafel: title "adabu". "ein alter Mann → ein {e:älterer} Herr" (at "upole zaidi") · "eine dicke Figur → eine {e:kräftigere} Figur" (at "kräftigere Figur").]
+b02 Treni imefutwa! Nimekuwa nikisubiri kwa muda sasa. Na simu yangu haipati treni mbadala, ingawa ni modeli mpya kiasi.
+e17 Komparativ isiyolinganisha inapatikana sana kwa wakati na kiasi. {de:Seit längerer Zeit} ni muda mfupi kuliko {de:seit langer Zeit.} {de:Ein neueres Handy} si mpya, lakini pia si ya zamani. Na {de:eine größere Summe} ni pesa nyingi kiasi.
+T14 [Tafel: title "wakati na kiasi". Rows "seit {e:längerer} Zeit < seit langer Zeit" (at "Seit längerer Zeit") · "ein {e:neueres} Handy: si mpya, si ya zamani" (at "neueres Handy") · "eine {e:größere} Summe = pesa nyingi kiasi" (at "größere Summe").]
+l07 Chumba cha upande wa uani kina utulivu zaidi kuliko kile cha upande wa barabara.
+b03 Basi nitachukua chenye utulivu zaidi kati ya hivyo viwili.
+l08 Sawa. Na kwa chakula cha jioni nakushauri mkahawa ulioko sokoni. Uko katika mtaa mzuri kiasi.
+e18 Utatambuaje tofauti? Jiulize: kinalinganishwa na nini? Kukiwa na als, au kukiwa na vitu viwili, basi ni Komparativ ya kawaida. {de:Ruhiger als das zur Straße.} {de:Das ruhigere von den beiden.}
+e19 Hata {de:mein älterer Bruder} ni ulinganisho wa kawaida. Mimi nipo pia, na yeye ni mkubwa kuliko mimi.
+e20 Kusipokuwa na cha kulinganisha, mara nyingi ni absoluter Komparativ. {de:Eine bessere Gegend} ni mtaa mzuri kiasi.
+T15 [Tafel: two columns "Komparativ ya kawaida: kulinganisha" | "absoluter Komparativ: kupunguza makali" (at "tofauti"). Left: "ruhiger {e:als} das zur Straße" · "das ruhigere {e:von den beiden}" · "mein älterer Bruder (pamoja nami)" (at "Kukiwa na als" / "vitu viwili" / "älterer Bruder"). Right: "in einer {e:besseren} Gegend = nzuri kiasi" (at "bessere Gegend").]
+l09 (si sahihi) Leo: kitabu kinachosomwa zaidi mjini.
+e21 Kuna e moja ya ziada. Kipande cha mbele kinabaki bila kiishio. Kiishio kinakuja nyuma tu: {de:das meistgelesene Buch.} Na yote katika neno moja.
+T16 [Tafel: "✗ das meistegelesene · ✗ das meist gelesene" → "✓ das {e:meist}gelesene Buch" (at "bila kiishio" / "neno moja").]
+o04 „Tunawatafutia muunganisho bora zaidi kabisa unaowezekana!“ Inasikika vizuri, sivyo?
+e22 Hilo linasikika mara nyingi, hata katika matangazo. Lakini best tayari ni Superlativ. Huwezi kulinganisha mara mbili: {de:die bestmögliche Verbindung.}
+T17 [Tafel: "✗ bestmöglichste" → "✓ {e:best}mögliche" (at "mara mbili").]
+l10 (si sahihi) Bibi yangu ana miaka tisini na mbili. Ni mtu mzima wa makamo.
+e23 Akiwa na miaka tisini na mbili, yeye ni {de:eine alte Dame.} Komparativ isiyolinganisha ni dhaifu kuliko alt, si yenye nguvu zaidi.
+T18 [Tafel: "miaka 92: ✗ eine ältere Dame → ✓ eine alte Dame" (at "eine alte Dame").]
+e24 Kukumbuka, fikiria treni. Mbele kuna injini, yaani kipande, bila kiishio kabisa. Kiishio kinaning'inia nyuma, kama taa nyekundu ya behewa la mwisho.
+e25 Na kwa Komparativ: bila als inakuwa laini. Hakuna ulinganisho, basi Komparativ inapunguza makali.
+T19 [Tafel: "injini: {e:nächst} · behewa: gelegen · taa ya nyuma: {e:-e}" (at "injini" / "taa nyekundu") · "Bila {e:als} inakuwa laini." with a soft cushion icon (at "laini").]
+e26 Basi, tufupishe mambo manne. Kwanza: Superlativ ya maneno mawili ni neno moja la kipande na kivumishi au Partizip: {de:die nächstgelegene Apotheke.} Pili: kiishio kiko nyuma tu, na kamwe usilinganishe mara mbili. Tatu: absoluter Komparativ haina als na hailinganishi. Inapunguza makali: ältere Dame ni mdogo kuliko alte Dame. Na la nne: kukiwa na ulinganisho, ni Komparativ ya kawaida.
+T20 [Tafel: title "Muhtasari". Rows "1 {e:nächst} + gelegen = die nächstgelegene Apotheke" (at "Kwanza") · "2 kiishio nyuma tu · ✗ bestmöglichste" (at "Pili") · "3 hakuna als: ein {e:älterer} Herr = mtu mzima kiasi" (at "Tatu") · "4 als / von beiden → ulinganisho wa kawaida" (at "nne").]
+l11 Usijali, tutakusaidia kadiri iwezekanavyo. Na haraka iwezekanavyo.
+e27 Dokezo la ziada. Katika mazungumzo, wengi hupendelea kusema {de:so gut wie möglich, so schnell wie möglich.} Katika barua pepe, barua na ripoti, neno lenye möglich ni fupi zaidi na linasikika la kitaalamu zaidi: {de:die bestmögliche Lösung, zum nächstmöglichen Termin.}
+T21 [Tafel: title "Dokezo la ziada". Speech bubble "mazungumzo: so gut wie möglich · so schnell wie möglich" (at "so gut wie möglich") · envelope "maandishi: die {e:best}mögliche Lösung · zum {e:nächst}möglichen Termin" (at "barua pepe").]
+e28 Chini kwenye ukurasa wa sura, katika {de:Üben}, yaani mazoezi, unapanga mkutano kwa Superlativ nyingi za maneno mawili. Kisha unaamua: ulinganisho au kupunguza makali? Katika {de:Sprechen}, yaani kuzungumza, unafanya sentensi ziwe fupi na za adabu zaidi. Zisema kwa sauti.
+T22 [Tafel: title "Endelea kujizoeza". Chips "Üben · Prüfen" (at "Üben") · "Sprechen" (at "Sprechen").]
+e29 Lakini kwanza, bonyeza Cheza pamoja. Mapokezi, kengele inalia tena.
+T23 [Tafel: chip "▶ Cheza pamoja" glows (at "Cheza pamoja").]
+
+p01 (type) Bw. Berger: „Wo ist die Bushaltestelle, die am nächsten liegt?“ Sema kwa ufupi, kwa neno moja la nächst na gelegen: „Wo ist die …?“ → Antwort: Wo ist die nächstgelegene Bushaltestelle? | falsch → r01 LENA: Nächst und gelegen werden ein Wort. ‖ sw: Nächst na gelegen zinakuwa neno moja. → r01b ERZÄHLER: Kiishio kinakuja nyuma tu: {de:die nächstgelegene Bushaltestelle.}
+p02 (choice: meistbesuchte / meistebesuchte / meist besuchte) Lena: „Das ist das ___ Museum der Stadt.“ → Antwort: meistbesuchte | falsch → r02 ERZÄHLER: Kipande meist kinabaki bila kiishio, na yote yanakaa pamoja katika neno moja: {de:das meistbesuchte Museum.}
+p03 (choice: bestmögliche / bestmöglichste / bestemögliche) Bw. Berger: „Ich suche die ___ Verbindung nach Hamburg.“ → Antwort: bestmögliche | falsch → r03 OPA: Best ist schon ein Superlativ. ‖ sw: Best tayari ni Superlativ. → r03b ERZÄHLER: Huwezi kulinganisha mara mbili, na kipande cha mbele hakipati kiishio: {de:die bestmögliche Verbindung.}
+p04 (type) Bw. Berger: „Wann fährt der Zug, den ich als Nächstes nehmen kann?“ Sema kwa ufupi kwa nächst na möglich: „Wann fährt der …?“ → Antwort: Wann fährt der nächstmögliche Zug? | falsch → r04 LENA: Aus nächst und möglich wird ein Wort. ‖ sw: Nächst na möglich zinakuwa neno moja. → r04b ERZÄHLER: Na kiishio kinakuja nyuma: {de:der nächstmögliche Zug.}
+p05 (act: älterer / alter) Lena anaongea kwa simu: „Hier wartet ein ___ Herr auf Sie.“ Sema kwa adabu. → Antwort: älterer | [[BILD]] falsch → r05 OPA: Alter klingt zu direkt. ‖ sw: Alter inasikika moja kwa moja mno. → r05b ERZÄHLER: Absoluter Komparativ ina adabu zaidi: {de:ein älterer Herr.}
+p06 (choice: die ältere Dame / die alte Dame) Ukumbini mwa hoteli wameketi eine ältere Dame na eine alte Dame. Nani kwa uwezekano mkubwa ni mzee zaidi? → Antwort: die alte Dame | [[BILD]] falsch → r06 ERZÄHLER: Absoluter Komparativ inapunguza makali. {de:Eine ältere Dame} ni mtu mzima kiasi, {de:eine alte Dame} ni mzee. Kwa hiyo ältere ni mdogo zaidi.
+p07 (choice: normaler Komparativ / absoluter Komparativ) Bw. Berger: „Von den beiden Zimmern nehme ich das größere.“ Ni Komparativ ipi? → Antwort: normaler Komparativ | falsch → r07 LENA: Hier gibt es einen Vergleich. ‖ sw: Hapa kuna ulinganisho. → r07b ERZÄHLER: Vyumba viwili, na kimoja ni kikubwa kuliko kingine. Hiyo ni Komparativ ya kawaida.
+p08 (choice: normaler Komparativ / absoluter Komparativ) Lena: „Eine größere Firma hat unser Hotel gekauft.“ Ni Komparativ ipi? → Antwort: absoluter Komparativ | falsch → r08 ERZÄHLER: Kubwa kuliko nani? Hakuna als, wala ulinganisho. Inamaanisha kampuni kubwa kiasi.
+p09 (type) Babu Sepp: „Ich habe ein ziemlich neues Fahrrad.“ Sema kwa absoluter Komparativ: „Ich habe ein …“ → Antwort: Ich habe ein neueres Fahrrad. | falsch → r09 OPA: Ziemlich neu heißt einfach: neuer, ohne als. ‖ sw: Mpya kiasi ni neuer tu, bila als. → r09b ERZÄHLER: Pamoja na kiishio: {de:ein neueres Fahrrad.}
+p10 (choice: längerer / langer) Lena: „Kato arbeitet seit ___ Zeit bei uns, seit etwa einem Jahr.“ → Antwort: längerer | falsch → r10 LENA: Ein Jahr ist weder lang noch kurz. ‖ sw: Mwaka mmoja si mrefu wala si mfupi. → r10b ERZÄHLER: Mwaka mmoja unafaa {de:seit längerer Zeit:} ni muda mfupi kuliko {de:seit langer Zeit.}

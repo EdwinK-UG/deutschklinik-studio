@@ -1,0 +1,1765 @@
+{
+ "n": 63,
+ "level": "B1",
+ "title": "Passiv in der Vergangenheit: wurde … und ist … worden",
+ "kicker": "wurde gebaut – ist gebaut worden",
+ "intro": "Auch über Vergangenes kannst du im Passiv sprechen. Im <b>Präteritum</b> heißt es <b>wurde + Partizip II</b>, im <b>Perfekt</b> <b>sein + Partizip II + worden</b>. Mit Modalverb: <b>musste … gemacht werden</b>.",
+ "hero": "Die Brücke {v:wurde} 1932 {t:gebaut}.",
+ "lemmas": {
+  "wurde": "werden",
+  "wurden": "werden",
+  "worden": "werden",
+  "gebaut": "bauen",
+  "renoviert": "renovieren",
+  "eröffnet": "eröffnen",
+  "musste": "müssen"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Drei Formen für die Vergangenheit",
+   "head": [
+    "Form",
+    "Position 1",
+    "Position 2",
+    "Mitte",
+    "Ende"
+   ],
+   "rows": [
+    [
+     "Präteritum",
+     "Das Stadion",
+     "{v:wurde}",
+     "1974",
+     "{t:eröffnet}."
+    ],
+    [
+     "Perfekt",
+     "Das Stadion",
+     "{v:ist}",
+     "1974",
+     "{t:eröffnet worden}."
+    ],
+    [
+     "Modalverb im Präteritum",
+     "Das Stadion",
+     "{v:musste}",
+     "2015",
+     "{t:renoviert werden}."
+    ]
+   ],
+   "foot": "<b>Präteritum:</b> wurd- (Position 2) + Partizip II (Ende). <b>Perfekt:</b> sein (Position 2) + Partizip II + <b>worden</b> (Ende). <b>Mit Modalverb:</b> Modalverb im Präteritum (Position 2) + Partizip II + <b>werden</b> im Infinitiv (Ende)."
+  },
+  {
+   "type": "conj",
+   "title": "werden im Präteritum",
+   "intro": "Achte auf die Endungen – ich und er/sie/es haben dieselbe Form.",
+   "verbs": {
+    "werden": {
+     "f": [
+      "wurde",
+      "wurde{e:st}",
+      "wurde",
+      "wurde{e:n}",
+      "wurde{e:t}",
+      "wurde{e:n}"
+     ],
+     "n": "ich wurde, er/sie/es/man wurde – keine Endung. Nicht verwechseln mit würde (Konjunktiv II)!"
+    }
+   }
+  },
+  {
+   "type": "note",
+   "title": "worden – ohne ge-!",
+   "text": "Im Passiv Perfekt heißt das Partizip von werden {t:worden}, ohne ge-: Das Stadion ist {t:eröffnet worden}. Die Form {e:geworden} benutzt man nur, wenn werden allein steht: Lena ist Ärztin {t:geworden}. (Mehr dazu in Kapitel 65.)"
+  },
+  {
+   "type": "grid",
+   "title": "Perfekt im Passiv: immer mit sein",
+   "head": [
+    "",
+    "Satz"
+   ],
+   "rows": [
+    [
+     "Aktiv Perfekt",
+     "Man {v:hat} die Brücke {t:gesperrt}."
+    ],
+    [
+     "Passiv Perfekt",
+     "Die Brücke {v:ist} {t:gesperrt worden}."
+    ]
+   ],
+   "hl": [
+    1
+   ],
+   "foot": "Auch wenn das Verb im Aktiv mit <b>haben</b> steht: Im Passiv Perfekt steht immer <b>sein</b>, denn werden bildet sein Perfekt mit sein (ich bin … worden, du bist … worden, wir sind … worden)."
+  },
+  {
+   "type": "cards",
+   "title": "Wann welche Form?",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "Präteritum",
+     "k": "n",
+     "icon": "book-open",
+     "p": "Typisch in geschriebenen Texten: Geschichte, Berichte, Nachrichten.",
+     "ex": "Die erste Brücke {v:wurde} 1820 {t:gebaut}."
+    },
+    {
+     "t": "Perfekt",
+     "k": "d",
+     "icon": "message-circle",
+     "p": "Typisch, wenn man spricht oder etwas Neues erzählt.",
+     "ex": "Stell dir vor, mein Fahrrad {v:ist} {t:gestohlen worden}!"
+    },
+    {
+     "t": "Schlagzeile",
+     "k": "ac",
+     "icon": "newspaper",
+     "p": "In Schlagzeilen fehlt oft das Hilfsverb. Der ganze Satz steht dann im Perfekt oder Präteritum.",
+     "ex": "„Neue Brücke eröffnet“ = Eine neue Brücke {v:ist} {t:eröffnet worden}."
+    },
+    {
+     "t": "im Nebensatz",
+     "k": "ok",
+     "icon": "arrow-right-to-line",
+     "p": "Im Nebensatz wandert das Hilfsverb (wird, wurde, ist) ganz nach hinten.",
+     "ex": "Wir sind zu spät gekommen, weil die Straße {t:gesperrt worden} {v:ist}."
+    }
+   ]
+  },
+  {
+   "type": "merk",
+   "text": "Präteritum: {v:wurde} … {t:gebaut} · Perfekt: {v:ist} … {t:gebaut worden} · mit Modalverb: {v:musste} … {t:gebaut werden}"
+  }
+ ],
+ "examples": [
+  "Das Telefon {v:wurde} 1876 zum ersten Mal öffentlich {t:vorgestellt}.",
+  "Unser Auto {v:ist} gestern {t:abgeschleppt worden}.",
+  "Die Kinder {v:wurden} vom Bus {t:abgeholt}.",
+  "{v:Bist} du schon zum Vorstellungsgespräch {t:eingeladen worden}?",
+  "Der Flug {v:musste} wegen Nebel {t:verschoben werden}.",
+  "Wann {v:wurde} die Universität {t:gegründet}?",
+  "Ich {v:wollte} nicht {t:gestört werden}.",
+  "Weißt du, warum das Konzert {t:abgesagt worden} {v:ist}?"
+ ],
+ "exercises": [
+  {
+   "id": "u1",
+   "type": "choice",
+   "title": "Welche Form?",
+   "instr": "Wähle die richtige Form für das Passiv in der Vergangenheit.",
+   "source": {
+    "chapter": 63,
+    "exercise": "1a"
+   },
+   "items": [
+    "Das Rathaus ((wurde|wurden|würde)) 1890 gebaut.",
+    "Die Fotos ((wurden|wurde|worden)) gestern gelöscht.",
+    "Der Laptop ist schon repariert ((worden|geworden|gewesen)).",
+    "Ich ((wurde|wurden|wurdest)) nach meiner Meinung gefragt.",
+    "Wir sind nicht eingeladen ((worden|geworden|wurden)).",
+    "Das Paket musste zurückgeschickt ((werden|worden|wurde)).",
+    "Ihr ((wurdet|wurden|wurde)) vom Trainer gelobt.",
+    "Die Kinder ((sind|haben|wurden)) vom Arzt untersucht worden.",
+    "((Bist|Hast|Wurdest)) du schon angerufen worden?"
+   ],
+   "note": [
+    "wurde (Sg.)",
+    "wurden (Pl.)",
+    "Perfekt: worden ohne ge-",
+    "ich wurde",
+    "Perfekt: worden",
+    "Modalverb: + werden (Infinitiv)",
+    "ihr wurdet",
+    "Perfekt Passiv immer mit sein",
+    "du bist … worden"
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "fill",
+   "title": "werden im Präteritum",
+   "instr": "Ergänze werden im Präteritum.",
+   "source": {
+    "chapter": 63,
+    "exercise": "1a"
+   },
+   "items": [
+    "Ich [[wurde]] am Flughafen kontrolliert.",
+    "Du [[wurdest]] auf der Feier von allen vermisst.",
+    "Der Zug [[wurde]] wegen Schnee gestoppt.",
+    "Wir [[wurden]] sehr freundlich empfangen.",
+    "Ihr [[wurdet]] als Erste aufgerufen.",
+    "Die Fenster [[wurden]] im Herbst erneuert.",
+    "Frau Dr. Weber, Sie [[wurden]] heute zweimal angerufen.",
+    "Früher [[wurde]] man oft nicht gefragt."
+   ],
+   "note": [
+    "ich wurde",
+    "du wurdest",
+    "er/sie/es wurde",
+    "wir wurden",
+    "ihr wurdet",
+    "sie wurden",
+    "Sie wurden",
+    "man wurde"
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "type",
+   "title": "Präteritum und Perfekt",
+   "instr": "Schreib zu jedem Stichwort zwei Passivsätze: einmal im Präteritum (wurde + Partizip II), einmal im Perfekt (sein + Partizip II + worden). Beginne mit dem Subjekt.",
+   "source": {
+    "chapter": 63,
+    "exercise": "1a"
+   },
+   "items": [
+    {
+     "q": "die Rechnung • drucken – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Rechnung wurde gedruckt"
+     ],
+     "bad": [
+      "Die Rechnung wurden gedruckt",
+      "Die Rechnung wurde gedruckt worden",
+      "Die Rechnung wurde gedruckt geworden"
+     ],
+     "spec": "ex1a.1 — Präteritum: wurd- + Partizip II"
+    },
+    {
+     "q": "die Rechnung • drucken – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Rechnung ist gedruckt worden"
+     ],
+     "bad": [
+      "Die Rechnung ist gedruckt geworden",
+      "Die Rechnung hat gedruckt worden",
+      "Die Rechnung ist gedruckt wurde"
+     ],
+     "spec": "ex1a.1 — Perfekt: sein + Partizip II + worden"
+    },
+    {
+     "q": "ein Brief • abschicken – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ein Brief wurde abgeschickt"
+     ],
+     "bad": [
+      "Ein Brief wurden abgeschickt",
+      "Ein Brief wurde abgeschickt worden",
+      "Ein Brief wurde abgeschickt geworden"
+     ],
+     "spec": "ex1a.2 — Präteritum: wurd- + Partizip II"
+    },
+    {
+     "q": "ein Brief • abschicken – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ein Brief ist abgeschickt worden"
+     ],
+     "bad": [
+      "Ein Brief ist abgeschickt geworden",
+      "Ein Brief hat abgeschickt worden",
+      "Ein Brief ist abgeschickt wurde"
+     ],
+     "spec": "ex1a.2 — Perfekt: sein + Partizip II + worden"
+    },
+    {
+     "q": "ich • gründlich untersuchen – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich wurde gründlich untersucht"
+     ],
+     "bad": [
+      "Ich wurden gründlich untersucht",
+      "Ich wurde gründlich untersucht worden",
+      "Ich wurde gründlich untersucht geworden"
+     ],
+     "spec": "ex1a.3 — Präteritum: wurd- + Partizip II"
+    },
+    {
+     "q": "ich • gründlich untersuchen – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich bin gründlich untersucht worden"
+     ],
+     "bad": [
+      "Ich bin gründlich untersucht geworden",
+      "Ich habe gründlich untersucht worden",
+      "Ich bin gründlich untersucht wurde"
+     ],
+     "spec": "ex1a.3 — Perfekt: sein + Partizip II + worden"
+    },
+    {
+     "q": "du • vom Chef loben – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Du wurdest vom Chef gelobt"
+     ],
+     "bad": [
+      "Du wurde vom Chef gelobt",
+      "Du wurdest vom Chef gelobt worden",
+      "Du wurdest vom Chef gelobt geworden"
+     ],
+     "spec": "ex1a.4 — Präteritum: wurd- + Partizip II"
+    },
+    {
+     "q": "du • vom Chef loben – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Du bist vom Chef gelobt worden"
+     ],
+     "bad": [
+      "Du bist vom Chef gelobt geworden",
+      "Du hast vom Chef gelobt worden",
+      "Du bist vom Chef gelobt wurde"
+     ],
+     "spec": "ex1a.4 — Perfekt: sein + Partizip II + worden"
+    },
+    {
+     "q": "wir • herzlich begrüßen – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir wurden herzlich begrüßt"
+     ],
+     "bad": [
+      "Wir wurde herzlich begrüßt",
+      "Wir wurden herzlich begrüßt worden",
+      "Wir wurden herzlich begrüßt geworden"
+     ],
+     "spec": "ex1a.5 — Präteritum: wurd- + Partizip II"
+    },
+    {
+     "q": "wir • herzlich begrüßen – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir sind herzlich begrüßt worden"
+     ],
+     "bad": [
+      "Wir sind herzlich begrüßt geworden",
+      "Wir haben herzlich begrüßt worden",
+      "Wir sind herzlich begrüßt wurde"
+     ],
+     "spec": "ex1a.5 — Perfekt: sein + Partizip II + worden"
+    },
+    {
+     "q": "die Fahrräder • stehlen – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Fahrräder wurden gestohlen"
+     ],
+     "bad": [
+      "Die Fahrräder wurde gestohlen",
+      "Die Fahrräder wurden gestohlen worden",
+      "Die Fahrräder wurden gestohlen geworden"
+     ],
+     "spec": "ex1a.6 — Präteritum: wurd- + Partizip II"
+    },
+    {
+     "q": "die Fahrräder • stehlen – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Fahrräder sind gestohlen worden"
+     ],
+     "bad": [
+      "Die Fahrräder sind gestohlen geworden",
+      "Die Fahrräder haben gestohlen worden",
+      "Die Fahrräder sind gestohlen wurde"
+     ],
+     "spec": "ex1a.6 — Perfekt: sein + Partizip II + worden"
+    },
+    {
+     "q": "ihr • richtig beraten – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ihr wurdet richtig beraten"
+     ],
+     "bad": [
+      "Ihr wurden richtig beraten",
+      "Ihr wurdet richtig beraten worden",
+      "Ihr wurdet richtig beraten geworden"
+     ],
+     "spec": "ex1a.7 — Präteritum: wurd- + Partizip II"
+    },
+    {
+     "q": "ihr • richtig beraten – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ihr seid richtig beraten worden"
+     ],
+     "bad": [
+      "Ihr seid richtig beraten geworden",
+      "Ihr habt richtig beraten worden",
+      "Ihr seid richtig beraten wurde"
+     ],
+     "spec": "ex1a.7 — Perfekt: sein + Partizip II + worden"
+    },
+    {
+     "q": "Sie • zweimal anrufen – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie wurden zweimal angerufen"
+     ],
+     "bad": [
+      "Sie wurde zweimal angerufen",
+      "Sie wurden zweimal angerufen worden",
+      "Sie wurden zweimal angerufen geworden"
+     ],
+     "spec": "ex1a.8 — Präteritum: wurd- + Partizip II"
+    },
+    {
+     "q": "Sie • zweimal anrufen – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie sind zweimal angerufen worden"
+     ],
+     "bad": [
+      "Sie sind zweimal angerufen geworden",
+      "Sie haben zweimal angerufen worden",
+      "Sie sind zweimal angerufen wurde"
+     ],
+     "spec": "ex1a.8 — Perfekt: sein + Partizip II + worden"
+    },
+    {
+     "q": "das Konzert • wegen Regen absagen – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Konzert wurde wegen Regen abgesagt"
+     ],
+     "bad": [
+      "Das Konzert wurden wegen Regen abgesagt",
+      "Das Konzert wurde wegen Regen abgesagt worden",
+      "Das Konzert wurde wegen Regen abgesagt geworden"
+     ],
+     "spec": "extra (ex1a) — Präteritum: wurd- + Partizip II"
+    },
+    {
+     "q": "das Konzert • wegen Regen absagen – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Konzert ist wegen Regen abgesagt worden"
+     ],
+     "bad": [
+      "Das Konzert ist wegen Regen abgesagt geworden",
+      "Das Konzert hat wegen Regen abgesagt worden",
+      "Das Konzert ist wegen Regen abgesagt wurde"
+     ],
+     "spec": "extra (ex1a) — Perfekt: sein + Partizip II + worden"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "type",
+   "title": "Ins Perfekt",
+   "instr": "Schreib den Satz im Passiv Perfekt: sein + Partizip II + worden.",
+   "source": {
+    "chapter": 63,
+    "exercise": "1a"
+   },
+   "items": [
+    {
+     "q": "Der Dieb wurde gestern gefasst.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Dieb ist gestern gefasst worden",
+      "Gestern ist der Dieb gefasst worden"
+     ],
+     "bad": [
+      "Der Dieb ist gestern gefasst geworden",
+      "Der Dieb ist gestern gefasst wurde",
+      "Der Dieb hat gestern gefasst worden"
+     ],
+     "spec": "ex1a (Umformung) — Präteritum → Perfekt Passiv"
+    },
+    {
+     "q": "Die Gäste wurden mit Musik begrüßt.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Gäste sind mit Musik begrüßt worden"
+     ],
+     "bad": [
+      "Die Gäste sind mit Musik begrüßt geworden",
+      "Die Gäste sind mit Musik begrüßt wurde",
+      "Die Gäste haben mit Musik begrüßt worden"
+     ],
+     "spec": "ex1a (Umformung) — Präteritum → Perfekt Passiv"
+    },
+    {
+     "q": "Ich wurde zum Geburtstag überrascht.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich bin zum Geburtstag überrascht worden"
+     ],
+     "bad": [
+      "Ich bin zum Geburtstag überrascht geworden",
+      "Ich bin zum Geburtstag überrascht wurde",
+      "Ich habe zum Geburtstag überrascht worden"
+     ],
+     "spec": "ex1a (Umformung) — Präteritum → Perfekt Passiv"
+    },
+    {
+     "q": "Wurdest du nach deiner Adresse gefragt?",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Bist du nach deiner Adresse gefragt worden"
+     ],
+     "bad": [
+      "Bist du nach deiner Adresse gefragt geworden",
+      "Bist du nach deiner Adresse gefragt wurde",
+      "Hast du nach deiner Adresse gefragt worden"
+     ],
+     "spec": "ex1a (Umformung) — Präteritum → Perfekt Passiv"
+    },
+    {
+     "q": "Das Spiel wurde wegen Gewitter abgebrochen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Spiel ist wegen Gewitter abgebrochen worden"
+     ],
+     "bad": [
+      "Das Spiel ist wegen Gewitter abgebrochen geworden",
+      "Das Spiel ist wegen Gewitter abgebrochen wurde",
+      "Das Spiel hat wegen Gewitter abgebrochen worden"
+     ],
+     "spec": "ex1a (Umformung) — Präteritum → Perfekt Passiv"
+    },
+    {
+     "q": "Wir wurden vom Lärm geweckt.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir sind vom Lärm geweckt worden"
+     ],
+     "bad": [
+      "Wir sind vom Lärm geweckt geworden",
+      "Wir sind vom Lärm geweckt wurde",
+      "Wir haben vom Lärm geweckt worden"
+     ],
+     "spec": "ex1a (Umformung) — Präteritum → Perfekt Passiv"
+    },
+    {
+     "q": "Die Bilder wurden in Paris gemalt.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Bilder sind in Paris gemalt worden"
+     ],
+     "bad": [
+      "Die Bilder sind in Paris gemalt geworden",
+      "Die Bilder sind in Paris gemalt wurde",
+      "Die Bilder haben in Paris gemalt worden"
+     ],
+     "spec": "ex1a (Umformung) — Präteritum → Perfekt Passiv"
+    },
+    {
+     "q": "Ihr wurdet nicht vergessen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ihr seid nicht vergessen worden"
+     ],
+     "bad": [
+      "Ihr seid nicht vergessen geworden",
+      "Ihr seid nicht vergessen wurde",
+      "Ihr habt nicht vergessen worden"
+     ],
+     "spec": "ex1a (Umformung) — Präteritum → Perfekt Passiv"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "type",
+   "title": "Modalverb im Präteritum",
+   "instr": "Schreib einen Satz im Passiv mit Modalverb im Präteritum: Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "source": {
+    "chapter": 63,
+    "exercise": "1b"
+   },
+   "items": [
+    {
+     "q": "der Flug • müssen • absagen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Flug musste abgesagt werden"
+     ],
+     "bad": [
+      "Der Flug musste abgesagt worden",
+      "Der Flug muss abgesagt werden",
+      "Der Flug musste abgesagt wurde"
+     ],
+     "spec": "ex1b.1 — musste + Partizip + werden"
+    },
+    {
+     "q": "die Reifen • müssen • wechseln",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Reifen mussten gewechselt werden"
+     ],
+     "bad": [
+      "Die Reifen musste gewechselt werden",
+      "Die Reifen mussten gewechselt worden",
+      "Die Reifen mussten wechseln werden"
+     ],
+     "spec": "ex1b.2 — Plural mussten"
+    },
+    {
+     "q": "du • müssen • abholen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Du musstest abgeholt werden"
+     ],
+     "bad": [
+      "Du musste abgeholt werden",
+      "Du musstest abgeholt worden",
+      "Du musstest abholen werden"
+     ],
+     "spec": "ex1b.3 — du musstest"
+    },
+    {
+     "q": "ich • wollen • nicht stören",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich wollte nicht gestört werden"
+     ],
+     "bad": [
+      "Ich wollte nicht gestört worden",
+      "Ich will nicht gestört werden",
+      "Ich wollte nicht stören werden"
+     ],
+     "spec": "ex1b.4 — ich wollte"
+    },
+    {
+     "q": "die Datei • nicht können • öffnen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Datei konnte nicht geöffnet werden"
+     ],
+     "bad": [
+      "Die Datei konnte nicht geöffnet worden",
+      "Die Datei könnte nicht geöffnet werden",
+      "Die Datei konnten nicht geöffnet werden"
+     ],
+     "spec": "ex1b.5 — konnte nicht"
+    },
+    {
+     "q": "wir • sollen • um sechs wecken",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir sollten um sechs geweckt werden"
+     ],
+     "bad": [
+      "Wir sollte um sechs geweckt werden",
+      "Wir sollten um sechs geweckt worden",
+      "Wir sollen um sechs geweckt werden"
+     ],
+     "spec": "extra — wir sollten"
+    },
+    {
+     "q": "die Hunde • dürfen • nicht füttern",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Hunde durften nicht gefüttert werden"
+     ],
+     "bad": [
+      "Die Hunde durfte nicht gefüttert werden",
+      "Die Hunde dürften nicht gefüttert werden",
+      "Die Hunde durften nicht gefüttert worden"
+     ],
+     "spec": "extra — durften (ohne Umlaut)"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "type",
+   "title": "Die Chronik unserer Schule",
+   "instr": "Mach aus jeder Notiz einen Passivsatz (Präteritum). Die Jahreszahl steht auf Position 1, danach kommt sofort wurde / wurden.",
+   "source": {
+    "chapter": 63,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "1958: die Schule gründen",
+     "pre": "1958",
+     "end": ".",
+     "ok": [
+      "wurde die Schule gegründet"
+     ],
+     "bad": [
+      "wurde die Schule gegründen",
+      "wurden die Schule gegründet",
+      "die Schule wurde gegründet"
+     ],
+     "spec": "ex2.1 — Zeit auf Pos. 1, wurd- + Subjekt + Partizip"
+    },
+    {
+     "q": "1972: eine Turnhalle bauen",
+     "pre": "1972",
+     "end": ".",
+     "ok": [
+      "wurde eine Turnhalle gebaut"
+     ],
+     "bad": [
+      "wurde einen Turnhalle gebaut",
+      "wurde eine Turnhalle gebauen",
+      "ist eine Turnhalle gebaut"
+     ],
+     "spec": "ex2.2 — Zeit auf Pos. 1, wurd- + Subjekt + Partizip"
+    },
+    {
+     "q": "1985: den ersten Computerraum einrichten",
+     "pre": "1985",
+     "end": ".",
+     "ok": [
+      "wurde der erste Computerraum eingerichtet"
+     ],
+     "bad": [
+      "wurde den ersten Computerraum eingerichtet",
+      "wurde der erste Computerraum geeinrichtet",
+      "wurden der erste Computerraum eingerichtet"
+     ],
+     "spec": "ex2.3 — Zeit auf Pos. 1, wurd- + Subjekt + Partizip"
+    },
+    {
+     "q": "1999: das alte Dach erneuern",
+     "pre": "1999",
+     "end": ".",
+     "ok": [
+      "wurde das alte Dach erneuert"
+     ],
+     "bad": [
+      "wurde das alte Dach geerneuert",
+      "wurden das alte Dach erneuert",
+      "wird das alte Dach erneuert"
+     ],
+     "spec": "ex2.4 — Zeit auf Pos. 1, wurd- + Subjekt + Partizip"
+    },
+    {
+     "q": "2010: eine Mensa eröffnen",
+     "pre": "2010",
+     "end": ".",
+     "ok": [
+      "wurde eine Mensa eröffnet"
+     ],
+     "bad": [
+      "wurde eine Mensa geeröffnet",
+      "wurde eine Mensa eröffnen",
+      "eine Mensa wurde eröffnet"
+     ],
+     "spec": "ex2.5 — Zeit auf Pos. 1, wurd- + Subjekt + Partizip"
+    },
+    {
+     "q": "2020: alle Klassen mit Tablets ausstatten",
+     "pre": "2020",
+     "end": ".",
+     "ok": [
+      "wurden alle Klassen mit Tablets ausgestattet"
+     ],
+     "bad": [
+      "wurde alle Klassen mit Tablets ausgestattet",
+      "wurden alle Klassen mit Tablets geausstattet",
+      "wurden alle Klassen mit Tablets ausstatten"
+     ],
+     "spec": "ex2.6 — Zeit auf Pos. 1, wurd- + Subjekt + Partizip"
+    },
+    {
+     "q": "2023: einen Schulgarten anlegen",
+     "pre": "2023",
+     "end": ".",
+     "ok": [
+      "wurde ein Schulgarten angelegt"
+     ],
+     "bad": [
+      "wurde einen Schulgarten angelegt",
+      "wurde ein Schulgarten geanlegt",
+      "wurde ein Schulgarten anlegt"
+     ],
+     "spec": "extra (ex2) — Akk. einen → Nom. ein"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "order",
+   "title": "Fragen an die Geschichte",
+   "instr": "Bau Fragen im Passiv Perfekt. Das Fragewort steht vorne.",
+   "source": {
+    "chapter": 63,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "tiles": [
+      "erfunden",
+      "Wann",
+      "die Glühbirne",
+      "ist",
+      "worden"
+     ],
+     "ok": [
+      "Wann ist die Glühbirne erfunden worden"
+     ],
+     "end": "?",
+     "spec": "ex3.1 — Wann + ist + Subjekt + Partizip + worden"
+    },
+    {
+     "tiles": [
+      "entdeckt",
+      "sind",
+      "Von wem",
+      "die Röntgenstrahlen",
+      "worden"
+     ],
+     "ok": [
+      "Von wem sind die Röntgenstrahlen entdeckt worden"
+     ],
+     "end": "?",
+     "spec": "ex3.2 — Von wem + sind (Plural)"
+    },
+    {
+     "tiles": [
+      "getrunken",
+      "Wo",
+      "die Schokolade",
+      "zuerst",
+      "ist",
+      "worden"
+     ],
+     "ok": [
+      "Wo ist die Schokolade zuerst getrunken worden",
+      "Wo ist zuerst die Schokolade getrunken worden"
+     ],
+     "end": "?",
+     "spec": "ex3.3 — Wo + ist …"
+    },
+    {
+     "tiles": [
+      "gebaut",
+      "ist",
+      "an der Chinesischen Mauer",
+      "Wie lange",
+      "worden"
+     ],
+     "ok": [
+      "Wie lange ist an der Chinesischen Mauer gebaut worden"
+     ],
+     "end": "?",
+     "spec": "ex3.4 — Wie lange; Passiv ohne Subjekt"
+    },
+    {
+     "tiles": [
+      "verschickt",
+      "die erste SMS",
+      "Wann",
+      "worden",
+      "ist"
+     ],
+     "ok": [
+      "Wann ist die erste SMS verschickt worden"
+     ],
+     "end": "?",
+     "spec": "ex3.5 — Wann + ist"
+    },
+    {
+     "tiles": [
+      "ausgetragen",
+      "Wo",
+      "die Olympischen Spiele",
+      "sind",
+      "zum ersten Mal",
+      "worden"
+     ],
+     "ok": [
+      "Wo sind die Olympischen Spiele zum ersten Mal ausgetragen worden",
+      "Wo sind zum ersten Mal die Olympischen Spiele ausgetragen worden"
+     ],
+     "end": "?",
+     "spec": "ex3.6 — Wo + sind + Zeitangabe"
+    },
+    {
+     "tiles": [
+      "entwickelt",
+      "die Relativitätstheorie",
+      "Von wem",
+      "ist",
+      "worden"
+     ],
+     "ok": [
+      "Von wem ist die Relativitätstheorie entwickelt worden"
+     ],
+     "end": "?",
+     "spec": "extra — Von wem + ist"
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "type": "type",
+   "title": "Kurz vor der Hochzeit",
+   "instr": "Alles ist schon erledigt! Antworte im Passiv Perfekt mit schon. Wiederhole das Nomen.",
+   "source": {
+    "chapter": 63,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "Und die Einladungen? (verschicken)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Einladungen sind schon verschickt worden"
+     ],
+     "bad": [
+      "Die Einladungen sind schon verschickt geworden",
+      "Die Einladungen haben schon verschickt worden",
+      "Die Einladungen ist schon verschickt worden"
+     ],
+     "spec": "ex4.1 — sein + schon + Partizip + worden"
+    },
+    {
+     "q": "Und die Torte? (bestellen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Torte ist schon bestellt worden"
+     ],
+     "bad": [
+      "Die Torte ist schon bestellt geworden",
+      "Die Torte hat schon bestellt worden",
+      "Die Torte sind schon bestellt worden"
+     ],
+     "spec": "ex4.2 — sein + schon + Partizip + worden"
+    },
+    {
+     "q": "Und die Ringe? (abholen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Ringe sind schon abgeholt worden"
+     ],
+     "bad": [
+      "Die Ringe sind schon abgeholt geworden",
+      "Die Ringe haben schon abgeholt worden",
+      "Die Ringe ist schon abgeholt worden"
+     ],
+     "spec": "ex4.3 — sein + schon + Partizip + worden"
+    },
+    {
+     "q": "Und der Saal? (schmücken)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Saal ist schon geschmückt worden"
+     ],
+     "bad": [
+      "Der Saal ist schon geschmückt geworden",
+      "Der Saal hat schon geschmückt worden",
+      "Der Saal sind schon geschmückt worden"
+     ],
+     "spec": "ex4.4 — sein + schon + Partizip + worden"
+    },
+    {
+     "q": "Und das Kleid? (kürzen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Kleid ist schon gekürzt worden"
+     ],
+     "bad": [
+      "Das Kleid ist schon gekürzt geworden",
+      "Das Kleid hat schon gekürzt worden",
+      "Das Kleid sind schon gekürzt worden"
+     ],
+     "spec": "ex4.5 — sein + schon + Partizip + worden"
+    },
+    {
+     "q": "Und die Band? (buchen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Band ist schon gebucht worden"
+     ],
+     "bad": [
+      "Die Band ist schon gebucht geworden",
+      "Die Band hat schon gebucht worden",
+      "Die Band sind schon gebucht worden"
+     ],
+     "spec": "ex4.6 — sein + schon + Partizip + worden"
+    },
+    {
+     "q": "Und der Fotograf? (bezahlen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Fotograf ist schon bezahlt worden"
+     ],
+     "bad": [
+      "Der Fotograf ist schon bezahlt geworden",
+      "Der Fotograf hat schon bezahlt worden",
+      "Der Fotograf sind schon bezahlt worden"
+     ],
+     "spec": "extra (ex4) — Perfekt Passiv"
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "type": "type",
+   "title": "Die Theateraufführung war ein Erfolg",
+   "instr": "Was musste vorher gemacht werden? Schreib Sätze im Passiv Präteritum mit müssen. Beginne mit der Sache.",
+   "source": {
+    "chapter": 63,
+    "exercise": "5"
+   },
+   "items": [
+    {
+     "q": "die Rollen verteilen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Rollen mussten verteilt werden"
+     ],
+     "bad": [
+      "Die Rollen musste verteilt werden",
+      "Die Rollen mussten verteilt worden",
+      "Die Rollen müssen verteilt werden"
+     ],
+     "spec": "ex5.1 — mussten/musste + Partizip + werden; Akk → Nom"
+    },
+    {
+     "q": "den Text auswendig lernen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Text musste auswendig gelernt werden"
+     ],
+     "bad": [
+      "Den Text musste auswendig gelernt werden",
+      "Der Text mussten auswendig gelernt werden",
+      "Der Text musste auswendig gelernt worden"
+     ],
+     "spec": "ex5.2 — mussten/musste + Partizip + werden; Akk → Nom"
+    },
+    {
+     "q": "Kostüme nähen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Kostüme mussten genäht werden",
+      "Die Kostüme mussten genäht werden"
+     ],
+     "bad": [
+      "Kostüme musste genäht werden",
+      "Kostüme mussten genäht worden",
+      "Kostüme mussten nähen werden"
+     ],
+     "spec": "ex5.3 — mussten/musste + Partizip + werden; Akk → Nom"
+    },
+    {
+     "q": "eine Bühne bauen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Eine Bühne musste gebaut werden"
+     ],
+     "bad": [
+      "Einen Bühne musste gebaut werden",
+      "Eine Bühne mussten gebaut werden",
+      "Eine Bühne musste gebaut worden"
+     ],
+     "spec": "ex5.4 — mussten/musste + Partizip + werden; Akk → Nom"
+    },
+    {
+     "q": "Plakate drucken",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Plakate mussten gedruckt werden",
+      "Die Plakate mussten gedruckt werden"
+     ],
+     "bad": [
+      "Plakate musste gedruckt werden",
+      "Plakate mussten gedruckt worden",
+      "Plakate müssen gedruckt werden"
+     ],
+     "spec": "ex5.5 — mussten/musste + Partizip + werden; Akk → Nom"
+    },
+    {
+     "q": "den Saal mieten",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Saal musste gemietet werden"
+     ],
+     "bad": [
+      "Den Saal musste gemietet werden",
+      "Der Saal musste gemietet worden",
+      "Der Saal muss gemietet werden"
+     ],
+     "spec": "ex5.6 — mussten/musste + Partizip + werden; Akk → Nom"
+    },
+    {
+     "q": "Eintrittskarten verkaufen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Eintrittskarten mussten verkauft werden",
+      "Die Eintrittskarten mussten verkauft werden"
+     ],
+     "bad": [
+      "Eintrittskarten musste verkauft werden",
+      "Eintrittskarten mussten verkauft worden",
+      "Eintrittskarten mussten verkaufen werden"
+     ],
+     "spec": "ex5.7 — mussten/musste + Partizip + werden; Akk → Nom"
+    },
+    {
+     "q": "das Licht testen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Licht musste getestet werden"
+     ],
+     "bad": [
+      "Das Licht mussten getestet werden",
+      "Das Licht musste getestet worden",
+      "Das Licht musste gestestet werden"
+     ],
+     "spec": "ex5.8 — mussten/musste + Partizip + werden; Akk → Nom"
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "type": "type",
+   "title": "Der Führerschein",
+   "instr": "Schreib die Sätze im Passiv. Behalte die Zeit (Präsens, Präteritum oder Perfekt). Der Anfang ist schon da.",
+   "source": {
+    "chapter": 63,
+    "exercise": "6"
+   },
+   "items": [
+    {
+     "q": "Man musste viele Fahrstunden nehmen.",
+     "pre": "Viele Fahrstunden",
+     "end": ".",
+     "ok": [
+      "mussten genommen werden"
+     ],
+     "bad": [
+      "musste genommen werden",
+      "mussten genommen worden",
+      "sind genommen worden"
+     ],
+     "spec": "ex6.1 — Modalverb Präteritum → mussten … werden"
+    },
+    {
+     "q": "Man hat die Verkehrsregeln gelernt.",
+     "pre": "Die Verkehrsregeln",
+     "end": ".",
+     "ok": [
+      "sind gelernt worden"
+     ],
+     "bad": [
+      "haben gelernt worden",
+      "sind gelernt geworden",
+      "ist gelernt worden"
+     ],
+     "spec": "ex6.2 — Perfekt → sind … worden"
+    },
+    {
+     "q": "Man hat mit dem Fahrlehrer das Einparken geübt.",
+     "pre": "Das Einparken",
+     "end": ".",
+     "ok": [
+      "ist mit dem Fahrlehrer geübt worden"
+     ],
+     "bad": [
+      "hat mit dem Fahrlehrer geübt worden",
+      "ist mit dem Fahrlehrer geübt geworden",
+      "wurde mit dem Fahrlehrer geübt worden"
+     ],
+     "spec": "ex6.3 — Perfekt mit Ergänzung"
+    },
+    {
+     "q": "Man hat viele Testbögen ausgefüllt.",
+     "pre": "Viele Testbögen",
+     "end": ".",
+     "ok": [
+      "sind ausgefüllt worden"
+     ],
+     "bad": [
+      "haben ausgefüllt worden",
+      "ist ausgefüllt worden",
+      "sind ausgefüllt geworden"
+     ],
+     "spec": "ex6.4 — Perfekt Plural"
+    },
+    {
+     "q": "Man konnte nicht jede Kurve perfekt fahren.",
+     "pre": "Nicht jede Kurve",
+     "end": ".",
+     "ok": [
+      "konnte perfekt gefahren werden"
+     ],
+     "bad": [
+      "konnten perfekt gefahren werden",
+      "konnte perfekt gefahren worden",
+      "konnte perfekt fahren werden"
+     ],
+     "spec": "ex6.5 — konnte nicht … werden"
+    },
+    {
+     "q": "Nach der Prüfung macht man ein Foto.",
+     "pre": "Nach der Prüfung",
+     "end": ".",
+     "ok": [
+      "wird ein Foto gemacht"
+     ],
+     "bad": [
+      "wurde ein Foto gemacht",
+      "wird ein Foto machen",
+      "ein Foto wird gemacht"
+     ],
+     "spec": "ex6.6 — Präsens → wird gemacht"
+    },
+    {
+     "q": "Später benutzt man das Navi viel zu oft.",
+     "pre": "Später",
+     "end": ".",
+     "ok": [
+      "wird das Navi viel zu oft benutzt"
+     ],
+     "bad": [
+      "werden das Navi viel zu oft benutzt",
+      "wird das Navi viel zu oft benutzen",
+      "das Navi wird viel zu oft benutzt"
+     ],
+     "spec": "ex6.7 — Präsens, Zeitangabe auf Pos. 1"
+    },
+    {
+     "q": "Leider hat man mich zweimal geprüft.",
+     "pre": "Leider",
+     "end": ".",
+     "ok": [
+      "bin ich zweimal geprüft worden"
+     ],
+     "bad": [
+      "habe ich zweimal geprüft worden",
+      "bin ich zweimal geprüft geworden",
+      "hat man mich zweimal geprüft worden"
+     ],
+     "spec": "extra — Perfekt, mich → ich"
+    }
+   ]
+  },
+  {
+   "id": "u11",
+   "type": "type",
+   "title": "Aus der Zeitung",
+   "instr": "Schreib zu jeder Schlagzeile einen ganzen Satz im Passiv – einmal im Perfekt, einmal im Präteritum. Ergänze den Artikel (ein/eine oder der/die/das) und achte auf die Adjektivendung.",
+   "source": {
+    "chapter": 63,
+    "exercise": "7"
+   },
+   "items": [
+    {
+     "q": "Schlagzeile: „Seltener Vogel im Stadtpark entdeckt“ – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ein seltener Vogel ist im Stadtpark entdeckt worden",
+      "Der seltene Vogel ist im Stadtpark entdeckt worden"
+     ],
+     "bad": [
+      "Ein seltener Vogel ist im Stadtpark entdeckt geworden",
+      "Ein seltene Vogel ist im Stadtpark entdeckt worden",
+      "Ein seltener Vogel hat im Stadtpark entdeckt worden"
+     ],
+     "spec": "ex7.1 — Perfekt: ist … worden"
+    },
+    {
+     "q": "Schlagzeile: „Seltener Vogel im Stadtpark entdeckt“ – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ein seltener Vogel wurde im Stadtpark entdeckt",
+      "Der seltene Vogel wurde im Stadtpark entdeckt"
+     ],
+     "bad": [
+      "Ein seltener Vogel wurde im Stadtpark entdeckt worden",
+      "Ein seltene Vogel wurde im Stadtpark entdeckt",
+      "Ein seltener Vogel wurden im Stadtpark entdeckt"
+     ],
+     "spec": "ex7.1 — Präteritum: wurde …"
+    },
+    {
+     "q": "Schlagzeile: „Neue Bibliothek eröffnet“ – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Eine neue Bibliothek ist eröffnet worden",
+      "Die neue Bibliothek ist eröffnet worden"
+     ],
+     "bad": [
+      "Eine neue Bibliothek ist eröffnet geworden",
+      "Eine neue Bibliothek hat eröffnet worden",
+      "Ein neue Bibliothek ist eröffnet worden"
+     ],
+     "spec": "ex7.2 — Perfekt: ist … worden"
+    },
+    {
+     "q": "Schlagzeile: „Neue Bibliothek eröffnet“ – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Eine neue Bibliothek wurde eröffnet",
+      "Die neue Bibliothek wurde eröffnet"
+     ],
+     "bad": [
+      "Eine neue Bibliothek wurde eröffnet worden",
+      "Eine neue Bibliothek wurden eröffnet",
+      "Eine neue Bibliothek würde eröffnet"
+     ],
+     "spec": "ex7.2 — Präteritum: wurde …"
+    },
+    {
+     "q": "Schlagzeile: „Museum in der Altstadt ausgeraubt“ – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ein Museum in der Altstadt ist ausgeraubt worden",
+      "Das Museum in der Altstadt ist ausgeraubt worden"
+     ],
+     "bad": [
+      "Ein Museum in der Altstadt ist ausgeraubt geworden",
+      "Ein Museum in der Altstadt hat ausgeraubt worden",
+      "Ein Museum in der Altstadt ist ausraubt worden"
+     ],
+     "spec": "ex7.3 — Perfekt: ist … worden"
+    },
+    {
+     "q": "Schlagzeile: „Museum in der Altstadt ausgeraubt“ – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ein Museum in der Altstadt wurde ausgeraubt",
+      "Das Museum in der Altstadt wurde ausgeraubt"
+     ],
+     "bad": [
+      "Ein Museum in der Altstadt wurde ausgeraubt worden",
+      "Ein Museum in der Altstadt wurden ausgeraubt",
+      "Ein Museum in der Altstadt wurde ausraubt"
+     ],
+     "spec": "ex7.3 — Präteritum: wurde …"
+    },
+    {
+     "q": "Schlagzeile: „Rentnerin von Feuerwehr gerettet“ – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Eine Rentnerin ist von der Feuerwehr gerettet worden",
+      "Die Rentnerin ist von der Feuerwehr gerettet worden"
+     ],
+     "bad": [
+      "Eine Rentnerin ist von die Feuerwehr gerettet worden",
+      "Eine Rentnerin ist von der Feuerwehr gerettet geworden",
+      "Eine Rentnerin hat von der Feuerwehr gerettet worden"
+     ],
+     "spec": "ex7.4 — Perfekt: ist … worden"
+    },
+    {
+     "q": "Schlagzeile: „Rentnerin von Feuerwehr gerettet“ – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Eine Rentnerin wurde von der Feuerwehr gerettet",
+      "Die Rentnerin wurde von der Feuerwehr gerettet"
+     ],
+     "bad": [
+      "Eine Rentnerin wurde von die Feuerwehr gerettet",
+      "Eine Rentnerin wurde von der Feuerwehr gerettet worden",
+      "Eine Rentnerin wurden von der Feuerwehr gerettet"
+     ],
+     "spec": "ex7.4 — Präteritum: wurde …"
+    },
+    {
+     "q": "Schlagzeile: „Bürgermeisterin wiedergewählt“ – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Bürgermeisterin ist wiedergewählt worden"
+     ],
+     "bad": [
+      "Die Bürgermeisterin ist wiedergewählt geworden",
+      "Die Bürgermeisterin hat wiedergewählt worden",
+      "Die Bürgermeisterin ist wiedergewählen worden"
+     ],
+     "spec": "ex7.5 — Perfekt: ist … worden"
+    },
+    {
+     "q": "Schlagzeile: „Bürgermeisterin wiedergewählt“ – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Bürgermeisterin wurde wiedergewählt"
+     ],
+     "bad": [
+      "Die Bürgermeisterin wurde wiedergewählt worden",
+      "Die Bürgermeisterin wurden wiedergewählt",
+      "Die Bürgermeisterin würde wiedergewählt"
+     ],
+     "spec": "ex7.5 — Präteritum: wurde …"
+    },
+    {
+     "q": "Schlagzeile: „Alte Brücke gesperrt“ – Perfekt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Eine alte Brücke ist gesperrt worden",
+      "Die alte Brücke ist gesperrt worden"
+     ],
+     "bad": [
+      "Eine alte Brücke ist gesperrt geworden",
+      "Ein alte Brücke ist gesperrt worden",
+      "Eine alte Brücke hat gesperrt worden"
+     ],
+     "spec": "extra (ex7) — Perfekt: ist … worden"
+    },
+    {
+     "q": "Schlagzeile: „Alte Brücke gesperrt“ – Präteritum",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Eine alte Brücke wurde gesperrt",
+      "Die alte Brücke wurde gesperrt"
+     ],
+     "bad": [
+      "Eine alte Brücke wurde gesperrt worden",
+      "Eine alte Brücke wurden gesperrt",
+      "Ein alte Brücke wurde gesperrt"
+     ],
+     "spec": "extra (ex7) — Präteritum: wurde …"
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "An der Hotelrezeption",
+   "instr": "Antworte mit Ja im Passiv Präteritum und mit schon. Wiederhole das Nomen nicht: Ersetze die Sache durch ein Pronomen – der/die/das (oder er/sie/es).",
+   "source": {
+    "chapter": 63,
+    "training": "Passiv in der Vergangenheit"
+   },
+   "items": [
+    {
+     "q": "Ist das Zimmer geputzt worden?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "das wurde schon geputzt",
+      "es wurde schon geputzt"
+     ],
+     "bad": [
+      "das wurde schon geputzt worden",
+      "das wurden schon geputzt",
+      "das ist schon geputzt"
+     ],
+     "spec": "training 63.1 — Perfekt-Frage → Präteritum-Antwort mit Demonstrativ"
+    },
+    {
+     "q": "Sind die Handtücher gewechselt worden?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "die wurden schon gewechselt",
+      "sie wurden schon gewechselt"
+     ],
+     "bad": [
+      "die wurden schon gewechselt worden",
+      "die wurde schon gewechselt",
+      "die ist schon gewechselt"
+     ],
+     "spec": "training 63.2 — Perfekt-Frage → Präteritum-Antwort mit Demonstrativ"
+    },
+    {
+     "q": "Ist der Schlüssel abgegeben worden?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "der wurde schon abgegeben",
+      "er wurde schon abgegeben"
+     ],
+     "bad": [
+      "der wurde schon abgegeben worden",
+      "der wurden schon abgegeben",
+      "der ist schon abgegeben"
+     ],
+     "spec": "training 63.3 — Perfekt-Frage → Präteritum-Antwort mit Demonstrativ"
+    },
+    {
+     "q": "Ist die Minibar aufgefüllt worden?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "die wurde schon aufgefüllt",
+      "sie wurde schon aufgefüllt"
+     ],
+     "bad": [
+      "die wurde schon aufgefüllt worden",
+      "die wurden schon aufgefüllt",
+      "die ist schon aufgefüllt"
+     ],
+     "spec": "training 63.4 — Perfekt-Frage → Präteritum-Antwort mit Demonstrativ"
+    },
+    {
+     "q": "Sind die Gäste informiert worden?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "die wurden schon informiert",
+      "sie wurden schon informiert"
+     ],
+     "bad": [
+      "die wurden schon informiert worden",
+      "die wurde schon informiert",
+      "die ist schon informiert"
+     ],
+     "spec": "training 63.5 — Perfekt-Frage → Präteritum-Antwort mit Demonstrativ"
+    },
+    {
+     "q": "Ist das Frühstück bestellt worden?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "das wurde schon bestellt",
+      "es wurde schon bestellt"
+     ],
+     "bad": [
+      "das wurde schon bestellt worden",
+      "das wurden schon bestellt",
+      "das ist schon bestellt"
+     ],
+     "spec": "training 63.6 — Perfekt-Frage → Präteritum-Antwort mit Demonstrativ"
+    },
+    {
+     "q": "Ist die Rechnung bezahlt worden?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "die wurde schon bezahlt",
+      "sie wurde schon bezahlt"
+     ],
+     "bad": [
+      "die wurde schon bezahlt worden",
+      "die wurden schon bezahlt",
+      "die ist schon bezahlt"
+     ],
+     "spec": "training 63.7 — Perfekt-Frage → Präteritum-Antwort mit Demonstrativ"
+    },
+    {
+     "q": "Ist der Koffer nach oben gebracht worden?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "der wurde schon nach oben gebracht",
+      "er wurde schon nach oben gebracht"
+     ],
+     "bad": [
+      "der wurde schon nach oben gebracht worden",
+      "der wurden schon nach oben gebracht",
+      "der ist schon nach oben gebracht"
+     ],
+     "spec": "training 63.8 — Perfekt-Frage → Präteritum-Antwort mit Demonstrativ"
+    },
+    {
+     "q": "Sind die Fenster geöffnet worden?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "die wurden schon geöffnet",
+      "sie wurden schon geöffnet"
+     ],
+     "bad": [
+      "die wurden schon geöffnet worden",
+      "die wurde schon geöffnet",
+      "die ist schon geöffnet"
+     ],
+     "spec": "training 63.9 — Perfekt-Frage → Präteritum-Antwort mit Demonstrativ"
+    },
+    {
+     "q": "Ist das Taxi gerufen worden?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "das wurde schon gerufen",
+      "es wurde schon gerufen"
+     ],
+     "bad": [
+      "das wurde schon gerufen worden",
+      "das wurden schon gerufen",
+      "das ist schon gerufen"
+     ],
+     "spec": "training 63.10 — Perfekt-Frage → Präteritum-Antwort mit Demonstrativ"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Ist das schon gemacht worden?",
+  "intro": "Jemand fragt im Perfekt. Antworte schnell im Präteritum mit der/die/das und schon.",
+  "altLabel": "Weiter",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "music",
+      "Ist die Bühne aufgebaut worden?"
+     ]
+    ],
+    "say": "Ja, die {v:wurde} schon {t:aufgebaut}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "music",
+      "Sind die Mikrofone getestet worden?"
+     ]
+    ],
+    "say": "Ja, die {v:wurden} schon {t:getestet}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "music",
+      "Ist der Sänger abgeholt worden?"
+     ]
+    ],
+    "say": "Ja, der {v:wurde} schon {t:abgeholt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "music",
+      "Ist das Licht eingestellt worden?"
+     ]
+    ],
+    "say": "Ja, das {v:wurde} schon {t:eingestellt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "music",
+      "Sind die Tickets kontrolliert worden?"
+     ]
+    ],
+    "say": "Ja, die {v:wurden} schon {t:kontrolliert}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "music",
+      "Ist der Saal geöffnet worden?"
+     ]
+    ],
+    "say": "Ja, der {v:wurde} schon {t:geöffnet}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "music",
+      "Sind die Stühle aufgestellt worden?"
+     ]
+    ],
+    "say": "Ja, die {v:wurden} schon {t:aufgestellt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "music",
+      "Ist das Programm gedruckt worden?"
+     ]
+    ],
+    "say": "Ja, das {v:wurde} schon {t:gedruckt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "music",
+      "Ist der Flügel gestimmt worden?"
+     ]
+    ],
+    "say": "Ja, der {v:wurde} schon {t:gestimmt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "music",
+      "Ist die Garderobe aufgeschlossen worden?"
+     ]
+    ],
+    "say": "Ja, die {v:wurde} schon {t:aufgeschlossen}."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 63,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5"
+  ]
+ }
+}

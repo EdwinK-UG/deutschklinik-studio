@@ -1,0 +1,908 @@
+{
+ "parts": [
+  {
+   "line": "e01",
+   "part": 0,
+   "lang": "sw",
+   "text": "Habari, na karibu! Leo tunakutana na Akkusativ. Linasikika kama neno la kitaalamu, lakini hii ni siri: tayari unalitumia kwa Kiswahili, kila siku.",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e02",
+   "part": 0,
+   "lang": "sw",
+   "text": "Kwa Kiswahili husemi ninaona yeye. Unasema ninamwona. Mwanzoni, ni mimi ninayeona. Na kile kipande kidogo katikati, mw, ni yule anayeonwa. Kipande hicho kinachoonyesha yambwa – hiyo ndiyo kazi ya Akkusativ.",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 0,
+   "lang": "sw",
+   "text": "Kijerumani kinaweka alama kwa yambwa pia, lakini kwa njia yake: kinabadilisha kibainishi, lile neno dogo mbele ya nomino.",
+   "want": 0.82,
+   "top_other": [
+    "it",
+    0.04
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 1,
+   "lang": "de",
+   "text": "der Hund",
+   "want": 0.89,
+   "top_other": [
+    "en",
+    0.08
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 2,
+   "lang": "sw",
+   "text": "inakuwa",
+   "want": 0.09,
+   "top_other": [
+    "tl",
+    0.33
+   ],
+   "ok": false
+  },
+  {
+   "line": "e03",
+   "part": 3,
+   "lang": "de",
+   "text": "den Hund",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 4,
+   "lang": "sw",
+   "text": "pale mbwa ndiye anayeonwa.",
+   "want": 0.69,
+   "top_other": [
+    "sn",
+    0.13
+   ],
+   "ok": true
+  },
+  {
+   "line": "e04",
+   "part": 0,
+   "lang": "sw",
+   "text": "Na hii ndiyo sababu ni muhimu. Kwa Kiswahili, mpangilio wa maneno unakuambia nani anafanya nini. Mbwa anafukuza mpira si sawa na mpira unamfukuza mbwa. Kwa Kijerumani, kibainishi kinaweza kukuambia. Twende uwanjani tuone.",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 0,
+   "lang": "sw",
+   "text": "Huyu hapa Max, anacheza uwanjani. Na tazama nani anakuja!",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 0,
+   "lang": "de",
+   "text": "Max sieht den Hund",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 1,
+   "lang": "sw",
+   "text": ". Nani anaona? Max. Yeye ndiye kiima, katika Nominativ, kwa hiyo anapata pete ya njano.",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 0,
+   "lang": "sw",
+   "text": "Na Max anamwona nani? Mbwa. Mbwa ndiye yambwa, katika Akkusativ, mwenye pete ya kijani-bluu. Sikiliza kibainishi:",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 1,
+   "lang": "de",
+   "text": "den Hund",
+   "want": 0.96,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 2,
+   "lang": "sw",
+   "text": ", wala si",
+   "want": 0.01,
+   "top_other": [
+    "fr",
+    0.49
+   ],
+   "ok": false
+  },
+  {
+   "line": "e07",
+   "part": 3,
+   "lang": "de",
+   "text": "der Hund.",
+   "want": 0.89,
+   "top_other": [
+    "en",
+    0.05
+   ],
+   "ok": true
+  },
+  {
+   "line": "e08",
+   "part": 0,
+   "lang": "sw",
+   "text": "Sasa habari njema. Katika Akkusativ, kibainishi kimoja tu kinabadilika: kile cha nomino za kiume. Angalia taa.",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 0,
+   "lang": "de",
+   "text": "der Hund",
+   "want": 0.93,
+   "top_other": [
+    "en",
+    0.04
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 1,
+   "lang": "sw",
+   "text": "imekuwa",
+   "want": 0.0,
+   "top_other": [
+    "it",
+    0.21
+   ],
+   "ok": false
+  },
+  {
+   "line": "e09",
+   "part": 2,
+   "lang": "de",
+   "text": "den Hund",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 3,
+   "lang": "sw",
+   "text": ". Lakini",
+   "want": 0.0,
+   "top_other": [
+    "fr",
+    0.66
+   ],
+   "ok": false
+  },
+  {
+   "line": "e09",
+   "part": 4,
+   "lang": "de",
+   "text": "das Lamm, die Katze und die Vögel",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 5,
+   "lang": "sw",
+   "text": "zimebaki vilevile kabisa.",
+   "want": 0.01,
+   "top_other": [
+    "ro",
+    0.21
+   ],
+   "ok": false
+  },
+  {
+   "line": "e10",
+   "part": 0,
+   "lang": "sw",
+   "text": "Vivyo hivyo kwa maneno ya mmoja, hakuna na wangu.",
+   "want": 0.76,
+   "top_other": [
+    "es",
+    0.05
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 1,
+   "lang": "de",
+   "text": "ein Hund",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 2,
+   "lang": "sw",
+   "text": "inakuwa",
+   "want": 0.0,
+   "top_other": [
+    "it",
+    0.31
+   ],
+   "ok": false
+  },
+  {
+   "line": "e10",
+   "part": 3,
+   "lang": "de",
+   "text": "einen Hund, kein Hund",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 4,
+   "lang": "sw",
+   "text": "inakuwa",
+   "want": 0.03,
+   "top_other": [
+    "it",
+    0.28
+   ],
+   "ok": false
+  },
+  {
+   "line": "e10",
+   "part": 5,
+   "lang": "de",
+   "text": "keinen Hund",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 6,
+   "lang": "sw",
+   "text": ", na mwisho",
+   "want": 0.0,
+   "top_other": [
+    "ru",
+    0.81
+   ],
+   "ok": false
+  },
+  {
+   "line": "e10",
+   "part": 7,
+   "lang": "de",
+   "text": "mein Hund",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 8,
+   "lang": "sw",
+   "text": "inakuwa",
+   "want": 0.01,
+   "top_other": [
+    "fr",
+    0.3
+   ],
+   "ok": false
+  },
+  {
+   "line": "e10",
+   "part": 9,
+   "lang": "de",
+   "text": "meinen Hund.",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 0,
+   "lang": "sw",
+   "text": "Utahitaji hili kila wakati. Kwenye mkahawa:",
+   "want": 0.94,
+   "top_other": [
+    "sn",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich nehme einen Kaffee",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 2,
+   "lang": "sw",
+   "text": ". Na nyumbani, ukiwa umechelewa tena:",
+   "want": 0.06,
+   "top_other": [
+    "it",
+    0.7
+   ],
+   "ok": false
+  },
+  {
+   "line": "e11",
+   "part": 3,
+   "lang": "de",
+   "text": "Ich suche meinen Schlüssel!",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 0,
+   "lang": "de",
+   "text": "Der Hund jagt den Ball",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 1,
+   "lang": "sw",
+   "text": ". Mbwa anafukuza mpira.",
+   "want": 0.01,
+   "top_other": [
+    "it",
+    0.43
+   ],
+   "ok": false
+  },
+  {
+   "line": "e13",
+   "part": 0,
+   "lang": "sw",
+   "text": "Sasa angalia hili. Kijerumani kinaweza kuweka yambwa kwanza:",
+   "want": 0.12,
+   "top_other": [
+    "si",
+    0.6
+   ],
+   "ok": false
+  },
+  {
+   "line": "e13",
+   "part": 1,
+   "lang": "de",
+   "text": "Den Ball jagt der Hund",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 2,
+   "lang": "sw",
+   "text": ". Kwa Kiswahili, mpangilio huo ungemaanisha mpira ndio unaofukuza. Lakini",
+   "want": 0.67,
+   "top_other": [
+    "fr",
+    0.09
+   ],
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 3,
+   "lang": "de",
+   "text": "den Ball",
+   "want": 0.9,
+   "top_other": [
+    "en",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 4,
+   "lang": "sw",
+   "text": "inakuambia mpira ni yambwa. Kwa hiyo bado mbwa ndiye anayefukuza!",
+   "want": 0.96,
+   "top_other": [
+    "yo",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e14",
+   "part": 0,
+   "lang": "sw",
+   "text": "Lakini tukibadilisha vibainishi:",
+   "want": 0.53,
+   "top_other": [
+    "fr",
+    0.12
+   ],
+   "ok": true
+  },
+  {
+   "line": "e14",
+   "part": 1,
+   "lang": "de",
+   "text": "Der Ball jagt den Hund!",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 0,
+   "lang": "sw",
+   "text": "Kwa hiyo, kwa nomino za kiume, kibainishi ndicho kinachokuambia nani anafanya nini, si mpangilio wa maneno. Hiyo ndiyo tofauti kubwa na Kiswahili.",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 0,
+   "lang": "sw",
+   "text": "Ili kupata yambwa, uliza swali. Kwa watu na wanyama, kiima kinajibu",
+   "want": 0.89,
+   "top_other": [
+    "fr",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 1,
+   "lang": "de",
+   "text": "wer sieht?",
+   "want": 0.89,
+   "top_other": [
+    "en",
+    0.08
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 2,
+   "lang": "sw",
+   "text": ", na yambwa inajibu",
+   "want": 0.0,
+   "top_other": [
+    "ru",
+    0.69
+   ],
+   "ok": false
+  },
+  {
+   "line": "e16",
+   "part": 3,
+   "lang": "de",
+   "text": "wen sieht er?",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 4,
+   "lang": "sw",
+   "text": ". Kwa Kiswahili yote mawili ni nani, lakini Kijerumani kina maneno mawili tofauti!",
+   "want": 0.98,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 0,
+   "lang": "sw",
+   "text": "Kwa vitu, kuna neno moja tu la swali, nalo ni lilelile kwa kiima na kwa yambwa. Tumwulize Max.",
+   "want": 0.98,
+   "top_other": [
+    "it",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 0,
+   "lang": "de",
+   "text": "Was hat der Hund?",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 1,
+   "lang": "sw",
+   "text": "Mbwa ana nini?",
+   "want": 0.0,
+   "top_other": [
+    "es",
+    0.3
+   ],
+   "ok": false
+  },
+  {
+   "line": "e18",
+   "part": 2,
+   "lang": "de",
+   "text": "Den Ball",
+   "want": 0.94,
+   "top_other": [
+    "en",
+    0.05
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 3,
+   "lang": "sw",
+   "text": ". Ni kitu, kwa hiyo swali ni nini, na kibainishi kinakuambia kuwa ni yambwa.",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 0,
+   "lang": "sw",
+   "text": "Tufunge. Moja: yambwa inakuwa katika Akkusativ. Mbili: maneno ya kiume pekee ndiyo yanabadilika,",
+   "want": 0.98,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 1,
+   "lang": "de",
+   "text": "der wird den, ein wird einen",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 2,
+   "lang": "sw",
+   "text": ". Tatu: kibainishi, si mpangilio wa maneno, ndicho kinachoonyesha nani anafanya nini.",
+   "want": 0.98,
+   "top_other": [
+    "it",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e20",
+   "part": 0,
+   "lang": "sw",
+   "text": "Unakumbuka ninamwona kutoka mwanzo? Sasa unajua toleo la Kijerumani pia. Zamu yako: wachezeshe wanyama!",
+   "want": 0.94,
+   "top_other": [
+    "sn",
+    0.02
+   ],
+   "ok": true
+  }
+ ],
+ "failed": [
+  {
+   "clip": "audio/e03.mp3",
+   "part": 2,
+   "line": "e03",
+   "lang": "sw",
+   "text": "inakuwa",
+   "want": 0.09,
+   "top_other": [
+    "tl",
+    0.33
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e07.mp3",
+   "part": 2,
+   "line": "e07",
+   "lang": "sw",
+   "text": ", wala si",
+   "want": 0.01,
+   "top_other": [
+    "fr",
+    0.49
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e09.mp3",
+   "part": 1,
+   "line": "e09",
+   "lang": "sw",
+   "text": "imekuwa",
+   "want": 0.0,
+   "top_other": [
+    "it",
+    0.21
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e09.mp3",
+   "part": 3,
+   "line": "e09",
+   "lang": "sw",
+   "text": ". Lakini",
+   "want": 0.0,
+   "top_other": [
+    "fr",
+    0.66
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e09.mp3",
+   "part": 5,
+   "line": "e09",
+   "lang": "sw",
+   "text": "zimebaki vilevile kabisa.",
+   "want": 0.01,
+   "top_other": [
+    "ro",
+    0.21
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e10.mp3",
+   "part": 2,
+   "line": "e10",
+   "lang": "sw",
+   "text": "inakuwa",
+   "want": 0.0,
+   "top_other": [
+    "it",
+    0.31
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e10.mp3",
+   "part": 4,
+   "line": "e10",
+   "lang": "sw",
+   "text": "inakuwa",
+   "want": 0.03,
+   "top_other": [
+    "it",
+    0.28
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e10.mp3",
+   "part": 6,
+   "line": "e10",
+   "lang": "sw",
+   "text": ", na mwisho",
+   "want": 0.0,
+   "top_other": [
+    "ru",
+    0.81
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e10.mp3",
+   "part": 8,
+   "line": "e10",
+   "lang": "sw",
+   "text": "inakuwa",
+   "want": 0.01,
+   "top_other": [
+    "fr",
+    0.3
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e11.mp3",
+   "part": 2,
+   "line": "e11",
+   "lang": "sw",
+   "text": ". Na nyumbani, ukiwa umechelewa tena:",
+   "want": 0.06,
+   "top_other": [
+    "it",
+    0.7
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e12.mp3",
+   "part": 1,
+   "line": "e12",
+   "lang": "sw",
+   "text": ". Mbwa anafukuza mpira.",
+   "want": 0.01,
+   "top_other": [
+    "it",
+    0.43
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e13.mp3",
+   "part": 0,
+   "line": "e13",
+   "lang": "sw",
+   "text": "Sasa angalia hili. Kijerumani kinaweza kuweka yambwa kwanza:",
+   "want": 0.12,
+   "top_other": [
+    "si",
+    0.6
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e16.mp3",
+   "part": 2,
+   "line": "e16",
+   "lang": "sw",
+   "text": ", na yambwa inajibu",
+   "want": 0.0,
+   "top_other": [
+    "ru",
+    0.69
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e18.mp3",
+   "part": 1,
+   "line": "e18",
+   "lang": "sw",
+   "text": "Mbwa ana nini?",
+   "want": 0.0,
+   "top_other": [
+    "es",
+    0.3
+   ],
+   "ok": false
+  }
+ ]
+}

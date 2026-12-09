@@ -1,0 +1,5234 @@
+{
+ "chapter": 97,
+ "level": "B2",
+ "title": "Wish bubbles at the lake",
+ "start": {
+  "title": "Wish bubbles at the lake",
+  "text": "Konjunktiv II: wishes, regrets and what-ifs – what would happen if …? Explained in English with German examples, tips, typical mistakes and a bonus. Then you make the wish bubbles glow."
+ },
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "Sunday, half past two, at the lake. Lena's friend Jana is turning thirty, and the party is on the island. And the ferry … is just leaving.",
+   "audio": "audio/e01.mp3",
+   "hash": "20453bd9e2eac7f9"
+  },
+  "l01": {
+   "who": "lena",
+   "text": "Nein! {v:Wäre} ich {e:bloß} früher {t:losgefahren}!",
+   "gloss": "No! If only I'd left earlier!",
+   "audio": "audio/l01.mp3",
+   "hash": "982e08d5cb1c93e7"
+  },
+  "l02": {
+   "who": "lena",
+   "text": "Und jetzt regnet es auch noch. Wenn der Regen {e:doch} {t:aufhören} {v:würde}!",
+   "gloss": "And now it's raining too. If only the rain would stop!",
+   "audio": "audio/l02.mp3",
+   "hash": "92e9e4df02d65a27"
+  },
+  "o01": {
+   "who": "opa",
+   "text": "Ach, Lena. Wenn ich ein Boot {v:hätte}, {v:würde} ich dich {t:rüberrudern}.",
+   "gloss": "Oh, Lena. If I had a boat, I'd row you over.",
+   "audio": "audio/o01.mp3",
+   "hash": "dadf38e7e2dddf3e"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "Did you notice something? Lena didn't leave earlier. The rain isn't stopping. And Opa doesn't even have a boat. Yet that's exactly what they talk about.",
+   "audio": "audio/e02.mp3",
+   "hash": "b82de0b5a595103a"
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "German has a special verb form for this: the Konjunktiv II. You use it for wishes, and for playing with ideas: what if the world were a little different? In English, you'd often say would, I wish or if only.",
+   "audio": "audio/e03.mp3",
+   "hash": "59f3a950c0983264"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "You'll need it more often than you think. At the bakery: {de:Ich hätte gern zwei Brötchen.} In a job interview: {de:Was würden Sie tun, wenn …?} And after an argument: {de:Hätte ich bloß nichts gesagt!}",
+   "audio": "audio/e04.mp3",
+   "hash": "ce62b23d1f995fc3"
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "One question before we start. Lena said: {de:Wäre ich bloß früher losgefahren!} The verb comes first, and then the sentence simply stops. Is that even a complete sentence? Keep that question in mind.",
+   "audio": "audio/e05.mp3",
+   "hash": "2ebb6e30a4f40b9b"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "Let's start with everyday wishes.",
+   "audio": "audio/e06.mp3",
+   "hash": "1a70f2aa808c4461"
+  },
+  "o02": {
+   "who": "opa",
+   "text": "Ich {v:hätte} jetzt gern einen heißen Tee.",
+   "gloss": "I'd love a hot cup of tea now.",
+   "audio": "audio/o02.mp3",
+   "hash": "0a2bce53805edd0d"
+  },
+  "l03": {
+   "who": "lena",
+   "text": "Ich {v:wüsste} gern, wann die nächste Fähre fährt.",
+   "gloss": "I'd like to know when the next ferry leaves.",
+   "audio": "audio/l03.mp3",
+   "hash": "c519405b35158a12"
+  },
+  "o03": {
+   "who": "opa",
+   "text": "Und ich {v:würde} am liebsten ein Nickerchen {t:machen}.",
+   "gloss": "And what I'd like most is a little nap.",
+   "audio": "audio/o03.mp3",
+   "hash": "64e92af7759b98c6"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "Most of the time, you use {de:ich würde gern}, and the other verb goes to the very end, in its basic form, the infinitive: {de:Ich würde gern Klavier spielen.} With have, be and know, you usually use a short form instead: {de:ich hätte gern, ich wäre gern, ich wüsste gern.}",
+   "audio": "audio/e07.mp3",
+   "hash": "a0460fe215d22021"
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "You can make the wish stronger, too. {de:Ich würde gern lesen}: I'd like to read. {de:Ich würde lieber lesen}: I'd rather read. And Opa? {de:Der würde am liebsten den ganzen Tag lesen.} Most of all, he'd like to read all day.",
+   "audio": "audio/e08.mp3",
+   "hash": "6d43abd4791f570a"
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "An everyday wish always needs {de:gern, lieber oder am liebsten.} Listen: {de:Ich würde Klavier spielen …} You wait for an if, just like in English. It sounds like half a condition, not a wish. With the little word, it's clear: {de:Ich würde gern Klavier spielen.}",
+   "audio": "audio/e09.mp3",
+   "hash": "ec31e90b1b980576"
+  },
+  "l04": {
+   "who": "lena",
+   "text": "Jana, es tut mir so leid! Ich {v:wäre} so gern pünktlich {t:gekommen}.",
+   "gloss": "Jana, I'm so sorry! I'd really have loved to be on time.",
+   "audio": "audio/l04.mp3",
+   "hash": "f4eb2c484989d91e"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "And when the moment is already over? Then you take {de:hätte gern} or {de:wäre gern}, with the past participle, the Partizip II, at the end.",
+   "audio": "audio/e10.mp3",
+   "hash": "ecbc685753d4fa7d"
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "Some wishes are bigger. You want something so badly, it's almost like casting a spell, even though you know it isn't real. That's an unreal wish: {de:ein irrealer Wunsch.}",
+   "audio": "audio/e11.mp3",
+   "hash": "354be99941b9ec85"
+  },
+  "e12": {
+   "who": "narrator",
+   "text": "Lena's wish: {de:Wenn der Regen doch aufhören würde!} If only the rain would stop! The sentence starts with wenn, and {de:aufhören würde} sits at the very end.",
+   "audio": "audio/e12.mp3",
+   "hash": "9e188b3d826356fb"
+  },
+  "e13": {
+   "who": "narrator",
+   "text": "Now let's leave out wenn. The verb jumps to the front, to position one: {de:Würde der Regen doch aufhören!} Both mean the same.",
+   "audio": "audio/e13.mp3",
+   "hash": "8ce830fe34781316"
+  },
+  "e14": {
+   "who": "narrator",
+   "text": "That answers our question from the start. A wish like this needs no main clause. It's a dependent clause, {de:ein Nebensatz}, standing on its own. Nothing is missing.",
+   "audio": "audio/e14.mp3",
+   "hash": "402ab8f8974915d8"
+  },
+  "e15": {
+   "who": "narrator",
+   "text": "But an unreal wish always needs one thing: a little word like {de:doch, bloß oder nur.} Think of the only in if only. It turns the sentence into a sigh.",
+   "audio": "audio/e15.mp3",
+   "hash": "8c48157a74228b0e"
+  },
+  "o04": {
+   "who": "opa",
+   "text": "Ach … {v:Wäre} ich {e:nur} zwanzig Jahre jünger!",
+   "gloss": "Oh … if only I were twenty years younger!",
+   "audio": "audio/o04.mp3",
+   "hash": "00cb3ee65b9e3f91"
+  },
+  "l05": {
+   "who": "lena",
+   "text": "Wenn die Fähre {e:doch} {t:umkehren} {v:würde}!",
+   "gloss": "If only the ferry would turn back!",
+   "audio": "audio/l05.mp3",
+   "hash": "c626404e3b8451af"
+  },
+  "e16": {
+   "who": "narrator",
+   "text": "And a wish about the past? It can't change anything any more. It shows regret.",
+   "audio": "audio/e16.mp3",
+   "hash": "06655e1683a733f5"
+  },
+  "l06": {
+   "who": "lena",
+   "text": "{v:Hätte} ich {e:doch} keinen zweiten Kaffee {t:getrunken}!",
+   "gloss": "If only I hadn't had that second coffee!",
+   "audio": "audio/l06.mp3",
+   "hash": "3f1e0b8d393ea607"
+  },
+  "e17": {
+   "who": "narrator",
+   "text": "It's built like the Perfekt: {de:hätte oder wäre}, and the past participle at the end. {de:Ich bin losgefahren} becomes {de:Wäre ich bloß früher losgefahren!} {de:Ich habe getrunken} becomes {de:Hätte ich doch keinen zweiten Kaffee getrunken!} Or with wenn: {de:Wenn ich bloß früher losgefahren wäre!}",
+   "audio": "audio/e17.mp3",
+   "hash": "7c8af6aaf7ed8ebc"
+  },
+  "e18": {
+   "who": "narrator",
+   "text": "Now for Opa's sentence: {de:Wenn ich ein Boot hätte, würde ich dich rüberrudern.} If I had a boat, I'd row you over. It has two parts. The wenn part is the condition, {de:die Bedingung.} The second part is the result, {de:die Folge}: what would happen then.",
+   "audio": "audio/e18.mp3",
+   "hash": "033b302edb87ed3d"
+  },
+  "e19": {
+   "who": "narrator",
+   "text": "Both parts are in Konjunktiv II. Makes sense: no boat, so no trip either.",
+   "audio": "audio/e19.mp3",
+   "hash": "344180aa2d86cfde"
+  },
+  "e20": {
+   "who": "narrator",
+   "text": "Now the word order, a classic slip for English speakers. When the wenn part comes first, the verb comes straight after the comma: {de:ein Boot hätte}, comma, {de:würde ich.} Not I would, but would I.",
+   "audio": "audio/e20.mp3",
+   "hash": "25bb321d25f5dad1"
+  },
+  "o05": {
+   "who": "opa",
+   "text": "Wenn ich letzten Sommer ein Boot {t:gehabt} {v:hätte}, {v:wäre} ich jeden Tag zur Insel {t:gerudert}.",
+   "gloss": "If I'd had a boat last summer, I'd have rowed to the island every day.",
+   "audio": "audio/o05.mp3",
+   "hash": "ce865c75c6ea7455"
+  },
+  "e21": {
+   "who": "narrator",
+   "text": "Opa's first sentence was about now. When it's about the past, both parts take the past form: {de:hätte … gehabt}, {de:wäre … gerudert.} And for tomorrow, you stay with the present form: {de:Wenn das Wetter morgen schön wäre, könnten wir rudern.}",
+   "audio": "audio/e21.mp3",
+   "hash": "e44622824e9be130"
+  },
+  "e22": {
+   "who": "narrator",
+   "text": "A condition also works without wenn, with three little words: {de:sonst, ohne und mit.} Otherwise, without, and with.",
+   "audio": "audio/e22.mp3",
+   "hash": "8c28e0f1d5f706f6"
+  },
+  "o06": {
+   "who": "opa",
+   "text": "Ich {v:hatte} letzten Sommer kein Boot. {e:Sonst} {v:wäre} ich zur Insel {t:gerudert}.",
+   "gloss": "I didn't have a boat last summer. Otherwise I'd have rowed to the island.",
+   "audio": "audio/o06.mp3",
+   "hash": "5821ebcc2521e5a4"
+  },
+  "e23": {
+   "who": "narrator",
+   "text": "With sonst, you first say what's real, in the normal form. Then comes {de:sonst wäre ich}, and the imagined part in Konjunktiv II.",
+   "audio": "audio/e23.mp3",
+   "hash": "1ddde5afbc1f71e6"
+  },
+  "l07": {
+   "who": "lena",
+   "text": "{e:Ohne} die Brücke {v:hätten} wir den Bach gar nicht {t:überqueren können}.",
+   "gloss": "Without the bridge, we couldn't have crossed the stream at all.",
+   "audio": "audio/l07.mp3",
+   "hash": "e802f6cc326da47e"
+  },
+  "e24": {
+   "who": "narrator",
+   "text": "Ohne and mit make a condition really short: just the little word and a noun. {de:Ohne die Brücke} means: if there hadn't been a bridge. Mit is the opposite: {de:Mit einem Boot könnte Opa jeden Tag zur Insel rudern.} So: if he had a boat.",
+   "audio": "audio/e24.mp3",
+   "hash": "a1d549d55fa1351e"
+  },
+  "o07": {
+   "who": "opa",
+   "text": "Moment mal … Das Boot vom Nachbarn! Wir {v:haben} ja doch ein Boot. Also {v:rudere} ich dich {t:rüber}!",
+   "gloss": "Hang on … the neighbour's boat! We do have a boat after all. So I'll row you over!",
+   "audio": "audio/o07.mp3",
+   "hash": "5dc1fcb1a9edb998"
+  },
+  "e25": {
+   "who": "narrator",
+   "text": "Can you hear the difference? Now it's real. Goodbye, Konjunktiv.",
+   "audio": "audio/e25.mp3",
+   "hash": "c49d33fd4ffc13b0"
+  },
+  "l08": {
+   "who": "lena",
+   "text": "Wenn die Sonne doch {v:scheint}!",
+   "gloss": "If only the sun shines! ✗",
+   "audio": "audio/l08.mp3",
+   "hash": "079d2d422acd649f"
+  },
+  "e26": {
+   "who": "narrator",
+   "text": "Hmm. No bubble. {de:Die Sonne scheint} is a plain fact. For a wish, you need Konjunktiv II.",
+   "audio": "audio/e26.mp3",
+   "hash": "3cb31615c283fd29"
+  },
+  "l09": {
+   "who": "lena",
+   "text": "Wenn die Sonne doch {t:scheinen} {v:würde}!",
+   "gloss": "If only the sun would shine!",
+   "audio": "audio/l09.mp3",
+   "hash": "39630f09f23db540"
+  },
+  "o08": {
+   "who": "opa",
+   "text": "Ich {v:würde} jetzt gern einen Tee.",
+   "gloss": "I would like a tea now. ✗",
+   "audio": "audio/o08.mp3",
+   "hash": "b0bdd4bd1c8b315e"
+  },
+  "e27": {
+   "who": "narrator",
+   "text": "Almost, Opa! In English, I would like a tea is perfect. But in German, {de:ich würde} needs a second verb at the end: {de:Ich würde gern einen Tee trinken.} Or shorter: {de:Ich hätte gern einen Tee.}",
+   "audio": "audio/e27.mp3",
+   "hash": "79dfc92df0c0bace"
+  },
+  "e28": {
+   "who": "narrator",
+   "text": "Three more slips, and English makes them tempting. English says if only I had left. But German says {de:ich bin losgefahren}, with sein, so: {de:Wäre ich bloß früher losgefahren!} Next, after the comma the verb comes first: {de:würde ich rudern.} And with a modal verb, two infinitives sit at the end: {de:hätten … überqueren können}, never {de:überqueren gekonnt.}",
+   "audio": "audio/e28.mp3",
+   "hash": "17997ce5d3b0b6b7"
+  },
+  "e29": {
+   "who": "narrator",
+   "text": "Here's a little rhyme for unreal wishes: {de:Ein Wunsch ohne doch – der fällt ins Loch.} A wish without doch falls in the hole. {de:Bloß und nur} work just the same. And for everyday wishes: {de:kein gern, kein Wunsch.}",
+   "audio": "audio/e29.mp3",
+   "hash": "6e4b7f763eb2eee7"
+  },
+  "l10": {
+   "who": "lena",
+   "text": "Opa, {e:ohne} dich {v:wäre} ich heute nie zur Feier {t:gekommen}.",
+   "gloss": "Opa, without you I'd never have made it to the party today.",
+   "audio": "audio/l10.mp3",
+   "hash": "cd55c21e73393f03"
+  },
+  "o09": {
+   "who": "opa",
+   "text": "Na ja. {e:Mit} einem Motor {v:wären} wir schneller da {t:gewesen}.",
+   "gloss": "Well. With an engine, we'd have got here faster.",
+   "audio": "audio/o09.mp3",
+   "hash": "cf162572e1da3704"
+  },
+  "e30": {
+   "who": "narrator",
+   "text": "Let's sum up. One: everyday wishes use {de:würde, hätte, wäre oder wüsste}, always with {de:gern, lieber oder am liebsten.} Two: an unreal wish starts with wenn or with the verb, and it needs {de:doch, bloß oder nur.} About the past, it shows regret. Three: in an unreal condition, both parts are in Konjunktiv II. And four: instead of wenn, there's {de:sonst, ohne oder mit.}",
+   "audio": "audio/e30.mp3",
+   "hash": "153bafc404368605"
+  },
+  "e31": {
+   "who": "narrator",
+   "text": "A bonus tip. When you order, {de:ich hätte gern} is the normal, polite way, much friendlier than {de:ich will.} And careful: {de:ich will} means I want, not I will. In emails, {de:ich wüsste gern} makes a very polite question: {de:Ich wüsste gern, ob der Termin noch frei ist.}",
+   "audio": "audio/e31.mp3",
+   "hash": "cf88986d7c0c1878"
+  },
+  "e32": {
+   "who": "narrator",
+   "text": "Under {de:Üben}, the practice part, you'll find exercises on this, and {de:Neu}, that's new, clears an exercise so you can try it again. Under {de:Sprechen}, the speaking part, you practise saying no, kindly and out loud: {de:Wenn ich nicht lernen müsste, würde ich gern mitkommen.}",
+   "audio": "audio/e32.mp3",
+   "hash": "fc87d4cefaf0246f"
+  },
+  "e33": {
+   "who": "narrator",
+   "text": "But first, tap Play along. Lena and Opa row back, and wish bubbles float over the lake. How many can you make glow?",
+   "audio": "audio/e33.mp3",
+   "hash": "a1b522ce37b1bceb"
+  },
+  "r01": {
+   "who": "opa",
+   "text": "Hm, fast.",
+   "gloss": "Hm, almost.",
+   "audio": "audio/r01.mp3",
+   "hash": "6e70d96524e10b86"
+  },
+  "r01b": {
+   "who": "narrator",
+   "text": "{de:Ich würde} needs a verb at the end, and {de:ich habe} is plain reality. With no second verb, the wish is {de:ich hätte gern.}",
+   "audio": "audio/r01b.mp3",
+   "hash": "0e3bbfd7def90d16"
+  },
+  "r02": {
+   "who": "narrator",
+   "text": "{de:Ich würde} takes position two, and the infinitive goes right at the end. {de:Am liebsten} sits in the middle.",
+   "audio": "audio/r02.mp3",
+   "hash": "bb201427984fa35a"
+  },
+  "r03": {
+   "who": "lena",
+   "text": "Oh, die Blase ist geplatzt.",
+   "gloss": "Oh, the bubble's burst.",
+   "audio": "audio/r03.mp3",
+   "hash": "81435b989f2bb079"
+  },
+  "r03b": {
+   "who": "narrator",
+   "text": "{de:Die Sonne scheint} is reality, not a wish. And in a wenn sentence, {de:scheinen würde} goes at the very end.",
+   "audio": "audio/r03b.mp3",
+   "hash": "61b1abe8f567bbbc"
+  },
+  "r04": {
+   "who": "narrator",
+   "text": "Without wenn, the verb jumps to position one: {de:Würde die Sonne …} The infinitive stays at the end.",
+   "audio": "audio/r04.mp3",
+   "hash": "9fa2f43a23792321"
+  },
+  "r05": {
+   "who": "opa",
+   "text": "Ach, Lena …",
+   "gloss": "Oh, Lena …",
+   "audio": "audio/r05.mp3",
+   "hash": "a8c9c0d59b100be0"
+  },
+  "r05b": {
+   "who": "narrator",
+   "text": "English says had, but German says {de:ich bin gekommen}, with sein. So: {de:Wäre ich bloß früher gekommen!}",
+   "audio": "audio/r05b.mp3",
+   "hash": "1a72d1a095ed0d78"
+  },
+  "r06": {
+   "who": "narrator",
+   "text": "{de:Ich habe ihn mitgenommen} uses haben. So {de:hätte ich} goes first, and the participle right at the end: {de:Hätte ich bloß meinen Schirm mitgenommen!}",
+   "audio": "audio/r06.mp3",
+   "hash": "4a5b5a4b003bb907"
+  },
+  "r07": {
+   "who": "opa",
+   "text": "Langsam, Lena!",
+   "gloss": "Easy, Lena!",
+   "audio": "audio/r07.mp3",
+   "hash": "4ca1ed849e552d6c"
+  },
+  "r07b": {
+   "who": "narrator",
+   "text": "Wings only exist in the what-if world. So both parts are in Konjunktiv II: {de:ich hätte} and {de:ich würde.}",
+   "audio": "audio/r07b.mp3",
+   "hash": "fa1d1d6dd2dd8ef4"
+  },
+  "r08": {
+   "who": "narrator",
+   "text": "After the wenn part, the verb comes straight away. Comma, then {de:würde ich.} Not I would, but would I.",
+   "audio": "audio/r08.mp3",
+   "hash": "1ede46b438fef96f"
+  },
+  "r09": {
+   "who": "opa",
+   "text": "Erst die Wirklichkeit!",
+   "gloss": "Reality first!",
+   "audio": "audio/r09.mp3",
+   "hash": "2989623294ade17e"
+  },
+  "r09b": {
+   "who": "narrator",
+   "text": "First comes what's real, then {de:sonst wären wir}, in Konjunktiv II. {de:Ohne und mit} need a noun after them.",
+   "audio": "audio/r09b.mp3",
+   "hash": "de1ac1afcc7d4a14"
+  },
+  "r10": {
+   "who": "lena",
+   "text": "Wir sind ja noch unterwegs!",
+   "gloss": "We're still on our way!",
+   "audio": "audio/r10.mp3",
+   "hash": "f0b695888b813ceb"
+  },
+  "r10b": {
+   "who": "narrator",
+   "text": "It's about now, not the past. After {de:ohne das Boot}, the verb comes straight away, in Konjunktiv II: {de:würden wir.} And {de:nach Hause kommen} goes at the end.",
+   "audio": "audio/r10b.mp3",
+   "hash": "e2f7443d13787140"
+  },
+  "i01": {
+   "who": "opa",
+   "text": "Schau mal, Wunschblasen! Wenn du richtig antwortest, leuchten sie.",
+   "gloss": "Look, wish bubbles! If you answer right, they glow.",
+   "audio": "audio/i01.mp3",
+   "hash": "bb05a775dddade0a"
+  },
+  "ok1": {
+   "who": "lena",
+   "text": "Sie leuchtet!",
+   "gloss": "It’s glowing!",
+   "audio": "audio/ok1.mp3",
+   "hash": "bfda860a0d4b2347"
+  },
+  "ok2": {
+   "who": "opa",
+   "text": "Genau so.",
+   "gloss": "Just like that.",
+   "audio": "audio/ok2.mp3",
+   "hash": "287b7f4c5ce4d42f"
+  },
+  "ok3": {
+   "who": "lena",
+   "text": "Schön!",
+   "gloss": "Lovely!",
+   "audio": "audio/ok3.mp3",
+   "hash": "35a1ace180f5ad09"
+  },
+  "fin": {
+   "who": "opa",
+   "text": "Schau, wie sie leuchten! Danke fürs Mitspielen.",
+   "gloss": "Look how they glow! Thanks for playing along.",
+   "audio": "audio/fin.mp3",
+   "hash": "caffa10eee26e3a4"
+  }
+ },
+ "strips": {
+  "wenn1": [
+   [
+    "Wenn",
+    "c",
+    "wenn"
+   ],
+   [
+    "der Regen",
+    "n"
+   ],
+   [
+    "doch",
+    "x"
+   ],
+   [
+    "aufhören",
+    "t"
+   ],
+   [
+    "würde",
+    "v",
+    "wuerde"
+   ]
+  ],
+  "v1": [
+   [
+    "Würde",
+    "v",
+    "v"
+   ],
+   [
+    "der Regen",
+    "n"
+   ],
+   [
+    "doch",
+    "x"
+   ],
+   [
+    "aufhören",
+    "t"
+   ]
+  ],
+  "komma": [
+   [
+    "… hätte,",
+    "c"
+   ],
+   [
+    "würde",
+    "v",
+    "w"
+   ],
+   [
+    "ich",
+    "n"
+   ],
+   [
+    "dich",
+    "x"
+   ],
+   [
+    "rüberrudern",
+    "t"
+   ]
+  ]
+ },
+ "boards": {
+  "e02": {
+   "title": "Reality",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "didn’t leave earlier",
+       "at": "didn't leave earlier"
+      },
+      {
+       "t": "The rain isn’t stopping.",
+       "at": "rain"
+      },
+      {
+       "t": "no boat",
+       "at": "have a boat"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "title": "{k:Konjunktiv II}",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "wunsch",
+       "t": "Wünsche\nwishes",
+       "at": "wishes"
+      },
+      {
+       "pic": "wasware",
+       "t": "Was wäre, wenn …?\nWhat if …?",
+       "at": "what if"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "In everyday life",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "baecker",
+       "t": "Ich {k:hätte} gern zwei Brötchen.\nI’d like two rolls.",
+       "at": "bakery"
+      },
+      {
+       "pic": "interview",
+       "t": "Was {k:würden} Sie {t:tun}, wenn …?\nWhat would you do if …?",
+       "at": "interview"
+      },
+      {
+       "pic": "streit",
+       "t": "{k:Hätte} ich bloß nichts {t:gesagt}!\nIf only I hadn’t said anything!",
+       "at": "argument"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "title": "One question",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{k:Wäre} ich bloß früher {t:losgefahren}!",
+       "at": "Lena said"
+      }
+     ]
+    },
+    {
+     "morph": [
+      {
+       "t": "A complete sentence?",
+       "at": "complete sentence"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "Everyday wishes",
+   "items": []
+  },
+  "e07": {
+   "title": "Wünsche · wishes",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "{k:würde} + gern + infinitive",
+        "Ich {k:würde} gern Klavier {t:spielen}."
+       ],
+       "at": "Most of the time"
+      },
+      {
+       "c": [
+        "have · be · know",
+        "{k:hätte} gern · {k:wäre} gern · {k:wüsste} gern"
+       ],
+       "at": "short form"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "gern · lieber · am liebsten",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "gern",
+       "at": "gern"
+      },
+      {
+       "t": "lieber",
+       "at": "lieber"
+      },
+      {
+       "t": "am liebsten",
+       "at": "am liebsten"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Opa {k:würde} am liebsten den ganzen Tag {t:lesen}.",
+       "at": "And Opa"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "An everyday wish needs gern",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "Ich {k:würde} Klavier {t:spielen} … (wenn? · if?)"
+       ],
+       "at": "Listen"
+      },
+      {
+       "c": [
+        "✓",
+        "Ich {k:würde} {e:gern} Klavier {t:spielen}."
+       ],
+       "at": "With the little word"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "Wünsche · wishes",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "{k:würde} + gern + infinitive",
+        "Ich {k:würde} gern Klavier {t:spielen}."
+       ]
+      },
+      {
+       "c": [
+        "have · be · know",
+        "{k:hätte} gern · {k:wäre} gern · {k:wüsste} gern"
+       ]
+      },
+      {
+       "c": [
+        "past",
+        "{k:hätte} / {k:wäre} + gern + Partizip II"
+       ],
+       "at": "already over"
+      },
+      {
+       "c": [
+        "",
+        "Ich {k:wäre} so gern pünktlich {t:gekommen}."
+       ],
+       "at": "Partizip"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "Irreale Wünsche · unreal wishes",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "irreal = not real",
+       "at": "isn't real"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "With wenn",
+   "items": [
+    {
+     "strip": "wenn1",
+     "steps": [
+      {
+       "at": "starts with",
+       "mark": "wenn",
+       "label": "wenn"
+      },
+      {
+       "at": "very end",
+       "mark": "wuerde",
+       "label": "verb at the end"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "title": "Without wenn",
+   "items": [
+    {
+     "strip": "v1",
+     "steps": [
+      {
+       "at": "to the front",
+       "mark": "v",
+       "label": "Position 1"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "= the same",
+       "at": "mean the same"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "A complete sentence?",
+       "to": "A complete sentence ✓",
+       "toAt": "Nothing is missing",
+       "fx": "flip"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "ein Nebensatz, der allein steht · a clause that stands alone",
+       "at": "on its own"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Always there",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{k:doch}",
+       "at": "doch"
+      },
+      {
+       "t": "{k:bloß}",
+       "at": "bloß"
+      },
+      {
+       "t": "{k:nur}",
+       "at": "nur"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "like the only in if only",
+       "at": "if only"
+      },
+      {
+       "t": "a sigh",
+       "at": "sigh"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "title": "A wish about the past",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "can’t change anything",
+       "at": "can't change"
+      },
+      {
+       "t": "= regret",
+       "at": "regret"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "title": "Past = regret",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "like the Perfekt: {k:hätte} / {k:wäre} + Partizip II",
+       "at": "Perfekt"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "ich bin losgefahren →",
+        "{k:Wäre} ich bloß früher {t:losgefahren}!"
+       ],
+       "at": "bin losgefahren"
+      },
+      {
+       "c": [
+        "ich habe getrunken →",
+        "{k:Hätte} ich doch keinen zweiten Kaffee {t:getrunken}!"
+       ],
+       "at": "habe getrunken"
+      },
+      {
+       "c": [
+        "with wenn:",
+        "Wenn ich bloß früher {t:losgefahren} {k:wäre}!"
+       ],
+       "at": "with wenn"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "title": "Unreal condition",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Bedingung · condition",
+        "Wenn ich ein Boot {k:hätte},"
+       ],
+       "at": "condition"
+      },
+      {
+       "c": [
+        "Folge · result",
+        "{k:würde} ich dich {t:rüberrudern}."
+       ],
+       "at": "result"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "title": "Both parts: Konjunktiv II",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Bedingung · condition",
+        "Wenn ich ein Boot {k:hätte},"
+       ]
+      },
+      {
+       "c": [
+        "Folge · result",
+        "{k:würde} ich dich {t:rüberrudern}."
+       ]
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "no boat → no trip",
+       "at": "no boat"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "title": "comma – verb",
+   "items": [
+    {
+     "strip": "komma",
+     "steps": [
+      {
+       "at": "straight after",
+       "mark": "w",
+       "label": "comma – verb"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "Now or past?",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "now",
+        "Wenn ich ein Boot {k:hätte}, {k:würde} ich {t:rudern}."
+       ],
+       "at": "about now"
+      },
+      {
+       "c": [
+        "past",
+        "Wenn ich ein Boot {t:gehabt} {k:hätte}, {k:wäre} ich {t:gerudert}."
+       ],
+       "at": "about the past"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "tomorrow = like now: Wenn das Wetter morgen schön {k:wäre}, {k:könnten} wir {t:rudern}.",
+       "at": "tomorrow"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "A condition without wenn",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{e:sonst} · otherwise",
+       "at": "Otherwise"
+      },
+      {
+       "t": "{e:ohne} · without",
+       "at": "without"
+      },
+      {
+       "t": "{e:mit} · with",
+       "at": "with"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "title": "sonst",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "reality",
+        "Ich {v:hatte} kein Boot."
+       ],
+       "at": "what's real"
+      },
+      {
+       "c": [
+        "{e:Sonst} + Konjunktiv II",
+        "{k:wäre} ich zur Insel {t:gerudert}."
+       ],
+       "at": "imagined part"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "title": "ohne · mit + noun",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "{e:ohne} die Brücke",
+        "= wenn es die Brücke nicht gegeben {k:hätte} · if there hadn’t been a bridge"
+       ],
+       "at": "means"
+      },
+      {
+       "c": [
+        "{e:mit} einem Boot",
+        "= wenn er ein Boot {k:hätte} · if he had a boat"
+       ],
+       "at": "So: if"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "{e:Mit} einem Boot {k:könnte} Opa jeden Tag zur Insel {t:rudern}.",
+       "at": "Mit einem Boot"
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "title": "Real!",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Wir {v:haben} ja doch ein Boot.",
+       "at": "it's real"
+      },
+      {
+       "t": "no Konjunktiv",
+       "at": "Goodbye"
+      }
+     ]
+    }
+   ]
+  },
+  "e26": {
+   "title": "Typical mistakes",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "Wenn die Sonne doch {e:scheint}!"
+       ],
+       "at": "No bubble"
+      },
+      {
+       "c": [
+        "",
+        "{e:scheint} = reality"
+       ],
+       "at": "plain fact"
+      },
+      {
+       "c": [
+        "✓",
+        "Wenn die Sonne doch {t:scheinen} {k:würde}!"
+       ],
+       "at": "Konjunktiv II"
+      }
+     ]
+    }
+   ]
+  },
+  "e27": {
+   "title": "würde + verb",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "Ich {k:würde} gern einen Tee."
+       ],
+       "at": "Almost"
+      },
+      {
+       "c": [
+        "✓",
+        "Ich {k:würde} gern einen Tee {t:trinken}."
+       ],
+       "at": "second verb"
+      },
+      {
+       "c": [
+        "✓",
+        "Ich {k:hätte} gern einen Tee."
+       ],
+       "at": "shorter"
+      }
+     ]
+    }
+   ]
+  },
+  "e28": {
+   "title": "Three more slips",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗ Hätte ich bloß früher losgefahren!",
+        "✓ {k:Wäre} ich bloß früher {t:losgefahren}!"
+       ],
+       "at": "with sein"
+      },
+      {
+       "c": [
+        "✗ …, ich würde rudern.",
+        "✓ …, {k:würde} ich {t:rudern}."
+       ],
+       "at": "verb comes first"
+      },
+      {
+       "c": [
+        "✗ hätten … überqueren gekonnt",
+        "✓ {k:hätten} … {t:überqueren können}"
+       ],
+       "at": "modal verb"
+      }
+     ]
+    },
+    {
+     "cards": [
+      {
+       "pic": "bruecke",
+       "at": "modal verb"
+      }
+     ]
+    }
+   ]
+  },
+  "e29": {
+   "title": "Memory trick",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Ein Wunsch ohne {k:doch} – der fällt ins Loch.",
+       "at": "little rhyme"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "{k:bloß} · {k:nur}: just the same",
+       "at": "Bloß und nur"
+      },
+      {
+       "t": "kein {e:gern} – kein Wunsch",
+       "at": "everyday wishes"
+      }
+     ]
+    }
+   ]
+  },
+  "e30": {
+   "title": "Summary",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "{k:würde} / {k:hätte} / {k:wäre} / {k:wüsste} + gern · lieber · am liebsten"
+       ],
+       "at": "One"
+      },
+      {
+       "c": [
+        "2",
+        "Wenn … {k:doch} …! / {k:Wäre} … {k:bloß} …! · past = regret"
+       ],
+       "at": "Two"
+      },
+      {
+       "c": [
+        "3",
+        "condition: Konjunktiv II in both parts · comma – verb"
+       ],
+       "at": "Three"
+      },
+      {
+       "c": [
+        "4",
+        "{e:sonst} · {e:ohne} · {e:mit}"
+       ],
+       "at": "four"
+      }
+     ]
+    }
+   ]
+  },
+  "e31": {
+   "title": "Bonus tip: polite",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "cappuccino",
+       "t": "Ich {k:hätte} gern einen Cappuccino.",
+       "at": "order"
+      },
+      {
+       "pic": "email",
+       "t": "Ich {k:wüsste} gern, ob der Termin noch frei ist.\nI’d like to know if the appointment is still free.",
+       "at": "emails"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "friendlier than: Ich will …",
+       "at": "ich will"
+      }
+     ]
+    }
+   ]
+  },
+  "e32": {
+   "title": "Keep practising",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · practise",
+       "at": "Üben"
+      },
+      {
+       "t": "Neu · new",
+       "at": "Neu"
+      },
+      {
+       "t": "Sprechen · speak",
+       "at": "Sprechen"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Wenn ich nicht lernen {k:müsste}, {k:würde} ich gern {t:mitkommen}.",
+       "at": "Wenn ich nicht"
+      }
+     ]
+    }
+   ]
+  },
+  "e33": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Play along",
+       "at": "Play along"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "parts": {
+  "choice": "Tap the right form.",
+  "order": "Tap the pieces in the right order.",
+  "type": "Write the sentence."
+ },
+ "why": {
+  "form": "Look: wish or reality? Now or the past?",
+  "type": "Wishes and what-ifs: Konjunktiv II.",
+  "caps": "Almost! Check the capital and small letters.",
+  "t_end": "The infinitive goes at the end.",
+  "v_2": "The verb goes in position 2.",
+  "v_1": "Without wenn, the verb goes in position 1.",
+  "first": "The capital letter shows where the sentence starts.",
+  "mid": "The start and the end are right. Look at the middle again."
+ },
+ "practice": [
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p01",
+   "q": "At the party, by the cake table, Lena wants another piece: „Ich ___ gern noch ein Stück Kuchen.“",
+   "options": [
+    "hätte",
+    "würde",
+    "habe"
+   ],
+   "right": 0,
+   "why": {
+    "1": "{k:würde} needs a verb at the end. With no second verb: Ich {k:hätte} gern.",
+    "2": "{e:habe} is plain reality. The wish: Ich {k:hätte} gern."
+   },
+   "react": [
+    "r01",
+    "r01b"
+   ],
+   "pic": "kuchen",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "b0": {
+        "pic": "",
+        "x": 7.2,
+        "y": 1.25,
+        "d": 0.05,
+        "s": 0.32,
+        "tone": "wish",
+        "alpha": 1,
+        "glow": 0,
+        "bob": 0.03
+       }
+      }
+     },
+     {
+      "move": {
+       "b0": {
+        "y": 1.95,
+        "s": 0.42,
+        "dur": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "b0": {
+        "pic": "kuchen",
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "move": {
+       "b0": {
+        "x": 4.7,
+        "y": 2.3,
+        "s": 0.36,
+        "dur": 1.4
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "pop": [
+        "b0"
+       ]
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "prop": {
+        "b0": {
+         "pic": "",
+         "x": 7.2,
+         "y": 1.25,
+         "d": 0.05,
+         "s": 0.32,
+         "tone": "wish",
+         "alpha": 1,
+         "glow": 0,
+         "bob": 0.03
+        }
+       }
+      },
+      {
+       "move": {
+        "b0": {
+         "y": 1.95,
+         "s": 0.42,
+         "dur": 1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p02",
+   "cue": "Lena doesn’t want to go home. Build her wish: what she’d like most is to keep dancing.",
+   "tiles": [
+    "Ich",
+    "würde",
+    "am liebsten",
+    "noch lange",
+    "tanzen"
+   ],
+   "roles": [
+    "n",
+    "v",
+    "x",
+    "x",
+    "t"
+   ],
+   "first": 0,
+   "ok": [
+    "Ich würde am liebsten noch lange tanzen",
+    "Am liebsten würde ich noch lange tanzen"
+   ],
+   "end": ".",
+   "react": "r02",
+   "pic": "tanzen",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "b1": {
+        "pic": "",
+        "x": 7.2,
+        "y": 1.25,
+        "d": 0.05,
+        "s": 0.32,
+        "tone": "wish",
+        "alpha": 1,
+        "glow": 0,
+        "bob": 0.03
+       }
+      }
+     },
+     {
+      "move": {
+       "b1": {
+        "y": 1.95,
+        "s": 0.42,
+        "dur": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "b1": {
+        "pic": "tanzen",
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "move": {
+       "b1": {
+        "x": 5.32,
+        "y": 2.3,
+        "s": 0.36,
+        "dur": 1.4
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "pop": [
+        "b1"
+       ]
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "prop": {
+        "b1": {
+         "pic": "",
+         "x": 7.2,
+         "y": 1.25,
+         "d": 0.05,
+         "s": 0.32,
+         "tone": "wish",
+         "alpha": 1,
+         "glow": 0,
+         "bob": 0.03
+        }
+       }
+      },
+      {
+       "move": {
+        "b1": {
+         "y": 1.95,
+         "s": 0.42,
+         "dur": 1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p03",
+   "q": "Lena’s wish: „Wenn die Sonne doch noch ein bisschen ___!“",
+   "options": [
+    "scheint",
+    "scheinen würde",
+    "würde scheinen"
+   ],
+   "right": 1,
+   "why": {
+    "0": "{e:scheint} is reality, not a wish.",
+    "2": "In a wenn sentence, {k:würde} goes at the very end."
+   },
+   "react": [
+    "r03",
+    "r03b"
+   ],
+   "pic": "sonne",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "b2": {
+        "pic": "",
+        "x": 7.2,
+        "y": 1.25,
+        "d": 0.05,
+        "s": 0.32,
+        "tone": "wish",
+        "alpha": 1,
+        "glow": 0,
+        "bob": 0.03
+       }
+      }
+     },
+     {
+      "move": {
+       "b2": {
+        "y": 1.95,
+        "s": 0.42,
+        "dur": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "b2": {
+        "pic": "sonne",
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "move": {
+       "b2": {
+        "x": 5.94,
+        "y": 2.3,
+        "s": 0.36,
+        "dur": 1.4
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "pop": [
+        "b2"
+       ]
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "prop": {
+        "b2": {
+         "pic": "",
+         "x": 7.2,
+         "y": 1.25,
+         "d": 0.05,
+         "s": 0.32,
+         "tone": "wish",
+         "alpha": 1,
+         "glow": 0,
+         "bob": 0.03
+        }
+       }
+      },
+      {
+       "move": {
+        "b2": {
+         "y": 1.95,
+         "s": 0.42,
+         "dur": 1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p04",
+   "q": "yn",
+   "cue": "Now the same wish without wenn.",
+   "tiles": [
+    "Würde",
+    "die Sonne",
+    "doch",
+    "noch ein bisschen",
+    "scheinen"
+   ],
+   "roles": [
+    "v",
+    "n",
+    "x",
+    "x",
+    "t"
+   ],
+   "ok": [
+    "Würde die Sonne doch noch ein bisschen scheinen",
+    "Würde doch die Sonne noch ein bisschen scheinen"
+   ],
+   "end": "!",
+   "react": "r04",
+   "pic": "sonne",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "b3": {
+        "pic": "",
+        "x": 7.2,
+        "y": 1.25,
+        "d": 0.05,
+        "s": 0.32,
+        "tone": "wish",
+        "alpha": 1,
+        "glow": 0,
+        "bob": 0.03
+       }
+      }
+     },
+     {
+      "move": {
+       "b3": {
+        "y": 1.95,
+        "s": 0.42,
+        "dur": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "b3": {
+        "pic": "sonne",
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "move": {
+       "b3": {
+        "x": 6.5600000000000005,
+        "y": 2.3,
+        "s": 0.36,
+        "dur": 1.4
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "pop": [
+        "b3"
+       ]
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "prop": {
+        "b3": {
+         "pic": "",
+         "x": 7.2,
+         "y": 1.25,
+         "d": 0.05,
+         "s": 0.32,
+         "tone": "wish",
+         "alpha": 1,
+         "glow": 0,
+         "bob": 0.03
+        }
+       }
+      },
+      {
+       "move": {
+        "b3": {
+         "y": 1.95,
+         "s": 0.42,
+         "dur": 1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p05",
+   "q": "Lena sees on her phone that the group photo was taken without her. If only she’d come earlier! „___ ich bloß früher gekommen!“",
+   "options": [
+    "Hätte",
+    "Wäre",
+    "Würde"
+   ],
+   "right": 1,
+   "why": {
+    "0": "kommen takes sein in the Perfekt: ich {v:bin} gekommen. So: {k:Wäre} …",
+    "2": "For the past: {k:wäre} + Partizip II."
+   },
+   "react": [
+    "r05",
+    "r05b"
+   ],
+   "pic": "gruppenfoto",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "b4": {
+        "pic": "",
+        "x": 7.2,
+        "y": 1.25,
+        "d": 0.05,
+        "s": 0.32,
+        "tone": "wish",
+        "alpha": 1,
+        "glow": 0,
+        "bob": 0.03
+       }
+      }
+     },
+     {
+      "move": {
+       "b4": {
+        "y": 1.95,
+        "s": 0.42,
+        "dur": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "b4": {
+        "pic": "gruppenfoto",
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "move": {
+       "b4": {
+        "x": 7.18,
+        "y": 2.3,
+        "s": 0.36,
+        "dur": 1.4
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "pop": [
+        "b4"
+       ]
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "prop": {
+        "b4": {
+         "pic": "",
+         "x": 7.2,
+         "y": 1.25,
+         "d": 0.05,
+         "s": 0.32,
+         "tone": "wish",
+         "alpha": 1,
+         "glow": 0,
+         "bob": 0.03
+        }
+       }
+      },
+      {
+       "move": {
+        "b4": {
+         "y": 1.95,
+         "s": 0.42,
+         "dur": 1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p06",
+   "cue": "Lena left her umbrella at home. Write her regret in German, with bloß and mitnehmen.",
+   "ok": [
+    "Hätte ich bloß meinen Schirm mitgenommen",
+    "Hätte ich meinen Schirm bloß mitgenommen",
+    "Wenn ich bloß meinen Schirm mitgenommen hätte",
+    "Wenn ich meinen Schirm bloß mitgenommen hätte",
+    "Hätte ich bloß den Schirm mitgenommen",
+    "Hätte ich den Schirm bloß mitgenommen",
+    "Wenn ich bloß den Schirm mitgenommen hätte",
+    "Wenn ich den Schirm bloß mitgenommen hätte",
+    "Hätte ich bloß meinen Regenschirm mitgenommen",
+    "Hätte ich meinen Regenschirm bloß mitgenommen",
+    "Wenn ich bloß meinen Regenschirm mitgenommen hätte",
+    "Wenn ich meinen Regenschirm bloß mitgenommen hätte",
+    "Hätte ich bloß den Regenschirm mitgenommen",
+    "Hätte ich den Regenschirm bloß mitgenommen",
+    "Wenn ich bloß den Regenschirm mitgenommen hätte",
+    "Wenn ich den Regenschirm bloß mitgenommen hätte"
+   ],
+   "end": "!",
+   "chips": [
+    "Hätte",
+    "Wäre",
+    "ich",
+    "bloß",
+    "meinen Schirm",
+    "mitgenommen",
+    "mitnehmen"
+   ],
+   "bad": {
+    "Wäre ich bloß meinen Schirm mitgenommen": "mitnehmen takes haben: {k:Hätte} … {t:mitgenommen}.",
+    "Hätte ich bloß meinen Schirm mitnehmen": "The Partizip II goes at the end: {t:mitgenommen}.",
+    "Würde ich bloß meinen Schirm mitnehmen": "That’s a wish for now. For the past: {k:Hätte} … {t:mitgenommen}.",
+    "Hätte ich meinen Schirm mitgenommen": "Almost! An unreal wish needs {k:bloß}."
+   },
+   "hint": "{k:Hätte} ich bloß meinen Schirm {t:mitgenommen}!",
+   "react": "r06",
+   "pic": "regenschirm",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "b5": {
+        "pic": "",
+        "x": 7.2,
+        "y": 1.25,
+        "d": 0.05,
+        "s": 0.32,
+        "tone": "wish",
+        "alpha": 1,
+        "glow": 0,
+        "bob": 0.03
+       }
+      }
+     },
+     {
+      "move": {
+       "b5": {
+        "y": 1.95,
+        "s": 0.42,
+        "dur": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "b5": {
+        "pic": "regenschirm",
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "move": {
+       "b5": {
+        "x": 5.01,
+        "y": 2.72,
+        "s": 0.36,
+        "dur": 1.4
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "pop": [
+        "b5"
+       ]
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "prop": {
+        "b5": {
+         "pic": "",
+         "x": 7.2,
+         "y": 1.25,
+         "d": 0.05,
+         "s": 0.32,
+         "tone": "wish",
+         "alpha": 1,
+         "glow": 0,
+         "bob": 0.03
+        }
+       }
+      },
+      {
+       "move": {
+        "b5": {
+         "y": 1.95,
+         "s": 0.42,
+         "dur": 1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p07",
+   "q": "Lena has no wings. She’s dreaming: „Wenn ich Flügel ___, ___ ich zum Ufer fliegen.“",
+   "options": [
+    "hätte … würde",
+    "habe … würde",
+    "habe … werde"
+   ],
+   "right": 0,
+   "why": {
+    "1": "She only has wings in the what-if world: here too, {k:hätte}.",
+    "2": "Neither part is real: {k:hätte} … {k:würde}."
+   },
+   "react": [
+    "r07",
+    "r07b"
+   ],
+   "pic": "fluegel",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "b6": {
+        "pic": "",
+        "x": 7.2,
+        "y": 1.25,
+        "d": 0.05,
+        "s": 0.32,
+        "tone": "wish",
+        "alpha": 1,
+        "glow": 0,
+        "bob": 0.03
+       }
+      }
+     },
+     {
+      "move": {
+       "b6": {
+        "y": 1.95,
+        "s": 0.42,
+        "dur": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "b6": {
+        "pic": "fluegel",
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "move": {
+       "b6": {
+        "x": 5.63,
+        "y": 2.72,
+        "s": 0.36,
+        "dur": 1.4
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "pop": [
+        "b6"
+       ]
+      },
+      {
+       "trig": {
+        "lena": "cheer"
+       }
+      },
+      {
+       "move": {
+        "boat": {
+         "rot": 0.07,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "boat": {
+         "rot": -0.07,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "prop": {
+        "splash": {
+         "thing": "spritzer",
+         "x": 7.9,
+         "y": 0.1,
+         "d": 0.3,
+         "s": 1.4
+        }
+       }
+      },
+      {
+       "sfx": "splash"
+      },
+      {
+       "face": {
+        "opa": "surprised"
+       }
+      },
+      {
+       "move": {
+        "boat": {
+         "rot": 0,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "prop": {
+        "splash": null
+       }
+      },
+      {
+       "prop": {
+        "b6": {
+         "pic": "",
+         "x": 7.2,
+         "y": 1.25,
+         "d": 0.05,
+         "s": 0.32,
+         "tone": "wish",
+         "alpha": 1,
+         "glow": 0,
+         "bob": 0.03
+        }
+       }
+      },
+      {
+       "move": {
+        "b6": {
+         "y": 1.95,
+         "s": 0.42,
+         "dur": 1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p08",
+   "cue": "Lena about the party: if she had more time, she’d stay another hour. Build the sentence.",
+   "tiles": [
+    "Wenn ich mehr Zeit hätte,",
+    "ich",
+    "würde",
+    "noch eine Stunde",
+    "bleiben"
+   ],
+   "roles": [
+    "c",
+    "n",
+    "v",
+    "x",
+    "t"
+   ],
+   "ok": [
+    "Wenn ich mehr Zeit hätte, würde ich noch eine Stunde bleiben"
+   ],
+   "end": ".",
+   "react": "r08",
+   "pic": "feier",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "b7": {
+        "pic": "",
+        "x": 7.2,
+        "y": 1.25,
+        "d": 0.05,
+        "s": 0.32,
+        "tone": "wish",
+        "alpha": 1,
+        "glow": 0,
+        "bob": 0.03
+       }
+      }
+     },
+     {
+      "move": {
+       "b7": {
+        "y": 1.95,
+        "s": 0.42,
+        "dur": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "b7": {
+        "pic": "feier",
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "move": {
+       "b7": {
+        "x": 6.25,
+        "y": 2.72,
+        "s": 0.36,
+        "dur": 1.4
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "pop": [
+        "b7"
+       ]
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "prop": {
+        "b7": {
+         "pic": "",
+         "x": 7.2,
+         "y": 1.25,
+         "d": 0.05,
+         "s": 0.32,
+         "tone": "wish",
+         "alpha": 1,
+         "glow": 0,
+         "bob": 0.03
+        }
+       }
+      },
+      {
+       "move": {
+        "b7": {
+         "y": 1.95,
+         "s": 0.42,
+         "dur": 1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p09",
+   "q": "Luckily they had the neighbour’s boat: „Wir hatten zum Glück das Boot vom Nachbarn. ___ wären wir nie zur Insel gekommen.“",
+   "options": [
+    "Sonst",
+    "Ohne",
+    "Mit"
+   ],
+   "right": 0,
+   "why": {
+    "1": "{e:ohne} needs a noun after it.",
+    "2": "{e:mit} needs a noun after it."
+   },
+   "react": [
+    "r09",
+    "r09b"
+   ],
+   "pic": "boot",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "b8": {
+        "pic": "",
+        "x": 7.2,
+        "y": 1.25,
+        "d": 0.05,
+        "s": 0.32,
+        "tone": "wish",
+        "alpha": 1,
+        "glow": 0,
+        "bob": 0.03
+       }
+      }
+     },
+     {
+      "move": {
+       "b8": {
+        "y": 1.95,
+        "s": 0.42,
+        "dur": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "b8": {
+        "pic": "boot",
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "move": {
+       "b8": {
+        "x": 6.87,
+        "y": 2.72,
+        "s": 0.36,
+        "dur": 1.4
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "pop": [
+        "b8"
+       ]
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "prop": {
+        "b8": {
+         "pic": "",
+         "x": 7.2,
+         "y": 1.25,
+         "d": 0.05,
+         "s": 0.32,
+         "tone": "wish",
+         "alpha": 1,
+         "glow": 0,
+         "bob": 0.03
+        }
+       }
+      },
+      {
+       "move": {
+        "b8": {
+         "y": 1.95,
+         "s": 0.42,
+         "dur": 1
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p10",
+   "cue": "Luckily they have the boat for the way back. Write in German: without the boat, they wouldn’t get home. (ohne · das Boot · wir · nicht nach Hause kommen)",
+   "ok": [
+    "Ohne das Boot würden wir nicht nach Hause kommen",
+    "Ohne das Boot kämen wir nicht nach Hause",
+    "Ohne das Boot könnten wir nicht nach Hause kommen",
+    "Ohne Boot würden wir nicht nach Hause kommen",
+    "Ohne Boot kämen wir nicht nach Hause",
+    "Ohne Boot könnten wir nicht nach Hause kommen"
+   ],
+   "end": ".",
+   "chips": [
+    "Ohne das Boot",
+    "würden",
+    "wir",
+    "nicht nach Hause",
+    "kommen",
+    "gekommen",
+    "wären"
+   ],
+   "bad": {
+    "Ohne das Boot wir würden nicht nach Hause kommen": "After {e:ohne das Boot}, the verb comes straight away: {k:würden} wir.",
+    "Ohne das Boot wären wir nicht nach Hause gekommen": "They’re still on their way: it’s about now. {k:würden} … {t:kommen}.",
+    "Ohne das Boot kommen wir nicht nach Hause": "That’s reality. For the what-if: {k:würden} wir … {t:kommen}.",
+    "Ohne das Boot würden wir nicht nach Hause": "The infinitive is missing at the end: {t:kommen}."
+   },
+   "hint": "Ohne das Boot {k:würden} wir nicht nach Hause {t:kommen}.",
+   "react": [
+    "r10",
+    "r10b"
+   ],
+   "pic": "boot",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "b9": {
+        "pic": "",
+        "x": 7.2,
+        "y": 1.25,
+        "d": 0.05,
+        "s": 0.32,
+        "tone": "wish",
+        "alpha": 1,
+        "glow": 0,
+        "bob": 0.03
+       }
+      }
+     },
+     {
+      "move": {
+       "b9": {
+        "y": 1.95,
+        "s": 0.42,
+        "dur": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "b9": {
+        "pic": "boot",
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "move": {
+       "b9": {
+        "x": 7.489999999999999,
+        "y": 2.72,
+        "s": 0.36,
+        "dur": 1.4
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "pop": [
+        "b9"
+       ]
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "prop": {
+        "b9": {
+         "pic": "",
+         "x": 7.2,
+         "y": 1.25,
+         "d": 0.05,
+         "s": 0.32,
+         "tone": "wish",
+         "alpha": 1,
+         "glow": 0,
+         "bob": 0.03
+        }
+       }
+      },
+      {
+       "move": {
+        "b9": {
+         "y": 1.95,
+         "s": 0.42,
+         "dur": 1
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "acts": [
+  {
+   "name": "The ferry has gone",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.6,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -2.6,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       2.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 870
+      }
+     },
+     {
+      "prop": {
+       "ferry": {
+        "thing": "faehre",
+        "x": 6.7,
+        "y": 0,
+        "d": -0.35
+       },
+       "gift": {
+        "thing": "geschenk",
+        "on": "lena",
+        "x": 0.26,
+        "y": 0.95,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "run": {
+       "lena": 4.2
+      }
+     },
+     {
+      "walk": {
+       "opa": 3.4
+      }
+     },
+     {
+      "cues": [
+       [
+        "just leaving",
+        {
+         "move": {
+          "ferry": {
+           "x": 13.5,
+           "dur": 9,
+           "ease": "linear"
+          }
+         }
+        }
+       ],
+       [
+        "just leaving",
+        {
+         "cam": [
+          4.2,
+          1,
+          2.5
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "cam": [
+       2.6,
+       1,
+       1
+      ]
+     },
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "face": {
+       "lena": "sad"
+      }
+     },
+     {
+      "line": {
+       "id": "l01",
+       "kind": "wish",
+       "pic": "frueher"
+      }
+     }
+    ],
+    [
+     {
+      "bubble": "pop"
+     },
+     {
+      "rain": {
+       "to": 0.35,
+       "dur": 2.5
+      }
+     },
+     {
+      "face": {
+       "lena": "surprised"
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "line": {
+       "id": "l02",
+       "kind": "wish",
+       "pic": "sonnig"
+      }
+     }
+    ],
+    [
+     {
+      "bubble": "pop"
+     },
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "turn": {
+       "lena": true
+      }
+     },
+     {
+      "face": {
+       "opa": "smile"
+      }
+     },
+     {
+      "line": {
+       "id": "o01",
+       "kind": "wish",
+       "pic": "rudern"
+      }
+     }
+    ],
+    [
+     {
+      "bubble": "pop"
+     },
+     {
+      "trig": {
+       "opa": "think"
+      }
+     },
+     {
+      "wait": 0.4
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "opa"
+      ]
+     },
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "say": "e04"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "lena": "think"
+      }
+     },
+     {
+      "say": "e05"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "I’d like …",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -2.85,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -2.2,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -3.8,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 878
+      }
+     },
+     {
+      "rain": {
+       "to": 0.5,
+       "dur": 0.1
+      }
+     },
+     {
+      "prop": {
+       "gift": {
+        "thing": "geschenk",
+        "on": "lena",
+        "x": 0.26,
+        "y": 0.95,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "face": {
+       "opa": "smile"
+      }
+     },
+     {
+      "line": {
+       "id": "o02",
+       "kind": "think",
+       "pic": "tee"
+      }
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "l03",
+       "kind": "think",
+       "pic": "fahrplan"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "opa": "happy"
+      }
+     },
+     {
+      "line": {
+       "id": "o03",
+       "kind": "think",
+       "pic": "nickerchen"
+      }
+     }
+    ],
+    [
+     {
+      "bubble": false
+     },
+     {
+      "calm": [
+       "opa"
+      ]
+     },
+     {
+      "say": "e07"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "gern lesen",
+        {
+         "prop": {
+          "b1": {
+           "pic": "lesen",
+           "x": -3.15,
+           "y": 2.2,
+           "d": 0,
+           "s": 0.42,
+           "bob": 0.02
+          }
+         }
+        }
+       ],
+       [
+        "lieber lesen",
+        {
+         "prop": {
+          "b2": {
+           "pic": "lesen",
+           "x": -2.55,
+           "y": 2.25,
+           "d": 0,
+           "s": 0.6,
+           "bob": 0.02
+          }
+         }
+        }
+       ],
+       [
+        "am liebsten",
+        {
+         "pop": [
+          "b1",
+          "b2"
+         ]
+        }
+       ],
+       [
+        "am liebsten",
+        {
+         "prop": {
+          "b3": {
+           "pic": "haengematte",
+           "x": -2.8,
+           "y": 2.2,
+           "d": 0,
+           "s": 1,
+           "bob": 0.02,
+           "glow": 0.4
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "b3": null,
+       "kl": {
+        "pic": "klavier",
+        "x": -2.75,
+        "y": 2.38,
+        "d": 0,
+        "s": 0.6,
+        "bob": 0.02
+       },
+       "gern": {
+        "word": "{e:gern}",
+        "look": "paper",
+        "x": -2.75,
+        "y": 1.98,
+        "d": 0.01,
+        "s": 0.55
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Listen",
+        {
+         "prop": {
+          "cut": {
+           "thing": "schere",
+           "x": -1.9,
+           "y": 2,
+           "d": 0.02,
+           "s": 1.4
+          }
+         }
+        }
+       ],
+       [
+        "Listen",
+        {
+         "move": {
+          "cut": {
+           "x": -2.55,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "Listen",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "Listen",
+        {
+         "move": {
+          "gern": {
+           "y": 0.2,
+           "alpha": 0,
+           "rot": 0.6,
+           "dur": 0.9
+          },
+          "cut": {
+           "alpha": 0,
+           "dur": 0.4
+          }
+         }
+        }
+       ],
+       [
+        "Listen",
+        {
+         "move": {
+          "kl": {
+           "y": 1.95,
+           "dur": 1.2
+          }
+         }
+        }
+       ],
+       [
+        "Listen",
+        {
+         "prop": {
+          "wenn": {
+           "word": "… wenn …?",
+           "look": "paper",
+           "x": -2.75,
+           "y": 1.48,
+           "d": 0.02,
+           "s": 0.5,
+           "rot": 0.08
+          }
+         }
+        }
+       ],
+       [
+        "With the little word",
+        {
+         "prop": {
+          "wenn": null,
+          "gern": {
+           "y": 1.98,
+           "rot": 0,
+           "alpha": 1
+          },
+          "cut": null
+         }
+        }
+       ],
+       [
+        "With the little word",
+        {
+         "move": {
+          "kl": {
+           "y": 2.38,
+           "dur": 0.8
+          }
+         }
+        }
+       ],
+       [
+        "With the little word",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "kl": null,
+       "gern": null,
+       "phone": {
+        "thing": "handy",
+        "on": "lena",
+        "x": 0.22,
+        "y": 1.35,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 0.3
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "face": {
+       "lena": "sad"
+      }
+     },
+     {
+      "line": {
+       "id": "l04",
+       "kind": "think",
+       "pic": "feier"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "phone": null
+      }
+     },
+     {
+      "bubble": false
+     },
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "say": "e10"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "If only …!",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": -5,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -4.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -3,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 885
+      }
+     },
+     {
+      "rain": {
+       "to": 0.85,
+       "dur": 0.1
+      }
+     },
+     {
+      "prop": {
+       "gift": {
+        "thing": "geschenk",
+        "on": "lena",
+        "x": 0.26,
+        "y": 0.95,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "bigger",
+        {
+         "prop": {
+          "g1": {
+           "pic": "sonnig",
+           "x": -2.1,
+           "y": 1.55,
+           "d": 0,
+           "s": 0.75,
+           "tone": "wish",
+           "bob": 0.04
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "g1"
+      ]
+     },
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "s0": {
+        "word": "Wenn",
+        "look": "paper",
+        "x": -3.50625,
+        "y": 0.55,
+        "d": 0.3,
+        "s": 0.775
+       },
+       "s1": {
+        "word": "der Regen",
+        "look": "paper",
+        "x": -2.88125,
+        "y": 0.55,
+        "d": 0.3,
+        "s": 0.775
+       },
+       "s2": {
+        "word": "doch",
+        "look": "paper",
+        "x": -2.25625,
+        "y": 0.55,
+        "d": 0.3,
+        "s": 0.775
+       },
+       "s3": {
+        "word": "aufhören",
+        "look": "paper",
+        "x": -1.6625000000000005,
+        "y": 0.55,
+        "d": 0.3,
+        "s": 0.775
+       },
+       "s4": {
+        "word": "{v:würde}!",
+        "look": "paper",
+        "x": -0.9750000000000001,
+        "y": 0.55,
+        "d": 0.3,
+        "s": 0.775
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "leave out",
+        {
+         "move": {
+          "s0": {
+           "x": -1.6,
+           "y": 2.5,
+           "rot": -0.5,
+           "alpha": 0,
+           "dur": 1.3,
+           "arc": 0.4
+          }
+         }
+        }
+       ],
+       [
+        "leave out",
+        {
+         "birds": {
+          "on": true,
+          "x": -2.5,
+          "y": 1.9
+         }
+        }
+       ],
+       [
+        "jumps",
+        {
+         "move": {
+          "s4": {
+           "x": -3.4375,
+           "dur": 0.8,
+           "arc": 0.6
+          },
+          "s1": {
+           "x": -2.7437500000000004,
+           "dur": 0.8
+          },
+          "s2": {
+           "x": -2.1187500000000004,
+           "dur": 0.8
+          },
+          "s3": {
+           "x": -1.4937500000000004,
+           "dur": 0.8
+          }
+         }
+        }
+       ],
+       [
+        "jumps",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "jumps",
+        {
+         "morph": {
+          "s4": {
+           "to": "{v:Würde}",
+           "fx": "flip"
+          },
+          "s3": {
+           "to": "aufhören!",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "birds": {
+       "on": false
+      }
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "s0": null,
+       "s1": null,
+       "s2": null,
+       "s3": null,
+       "s4": null
+      }
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "face": {
+       "opa": "happy"
+      }
+     },
+     {
+      "line": {
+       "id": "o04",
+       "kind": "wish",
+       "pic": "jung"
+      }
+     }
+    ],
+    [
+     {
+      "bubble": "pop"
+     },
+     {
+      "face": {
+       "opa": "laugh"
+      }
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "calm": [
+       "opa"
+      ]
+     },
+     {
+      "face": {
+       "lena": "sad"
+      }
+     },
+     {
+      "line": {
+       "id": "l05",
+       "kind": "wish",
+       "pic": "umkehren"
+      }
+     }
+    ],
+    [
+     {
+      "bubble": "pop"
+     },
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "cues": [
+       [
+        "the past",
+        {
+         "rain": {
+          "to": 0.85,
+          "back": true,
+          "dur": 0.1
+         }
+        }
+       ],
+       [
+        "the past",
+        {
+         "set": {
+          "clock": {
+           "from": 885,
+           "to": 830,
+           "dur": 3
+          }
+         }
+        }
+       ],
+       [
+        "the past",
+        {
+         "sfx": "roll"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "face": {
+       "lena": "sad"
+      }
+     },
+     {
+      "line": {
+       "id": "l06",
+       "kind": "wish",
+       "pic": "sofa"
+      }
+     }
+    ],
+    [
+     {
+      "set": {
+       "clock": {
+        "from": 830,
+        "to": 887,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0.85,
+       "back": false,
+       "dur": 0.1
+      }
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "bubble": "pop"
+     },
+     {
+      "prop": {
+       "lock": {
+        "thing": "schloss",
+        "x": -3.8,
+        "y": 2.55,
+        "d": -0.85,
+        "s": 1.6
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "wait": 0.8
+     },
+     {
+      "say": "e17"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "What if …?",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": 2.6999999999999997,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": 3.3,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       4.3,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "clock": 892
+      }
+     },
+     {
+      "rain": {
+       "to": 0.4,
+       "dur": 0.1
+      }
+     },
+     {
+      "prop": {
+       "gift": {
+        "thing": "geschenk",
+        "on": "lena",
+        "x": 0.26,
+        "y": 0.95,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "prop": {
+       "p1": {
+        "word": "Wenn ich ein Boot {k:hätte},",
+        "x": 5.05,
+        "y": 0.05,
+        "d": 0.25,
+        "s": 0.7,
+        "tone": "wish"
+       },
+       "p2": {
+        "word": "{k:würde} ich dich {t:rüberrudern}.",
+        "x": 5.8,
+        "y": 0.05,
+        "d": -1.3,
+        "s": 0.7,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "cues": [
+       [
+        "condition",
+        {
+         "prop": {
+          "p1": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "condition",
+        {
+         "prop": {
+          "dream": {
+           "thing": "ruderboot",
+           "x": 5.1,
+           "y": 0,
+           "d": 0.55,
+           "s": 0.7,
+           "tone": "wish",
+           "bob": 0.02
+          }
+         }
+        }
+       ],
+       [
+        "result",
+        {
+         "prop": {
+          "p2": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "result",
+        {
+         "move": {
+          "dream": {
+           "x": 6.4,
+           "d": -0.9,
+           "dur": 2.5
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "no boat",
+        {
+         "pop": [
+          "dream"
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "p1": {
+        "glow": 0
+       },
+       "p2": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "straight after",
+        {
+         "move": {
+          "p2": {
+           "x": 5.6,
+           "d": 0.25,
+           "dur": 0.35
+          },
+          "p1": {
+           "x": 3.9499999999999997,
+           "dur": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "straight after",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e20"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "p1": null,
+       "p2": null,
+       "gift": null
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": 3.3,
+        "d": 0,
+        "left": false,
+        "show": false
+       },
+       "opa": {
+        "x": 3.6999999999999997,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0,
+       "dur": 0.3
+      }
+     },
+     {
+      "set": {
+       "sun": 1
+      }
+     },
+     {
+      "tint": {
+       "tone": "sepia",
+       "dur": 0.6
+      }
+     },
+     {
+      "prop": {
+       "cal": {
+        "thing": "kalender",
+        "x": 1.6999999999999997,
+        "y": 2.3,
+        "d": 0.3,
+        "s": 1.3,
+        "rot": -0.3
+       }
+      }
+     },
+     {
+      "move": {
+       "cal": {
+        "x": 7.1,
+        "y": 1.1,
+        "rot": 0.6,
+        "dur": 2.4,
+        "arc": 0.4
+       }
+      }
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "line": {
+       "id": "o05",
+       "kind": "wish",
+       "pic": "boot"
+      }
+     }
+    ],
+    [
+     {
+      "bubble": "pop"
+     },
+     {
+      "prop": {
+       "cal": null
+      }
+     },
+     {
+      "tint": {
+       "tone": null,
+       "dur": 0.6
+      }
+     },
+     {
+      "set": {
+       "sun": {
+        "to": 0,
+        "dur": 0.6
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0.4,
+       "dur": 0.6
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": 3.3,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "opa": {
+        "x": 2.6999999999999997,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "gift": {
+        "thing": "geschenk",
+        "on": "lena",
+        "x": 0.26,
+        "y": 0.95,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "tape": {
+       "from": 2.1999999999999997,
+       "to": 6.4,
+       "d": 0.6,
+       "marks": [
+        {
+         "x": 2.9499999999999997,
+         "t": "last summer"
+        },
+        {
+         "x": 4.55,
+         "t": "now"
+        },
+        {
+         "x": 5.9,
+         "t": "tomorrow"
+        }
+       ],
+       "dur": 1.6
+      }
+     },
+     {
+      "cues": [
+       [
+        "about the past",
+        {
+         "tape": {
+          "lit": 0
+         }
+        }
+       ],
+       [
+        "present form",
+        {
+         "tape": {
+          "lit": 1
+         }
+        }
+       ],
+       [
+        "morgen",
+        {
+         "tape": {
+          "lit": 2
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e21"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Without wenn: sonst, ohne, mit",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": 2.6999999999999997,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": 3.3,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       4.3,
+       1,
+       0.1
+      ]
+     },
+     {
+      "rain": {
+       "to": 0.4,
+       "dur": 0.1
+      }
+     },
+     {
+      "tint": {
+       "tone": "wish",
+       "to": 0.25,
+       "dur": 0.8
+      }
+     },
+     {
+      "prop": {
+       "gift": {
+        "thing": "geschenk",
+        "on": "lena",
+        "x": 0.26,
+        "y": 0.95,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "say": "e22"
+     }
+    ],
+    [
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "prop": {
+       "stone": {
+        "word": "Ich {v:hatte} kein Boot.",
+        "look": "stone",
+        "x": 5.5,
+        "y": 0.42,
+        "d": 0.2,
+        "s": 0.9
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Sonst",
+        {
+         "prop": {
+          "rest": {
+           "word": "{e:Sonst} {k:wäre} ich zur Insel {t:gerudert}.",
+           "look": "paper",
+           "tone": "wish",
+           "x": 5.5,
+           "y": 0.45,
+           "d": 0.21,
+           "s": 0.75
+          }
+         }
+        }
+       ],
+       [
+        "Sonst",
+        {
+         "move": {
+          "rest": {
+           "x": 5.6,
+           "y": 1.3,
+           "dur": 1.1,
+           "arc": 0.2
+          }
+         }
+        }
+       ],
+       [
+        "Sonst",
+        {
+         "sfx": "creak"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "o06"
+     }
+    ],
+    [
+     {
+      "say": "e23"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "stone": null,
+       "rest": null,
+       "gift": null
+      }
+     },
+     {
+      "place": {
+       "opa": {
+        "x": -9,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -8.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -7,
+       1,
+       0.1
+      ]
+     },
+     {
+      "tint": {
+       "tone": "wish",
+       "to": 1,
+       "dur": 0.6
+      }
+     },
+     {
+      "prop": {
+       "er": {
+        "thing": "radierer",
+        "x": -6.1,
+        "y": 1.4,
+        "d": 0.1,
+        "s": 2.4
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "er": {
+        "x": -6.85,
+        "y": 0.75,
+        "dur": 0.6
+       }
+      }
+     },
+     {
+      "set": {
+       "bridge": {
+        "from": 1,
+        "to": 0,
+        "dur": 2.2,
+        "ease": "linear"
+       }
+      }
+     },
+     {
+      "sfx": "roll"
+     },
+     {
+      "cues": [
+       [
+        0.6,
+        {
+         "move": {
+          "er": {
+           "x": -7.35,
+           "y": 0.6,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        1.1,
+        {
+         "move": {
+          "er": {
+           "x": -7.05,
+           "y": 0.7,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        1.6,
+        {
+         "move": {
+          "er": {
+           "x": -7.6,
+           "y": 0.55,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        2.2,
+        {
+         "move": {
+          "er": {
+           "x": -5.9,
+           "y": 1.5,
+           "dur": 0.6
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "face": {
+       "lena": "surprised",
+       "opa": "surprised"
+      }
+     }
+    ],
+    [
+     {
+      "say": "l07"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena",
+       "opa"
+      ]
+     },
+     {
+      "cues": [
+       [
+        "the opposite",
+        {
+         "prop": {
+          "mb": {
+           "pic": "boot",
+           "x": -8.7,
+           "y": 2.3,
+           "d": 0,
+           "s": 0.55,
+           "tone": "wish",
+           "bob": 0.03
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e24"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "mb"
+      ]
+     },
+     {
+      "move": {
+       "er": {
+        "x": -7.1,
+        "y": 0.7,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "set": {
+       "bridge": {
+        "from": 0,
+        "to": 1,
+        "dur": 1.6,
+        "ease": "linear"
+       }
+      }
+     },
+     {
+      "wait": 1.6
+     },
+     {
+      "move": {
+       "er": {
+        "x": -4.5,
+        "y": 2.2,
+        "alpha": 0,
+        "dur": 0.6
+       }
+      }
+     },
+     {
+      "tint": {
+       "tone": "wish",
+       "to": 0.25,
+       "dur": 0.6
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "er": null
+      }
+     },
+     {
+      "place": {
+       "opa": {
+        "x": -5,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -4.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -3,
+       1,
+       0.1
+      ]
+     },
+     {
+      "face": {
+       "opa": "surprised"
+      }
+     },
+     {
+      "wait": 0.8
+     },
+     {
+      "set": {
+       "door": {
+        "from": 0,
+        "to": 1,
+        "dur": 1.4
+       }
+      }
+     },
+     {
+      "sfx": "creak"
+     },
+     {
+      "prop": {
+       "red": {
+        "thing": "ruderboot",
+        "x": -3.8,
+        "y": 0.05,
+        "d": -0.8,
+        "s": 0.62
+       }
+      }
+     },
+     {
+      "tint": {
+       "tone": null,
+       "dur": 2.5
+      }
+     },
+     {
+      "wait": 1.2
+     }
+    ],
+    [
+     {
+      "trig": {
+       "opa": "point"
+      }
+     },
+     {
+      "face": {
+       "opa": "laugh",
+       "lena": "surprised"
+      }
+     },
+     {
+      "say": "o07"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "opa"
+      ]
+     },
+     {
+      "face": {
+       "lena": "laugh"
+      }
+     },
+     {
+      "say": "e25"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Typical mistakes",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": 5.3500000000000005,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "lena": {
+        "x": 6.250000000000001,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true,
+       "lena": true
+      }
+     },
+     {
+      "prop": {
+       "boat": {
+        "thing": "ruderboot",
+        "x": 5.800000000000001,
+        "y": 0,
+        "d": 0.12,
+        "s": 0.95
+       },
+       "gift": {
+        "thing": "geschenk",
+        "on": "lena",
+        "x": 0.3,
+        "y": 0.62,
+        "d": 0.06
+       }
+      }
+     },
+     {
+      "ride": {
+       "opa": "boat",
+       "lena": "boat"
+      }
+     },
+     {
+      "cam": [
+       4.5,
+       1,
+       0.1
+      ]
+     },
+     {
+      "rain": {
+       "to": 0.3,
+       "dur": 0.1
+      }
+     },
+     {
+      "move": {
+       "boat": {
+        "x": 6.4,
+        "dur": 3
+       }
+      }
+     },
+     {
+      "cam": [
+       5.1000000000000005,
+       1,
+       3
+      ]
+     },
+     {
+      "wait": 0.4
+     }
+    ],
+    [
+     {
+      "say": "l08"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "drop": {
+        "thing": "tropfen",
+        "x": 6.9,
+        "y": 2.6,
+        "d": 0.2,
+        "s": 1.6
+       }
+      }
+     },
+     {
+      "move": {
+       "drop": {
+        "y": 1.28,
+        "dur": 0.7,
+        "ease": "linear"
+       }
+      }
+     },
+     {
+      "wait": 0.7
+     },
+     {
+      "sfx": "plopp"
+     },
+     {
+      "prop": {
+       "drop": {
+        "show": false
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "sad"
+      }
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "say": "e26"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "drop": null
+      }
+     },
+     {
+      "face": {
+       "lena": "happy"
+      }
+     },
+     {
+      "cues": [
+       [
+        "scheinen",
+        {
+         "set": {
+          "sun": {
+           "to": 0.4,
+           "dur": 2.5
+          }
+         }
+        }
+       ],
+       [
+        "scheinen",
+        {
+         "rain": {
+          "to": 0.1,
+          "dur": 2
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "l09",
+       "kind": "wish",
+       "pic": "sonne"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "lena": "laugh"
+      }
+     },
+     {
+      "wait": 0.4
+     },
+     {
+      "bubble": "pop"
+     },
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "line": {
+       "id": "o08",
+       "kind": "think",
+       "pic": "tee"
+      }
+     }
+    ],
+    [
+     {
+      "bubble": false
+     },
+     {
+      "face": {
+       "lena": "surprised"
+      }
+     },
+     {
+      "say": "e27"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "say": "e28"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Memory trick",
+   "cast": [],
+   "beats": [
+    [
+     {
+      "cam": [
+       3.0999999999999996,
+       1,
+       0.1
+      ]
+     },
+     {
+      "rain": {
+       "to": 0.15,
+       "dur": 0.1
+      }
+     },
+     {
+      "set": {
+       "sun": 0.4
+      }
+     },
+     {
+      "prop": {
+       "w1": {
+        "word": "Wenn die Sonne scheinen würde!",
+        "look": "paper",
+        "tone": "wish",
+        "x": 3.4,
+        "y": 1.3,
+        "d": 0.1,
+        "s": 0.8,
+        "bob": 0.03
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "fällt ins Loch",
+        {
+         "move": {
+          "w1": {
+           "y": 0.15,
+           "rot": 0.25,
+           "dur": 0.9
+          }
+         }
+        }
+       ],
+       [
+        0.9,
+        {
+         "pop": [
+          "w1"
+         ]
+        }
+       ],
+       [
+        0.9,
+        {
+         "sfx": "splash"
+        }
+       ],
+       [
+        0.9,
+        {
+         "prop": {
+          "w2": {
+           "word": "Wenn die Sonne {e:doch} scheinen würde!",
+           "look": "paper",
+           "tone": "wish",
+           "x": 3.4,
+           "y": 0.6,
+           "d": 0.1,
+           "s": 0.8,
+           "glow": 1,
+           "bob": 0.03
+          }
+         }
+        }
+       ],
+       [
+        0.9,
+        {
+         "move": {
+          "w2": {
+           "y": 1.55,
+           "dur": 1.6
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e29"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Summary",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": 9.65,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": 10.200000000000001,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       8.9,
+       1,
+       0.1
+      ]
+     },
+     {
+      "rain": {
+       "to": 0,
+       "dur": 0.1
+      }
+     },
+     {
+      "set": {
+       "sun": {
+        "from": 0.4,
+        "to": 1,
+        "dur": 2.5
+       }
+      }
+     },
+     {
+      "prop": {
+       "boat": {
+        "thing": "ruderboot",
+        "x": 7.800000000000001,
+        "y": 0,
+        "d": 0.3,
+        "s": 0.95
+       },
+       "gift": {
+        "thing": "geschenk",
+        "on": "lena",
+        "x": 0.26,
+        "y": 0.95,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "laugh",
+       "opa": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "lena": "cheer"
+      }
+     },
+     {
+      "wait": 1.2
+     }
+    ],
+    [
+     {
+      "calm": [
+       "opa"
+      ]
+     },
+     {
+      "face": {
+       "lena": "happy"
+      }
+     },
+     {
+      "say": "l10"
+     }
+    ],
+    [
+     {
+      "face": {
+       "opa": "smile"
+      }
+     },
+     {
+      "line": {
+       "id": "o09",
+       "kind": "wish",
+       "pic": "motorboot"
+      }
+     }
+    ],
+    [
+     {
+      "bubble": "pop"
+     },
+     {
+      "face": {
+       "opa": "laugh",
+       "lena": "laugh"
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "calm": [
+       "opa",
+       "lena"
+      ]
+     },
+     {
+      "say": "e30"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus tip",
+   "cast": [
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": 10.1,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       8.9,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "sun": 1
+      }
+     },
+     {
+      "say": "e31"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Keep practising",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "opa": {
+        "x": 9.5,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "lena": {
+        "x": 10.1,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       8.9,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "sun": 1
+      }
+     },
+     {
+      "dim": {
+       "to": 0.28,
+       "dur": 1.2
+      }
+     },
+     {
+      "prop": {
+       "boat": {
+        "thing": "ruderboot",
+        "x": 8.3,
+        "y": 0,
+        "d": 0.3,
+        "s": 0.95
+       }
+      }
+     },
+     {
+      "trig": {
+       "opa": "pull"
+      }
+     },
+     {
+      "move": {
+       "boat": {
+        "x": 8,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "say": "e32"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "e0": {
+        "pic": "",
+        "x": 7.2,
+        "y": 1.9,
+        "d": -0.6,
+        "s": 0.38,
+        "tone": "wish",
+        "bob": 0.04
+       },
+       "e1": {
+        "pic": "",
+        "x": 7.8,
+        "y": 2.3,
+        "d": -0.6,
+        "s": 0.3,
+        "tone": "wish",
+        "bob": 0.04
+       },
+       "e2": {
+        "pic": "",
+        "x": 8.4,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.34,
+        "tone": "wish",
+        "bob": 0.04
+       },
+       "e3": {
+        "pic": "",
+        "x": 6.9,
+        "y": 2.4,
+        "d": -0.6,
+        "s": 0.26,
+        "tone": "wish",
+        "bob": 0.04
+       }
+      }
+     },
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "say": "e33"
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "see",
+ "cast": [
+  "lena",
+  "opa"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "sun": 0,
+  "clock": 870,
+  "door": 0,
+  "bridge": 1
+ },
+ "camStart": 2.6,
+ "filmStart": [
+  {
+   "place": {
+    "lena": {
+     "x": 3.6,
+     "d": 0,
+     "left": false,
+     "show": true
+    },
+    "opa": {
+     "x": 2.8,
+     "d": 0,
+     "left": false,
+     "show": true
+    }
+   }
+  },
+  {
+   "prop": {
+    "ferry": {
+     "thing": "faehre",
+     "x": 6.7,
+     "y": 0,
+     "d": -0.35
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "lena",
+   "opa"
+  ],
+  "start": [
+   {
+    "place": {
+     "opa": {
+      "x": 6.55,
+      "d": 0,
+      "left": true,
+      "show": true
+     },
+     "lena": {
+      "x": 7.45,
+      "d": 0,
+      "left": false,
+      "show": true
+     }
+    }
+   },
+   {
+    "sit": {
+     "opa": true,
+     "lena": true
+    }
+   },
+   {
+    "prop": {
+     "boat": {
+      "thing": "ruderboot",
+      "x": 7,
+      "y": 0,
+      "d": 0.12,
+      "s": 0.95
+     },
+     "gift": {
+      "thing": "geschenk",
+      "on": "lena",
+      "x": 0.3,
+      "y": 0.62,
+      "d": 0.06
+     }
+    }
+   },
+   {
+    "ride": {
+     "opa": "boat",
+     "lena": "boat"
+    }
+   },
+   {
+    "cam": [
+     5.7,
+     1,
+     0.8
+    ]
+   },
+   {
+    "set": {
+     "sun": 1
+    }
+   },
+   {
+    "dim": {
+     "to": 0.28,
+     "dur": 0.1
+    }
+   },
+   {
+    "rain": {
+     "to": 0,
+     "dur": 0.1
+    }
+   },
+   {
+    "face": {
+     "opa": "smile"
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "parts": {},
+  "right": {
+   "*": {
+    "laugh": [
+     "lena"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "bubble": "wish",
+    "hold": 1.6
+   }
+  },
+  "afterMiss": 2,
+  "end": [
+   {
+    "face": {
+     "opa": "laugh",
+     "lena": "laugh"
+    }
+   },
+   {
+    "cues": [
+     [
+      0,
+      {
+       "pop": [
+        "b0"
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "cues": [
+     [
+      0.25,
+      {
+       "pop": [
+        "b1"
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "cues": [
+     [
+      0.5,
+      {
+       "pop": [
+        "b2"
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "cues": [
+     [
+      0.75,
+      {
+       "pop": [
+        "b3"
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "cues": [
+     [
+      1,
+      {
+       "pop": [
+        "b4"
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "cues": [
+     [
+      1.25,
+      {
+       "pop": [
+        "b5"
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "cues": [
+     [
+      1.5,
+      {
+       "pop": [
+        "b6"
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "cues": [
+     [
+      1.75,
+      {
+       "pop": [
+        "b7"
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "cues": [
+     [
+      2,
+      {
+       "pop": [
+        "b8"
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "cues": [
+     [
+      2.25,
+      {
+       "pop": [
+        "b9"
+       ]
+      }
+     ]
+    ]
+   },
+   {
+    "trig": {
+     "lena": "cheer"
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

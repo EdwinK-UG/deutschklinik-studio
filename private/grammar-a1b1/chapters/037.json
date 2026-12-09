@@ -1,0 +1,852 @@
+{
+ "n": 37,
+ "level": "A2",
+ "title": "Wohin? in, nach, an, auf und zu",
+ "kicker": "nach Accra, zur Oma, ans Ufer",
+ "intro": "Für <b>Wohin?</b> gibt es fünf wichtige Präpositionen. <b>in, an, auf</b> stehen mit Akkusativ, <b>zu</b> immer mit Dativ, und <b>nach</b> steht ohne Artikel – bei Städten, Ländern ohne Artikel und bei <b>nach Hause</b>.",
+ "hero": "Wir fahren {e:nach} Hamburg und dann {e:ans} Meer.",
+ "lemmas": {
+  "nach": "nach",
+  "zum": "zu",
+  "zur": "zu",
+  "ins": "in",
+  "ans": "an",
+  "aufs": "auf"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Wohin? – fünf Präpositionen",
+   "head": [
+    "",
+    "Wann?",
+    "Fall",
+    "Beispiele"
+   ],
+   "rows": [
+    [
+     "in",
+     "hinein: Räume, Gebäude, Länder mit Artikel – auch Garten, Park, Wald, Schwimmbad, Berge (Plural)",
+     "Akkusativ",
+     "{a:in den} Keller · {a:ins} Büro · {a:in den} Senegal · {a:in die} Berge"
+    ],
+    [
+     "nach",
+     "Städte, Länder ohne Artikel, Kontinente – und nach Hause",
+     "kein Artikel",
+     "nach Accra · nach Brasilien · nach Asien · nach Hause"
+    ],
+    [
+     "an",
+     "seitlich hin, senkrechter Kontakt (Wand, Tafel, Tisch, Bildschirm) – und ans Wasser (Meer, See, Fluss, Strand)",
+     "Akkusativ",
+     "{a:an die} Tafel · {a:an den} Fluss · {a:ans} Meer"
+    ],
+    [
+     "auf",
+     "von oben auf eine Fläche, waagerechter Kontakt (Platz, Straße, Berg, Balkon) – auch Feste und Märkte",
+     "Akkusativ",
+     "{a:auf den} Marktplatz · {a:auf die} Straße · {a:auf eine} Hochzeit"
+    ],
+    [
+     "zu",
+     "Personen, Berufe, Aktivitäten, Firmennamen",
+     "Dativ",
+     "zu Wanjiru · {d:zur} Zahnärztin · {d:zum} Training · zu Zara"
+    ]
+   ],
+   "foot": "in, an und auf sind Wechselpräpositionen: Bei Wohin? steht der Akkusativ (Kapitel 36). zu bleibt immer beim Dativ, auch wenn man sich bewegt."
+  },
+  {
+   "type": "cards",
+   "title": "in, an oder auf? Stell dir das Bild vor",
+   "min": "13rem",
+   "items": [
+    {
+     "t": "in = hinein",
+     "k": "a",
+     "icon": "log-in",
+     "p": "Man ist danach drinnen.",
+     "ex": "Der Hund springt {a:ins Wasser}. Wir gehen {a:in den Park}."
+    },
+    {
+     "t": "an = bis zur Seite",
+     "k": "b",
+     "icon": "move-right",
+     "p": "Man kommt seitlich heran und bleibt am Rand – oft am Wasser.",
+     "ex": "Wir gehen {a:ans Wasser} und picknicken. Sie geht {a:an den Schalter}."
+    },
+    {
+     "t": "auf = von oben drauf",
+     "k": "ok",
+     "icon": "arrow-down",
+     "p": "Man kommt oben auf eine Fläche.",
+     "ex": "Die Taube fliegt {a:auf den Bildschirm}. Wir steigen {a:auf den Turm}."
+    }
+   ],
+   "foot": "Vergleiche: Ich setze mich {a:an den Tisch} (seitlich, zum Essen). Die Katze springt {a:auf den Tisch} (oben drauf)."
+  },
+  {
+   "type": "grid",
+   "title": "Kurzformen",
+   "head": [
+    "",
+    "Kurzform",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "in + das",
+     "{a:ins}",
+     "Wir gehen {a:ins} Hallenbad."
+    ],
+    [
+     "an + das",
+     "{a:ans}",
+     "Sie fahren {a:ans} Mittelmeer."
+    ],
+    [
+     "zu + dem",
+     "{d:zum}",
+     "Ich muss {d:zum} Tierarzt."
+    ],
+    [
+     "zu + der",
+     "{d:zur}",
+     "Kommst du mit {d:zur} Post?"
+    ],
+    [
+     "auf + das",
+     "{a:aufs}",
+     "Er klettert {a:aufs} Garagendach. (vor allem gesprochen)"
+    ]
+   ],
+   "foot": "Die Kurzform ist normal. Die lange Form (zu dem, in das) betont den Artikel und ist seltener."
+  },
+  {
+   "type": "note",
+   "title": "Achtung: nach Hause",
+   "text": "Hause ist eine alte Form von Haus. Wohin? → {e:nach} Hause: Nach dem Kurs gehe ich {e:nach Hause}. Wo? → {e:zu} Hause: Ich bin {e:zu Hause} (Kapitel 38). Also: zum Arzt, aber nicht „zu Hause“ für die Richtung."
+  },
+  {
+   "type": "note",
+   "title": "Länder mit Artikel",
+   "text": "Die meisten Länder haben keinen Artikel → nach Kenia, nach Japan. Einige haben einen Artikel → in + Akkusativ: {a:in die} Schweiz, {a:in den} Iran, {a:in die} USA (Plural), {a:in die} Niederlande (Plural). Feminine Länder enden oft auf -ei: die Türkei, die Mongolei."
+  },
+  {
+   "type": "cards",
+   "title": "Häufige Fragen",
+   "min": "16rem",
+   "items": [
+    {
+     "t": "Warum zum Arzt, aber nicht „zu Hause“?",
+     "k": "d",
+     "icon": "circle-help",
+     "p": "zu steht bei Personen und Berufen: zum Arzt, zu meiner Oma. „zu Hause“ ist aber eine feste Wendung für den Ort (Wo?). Die Richtung heißt immer nach Hause.",
+     "ex": "Erst laufe ich {d:zur Apotheke}, dann {e:nach Hause}."
+    },
+    {
+     "t": "Warum an den Strand?",
+     "k": "a",
+     "icon": "circle-help",
+     "p": "Strand, Ufer, See, Meer und Fluss gehören zum Wasser. Man geht an den Rand vom Wasser – darum an. Wer ins Wasser geht, schwimmt.",
+     "ex": "Wir gehen {a:an den Strand}. Dann springen wir {a:ins Meer}."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "zu oder in bei Geschäften?",
+   "text": "Bei Geschäften und Gebäuden geht oft beides: {d:zum} Supermarkt (das Ziel) oder {a:in den} Supermarkt (hinein). Auch {a:an den} Kiosk / {d:zum} Kiosk. Bei Ländern, Städten und Räumen geht zu nicht."
+  },
+  {
+   "type": "merk",
+   "text": "Stadt oder Land ohne Artikel → {e:nach} · Person, Beruf, Firma, Aktivität → {e:zu} + {d:Dativ} · andere Orte → {e:in, an, auf} + {a:Akkusativ}"
+  },
+  {
+   "type": "note",
+   "title": "Wo? und Woher?",
+   "text": "Hier geht es um die Richtung. Wo jemand ist (im Kino, beim Arzt, in Wien), erklärt Kapitel 38. Woher jemand kommt (aus Wien, vom Arzt), erklärt Kapitel 39."
+  }
+ ],
+ "examples": [
+  "Morgen fliegen wir {e:nach} Nairobi.",
+  "Danach fahren wir {a:an die} Küste.",
+  "Ich bringe das Paket {d:zur} Post.",
+  "Die Kinder rennen {a:auf den} Spielplatz.",
+  "Nach dem Training gehe ich {e:nach} Hause.",
+  "Wanjiru fährt {a:in die} Schweiz {d:zu} ihrer Schwester.",
+  "Komm, wir setzen uns {a:an den} Tisch!"
+ ],
+ "exercises": [
+  {
+   "id": "u1",
+   "type": "choice",
+   "title": "Welche Präposition passt?",
+   "instr": "Welche Präposition passt zu allen drei Zielen? Wähle.",
+   "source": {
+    "chapter": 37,
+    "exercise": "1"
+   },
+   "items": [
+    "((an|auf|in|nach|zu)) … den Fluss · die Tafel · den Bildschirm",
+    "((an|auf|in|nach|zu)) … die Kasse · den Teich · die Wand",
+    "((nach|an|auf|in|zu)) … Kanada · Lissabon · Hause",
+    "((nach|an|auf|in|zu)) … Ghana · Vietnam · Hamburg",
+    "((auf|an|in|nach|zu)) … den Balkon · die Wiese · den Turm",
+    "((auf|an|in|nach|zu)) … den Flohmarkt · die Insel · den Marktplatz",
+    "((zu|an|auf|in|nach)) … meiner Tante · dem Zahnarzt · euch",
+    "((zu|an|auf|in|nach)) … Zara · Herrn Weber · dem Konzert",
+    "((in|an|auf|nach|zu)) … den Keller · die Mongolei · den Wald",
+    "((in|an|auf|nach|zu)) … die Apotheke · den Zoo · die Berge"
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "type",
+   "title": "Länder, Städte, Personen",
+   "instr": "Wohin geht, fährt oder fliegt die Person? Schreib in, nach oder zu – mit Artikel in der richtigen Form, wenn nötig.",
+   "source": {
+    "chapter": 37,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "(die Slowakei)",
+     "pre": "Ich fahre",
+     "end": ".",
+     "ok": [
+      "in die Slowakei"
+     ],
+     "bad": [
+      "nach die Slowakei",
+      "nach Slowakei"
+     ],
+     "spec": "ex2 — Land mit Artikel fem. → in die"
+    },
+    {
+     "q": "(Frankreich)",
+     "pre": "Ich fahre",
+     "end": ".",
+     "ok": [
+      "nach Frankreich"
+     ],
+     "bad": [
+      "in Frankreich",
+      "zu Frankreich"
+     ],
+     "spec": "ex2 — Land ohne Artikel → nach"
+    },
+    {
+     "q": "(mein Onkel)",
+     "pre": "Ich fahre",
+     "end": ".",
+     "ok": [
+      "zu meinem Onkel"
+     ],
+     "bad": [
+      "zu meinen Onkel",
+      "nach meinem Onkel"
+     ],
+     "spec": "ex2 — Person → zu + Dat."
+    },
+    {
+     "q": "(der Libanon)",
+     "pre": "Ich fliege",
+     "end": ".",
+     "ok": [
+      "in den Libanon"
+     ],
+     "bad": [
+      "nach Libanon",
+      "in dem Libanon",
+      "nach den Libanon"
+     ],
+     "spec": "ex2 — Land mit Artikel mask. → in den"
+    },
+    {
+     "q": "(Japan)",
+     "pre": "Ich fliege",
+     "end": ".",
+     "ok": [
+      "nach Japan"
+     ],
+     "bad": [
+      "in Japan",
+      "nach das Japan"
+     ],
+     "spec": "ex2 — Land ohne Artikel → nach"
+    },
+    {
+     "q": "(Siemens)",
+     "pre": "Ich fahre",
+     "end": ".",
+     "ok": [
+      "zu Siemens"
+     ],
+     "bad": [
+      "nach Siemens",
+      "in Siemens",
+      "zum Siemens"
+     ],
+     "spec": "ex2 — Firmenname → zu"
+    },
+    {
+     "q": "(die Mongolei)",
+     "pre": "Ich fliege",
+     "end": ".",
+     "ok": [
+      "in die Mongolei"
+     ],
+     "bad": [
+      "nach Mongolei",
+      "nach der Mongolei"
+     ],
+     "spec": "ex2 — Land mit Artikel fem. → in die"
+    },
+    {
+     "q": "(Ghana)",
+     "pre": "Ich fliege",
+     "end": ".",
+     "ok": [
+      "nach Ghana"
+     ],
+     "bad": [
+      "in Ghana",
+      "zu Ghana"
+     ],
+     "spec": "ex2 — Land ohne Artikel → nach"
+    },
+    {
+     "q": "(der Zahnarzt)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "zum Zahnarzt",
+      "zu dem Zahnarzt"
+     ],
+     "bad": [
+      "zu den Zahnarzt",
+      "nach dem Zahnarzt",
+      "in den Zahnarzt"
+     ],
+     "spec": "ex2 — Beruf → zu + Dat. (key: dem/zum)"
+    },
+    {
+     "q": "(der Irak)",
+     "pre": "Ich fliege",
+     "end": ".",
+     "ok": [
+      "in den Irak"
+     ],
+     "bad": [
+      "nach Irak",
+      "nach dem Irak"
+     ],
+     "spec": "ex2 — Land mit Artikel mask. → in den"
+    },
+    {
+     "q": "(Hause)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "nach Hause"
+     ],
+     "bad": [
+      "zu Hause",
+      "nach Haus"
+     ],
+     "spec": "ex2 — nach Hause"
+    },
+    {
+     "q": "(Jonas)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "zu Jonas"
+     ],
+     "bad": [
+      "nach Jonas",
+      "zum Jonas"
+     ],
+     "spec": "ex2 — Person (Name) → zu"
+    },
+    {
+     "q": "(Peru)",
+     "pre": "Ich fliege",
+     "end": ".",
+     "ok": [
+      "nach Peru"
+     ],
+     "bad": [
+      "in Peru",
+      "in das Peru"
+     ],
+     "spec": "ex2 — Land ohne Artikel → nach"
+    },
+    {
+     "q": "(das Yoga)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "zum Yoga",
+      "zu dem Yoga"
+     ],
+     "bad": [
+      "zu das Yoga",
+      "ins Yoga"
+     ],
+     "spec": "ex2 — Aktivität → zu + Dat. (key: dem/zum)"
+    },
+    {
+     "q": "(der Jemen)",
+     "pre": "Ich fliege",
+     "end": ".",
+     "ok": [
+      "in den Jemen"
+     ],
+     "bad": [
+      "nach Jemen",
+      "nach dem Jemen"
+     ],
+     "spec": "ex2 — Land mit Artikel mask. → in den"
+    },
+    {
+     "q": "(Ägypten)",
+     "pre": "Ich fliege",
+     "end": ".",
+     "ok": [
+      "nach Ägypten"
+     ],
+     "bad": [
+      "in Ägypten",
+      "nach dem Ägypten"
+     ],
+     "spec": "ex2 — Land ohne Artikel → nach"
+    },
+    {
+     "q": "(meine Großeltern, Plural)",
+     "pre": "Ich fahre",
+     "end": ".",
+     "ok": [
+      "zu meinen Großeltern"
+     ],
+     "bad": [
+      "zu meine Großeltern",
+      "nach meinen Großeltern"
+     ],
+     "spec": "ex2 — Personen Plural → zu + Dat. Pl."
+    },
+    {
+     "q": "(die Dominikanische Republik)",
+     "pre": "Ich fliege",
+     "end": ".",
+     "ok": [
+      "in die Dominikanische Republik"
+     ],
+     "bad": [
+      "nach Dominikanische Republik",
+      "in der Dominikanischen Republik",
+      "nach die Dominikanische Republik"
+     ],
+     "spec": "ex2 — Land mit Artikel fem. → in die"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "type",
+   "title": "in, an oder auf?",
+   "instr": "Wohin gehst du? Benutze in, an oder auf mit dem Artikel im Akkusativ (oder die Kurzform).",
+   "source": {
+    "chapter": 37,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "q": "(der Zoo)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "in den Zoo"
+     ],
+     "bad": [
+      "in dem Zoo",
+      "im Zoo",
+      "auf den Zoo"
+     ],
+     "spec": "ex3 — in + Akk. mask."
+    },
+    {
+     "q": "(das Theater)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "ins Theater",
+      "in das Theater"
+     ],
+     "bad": [
+      "im Theater",
+      "auf das Theater"
+     ],
+     "spec": "ex3 — in + das = ins"
+    },
+    {
+     "q": "(die Apotheke)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "in die Apotheke"
+     ],
+     "bad": [
+      "in der Apotheke",
+      "an die Apotheke"
+     ],
+     "spec": "ex3 — in + Akk. fem."
+    },
+    {
+     "q": "(der Wald)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "in den Wald"
+     ],
+     "bad": [
+      "auf den Wald",
+      "im Wald"
+     ],
+     "spec": "ex3 — Wald → in (warning box)"
+    },
+    {
+     "q": "(die Berge, Plural)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "in die Berge"
+     ],
+     "bad": [
+      "auf die Berge",
+      "in den Bergen"
+     ],
+     "spec": "ex3 — Berge (Pl.) → in (warning box)"
+    },
+    {
+     "q": "(das Hallenbad)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "ins Hallenbad",
+      "in das Hallenbad"
+     ],
+     "bad": [
+      "im Hallenbad",
+      "ans Hallenbad"
+     ],
+     "spec": "ex3 — Schwimmbad → in (warning box)"
+    },
+    {
+     "q": "(der See – du willst am Ufer picknicken)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "an den See"
+     ],
+     "bad": [
+      "am See",
+      "auf den See",
+      "in den See"
+     ],
+     "spec": "ex3 — Wasser → an + Akk. mask."
+    },
+    {
+     "q": "(das Fenster)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "ans Fenster",
+      "an das Fenster"
+     ],
+     "bad": [
+      "am Fenster",
+      "ins Fenster"
+     ],
+     "spec": "ex3 — vertikal → an + das = ans"
+    },
+    {
+     "q": "(die Tafel)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "an die Tafel"
+     ],
+     "bad": [
+      "an der Tafel",
+      "auf die Tafel"
+     ],
+     "spec": "ex3 — vertikal → an + Akk. fem."
+    },
+    {
+     "q": "(die Kasse)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "an die Kasse"
+     ],
+     "bad": [
+      "an der Kasse",
+      "in die Kasse"
+     ],
+     "spec": "ex3 — vertikal (Schalter/Kasse) → an die"
+    },
+    {
+     "q": "(der Balkon)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "auf den Balkon"
+     ],
+     "bad": [
+      "auf dem Balkon",
+      "in den Balkon"
+     ],
+     "spec": "ex3 — horizontal → auf + Akk. mask."
+    },
+    {
+     "q": "(der Parkplatz)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "auf den Parkplatz"
+     ],
+     "bad": [
+      "auf dem Parkplatz",
+      "in den Parkplatz"
+     ],
+     "spec": "ex3 — Platz → auf"
+    },
+    {
+     "q": "(die Wiese)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "auf die Wiese"
+     ],
+     "bad": [
+      "auf der Wiese",
+      "in die Wiese"
+     ],
+     "spec": "ex3 — horizontal → auf + Akk. fem."
+    },
+    {
+     "q": "(das Dach)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "auf das Dach",
+      "aufs Dach"
+     ],
+     "bad": [
+      "auf dem Dach",
+      "ins Dach"
+     ],
+     "spec": "ex3 — horizontal → auf + Akk. neutr."
+    },
+    {
+     "q": "(der Gipfel)",
+     "pre": "Ich gehe",
+     "end": ".",
+     "ok": [
+      "auf den Gipfel"
+     ],
+     "bad": [
+      "auf dem Gipfel",
+      "in den Gipfel"
+     ],
+     "spec": "ex3 — Berg/Gipfel → auf"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "fill",
+   "title": "Wohin gehst du, wenn …?",
+   "instr": "Ergänze Präposition und Artikel (oder Kurzform). Manchmal sind zwei Lösungen richtig.",
+   "source": {
+    "chapter": 37,
+    "exercise": "4"
+   },
+   "items": [
+    "Du brauchst Lebensmittel: [[zum|zu dem]] Metzger (der) · [[auf den|zum]] Wochenmarkt (der) · [[in die|zur]] Bäckerei (die) · [[zu]] Frau Kaya (Gemüsehändlerin) · [[an den|zum]] Obststand (der)",
+    "Du möchtest in Ruhe lesen: [[in die|zur]] Bibliothek (die) · [[ins|in das]] Bett (das) · [[auf die]] Dachterrasse (die) · [[an den|zum]] See (der) · [[in den]] Lesesaal (der) · [[zu]] Oma Hanna",
+    "Dir geht es nicht gut: [[zu]] [[^meinem]] Bruder (der) · [[zur|zu der]] Ärztin (die) · [[zum|zu dem]] Hausarzt (der) · [[nach]] Hause · [[in die|zur]] Notaufnahme (die) · [[ins|in das]] Bett (das)",
+    "Du hast Urlaub: [[nach]] Kroatien · [[zu]] [[^meinen]] Cousins (Plural) · [[in den]] Schwarzwald (der) · [[auf eine]] Insel (eine) · [[an den|zum]] Gardasee (der) · [[in eine|zu einer]] Hütte (eine)",
+    "Du hast Hunger: [[in die|zur]] Mensa (die) · [[in die|zur]] Pizzeria (die) · [[zu]] [[^meiner]] Tante (die) · [[an den|zum]] Würstchenstand (der) · [[zum|zu dem|aufs|auf das]] Grillfest (das) · [[nach]] Hause",
+    "Du willst ein Fußballspiel sehen: [[ins|in das|zum]] Stadion (das) · [[in die|zur]] Kneipe (die) · [[zu]] [[^meinen]] Nachbarn (Plural) · [[auf den|zum]] Sportplatz (der) · [[in den|zum]] Biergarten (der)"
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "fill",
+   "title": "Ferien in Norwegen",
+   "instr": "Was fehlt? Schreib die Präposition, bei Bedarf auch mit Artikel.",
+   "source": {
+    "chapter": 37,
+    "exercise": "5"
+   },
+   "items": [
+    "Morgen fliege ich [[nach]] Norwegen [[zu]] meiner Cousine Ingrid.",
+    "Wir fahren dann zusammen [[nach]] Tromsø [[zum]] Angeln.",
+    "Bevor wir [[in die|zur]] Ferienwohnung fahren, gehen wir noch [[zum|zu dem]] Fischhändler (der) und kaufen Lachs.",
+    "Am Samstag steigen wir [[auf einen|auf den]] Berg hinter der Stadt.",
+    "Jeden Abend möchte ich [[an den|zum]] Fjord (der) gehen.",
+    "Bei schönem Wetter springe ich auch [[ins|in das]] Meer.",
+    "Danach gehen wir müde [[nach]] Hause."
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Wohin geht die Reise?",
+  "intro": "Sag laut, wohin die Person geht oder fährt. Denk an nach, zu, in, an oder auf.",
+  "items": [
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Amara"
+     ],
+     [
+      "x",
+      "plane",
+      "Dakar"
+     ]
+    ],
+    "say": "Amara fliegt {e:nach} Dakar."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Kato"
+     ],
+     [
+      "x",
+      "stethoscope",
+      "die Hausärztin"
+     ]
+    ],
+    "say": "Kato geht {d:zur} Hausärztin."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "users",
+      "wir"
+     ],
+     [
+      "x",
+      "waves",
+      "der Fluss"
+     ]
+    ],
+    "say": "Wir gehen {a:an den} Fluss."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Lena"
+     ],
+     [
+      "x",
+      "flag",
+      "die Türkei"
+     ]
+    ],
+    "say": "Lena fliegt {a:in die} Türkei."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "ich"
+     ],
+     [
+      "x",
+      "house",
+      "Hause"
+     ]
+    ],
+    "say": "Ich gehe jetzt {e:nach} Hause."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "users",
+      "die Kinder"
+     ],
+     [
+      "x",
+      "trees",
+      "der Spielplatz"
+     ]
+    ],
+    "say": "Die Kinder laufen {a:auf den} Spielplatz."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Jonas"
+     ],
+     [
+      "x",
+      "dumbbell",
+      "das Training"
+     ]
+    ],
+    "say": "Jonas geht {d:zum} Training."
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Wanjiru"
+     ],
+     [
+      "x",
+      "store",
+      "der Baumarkt"
+     ]
+    ],
+    "say": "Wanjiru fährt {a:in den} Baumarkt.",
+    "alt": "Wanjiru fährt {d:zum} Baumarkt.",
+    "altLabel": "Auch richtig"
+   }
+  ]
+ },
+ "source": {
+  "chapter": 37,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11",
+   "e12"
+  ]
+ }
+}

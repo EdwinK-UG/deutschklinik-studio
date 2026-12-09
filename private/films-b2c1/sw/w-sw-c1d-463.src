@@ -1,0 +1,95 @@
+TITLE Sababu ya ziada na pingamizi la baadaye: zumal, wobei, obwohl na wenzake
+NAMES Frau Adler=Bi Adler;Opa Sepp=Babu Sepp
+KERN zumal inaongeza sababu nyingine, mara nyingi ndiyo muhimu zaidi; wobei inapunguza kauli baadaye (pingamizi ambalo lenyewe ni hoja mpya; hasa katika mazungumzo, hata kama sentensi peke yake baada ya nukta; kama ila kwa Kiswahili). Vyote viwili vinakaa baada ya sentensi vinayoihusu; kitenzi mwishoni.
+KERN weil (mara nyingi baada ya kishazi huru, jibu la Warum?), da (mara nyingi mbele, sababu inayojulikana, si jibu la Warum?), zumal (baada ya kishazi huru tu, sababu ya ziada).
+KERN Sababu za kupinga kwa mitindo tofauti: obwohl (kawaida, kama ingawa), obschon / obgleich / obzwar (hadhi ya juu, maandishi, kama ijapokuwa), auch wenn / selbst wenn (halisi au ya kufikirika, selbst wenn ina nguvu zaidi, mara nyingi na Konjunktiv II), ungeachtet dessen, dass (rasmi sana, kama licha ya kwamba; rasmi zaidi: ungeachtet der Tatsache, dass).
+KERN Kishazi tegemezi mbele au nyuma; kikiwa mbele, kitenzi cha kishazi huru kinafuata moja kwa moja baada ya koma. Koma kila mara.
+A1 Mwanzo: kwa nini na kwa nini sivyo
+A2 zumal: sababu moja zaidi
+A3 wobei: pingamizi linalofuata baadaye
+A4 Sababu za kupinga: kutoka obwohl hadi ungeachtet dessen, dass
+A5 Vidokezo na makosa ya kawaida
+A6 Mbinu ya kukumbuka
+A7 Muhtasari
+A8 Dokezo la ziada
+A9 Jinsi ya kuendelea kujizoeza
+
+e01 Kwenye redio ya mji kuna kipindi kiitwacho Kwa na Dhidi. Bi Adler ndiye mtangazaji, na leo mgeni ni Babu Sepp.
+d01 Swali la wiki: je, sherehe yetu ya kiangazi mwaka huu ifanyike kando ya ziwa? Babu Sepp, unaonaje?
+o01 Ndiyo, bila shaka. Kando ya ziwa ni pazuri zaidi, hasa kwa kuwa unaweza pia kuogelea huko.
+o02 Ila njia ni ndefu kiasi kwa sisi wazee.
+e02 Zumal na wobei: kwa maneno haya mawili, baada ya kauli unaongeza kitu kingine, sababu au pingamizi. Hiyo ndiyo mada ya leo. Na pia sababu za kupinga kwa mitindo tofauti: kutoka obwohl hadi {de:ungeachtet dessen, dass.}
+T1 [Tafel: title "Leo: kuongeza sababu, kuongeza pingamizi" (at "mada ya leo"). Chips "{e:zumal} + sababu" (at "sababu au pingamizi") · "{e:wobei} + pingamizi" (at "pingamizi") · "obwohl … {e:ungeachtet dessen, dass}" (at "ungeachtet dessen").]
+e03 Hili unalihitaji unapojadiliana, unapotathmini kitu kama hoteli au filamu, na unapoandika maandishi yenye hoja.
+T2 [Tafel: three cards. Two speech bubbles: "Ich bin dafür, {e:zumal} …" (at "unapojadiliana"). Star rating: "Das Hotel war schön, {e:wobei} das Frühstück etwas mager {v:war}." (at "unapotathmini"). Sheet of paper: "{e:Ungeachtet dessen, dass} die Kosten {v:steigen}, …" (at "hoja").]
+e04 Na swali la kufikiria: Babu Sepp anaunga mkono ziwa. Kisha anasema wobei. Je, sasa amebadilisha msimamo, anapinga?
+T3 [Tafel: "anaunga mkono ziwa … {e:wobei} …?" next to a small wobbling scale and a big question mark (at "anapinga").]
+e05 Tuanze na zumal. Babu tayari ametaja sababu moja: kando ya ziwa ni pazuri zaidi. Kwa zumal anaongeza nyingine. Mara nyingi hiyo ndiyo sababu inayoamua.
+e06 Kwa hiyo zumal ni kama hasa kwa kuwa, au zaidi ya hayo kwa sababu. Baada ya zumal kunakuja kishazi tegemezi, na kitenzi kinakaa mwishoni: {de:zumal man dort baden kann.}
+T4 [Tafel: "Am See ist es schöner, {e:zumal} man dort auch baden {v:kann}." – the verb "kann" slides to the end (at "mwishoni"); label "{e:zumal} = hasa kwa kuwa, zaidi ya hayo kwa sababu" (at "hasa kwa kuwa").]
+d02 Kwako ziwa ni bora kabisa, hasa kwa kuwa unaishi ufuoni kabisa.
+o03 Hasa. Na tuisogeze hadi Julai, hasa kwa kuwa mwezi Juni karibu kila mtu yuko likizoni.
+e07 Muhimu: zumal inakaa baada ya kishazi huru tu, kamwe si kabla yake. Kwanza kauli, kisha sababu ya ziada.
+T5 [Tafel: "kishazi huru, {e:zumal} … {v:kitenzi}." · "✗ Zumal …, kishazi huru" (at "kamwe si kabla").]
+e08 Na zumal inatofautianaje na weil na da? Weil mara nyingi inakaa baada ya kishazi huru, na inajibu swali kwa nini, yaani warum.
+d03 Kwa nini unapenda kuogelea hivyo?
+o04 Kwa sababu kunanifanya nibaki kijana.
+e09 Da mara nyingi inakaa mbele. Inataja sababu ambayo kila mtu tayari anaijua. Kama jibu la warum, da haifai.
+d04 Kwa kuwa unapenda kuogelea sana, bila shaka utaleta nguo zako za kuogelea.
+T6 [Tafel: grid "kiunganishi | mahali | matumizi" (at "weil na da"). Rows "{e:weil} | mara nyingi baada ya kishazi huru | jibu la Warum?: … {e:weil} es mich jung {v:hält}" (at "kwa nini") · "{e:da} | mara nyingi mbele | sababu inayojulikana, si jibu la Warum?: {e:Da} Sie gern schwimmen, …" (at "Da mara nyingi") · "{e:zumal} | baada ya kishazi huru tu | sababu ya ziada" (appears with the others).]
+e10 Sasa swali lako. Hapana, Babu Sepp hapingi. Kwa wobei anapunguza tu kauli yake baadaye. Anabaki na msimamo wake, lakini anasema kwa uaminifu: kuna pia jambo linalopinga. Ni kama ila yetu: ziwani ni pazuri, ila njia ni ndefu.
+e11 Na pingamizi hili lenyewe ni hoja mpya, muhimu. Kwa hiyo ni vizuri kusikiliza kwa makini mtu anaposema wobei.
+T7 [Tafel: "{e:wobei} = ila, lakini lazima niseme kwamba …" (at "anapunguza tu"); "Am See ist es schöner, {e:wobei} der Weg recht weit {v:ist}." – the scale icon wobbles but stays on "Für" (at "jambo linalopinga").]
+d05 Tuna msikilizaji mmoja kwenye simu. Aliwahi kuhudhuria sherehe kando ya ziwa.
+e12 Msikilizaji anasimulia: {de:Das Fest war wunderschön, wobei man lange auf das Essen warten musste.} Sherehe ilikuwa nzuri sana, ila ilibidi kusubiri chakula muda mrefu.
+T8 [Tafel: "Das Fest war wunderschön, {e:wobei} man lange auf das Essen warten {v:musste}." (at "wobei man").]
+e13 Wobei ni ya kawaida sana katika lugha ya mazungumzo. Katika mazungumzo mara nyingi inakaa hata kama sentensi peke yake, baada ya nukta.
+o05 Napenda soseji, kweli. Ila tatu kwangu zinazidi.
+T9 [Tafel: "Ich esse gern Bratwurst. {e:Wobei} mir drei zu viel {v:sind}." – a full stop glows before "Wobei" (at "baada ya nukta").]
+e14 Zumal na wobei zinafuata kanuni moja: kila mara zinakaa baada ya sentensi zinayoihusu. Kamwe si kabla.
+T10 [Tafel: "{e:zumal} / {e:wobei}: kila mara baadaye" with an arrow pointing back to the main clause (at "baada ya sentensi").]
+e15 Sasa sababu za kupinga. Obwohl unaijua. Ni kama ingawa: inafaa kila mahali, katika mazungumzo na katika maandishi. {de:Obwohl der Weg weit ist, feiern wir am See.}
+e16 {de:Obschon, obgleich und obzwar} zina maana ileile kabisa. Lakini zinasikika za hadhi ya juu, zaidi za maandishi. Ni kama ijapokuwa kwa Kiswahili.
+d06 Hapa kuna barua kutoka kwa meya. Ninanukuu: ingawa hali ya hewa ziwani haitabiriki, halmashauri inaunga mkono pendekezo.
+T11 [Tafel: title "Sababu za kupinga". Rows "{e:obwohl}: kawaida, kila mahali · ingawa" (at "Obwohl unaijua") · "{e:obschon} · {e:obgleich} · {e:obzwar}: maana ileile, hadhi ya juu, zaidi maandishi · ijapokuwa" (at "hadhi ya juu") with the example "{e:Obgleich} das Wetter unsicher {v:ist}, {v:unterstützt} die Gemeinde …" (at "Ich zitiere").]
+e17 {de:Auch wenn} na {de:selbst wenn} pia zinataja sababu ya kupinga. Inaweza kuwa halisi au ya kufikirika tu. {de:Selbst wenn} ina nguvu zaidi, kama hata kama, na mara nyingi Konjunktiv ya pili inakuja pamoja nayo.
+o06 Naogelea kila asubuhi, ingawa sina kasi kama zamani. Na hata mvua ikinyesha, nitakwenda. Na hata kama mtu angenipa pesa, nisingesherehekea mahali pengine.
+T12 [Tafel: "{e:auch wenn} / {e:selbst wenn}: sababu halisi au ya kufikirika · selbst wenn = nguvu zaidi · mara nyingi na Konjunktiv II" (at "ya kufikirika"); example "{e:Selbst wenn} man mir Geld {v:gäbe}, {v:würde} ich nicht … {t:feiern}." (at "Geld").]
+e18 Na juu kabisa, rasmi sana: {de:ungeachtet dessen, dass.} Utaisoma katika ripoti na katika maandishi ya hoja. Maana yake ni obwohl tu, kama licha ya kwamba.
+d07 Mwisho, msimamo wa baraza la mji: licha ya kwamba gharama zinapanda, baraza linashikilia sherehe.
+e19 Rasmi zaidi ni: {de:ungeachtet der Tatsache, dass.}
+T13 [Tafel: "{e:ungeachtet dessen, dass} = obwohl, lakini rasmi (ripoti, hoja) · licha ya kwamba" (at "licha ya kwamba") · "{e:Ungeachtet dessen, dass} die Kosten {v:steigen}, {v:hält} der Rat … {t:fest}." (at "Stellungnahme") · "rasmi zaidi: {e:ungeachtet der Tatsache, dass}" (at "Rasmi zaidi").]
+e20 Vishazi hivi vyote tegemezi vinaweza kukaa kabla au baada ya kishazi huru. Kishazi tegemezi kikiwa mbele, kitenzi cha kishazi huru kinakuja moja kwa moja baada ya koma. Na koma ipo kila mara.
+T14 [Tafel: "{e:Obwohl} der Weg weit {v:ist}, {v:feiern} wir am See." – "feiern" jumps right behind the comma (at "moja kwa moja baada ya koma") · "Wir {v:feiern} am See, {e:obwohl} der Weg weit {v:ist}." (at "kabla au baada") · the commas glow red (at "koma ipo kila mara").]
+o07 (si sahihi) Hasa kwa kuwa unaweza kuogelea huko, ziwa ni bora.
+e21 Zumal haikai mwanzoni kamwe. Kwanza kauli, kisha sababu: {de:Der See ist besser, zumal man dort baden kann.} Ukitaka kuanza mbele, chukua da.
+T15 [Tafel: "✗ Zumal …, ist der See besser." → "✓ Der See ist besser, {e:zumal} man dort baden {v:kann}." · "mbele: {e:Da} man dort baden {v:kann}, …" (at "mwanzoni kamwe" / "chukua da").]
+o08 (si sahihi) Ingawa huenda mvua ikanyesha, tutasherehekea ziwani.
+e22 Umekaribia. Baada ya koma, kitenzi kinakuja mara moja: {de:Obwohl es vielleicht regnet, feiern wir am See.}
+T16 [Tafel: "✗ …, wir feiern" → "✓ …, {v:feiern} wir" (at "kitenzi kinakuja mara moja").]
+o09 (si sahihi) Na sherehe ni nzuri, ila muziki wakati mwingine una kelele.
+e23 Wobei inaanzisha kishazi tegemezi, hata kama inasikika kama nyongeza tu. Kitenzi kinakaa mwishoni: {de:wobei die Musik manchmal laut ist.} Katika mazungumzo ya kawaida utasikia pia wobei na kitenzi katika nafasi ya pili. Lakini katika maandishi, na katika kiwango cha C1, kitenzi kinakaa mwishoni.
+T17 [Tafel: "✗ wobei die Musik ist manchmal laut" → "✓ {e:wobei} die Musik manchmal laut {v:ist}" (at "Kitenzi kinakaa mwishoni"); small grey note below: "mazungumzo ya kawaida pia: wobei + kitenzi nafasi ya 2 · maandishi / C1: kitenzi mwishoni" (at "mazungumzo ya kawaida").]
+e24 Kukumbuka: zumal ni sababu moja zaidi juu ya ile ya kwanza. Uzito unaangukia sahani ileile. Wobei ni ila, lakini lazima niseme. Uzito unaangukia sahani nyingine, lakini mizani haipinduki.
+e25 Na zote mbili zinakuja kila mara baadaye. Kwanza kauli, kisha nyongeza.
+T18 [Tafel: "{e:zumal} = sababu moja zaidi → sahani ileile" (at "sababu moja zaidi") · "{e:wobei} = ila, lakini lazima niseme → sahani nyingine, haipinduki" (at "Wobei ni ila") · "zote mbili: kila mara baadaye" (at "kila mara baadaye").]
+e26 Basi, tufupishe mambo manne. Kwanza: zumal inaongeza sababu nyingine, mara nyingi ile inayoamua. Pili: wobei inapunguza kauli baadaye. Zote mbili zinakaa baada ya sentensi zinayoihusu tu, na kitenzi kinakaa mwishoni. Tatu: obwohl ni ya kawaida; {de:obschon, obgleich und obzwar} ni za hadhi ya juu. {de:Auch wenn} na {de:selbst wenn} zinafaa hata kwa mambo ya kufikirika. Na la nne: {de:ungeachtet dessen, dass} ni rasmi sana, na maana yake ni obwohl.
+T19 [Tafel: title "Muhtasari". Rows "1 {e:zumal}: sababu moja zaidi" (at "Kwanza") · "2 {e:wobei}: pingamizi baadaye · zote baadaye tu, kitenzi mwishoni" (at "Pili") · "3 {e:obwohl} kawaida · {e:obschon / obgleich / obzwar} hadhi ya juu · {e:auch wenn / selbst wenn} hata ya kufikirika" (at "Tatu") · "4 {e:ungeachtet dessen, dass} = obwohl, rasmi" (at "nne").]
+o10 Kiangazi kilichopita niliteleza kwenye gati, na hapo nikajigonga goti.
+e27 Dokezo la ziada. Wobei inaweza pia kumaanisha kitu tofauti kabisa: na hapo, wakati huo huo. Hapa Babu hapunguzi chochote. Anasimulia tu kile kilichotokea wakati huo. Muktadha unakuonyesha ni wobei ipi inayokusudiwa.
+T20 [Tafel: title "Dokezo la ziada". "{e:wobei} = und dabei, na hapo: Ich bin ausgerutscht, {e:wobei} ich mir das Knie {t:angeschlagen} {v:habe}." (at "na hapo") · "≠ {e:wobei} = ila" (at "hapunguzi chochote").]
+e28 Chini kwenye ukurasa wa sura, katika {de:Üben}, yaani mazoezi, unaamua: sababu moja zaidi, au pingamizi? Kisha unaandika sentensi rasmi kwa {de:ungeachtet dessen, dass.} Na katika {de:Sprechen}, yaani kuzungumza, wewe mwenyewe unaongeza sababu na pingamizi, kama Babu Sepp redioni.
+T21 [Tafel: title "Endelea kujizoeza". Chips "Üben · Prüfen" (at "Üben") · "Sprechen" (at "Sprechen").]
+e29 Lakini kwanza, bonyeza Cheza pamoja. Simu za studio ziko wazi, na wasikilizaji wanapiga.
+T22 [Tafel: chip "▶ Cheza pamoja" glows (at "Cheza pamoja").]
+
+p01 (choice: zumal / wobei / obwohl) Msikilizaji mmoja: „Wir feiern lieber drinnen, ___ es draußen ohnehin kalt ist.“ → Antwort: zumal | falsch → r01 ADLER: Hier kommt noch ein Grund dazu. ‖ sw: Hapa inaongezwa sababu moja zaidi. → r01b ERZÄHLER: Na sababu hiyo inaelekea upande uleule. Hiyo ni zumal: hasa kwa kuwa.
+p02 (choice: wobei / zumal / da) Msikilizaji mwanamke: „Das Konzert am See war toll, ___ der Ton etwas leise war.“ → Antwort: wobei | falsch → r02 OPA: Erst Lob, dann ein kleiner Einwand. ‖ sw: Kwanza sifa, kisha pingamizi dogo. → r02b ERZÄHLER: Kwa nyongeza ya aina hiyo unachukua wobei.
+p03 (order) Jenga sentensi. Kacheln: Ich fahre mit dem Rad, / zumal / die Strecke / kurz / ist → Antwort: Ich fahre mit dem Rad, zumal die Strecke kurz ist. | falsch → r03 ERZÄHLER: Baada ya zumal kunakuja kishazi tegemezi, na kitenzi kinakaa mwishoni kabisa: {de:zumal die Strecke kurz ist.}
+p04 (act: Da / Zumal) „___ es heute regnet, nehmen wir das Auto.“ → Antwort: Da | [[BILD]] falsch → r04 ADLER: Zumal steht nie am Anfang. ‖ sw: Zumal haikai mwanzoni kamwe. → r04b ERZÄHLER: Inakuja kila mara baada ya kishazi huru. Kwa sababu iliyo mbele, unachukua da.
+p05 (choice: Weil / Da / Zumal) Bi Adler: „Warum kommen Sie nicht zum Fest?“ – „___ ich an dem Tag arbeiten muss.“ → Antwort: Weil | falsch → r05 ADLER: Auf die Frage warum antwortet man mit weil. ‖ sw: Swali la warum linajibiwa kwa weil. → r05b ERZÄHLER: Da na zumal hazifai hapa.
+p06 (choice: erreichten wir den Zug / wir erreichten den Zug) „Obwohl der Bus Verspätung hatte, ___.“ → Antwort: erreichten wir den Zug | falsch → r06 ERZÄHLER: Kishazi tegemezi kikiwa mbele, kitenzi cha kishazi huru kinakuja moja kwa moja baada ya koma: {de:erreichten wir den Zug.}
+p07 (type) Unganisha kwa selbst wenn: „Ich würde im Lotto gewinnen. Ich würde trotzdem weiterarbeiten.“ → Antwort: Selbst wenn ich im Lotto gewinnen würde, würde ich trotzdem weiterarbeiten. (auch richtig: Selbst wenn ich im Lotto gewänne, würde ich trotzdem weiterarbeiten. / Selbst wenn ich im Lotto gewönne, würde ich trotzdem weiterarbeiten. / Ich würde trotzdem weiterarbeiten, selbst wenn ich im Lotto gewinnen würde. / Ich würde trotzdem weiterarbeiten, selbst wenn ich im Lotto gewänne. / jeweils auch ohne trotzdem) | falsch → r07 OPA: Selbst wenn leitet einen Nebensatz ein. ‖ sw: Selbst wenn inaanzisha kishazi tegemezi. → r07b ERZÄHLER: Kwa hiyo würde inakaa mwishoni, na baada ya koma kinakuja kitenzi cha kishazi huru: {de:Selbst wenn ich im Lotto gewinnen würde, würde ich weiterarbeiten.}
+p08 (choice: Ungeachtet dessen, dass / Wobei / Zumal) Ripoti ya baraza la mji: „___ die Kosten steigen, hält die Gemeinde an dem Fest fest.“ → Antwort: Ungeachtet dessen, dass | falsch → r08 ADLER: Gesucht ist ein Gegengrund, sehr förmlich. ‖ sw: Tunatafuta sababu ya kupinga, rasmi sana. → r08b ERZÄHLER: Na iko mbele. Wobei na zumal hazikai kamwe kabla ya kishazi huru. Kwa hiyo: {de:ungeachtet dessen, dass.}
+p09 (type) Badilisha kwa ungeachtet dessen, dass: „Die Preise steigen. Die Leute kaufen weiter ein.“ → Antwort: Ungeachtet dessen, dass die Preise steigen, kaufen die Leute weiter ein. (auch richtig: Die Leute kaufen weiter ein, ungeachtet dessen, dass die Preise steigen.) | falsch → r09 ERZÄHLER: Sentensi ya kwanza inakuwa kishazi tegemezi, na steigen inakwenda mwishoni. Kisha, moja kwa moja baada ya koma, kitenzi cha kishazi huru: {de:kaufen die Leute weiter ein.}
+p10 (choice: Wobei / Zumal / Da) Babu Sepp katika mazungumzo: „Ich lese gern Krimis. ___ mir die ganz brutalen zu viel sind.“ → Antwort: Wobei | falsch → r10 OPA: Ich schränke nur ein. ‖ sw: Ninapunguza tu. → r10b ERZÄHLER: Kwanza anasema anapenda hadithi za upelelezi, kisha anapunguza. Katika mazungumzo wobei inaweza kukaa baada ya nukta, kama sentensi peke yake.

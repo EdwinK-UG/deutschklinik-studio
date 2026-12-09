@@ -1,0 +1,5 @@
+{
+ "text": "In German, the modal verb takes position two. Listen to Liv: {de:Ich will heute Suppe kochen.} The modal verb, {de:will}, comes second, and the main verb, {de:kochen}, goes all the way to the end. In the singular, {de:können} becomes {de:kann}: {de:ich kann, er kann.}",
+ "voices": ["Ew9k3hOjG0x2iTWems98", "7eVMgwCnXydb3CikjV7a", "zKHQdbB8oaQ7roNTiDTK", "WHaUUVTDq47Yqc9aDbkH", "KXxZd16DiBqt82nbarJx", "Fghah4fztZORbiKfIGAs", "Cqbq4nsuUe1we6J45miU"],
+ "models": ["eleven_multilingual_v2", "eleven_v3", "eleven_v4"]
+}

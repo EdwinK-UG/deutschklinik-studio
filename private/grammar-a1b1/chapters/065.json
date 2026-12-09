@@ -1,0 +1,850 @@
+{
+ "n": 65,
+ "level": "B1",
+ "title": "Die vielen Gesichter von werden",
+ "kicker": "Prozess, Passiv oder Futur?",
+ "intro": "werden ist ein Verb mit drei Aufgaben: Allein bedeutet es eine <b>Veränderung</b> (Sie wird Ärztin.). Mit dem <b>Partizip II</b> bildet es das <b>Passiv</b>, mit dem <b>Infinitiv</b> das <b>Futur</b> (Zukunft oder Vermutung). Der Trick: Schau ans Satzende!",
+ "hero": "Sie {v:wird} Ärztin. – Sie {v:wird} {t:studieren}. – Sie {v:wird} {t:gefragt}.",
+ "lemmas": {
+  "wird": "werden",
+  "würde": "werden",
+  "geworden": "werden",
+  "worden": "werden",
+  "wirst": "werden"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Drei Funktionen – drei Baupläne",
+   "head": [
+    "Funktion",
+    "Bauplan",
+    "Präsens",
+    "Perfekt"
+   ],
+   "rows": [
+    [
+     "Prozess (werden als normales Verb)",
+     "werden + Nomen / Adjektiv",
+     "Kato {v:wird} Koch. Es {v:wird} warm.",
+     "Kato {v:ist} Koch {t:geworden}. Es {v:ist} warm {t:geworden}."
+    ],
+    [
+     "Passiv",
+     "werden + Partizip II",
+     "Das Brot {v:wird} {t:gebacken}.",
+     "Das Brot {v:ist} {t:gebacken worden}."
+    ],
+    [
+     "Zukunft / Vermutung (Futur I)",
+     "werden + Infinitiv",
+     "Es {v:wird} morgen {t:schneien}. Er {v:wird} wohl {t:schlafen}.",
+     "–"
+    ]
+   ],
+   "foot": "Mehr zum Passiv in den Kapiteln 62 und 63, mehr zum Futur in Kapitel 64."
+  },
+  {
+   "type": "cards",
+   "title": "Was passiert hier?",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "Prozess",
+     "k": "n",
+     "icon": "trending-up",
+     "p": "Etwas oder jemand <b>verändert sich</b>: einen Beruf bekommen, älter, größer, krank, dunkel … Danach steht ein Nomen oder ein Adjektiv.",
+     "ex": "Im Herbst {v:werden} die Blätter gelb."
+    },
+    {
+     "t": "Passiv",
+     "k": "d",
+     "icon": "hammer",
+     "p": "Mit jemandem oder etwas <b>wird etwas gemacht</b>. Am Ende steht das Partizip II.",
+     "ex": "Die Blätter {v:werden} {t:zusammengefegt}."
+    },
+    {
+     "t": "Zukunft",
+     "k": "ac",
+     "icon": "calendar",
+     "p": "Etwas <b>passiert später</b> – typisch für Nachrichten und Prognosen. Am Ende steht der Infinitiv.",
+     "ex": "Morgen {v:wird} es {t:regnen}."
+    },
+    {
+     "t": "Vermutung",
+     "k": "ok",
+     "icon": "circle-help",
+     "p": "Du <b>vermutest</b> etwas, oft mit wohl oder wahrscheinlich. Am Ende steht der Infinitiv.",
+     "ex": "Sie {v:wird} wohl müde {t:sein}."
+    }
+   ],
+   "foot": "Und <b>würde</b>? Das ist der Konjunktiv II von werden (Ich würde gern kommen.) – siehe Kapitel 60 und 61."
+  },
+  {
+   "type": "grid",
+   "title": "Im Perfekt: geworden oder worden?",
+   "head": [
+    "Funktion",
+    "Partizip von werden",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "Prozess",
+     "{e:geworden}",
+     "Mein Bruder {v:ist} Lehrer {t:geworden}."
+    ],
+    [
+     "Passiv",
+     "{e:worden} (ohne ge-)",
+     "Mein Bruder {v:ist} {t:befördert worden}."
+    ]
+   ],
+   "foot": "Beide Perfekt-Formen bilden das Perfekt mit <b>sein</b>. <b>worden</b> steht immer direkt nach einem anderen Partizip II (befördert worden). <b>geworden</b> steht nach einem Nomen oder Adjektiv (Lehrer geworden, alt geworden)."
+  },
+  {
+   "type": "slots",
+   "title": "Ich werde alt, operiert, operiert werden …?",
+   "rows": [
+    [
+     [
+      "Ich",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "werde",
+      "v",
+      "Prozess"
+     ],
+     [
+      "langsam",
+      "x",
+      ""
+     ],
+     [
+      "alt.",
+      "x",
+      "Adjektiv"
+     ]
+    ],
+    [
+     [
+      "Ich",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "werde",
+      "v",
+      "Passiv"
+     ],
+     [
+      "morgen",
+      "x",
+      ""
+     ],
+     [
+      "operiert.",
+      "vt",
+      "Partizip II"
+     ]
+    ],
+    [
+     [
+      "Ich",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "werde",
+      "v",
+      "Futur"
+     ],
+     [
+      "morgen",
+      "x",
+      ""
+     ],
+     [
+      "operiert werden.",
+      "vt",
+      "Partizip II + werden"
+     ]
+    ]
+   ],
+   "note": "Im dritten Satz steht werden zweimal: Das erste <b>werde</b> macht das Futur, am Ende steht der Passiv-Infinitiv <b>operiert werden</b>. Das ist Futur im Passiv – sehr formell. Im Alltag sagt man meistens einfach: Ich werde morgen operiert."
+  },
+  {
+   "type": "merk",
+   "text": "Schau ans Satzende: Nomen / Adjektiv → Prozess · {t:Partizip II} → Passiv · {t:Infinitiv} → Zukunft / Vermutung"
+  }
+ ],
+ "examples": [
+  "Im Herbst {v:werden} die Blätter gelb.",
+  "Mein Bruder {v:wird} Koch.",
+  "Wir {v:werden} im Sommer {t:heiraten}.",
+  "Die Post {v:wird} um neun Uhr {t:gebracht}.",
+  "Das {v:wird} wohl Mama {t:sein}.",
+  "Er {v:ist} sehr müde {t:geworden}.",
+  "Der Dieb {v:ist} gestern {t:gefasst worden}.",
+  "Die Straße {v:wird} nächstes Jahr {t:erneuert werden}."
+ ],
+ "exercises": [
+  {
+   "id": "u1",
+   "type": "choice",
+   "title": "Welche Funktion?",
+   "instr": "Welche Funktion hat werden in diesem Satz? Wähle.",
+   "source": {
+    "chapter": 65,
+    "exercise": "1"
+   },
+   "items": [
+    "Meine Tochter möchte Tierärztin werden. – ((Prozess|Passiv|Futur I: Zukunft oder Vermutung))",
+    "Heute Abend wird es wohl ein Gewitter geben. – ((Futur I: Zukunft oder Vermutung|Prozess|Passiv))",
+    "Wenn du so weitermachst, wirst du noch krank. – ((Prozess|Passiv|Futur I: Zukunft oder Vermutung))",
+    "Die Konferenz wird nächste Woche in Genf stattfinden. – ((Futur I: Zukunft oder Vermutung|Prozess|Passiv))",
+    "Die Kartoffeln werden geschält. – ((Passiv|Prozess|Futur I: Zukunft oder Vermutung))",
+    "Die Pflanzen müssen gegossen werden. – ((Passiv|Prozess|Futur I: Zukunft oder Vermutung))",
+    "Im Herbst werden die Tage kürzer. – ((Prozess|Passiv|Futur I: Zukunft oder Vermutung))",
+    "Es klingelt. Das wird wohl der Postbote sein. – ((Futur I: Zukunft oder Vermutung|Prozess|Passiv))",
+    "Der Patient wird gerade operiert. – ((Passiv|Prozess|Futur I: Zukunft oder Vermutung))"
+   ],
+   "note": [
+    "ex1.1 — werden + Nomen nach Modalverb: Prozess",
+    "ex1.2 — wird wohl + Infinitiv: Vermutung",
+    "ex1.3 — werden + Adjektiv: Prozess",
+    "ex1.4 — wird + Infinitiv: Zukunft",
+    "ex1.5 — werden + Partizip II: Passiv",
+    "ex1.6 — Modalverb + Partizip II + werden: Passiv",
+    "extra — werden + Adjektiv: Prozess",
+    "extra — Vermutung über jetzt",
+    "extra — Passiv"
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "fill",
+   "title": "Ergänze werden",
+   "instr": "Ergänze die Verben aus der Klammer in der richtigen Form.",
+   "source": {
+    "chapter": 65,
+    "exercise": "2a"
+   },
+   "items": [
+    "(werden • besuchen) Die Ministerin [[wird]] im Mai Kenia [[besuchen]].",
+    "(werden) Wenn ich jeden Abend so lange am Handy sitze, [[werde]] ich bestimmt kurzsichtig.",
+    "(wollen • werden) Mein Bruder macht ein Praktikum im Hotel, denn er [[will]] Koch [[werden]].",
+    "(werden • herstellen) In dieser Fabrik [[werden]] jeden Tag 5000 Flaschen [[hergestellt]].",
+    "(werden) Wenn es dunkel [[wird]], gehen die Straßenlampen an.",
+    "(werden • schneiden) Die Zwiebeln [[werden]] klein [[geschnitten]].",
+    "(werden) Warum [[wirst]] du plötzlich so blass?",
+    "(werden • abstimmen) Am Freitag [[wird]] der Stadtrat über den neuen Radweg [[abstimmen]].",
+    "(werden • reparieren) Die Heizung [[wird]] gerade [[repariert]].",
+    "(werden • abfahren) Der Bus nach Kampala [[wird]] heute eine halbe Stunde später [[abfahren]].",
+    "(werden • sein) Ist Jonas schon zu Hause? – Ja, er [[wird]] wohl schon zu Hause [[sein]].",
+    "(werden) Meine Oma [[wird]] nächste Woche 90 Jahre alt."
+   ],
+   "note": [
+    "ex2a.1 — Zukunft / Vermutung",
+    "ex2a.2 — Prozess",
+    "ex2a.3 — Prozess",
+    "ex2a.4 — Passiv",
+    "ex2a.5 — Prozess",
+    "ex2a.6 — Passiv",
+    "ex2a.7 — Prozess",
+    "ex2a.8 — Zukunft / Vermutung",
+    "ex2a.9 — Passiv",
+    "ex2a.10 — Zukunft / Vermutung",
+    "ex2a.11 — Zukunft / Vermutung",
+    "ex2a.12 — Prozess"
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "choice",
+   "title": "Und welche Funktion?",
+   "instr": "Hier sind die Sätze aus der Übung davor. Welche Funktion hat werden?",
+   "source": {
+    "chapter": 65,
+    "exercise": "2b"
+   },
+   "items": [
+    "Die Ministerin wird im Mai Kenia besuchen. – ((Futur I: Zukunft oder Vermutung|Prozess|Passiv))",
+    "Wenn ich jeden Abend so lange am Handy sitze, werde ich bestimmt kurzsichtig. – ((Prozess|Passiv|Futur I: Zukunft oder Vermutung))",
+    "Mein Bruder macht ein Praktikum im Hotel, denn er will Koch werden. – ((Prozess|Passiv|Futur I: Zukunft oder Vermutung))",
+    "In dieser Fabrik werden jeden Tag 5000 Flaschen hergestellt. – ((Passiv|Prozess|Futur I: Zukunft oder Vermutung))",
+    "Wenn es dunkel wird, gehen die Straßenlampen an. – ((Prozess|Passiv|Futur I: Zukunft oder Vermutung))",
+    "Die Zwiebeln werden klein geschnitten. – ((Passiv|Prozess|Futur I: Zukunft oder Vermutung))",
+    "Warum wirst du plötzlich so blass? – ((Prozess|Passiv|Futur I: Zukunft oder Vermutung))",
+    "Am Freitag wird der Stadtrat über den neuen Radweg abstimmen. – ((Futur I: Zukunft oder Vermutung|Prozess|Passiv))",
+    "Die Heizung wird gerade repariert. – ((Passiv|Prozess|Futur I: Zukunft oder Vermutung))",
+    "Der Bus nach Kampala wird heute eine halbe Stunde später abfahren. – ((Futur I: Zukunft oder Vermutung|Prozess|Passiv))",
+    "Ist Jonas schon zu Hause? – Ja, er wird wohl schon zu Hause sein. – ((Futur I: Zukunft oder Vermutung|Prozess|Passiv))",
+    "Meine Oma wird nächste Woche 90 Jahre alt. – ((Prozess|Passiv|Futur I: Zukunft oder Vermutung))"
+   ],
+   "note": [
+    "ex2b.1",
+    "ex2b.2",
+    "ex2b.3",
+    "ex2b.4",
+    "ex2b.5",
+    "ex2b.6",
+    "ex2b.7",
+    "ex2b.8",
+    "ex2b.9",
+    "ex2b.10",
+    "ex2b.11",
+    "ex2b.12"
+   ]
+  },
+  {
+   "id": "u9",
+   "type": "type",
+   "title": "Zweimal werden: Futur im Passiv",
+   "instr": "Schreib den Satz im Passiv. Die Zukunft bleibt: werden + Partizip II + werden.",
+   "source": {
+    "chapter": 65,
+    "exercise": "2a"
+   },
+   "items": [
+    {
+     "q": "Man wird die Straße nächstes Jahr erneuern.",
+     "pre": "Die Straße",
+     "end": ".",
+     "ok": [
+      "wird nächstes Jahr erneuert werden"
+     ],
+     "bad": [
+      "wird nächstes Jahr erneuert worden",
+      "wird nächstes Jahr erneuern werden",
+      "werden nächstes Jahr erneuert werden"
+     ],
+     "spec": "extra (FAQ, ex2a) — Futur I Passiv: werden + Partizip II + werden"
+    },
+    {
+     "q": "Man wird mich morgen operieren.",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "werde morgen operiert werden"
+     ],
+     "bad": [
+      "werde morgen operiert worden",
+      "wird morgen operiert werden",
+      "werde morgen operieren werden"
+     ],
+     "spec": "extra (FAQ, ex2a) — Futur I Passiv: werden + Partizip II + werden"
+    },
+    {
+     "q": "Man wird die Gewinner am Abend bekannt geben.",
+     "pre": "Die Gewinner",
+     "end": ".",
+     "ok": [
+      "werden am Abend bekannt gegeben werden",
+      "werden am Abend bekanntgegeben werden"
+     ],
+     "bad": [
+      "wird am Abend bekannt gegeben werden",
+      "werden am Abend bekannt gegeben worden",
+      "werden am Abend bekannt geben werden"
+     ],
+     "spec": "extra (FAQ, ex2a) — Futur I Passiv: werden + Partizip II + werden"
+    },
+    {
+     "q": "Man wird dich bestimmt vermissen.",
+     "pre": "Du",
+     "end": ".",
+     "ok": [
+      "wirst bestimmt vermisst werden"
+     ],
+     "bad": [
+      "wird bestimmt vermisst werden",
+      "wirst bestimmt vermisst worden",
+      "wirst bestimmt vermissen werden"
+     ],
+     "spec": "extra (FAQ, ex2a) — Futur I Passiv: werden + Partizip II + werden"
+    },
+    {
+     "q": "Man wird das alte Kino abreißen.",
+     "pre": "Das alte Kino",
+     "end": ".",
+     "ok": [
+      "wird abgerissen werden"
+     ],
+     "bad": [
+      "wird abgerissen worden",
+      "wird abreißen werden",
+      "werden abgerissen werden"
+     ],
+     "spec": "extra (FAQ, ex2a) — Futur I Passiv: werden + Partizip II + werden"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "choice",
+   "title": "Prozess oder Passiv?",
+   "instr": "Jede Zeile hat zwei Sätze. Welche Funktion hat werden – Prozess oder Passiv?",
+   "source": {
+    "chapter": 65,
+    "exercise": "3a"
+   },
+   "items": [
+    "Die Milch wird sauer. ((Prozess|Passiv)) – Die Milch wird weggeschüttet. ((Passiv|Prozess))",
+    "Das Wasser wird heiß. ((Prozess|Passiv)) – Der Tee wird gekocht. ((Passiv|Prozess))",
+    "Die Kinder werden müde. ((Prozess|Passiv)) – Die Kinder werden ins Bett gebracht. ((Passiv|Prozess))",
+    "Es wird windig. ((Prozess|Passiv)) – Die Fenster werden geschlossen. ((Passiv|Prozess))",
+    "Der Hund wird alt. ((Prozess|Passiv)) – Er wird nur noch kurz ausgeführt. ((Passiv|Prozess))",
+    "Ein Fehler wird gefunden. ((Passiv|Prozess)) – Der Chef wird wütend. ((Prozess|Passiv))",
+    "Der Kuchen wird gebacken. ((Passiv|Prozess)) – Die Küche wird warm. ((Prozess|Passiv))",
+    "Lena wird Lehrerin. ((Prozess|Passiv)) – Sie wird an einer Schule in Graz eingestellt. ((Passiv|Prozess))"
+   ],
+   "note": [
+    "ex3a.1 — zwei Markierungen",
+    "ex3a.2 — zwei Markierungen",
+    "ex3a.3 — zwei Markierungen",
+    "ex3a.4 — zwei Markierungen",
+    "ex3a.5 — zwei Markierungen",
+    "ex3a.6 — zwei Markierungen",
+    "ex3a.7 — zwei Markierungen",
+    "extra (ex3a)"
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "type",
+   "title": "Jetzt im Perfekt",
+   "instr": "Schreib die Sätze aus der Übung davor im Perfekt. Achtung: Prozess → geworden, Passiv → worden.",
+   "source": {
+    "chapter": 65,
+    "exercise": "3b"
+   },
+   "items": [
+    {
+     "q": "Die Milch wird sauer.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Milch ist sauer geworden"
+     ],
+     "bad": [
+      "Die Milch ist sauer worden",
+      "Die Milch ist sauer gewesen",
+      "Die Milch hat sauer geworden"
+     ],
+     "spec": "ex3b.1 — Prozess: ist … geworden"
+    },
+    {
+     "q": "Die Milch wird weggeschüttet.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Milch ist weggeschüttet worden"
+     ],
+     "bad": [
+      "Die Milch ist weggeschüttet geworden",
+      "Die Milch ist weggeschüttet wurde",
+      "Die Milch hat weggeschüttet worden"
+     ],
+     "spec": "ex3b.1 — Passiv: ist … worden"
+    },
+    {
+     "q": "Das Wasser wird heiß.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Wasser ist heiß geworden"
+     ],
+     "bad": [
+      "Das Wasser ist heiß worden",
+      "Das Wasser ist heiß gewesen",
+      "Das Wasser hat heiß geworden"
+     ],
+     "spec": "ex3b.2 — Prozess: ist … geworden"
+    },
+    {
+     "q": "Der Tee wird gekocht.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Tee ist gekocht worden"
+     ],
+     "bad": [
+      "Der Tee ist gekocht geworden",
+      "Der Tee ist gekocht wurde",
+      "Der Tee hat gekocht worden"
+     ],
+     "spec": "ex3b.2 — Passiv: ist … worden"
+    },
+    {
+     "q": "Die Kinder werden müde.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Kinder sind müde geworden"
+     ],
+     "bad": [
+      "Die Kinder sind müde worden",
+      "Die Kinder sind müde gewesen",
+      "Die Kinder haben müde geworden"
+     ],
+     "spec": "ex3b.3 — Prozess: ist … geworden"
+    },
+    {
+     "q": "Die Kinder werden ins Bett gebracht.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Kinder sind ins Bett gebracht worden"
+     ],
+     "bad": [
+      "Die Kinder sind ins Bett gebracht geworden",
+      "Die Kinder sind ins Bett gebracht wurde",
+      "Die Kinder haben ins Bett gebracht worden"
+     ],
+     "spec": "ex3b.3 — Passiv: ist … worden"
+    },
+    {
+     "q": "Es wird windig.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Es ist windig geworden"
+     ],
+     "bad": [
+      "Es ist windig worden",
+      "Es ist windig gewesen",
+      "Es hat windig geworden"
+     ],
+     "spec": "ex3b.4 — Prozess: ist … geworden"
+    },
+    {
+     "q": "Die Fenster werden geschlossen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Fenster sind geschlossen worden"
+     ],
+     "bad": [
+      "Die Fenster sind geschlossen geworden",
+      "Die Fenster sind geschlossen wurde",
+      "Die Fenster haben geschlossen worden"
+     ],
+     "spec": "ex3b.4 — Passiv: ist … worden"
+    },
+    {
+     "q": "Der Hund wird alt.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Hund ist alt geworden"
+     ],
+     "bad": [
+      "Der Hund ist alt worden",
+      "Der Hund ist alt gewesen",
+      "Der Hund hat alt geworden"
+     ],
+     "spec": "ex3b.5 — Prozess: ist … geworden"
+    },
+    {
+     "q": "Er wird nur noch kurz ausgeführt.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er ist nur noch kurz ausgeführt worden"
+     ],
+     "bad": [
+      "Er ist nur noch kurz ausgeführt geworden",
+      "Er ist nur noch kurz ausgeführt wurde",
+      "Er hat nur noch kurz ausgeführt worden"
+     ],
+     "spec": "ex3b.5 — Passiv: ist … worden"
+    },
+    {
+     "q": "Ein Fehler wird gefunden.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ein Fehler ist gefunden worden"
+     ],
+     "bad": [
+      "Ein Fehler ist gefunden geworden",
+      "Ein Fehler ist gefunden wurde",
+      "Ein Fehler hat gefunden worden"
+     ],
+     "spec": "ex3b.6 — Passiv: ist … worden"
+    },
+    {
+     "q": "Der Chef wird wütend.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Chef ist wütend geworden"
+     ],
+     "bad": [
+      "Der Chef ist wütend worden",
+      "Der Chef ist wütend gewesen",
+      "Der Chef hat wütend geworden"
+     ],
+     "spec": "ex3b.6 — Prozess: ist … geworden"
+    },
+    {
+     "q": "Der Kuchen wird gebacken.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Kuchen ist gebacken worden"
+     ],
+     "bad": [
+      "Der Kuchen ist gebacken geworden",
+      "Der Kuchen ist gebacken wurde",
+      "Der Kuchen hat gebacken worden"
+     ],
+     "spec": "ex3b.7 — Passiv: ist … worden"
+    },
+    {
+     "q": "Die Küche wird warm.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Küche ist warm geworden"
+     ],
+     "bad": [
+      "Die Küche ist warm worden",
+      "Die Küche ist warm gewesen",
+      "Die Küche hat warm geworden"
+     ],
+     "spec": "ex3b.7 — Prozess: ist … geworden"
+    },
+    {
+     "q": "Lena wird Lehrerin.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Lena ist Lehrerin geworden"
+     ],
+     "bad": [
+      "Lena ist Lehrerin worden",
+      "Lena ist Lehrerin gewesen",
+      "Lena hat Lehrerin geworden"
+     ],
+     "spec": "extra (ex3b) — Prozess: ist … geworden"
+    },
+    {
+     "q": "Sie wird an einer Schule in Graz eingestellt.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie ist an einer Schule in Graz eingestellt worden"
+     ],
+     "bad": [
+      "Sie ist an einer Schule in Graz eingestellt geworden",
+      "Sie ist an einer Schule in Graz eingestellt wurde",
+      "Sie hat an einer Schule in Graz eingestellt worden"
+     ],
+     "spec": "extra (ex3b) — Passiv: ist … worden"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "choice",
+   "title": "geworden oder worden?",
+   "instr": "Wähle worden oder geworden. Wähle dann die Funktion von werden.",
+   "source": {
+    "chapter": 65,
+    "exercise": "4"
+   },
+   "items": [
+    "Letzte Woche ist unser Auto abgeschleppt ((worden|geworden)). – ((Passiv|Prozess))",
+    "Gestern hatte Oma Geburtstag. Sie ist 85 ((geworden|worden))! – ((Prozess|Passiv))",
+    "Leider bin ich zu der Feier nicht eingeladen ((worden|geworden)). – ((Passiv|Prozess))",
+    "In den letzten Jahren sind immer weniger Briefe geschrieben ((worden|geworden)). – ((Passiv|Prozess))",
+    "Ihre Tochter ist Pilotin ((geworden|worden)). – ((Prozess|Passiv))",
+    "Das Wetter ist plötzlich schlecht ((geworden|worden)). – ((Prozess|Passiv))",
+    "1994 ist Nelson Mandela Präsident von Südafrika ((geworden|worden)). – ((Prozess|Passiv))",
+    "Vier Jahre vorher war er aus dem Gefängnis entlassen ((worden|geworden)). – ((Passiv|Prozess))",
+    "Der Kuchen ist leider ziemlich trocken ((geworden|worden)). – ((Prozess|Passiv))"
+   ],
+   "note": [
+    "ex4.1",
+    "ex4.2",
+    "ex4.3",
+    "ex4.4",
+    "ex4.5",
+    "ex4.6",
+    "ex4.7",
+    "ex4.8",
+    "extra (ex4)"
+   ]
+  },
+  {
+   "id": "u8",
+   "type": "fill",
+   "title": "Amaras Weg zum Traumberuf",
+   "instr": "Ergänze werden in der richtigen Form: werden, wird, worden oder geworden.",
+   "source": {
+    "chapter": 65,
+    "exercise": "5"
+   },
+   "items": [
+    "Als Kind wollte Amara unbedingt Tierärztin [[werden]].",
+    "Doch in der Oberstufe ist Biologie für sie immer schwerer [[geworden]].",
+    "Ihre Noten sind von den Lehrern oft kritisiert [[worden]].",
+    "Sie ist darüber immer stiller [[geworden]].",
+    "Dann hat sie ein Praktikum in einer Bäckerei gemacht. Nach der Ausbildung ist sie von einem bekannten Café übernommen [[worden]].",
+    "Heute [[wird]] sie von allen Gästen gelobt.",
+    "Und bald [[wird]] sie ihre eigene Bäckerei eröffnen.",
+    "Amara ist doch noch sehr glücklich [[geworden]] – und ihre Eltern sind stolz auf sie."
+   ],
+   "note": [
+    "ex5.1 — Infinitiv nach Modalverb",
+    "ex5.2 — Prozess Perfekt",
+    "ex5.3 — Passiv Perfekt",
+    "ex5.4 — Prozess Perfekt",
+    "ex5.5 — Passiv Perfekt",
+    "ex5.6 — Passiv Präsens",
+    "extra (ex5) — Futur",
+    "ex5.7 — Prozess Perfekt"
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Viermal werden",
+  "intro": "Lies die Funktion und die Wörter und sag den ganzen Satz mit werden.",
+  "altLabel": "Weiter",
+  "items": [
+   {
+    "cue": [
+     [
+      "e",
+      "",
+      "Prozess"
+     ],
+     [
+      "x",
+      "baby",
+      "das Baby · groß"
+     ]
+    ],
+    "say": "Das Baby {v:wird} groß."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "",
+      "Prozess"
+     ],
+     [
+      "x",
+      "graduation-cap",
+      "Wanjiru · Ingenieurin (Perfekt)"
+     ]
+    ],
+    "say": "Wanjiru {v:ist} Ingenieurin {t:geworden}."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "",
+      "Passiv"
+     ],
+     [
+      "x",
+      "pizza",
+      "die Pizza · liefern"
+     ]
+    ],
+    "say": "Die Pizza {v:wird} {t:geliefert}."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "",
+      "Passiv"
+     ],
+     [
+      "x",
+      "mail",
+      "der Brief · schon · abschicken (Perfekt)"
+     ]
+    ],
+    "say": "Der Brief {v:ist} schon {t:abgeschickt worden}."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "",
+      "Zukunft"
+     ],
+     [
+      "x",
+      "plane",
+      "wir · im Juli · nach Mombasa fliegen"
+     ]
+    ],
+    "say": "Wir {v:werden} im Juli nach Mombasa {t:fliegen}."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "",
+      "Vermutung"
+     ],
+     [
+      "x",
+      "circle-help",
+      "Kato · wohl · im Stau stehen"
+     ]
+    ],
+    "say": "Kato {v:wird} wohl im Stau {t:stehen}."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "",
+      "Futur + Passiv"
+     ],
+     [
+      "x",
+      "hammer",
+      "die Brücke · bald · reparieren"
+     ]
+    ],
+    "say": "Die Brücke {v:wird} bald {t:repariert werden}."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "",
+      "Prozess"
+     ],
+     [
+      "x",
+      "thermometer",
+      "es · heute · sehr heiß"
+     ]
+    ],
+    "say": "Es {v:wird} heute sehr heiß."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 65,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4"
+  ]
+ }
+}

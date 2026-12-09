@@ -1,0 +1,7018 @@
+{
+ "chapter": 89,
+ "level": "B2",
+ "lang": "en",
+ "title": "Time, reason, manner and place: Angaben in the middle of the sentence",
+ "start": {
+  "title": "The evening before the exam",
+  "text": "Time, reason, manner and place in the middle of a German sentence (tekamolo), the fixed limit between time and place, and chains of several times or places. Explained in English with German examples – then help Lena through her exam day."
+ },
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "Sunday evening at Lena's. Tomorrow she has an important exam at university. Her neighbour, Frau Adler, brings her some soup.",
+   "audio": "audio/e01.mp3",
+   "hash": "3d91616551469e46"
+  },
+  "d01": {
+   "who": "adler",
+   "text": "Na, wie sieht dein Plan für morgen aus?",
+   "gloss": "So, what's your plan for tomorrow?",
+   "audio": "audio/d01.mp3",
+   "hash": "63ff9fcabe455a98"
+  },
+  "l01": {
+   "who": "lena",
+   "text": "Ganz einfach. Ich {v:fahre} morgen wegen der Prüfung mit dem Rad zur Uni. Dann stehe ich nicht im Stau.",
+   "gloss": "Easy. Because of the exam, I'm cycling to uni tomorrow. That way I won't get stuck in traffic.",
+   "audio": "audio/l01.mp3",
+   "hash": "3f2241e5f544f6a5"
+  },
+  "d02": {
+   "who": "adler",
+   "text": "Mit dem Rad? Morgen soll es aber regnen.",
+   "gloss": "By bike? But it's supposed to rain tomorrow.",
+   "audio": "audio/d02.mp3",
+   "hash": "a4a18dbdb5de06f8"
+  },
+  "l02": {
+   "who": "lena",
+   "text": "Egal. Mit dem Rad bin ich schneller.",
+   "gloss": "Doesn't matter. I'm faster by bike.",
+   "audio": "audio/l02.mp3",
+   "hash": "0bf59f09cbae9b75"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "Lena packs four pieces of information into one sentence: when, why, how, and where to. And they come in a very particular order.",
+   "audio": "audio/e02.mp3",
+   "hash": "c862a96df7b61027"
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "You need this all the time. For appointments: {de:Ich komme am Montag mit dem Zug nach Berlin.} In an email, when you explain why you were off. And when you talk about a trip.",
+   "audio": "audio/e03.mp3",
+   "hash": "c0a75442578babd0"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "Here's something to think about. Lena's sentence sounds perfectly natural. But {de:Ich fahre zur Uni mit dem Rad morgen?} That sounds strange in German. And yet it's almost exactly the English order: to uni, by bike, tomorrow. So what's going on? Is there a rule?",
+   "audio": "audio/e04.mp3",
+   "hash": "6b44d9bcc1aa01ad"
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "Yes, there is. Information about time, reason, manner and place is called {de:die Angaben.} When several sit in the middle of a sentence, they usually come in this order: first the time, then the reason, then the manner, the how, and last the place.",
+   "audio": "audio/e05.mp3",
+   "hash": "7fc5cf5e1a0e4beb"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "The technical words are {de:temporal, kausal, modal und lokal.} Take the start of each word, and you get tekamolo.",
+   "audio": "audio/e06.mp3",
+   "hash": "dd314a540879bf22"
+  },
+  "d03": {
+   "who": "adler",
+   "text": "Bei mir war das heute genauso. Ich {v:bin} heute früh wegen des Glatteises zu Fuß ins Büro {t:gegangen}.",
+   "gloss": "It was just the same for me today. Because of the ice, I walked to the office early this morning.",
+   "audio": "audio/d03.mp3",
+   "hash": "c83e05aa9170e253"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "By the way, the reason box holds more than wegen, because of. {de:Aus Neugier}, out of curiosity, {de:vor Kälte}, from the cold, and {de:dank deiner Hilfe}, thanks to your help, are reasons too. Then there's the purpose, what for: {de:für die Prüfung.} And the reason against, with trotz: {de:trotz des Regens}, despite the rain.",
+   "audio": "audio/e07.mp3",
+   "hash": "5f4b2ef34e434fcf"
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "And the manner box also holds with what and with whom you do something: {de:mit dem Rad, mit Freunden.} Words like leise, quietly, or ungern, reluctantly, also tell you how.",
+   "audio": "audio/e08.mp3",
+   "hash": "0ab6becd547a9965"
+  },
+  "l03": {
+   "who": "lena",
+   "text": "Ich {v:lerne} seit Wochen für die Prüfung mit meiner Freundin in der Bibliothek.",
+   "gloss": "I've been studying for the exam with my friend in the library for weeks.",
+   "audio": "audio/l03.mp3",
+   "hash": "1427f825907abdd2"
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "Some Angaben even answer two questions. Take {de:beim Training}, at training. It tells you when something happens, and also where. That's no problem.",
+   "audio": "audio/e09.mp3",
+   "hash": "05af73dfa2e024f4"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "Any Angabe can also go to the front, to position one. Most often it's the time: {de:Morgen fahre ich wegen der Prüfung mit dem Rad zur Uni.} As always, the subject then moves behind the verb.",
+   "audio": "audio/e10.mp3",
+   "hash": "eb36b8a0b01bf3c6"
+  },
+  "d04": {
+   "who": "adler",
+   "text": "Warum eigentlich nicht mit dem Bus?",
+   "gloss": "Why not take the bus, actually?",
+   "audio": "audio/d04.mp3",
+   "hash": "200aa0ba1674e6f2"
+  },
+  "l04": {
+   "who": "lena",
+   "text": "Ich {v:fahre} morgen mit dem Rad zur Uni – wegen der Baustelle am Bahnhof.",
+   "gloss": "I'm cycling to uni tomorrow – because of the roadworks at the station.",
+   "audio": "audio/l04.mp3",
+   "hash": "1f59017a5b7aaba6"
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "So the order isn't a wall. If you want to stress something, you can change it. The new information then tends to move further back. Frau Adler asks about the reason, so the reason comes last.",
+   "audio": "audio/e11.mp3",
+   "hash": "d6e90da6f6f9d0f3"
+  },
+  "d05": {
+   "who": "adler",
+   "text": "Und wenn alles vorbei ist, {v:treffen} wir uns am Freitag im Park. Zum Feiern.",
+   "gloss": "And when it's all over, we'll meet in the park on Friday. To celebrate.",
+   "audio": "audio/d05.mp3",
+   "hash": "ee653ae486bbd238"
+  },
+  "e12": {
+   "who": "narrator",
+   "text": "But there is one limit, and it's fixed. In the middle of the sentence, the place never comes before the time. {de:Wir treffen uns am Freitag im Park.} That's right. English says in the park on Friday, but in German, {de:im Park am Freitag} sounds wrong.",
+   "audio": "audio/e12.mp3",
+   "hash": "5fd5d2dcb799acae"
+  },
+  "d06": {
+   "who": "adler",
+   "text": "Und ich {v:bringe} {d:dir} morgen früh zur Sicherheit einen Schirm {t:vorbei}.",
+   "gloss": "And I'll bring you an umbrella tomorrow morning, just in case.",
+   "audio": "audio/d06.mp3",
+   "hash": "04b76a20808ef82b"
+  },
+  "e13": {
+   "who": "narrator",
+   "text": "One more thing. Pronouns like dir, and things we already know about, usually come first, before the Angaben, right after the verb.",
+   "audio": "audio/e13.mp3",
+   "hash": "640851e0e550d7d6"
+  },
+  "l05": {
+   "who": "lena",
+   "text": "Die Prüfung {v:beginnt} morgen Vormittag um neun Uhr.",
+   "gloss": "The exam starts at nine tomorrow morning.",
+   "audio": "audio/l05.mp3",
+   "hash": "54b7c5c43bc08461"
+  },
+  "e14": {
+   "who": "narrator",
+   "text": "And when several time phrases come together? Then it works like a zoom: from the big stretch of time to the exact moment. First the day, then the time of day, then the clock. English often goes the other way: at nine tomorrow morning. German says {de:morgen Vormittag um neun Uhr.}",
+   "audio": "audio/e14.mp3",
+   "hash": "37dee2c336469773"
+  },
+  "d07": {
+   "who": "adler",
+   "text": "Meine eigene Prüfung war damals im Juni an einem Montag morgens um acht. Ich weiß es noch genau.",
+   "gloss": "My own exam back then was at eight on a Monday morning in June. I still remember it exactly.",
+   "audio": "audio/d07.mp3",
+   "hash": "4e53d97564a7bf82"
+  },
+  "d08": {
+   "who": "adler",
+   "text": "Und zwar in einem kleinen Raum unter dem Dach in einem alten Schloss in Heidelberg.",
+   "gloss": "In a small room under the roof of an old castle in Heidelberg.",
+   "audio": "audio/d08.mp3",
+   "hash": "fecb43aee897ea53"
+  },
+  "e15": {
+   "who": "narrator",
+   "text": "With places, it's the other way round: from the small spot to the big area. Just like an envelope: first the person, then the street, then the town. Here, English and German agree.",
+   "audio": "audio/e15.mp3",
+   "hash": "9ff21a8f55ab7236"
+  },
+  "l06": {
+   "who": "lena",
+   "text": "Und meine Prüfung ist in Raum 214 im zweiten Stock im Hauptgebäude.",
+   "gloss": "And my exam is in room 214 on the second floor of the main building.",
+   "audio": "audio/l06.mp3",
+   "hash": "a7fe9fc2219cfa20"
+  },
+  "e16": {
+   "who": "narrator",
+   "text": "So: time goes from big to small, place from small to big.",
+   "audio": "audio/e16.mp3",
+   "hash": "52dd6dcda76fbd5d"
+  },
+  "l07": {
+   "who": "lena",
+   "text": "Meine Freundin und ich treffen uns in der Mensa morgen um zwölf.",
+   "gloss": "My friend and I are meeting in the canteen tomorrow at twelve. ✗",
+   "audio": "audio/l07.mp3",
+   "hash": "0eba68f4a9fc3526"
+  },
+  "e17": {
+   "who": "narrator",
+   "text": "The most common mistake, straight from English: place before time. The right way: {de:Wir treffen uns morgen um zwölf in der Mensa.} Two time phrases, from big to small, and only then the place.",
+   "audio": "audio/e17.mp3",
+   "hash": "58a57ec0d110701f"
+  },
+  "l08": {
+   "who": "lena",
+   "text": "Ach so. Wir {v:treffen} uns morgen um zwölf in der Mensa.",
+   "gloss": "I see. We're meeting tomorrow at twelve in the canteen.",
+   "audio": "audio/l08.mp3",
+   "hash": "337726a92ac07d7d"
+  },
+  "l09": {
+   "who": "lena",
+   "text": "Und ich kaufe auf dem Markt Obst seit Jahren.",
+   "gloss": "And I've been buying fruit at the market for years. ✗",
+   "audio": "audio/l09.mp3",
+   "hash": "a5b47467925bd80b"
+  },
+  "e18": {
+   "who": "narrator",
+   "text": "English puts for years at the end. German puts the time towards the front of the middle: {de:Ich kaufe seit Jahren auf dem Markt Obst.}",
+   "audio": "audio/e18.mp3",
+   "hash": "9413c3248e015c60"
+  },
+  "e19": {
+   "who": "narrator",
+   "text": "And small pronouns like sich come before all the Angaben: {de:In der Mensa kann man sich mittags oft kaum bewegen.}",
+   "audio": "audio/e19.mp3",
+   "hash": "69f008db957217ed"
+  },
+  "e20": {
+   "who": "narrator",
+   "text": "Say it out loud: tekamolo. It sounds like a little town by the sea, doesn't it? Its four houses always stand in the same row: when, why, how, where. For time, you zoom in. For place, you zoom out. And the place never comes before the time.",
+   "audio": "audio/e20.mp3",
+   "hash": "7090b0bf30ec1f43"
+  },
+  "e21": {
+   "who": "narrator",
+   "text": "Let's sum up. One: in the middle of the sentence, tekamolo usually applies: time, reason, manner, place. Two: any Angabe can go to position one, and to stress something, you put the new part further back. Three: in the middle, the place never comes before the time. And four: several times go from big to small, several places from small to big.",
+   "audio": "audio/e21.mp3",
+   "hash": "223dbc39f8b79033"
+  },
+  "e22": {
+   "who": "narrator",
+   "text": "A bonus tip for listening. The news often starts exactly like this: {de:Am Sonntagabend ist in einem Wohnhaus in der Altstadt von Köln ein Feuer ausgebrochen.} The time first, then the place, from small to big. Once you know the pattern, you'll follow reports like this much faster.",
+   "audio": "audio/e22.mp3",
+   "hash": "064c87ec52e75e1c"
+  },
+  "e23": {
+   "who": "narrator",
+   "text": "Under {de:Üben}, the practice part, you sort Angaben by their questions and put them in the right order. {de:Neu}, that's new, clears an exercise so you can try it again. And under {de:Sprechen}, the speaking part, you answer out loud with yes, time before place: {de:Ja, ich gehe heute Abend ins Kino.}",
+   "audio": "audio/e23.mp3",
+   "hash": "7f3f3847a55ae2e1"
+  },
+  "e24": {
+   "who": "narrator",
+   "text": "But first, tap Play along. Lena's exam day is starting, and Angaben are flying all around her. Help her put each one in the right compartment.",
+   "audio": "audio/e24.mp3",
+   "hash": "558d1e1961cb630c"
+  },
+  "r01": {
+   "who": "adler",
+   "text": "Trotz zeigt einen Gegengrund.",
+   "gloss": "Trotz shows a reason against.",
+   "audio": "audio/r01.mp3",
+   "hash": "dec23ab7556cbe4e"
+  },
+  "r01b": {
+   "who": "narrator",
+   "text": "And a reason against belongs in the reason box. So it's kausal.",
+   "audio": "audio/r01b.mp3",
+   "hash": "ca3989e99406057d"
+  },
+  "r02": {
+   "who": "lena",
+   "text": "Mit dem Rad sagt, womit ich fahre.",
+   "gloss": "Mit dem Rad says what I travel with.",
+   "audio": "audio/r02.mp3",
+   "hash": "784a330774b950a2"
+  },
+  "r02b": {
+   "who": "narrator",
+   "text": "That's the manner, the how. So it's modal.",
+   "audio": "audio/r02b.mp3",
+   "hash": "7e2a1fbd369dde6b"
+  },
+  "r03": {
+   "who": "narrator",
+   "text": "First when, then how: {de:heute mit dem Bus.} In the middle, the time comes first.",
+   "audio": "audio/r03.mp3",
+   "hash": "ef81a02c230d7fce"
+  },
+  "r04": {
+   "who": "adler",
+   "text": "In der Mitte steht erst die Zeit.",
+   "gloss": "In the middle, the time comes first.",
+   "audio": "audio/r04.mp3",
+   "hash": "fae5fa4a5a86048d"
+  },
+  "r04b": {
+   "who": "narrator",
+   "text": "So first {de:am Freitag}, then {de:im Park.} English says it the other way round, but German doesn't.",
+   "audio": "audio/r04b.mp3",
+   "hash": "5f4d860661381160"
+  },
+  "r05": {
+   "who": "lena",
+   "text": "Zeit vor Ort!",
+   "gloss": "Time before place!",
+   "audio": "audio/r05.mp3",
+   "hash": "5ea3f84eb4dc3389"
+  },
+  "r05b": {
+   "who": "narrator",
+   "text": "First {de:heute Nachmittag}, then {de:in die Bibliothek.}",
+   "audio": "audio/r05b.mp3",
+   "hash": "c3813885ee50bc8c"
+  },
+  "r06": {
+   "who": "narrator",
+   "text": "Tekamolo: {de:morgen, wegen der Prüfung, mit dem Rad, zur Uni.}",
+   "audio": "audio/r06.mp3",
+   "hash": "230749a41ad17ca8"
+  },
+  "r07": {
+   "who": "adler",
+   "text": "Bei der Zeit zoomst du rein.",
+   "gloss": "With time, you zoom in.",
+   "audio": "audio/r07.mp3",
+   "hash": "ee9d983b8f49abf2"
+  },
+  "r07b": {
+   "who": "narrator",
+   "text": "From big to small: {de:nächste Woche, am Freitag, um zwölf Uhr.}",
+   "audio": "audio/r07b.mp3",
+   "hash": "a832eedba2a7fd0b"
+  },
+  "r08": {
+   "who": "lena",
+   "text": "Beim Ort zoomst du raus.",
+   "gloss": "With places, you zoom out.",
+   "audio": "audio/r08.mp3",
+   "hash": "9bb800ba78b17bfb"
+  },
+  "r08b": {
+   "who": "narrator",
+   "text": "From the small room to the big building: {de:in Raum 214, im zweiten Stock, im Hauptgebäude.}",
+   "audio": "audio/r08b.mp3",
+   "hash": "4e5097023a61f884"
+  },
+  "r09": {
+   "who": "narrator",
+   "text": "Time comes before manner. So first {de:nach der Prüfung}, then {de:mit ihrer Freundin.}",
+   "audio": "audio/r09.mp3",
+   "hash": "76a6761a7c44db85"
+  },
+  "r10": {
+   "who": "adler",
+   "text": "Alle vier auf einmal: wann, warum, wie, wo.",
+   "gloss": "All four at once: when, why, how, where.",
+   "audio": "audio/r10.mp3",
+   "hash": "c94609ab3af3a5a4"
+  },
+  "r10b": {
+   "who": "narrator",
+   "text": "For example: {de:am Abend, aus Freude, mit Frau Adler, im Garten.}",
+   "audio": "audio/r10b.mp3",
+   "hash": "31c5667412f973e3"
+  },
+  "i01": {
+   "who": "adler",
+   "text": "Guten Morgen, Lena! Alles gepackt für deinen Prüfungstag? Sortieren wir jede Angabe ins richtige Fach.",
+   "gloss": "Good morning, Lena! All packed for your exam day? Let’s sort every Angabe into the right compartment.",
+   "audio": "audio/i01.mp3",
+   "hash": "b99a827e3e669579"
+  },
+  "ok1": {
+   "who": "lena",
+   "text": "Tock! Sitzt im Fach.",
+   "gloss": "Tock! Right in its compartment.",
+   "audio": "audio/ok1.mp3",
+   "hash": "59de588afbe34f96"
+  },
+  "ok2": {
+   "who": "adler",
+   "text": "Genau richtig.",
+   "gloss": "Just right.",
+   "audio": "audio/ok2.mp3",
+   "hash": "0606caba3a58cae7"
+  },
+  "ok3": {
+   "who": "lena",
+   "text": "Klickt wie von selbst!",
+   "gloss": "Clicks in by itself!",
+   "audio": "audio/ok3.mp3",
+   "hash": "fa4296d82c143c94"
+  },
+  "fin": {
+   "who": "adler",
+   "text": "Bestanden! Auf dein Zertifikat, Lena – und danke fürs Mitspielen!",
+   "gloss": "Passed! Here’s to your certificate, Lena – and thanks for playing along!",
+   "audio": "audio/fin.mp3",
+   "hash": "1d56f05bc9f08aaa"
+  }
+ },
+ "strips": {
+  "s_lena": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "{v:fahre}",
+    "v",
+    "v"
+   ],
+   [
+    "morgen",
+    "x",
+    "te"
+   ],
+   [
+    "wegen der Prüfung",
+    "x",
+    "ka"
+   ],
+   [
+    "mit dem Rad",
+    "x",
+    "mo"
+   ],
+   [
+    "zur Uni.",
+    "x",
+    "lo"
+   ]
+  ],
+  "s_lerne": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "{v:lerne}",
+    "v"
+   ],
+   [
+    "seit Wochen",
+    "x",
+    "te"
+   ],
+   [
+    "für die Prüfung",
+    "x",
+    "ka"
+   ],
+   [
+    "mit meiner Freundin",
+    "x",
+    "mo"
+   ],
+   [
+    "in der Bibliothek.",
+    "x",
+    "lo"
+   ]
+  ],
+  "s_morgen": [
+   [
+    "Morgen",
+    "x",
+    "p1"
+   ],
+   [
+    "{v:fahre}",
+    "v",
+    "v"
+   ],
+   [
+    "ich",
+    "n",
+    "s"
+   ],
+   [
+    "wegen der Prüfung",
+    "x"
+   ],
+   [
+    "mit dem Rad",
+    "x"
+   ],
+   [
+    "zur Uni.",
+    "x"
+   ]
+  ],
+  "s_dir": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "{v:bringe}",
+    "v"
+   ],
+   [
+    "{d:dir}",
+    "x",
+    "pr"
+   ],
+   [
+    "morgen früh",
+    "x"
+   ],
+   [
+    "zur Sicherheit",
+    "x"
+   ],
+   [
+    "einen Schirm {t:vorbei}.",
+    "t"
+   ]
+  ],
+  "s_news": [
+   [
+    "Am Sonntagabend",
+    "x",
+    "te"
+   ],
+   [
+    "{v:ist}",
+    "v"
+   ],
+   [
+    "in einem Wohnhaus",
+    "x",
+    "l1"
+   ],
+   [
+    "in der Altstadt von Köln",
+    "x",
+    "l2"
+   ],
+   [
+    "ein Feuer",
+    "n"
+   ],
+   [
+    "{t:ausgebrochen}.",
+    "t"
+   ]
+  ]
+ },
+ "boards": {
+  "e02": {
+   "title": "Four Angaben in one sentence",
+   "items": [
+    {
+     "strip": "s_lena",
+     "steps": [
+      {
+       "at": "when",
+       "mark": "te",
+       "label": "wann? · when?"
+      },
+      {
+       "at": "why",
+       "mark": "ka",
+       "label": "warum? · why?"
+      },
+      {
+       "at": "how",
+       "mark": "mo",
+       "label": "wie? · how?"
+      },
+      {
+       "at": "where to",
+       "mark": "lo",
+       "label": "wo? · where?"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "title": "Where you need this",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "plan",
+       "t": "Ich {v:komme} am Montag mit dem Zug nach Berlin.\nI’m coming to Berlin by train on Monday.",
+       "at": "appointments"
+      },
+      {
+       "pic": "email",
+       "t": "Ich {v:konnte} gestern wegen einer Erkältung nicht ins Büro {t:kommen}.\nI couldn’t come to the office yesterday.",
+       "at": "email"
+      },
+      {
+       "pic": "hafenstadt",
+       "t": "talking about a trip",
+       "at": "talk about"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "Something to think about",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✓",
+        "Ich {v:fahre} morgen wegen der Prüfung mit dem Rad zur Uni."
+       ],
+       "at": "natural"
+      },
+      {
+       "c": [
+        "?",
+        "Ich {v:fahre} zur Uni mit dem Rad morgen?"
+       ],
+       "at": "strange"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "title": "Four questions, four compartments",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "wann? wie oft? wie lange?",
+        "→ {e:temporal} · time"
+       ],
+       "at": "time"
+      },
+      {
+       "c": [
+        "warum? wozu? trotz was?",
+        "→ {e:kausal} · reason"
+       ],
+       "at": "reason"
+      },
+      {
+       "c": [
+        "wie? womit? mit wem?",
+        "→ {e:modal} · manner"
+       ],
+       "at": "manner"
+      },
+      {
+       "c": [
+        "wo? wohin? woher?",
+        "→ {e:lokal} · place"
+       ],
+       "at": "place"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "The technical words",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{e:te}mporal",
+       "at": "temporal"
+      },
+      {
+       "t": "{e:ka}usal",
+       "at": "kausal"
+      },
+      {
+       "t": "{e:mo}dal",
+       "at": "modal"
+      },
+      {
+       "t": "{e:lo}kal",
+       "at": "lokal"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "= {e:tekamolo}",
+       "at": "tekamolo"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "title": "Box 2: kausal · reason",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Grund · reason",
+        "wegen des Glatteises · aus Neugier · vor Kälte · dank deiner Hilfe"
+       ],
+       "at": "reason"
+      },
+      {
+       "c": [
+        "Zweck · purpose",
+        "für die Prüfung · zum Schutz"
+       ],
+       "at": "purpose"
+      },
+      {
+       "c": [
+        "Gegengrund · against",
+        "trotz des Regens · despite the rain"
+       ],
+       "at": "trotz"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "Box 3: modal · manner",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Art · manner",
+        "zu Fuß · ganz leise · ungern"
+       ],
+       "at": "manner"
+      },
+      {
+       "c": [
+        "Mittel · means",
+        "mit dem Rad"
+       ],
+       "at": "with what"
+      },
+      {
+       "c": [
+        "Begleitung · company",
+        "mit Freunden"
+       ],
+       "at": "with whom"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "Two questions at once",
+   "items": [
+    {
+     "strip": "s_lerne",
+     "steps": [
+      {
+       "at": "questions",
+       "mark": "te",
+       "label": "wann?"
+      },
+      {
+       "at": "questions",
+       "mark": "ka",
+       "label": "warum?"
+      },
+      {
+       "at": "questions",
+       "mark": "mo",
+       "label": "wie?"
+      },
+      {
+       "at": "questions",
+       "mark": "lo",
+       "label": "wo?"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "{e:beim Training}: when? + where?",
+       "at": "beim Training"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "Position 1",
+   "items": [
+    {
+     "strip": "s_morgen",
+     "steps": [
+      {
+       "at": "position one",
+       "mark": "p1",
+       "label": "Position 1"
+      },
+      {
+       "at": "behind the verb",
+       "mark": "s",
+       "label": "subject"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "Stress moves new info back",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "stress",
+        "… mit dem Rad zur Uni – {e:wegen der Baustelle}."
+       ]
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "new info → further back",
+       "at": "new information"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "The one fixed limit",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "🔒 never place before time",
+       "at": "limit"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "✓",
+        "Wir {v:treffen} uns {e:am Freitag} {e:im Park}."
+       ],
+       "at": "That's right"
+      },
+      {
+       "c": [
+        "✗",
+        "Wir treffen uns im Park am Freitag."
+       ],
+       "at": "im Park am Freitag"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "title": "Pronouns come first",
+   "items": [
+    {
+     "strip": "s_dir",
+     "steps": [
+      {
+       "at": "come first",
+       "mark": "pr",
+       "label": "pronoun first"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "title": "Several times: big → small",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "time zoom: big → small",
+       "at": "zoom"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "1 · day",
+        "{e:morgen}"
+       ],
+       "at": "the day"
+      },
+      {
+       "c": [
+        "2 · time of day",
+        "{e:Vormittag}"
+       ],
+       "at": "time of day"
+      },
+      {
+       "c": [
+        "3 · clock",
+        "{e:um neun Uhr}"
+       ],
+       "at": "the clock"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Several places: small → big",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "place: small → big",
+       "at": "other way round"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "exam",
+        "in einem kleinen Raum → unter dem Dach → in einem alten Schloss → in Heidelberg"
+       ],
+       "at": "small spot"
+      },
+      {
+       "c": [
+        "envelope",
+        "person → street → town"
+       ],
+       "at": "envelope"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "title": "Time vs. place",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Lena’s room",
+        "in Raum 214 → im zweiten Stock → im Hauptgebäude"
+       ]
+      },
+      {
+       "c": [
+        "time",
+        "{e:big → small} (im Juni · an einem Montag · morgens · um acht)"
+       ],
+       "at": "time"
+      },
+      {
+       "c": [
+        "place",
+        "{e:small → big} (in Raum 214 · im zweiten Stock · im Hauptgebäude)"
+       ],
+       "at": "place"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "title": "Mistake 1: place before time",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ … in der Mensa {e:morgen um zwölf}.",
+       "at": "mistake",
+       "to": "✓ Wir {v:treffen} uns {e:morgen um zwölf} in der Mensa.",
+       "toAt": "The right way",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "title": "Mistake 2: time at the end",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ … auf dem Markt Obst {e:seit Jahren}.",
+       "at": "at the end",
+       "to": "✓ Ich {v:kaufe} {e:seit Jahren} auf dem Markt Obst.",
+       "toAt": "towards the front",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "title": "Mistake 3: pronoun too late",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ … kann man mittags oft {e:sich} kaum bewegen.",
+       "at": "pronouns",
+       "to": "✓ In der Mensa {v:kann} man {e:sich} mittags oft kaum {t:bewegen}.",
+       "toAt": "In der Mensa",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "title": "Eselsbrücke · tekamolo",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{e:te} – wann? · when?",
+       "at": "when"
+      },
+      {
+       "t": "{e:ka} – warum? · why?",
+       "at": "why"
+      },
+      {
+       "t": "{e:mo} – wie? · how?",
+       "at": "how"
+      },
+      {
+       "t": "{e:lo} – wo? · where?",
+       "at": "where"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "time: zoom in",
+       "at": "zoom in"
+      },
+      {
+       "t": "place: zoom out",
+       "at": "zoom out"
+      },
+      {
+       "t": "nie Ort vor Zeit",
+       "at": "never"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "Summary",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "{e:tekamolo}: wann – warum – wie – wo (time, reason, manner, place)"
+       ],
+       "at": "One"
+      },
+      {
+       "c": [
+        "2",
+        "position 1: any Angabe · stress: new part further back"
+       ],
+       "at": "Two"
+      },
+      {
+       "c": [
+        "3",
+        "in the middle: {e:nie Ort vor Zeit} (never place before time)"
+       ],
+       "at": "Three"
+      },
+      {
+       "c": [
+        "4",
+        "time: big → small · place: small → big"
+       ],
+       "at": "four"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Bonus tip: listening to the news",
+   "items": [
+    {
+     "strip": "s_news",
+     "steps": [
+      {
+       "at": "time first",
+       "mark": "te",
+       "label": "wann? · time"
+      },
+      {
+       "at": "then the place",
+       "mark": "l1",
+       "label": "small →"
+      },
+      {
+       "at": "then the place",
+       "mark": "l2",
+       "label": "→ big"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "EN",
+        "On Sunday evening a fire broke out in a block of flats in Cologne’s old town."
+       ],
+       "at": "Am Sonntagabend"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "title": "Keep practising",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · Neu",
+       "at": "Üben"
+      },
+      {
+       "t": "Sprechen",
+       "at": "Sprechen"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Play along",
+       "at": "Play along"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "parts": {
+  "choice": "Tap the right answer.",
+  "act": "Tap one – and watch what happens.",
+  "type": "Write the answer in the right order.",
+  "order": "Tap the pieces in the right order."
+ },
+ "why": {
+  "form": "Ask yourself: when, why, how or where? In the middle, tekamolo usually applies.",
+  "type": "Time before reason, manner and place. Time: big → small. Place: small → big.",
+  "caps": "Almost! Check the capital and small letters.",
+  "t_end": "The second verb part goes right at the end.",
+  "v_2": "The conjugated verb goes in position 2.",
+  "first": "Start with Lena in position 1.",
+  "mid": "Check the order in the middle: when – why – how – where."
+ },
+ "practice": [
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p01",
+   "q": "Which question does „trotz des Regens“ (despite the rain) answer? ___",
+   "options": [
+    "temporal",
+    "kausal",
+    "modal",
+    "lokal"
+   ],
+   "right": 1,
+   "end": "",
+   "why": {
+    "0": "Trotz shows a reason against, not a time: {e:kausal}.",
+    "2": "Modal tells how or with what. Trotz shows a reason against: {e:kausal}.",
+    "3": "Lokal asks where. Trotz shows a reason against: {e:kausal}."
+   },
+   "react": [
+    "r01",
+    "r01b"
+   ],
+   "pic": "regenschirm",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "stop": null,
+       "lockP": null,
+       "b0": null,
+       "b1": null,
+       "b2": null,
+       "b3": null,
+       "q0": {
+        "glow": 0
+       },
+       "q1": {
+        "glow": 0
+       },
+       "q2": {
+        "glow": 0
+       },
+       "q3": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0,
+       "dur": 0.2
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "pic": "fahrplan",
+        "x": -1.15,
+        "y": 1.88,
+        "d": 0.08,
+        "s": 0.74
+       }
+      }
+     },
+     {
+      "prop": {
+       "b0": {
+        "word": "trotz des Regens",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "b0": {
+        "x": 0.39999999999999997,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       }
+      }
+     },
+     {
+      "prop": {
+       "q1": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "b0": {
+         "x": -0.3,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.4,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "b0": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.35,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p02",
+   "q": "And „mit dem Rad“ (by bike)? ___",
+   "options": [
+    "temporal",
+    "kausal",
+    "modal",
+    "lokal"
+   ],
+   "right": 2,
+   "end": "",
+   "why": {
+    "0": "Mit dem Rad doesn’t say when; it says with what: {e:modal}.",
+    "1": "Mit dem Rad isn’t a reason; it’s the means: {e:modal}.",
+    "3": "Mit dem Rad isn’t a place; it says how Lena travels: {e:modal}."
+   },
+   "react": [
+    "r02",
+    "r02b"
+   ],
+   "pic": "fahrplan",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "stop": null,
+       "lockP": null,
+       "b0": null,
+       "b1": null,
+       "b2": null,
+       "b3": null,
+       "q0": {
+        "glow": 0
+       },
+       "q1": {
+        "glow": 0
+       },
+       "q2": {
+        "glow": 0
+       },
+       "q3": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0,
+       "dur": 0.2
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "pic": "fahrplan",
+        "x": -1.15,
+        "y": 1.88,
+        "d": 0.08,
+        "s": 0.74
+       }
+      }
+     },
+     {
+      "prop": {
+       "b0": {
+        "word": "mit dem Rad",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "b0": {
+        "x": 0.8,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       }
+      }
+     },
+     {
+      "prop": {
+       "q2": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "b0": {
+         "x": -0.3,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.4,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "b0": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.35,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p03",
+   "q": "It’s raining. „Ich fahre ___ zur Uni.“",
+   "options": [
+    "heute mit dem Bus",
+    "mit dem Bus heute"
+   ],
+   "right": 0,
+   "why": {
+    "1": "In the middle, time comes before manner: first {e:heute}, then {e:mit dem Bus}."
+   },
+   "react": "r03",
+   "pic": "bus",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "stop": null,
+       "lockP": null,
+       "b0": null,
+       "b1": null,
+       "b2": null,
+       "b3": null,
+       "q0": {
+        "glow": 0
+       },
+       "q1": {
+        "glow": 0
+       },
+       "q2": {
+        "glow": 0
+       },
+       "q3": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0,
+       "dur": 0.2
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "pic": "fahrplan",
+        "x": -1.15,
+        "y": 1.88,
+        "d": 0.08,
+        "s": 0.74
+       }
+      }
+     },
+     {
+      "prop": {
+       "b0": {
+        "word": "heute",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b1": {
+        "word": "mit dem Bus",
+        "look": "paper",
+        "x": -0.12999999999999998,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "b0": {
+        "x": 0,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b1": {
+        "x": 0.8,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       }
+      }
+     },
+     {
+      "prop": {
+       "q0": {
+        "glow": 1
+       },
+       "q2": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "prop": {
+        "lockP": {
+         "thing": "schloss",
+         "x": 0.4,
+         "y": 1.42,
+         "d": -1.0999999999999999,
+         "s": 1.05,
+         "glow": 0.9
+        }
+       }
+      },
+      {
+       "sfx": "click"
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.3,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.12,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.4,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.22000000000000003,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "b0": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        },
+        "b1": {
+         "y": 0.12,
+         "rot": 0.14,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "prop": {
+        "lockP": null
+       }
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.35,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b1": {
+         "x": -0.12999999999999998,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "act",
+   "kind": "choice",
+   "src": "p04",
+   "q": "Lena makes a plan with her friend: „Wir treffen uns ___.“",
+   "options": [
+    "am Freitag im Park",
+    "im Park am Freitag"
+   ],
+   "right": 0,
+   "why": {
+    "1": "In the middle, place never comes before time: first {e:am Freitag}, then {e:im Park}."
+   },
+   "react": [
+    "r04",
+    "r04b"
+   ],
+   "pic": "feier",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "stop": null,
+       "lockP": null,
+       "b0": null,
+       "b1": null,
+       "b2": null,
+       "b3": null,
+       "q0": {
+        "glow": 0
+       },
+       "q1": {
+        "glow": 0
+       },
+       "q2": {
+        "glow": 0
+       },
+       "q3": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0,
+       "dur": 0.2
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "pic": "sonnig",
+        "x": -1.15,
+        "y": 1.88,
+        "d": 0.08,
+        "s": 0.74
+       }
+      }
+     },
+     {
+      "prop": {
+       "b0": {
+        "word": "am Freitag",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b1": {
+        "word": "im Park",
+        "look": "paper",
+        "x": -0.12999999999999998,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "stop": {
+        "pic": "feier"
+       }
+      }
+     },
+     {
+      "move": {
+       "b0": {
+        "x": 0,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b1": {
+        "x": 1.2,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       }
+      }
+     },
+     {
+      "prop": {
+       "q0": {
+        "glow": 1
+       },
+       "q3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "move": {
+        "b1": {
+         "x": -0.08,
+         "y": 1.32,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "wait": 0.38
+      },
+      {
+       "prop": {
+        "lockP": {
+         "thing": "schloss",
+         "x": 0.22,
+         "y": 1.44,
+         "d": -1.0999999999999999,
+         "s": 1.1,
+         "glow": 1
+        },
+        "stop": {
+         "pic": "regenschirm"
+        }
+       }
+      },
+      {
+       "sfx": "click"
+      },
+      {
+       "rain": {
+        "to": 0.65,
+        "dur": 0.4
+       }
+      },
+      {
+       "face": {
+        "lena": "sad"
+       }
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.3,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.12,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.4,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.22000000000000003,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "b0": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        },
+        "b1": {
+         "y": 0.12,
+         "rot": 0.14,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.35,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b1": {
+         "x": -0.12999999999999998,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        }
+       }
+      },
+      {
+       "rain": {
+        "to": 0,
+        "dur": 0.5
+       }
+      },
+      {
+       "prop": {
+        "lockP": null,
+        "stop": {
+         "pic": "sonnig"
+        }
+       }
+      },
+      {
+       "calm": [
+        "lena"
+       ]
+      }
+     ],
+     "*": [
+      {
+       "prop": {
+        "lockP": {
+         "thing": "schloss",
+         "x": 0.4,
+         "y": 1.42,
+         "d": -1.0999999999999999,
+         "s": 1.05,
+         "glow": 0.9
+        }
+       }
+      },
+      {
+       "sfx": "click"
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.3,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.12,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.4,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.22000000000000003,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "b0": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        },
+        "b1": {
+         "y": 0.12,
+         "rot": 0.14,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "prop": {
+        "lockP": null
+       }
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.35,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b1": {
+         "x": -0.12999999999999998,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p05",
+   "cue": "Frau Adler asks: „Wann gehst du in die Bibliothek? Heute Nachmittag?“ Answer with „Ja, ich“ and use both phrases.",
+   "ok": [
+    "Ja, ich gehe heute Nachmittag in die Bibliothek"
+   ],
+   "end": ".",
+   "chips": [
+    "Ja,",
+    "ich",
+    "gehe",
+    "heute Nachmittag",
+    "in die Bibliothek"
+   ],
+   "bad": {
+    "Ja, ich gehe in die Bibliothek heute Nachmittag": "Time before place: first {e:heute Nachmittag}, then {e:in die Bibliothek}.",
+    "Ja, heute Nachmittag ich gehe in die Bibliothek": "After „Ja,“ comes ich and then the verb: Ja, ich {v:gehe} …"
+   },
+   "hint": "Ja, ich {v:gehe} {e:heute Nachmittag} {e:in die Bibliothek}",
+   "react": [
+    "r05",
+    "r05b"
+   ],
+   "pic": "studium",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "stop": null,
+       "lockP": null,
+       "b0": null,
+       "b1": null,
+       "b2": null,
+       "b3": null,
+       "q0": {
+        "glow": 0
+       },
+       "q1": {
+        "glow": 0
+       },
+       "q2": {
+        "glow": 0
+       },
+       "q3": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0,
+       "dur": 0.2
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "pic": "studium",
+        "x": -1.15,
+        "y": 1.88,
+        "d": 0.08,
+        "s": 0.74
+       }
+      }
+     },
+     {
+      "prop": {
+       "b0": {
+        "word": "heute Nachmittag",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b1": {
+        "word": "in die Bibliothek",
+        "look": "paper",
+        "x": -0.12999999999999998,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "b0": {
+        "x": 0,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b1": {
+        "x": 1.2,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       }
+      }
+     },
+     {
+      "prop": {
+       "q0": {
+        "glow": 1
+       },
+       "q3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "prop": {
+        "lockP": {
+         "thing": "schloss",
+         "x": 0.4,
+         "y": 1.42,
+         "d": -1.0999999999999999,
+         "s": 1.05,
+         "glow": 0.9
+        }
+       }
+      },
+      {
+       "sfx": "click"
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.3,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.12,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.4,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.22000000000000003,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "b0": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        },
+        "b1": {
+         "y": 0.12,
+         "rot": 0.14,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "prop": {
+        "lockP": null
+       }
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.35,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b1": {
+         "x": -0.12999999999999998,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p06",
+   "cue": "Build the sentence in the neutral order, with Lena at the front.",
+   "tiles": [
+    "Lena",
+    "fährt",
+    "zur Uni",
+    "mit dem Rad",
+    "wegen der Prüfung",
+    "morgen"
+   ],
+   "roles": [
+    "n",
+    "v",
+    "x",
+    "x",
+    "x",
+    "x"
+   ],
+   "first": 0,
+   "ok": [
+    "Lena fährt morgen wegen der Prüfung mit dem Rad zur Uni"
+   ],
+   "end": ".",
+   "why": {
+    "first": "Put Lena at the front.",
+    "v_2": "The verb fährt goes in position 2.",
+    "mid": "In the middle, use tekamolo: {e:morgen} · {e:wegen der Prüfung} · {e:mit dem Rad} · {e:zur Uni}."
+   },
+   "react": "r06",
+   "pic": "studium",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "stop": null,
+       "lockP": null,
+       "b0": null,
+       "b1": null,
+       "b2": null,
+       "b3": null,
+       "q0": {
+        "glow": 0
+       },
+       "q1": {
+        "glow": 0
+       },
+       "q2": {
+        "glow": 0
+       },
+       "q3": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0,
+       "dur": 0.2
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "pic": "studium",
+        "x": -1.15,
+        "y": 1.88,
+        "d": 0.08,
+        "s": 0.74
+       }
+      }
+     },
+     {
+      "prop": {
+       "b0": {
+        "word": "morgen",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b1": {
+        "word": "wegen der Prüfung",
+        "look": "paper",
+        "x": -0.12999999999999998,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b2": {
+        "word": "mit dem Rad",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.69,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b3": {
+        "word": "zur Uni",
+        "look": "paper",
+        "x": -0.12999999999999998,
+        "y": 0.69,
+        "d": 0.06,
+        "s": 0.44
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "b0": {
+        "x": 0,
+        "y": 1.34,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b1": {
+        "x": 0.39999999999999997,
+        "y": 1.22,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b2": {
+        "x": 0.8,
+        "y": 1.34,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b3": {
+        "x": 1.2,
+        "y": 1.22,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       }
+      }
+     },
+     {
+      "prop": {
+       "q0": {
+        "glow": 1
+       },
+       "q1": {
+        "glow": 1
+       },
+       "q2": {
+        "glow": 1
+       },
+       "q3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "prop": {
+        "lockP": {
+         "thing": "schloss",
+         "x": 0.4,
+         "y": 1.42,
+         "d": -1.0999999999999999,
+         "s": 1.05,
+         "glow": 0.9
+        }
+       }
+      },
+      {
+       "sfx": "click"
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.3,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.12,
+         "dur": 0.14
+        },
+        "b2": {
+         "x": 0.06,
+         "dur": 0.14
+        },
+        "b3": {
+         "x": 0.24000000000000005,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.4,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.22000000000000003,
+         "dur": 0.14
+        },
+        "b2": {
+         "x": -0.040000000000000036,
+         "dur": 0.14
+        },
+        "b3": {
+         "x": 0.14,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "b0": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        },
+        "b1": {
+         "y": 0.12,
+         "rot": 0.14,
+         "dur": 0.45
+        },
+        "b2": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        },
+        "b3": {
+         "y": 0.12,
+         "rot": 0.14,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "prop": {
+        "lockP": null
+       }
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.35,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b1": {
+         "x": -0.12999999999999998,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b2": {
+         "x": -0.35,
+         "y": 0.69,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b3": {
+         "x": -0.12999999999999998,
+         "y": 0.69,
+         "rot": 0,
+         "dur": 0.35
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p07",
+   "cue": "Put the times in order: (um zwölf Uhr · nächste Woche · am Freitag) Lena writes to her friend: „Wir essen ___ in der Mensa.“",
+   "ok": [
+    "nächste Woche am Freitag um zwölf Uhr",
+    "Nächste Woche am Freitag um zwölf Uhr",
+    "Wir essen nächste Woche am Freitag um zwölf Uhr in der Mensa"
+   ],
+   "end": "",
+   "chips": [
+    "nächste Woche",
+    "am Freitag",
+    "um zwölf Uhr"
+   ],
+   "bad": {
+    "um zwölf Uhr am Freitag nächste Woche": "With time, zoom in from big to small: {e:nächste Woche am Freitag um zwölf Uhr}.",
+    "am Freitag nächste Woche um zwölf Uhr": "First the week, then the day: {e:nächste Woche am Freitag um zwölf Uhr}.",
+    "nächste Woche um zwölf Uhr am Freitag": "First the day, then the clock time: {e:am Freitag um zwölf Uhr}."
+   },
+   "hint": "{e:nächste Woche} {e:am Freitag} {e:um zwölf Uhr}",
+   "react": [
+    "r07",
+    "r07b"
+   ],
+   "pic": "essen",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "stop": null,
+       "lockP": null,
+       "b0": null,
+       "b1": null,
+       "b2": null,
+       "b3": null,
+       "q0": {
+        "glow": 0
+       },
+       "q1": {
+        "glow": 0
+       },
+       "q2": {
+        "glow": 0
+       },
+       "q3": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0,
+       "dur": 0.2
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "pic": "essen",
+        "x": -1.15,
+        "y": 1.88,
+        "d": 0.08,
+        "s": 0.74
+       }
+      }
+     },
+     {
+      "prop": {
+       "b0": {
+        "word": "nächste Woche",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b1": {
+        "word": "am Freitag",
+        "look": "paper",
+        "x": -0.12999999999999998,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b2": {
+        "word": "um zwölf Uhr",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.69,
+        "d": 0.06,
+        "s": 0.44
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "b0": {
+        "x": 0,
+        "y": 1.42,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b1": {
+        "x": 0,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b2": {
+        "x": 0,
+        "y": 1.1400000000000001,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       }
+      }
+     },
+     {
+      "prop": {
+       "q0": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "prop": {
+        "lockP": {
+         "thing": "schloss",
+         "x": 0.4,
+         "y": 1.42,
+         "d": -1.0999999999999999,
+         "s": 1.05,
+         "glow": 0.9
+        }
+       }
+      },
+      {
+       "sfx": "click"
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.3,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.12,
+         "dur": 0.14
+        },
+        "b2": {
+         "x": 0.06,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.4,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.22000000000000003,
+         "dur": 0.14
+        },
+        "b2": {
+         "x": -0.040000000000000036,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "b0": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        },
+        "b1": {
+         "y": 0.12,
+         "rot": 0.14,
+         "dur": 0.45
+        },
+        "b2": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "prop": {
+        "lockP": null
+       }
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.35,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b1": {
+         "x": -0.12999999999999998,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b2": {
+         "x": -0.35,
+         "y": 0.69,
+         "rot": 0,
+         "dur": 0.35
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p08",
+   "cue": "Put the places in order: (im Hauptgebäude · in Raum 214 · im zweiten Stock) „Die Prüfung ist ___.“",
+   "ok": [
+    "in Raum 214 im zweiten Stock im Hauptgebäude",
+    "In Raum 214 im zweiten Stock im Hauptgebäude",
+    "Die Prüfung ist in Raum 214 im zweiten Stock im Hauptgebäude"
+   ],
+   "end": "",
+   "chips": [
+    "in Raum 214",
+    "im zweiten Stock",
+    "im Hauptgebäude"
+   ],
+   "bad": {
+    "im Hauptgebäude im zweiten Stock in Raum 214": "With places, zoom out from small to big: {e:in Raum 214 im zweiten Stock im Hauptgebäude}.",
+    "im zweiten Stock in Raum 214 im Hauptgebäude": "First the room, then the floor: {e:in Raum 214 im zweiten Stock}."
+   },
+   "hint": "{e:in Raum 214} {e:im zweiten Stock} {e:im Hauptgebäude}",
+   "react": [
+    "r08",
+    "r08b"
+   ],
+   "pic": "studium",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "stop": null,
+       "lockP": null,
+       "b0": null,
+       "b1": null,
+       "b2": null,
+       "b3": null,
+       "q0": {
+        "glow": 0
+       },
+       "q1": {
+        "glow": 0
+       },
+       "q2": {
+        "glow": 0
+       },
+       "q3": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0,
+       "dur": 0.2
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "pic": "studium",
+        "x": -1.15,
+        "y": 1.88,
+        "d": 0.08,
+        "s": 0.74
+       }
+      }
+     },
+     {
+      "prop": {
+       "b0": {
+        "word": "in Raum 214",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b1": {
+        "word": "im zweiten Stock",
+        "look": "paper",
+        "x": -0.12999999999999998,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b2": {
+        "word": "im Hauptgebäude",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.69,
+        "d": 0.06,
+        "s": 0.44
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "b0": {
+        "x": 1.2,
+        "y": 1.42,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b1": {
+        "x": 1.2,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b2": {
+        "x": 1.2,
+        "y": 1.1400000000000001,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       }
+      }
+     },
+     {
+      "prop": {
+       "q3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "prop": {
+        "lockP": {
+         "thing": "schloss",
+         "x": 0.4,
+         "y": 1.42,
+         "d": -1.0999999999999999,
+         "s": 1.05,
+         "glow": 0.9
+        }
+       }
+      },
+      {
+       "sfx": "click"
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.3,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.12,
+         "dur": 0.14
+        },
+        "b2": {
+         "x": 0.06,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.4,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.22000000000000003,
+         "dur": 0.14
+        },
+        "b2": {
+         "x": -0.040000000000000036,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "b0": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        },
+        "b1": {
+         "y": 0.12,
+         "rot": 0.14,
+         "dur": 0.45
+        },
+        "b2": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "prop": {
+        "lockP": null
+       }
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.35,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b1": {
+         "x": -0.12999999999999998,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b2": {
+         "x": -0.35,
+         "y": 0.69,
+         "rot": 0,
+         "dur": 0.35
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p09",
+   "cue": "Lena stays at the front. Move just one part so that the order is neutral: „Lena ist mit ihrer Freundin nach der Prüfung ins Café gegangen.“",
+   "ok": [
+    "Lena ist nach der Prüfung mit ihrer Freundin ins Café gegangen"
+   ],
+   "end": ".",
+   "chips": [
+    "Lena",
+    "ist",
+    "nach der Prüfung",
+    "mit ihrer Freundin",
+    "ins Café",
+    "gegangen"
+   ],
+   "bad": {
+    "Lena ist mit ihrer Freundin nach der Prüfung ins Café gegangen": "Time comes before manner: first {e:nach der Prüfung}, then {e:mit ihrer Freundin}.",
+    "Lena ist nach der Prüfung ins Café mit ihrer Freundin gegangen": "Place comes after manner: first {e:mit ihrer Freundin}, then {e:ins Café}."
+   },
+   "hint": "Lena {v:ist} {e:nach der Prüfung} {e:mit ihrer Freundin} ins Café {t:gegangen}",
+   "react": "r09",
+   "pic": "essen",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "stop": null,
+       "lockP": null,
+       "b0": null,
+       "b1": null,
+       "b2": null,
+       "b3": null,
+       "q0": {
+        "glow": 0
+       },
+       "q1": {
+        "glow": 0
+       },
+       "q2": {
+        "glow": 0
+       },
+       "q3": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0,
+       "dur": 0.2
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "pic": "essen",
+        "x": -1.15,
+        "y": 1.88,
+        "d": 0.08,
+        "s": 0.74
+       }
+      }
+     },
+     {
+      "prop": {
+       "b0": {
+        "word": "nach der Prüfung",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b1": {
+        "word": "mit ihrer Freundin",
+        "look": "paper",
+        "x": -0.12999999999999998,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b2": {
+        "word": "ins Café",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.69,
+        "d": 0.06,
+        "s": 0.44
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "b0": {
+        "x": 0,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b1": {
+        "x": 0.8,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b2": {
+        "x": 1.2,
+        "y": 1.28,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       }
+      }
+     },
+     {
+      "prop": {
+       "q0": {
+        "glow": 1
+       },
+       "q2": {
+        "glow": 1
+       },
+       "q3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "prop": {
+        "lockP": {
+         "thing": "schloss",
+         "x": 0.4,
+         "y": 1.42,
+         "d": -1.0999999999999999,
+         "s": 1.05,
+         "glow": 0.9
+        }
+       }
+      },
+      {
+       "sfx": "click"
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.3,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.12,
+         "dur": 0.14
+        },
+        "b2": {
+         "x": 0.06,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.4,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.22000000000000003,
+         "dur": 0.14
+        },
+        "b2": {
+         "x": -0.040000000000000036,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "b0": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        },
+        "b1": {
+         "y": 0.12,
+         "rot": 0.14,
+         "dur": 0.45
+        },
+        "b2": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "prop": {
+        "lockP": null
+       }
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.35,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b1": {
+         "x": -0.12999999999999998,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b2": {
+         "x": -0.35,
+         "y": 0.69,
+         "rot": 0,
+         "dur": 0.35
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p10",
+   "cue": "The evening after the exam. Build the sentence in the neutral order, with Lena at the front.",
+   "tiles": [
+    "Lena",
+    "hat",
+    "im Garten",
+    "mit Frau Adler",
+    "am Abend",
+    "aus Freude",
+    "gefeiert"
+   ],
+   "roles": [
+    "n",
+    "v",
+    "x",
+    "x",
+    "x",
+    "x",
+    "t"
+   ],
+   "first": 0,
+   "ok": [
+    "Lena hat am Abend aus Freude mit Frau Adler im Garten gefeiert"
+   ],
+   "end": ".",
+   "why": {
+    "first": "Put Lena at the front.",
+    "v_2": "The verb hat goes in position 2.",
+    "t_end": "gefeiert goes right at the end.",
+    "mid": "Tekamolo: {e:am Abend} · {e:aus Freude} · {e:mit Frau Adler} · {e:im Garten}."
+   },
+   "react": [
+    "r10",
+    "r10b"
+   ],
+   "pic": "feier",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "stop": null,
+       "lockP": null,
+       "b0": null,
+       "b1": null,
+       "b2": null,
+       "b3": null,
+       "q0": {
+        "glow": 0
+       },
+       "q1": {
+        "glow": 0
+       },
+       "q2": {
+        "glow": 0
+       },
+       "q3": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "rain": {
+       "to": 0,
+       "dur": 0.2
+      }
+     },
+     {
+      "prop": {
+       "stop": {
+        "pic": "feier",
+        "x": -1.15,
+        "y": 1.88,
+        "d": 0.08,
+        "s": 0.74
+       }
+      }
+     },
+     {
+      "prop": {
+       "b0": {
+        "word": "am Abend",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b1": {
+        "word": "aus Freude",
+        "look": "paper",
+        "x": -0.12999999999999998,
+        "y": 0.85,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b2": {
+        "word": "mit Frau Adler",
+        "look": "paper",
+        "x": -0.35,
+        "y": 0.69,
+        "d": 0.06,
+        "s": 0.44
+       },
+       "b3": {
+        "word": "im Garten",
+        "look": "paper",
+        "x": -0.12999999999999998,
+        "y": 0.69,
+        "d": 0.06,
+        "s": 0.44
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "b0": {
+        "x": 0,
+        "y": 1.34,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b1": {
+        "x": 0.39999999999999997,
+        "y": 1.22,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b2": {
+        "x": 0.8,
+        "y": 1.34,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       },
+       "b3": {
+        "x": 1.2,
+        "y": 1.22,
+        "d": -1.14,
+        "s": 0.42,
+        "dur": 0.55
+       }
+      }
+     },
+     {
+      "prop": {
+       "q0": {
+        "glow": 1
+       },
+       "q1": {
+        "glow": 1
+       },
+       "q2": {
+        "glow": 1
+       },
+       "q3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "prop": {
+        "lockP": {
+         "thing": "schloss",
+         "x": 0.4,
+         "y": 1.42,
+         "d": -1.0999999999999999,
+         "s": 1.05,
+         "glow": 0.9
+        }
+       }
+      },
+      {
+       "sfx": "click"
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.3,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.12,
+         "dur": 0.14
+        },
+        "b2": {
+         "x": 0.06,
+         "dur": 0.14
+        },
+        "b3": {
+         "x": 0.24000000000000005,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.4,
+         "dur": 0.14
+        },
+        "b1": {
+         "x": -0.22000000000000003,
+         "dur": 0.14
+        },
+        "b2": {
+         "x": -0.040000000000000036,
+         "dur": 0.14
+        },
+        "b3": {
+         "x": 0.14,
+         "dur": 0.14
+        }
+       }
+      },
+      {
+       "wait": 0.14
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "b0": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        },
+        "b1": {
+         "y": 0.12,
+         "rot": 0.14,
+         "dur": 0.45
+        },
+        "b2": {
+         "y": 0.12,
+         "rot": -0.14,
+         "dur": 0.45
+        },
+        "b3": {
+         "y": 0.12,
+         "rot": 0.14,
+         "dur": 0.45
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "prop": {
+        "lockP": null
+       }
+      },
+      {
+       "move": {
+        "b0": {
+         "x": -0.35,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b1": {
+         "x": -0.12999999999999998,
+         "y": 0.85,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b2": {
+         "x": -0.35,
+         "y": 0.69,
+         "rot": 0,
+         "dur": 0.35
+        },
+        "b3": {
+         "x": -0.12999999999999998,
+         "y": 0.69,
+         "rot": 0,
+         "dur": 0.35
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "acts": [
+  {
+   "name": "The evening before the exam",
+   "cast": [
+    "lena",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.55,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -5.1,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       -2.1,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "eve": 1,
+       "done": 1,
+       "win": 0,
+       "wet": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "sh": {
+        "thing": "fachregal",
+        "x": 0.6,
+        "y": 0.85,
+        "d": -1.2,
+        "s": 1
+       },
+       "lk": {
+        "thing": "lernkarten",
+        "x": -1.15,
+        "y": 0.72,
+        "d": 0.08,
+        "s": 1
+       }
+      }
+     },
+     {
+      "set": {
+       "door": {
+        "to": 1,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "sfx": "creak"
+     },
+     {
+      "walk": {
+       "adler": -0.7
+      }
+     },
+     {
+      "cam": [
+       -0.15,
+       1,
+       1.8
+      ]
+     },
+     {
+      "cues": [
+       [
+        "neighbour",
+        {
+         "set": {
+          "door": {
+           "to": 0,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "neighbour",
+        {
+         "prop": {
+          "cup": {
+           "thing": "tasse",
+           "x": -0.95,
+           "y": 0.72,
+           "d": 0.09
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "turn": {
+       "adler": true
+      }
+     },
+     {
+      "face": {
+       "adler": "smile"
+      }
+     },
+     {
+      "line": {
+       "id": "d01",
+       "pic": "suppe"
+      }
+     }
+    ],
+    [
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "line": {
+       "id": "l01",
+       "pic": "studium"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "adler": "surprised"
+      }
+     },
+     {
+      "line": {
+       "id": "d02",
+       "pic": "regenschirm"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "lena": "smile"
+      }
+     },
+     {
+      "say": "l02"
+     }
+    ],
+    [
+     {
+      "cam": [
+       0.15,
+       1,
+       0.8
+      ]
+     },
+     {
+      "turn": {
+       "adler": false
+      }
+     },
+     {
+      "prop": {
+       "b0": {
+        "word": "morgen",
+        "look": "paper",
+        "x": -1.05,
+        "y": 1.55,
+        "d": 0.05,
+        "s": 0.46
+       },
+       "b1": {
+        "word": "wegen der Prüfung",
+        "look": "paper",
+        "x": -0.93,
+        "y": 1.47,
+        "d": 0.05,
+        "s": 0.46
+       },
+       "b2": {
+        "word": "mit dem Rad",
+        "look": "paper",
+        "x": -0.81,
+        "y": 1.3900000000000001,
+        "d": 0.05,
+        "s": 0.46
+       },
+       "b3": {
+        "word": "zur Uni",
+        "look": "paper",
+        "x": -0.6900000000000001,
+        "y": 1.31,
+        "d": 0.05,
+        "s": 0.46
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "cues": [
+       [
+        "when",
+        {
+         "move": {
+          "b0": {
+           "x": 0,
+           "y": 1.35,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "when",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "why",
+        {
+         "move": {
+          "b1": {
+           "x": 0.39999999999999997,
+           "y": 1.21,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "why",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "how",
+        {
+         "move": {
+          "b2": {
+           "x": 0.8,
+           "y": 1.35,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "how",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "where to",
+        {
+         "move": {
+          "b3": {
+           "x": 1.2,
+           "y": 1.21,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "where to",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "lena": "think"
+      }
+     },
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Four questions, four compartments",
+   "cast": [
+    "lena",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.55,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.78,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       0.25,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "eve": 1,
+       "done": 1,
+       "win": 0,
+       "wet": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "sh": {
+        "thing": "fachregal",
+        "x": 0.6,
+        "y": 0.85,
+        "d": -1.2,
+        "s": 1
+       },
+       "lk": {
+        "thing": "lernkarten",
+        "x": -1.15,
+        "y": 0.72,
+        "d": 0.08,
+        "s": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "q0": {
+        "word": "wann?",
+        "look": "paper",
+        "x": 0,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": false
+       },
+       "q1": {
+        "word": "warum?",
+        "look": "paper",
+        "x": 0.39999999999999997,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": false
+       },
+       "q2": {
+        "word": "wie?",
+        "look": "paper",
+        "x": 0.8,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": false
+       },
+       "q3": {
+        "word": "wo?",
+        "look": "paper",
+        "x": 1.2,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": false
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "first the time",
+        {
+         "prop": {
+          "q0": {
+           "show": true,
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "first the time",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "then the reason",
+        {
+         "prop": {
+          "q0": {
+           "glow": 0
+          },
+          "q1": {
+           "show": true,
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "then the reason",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "then the manner",
+        {
+         "prop": {
+          "q1": {
+           "glow": 0
+          },
+          "q2": {
+           "show": true,
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "then the manner",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "last the place",
+        {
+         "prop": {
+          "q2": {
+           "glow": 0
+          },
+          "q3": {
+           "show": true,
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "last the place",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "q3": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "temporal",
+        {
+         "prop": {
+          "q0": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "kausal",
+        {
+         "prop": {
+          "q0": {
+           "glow": 0
+          },
+          "q1": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "modal",
+        {
+         "prop": {
+          "q1": {
+           "glow": 0
+          },
+          "q2": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "lokal",
+        {
+         "prop": {
+          "q2": {
+           "glow": 0
+          },
+          "q3": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "tekamolo",
+        {
+         "prop": {
+          "q0": {
+           "glow": 1
+          },
+          "q1": {
+           "glow": 1
+          },
+          "q2": {
+           "glow": 1
+          },
+          "q3": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "q0": {
+        "glow": 0
+       },
+       "q1": {
+        "glow": 0
+       },
+       "q2": {
+        "glow": 0
+       },
+       "q3": {
+        "glow": 0
+       },
+       "gl": {
+        "pic": "glatteis",
+        "x": -0.35,
+        "y": 1.9,
+        "d": 0.06,
+        "s": 0.78
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "heute früh",
+        {
+         "prop": {
+          "i0": {
+           "word": "heute früh",
+           "look": "paper",
+           "x": -0.45,
+           "y": 1.35,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "heute früh",
+        {
+         "move": {
+          "i0": {
+           "x": 0,
+           "y": 1.35,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "heute früh",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "wegen des Glatteises",
+        {
+         "prop": {
+          "i1": {
+           "word": "wegen des Glatteises",
+           "look": "paper",
+           "x": -0.45,
+           "y": 1.25,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "wegen des Glatteises",
+        {
+         "move": {
+          "i1": {
+           "x": 0.39999999999999997,
+           "y": 1.21,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "wegen des Glatteises",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "zu Fuß",
+        {
+         "prop": {
+          "i2": {
+           "word": "zu Fuß",
+           "look": "paper",
+           "x": -0.45,
+           "y": 1.35,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "zu Fuß",
+        {
+         "move": {
+          "i2": {
+           "x": 0.8,
+           "y": 1.35,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "zu Fuß",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "ins Büro",
+        {
+         "prop": {
+          "i3": {
+           "word": "ins Büro",
+           "look": "paper",
+           "x": -0.45,
+           "y": 1.25,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "ins Büro",
+        {
+         "move": {
+          "i3": {
+           "x": 1.2,
+           "y": 1.21,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "ins Büro",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "d03"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "gl": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "reason",
+        {
+         "prop": {
+          "q1": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e07"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "q1": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "manner",
+        {
+         "prop": {
+          "q2": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "q2": {
+        "glow": 0
+       },
+       "i0": null,
+       "i1": null,
+       "i2": null,
+       "i3": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "seit Wochen",
+        {
+         "prop": {
+          "s0": {
+           "word": "seit Wochen",
+           "look": "paper",
+           "x": -1,
+           "y": 1.4,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "seit Wochen",
+        {
+         "move": {
+          "s0": {
+           "x": 0,
+           "y": 1.35,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "seit Wochen",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "für die Prüfung",
+        {
+         "prop": {
+          "s1": {
+           "word": "für die Prüfung",
+           "look": "paper",
+           "x": -1,
+           "y": 1.3,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "für die Prüfung",
+        {
+         "move": {
+          "s1": {
+           "x": 0.39999999999999997,
+           "y": 1.21,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "für die Prüfung",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "mit meiner Freundin",
+        {
+         "prop": {
+          "s2": {
+           "word": "mit meiner Freundin",
+           "look": "paper",
+           "x": -1,
+           "y": 1.4,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "mit meiner Freundin",
+        {
+         "move": {
+          "s2": {
+           "x": 0.8,
+           "y": 1.35,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "mit meiner Freundin",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "in der Bibliothek",
+        {
+         "prop": {
+          "s3": {
+           "word": "in der Bibliothek",
+           "look": "paper",
+           "x": -1,
+           "y": 1.3,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "in der Bibliothek",
+        {
+         "move": {
+          "s3": {
+           "x": 1.2,
+           "y": 1.21,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "in der Bibliothek",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "l03",
+       "pic": "studium",
+       "strip": "s_lerne"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "s0": null,
+       "s1": null,
+       "s2": null,
+       "s3": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "beim Training",
+        {
+         "prop": {
+          "bt": {
+           "word": "beim Training",
+           "look": "paper",
+           "x": 0.6,
+           "y": 1.38,
+           "d": -1.14,
+           "s": 0.52
+          },
+          "bt0": {
+           "word": "beim Training",
+           "look": "paper",
+           "x": 0.6,
+           "y": 1.38,
+           "d": -1.14,
+           "s": 0.48,
+           "alpha": 0.45,
+           "show": false
+          },
+          "bt3": {
+           "word": "beim Training",
+           "look": "paper",
+           "x": 0.6,
+           "y": 1.38,
+           "d": -1.14,
+           "s": 0.48,
+           "alpha": 0.45,
+           "show": false
+          }
+         }
+        }
+       ],
+       [
+        "when",
+        {
+         "prop": {
+          "bt0": {
+           "show": true
+          },
+          "q0": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "when",
+        {
+         "move": {
+          "bt0": {
+           "x": 0,
+           "y": 1.3,
+           "dur": 0.55
+          }
+         }
+        }
+       ],
+       [
+        "where",
+        {
+         "prop": {
+          "bt3": {
+           "show": true
+          },
+          "q3": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "where",
+        {
+         "move": {
+          "bt3": {
+           "x": 1.2,
+           "y": 1.3,
+           "dur": 0.55
+          }
+         }
+        }
+       ],
+       [
+        "no problem",
+        {
+         "move": {
+          "bt0": {
+           "x": 0.6,
+           "y": 1.38,
+           "dur": 0.45
+          },
+          "bt3": {
+           "x": 0.6,
+           "y": 1.38,
+           "dur": 0.45
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "bt0",
+       "bt3"
+      ]
+     },
+     {
+      "prop": {
+       "q0": {
+        "glow": 0
+       },
+       "q3": {
+        "glow": 0
+       },
+       "bt": {
+        "glow": 0.8
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     }
+    ]
+   ]
+  },
+  {
+   "name": "What can move, and what never can",
+   "cast": [
+    "lena",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.55,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.78,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       0.15,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "eve": 1,
+       "done": 1,
+       "win": 0,
+       "wet": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "sh": {
+        "thing": "fachregal",
+        "x": 0.6,
+        "y": 0.85,
+        "d": -1.2,
+        "s": 1
+       },
+       "lk": {
+        "thing": "lernkarten",
+        "x": -1.15,
+        "y": 0.72,
+        "d": 0.08,
+        "s": 1
+       },
+       "q0": {
+        "word": "wann?",
+        "look": "paper",
+        "x": 0,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": true
+       },
+       "q1": {
+        "word": "warum?",
+        "look": "paper",
+        "x": 0.39999999999999997,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": true
+       },
+       "q2": {
+        "word": "wie?",
+        "look": "paper",
+        "x": 0.8,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": true
+       },
+       "q3": {
+        "word": "wo?",
+        "look": "paper",
+        "x": 1.2,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "b0": {
+        "word": "morgen",
+        "look": "paper",
+        "x": 0,
+        "y": 1.35,
+        "d": -1.14,
+        "s": 0.44
+       },
+       "b1": {
+        "word": "wegen der Prüfung",
+        "look": "paper",
+        "x": 0.39999999999999997,
+        "y": 1.21,
+        "d": -1.14,
+        "s": 0.44
+       },
+       "b2": {
+        "word": "mit dem Rad",
+        "look": "paper",
+        "x": 0.8,
+        "y": 1.35,
+        "d": -1.14,
+        "s": 0.44
+       },
+       "b3": {
+        "word": "zur Uni",
+        "look": "paper",
+        "x": 1.2,
+        "y": 1.21,
+        "d": -1.14,
+        "s": 0.44
+       },
+       "vb": {
+        "word": "{v:fahre}",
+        "look": "paper",
+        "x": -0.58,
+        "y": 0.88,
+        "d": 0.06,
+        "s": 0.56
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "position one",
+        {
+         "trig": {
+          "lena": "pull"
+         }
+        }
+       ],
+       [
+        "position one",
+        {
+         "move": {
+          "b0": {
+           "x": -1.08,
+           "y": 0.88,
+           "d": 0.06,
+           "s": 0.56,
+           "dur": 0.65,
+           "arc": 0.25
+          }
+         }
+        }
+       ],
+       [
+        "position one",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "turn": {
+       "adler": true
+      }
+     },
+     {
+      "line": {
+       "id": "d04",
+       "pic": "bus"
+      }
+     }
+    ],
+    [
+     {
+      "turn": {
+       "adler": false
+      }
+     },
+     {
+      "cam": [
+       0.35,
+       1,
+       0.7
+      ]
+     },
+     {
+      "prop": {
+       "vb": null,
+       "b0": {
+        "word": "morgen",
+        "look": "paper",
+        "x": 0,
+        "y": 1.35,
+        "d": -1.14,
+        "s": 0.44
+       },
+       "b1": {
+        "word": "wegen der Baustelle",
+        "look": "paper",
+        "x": 0.39999999999999997,
+        "y": 1.21,
+        "d": -1.14,
+        "s": 0.44
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Baustelle",
+        {
+         "move": {
+          "b1": {
+           "x": 1.7,
+           "y": 1.28,
+           "s": 0.48,
+           "glow": 1,
+           "dur": 0.65,
+           "arc": 0.2
+          }
+         }
+        }
+       ],
+       [
+        "Baustelle",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l04"
+     }
+    ],
+    [
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "cam": [
+       0.25,
+       1,
+       0.6
+      ]
+     },
+     {
+      "prop": {
+       "b0": null,
+       "b1": null,
+       "b2": null,
+       "b3": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "am Freitag",
+        {
+         "prop": {
+          "f0": {
+           "word": "am Freitag",
+           "look": "paper",
+           "x": 0,
+           "y": 1.35,
+           "d": -1.14,
+           "s": 0.48
+          }
+         }
+        }
+       ],
+       [
+        "am Freitag",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "im Park",
+        {
+         "prop": {
+          "f3": {
+           "word": "im Park",
+           "look": "paper",
+           "x": 1.2,
+           "y": 1.21,
+           "d": -1.14,
+           "s": 0.48
+          }
+         }
+        }
+       ],
+       [
+        "im Park",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "d05",
+       "pic": "feier"
+      }
+     }
+    ],
+    [
+     {
+      "move": {
+       "f3": {
+        "x": 0.18,
+        "y": 1.32,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 0.45
+     },
+     {
+      "prop": {
+       "lock": {
+        "thing": "schloss",
+        "x": 0.2,
+        "y": 1.42,
+        "d": -1.1099999999999999,
+        "s": 1.15,
+        "glow": 0.9
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "f3": {
+        "x": 1.2,
+        "y": 1.21,
+        "dur": 0.55,
+        "arc": 0.22
+       }
+      }
+     },
+     {
+      "sfx": "slip"
+     },
+     {
+      "wait": 0.55
+     },
+     {
+      "cues": [
+       [
+        "limit",
+        {
+         "prop": {
+          "lock": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "sounds wrong",
+        {
+         "move": {
+          "f3": {
+           "rot": 0.08,
+           "dur": 0.15
+          }
+         }
+        }
+       ],
+       [
+        "sounds wrong",
+        {
+         "move": {
+          "f3": {
+           "rot": 0,
+           "dur": 0.2
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "lock"
+      ]
+     },
+     {
+      "prop": {
+       "f0": null,
+       "f3": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "dir",
+        {
+         "prop": {
+          "pr": {
+           "word": "{d:dir}",
+           "look": "paper",
+           "x": -0.35,
+           "y": 1.3,
+           "d": -1.14,
+           "s": 0.54,
+           "glow": 0.9
+          }
+         }
+        }
+       ],
+       [
+        "dir",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "morgen früh",
+        {
+         "prop": {
+          "d0": {
+           "word": "morgen früh",
+           "look": "paper",
+           "x": 0,
+           "y": 1.35,
+           "d": -1.14,
+           "s": 0.44
+          }
+         }
+        }
+       ],
+       [
+        "morgen früh",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "zur Sicherheit",
+        {
+         "prop": {
+          "d1": {
+           "word": "zur Sicherheit",
+           "look": "paper",
+           "x": 0.39999999999999997,
+           "y": 1.21,
+           "d": -1.14,
+           "s": 0.44
+          }
+         }
+        }
+       ],
+       [
+        "zur Sicherheit",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "d06",
+       "pic": "regenschirm"
+      }
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "dir",
+        {
+         "prop": {
+          "pr": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e13"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Several times, several places",
+   "cast": [
+    "lena",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.55,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.7,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       -0.1,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "eve": 1,
+       "done": 1,
+       "win": 0,
+       "wet": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "sh": {
+        "thing": "fachregal",
+        "x": 0.6,
+        "y": 0.85,
+        "d": -1.2,
+        "s": 1
+       },
+       "lk": {
+        "thing": "lernkarten",
+        "x": -1.15,
+        "y": 0.72,
+        "d": 0.08,
+        "s": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "sh": null,
+       "kal": {
+        "thing": "kalender",
+        "x": 0.2,
+        "y": 1.95,
+        "d": -1.4,
+        "s": 1.15
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "morgen",
+        {
+         "prop": {
+          "t0": {
+           "word": "morgen",
+           "look": "paper",
+           "x": 0.15,
+           "y": 1.42,
+           "d": 0.05,
+           "s": 0.72
+          }
+         }
+        }
+       ],
+       [
+        "morgen",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "Vormittag",
+        {
+         "prop": {
+          "t1": {
+           "word": "Vormittag",
+           "look": "paper",
+           "x": 0.68,
+           "y": 1.42,
+           "d": 0.05,
+           "s": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Vormittag",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "um neun Uhr",
+        {
+         "prop": {
+          "t2": {
+           "word": "um neun Uhr",
+           "look": "paper",
+           "x": 1.22,
+           "y": 1.42,
+           "d": 0.05,
+           "s": 0.48
+          }
+         }
+        }
+       ],
+       [
+        "um neun Uhr",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l05"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "zoom",
+        {
+         "prop": {
+          "kal": {
+           "glow": 0.9
+          }
+         }
+        }
+       ],
+       [
+        "the clock",
+        {
+         "prop": {
+          "kal": {
+           "glow": 0
+          },
+          "uhr": {
+           "thing": "wanduhr",
+           "x": 0.85,
+           "y": 1.95,
+           "d": -1.4,
+           "s": 0.9,
+           "glow": 0.9
+          }
+         }
+        }
+       ],
+       [
+        "the clock",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "t0": null,
+       "t1": null,
+       "t2": null,
+       "uhr": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "im Juni",
+        {
+         "prop": {
+          "j0": {
+           "word": "im Juni",
+           "look": "paper",
+           "x": 0,
+           "y": 1.38,
+           "d": 0.05,
+           "s": 0.72
+          }
+         }
+        }
+       ],
+       [
+        "an einem Montag",
+        {
+         "prop": {
+          "j1": {
+           "word": "an einem Montag",
+           "look": "paper",
+           "x": 0.58,
+           "y": 1.38,
+           "d": 0.05,
+           "s": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "morgens",
+        {
+         "prop": {
+          "j2": {
+           "word": "morgens",
+           "look": "paper",
+           "x": 1.15,
+           "y": 1.38,
+           "d": 0.05,
+           "s": 0.52
+          }
+         }
+        }
+       ],
+       [
+        "um acht",
+        {
+         "prop": {
+          "j3": {
+           "word": "um acht",
+           "look": "paper",
+           "x": 1.55,
+           "y": 1.38,
+           "d": 0.05,
+           "s": 0.44
+          },
+          "uhr": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "d07"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "j0": null,
+       "j1": null,
+       "j2": null,
+       "j3": null,
+       "kal": null,
+       "uhr": null,
+       "zp": {
+        "pic": "pruefung",
+        "tone": "sepia",
+        "x": 0.45,
+        "y": 1.55,
+        "d": 0.08,
+        "s": 0.98
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "alten Schloss",
+        {
+         "prop": {
+          "zp": {
+           "tone": null
+          }
+         }
+        }
+       ],
+       [
+        "alten Schloss",
+        {
+         "morph": {
+          "zp": {
+           "to": "schlossberg"
+          }
+         }
+        }
+       ],
+       [
+        "Heidelberg",
+        {
+         "morph": {
+          "zp": {
+           "to": "karte"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "d08"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "other way round",
+        {
+         "prop": {
+          "zp": {
+           "glow": 0.8
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "zp": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "Raum 214",
+        {
+         "prop": {
+          "r0": {
+           "word": "in Raum 214",
+           "look": "paper",
+           "x": 0,
+           "y": 1.35,
+           "d": 0.05,
+           "s": 0.48
+          }
+         }
+        }
+       ],
+       [
+        "Raum 214",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "zweiten Stock",
+        {
+         "prop": {
+          "r1": {
+           "word": "im zweiten Stock",
+           "look": "paper",
+           "x": 0.58,
+           "y": 1.35,
+           "d": 0.05,
+           "s": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "zweiten Stock",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "Hauptgebäude",
+        {
+         "prop": {
+          "r2": {
+           "word": "im Hauptgebäude",
+           "look": "paper",
+           "x": 1.25,
+           "y": 1.35,
+           "d": 0.05,
+           "s": 0.72
+          }
+         }
+        }
+       ],
+       [
+        "Hauptgebäude",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l06"
+     }
+    ],
+    [
+     {
+      "say": "e16"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Tips & typical mistakes",
+   "cast": [
+    "lena",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.55,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.78,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0.2,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "eve": 1,
+       "done": 1,
+       "win": 0,
+       "wet": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "sh": {
+        "thing": "fachregal",
+        "x": 0.6,
+        "y": 0.85,
+        "d": -1.2,
+        "s": 1
+       },
+       "lk": {
+        "thing": "lernkarten",
+        "x": -1.15,
+        "y": 0.72,
+        "d": 0.08,
+        "s": 1
+       },
+       "q0": {
+        "word": "wann?",
+        "look": "paper",
+        "x": 0,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": true
+       },
+       "q1": {
+        "word": "warum?",
+        "look": "paper",
+        "x": 0.39999999999999997,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": true
+       },
+       "q2": {
+        "word": "wie?",
+        "look": "paper",
+        "x": 0.8,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": true
+       },
+       "q3": {
+        "word": "wo?",
+        "look": "paper",
+        "x": 1.2,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": true
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "sad"
+      }
+     },
+     {
+      "trig": {
+       "lena": "pull"
+      }
+     },
+     {
+      "cues": [
+       [
+        "in der Mensa",
+        {
+         "prop": {
+          "e_lo": {
+           "word": "in der Mensa",
+           "look": "paper",
+           "x": 0,
+           "y": 1.32,
+           "d": -1.14,
+           "s": 0.48
+          }
+         }
+        }
+       ],
+       [
+        "morgen",
+        {
+         "prop": {
+          "e_t1": {
+           "word": "morgen",
+           "look": "paper",
+           "x": 0.55,
+           "y": 1.36,
+           "d": -1.14,
+           "s": 0.45
+          }
+         }
+        }
+       ],
+       [
+        "um zwölf",
+        {
+         "prop": {
+          "e_t2": {
+           "word": "um zwölf",
+           "look": "paper",
+           "x": 0.98,
+           "y": 1.22,
+           "d": -1.14,
+           "s": 0.45
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l07"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "lk2": {
+        "thing": "schloss",
+        "x": 0.25,
+        "y": 1.45,
+        "d": -1.1099999999999999,
+        "s": 1.1,
+        "glow": 0.9
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "cues": [
+       [
+        "mistake",
+        {
+         "move": {
+          "e_lo": {
+           "rot": 0.09,
+           "dur": 0.15
+          }
+         }
+        }
+       ],
+       [
+        "mistake",
+        {
+         "sfx": "slip"
+        }
+       ],
+       [
+        "The right way",
+        {
+         "move": {
+          "e_t1": {
+           "x": 0,
+           "y": 1.38,
+           "dur": 0.6
+          },
+          "e_t2": {
+           "x": 0,
+           "y": 1.18,
+           "dur": 0.6
+          },
+          "e_lo": {
+           "x": 1.2,
+           "y": 1.21,
+           "rot": 0,
+           "dur": 0.65,
+           "arc": 0.26
+          }
+         }
+        }
+       ],
+       [
+        "The right way",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e17"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "lk2"
+      ]
+     },
+     {
+      "face": {
+       "lena": "smile"
+      }
+     },
+     {
+      "line": {
+       "id": "l08",
+       "pic": "essen"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "e_t1": null,
+       "e_t2": null,
+       "e_lo": null
+      }
+     },
+     {
+      "trig": {
+       "lena": "pull"
+      }
+     },
+     {
+      "cues": [
+       [
+        "auf dem Markt",
+        {
+         "prop": {
+          "m_lo": {
+           "word": "auf dem Markt",
+           "look": "paper",
+           "x": 1.2,
+           "y": 1.21,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "seit Jahren",
+        {
+         "prop": {
+          "m_te": {
+           "word": "seit Jahren",
+           "look": "paper",
+           "x": 1.62,
+           "y": 1.28,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "seit Jahren",
+        {
+         "sfx": "slip"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l09"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "towards the front",
+        {
+         "move": {
+          "m_te": {
+           "x": 0,
+           "y": 1.35,
+           "dur": 0.65,
+           "arc": 0.26
+          }
+         }
+        }
+       ],
+       [
+        "towards the front",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "m_lo": null,
+       "m_te": null,
+       "s_t": {
+        "word": "mittags",
+        "look": "paper",
+        "x": 0,
+        "y": 1.35,
+        "d": -1.14,
+        "s": 0.46
+       },
+       "s_p": {
+        "word": "{e:sich}",
+        "look": "paper",
+        "x": 0.55,
+        "y": 1.3,
+        "d": -1.14,
+        "s": 0.5
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "sich",
+        {
+         "move": {
+          "s_p": {
+           "x": -0.36,
+           "y": 1.3,
+           "glow": 1,
+           "dur": 0.55,
+           "arc": 0.2
+          }
+         }
+        }
+       ],
+       [
+        "sich",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e19"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [
+    "lena",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.55,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.7,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "cam": [
+       0.15,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "eve": 1,
+       "done": 1,
+       "win": 0,
+       "wet": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "lk": {
+        "thing": "lernkarten",
+        "x": -1.15,
+        "y": 0.72,
+        "d": 0.08,
+        "s": 1
+       },
+       "pc": {
+        "pic": "hafenstadt",
+        "x": 3.6,
+        "y": 1.48,
+        "d": 0.1,
+        "s": 1.02
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "tekamolo",
+        {
+         "move": {
+          "pc": {
+           "x": 0.25,
+           "y": 1.48,
+           "dur": 0.75
+          }
+         }
+        }
+       ],
+       [
+        "tekamolo",
+        {
+         "prop": {
+          "tk": {
+           "word": "{e:TEKAMOLO}",
+           "look": "paper",
+           "x": 0.25,
+           "y": 0.86,
+           "d": 0.12,
+           "s": 0.78
+          }
+         }
+        }
+       ],
+       [
+        "zoom in",
+        {
+         "prop": {
+          "zc": {
+           "thing": "wanduhr",
+           "x": 1.28,
+           "y": 1.56,
+           "d": 0.1,
+           "s": 0.82,
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "zoom in",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "zoom out",
+        {
+         "prop": {
+          "zc": {
+           "glow": 0
+          },
+          "zm": {
+           "pic": "karte",
+           "x": 1.28,
+           "y": 0.88,
+           "d": 0.1,
+           "s": 0.62
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e20"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Summary",
+   "cast": [
+    "lena",
+    "adler"
+   ],
+   "set": "dorf",
+   "beats": [
+    [
+     {
+      "place": {
+       "adler": {
+        "x": -2.1,
+        "d": -0.15,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -3.8,
+        "d": 0.08,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "tint": {
+       "tone": "none",
+       "dur": 0.1
+      }
+     },
+     {
+      "cam": [
+       -0.5,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "bike": {
+        "thing": "fahrrad",
+        "x": -3.8,
+        "y": 0,
+        "d": 0.1
+       }
+      }
+     },
+     {
+      "ride": {
+       "lena": "bike"
+      }
+     },
+     {
+      "face": {
+       "adler": "smile",
+       "lena": "happy"
+      }
+     },
+     {
+      "trig": {
+       "adler": "wave"
+      }
+     },
+     {
+      "move": {
+       "bike": {
+        "x": 2.8,
+        "dur": 9.5
+       }
+      }
+     },
+     {
+      "say": "e21"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus tip",
+   "cast": [
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "adler": {
+        "x": -1.05,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0.15,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "eve": 0,
+       "done": 1,
+       "win": 0,
+       "wet": 0,
+       "door": 0
+      }
+     },
+     {
+      "prop": {
+       "sh": {
+        "thing": "fachregal",
+        "x": 0.6,
+        "y": 0.85,
+        "d": -1.2,
+        "s": 1
+       },
+       "q0": {
+        "word": "wann?",
+        "look": "paper",
+        "x": 0,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": true
+       },
+       "q1": {
+        "word": "warum?",
+        "look": "paper",
+        "x": 0.39999999999999997,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": true
+       },
+       "q2": {
+        "word": "wie?",
+        "look": "paper",
+        "x": 0.8,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": true
+       },
+       "q3": {
+        "word": "wo?",
+        "look": "paper",
+        "x": 1.2,
+        "y": 1.82,
+        "d": -1.16,
+        "s": 0.5,
+        "show": true
+       },
+       "rad": {
+        "thing": "radio",
+        "x": -0.5,
+        "y": 0.75,
+        "d": 0.06,
+        "s": 1.1
+       }
+      }
+     },
+     {
+      "trig": {
+       "adler": "point"
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "rad": {
+        "glow": 0.85
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Am Sonntagabend",
+        {
+         "prop": {
+          "n0": {
+           "word": "Am Sonntagabend",
+           "look": "paper",
+           "x": -0.4,
+           "y": 1.1,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "Am Sonntagabend",
+        {
+         "move": {
+          "n0": {
+           "x": 0,
+           "y": 1.35,
+           "d": -1.14,
+           "s": 0.44,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Am Sonntagabend",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "Wohnhaus",
+        {
+         "prop": {
+          "nl0": {
+           "word": "in einem Wohnhaus",
+           "look": "paper",
+           "x": -0.4,
+           "y": 1.1,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "Wohnhaus",
+        {
+         "move": {
+          "nl0": {
+           "x": 1.2,
+           "y": 1.42,
+           "d": -1.14,
+           "s": 0.42,
+           "dur": 0.55
+          }
+         }
+        }
+       ],
+       [
+        "Wohnhaus",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "Altstadt",
+        {
+         "prop": {
+          "nl1": {
+           "word": "in der Altstadt",
+           "look": "paper",
+           "x": -0.4,
+           "y": 1.1,
+           "d": -1.14,
+           "s": 0.46
+          }
+         }
+        }
+       ],
+       [
+        "Altstadt",
+        {
+         "move": {
+          "nl1": {
+           "x": 1.2,
+           "y": 1.24,
+           "d": -1.14,
+           "s": 0.42,
+           "dur": 0.55
+          }
+         }
+        }
+       ],
+       [
+        "Köln",
+        {
+         "prop": {
+          "nl2": {
+           "word": "von Köln",
+           "look": "paper",
+           "x": -0.4,
+           "y": 1.1,
+           "d": -1.14,
+           "s": 0.46
+          },
+          "nk": {
+           "pic": "karte",
+           "x": 1.38,
+           "y": 1.98,
+           "d": -0.9,
+           "s": 0.62
+          }
+         }
+        }
+       ],
+       [
+        "Köln",
+        {
+         "move": {
+          "nl2": {
+           "x": 1.2,
+           "y": 1.08,
+           "d": -1.14,
+           "s": 0.42,
+           "dur": 0.55
+          }
+         }
+        }
+       ],
+       [
+        "Köln",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e22"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Keep practising",
+   "cast": [
+    "lena"
+   ],
+   "set": "dorf",
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -2.2,
+        "d": 0.08,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.35,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "bike": {
+        "thing": "fahrrad",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.1
+       }
+      }
+     },
+     {
+      "ride": {
+       "lena": "bike"
+      }
+     },
+     {
+      "move": {
+       "bike": {
+        "x": -0.75,
+        "dur": 1.6
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        1.65,
+        {
+         "ride": {
+          "lena": null
+         }
+        }
+       ],
+       [
+        1.7,
+        {
+         "walk": {
+          "lena": -1.35
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e23"
+     }
+    ],
+    [
+     {
+      "face": {
+       "lena": "laugh"
+      }
+     },
+     {
+      "prop": {
+       "sky": {
+        "thing": "fachregal",
+        "x": 0.35,
+        "y": 1.52,
+        "d": -0.9,
+        "s": 0.66,
+        "alpha": 0.7,
+        "glow": 1
+       },
+       "sl0": {
+        "word": "wann?",
+        "look": "slot",
+        "x": -0.046,
+        "y": 1.82,
+        "d": -0.88,
+        "w": 0.22,
+        "s": 0.7
+       },
+       "sl1": {
+        "word": "warum?",
+        "look": "slot",
+        "x": 0.218,
+        "y": 1.82,
+        "d": -0.88,
+        "w": 0.22,
+        "s": 0.7
+       },
+       "sl2": {
+        "word": "wie?",
+        "look": "slot",
+        "x": 0.482,
+        "y": 1.82,
+        "d": -0.88,
+        "w": 0.22,
+        "s": 0.7
+       },
+       "sl3": {
+        "word": "wo?",
+        "look": "slot",
+        "x": 0.746,
+        "y": 1.82,
+        "d": -0.88,
+        "w": 0.22,
+        "s": 0.7
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Play along",
+        {
+         "trig": {
+          "lena": "wave"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e24"
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "wohnung",
+ "sets": [
+  "dorf"
+ ],
+ "cast": [
+  "lena",
+  "adler"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "eve": 1,
+  "done": 1,
+  "win": 0,
+  "wet": 0,
+  "door": 0
+ },
+ "camStart": -0.15,
+ "filmStart": [
+  {
+   "place": {
+    "lena": {
+     "x": -1.55,
+     "d": 0.02,
+     "left": false,
+     "show": true
+    },
+    "adler": {
+     "x": -0.7,
+     "d": 0,
+     "left": true,
+     "show": true
+    }
+   }
+  },
+  {
+   "sit": {
+    "lena": true
+   }
+  },
+  {
+   "prop": {
+    "sh": {
+     "thing": "fachregal",
+     "x": 0.6,
+     "y": 0.85,
+     "d": -1.2,
+     "s": 1
+    },
+    "lk": {
+     "thing": "lernkarten",
+     "x": -1.15,
+     "y": 0.72,
+     "d": 0.08,
+     "s": 1
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "lena",
+   "adler"
+  ],
+  "start": [
+   {
+    "place": {
+     "lena": {
+      "x": -1.55,
+      "d": 0,
+      "left": false,
+      "show": true
+     },
+     "adler": {
+      "x": -0.78,
+      "d": 0,
+      "left": false,
+      "show": true
+     }
+    }
+   },
+   {
+    "cam": [
+     0.15,
+     1,
+     0.8
+    ]
+   },
+   {
+    "set": {
+     "eve": 0,
+     "done": 1,
+     "win": 0,
+     "wet": 0,
+     "door": 0
+    }
+   },
+   {
+    "prop": {
+     "sh": {
+      "thing": "fachregal",
+      "x": 0.6,
+      "y": 0.85,
+      "d": -1.2,
+      "s": 1
+     },
+     "q0": {
+      "word": "wann?",
+      "look": "paper",
+      "x": 0,
+      "y": 1.82,
+      "d": -1.16,
+      "s": 0.5,
+      "show": true
+     },
+     "q1": {
+      "word": "warum?",
+      "look": "paper",
+      "x": 0.39999999999999997,
+      "y": 1.82,
+      "d": -1.16,
+      "s": 0.5,
+      "show": true
+     },
+     "q2": {
+      "word": "wie?",
+      "look": "paper",
+      "x": 0.8,
+      "y": 1.82,
+      "d": -1.16,
+      "s": 0.5,
+      "show": true
+     },
+     "q3": {
+      "word": "wo?",
+      "look": "paper",
+      "x": 1.2,
+      "y": 1.82,
+      "d": -1.16,
+      "s": 0.5,
+      "show": true
+     }
+    }
+   },
+   {
+    "face": {
+     "adler": "smile",
+     "lena": "happy"
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "parts": {},
+  "ask": {
+   "who": "adler",
+   "frame": [
+    "lena",
+    "adler"
+   ]
+  },
+  "right": {
+   "*": {
+    "laugh": [
+     "lena"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "bubble": true,
+    "hold": 1.6
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "adler",
+    "say": []
+   }
+  },
+  "afterMiss": 1.8,
+  "end": [
+   {
+    "prop": {
+     "stop": null,
+     "lockP": null,
+     "b0": null,
+     "b1": null,
+     "b2": null,
+     "b3": null,
+     "q0": {
+      "glow": 0
+     },
+     "q1": {
+      "glow": 0
+     },
+     "q2": {
+      "glow": 0
+     },
+     "q3": {
+      "glow": 0
+     }
+    }
+   },
+   {
+    "rain": {
+     "to": 0,
+     "dur": 0.2
+    }
+   },
+   {
+    "set": {
+     "eve": {
+      "to": 1,
+      "dur": 0.9
+     }
+    }
+   },
+   {
+    "turn": {
+     "adler": true
+    }
+   },
+   {
+    "cam": [
+     -0.1,
+     1,
+     1
+    ]
+   },
+   {
+    "prop": {
+     "cert": {
+      "word": "{e:Zertifikat}",
+      "look": "paper",
+      "on": "lena",
+      "x": 0.32,
+      "y": 1.05,
+      "d": 0.05,
+      "s": 0.68,
+      "glow": 0.8
+     },
+     "c1": {
+      "thing": "tasse",
+      "on": "lena",
+      "x": 0.22,
+      "y": 0.92,
+      "d": 0.06,
+      "s": 1.1
+     },
+     "c2": {
+      "thing": "tasse",
+      "on": "adler",
+      "x": 0.26,
+      "y": 0.96,
+      "d": 0.06,
+      "s": 1.1
+     },
+     "q0": {
+      "y": 2.02,
+      "glow": 1,
+      "bob": 0.03
+     },
+     "q1": {
+      "y": 2.08,
+      "glow": 1,
+      "bob": 0.03
+     },
+     "q2": {
+      "y": 2.02,
+      "glow": 1,
+      "bob": 0.03
+     },
+     "q3": {
+      "y": 2.08,
+      "glow": 1,
+      "bob": 0.03
+     }
+    }
+   },
+   {
+    "face": {
+     "lena": "laugh",
+     "adler": "laugh"
+    }
+   },
+   {
+    "trig": {
+     "lena": "cheer"
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

@@ -1,0 +1,5432 @@
+{
+ "chapter": 88,
+ "level": "B2",
+ "lang": "de",
+ "title": "Dativ und Akkusativ in der Satzmitte: Nomen und Pronomen",
+ "start": {
+  "title": "Der Leihladen",
+  "text": "Dativ und Akkusativ in der Satzmitte: Nomen und Pronomen. Hilf Anton im Leihladen mit den richtigen kurzen Antworten."
+ },
+ "lines": {
+  "e01": {
+   "who": "elisa",
+   "text": "Samstagmorgen. In einer Ecke seiner Werkstatt hat Anton einen kleinen Leihladen. Hier kann sich das ganze Dorf Werkzeug ausleihen. Opa Sepp kommt herein.",
+   "audio": "audio/e01.mp3",
+   "hash": "751bce6d3a9beae6"
+  },
+  "o01": {
+   "who": "opa",
+   "text": "Servus, Anton. Mein Enkel Max will ein Regal aufhängen. Leihst du {d:meinem Enkel} {a:deine Bohrmaschine}?",
+   "audio": "audio/o01.mp3",
+   "hash": "bb699be0a82742e9"
+  },
+  "a01": {
+   "who": "anton",
+   "text": "Klar, ich leihe {a:sie} {d:ihm}. Aber nur bis Montag.",
+   "audio": "audio/a01.mp3",
+   "hash": "dd252733816687b7"
+  },
+  "o02": {
+   "who": "opa",
+   "text": "Bis Montag? Das Regal hängt doch in zehn Minuten!",
+   "audio": "audio/o02.mp3",
+   "hash": "0233372a4756e9df"
+  },
+  "a02": {
+   "who": "anton",
+   "text": "Das sagen alle.",
+   "audio": "audio/a02.mp3",
+   "hash": "19def22d358af283"
+  },
+  "e02": {
+   "who": "elisa",
+   "text": "Hast du es gemerkt? Opa sagt: meinem Enkel deine Bohrmaschine. Zuerst der Dativ, dann der Akkusativ. Anton antwortet: sie ihm. Plötzlich ist es umgekehrt.",
+   "audio": "audio/e02.mp3",
+   "hash": "6d61e5c8e7e3964e"
+  },
+  "e03": {
+   "who": "elisa",
+   "text": "Das brauchst du jeden Tag, wenn jemand einem anderen etwas gibt, schickt oder zeigt. Auf der Post, im Laden, im Büro: Ich schicke {a:ihn} {d:Ihnen} morgen. Da musst du schnell wissen, was zuerst kommt. Und gerade in kurzen Antworten hörst du ständig zwei Pronomen hintereinander.",
+   "audio": "audio/e03.mp3",
+   "hash": "4c376e0e0bf6ece1"
+  },
+  "e04": {
+   "who": "elisa",
+   "text": "Eine Frage zum Nachdenken: Warum dreht sich die Reihenfolge um, sobald Nomen zu Pronomen werden? Und was passiert, wenn nur eins von beiden ein Pronomen ist?",
+   "audio": "audio/e04.mp3",
+   "hash": "d57a6d67b7af00bd"
+  },
+  "e05": {
+   "who": "elisa",
+   "text": "Fangen wir mit zwei Nomen an. Dann steht der Dativ vorn: Anton {v:leiht} {d:dem Enkel} {a:die Bohrmaschine}.",
+   "audio": "audio/e05.mp3",
+   "hash": "d37768dbfb27498a"
+  },
+  "e06": {
+   "who": "elisa",
+   "text": "Das kannst du dir gut vorstellen: Wer etwas bekommt, steht vorn, und dann kommt das, was er bekommt. Erst der Mensch, dann das Ding.",
+   "audio": "audio/e06.mp3",
+   "hash": "80b9bac67775ab25"
+  },
+  "o03": {
+   "who": "opa",
+   "text": "Und ich schenke {d:meiner Nachbarin} {a:einen Kuchen}. Als Dank fürs Blumengießen.",
+   "audio": "audio/o03.mp3",
+   "hash": "34295cffb1b4684e"
+  },
+  "e07": {
+   "who": "elisa",
+   "text": "Genauso: Anton {v:erklärt} {d:dem Jungen} {a:die Bohrmaschine}. Erst wer, dann was.",
+   "audio": "audio/e07.mp3",
+   "hash": "cb04a6c3b4dd29f7"
+  },
+  "e08": {
+   "who": "elisa",
+   "text": "Und jetzt wird ein Nomen zum Pronomen. Pronomen sind kurz, und man weiß schon, wer gemeint ist. Darum stehen sie vor jedem Nomen: Anton {v:leiht} {d:ihm} {a:die Bohrmaschine}.",
+   "audio": "audio/e08.mp3",
+   "hash": "92c23e2728f97cb7"
+  },
+  "e09": {
+   "who": "elisa",
+   "text": "Das gilt auch umgekehrt. Ist der Akkusativ das Pronomen, kommt er zuerst: Anton {v:leiht} {a:sie} {d:dem Enkel}. Der Kasus spielt keine Rolle. Das Pronomen gewinnt immer.",
+   "audio": "audio/e09.mp3",
+   "hash": "474a0777db193895"
+  },
+  "a03": {
+   "who": "anton",
+   "text": "Aber ich {v:gebe} {a:sie} {d:deinem Enkel} nur mit Schutzbrille.",
+   "audio": "audio/a03.mp3",
+   "hash": "e086499b89a149d8"
+  },
+  "e10": {
+   "who": "elisa",
+   "text": "Und wenn beide Pronomen sind? Dann dreht sich die Reihenfolge um: erst der Akkusativ, dann der Dativ. Anton {v:leiht} {a:sie} {d:ihm}. Das ist die Antwort auf unsere Frage vom Anfang. Stell dir die Pronomen als kleine, leichte Teile vor. Beide wollen nach links, und das Akkusativ-Pronomen ist einfach schneller.",
+   "audio": "audio/e10.mp3",
+   "hash": "5ab93e575f0f920b"
+  },
+  "e11": {
+   "who": "elisa",
+   "text": "Mit dem Subjekt dazu gilt bei Pronomen also: Nominativ, Akkusativ, Dativ. {n:Er} {v:leiht} {a:sie} {d:ihm}.",
+   "audio": "audio/e11.mp3",
+   "hash": "27e35b3b65d8c077"
+  },
+  "o04": {
+   "who": "opa",
+   "text": "Leihst du {d:mir} auch {a:die Leiter}?",
+   "audio": "audio/o04.mp3",
+   "hash": "a7b4dcf236528c18"
+  },
+  "a04": {
+   "who": "anton",
+   "text": "Na klar, ich leihe {a:sie} {d:dir}.",
+   "audio": "audio/a04.mp3",
+   "hash": "62b7c4aa6adbfbb2"
+  },
+  "e12": {
+   "who": "elisa",
+   "text": "Hör genau hin: Opa fragt mit mir, Anton antwortet mit dir. Leihst du mir die Leiter? Ja, ich leihe sie dir.",
+   "audio": "audio/e12.mp3",
+   "hash": "635155073ee1ab3f"
+  },
+  "e13": {
+   "who": "elisa",
+   "text": "Solche kurzen Antworten brauchst du ständig. Kaufst du den Kindern das Eis? Ja, ich kaufe {a:es} {d:ihnen}. Gibst du der Nachbarin den Schlüssel? Ja, ich gebe {a:ihn} {d:ihr}.",
+   "audio": "audio/e13.mp3",
+   "hash": "1aa862231c3c6235"
+  },
+  "e14": {
+   "who": "elisa",
+   "text": "Pronomen haben noch eine Eigenschaft. Sie rücken so weit nach links wie möglich: direkt hinter das Verb und das Subjekt. Also vor Zeitangaben und vor alle Nomen.",
+   "audio": "audio/e14.mp3",
+   "hash": "05e9f70a98db0e07"
+  },
+  "o05": {
+   "who": "opa",
+   "text": "Am Montag {v:bringt} Max {a:sie} {d:dir} {t:zurück}. Versprochen.",
+   "audio": "audio/o05.mp3",
+   "hash": "905957077db7dd20"
+  },
+  "e15": {
+   "who": "elisa",
+   "text": "Das gilt auch für mir, dir oder sich. Anton {v:wäscht} {d:sich} kurz die Hände. Und gestern {v:hat} Opa {d:sich} den Daumen {t:verletzt}.",
+   "audio": "audio/e15.mp3",
+   "hash": "b5b0dad17ce748ed"
+  },
+  "a05": {
+   "who": "anton",
+   "text": "Vielleicht {v:erkläre} ich {d:deinem Enkel} {a:die Maschine} lieber selbst.",
+   "audio": "audio/a05.mp3",
+   "hash": "09b4e62ff3ee7e46"
+  },
+  "e16": {
+   "who": "elisa",
+   "text": "Übrigens: Ist das Subjekt ein Nomen, dürfen die Pronomen sogar davor stehen: Am Montag {v:bringt} {d:dir} Max die Bohrmaschine {t:zurück}. Das ist auch richtig. Aber direkt hinter dem Subjekt bist du immer auf der sicheren Seite.",
+   "audio": "audio/e16.mp3",
+   "hash": "8002618bf5e44edf"
+  },
+  "o06": {
+   "who": "opa",
+   "text": "Gute Idee. Dann zeigst du {d:ihm} morgen im Hof auch gleich {a:den Schalter}.",
+   "audio": "audio/o06.mp3",
+   "hash": "eb2bd3a060897aa9"
+  },
+  "e17": {
+   "who": "elisa",
+   "text": "Kommen noch Zeit oder Ort dazu, ändert sich bei den Objekten nichts. Die Angaben verteilen sich drumherum, und der Dativ bleibt vor dem Akkusativ: Morgen {v:erklärt} Anton im Hof {d:dem Jungen} {a:die Bohrmaschine}.",
+   "audio": "audio/e17.mp3",
+   "hash": "9a1e1647b264fa32"
+  },
+  "o07": {
+   "who": "opa",
+   "text": "Ach, hast du auch einen Schraubenzieher?",
+   "audio": "audio/o07.mp3",
+   "hash": "b728c2bbbb644add"
+  },
+  "a06": {
+   "who": "anton",
+   "text": "Klar, ich gebe {d:dir} {a:einen}. Und Dübel? Ich gebe {d:dir} {a:welche}.",
+   "audio": "audio/a06.mp3",
+   "hash": "142bf299eb9283dd"
+  },
+  "e18": {
+   "who": "elisa",
+   "text": "Aufgepasst: Die Wörter es, sie oder ihn ersetzen ein bestimmtes Ding, zum Beispiel die Bohrmaschine. Für ein unbestimmtes Ding sagst du eins, einen oder welche. Diese Wörter verhalten sich wie Nomen. Sie stehen also hinter dem Dativpronomen: Ich {v:gebe} {d:dir} {a:einen}.",
+   "audio": "audio/e18.mp3",
+   "hash": "f4639808a1d43995"
+  },
+  "o08": {
+   "who": "opa",
+   "text": "Anton, Frau Huber braucht den Rasenmäher. Leihst du ihr ihn?",
+   "audio": "audio/o08.mp3",
+   "hash": "9a04b494d27acbb8"
+  },
+  "e19": {
+   "who": "elisa",
+   "text": "Fast, Opa. Bei zwei Pronomen kommt der Akkusativ zuerst: {v:Leihst} du {a:ihn} {d:ihr}? Und hör genau auf das Ende: ihn mit n ist Akkusativ, ihm mit m ist Dativ.",
+   "audio": "audio/e19.mp3",
+   "hash": "be3a31f399f7b544"
+  },
+  "o09": {
+   "who": "opa",
+   "text": "Und ich habe einen Kuchen meiner Nachbarin gebacken.",
+   "audio": "audio/o09.mp3",
+   "hash": "f6fe27ebf62faeac"
+  },
+  "e20": {
+   "who": "elisa",
+   "text": "Bei zwei Nomen kommt aber der Dativ zuerst. Die Nachbarin bekommt den Kuchen, also steht sie vorn: Ich {v:habe} {d:meiner Nachbarin} {a:einen Kuchen} {t:gebacken}.",
+   "audio": "audio/e20.mp3",
+   "hash": "36f601f1af551e5d"
+  },
+  "e21": {
+   "who": "elisa",
+   "text": "Und ein Pronomen versteckt sich nicht hinter einer Zeitangabe. Es rückt nach links: Ich {v:will} {d:ihr} am Sonntag den Kuchen {t:bringen}.",
+   "audio": "audio/e21.mp3",
+   "hash": "4d638d4b3c888c44"
+  },
+  "o10": {
+   "who": "opa",
+   "text": "Ach so. Und mit zwei Pronomen: Ich {v:will} {a:ihn} {d:ihr} am Sonntag {t:bringen}.",
+   "audio": "audio/o10.mp3",
+   "hash": "3d03bbbcbca4d0b0"
+  },
+  "e22": {
+   "who": "elisa",
+   "text": "Und denk bei Antworten an die Person. Zeigst du uns die Fotos? In der Antwort wird aus uns euch: Ja, ich {v:zeige} {a:sie} {d:euch}.",
+   "audio": "audio/e22.mp3",
+   "hash": "64ba0aa0ac9956ab"
+  },
+  "e23": {
+   "who": "elisa",
+   "text": "Zum Merken: Zwei Pronomen halten sich ans ABC. A kommt vor D, Akkusativ vor Dativ. Bei zwei Nomen gilt: erst der Mensch, dann das Ding. Und Pronomen wollen immer nach links.",
+   "audio": "audio/e23.mp3",
+   "hash": "f2683c38ffca4e46"
+  },
+  "o11": {
+   "who": "opa",
+   "text": "Danke, Anton. Am Montag {v:bringen} wir {a:sie} {d:dir} {t:zurück}. Mit allen zehn Fingern.",
+   "audio": "audio/o11.mp3",
+   "hash": "cdcdd1b6874f30bb"
+  },
+  "e24": {
+   "who": "elisa",
+   "text": "Fassen wir zusammen. Erstens: Bei zwei Nomen steht der Dativ vor dem Akkusativ. Zweitens: Treffen ein Pronomen und ein Nomen aufeinander, gewinnt das Pronomen. Drittens: Bei zwei Pronomen steht der Akkusativ vor dem Dativ. Und viertens: Pronomen rücken nach links, direkt hinter Verb und Subjekt. Einen und welche verhalten sich wie Nomen.",
+   "audio": "audio/e24.mp3",
+   "hash": "2cae27a34f2765dc"
+  },
+  "a07": {
+   "who": "anton",
+   "text": "Gib{e:'s} {d:ihm}, Opa. Und Max, bring{e:'s} {d:mir} am Montag zurück.",
+   "audio": "audio/a07.mp3",
+   "hash": "87d62ca5d52d2800"
+  },
+  "e25": {
+   "who": "elisa",
+   "text": "Ein Bonus-Tipp fürs Zuhören. Im Gespräch wird das Wort es oft ganz kurz und hängt sich ans Wort davor: gib's ihm, ich leih's dir. Auch hier steht es vor dem Dativ.",
+   "audio": "audio/e25.mp3",
+   "hash": "a295a3f9a99248a6"
+  },
+  "e26": {
+   "who": "elisa",
+   "text": "Bei Üben im Kapitel machst du aus Nomen Pronomen und wieder zurück, und du bringst sie in die richtige Reihenfolge. Mit Neu setzt du eine Übung zurück und versuchst es noch einmal. Und unter Sprechen antwortest du laut mit zwei Pronomen: Ja, ich schenke {a:ihn} {d:ihr}.",
+   "audio": "audio/e26.mp3",
+   "hash": "ed1b51ddc94f9219"
+  },
+  "e27": {
+   "who": "elisa",
+   "text": "Aber zuerst tippst du auf Mitspielen. Im Leihladen ist plötzlich viel los. Hilf Anton, allen schnell zu antworten.",
+   "audio": "audio/e27.mp3",
+   "hash": "4646000547ecffe4"
+  },
+  "r01": {
+   "who": "anton",
+   "text": "Zwei Nomen: Wer etwas bekommt, steht vorn. Erst der Dativ, dann der Akkusativ.",
+   "audio": "audio/r01.mp3",
+   "hash": "ba3029a6e23e1845"
+  },
+  "r02": {
+   "who": "elisa",
+   "text": "Ihm ist ein Pronomen, und Pronomen stehen vor jedem Nomen.",
+   "audio": "audio/r02.mp3",
+   "hash": "23f065a9d9e42b33"
+  },
+  "r03": {
+   "who": "anton",
+   "text": "Das Pronomen gewinnt! Das gilt auch, wenn es im Akkusativ steht. Ihn kommt vor dem Nachbarn.",
+   "audio": "audio/r03.mp3",
+   "hash": "cac9cec27ab391e6"
+  },
+  "r04": {
+   "who": "opa",
+   "text": "Bei zwei Pronomen geht es wie im ABC. Erst der Akkusativ sie, dann der Dativ ihr.",
+   "audio": "audio/r04.mp3",
+   "hash": "3355f3f6e348b611"
+  },
+  "r05": {
+   "who": "anton",
+   "text": "Den Schlüssel wird ihn, dem Hausmeister wird ihm. Bei zwei Pronomen: Akkusativ vor Dativ, also ihn ihm.",
+   "audio": "audio/r05.mp3",
+   "hash": "abcc808a788f393f"
+  },
+  "r06": {
+   "who": "opa",
+   "text": "Max sagt mir, also antwortest du mit dir. Und der Akkusativ sie kommt zuerst: sie dir.",
+   "audio": "audio/r06.mp3",
+   "hash": "60778605d8128070"
+  },
+  "r07": {
+   "who": "elisa",
+   "text": "Nach Verb und Subjekt kommen sofort die Pronomen, erst sie, dann ihm. Zurück wartet am Ende.",
+   "audio": "audio/r07.mp3",
+   "hash": "29a8ac69218480b3"
+  },
+  "r08": {
+   "who": "opa",
+   "text": "Das Pronomen versteckt sich nicht hinter der Zeitangabe. Ihr rückt nach links, direkt hinter will.",
+   "audio": "audio/r08.mp3",
+   "hash": "3a7339879300c61b"
+  },
+  "r09": {
+   "who": "anton",
+   "text": "Es geht um irgendeinen Hammer. Also sagst du einen. Und einen verhält sich wie ein Nomen: Es steht hinter dir.",
+   "audio": "audio/r09.mp3",
+   "hash": "b4b95fb60c8a821b"
+  },
+  "r10": {
+   "who": "elisa",
+   "text": "Das Fahrrad wird es, den Kindern wird ihnen. Erst es, dann ihnen, und beide stehen vor heute.",
+   "audio": "audio/r10.mp3",
+   "hash": "032c3f8378ca451a"
+  },
+  "i01": {
+   "who": "anton",
+   "text": "Im Leihladen ist heute viel los. Hilfst du mir mit den kurzen Antworten?",
+   "audio": "audio/i01.mp3",
+   "hash": "33592ca333be37a8"
+  },
+  "ok1": {
+   "who": "anton",
+   "text": "Genau.",
+   "audio": "audio/ok1.mp3",
+   "hash": "e364fe7ed81b130a"
+  },
+  "ok2": {
+   "who": "opa",
+   "text": "Klick, passt.",
+   "audio": "audio/ok2.mp3",
+   "hash": "9bef595173924d7d"
+  },
+  "ok3": {
+   "who": "anton",
+   "text": "Richtig so.",
+   "audio": "audio/ok3.mp3",
+   "hash": "4c38000fb67fa4ee"
+  },
+  "fin": {
+   "who": "anton",
+   "text": "Alles ist verliehen. Danke fürs Mitspielen, Opa bekommt den ersten Tee.",
+   "audio": "audio/fin.mp3",
+   "hash": "4e5777efc57f4302"
+  }
+ },
+ "strips": {
+  "mitte": [
+   [
+    "Am Montag",
+    "x"
+   ],
+   [
+    "bringt",
+    "v",
+    "verb"
+   ],
+   [
+    "Opa",
+    "n"
+   ],
+   [
+    "sie",
+    "a"
+   ],
+   [
+    "ihm",
+    "d"
+   ],
+   [
+    "zurück",
+    "t",
+    "ende"
+   ]
+  ]
+ },
+ "boards": {
+  "e02": {
+   "title": "Dativ und Akkusativ",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "{d:meinem Enkel}",
+        "{a:deine Bohrmaschine}"
+       ],
+       "at": "Opa sagt"
+      },
+      {
+       "c": [
+        "{a:sie}",
+        "{d:ihm}"
+       ],
+       "at": "Anton antwortet"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "title": "Im Alltag",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "paket",
+       "t": "Ich schicke {d:meiner Schwester} {a:ein Paket}.",
+       "at": "Post"
+      },
+      {
+       "pic": "kuchen",
+       "t": "Können Sie {a:es} {d:mir} einpacken?",
+       "at": "Laden"
+      },
+      {
+       "pic": "post",
+       "t": "Ich schicke {a:ihn} {d:Ihnen} morgen.",
+       "at": "Büro"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "Eine Frage",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{d:meinem Enkel} {a:deine Bohrmaschine}",
+       "at": "Warum"
+      },
+      {
+       "t": "{a:sie} {d:ihm}",
+       "at": "Pronomen"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "title": "Zwei Nomen",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Nomen + Nomen",
+        "{d:Dativ} vor {a:Akkusativ}"
+       ],
+       "at": "zwei Nomen"
+      },
+      {
+       "c": [
+        "Beispiel",
+        "Anton {v:leiht} {d:dem Enkel} {a:die Bohrmaschine}."
+       ],
+       "at": "Anton leiht"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "Pronomen gewinnt",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Pronomen + Nomen",
+        "Pronomen zuerst"
+       ],
+       "at": "Pronomen"
+      },
+      {
+       "c": [
+        "Beispiel",
+        "Anton leiht {d:ihm} {a:die Bohrmaschine}."
+       ],
+       "at": "ihm die"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "Pronomen gewinnt",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Auch umgekehrt",
+        "Anton leiht {a:sie} {d:dem Enkel}."
+       ],
+       "at": "sie dem"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "Zwei Pronomen",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Pronomen + Pronomen",
+        "{a:Akkusativ} vor {d:Dativ}"
+       ],
+       "at": "beide Pronomen"
+      },
+      {
+       "c": [
+        "Beispiel",
+        "Anton leiht {a:sie} {d:ihm}."
+       ],
+       "at": "sie ihm"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "Reihenfolge",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{n:Nominativ} – {a:Akkusativ} – {d:Dativ}",
+       "at": "Nominativ"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "title": "Pronomen nach links",
+   "items": [
+    {
+     "strip": "mitte",
+     "steps": [
+      {
+       "at": "so weit nach links",
+       "mark": "verb",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Auch sich",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Anton",
+        "Anton {v:wäscht} {d:sich} kurz die Hände."
+       ],
+       "at": "wäscht"
+      },
+      {
+       "c": [
+        "Opa",
+        "Gestern {v:hat} Opa {d:sich} den Daumen {t:verletzt}."
+       ],
+       "at": "Daumen"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "title": "Mehr im Satz",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Beispiel",
+        "Morgen {v:erklärt} Anton im Hof {d:dem Jungen} {a:die Bohrmaschine}."
+       ],
+       "at": "bleibt"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "title": "Bestimmt oder unbestimmt?",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "bestimmt",
+        "das Buch → {a:es}"
+       ],
+       "at": "bestimmtes"
+      },
+      {
+       "c": [
+        "unbestimmt",
+        "einen Schraubenzieher → {a:einen}"
+       ],
+       "at": "unbestimmt"
+      },
+      {
+       "c": [
+        "Ich {v:gebe} {d:dir} {a:einen}.",
+        "wie ein Nomen"
+       ],
+       "at": "wie Nomen"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "title": "Fehler",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Leihst du {d:ihr} {a:ihn}?",
+       "at": "zwei Pronomen",
+       "to": "✓ {v:Leihst} du {a:ihn} {d:ihr}?",
+       "toAt": "Akkusativ zuerst",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "title": "Zwei Nomen",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ {a:einen Kuchen} {d:meiner Nachbarin}",
+       "at": "zwei Nomen",
+       "to": "✓ {d:meiner Nachbarin} {a:einen Kuchen}",
+       "toAt": "Dativ zuerst",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "Pronomen nach links",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Ich will am Sonntag {d:ihr} den Kuchen bringen.",
+       "at": "nach links",
+       "to": "✓ Ich {v:will} {d:ihr} am Sonntag den Kuchen {t:bringen}.",
+       "toAt": "rückt nach links",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "title": "Eselsbrücke",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Pronomen",
+        "wie im ABC – {a:A} vor {d:D}"
+       ],
+       "at": "ABC"
+      },
+      {
+       "c": [
+        "Nomen",
+        "erst der Mensch, dann das Ding"
+       ],
+       "at": "Mensch"
+      },
+      {
+       "c": [
+        "Pronomen",
+        "nach links"
+       ],
+       "at": "links"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "title": "Zusammenfassung",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "Nomen + Nomen: {d:Dativ} vor {a:Akkusativ}"
+       ],
+       "at": "Erstens"
+      },
+      {
+       "c": [
+        "2",
+        "Pronomen + Nomen: Pronomen zuerst"
+       ],
+       "at": "Zweitens"
+      },
+      {
+       "c": [
+        "3",
+        "Pronomen + Pronomen: {a:Akkusativ} vor {d:Dativ}"
+       ],
+       "at": "Drittens"
+      },
+      {
+       "c": [
+        "4",
+        "Pronomen nach links · einen / welche wie Nomen"
+       ],
+       "at": "viertens"
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "title": "Bonus-Tipp",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "gib es ihm",
+        "gib{e:'s} ihm"
+       ],
+       "at": "Gespräch"
+      },
+      {
+       "c": [
+        "ich leihe es dir",
+        "ich leih{e:'s} dir"
+       ],
+       "at": "leih's"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "title": "Erst wer, dann was",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Opa schenkt",
+        "{d:seiner Nachbarin} {a:einen Kuchen}"
+       ]
+      },
+      {
+       "c": [
+        "Anton erklärt",
+        "{d:dem Jungen} {a:die Bohrmaschine}"
+       ],
+       "at": "erklärt"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "Kurze Antworten",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{v:leihe} {a:sie} {d:dir}",
+       "at": "Leiter"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "title": "Kurze Antworten",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{v:kaufe} {a:es} {d:ihnen}",
+       "at": "Eis"
+      },
+      {
+       "t": "{v:gebe} {a:ihn} {d:ihr}",
+       "at": "Schlüssel"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "title": "Subjekt als Nomen",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Auch möglich",
+        "Am Montag {v:bringt} {d:dir} {n:Max} {a:die Bohrmaschine} {t:zurück}."
+       ],
+       "at": "Subjekt ein Nomen"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "In der Antwort",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Zeigst du {d:uns} die Fotos?",
+        "Ja, ich {v:zeige} {a:sie} {d:euch}."
+       ],
+       "at": "Antwort"
+      }
+     ]
+    }
+   ]
+  },
+  "e26": {
+   "title": "So übst du weiter",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · Neu",
+       "at": "Üben"
+      },
+      {
+       "t": "Sprechen",
+       "at": "Sprechen"
+      }
+     ]
+    }
+   ]
+  },
+  "e27": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Mitspielen",
+       "at": "Mitspielen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "signs": {
+  "verliehen": "Alles verliehen!"
+ },
+ "parts": {
+  "choice": "Welche Antwort passt? Tippe an.",
+  "act": "Tippe an und schau, was passiert.",
+  "type": "Schreib die Antwort.",
+  "order": "Tippe die Teile in der richtigen Reihenfolge an."
+ },
+ "practice": [
+  {
+   "kind": "choice",
+   "src": "p01",
+   "q": "„Anton leiht ___.“",
+   "options": [
+    "dem Nachbarn den Rasenmäher",
+    "den Rasenmäher dem Nachbarn"
+   ],
+   "right": 0,
+   "why": {
+    "1": "Zuerst der Dativ, dann der Akkusativ."
+   },
+   "react": [
+    "r01"
+   ],
+   "part": "choice",
+   "stage": {
+    "start": [
+     {
+      "place": {
+       "huber": {
+        "x": -1.1,
+        "d": 0.1,
+        "left": false,
+        "show": false
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "q1": {
+        "word": "{d:dem Nachbarn}",
+        "x": 0.2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "q2": {
+        "word": "{a:den Rasenmäher}",
+        "x": 1.05,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "loan": {
+        "thing": "rasenmaeher",
+        "x": 0.8,
+        "y": 1.08,
+        "d": -0.15,
+        "s": 0.7
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "q1": {
+        "x": -0.6,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.15
+     },
+     {
+      "move": {
+       "q2": {
+        "x": 0.05,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "loan": {
+        "x": -1.1,
+        "y": 1.1,
+        "d": 0.1,
+        "dur": 1.2,
+        "arc": 0.2
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        },
+        "q2": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        },
+        "q2": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "choice",
+   "src": "p02",
+   "q": "Statt „dem Nachbarn“ ein Pronomen: „Anton leiht ___.“",
+   "options": [
+    "ihm den Rasenmäher",
+    "den Rasenmäher ihm"
+   ],
+   "right": 0,
+   "why": {
+    "1": "Pronomen stehen vor jedem Nomen."
+   },
+   "react": [
+    "r02"
+   ],
+   "part": "choice",
+   "stage": {
+    "start": [
+     {
+      "place": {
+       "huber": {
+        "x": -1.1,
+        "d": 0.1,
+        "left": false,
+        "show": false
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "q1": {
+        "word": "{d:ihm}",
+        "x": 0.2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "q2": {
+        "word": "{a:den Rasenmäher}",
+        "x": 1.05,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "loan": {
+        "thing": "rasenmaeher",
+        "x": 0.8,
+        "y": 1.08,
+        "d": -0.15,
+        "s": 0.7
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "q1": {
+        "x": -0.6,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.15
+     },
+     {
+      "move": {
+       "q2": {
+        "x": 0.05,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "loan": {
+        "x": -1.1,
+        "y": 1.1,
+        "d": 0.1,
+        "dur": 1.2,
+        "arc": 0.2
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        },
+        "q2": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        },
+        "q2": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "choice",
+   "src": "p03",
+   "q": "Jetzt wird „den Rasenmäher“ zum Pronomen: „Anton leiht ___.“",
+   "options": [
+    "ihn dem Nachbarn",
+    "dem Nachbarn ihn"
+   ],
+   "right": 0,
+   "why": {
+    "1": "Das Pronomen gewinnt."
+   },
+   "react": [
+    "r03"
+   ],
+   "part": "choice",
+   "stage": {
+    "start": [
+     {
+      "place": {
+       "huber": {
+        "x": -1.1,
+        "d": 0.1,
+        "left": false,
+        "show": false
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "q1": {
+        "word": "{a:ihn}",
+        "x": 0.2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "q2": {
+        "word": "{d:dem Nachbarn}",
+        "x": 1.05,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "loan": {
+        "thing": "rasenmaeher",
+        "x": 0.8,
+        "y": 1.08,
+        "d": -0.15,
+        "s": 0.7
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "q1": {
+        "x": -0.6,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.15
+     },
+     {
+      "move": {
+       "q2": {
+        "x": 0.05,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "loan": {
+        "x": -1.1,
+        "y": 1.1,
+        "d": 0.1,
+        "dur": 1.2,
+        "arc": 0.2
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        },
+        "q2": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        },
+        "q2": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "choice",
+   "src": "p04",
+   "q": "Frau Huber fragt: „Leihst du meiner Tochter die Leiter?“ Anton: „Ja, ich leihe ___.“",
+   "options": [
+    "sie ihr",
+    "ihr sie"
+   ],
+   "right": 0,
+   "why": {
+    "1": "Erst Akkusativ sie, dann Dativ ihr."
+   },
+   "react": [
+    "r04"
+   ],
+   "part": "act",
+   "stage": {
+    "start": [
+     {
+      "place": {
+       "huber": {
+        "x": -1.1,
+        "d": 0.1,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "prop": {
+       "q1": {
+        "word": "{a:sie}",
+        "x": 0.2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "q2": {
+        "word": "{d:ihr}",
+        "x": 1.05,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "loan": {
+        "thing": "leiter",
+        "x": 0.8,
+        "y": 1.08,
+        "d": -0.15,
+        "s": 0.7
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "q1": {
+        "x": -0.6,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.15
+     },
+     {
+      "move": {
+       "q2": {
+        "x": 0.05,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "loan": {
+        "x": -1.1,
+        "y": 1.1,
+        "d": 0.1,
+        "dur": 1.2,
+        "arc": 0.2
+       }
+      }
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "q1": {
+         "x": 0.35,
+         "dur": 0.35
+        },
+        "q2": {
+         "x": -0.35,
+         "dur": 0.35
+        },
+        "loan": {
+         "rot": 6.28,
+         "dur": 0.6
+        }
+       }
+      },
+      {
+       "wait": 0.6
+      },
+      {
+       "move": {
+        "q1": {
+         "x": -0.35,
+         "dur": 0.35
+        },
+        "q2": {
+         "x": 0.35,
+         "dur": 0.35
+        },
+        "loan": {
+         "rot": 0,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "sfx": "click"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "type",
+   "src": "p05",
+   "cue": "Ein Nachbar fragt: „Gibst du dem Hausmeister den Schlüssel?“ Antworte mit „Ja,“ und zwei Pronomen.",
+   "ok": [
+    "Ja, ich gebe ihn ihm"
+   ],
+   "end": ".",
+   "react": [
+    "r05"
+   ],
+   "part": "type",
+   "stage": {
+    "start": [
+     {
+      "place": {
+       "huber": {
+        "x": -1.1,
+        "d": 0.1,
+        "left": false,
+        "show": false
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "q1": {
+        "word": "{a:ihn}",
+        "x": 0.2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "q2": {
+        "word": "{d:ihm}",
+        "x": 1.05,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "loan": {
+        "pic": "schluessel",
+        "x": 0.8,
+        "y": 1.6,
+        "d": -0.15,
+        "s": 0.6
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "q1": {
+        "x": -0.6,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.15
+     },
+     {
+      "move": {
+       "q2": {
+        "x": 0.05,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "loan": {
+        "x": -1.1,
+        "y": 1.1,
+        "d": 0.1,
+        "dur": 1.2,
+        "arc": 0.2
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        },
+        "q2": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        },
+        "q2": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "type",
+   "src": "p06",
+   "cue": "Max fragt: „Erklärst du mir die Bohrmaschine?“ Antworte mit „Ja,“ und zwei Pronomen.",
+   "ok": [
+    "Ja, ich erkläre sie dir"
+   ],
+   "end": ".",
+   "react": [
+    "r06"
+   ],
+   "part": "type",
+   "stage": {
+    "start": [
+     {
+      "place": {
+       "huber": {
+        "x": -1.1,
+        "d": 0.1,
+        "left": false,
+        "show": false
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "q1": {
+        "word": "{a:sie}",
+        "x": 0.2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "q2": {
+        "word": "{d:dir}",
+        "x": 1.05,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "loan": {
+        "thing": "bohrer",
+        "x": 0.8,
+        "y": 1.08,
+        "d": -0.15,
+        "s": 0.7
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "q1": {
+        "x": -0.6,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.15
+     },
+     {
+      "move": {
+       "q2": {
+        "x": 0.05,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "loan": {
+        "x": -1.1,
+        "y": 1.1,
+        "d": 0.1,
+        "dur": 1.2,
+        "arc": 0.2
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        },
+        "q2": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        },
+        "q2": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "order",
+   "src": "p07",
+   "cue": "Bau den Satz.",
+   "tiles": [
+    "zurück",
+    "sie",
+    "Opa",
+    "ihm",
+    "bringt",
+    "Am Montag"
+   ],
+   "roles": [
+    "t",
+    "a",
+    "n",
+    "d",
+    "v",
+    "x"
+   ],
+   "ok": [
+    "Am Montag bringt Opa sie ihm zurück",
+    "Am Montag bringt sie ihm Opa zurück"
+   ],
+   "end": ".",
+   "react": [
+    "r07"
+   ],
+   "part": "order",
+   "stage": {
+    "start": [
+     {
+      "place": {
+       "huber": {
+        "x": -1.1,
+        "d": 0.1,
+        "left": false,
+        "show": false
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "q1": {
+        "word": "{a:sie}",
+        "x": 0.2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "q2": {
+        "word": "{d:ihm}",
+        "x": 1.05,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "loan": {
+        "thing": "bohrer",
+        "x": 0.8,
+        "y": 1.08,
+        "d": -0.15,
+        "s": 0.7
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "q1": {
+        "x": -0.6,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.15
+     },
+     {
+      "move": {
+       "q2": {
+        "x": 0.05,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "loan": {
+        "x": -1.1,
+        "y": 1.1,
+        "d": 0.1,
+        "dur": 1.2,
+        "arc": 0.2
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        },
+        "q2": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        },
+        "q2": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "choice",
+   "src": "p08",
+   "q": "Opa plant: „Ich will ___ bringen.“",
+   "options": [
+    "ihr am Sonntag den Kuchen",
+    "am Sonntag ihr den Kuchen"
+   ],
+   "right": 0,
+   "why": {
+    "1": "Ihr rückt nach links, direkt hinter will."
+   },
+   "react": [
+    "r08"
+   ],
+   "part": "choice",
+   "stage": {
+    "start": [
+     {
+      "place": {
+       "huber": {
+        "x": -1.1,
+        "d": 0.1,
+        "left": false,
+        "show": false
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "q1": {
+        "word": "{d:ihr}",
+        "x": 0.2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "q2": {
+        "word": "am Sonntag",
+        "x": 1.05,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "loan": {
+        "thing": "kuchen",
+        "x": 0.8,
+        "y": 1.08,
+        "d": -0.15,
+        "s": 0.7
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "q1": {
+        "x": -0.6,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.15
+     },
+     {
+      "move": {
+       "q2": {
+        "x": 0.05,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "loan": {
+        "x": -1.1,
+        "y": 1.1,
+        "d": 0.1,
+        "dur": 1.2,
+        "arc": 0.2
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        },
+        "q2": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        },
+        "q2": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "choice",
+   "src": "p09",
+   "q": "Ein Kind fragt: „Hast du einen Hammer für mich?“ Anton: „Ja, ich gebe ___.“",
+   "options": [
+    "dir einen",
+    "einen dir",
+    "ihn dir"
+   ],
+   "right": 0,
+   "why": {
+    "1": "Einen verhält sich wie ein Nomen.",
+    "2": "Es geht um irgendeinen Hammer: einen."
+   },
+   "react": [
+    "r09"
+   ],
+   "part": "choice",
+   "stage": {
+    "start": [
+     {
+      "place": {
+       "huber": {
+        "x": -1.1,
+        "d": 0.1,
+        "left": false,
+        "show": false
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "q1": {
+        "word": "{d:dir}",
+        "x": 0.2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "q2": {
+        "word": "{a:einen}",
+        "x": 1.05,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "loan": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "q1": {
+        "x": -0.6,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.15
+     },
+     {
+      "move": {
+       "q2": {
+        "x": 0.05,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "loan": {
+        "x": -1.1,
+        "y": 1.1,
+        "d": 0.1,
+        "dur": 1.2,
+        "arc": 0.2
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        },
+        "q2": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        },
+        "q2": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "type",
+   "src": "p10",
+   "cue": "Frau Huber fragt: „Reparierst du den Kindern heute das Fahrrad?“ Antworte mit „Ja, ich“ und zwei Pronomen.",
+   "ok": [
+    "Ja, ich repariere es ihnen heute",
+    "Ja, ich repariere es ihnen"
+   ],
+   "end": ".",
+   "react": [
+    "r10"
+   ],
+   "part": "type",
+   "stage": {
+    "start": [
+     {
+      "place": {
+       "huber": {
+        "x": -1.1,
+        "d": 0.1,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "prop": {
+       "q1": {
+        "word": "{a:es}",
+        "x": 0.2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "q2": {
+        "word": "{d:ihnen}",
+        "x": 1.05,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.65,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "loan": {
+        "thing": "fahrrad",
+        "x": 0.8,
+        "y": 1.08,
+        "d": -0.15,
+        "s": 0.7
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "q1": {
+        "x": -0.6,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.15
+     },
+     {
+      "move": {
+       "q2": {
+        "x": 0.05,
+        "dur": 0.35
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "loan": {
+        "x": -1.1,
+        "y": 1.1,
+        "d": 0.1,
+        "dur": 1.2,
+        "arc": 0.2
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        },
+        "q2": {
+         "y": 0.75,
+         "alpha": 0.5,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "move": {
+        "q1": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        },
+        "q2": {
+         "y": 1.06,
+         "alpha": 1,
+         "dur": 0.3
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "acts": [
+  {
+   "name": "Der Leihladen",
+   "cast": [
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.4,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "set": {
+       "win": 0,
+       "sign": "",
+       "signPic": null,
+       "signGlow": 0,
+       "sweep": null
+      }
+     },
+     {
+      "prop": {
+       "n1": null,
+       "n2": null,
+       "n3": null,
+       "p1": null,
+       "p2": null,
+       "time": null,
+       "place": null,
+       "bad1": null,
+       "bad2": null,
+       "abc1": null,
+       "abc2": null,
+       "abc3": null,
+       "abc4": null,
+       "gift": null,
+       "plaster": null,
+       "goggles": null,
+       "subject": null,
+       "verb": null,
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "counter": {
+        "thing": "theke",
+        "x": 0,
+        "y": 0,
+        "d": -0.2
+       },
+       "shelf": {
+        "thing": "leihregal",
+        "x": 2.25,
+        "y": 0,
+        "d": -0.55
+       },
+       "magnet": {
+        "thing": "magnet",
+        "x": -1.25,
+        "y": 1.08,
+        "d": -0.17
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.1,
+        "y": 1.4,
+        "d": -0.5
+       },
+       "ladder": {
+        "thing": "leiter",
+        "x": 2.8,
+        "y": 0,
+        "d": -0.5
+       },
+       "tent": {
+        "thing": "zelt",
+        "x": 2.4,
+        "y": 0.8,
+        "d": -0.5
+       },
+       "mower": {
+        "thing": "rasenmaeher",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.5
+       }
+      }
+     },
+     {
+      "place": {
+       "opa": {
+        "x": -4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "walk": {
+       "opa": -1.4
+      }
+     },
+     {
+      "trig": {
+       "opa": "wave"
+      }
+     },
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:leiht}",
+        "x": -1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     }
+    ],
+    [
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:leihst}",
+        "x": -1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "subject": {
+        "word": "du",
+        "x": -0.7,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "n1": {
+        "word": "{d:meinem Enkel}",
+        "x": 0.4,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "n2": {
+        "word": "{a:deine Bohrmaschine}",
+        "x": 2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "move": {
+       "n1": {
+        "x": -0.2,
+        "dur": 1.2
+       },
+       "n2": {
+        "x": 1.15,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "line": {
+       "id": "o01"
+      }
+     }
+    ],
+    [
+     {
+      "morph": {
+       "verb": {
+        "to": "{v:leihe}",
+        "fx": "flip"
+       },
+       "subject": {
+        "to": "ich",
+        "fx": "flip"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "sie",
+        {
+         "morph": {
+          "n2": {
+           "to": "{a:sie}",
+           "fx": "shave"
+          }
+         }
+        }
+       ],
+       [
+        "sie",
+        {
+         "prop": {
+          "n2": {
+           "look": "stone"
+          }
+         }
+        }
+       ],
+       [
+        "sie",
+        {
+         "move": {
+          "n2": {
+           "x": -0.55,
+           "dur": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "sie",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "ihm",
+        {
+         "morph": {
+          "n1": {
+           "to": "{d:ihm}",
+           "fx": "shave"
+          }
+         }
+        }
+       ],
+       [
+        "ihm",
+        {
+         "prop": {
+          "n1": {
+           "look": "stone"
+          }
+         }
+        }
+       ],
+       [
+        "ihm",
+        {
+         "move": {
+          "n1": {
+           "x": 0.05,
+           "dur": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "ihm",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "a01"
+      }
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "o02"
+      }
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "a02"
+      }
+     }
+    ],
+    [
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Zwei Nomen: Dativ vor Akkusativ",
+   "cast": [
+    "anton",
+    "opa",
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.4,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "max": {
+        "x": -0.9,
+        "d": 0.1,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "set": {
+       "win": 0,
+       "sign": "",
+       "signPic": null,
+       "signGlow": 0,
+       "sweep": null
+      }
+     },
+     {
+      "prop": {
+       "n1": null,
+       "n2": null,
+       "n3": null,
+       "p1": null,
+       "p2": null,
+       "time": null,
+       "place": null,
+       "bad1": null,
+       "bad2": null,
+       "abc1": null,
+       "abc2": null,
+       "abc3": null,
+       "abc4": null,
+       "gift": null,
+       "plaster": null,
+       "goggles": null,
+       "subject": null,
+       "verb": null,
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "counter": {
+        "thing": "theke",
+        "x": 0,
+        "y": 0,
+        "d": -0.2
+       },
+       "shelf": {
+        "thing": "leihregal",
+        "x": 2.25,
+        "y": 0,
+        "d": -0.55
+       },
+       "magnet": {
+        "thing": "magnet",
+        "x": -1.25,
+        "y": 1.08,
+        "d": -0.17
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.1,
+        "y": 1.4,
+        "d": -0.5
+       },
+       "ladder": {
+        "thing": "leiter",
+        "x": 2.8,
+        "y": 0,
+        "d": -0.5
+       },
+       "tent": {
+        "thing": "zelt",
+        "x": 2.4,
+        "y": 0.8,
+        "d": -0.5
+       },
+       "mower": {
+        "thing": "rasenmaeher",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.5
+       }
+      }
+     },
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:leiht}",
+        "x": -1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "subject": {
+        "word": "Anton",
+        "x": -1.15,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "n1": {
+        "word": "{v:leiht}",
+        "x": -0.75,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "n2": {
+        "word": "{d:dem Enkel}",
+        "x": 0.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "n3": {
+        "word": "{a:die Bohrmaschine}",
+        "x": 1.25,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "move": {
+       "drill": {
+        "x": 0.7,
+        "y": 1.12,
+        "d": -0.18,
+        "dur": 1.2,
+        "arc": 0.25
+       }
+      }
+     },
+     {
+      "dim": 0.2
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Ding",
+        {
+         "move": {
+          "drill": {
+           "x": -0.6,
+           "y": 1.1,
+           "d": 0.1,
+           "dur": 1.2,
+           "arc": 0.2
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "drill": {
+        "on": "max",
+        "x": 0.3,
+        "y": 1,
+        "d": 0.02
+       }
+      }
+     },
+     {
+      "dim": 0
+     },
+     {
+      "line": {
+       "id": "o03"
+      }
+     }
+    ],
+    [
+     {
+      "say": "e07"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Pronomen gewinnt",
+   "cast": [
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.4,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "set": {
+       "win": 0,
+       "sign": "",
+       "signPic": null,
+       "signGlow": 0,
+       "sweep": null
+      }
+     },
+     {
+      "prop": {
+       "n1": null,
+       "n2": null,
+       "n3": null,
+       "p1": null,
+       "p2": null,
+       "time": null,
+       "place": null,
+       "bad1": null,
+       "bad2": null,
+       "abc1": null,
+       "abc2": null,
+       "abc3": null,
+       "abc4": null,
+       "gift": null,
+       "plaster": null,
+       "goggles": null,
+       "subject": null,
+       "verb": null,
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "counter": {
+        "thing": "theke",
+        "x": 0,
+        "y": 0,
+        "d": -0.2
+       },
+       "shelf": {
+        "thing": "leihregal",
+        "x": 2.25,
+        "y": 0,
+        "d": -0.55
+       },
+       "magnet": {
+        "thing": "magnet",
+        "x": -1.25,
+        "y": 1.08,
+        "d": -0.17
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.1,
+        "y": 1.4,
+        "d": -0.5
+       },
+       "ladder": {
+        "thing": "leiter",
+        "x": 2.8,
+        "y": 0,
+        "d": -0.5
+       },
+       "tent": {
+        "thing": "zelt",
+        "x": 2.4,
+        "y": 0.8,
+        "d": -0.5
+       },
+       "mower": {
+        "thing": "rasenmaeher",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.5
+       }
+      }
+     },
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:leiht}",
+        "x": -1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "p1": {
+        "word": "{d:dem Enkel}",
+        "x": 0.2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "p2": {
+        "word": "{a:die Bohrmaschine}",
+        "x": 1.15,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Pronomen",
+        {
+         "morph": {
+          "p1": {
+           "to": "{d:ihm}",
+           "fx": "shave"
+          }
+         }
+        }
+       ],
+       [
+        "Pronomen",
+        {
+         "prop": {
+          "p1": {
+           "look": "stone"
+          }
+         }
+        }
+       ],
+       [
+        "Pronomen",
+        {
+         "move": {
+          "p1": {
+           "x": -0.55,
+           "dur": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "Pronomen",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "goggles": {
+        "thing": "schutzbrille",
+        "x": 2.1,
+        "y": 1.55,
+        "d": -0.48
+       }
+      }
+     },
+     {
+      "line": {
+       "id": "a03"
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Zwei Pronomen: Akkusativ vor Dativ",
+   "cast": [
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.4,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "set": {
+       "win": 0,
+       "sign": "",
+       "signPic": null,
+       "signGlow": 0,
+       "sweep": null
+      }
+     },
+     {
+      "prop": {
+       "n1": null,
+       "n2": null,
+       "n3": null,
+       "p1": null,
+       "p2": null,
+       "time": null,
+       "place": null,
+       "bad1": null,
+       "bad2": null,
+       "abc1": null,
+       "abc2": null,
+       "abc3": null,
+       "abc4": null,
+       "gift": null,
+       "plaster": null,
+       "goggles": null,
+       "subject": null,
+       "verb": null,
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "counter": {
+        "thing": "theke",
+        "x": 0,
+        "y": 0,
+        "d": -0.2
+       },
+       "shelf": {
+        "thing": "leihregal",
+        "x": 2.25,
+        "y": 0,
+        "d": -0.55
+       },
+       "magnet": {
+        "thing": "magnet",
+        "x": -1.25,
+        "y": 1.08,
+        "d": -0.17
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.1,
+        "y": 1.4,
+        "d": -0.5
+       },
+       "ladder": {
+        "thing": "leiter",
+        "x": 2.8,
+        "y": 0,
+        "d": -0.5
+       },
+       "tent": {
+        "thing": "zelt",
+        "x": 2.4,
+        "y": 0.8,
+        "d": -0.5
+       },
+       "mower": {
+        "thing": "rasenmaeher",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.5
+       }
+      }
+     },
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:leiht}",
+        "x": -1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "p1": {
+        "word": "{a:die Bohrmaschine}",
+        "x": 0.4,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "p2": {
+        "word": "{d:dem Enkel}",
+        "x": 1.15,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "beide Pronomen",
+        {
+         "morph": {
+          "p1": {
+           "to": "{a:sie}",
+           "fx": "shave"
+          },
+          "p2": {
+           "to": "{d:ihm}",
+           "fx": "shave"
+          }
+         }
+        }
+       ],
+       [
+        "beide Pronomen",
+        {
+         "prop": {
+          "p1": {
+           "look": "stone"
+          },
+          "p2": {
+           "look": "stone"
+          }
+         }
+        }
+       ],
+       [
+        "beide Pronomen",
+        {
+         "move": {
+          "p1": {
+           "x": -0.55,
+           "dur": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "beide Pronomen",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "sie ihm",
+        {
+         "move": {
+          "p2": {
+           "x": 0.05,
+           "dur": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "sie ihm",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "o04"
+      }
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "a04"
+      }
+     }
+    ],
+    [
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "say": "e13"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Pronomen nach links",
+   "cast": [
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.4,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "set": {
+       "win": 0,
+       "sign": "",
+       "signPic": null,
+       "signGlow": 0,
+       "sweep": null
+      }
+     },
+     {
+      "prop": {
+       "n1": null,
+       "n2": null,
+       "n3": null,
+       "p1": null,
+       "p2": null,
+       "time": null,
+       "place": null,
+       "bad1": null,
+       "bad2": null,
+       "abc1": null,
+       "abc2": null,
+       "abc3": null,
+       "abc4": null,
+       "gift": null,
+       "plaster": null,
+       "goggles": null,
+       "subject": null,
+       "verb": null,
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "counter": {
+        "thing": "theke",
+        "x": 0,
+        "y": 0,
+        "d": -0.2
+       },
+       "shelf": {
+        "thing": "leihregal",
+        "x": 2.25,
+        "y": 0,
+        "d": -0.55
+       },
+       "magnet": {
+        "thing": "magnet",
+        "x": -1.25,
+        "y": 1.08,
+        "d": -0.17
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.1,
+        "y": 1.4,
+        "d": -0.5
+       },
+       "ladder": {
+        "thing": "leiter",
+        "x": 2.8,
+        "y": 0,
+        "d": -0.5
+       },
+       "tent": {
+        "thing": "zelt",
+        "x": 2.4,
+        "y": 0.8,
+        "d": -0.5
+       },
+       "mower": {
+        "thing": "rasenmaeher",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.5
+       }
+      }
+     },
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:leiht}",
+        "x": -1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:bringt}",
+        "x": -0.9,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "subject": {
+        "word": "{n:Opa}",
+        "x": -0.55,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "time": {
+        "word": "Am Montag",
+        "x": 1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "p1": {
+        "word": "{a:sie}",
+        "x": -0.15,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "p2": {
+        "word": "{d:ihm}",
+        "x": 0.45,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "tail": {
+        "word": "{t:zurück}",
+        "x": 1.5,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "move": {
+       "time": {
+        "x": -0.4,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "sfx": "slip"
+     },
+     {
+      "move": {
+       "time": {
+        "x": -1.4,
+        "dur": 1.2,
+        "arc": 0.25
+       }
+      }
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "o05"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "plaster": {
+        "pic": "pflaster",
+        "x": 0.75,
+        "y": 1.95,
+        "d": -0.1,
+        "s": 0.7,
+        "tone": "guess"
+       }
+      }
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "surprised"
+      }
+     },
+     {
+      "move": {
+       "drill": {
+        "x": 1.7,
+        "dur": 0.6
+       }
+      }
+     },
+     {
+      "line": {
+       "id": "a05"
+      }
+     }
+    ],
+    [
+     {
+      "say": "e16"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Mehr im Satz und unbestimmte Dinge",
+   "cast": [
+    "anton",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.4,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "set": {
+       "win": 0,
+       "sign": "",
+       "signPic": null,
+       "signGlow": 0,
+       "sweep": null
+      }
+     },
+     {
+      "prop": {
+       "n1": null,
+       "n2": null,
+       "n3": null,
+       "p1": null,
+       "p2": null,
+       "time": null,
+       "place": null,
+       "bad1": null,
+       "bad2": null,
+       "abc1": null,
+       "abc2": null,
+       "abc3": null,
+       "abc4": null,
+       "gift": null,
+       "plaster": null,
+       "goggles": null,
+       "subject": null,
+       "verb": null,
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "counter": {
+        "thing": "theke",
+        "x": 0,
+        "y": 0,
+        "d": -0.2
+       },
+       "shelf": {
+        "thing": "leihregal",
+        "x": 2.25,
+        "y": 0,
+        "d": -0.55
+       },
+       "magnet": {
+        "thing": "magnet",
+        "x": -1.25,
+        "y": 1.08,
+        "d": -0.17
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.1,
+        "y": 1.4,
+        "d": -0.5
+       },
+       "ladder": {
+        "thing": "leiter",
+        "x": 2.8,
+        "y": 0,
+        "d": -0.5
+       },
+       "tent": {
+        "thing": "zelt",
+        "x": 2.4,
+        "y": 0.8,
+        "d": -0.5
+       },
+       "mower": {
+        "thing": "rasenmaeher",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.5
+       }
+      }
+     },
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:leiht}",
+        "x": -1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "o06"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "n1": {
+        "word": "{d:dem Jungen}",
+        "x": -0.05,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "n2": {
+        "word": "{a:die Bohrmaschine}",
+        "x": 1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "time": {
+        "word": "morgen",
+        "x": -1.4,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "place": {
+        "word": "im Hof",
+        "x": 1.8,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "move": {
+       "time": {
+        "x": -0.8,
+        "dur": 1.2
+       },
+       "place": {
+        "x": 0.5,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "say": "e17"
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "o07"
+      }
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "a06"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "p1": {
+        "word": "{d:dir}",
+        "x": -0.5,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "n1": {
+        "word": "{a:einen}",
+        "x": 1.4,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "prop": {
+       "n2": {
+        "word": "{a:welche}",
+        "x": 2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     },
+     {
+      "move": {
+       "n1": {
+        "x": 0.2,
+        "dur": 1.2
+       },
+       "n2": {
+        "x": 0.9,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "say": "e18"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Tipps & typische Fehler",
+   "cast": [
+    "anton",
+    "opa",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.4,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -2.6,
+        "d": -1.4,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "set": {
+       "win": 0,
+       "sign": "",
+       "signPic": null,
+       "signGlow": 0,
+       "sweep": null
+      }
+     },
+     {
+      "prop": {
+       "n1": null,
+       "n2": null,
+       "n3": null,
+       "p1": null,
+       "p2": null,
+       "time": null,
+       "place": null,
+       "bad1": null,
+       "bad2": null,
+       "abc1": null,
+       "abc2": null,
+       "abc3": null,
+       "abc4": null,
+       "gift": null,
+       "plaster": null,
+       "goggles": null,
+       "subject": null,
+       "verb": null,
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "counter": {
+        "thing": "theke",
+        "x": 0,
+        "y": 0,
+        "d": -0.2
+       },
+       "shelf": {
+        "thing": "leihregal",
+        "x": 2.25,
+        "y": 0,
+        "d": -0.55
+       },
+       "magnet": {
+        "thing": "magnet",
+        "x": -1.25,
+        "y": 1.08,
+        "d": -0.17
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.1,
+        "y": 1.4,
+        "d": -0.5
+       },
+       "ladder": {
+        "thing": "leiter",
+        "x": 2.8,
+        "y": 0,
+        "d": -0.5
+       },
+       "tent": {
+        "thing": "zelt",
+        "x": 2.4,
+        "y": 0.8,
+        "d": -0.5
+       },
+       "mower": {
+        "thing": "rasenmaeher",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.5
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.1,
+       1,
+       1
+      ]
+     },
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:leiht}",
+        "x": -1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     }
+    ],
+    [
+     {
+      "set": {
+       "win": 1
+      }
+     },
+     {
+      "trig": {
+       "huber": "wave"
+      }
+     },
+     {
+      "wait": 0.4
+     },
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "line": {
+       "id": "o08"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "bad1": {
+        "word": "{d:ihr}",
+        "x": -0.15,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "bad2": {
+        "word": "{a:ihn}",
+        "x": 0.48,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "zwei Pronomen",
+        {
+         "sfx": "slip"
+        }
+       ],
+       [
+        "zwei Pronomen",
+        {
+         "move": {
+          "bad1": {
+           "x": 0.48,
+           "dur": 0.35
+          },
+          "bad2": {
+           "x": -0.15,
+           "dur": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "zwei Pronomen",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "o09"
+      }
+     }
+    ],
+    [
+     {
+      "say": "e20"
+     }
+    ],
+    [
+     {
+      "say": "e21"
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "o10"
+      }
+     }
+    ],
+    [
+     {
+      "say": "e22"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [
+    "anton",
+    "opa",
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.4,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "max": {
+        "x": -0.9,
+        "d": 0.1,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "set": {
+       "win": 0,
+       "sign": "",
+       "signPic": null,
+       "signGlow": 0,
+       "sweep": null
+      }
+     },
+     {
+      "prop": {
+       "n1": null,
+       "n2": null,
+       "n3": null,
+       "p1": null,
+       "p2": null,
+       "time": null,
+       "place": null,
+       "bad1": null,
+       "bad2": null,
+       "abc1": null,
+       "abc2": null,
+       "abc3": null,
+       "abc4": null,
+       "gift": null,
+       "plaster": null,
+       "goggles": null,
+       "subject": null,
+       "verb": null,
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "counter": {
+        "thing": "theke",
+        "x": 0,
+        "y": 0,
+        "d": -0.2
+       },
+       "shelf": {
+        "thing": "leihregal",
+        "x": 2.25,
+        "y": 0,
+        "d": -0.55
+       },
+       "magnet": {
+        "thing": "magnet",
+        "x": -1.25,
+        "y": 1.08,
+        "d": -0.17
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.1,
+        "y": 1.4,
+        "d": -0.5
+       },
+       "ladder": {
+        "thing": "leiter",
+        "x": 2.8,
+        "y": 0,
+        "d": -0.5
+       },
+       "tent": {
+        "thing": "zelt",
+        "x": 2.4,
+        "y": 0.8,
+        "d": -0.5
+       },
+       "mower": {
+        "thing": "rasenmaeher",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.5
+       }
+      }
+     },
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:leiht}",
+        "x": -1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "abc1": {
+        "word": "{a:A}",
+        "x": -0.9,
+        "y": 1.8,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "paper",
+        "glow": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "abc2": {
+        "word": "B",
+        "x": -0.3,
+        "y": 1.8,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "prop": {
+       "abc3": {
+        "word": "C",
+        "x": 0.3,
+        "y": 1.8,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "prop": {
+       "abc4": {
+        "word": "{d:D}",
+        "x": 0.9,
+        "y": 1.8,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "paper",
+        "glow": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "p1": {
+        "word": "{a:sie}",
+        "x": -0.5,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "p2": {
+        "word": "{d:ihm}",
+        "x": 0.2,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "stone"
+       }
+      }
+     },
+     {
+      "prop": {
+       "gift": {
+        "thing": "geschenk",
+        "x": 0.9,
+        "y": 1.08,
+        "d": -0.18
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -1.5,
+        "d": 0.1,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Mensch",
+        {
+         "walk": {
+          "max": 0.1
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e23"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Zusammenfassung",
+   "cast": [
+    "anton",
+    "opa",
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.4,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "max": {
+        "x": -0.9,
+        "d": 0.1,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "set": {
+       "win": 0,
+       "sign": "",
+       "signPic": null,
+       "signGlow": 0,
+       "sweep": null
+      }
+     },
+     {
+      "prop": {
+       "n1": null,
+       "n2": null,
+       "n3": null,
+       "p1": null,
+       "p2": null,
+       "time": null,
+       "place": null,
+       "bad1": null,
+       "bad2": null,
+       "abc1": null,
+       "abc2": null,
+       "abc3": null,
+       "abc4": null,
+       "gift": null,
+       "plaster": null,
+       "goggles": null,
+       "subject": null,
+       "verb": null,
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "counter": {
+        "thing": "theke",
+        "x": 0,
+        "y": 0,
+        "d": -0.2
+       },
+       "shelf": {
+        "thing": "leihregal",
+        "x": 2.25,
+        "y": 0,
+        "d": -0.55
+       },
+       "magnet": {
+        "thing": "magnet",
+        "x": -1.25,
+        "y": 1.08,
+        "d": -0.17
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.1,
+        "y": 1.4,
+        "d": -0.5
+       },
+       "ladder": {
+        "thing": "leiter",
+        "x": 2.8,
+        "y": 0,
+        "d": -0.5
+       },
+       "tent": {
+        "thing": "zelt",
+        "x": 2.4,
+        "y": 0.8,
+        "d": -0.5
+       },
+       "mower": {
+        "thing": "rasenmaeher",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.5
+       }
+      }
+     },
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:leiht}",
+        "x": -1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "o11"
+      }
+     }
+    ],
+    [
+     {
+      "say": "e24"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus-Tipp",
+   "cast": [
+    "anton",
+    "opa",
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.4,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "max": {
+        "x": -0.9,
+        "d": 0.1,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "set": {
+       "win": 0,
+       "sign": "",
+       "signPic": null,
+       "signGlow": 0,
+       "sweep": null
+      }
+     },
+     {
+      "prop": {
+       "n1": null,
+       "n2": null,
+       "n3": null,
+       "p1": null,
+       "p2": null,
+       "time": null,
+       "place": null,
+       "bad1": null,
+       "bad2": null,
+       "abc1": null,
+       "abc2": null,
+       "abc3": null,
+       "abc4": null,
+       "gift": null,
+       "plaster": null,
+       "goggles": null,
+       "subject": null,
+       "verb": null,
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "counter": {
+        "thing": "theke",
+        "x": 0,
+        "y": 0,
+        "d": -0.2
+       },
+       "shelf": {
+        "thing": "leihregal",
+        "x": 2.25,
+        "y": 0,
+        "d": -0.55
+       },
+       "magnet": {
+        "thing": "magnet",
+        "x": -1.25,
+        "y": 1.08,
+        "d": -0.17
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.1,
+        "y": 1.4,
+        "d": -0.5
+       },
+       "ladder": {
+        "thing": "leiter",
+        "x": 2.8,
+        "y": 0,
+        "d": -0.5
+       },
+       "tent": {
+        "thing": "zelt",
+        "x": 2.4,
+        "y": 0.8,
+        "d": -0.5
+       },
+       "mower": {
+        "thing": "rasenmaeher",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.5
+       }
+      }
+     },
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:leiht}",
+        "x": -1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "max": {
+        "x": -2.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "walk": {
+       "max": -0.9
+      }
+     },
+     {
+      "move": {
+       "drill": {
+        "x": -0.6,
+        "y": 1,
+        "d": 0.1,
+        "dur": 1.2,
+        "arc": 0.2
+       }
+      }
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "trig": {
+       "anton": "point"
+      }
+     },
+     {
+      "face": {
+       "anton": "smile"
+      }
+     },
+     {
+      "prop": {
+       "drill": {
+        "on": "max",
+        "x": 0.3,
+        "y": 1,
+        "d": 0.02
+       },
+       "ladder": {
+        "on": "opa",
+        "x": 0.3,
+        "y": 0.2,
+        "d": 0.02
+       }
+      }
+     },
+     {
+      "line": {
+       "id": "a07"
+      }
+     }
+    ],
+    [
+     {
+      "say": "e25"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "So übst du weiter",
+   "cast": [
+    "anton",
+    "opa",
+    "lena",
+    "berger",
+    "adler"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.4,
+        "d": -0.6,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -1.3,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -0.8,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -0.3,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0,
+       1,
+       1
+      ]
+     },
+     {
+      "set": {
+       "win": 0,
+       "sign": "",
+       "signPic": null,
+       "signGlow": 0,
+       "sweep": null
+      }
+     },
+     {
+      "prop": {
+       "n1": null,
+       "n2": null,
+       "n3": null,
+       "p1": null,
+       "p2": null,
+       "time": null,
+       "place": null,
+       "bad1": null,
+       "bad2": null,
+       "abc1": null,
+       "abc2": null,
+       "abc3": null,
+       "abc4": null,
+       "gift": null,
+       "plaster": null,
+       "goggles": null,
+       "subject": null,
+       "verb": null,
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "counter": {
+        "thing": "theke",
+        "x": 0,
+        "y": 0,
+        "d": -0.2
+       },
+       "shelf": {
+        "thing": "leihregal",
+        "x": 2.25,
+        "y": 0,
+        "d": -0.55
+       },
+       "magnet": {
+        "thing": "magnet",
+        "x": -1.25,
+        "y": 1.08,
+        "d": -0.17
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.1,
+        "y": 1.4,
+        "d": -0.5
+       },
+       "ladder": {
+        "thing": "leiter",
+        "x": 2.8,
+        "y": 0,
+        "d": -0.5
+       },
+       "tent": {
+        "thing": "zelt",
+        "x": 2.4,
+        "y": 0.8,
+        "d": -0.5
+       },
+       "mower": {
+        "thing": "rasenmaeher",
+        "x": 3.2,
+        "y": 0,
+        "d": -0.5
+       }
+      }
+     },
+     {
+      "prop": {
+       "verb": {
+        "word": "{v:leiht}",
+        "x": -1.1,
+        "y": 1.06,
+        "d": -0.18,
+        "s": 0.72,
+        "look": "wood"
+       }
+      }
+     }
+    ],
+    [
+     {
+      "say": "e26"
+     }
+    ],
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -3.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "berger": {
+        "x": -4.1,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "adler": {
+        "x": -4.8,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "walk": {
+       "lena": -1.2
+      }
+     },
+     {
+      "wait": 0.2
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "walk": {
+       "berger": -1.8
+      }
+     },
+     {
+      "wait": 0.2
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "walk": {
+       "adler": -2.4
+      }
+     },
+     {
+      "say": "e27"
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "werkstatt",
+ "cast": [
+  "anton",
+  "opa",
+  "max",
+  "huber",
+  "lena",
+  "berger",
+  "adler"
+ ],
+ "animals": {},
+ "cases": true,
+ "setStart": {
+  "win": 0,
+  "sign": "",
+  "signPic": null,
+  "signGlow": 0,
+  "sweep": null
+ },
+ "camStart": 0,
+ "filmStart": [
+  {
+   "place": {
+    "anton": {
+     "x": 0.4,
+     "d": -0.6,
+     "left": false,
+     "show": true
+    },
+    "opa": {
+     "x": -1.4,
+     "d": 0,
+     "left": false,
+     "show": true
+    }
+   }
+  },
+  {
+   "cam": [
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "set": {
+    "win": 0,
+    "sign": "",
+    "signPic": null,
+    "signGlow": 0,
+    "sweep": null
+   }
+  },
+  {
+   "prop": {
+    "n1": null,
+    "n2": null,
+    "n3": null,
+    "p1": null,
+    "p2": null,
+    "time": null,
+    "place": null,
+    "bad1": null,
+    "bad2": null,
+    "abc1": null,
+    "abc2": null,
+    "abc3": null,
+    "abc4": null,
+    "gift": null,
+    "plaster": null,
+    "goggles": null,
+    "subject": null,
+    "verb": null,
+    "tail": null
+   }
+  },
+  {
+   "prop": {
+    "counter": {
+     "thing": "theke",
+     "x": 0,
+     "y": 0,
+     "d": -0.2
+    },
+    "shelf": {
+     "thing": "leihregal",
+     "x": 2.25,
+     "y": 0,
+     "d": -0.55
+    },
+    "magnet": {
+     "thing": "magnet",
+     "x": -1.25,
+     "y": 1.08,
+     "d": -0.17
+    },
+    "drill": {
+     "thing": "bohrer",
+     "x": 2.1,
+     "y": 1.4,
+     "d": -0.5
+    },
+    "ladder": {
+     "thing": "leiter",
+     "x": 2.8,
+     "y": 0,
+     "d": -0.5
+    },
+    "tent": {
+     "thing": "zelt",
+     "x": 2.4,
+     "y": 0.8,
+     "d": -0.5
+    },
+    "mower": {
+     "thing": "rasenmaeher",
+     "x": 3.2,
+     "y": 0,
+     "d": -0.5
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "anton",
+   "opa",
+   "lena",
+   "berger",
+   "adler",
+   "huber"
+  ],
+  "start": [
+   {
+    "place": {
+     "anton": {
+      "x": 0.4,
+      "d": -0.6,
+      "left": false,
+      "show": true
+     },
+     "opa": {
+      "x": -1.4,
+      "d": 0,
+      "left": false,
+      "show": true
+     }
+    }
+   },
+   {
+    "cam": [
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "set": {
+     "win": 0,
+     "sign": "",
+     "signPic": null,
+     "signGlow": 0,
+     "sweep": null
+    }
+   },
+   {
+    "prop": {
+     "n1": null,
+     "n2": null,
+     "n3": null,
+     "p1": null,
+     "p2": null,
+     "time": null,
+     "place": null,
+     "bad1": null,
+     "bad2": null,
+     "abc1": null,
+     "abc2": null,
+     "abc3": null,
+     "abc4": null,
+     "gift": null,
+     "plaster": null,
+     "goggles": null,
+     "subject": null,
+     "verb": null,
+     "tail": null
+    }
+   },
+   {
+    "prop": {
+     "counter": {
+      "thing": "theke",
+      "x": 0,
+      "y": 0,
+      "d": -0.2
+     },
+     "shelf": {
+      "thing": "leihregal",
+      "x": 2.25,
+      "y": 0,
+      "d": -0.55
+     },
+     "magnet": {
+      "thing": "magnet",
+      "x": -1.25,
+      "y": 1.08,
+      "d": -0.17
+     },
+     "drill": {
+      "thing": "bohrer",
+      "x": 2.1,
+      "y": 1.4,
+      "d": -0.5
+     },
+     "ladder": {
+      "thing": "leiter",
+      "x": 2.8,
+      "y": 0,
+      "d": -0.5
+     },
+     "tent": {
+      "thing": "zelt",
+      "x": 2.4,
+      "y": 0.8,
+      "d": -0.5
+     },
+     "mower": {
+      "thing": "rasenmaeher",
+      "x": 3.2,
+      "y": 0,
+      "d": -0.5
+     }
+    }
+   },
+   {
+    "place": {
+     "lena": {
+      "x": -1.3,
+      "d": 0,
+      "left": false,
+      "show": false
+     },
+     "berger": {
+      "x": -0.8,
+      "d": 0,
+      "left": false,
+      "show": false
+     },
+     "adler": {
+      "x": -0.3,
+      "d": 0,
+      "left": false,
+      "show": false
+     },
+     "huber": {
+      "x": -2.6,
+      "d": -1.4,
+      "left": false,
+      "show": false
+     }
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "ask": {
+   "who": "anton",
+   "frame": [
+    "anton",
+    "opa"
+   ]
+  },
+  "right": {
+   "*": {
+    "laugh": [
+     "anton",
+     "opa"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "bubble": true,
+    "hold": 1.6
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "anton",
+    "say": []
+   }
+  },
+  "afterMiss": 1.8,
+  "end": [
+   {
+    "pop": [
+     "drill"
+    ]
+   },
+   {
+    "wait": 0.2
+   },
+   {
+    "pop": [
+     "ladder"
+    ]
+   },
+   {
+    "wait": 0.2
+   },
+   {
+    "pop": [
+     "tent"
+    ]
+   },
+   {
+    "wait": 0.2
+   },
+   {
+    "pop": [
+     "mower"
+    ]
+   },
+   {
+    "set": {
+     "sign": "verliehen",
+     "signGlow": 1
+    }
+   },
+   {
+    "cam": [
+     -4.7,
+     1,
+     1.2
+    ]
+   },
+   {
+    "wait": 1.5
+   },
+   {
+    "cam": [
+     0,
+     1,
+     1.2
+    ]
+   },
+   {
+    "place": {
+     "opa": {
+      "x": -1.4,
+      "d": 0,
+      "left": false,
+      "show": true
+     },
+     "huber": {
+      "x": -2.6,
+      "d": -1.4,
+      "left": false,
+      "show": false
+     }
+    }
+   },
+   {
+    "prop": {
+     "kettle": {
+      "thing": "wasserkocher",
+      "x": 0.7,
+      "y": 1.08,
+      "d": -0.17
+     },
+     "cup": {
+      "thing": "tasse",
+      "x": 0.2,
+      "y": 1.08,
+      "d": -0.17
+     }
+    }
+   },
+   {
+    "move": {
+     "cup": {
+      "x": -1.1,
+      "y": 1,
+      "d": 0.05,
+      "dur": 1.2,
+      "arc": 0.2
+     }
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

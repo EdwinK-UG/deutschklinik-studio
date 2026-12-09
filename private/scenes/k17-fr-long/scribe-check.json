@@ -1,0 +1,335 @@
+[
+ {
+  "line": "e01",
+  "part": 0,
+  "text": "Bonjour et bienvenue ! Aujourd’hui, on fait connaissance avec l’accusatif. Ça a l’air technique, mais voici un secret : tu l’utilises déjà en français, tous les jours.",
+  "heard": "Bonjour et bienvenue. Aujourd'hui, on fait connaissance avec l'accusatif. Ça a l'air technique, mais voici un secret. Tu l'utilises déjà en français tous les jours",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e02",
+  "part": 0,
+  "text": "Tu ne dirais jamais « je vois il ». Tu dis « je le vois ». Je, c’est celui qui voit, et le, c’est celui qu’on voit. Ce petit changement, de il à le, c’est ça, l’accusatif.",
+  "heard": "Tu ne dirais jamais \"Je vois il\". Tu dis \"Je le vois\". \"Je\", c'est celui qui voit et \"le\", c'est celui qu'on voit. Ce petit changement de il à le, c'est ça l'accusatif.",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e03",
+  "part": 0,
+  "text": "L’allemand fait pareil, et il va encore plus loin : il change aussi l’article, le petit mot devant le nom.",
+  "heard": "L'Allemand fait pareil et il va encore plus loin. Il change aussi l'article, le petit mot devant le nom",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e03",
+  "part": 2,
+  "text": "devient",
+  "heard": "Deviens",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e03",
+  "part": 4,
+  "text": "quand le chien est celui qu’on voit.",
+  "heard": "Quand le chien est celui qu'on voit",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e04",
+  "part": 0,
+  "text": "Et voici pourquoi c’est important. En français, c’est l’ordre des mots qui dit qui fait quoi. Le chien chasse la balle, ce n’est pas pareil que la balle chasse le chien. En allemand, c’est l’article qui peut te le dire. Allons voir dans le pré.",
+  "heard": "Et voici pourquoi c'est important. En français, c'est l'ordre des mots qui dit qui fait quoi. Le chien chasse la balle, ce n'est pas pareil que la balle chasse le chien. En allemand, c'est l'article qui peut te le dire. Allons voir dans le pré",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 0,
+  "text": "Voici Max, qui joue dans le pré. Et regarde qui arrive !",
+  "heard": "Voici Max qui joue dans le pré et regarde qui arrive.",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e06",
+  "part": 1,
+  "text": ". Qui voit ? Max. C’est le sujet, au nominatif, alors il reçoit l’anneau jaune.",
+  "heard": "Qui voit Max ? C'est le sujet au nominatif alors il reçoit l'anneau jaune",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e07",
+  "part": 0,
+  "text": "Et qui est-ce que Max voit ? Le chien. Le chien est le complément d’objet, à l’accusatif, avec l’anneau bleu-vert. Écoute l’article :",
+  "heard": "Et qui est-ce que Max voit ? Le chien. Le chien est le complément d'objet à l'accusatif avec l'anneau bleu vert. Écoute l'article",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e07",
+  "part": 2,
+  "text": ", et pas",
+  "heard": "Et pas",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e08",
+  "part": 0,
+  "text": "Maintenant, une bonne nouvelle. À l’accusatif, un seul article change : le masculin. Regarde les lampes.",
+  "heard": "Maintenant, une bonne nouvelle. À l'accusatif, un seul article change : le masculin. Regarde les lampes",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e09",
+  "part": 1,
+  "text": "est devenu",
+  "heard": "est devenu",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e09",
+  "part": 3,
+  "text": ". Mais",
+  "heard": "Mais",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e09",
+  "part": 5,
+  "text": "et",
+  "heard": "Et",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e09",
+  "part": 7,
+  "text": "sont restés exactement pareils.",
+  "heard": "sont restées exactement pareilles",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e10",
+  "part": 0,
+  "text": "C’est pareil pour un, aucun et mon.",
+  "heard": "C'est pareil pour un, aucun et mon",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e10",
+  "part": 2,
+  "text": "devient",
+  "heard": "Deviens",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e10",
+  "part": 4,
+  "text": "devient",
+  "heard": "Devient",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e10",
+  "part": 6,
+  "text": ", et enfin",
+  "heard": "Et enfin",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e10",
+  "part": 8,
+  "text": "devient",
+  "heard": "Deviens",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e11",
+  "part": 0,
+  "text": "Tu en auras besoin tout le temps. Au café :",
+  "heard": "Tu en auras besoin tout le temps au café",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e11",
+  "part": 2,
+  "text": ". Et à la maison, quand tu es encore en retard :",
+  "heard": "Et à la maison, quand tu es encore en retard",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e12",
+  "part": 1,
+  "text": ". Le chien chasse la balle.",
+  "heard": "Le chien chasse la balle",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e13",
+  "part": 0,
+  "text": "Maintenant, regarde bien. L’allemand peut mettre l’objet en premier :",
+  "heard": "Maintenant, regarde bien. L'Allemand peut mettre l'objet en premier",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e13",
+  "part": 2,
+  "text": ". En français, cet ordre voudrait dire que c’est la balle qui chasse. Mais",
+  "heard": "En français, cet ordre voudrait dire que c'est la balle qui chasse, mais",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e13",
+  "part": 4,
+  "text": "te dit que la balle est l’objet. Donc c’est toujours le chien qui chasse !",
+  "heard": "Te dit que la balle est l'objet, donc c'est toujours le chien qui chasse",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e14",
+  "part": 0,
+  "text": "Mais si on échange les articles :",
+  "heard": "Mais si on échange des articles?",
+  "lang_detected": "fra",
+  "share": 0.83,
+  "ok": true
+ },
+ {
+  "line": "e15",
+  "part": 0,
+  "text": "Donc, avec les noms masculins, c’est l’article qui dit qui fait quoi, pas l’ordre des mots. C’est la grande différence avec le français.",
+  "heard": "Donc avec les noms masculins, c'est l'article qui dit qui fait quoi, pas l'ordre des mots. C'est la grande différence avec le français",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e16",
+  "part": 0,
+  "text": "Pour trouver l’objet, pose une question. Pour les personnes et les animaux, le sujet répond à",
+  "heard": "Pour trouver l'objet, pose une question. Pour les personnes et les animaux, le sujet répond à",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e16",
+  "part": 2,
+  "text": ", et l’objet répond à",
+  "heard": "Et l'objet répond à",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e16",
+  "part": 4,
+  "text": ". En français, c’est « qui » les deux fois – l’allemand, lui, a deux mots différents !",
+  "heard": "En français, c'est qui les deux fois. L'allemand, lui, a deux mots différents",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e17",
+  "part": 0,
+  "text": "Pour les choses, il n’y a qu’un seul mot interrogatif, le même pour le sujet et pour l’objet. Demandons à Max.",
+  "heard": "Pour les choses, il n'y a qu'un seul mot interrogatif, le même pour le sujet et pour l'objet. Demandons à Max",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e18",
+  "part": 1,
+  "text": "Qu’est-ce que le chien a ?",
+  "heard": "Qu'est-ce que le chien a ?",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e18",
+  "part": 3,
+  "text": ". C’est une chose, donc la question est « quoi », et l’article te dit que c’est l’objet.",
+  "heard": "C'est une chose, donc la question est quoi ? Et l'article te dit que c'est l'objet",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e19",
+  "part": 0,
+  "text": "Résumons. Un : l’objet se met à l’accusatif. Deux : seuls les mots masculins changent,",
+  "heard": "Résumons. Un : l'objet se met à l'accusatif. Deux : seuls les mots masculins changent",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e19",
+  "part": 2,
+  "text": ". Trois : c’est l’article, et pas l’ordre des mots, qui dit qui fait quoi.",
+  "heard": "Trois, c'est l'article et pas l'ordre des mots qui dit qui fait quoi",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e20",
+  "part": 0,
+  "text": "Tu te souviens de « je le vois », au début ? Maintenant, tu connais aussi la version allemande. À toi : fais jouer les animaux !",
+  "heard": "Tu te souviens de je le vois au début ? Maintenant, tu connais aussi la version allemande. À toi. Fais jouer les animaux",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ }
+]

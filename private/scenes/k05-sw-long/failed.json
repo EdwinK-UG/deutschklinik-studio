@@ -1,0 +1,37 @@
+[
+ {
+  "clip": "audio/e05.mp3",
+  "part": 4,
+  "lang": "sw",
+  "text": "ni lazima nifanye.",
+  "heard": "Nilazima nifanye"
+ },
+ {
+  "clip": "audio/e05.mp3",
+  "part": 8,
+  "lang": "sw",
+  "text": "ni nataka, au nimepanga.",
+  "heard": "Ninataka au nimepanga"
+ },
+ {
+  "clip": "audio/e05.mp3",
+  "part": 12,
+  "lang": "sw",
+  "text": "ni ningependa. Hiyo ndiyo ya adabu.",
+  "heard": "Nin ingependa. Hiyo ndiyo ya adabu"
+ },
+ {
+  "clip": "audio/t02.mp3",
+  "part": 0,
+  "lang": "sw",
+  "text": "Mbinu ya kukumbuka:",
+  "heard": "Binu ya kukumbuka"
+ },
+ {
+  "clip": "audio/t03.mp3",
+  "part": 2,
+  "lang": "sw",
+  "text": ", au",
+  "heard": "Ao"
+ }
+]

@@ -1,0 +1,776 @@
+{
+ "parts": [
+  {
+   "line": "e01",
+   "part": 0,
+   "lang": "fr",
+   "text": "Bonjour et bienvenue ! Aujourd’hui, on fait connaissance avec l’accusatif. Ça a l’air technique, mais voici un secret : tu l’utilises déjà en français, tous les jours.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e02",
+   "part": 0,
+   "lang": "fr",
+   "text": "Tu ne dirais jamais « je vois il ». Tu dis « je le vois ». Je, c’est celui qui voit, et le, c’est celui qu’on voit. Ce petit changement, de il à le, c’est ça, l’accusatif.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 0,
+   "lang": "fr",
+   "text": "L’allemand fait pareil, et il va encore plus loin : il change aussi l’article, le petit mot devant le nom.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 1,
+   "lang": "de",
+   "text": "der Hund",
+   "want": 0.82,
+   "top_other": [
+    "en",
+    0.04
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 2,
+   "lang": "fr",
+   "text": "devient",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 3,
+   "lang": "de",
+   "text": "den Hund",
+   "want": 0.93,
+   "top_other": [
+    "en",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 4,
+   "lang": "fr",
+   "text": "quand le chien est celui qu’on voit.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e04",
+   "part": 0,
+   "lang": "fr",
+   "text": "Et voici pourquoi c’est important. En français, c’est l’ordre des mots qui dit qui fait quoi. Le chien chasse la balle, ce n’est pas pareil que la balle chasse le chien. En allemand, c’est l’article qui peut te le dire. Allons voir dans le pré.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 0,
+   "lang": "fr",
+   "text": "Voici Max, qui joue dans le pré. Et regarde qui arrive !",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 0,
+   "lang": "de",
+   "text": "Max sieht den Hund",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 1,
+   "lang": "fr",
+   "text": ". Qui voit ? Max. C’est le sujet, au nominatif, alors il reçoit l’anneau jaune.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 0,
+   "lang": "fr",
+   "text": "Et qui est-ce que Max voit ? Le chien. Le chien est le complément d’objet, à l’accusatif, avec l’anneau bleu-vert. Écoute l’article :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 1,
+   "lang": "de",
+   "text": "den Hund",
+   "want": 0.94,
+   "top_other": [
+    "en",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 2,
+   "lang": "fr",
+   "text": ", et pas",
+   "want": 0.94,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 3,
+   "lang": "de",
+   "text": "der Hund.",
+   "want": 0.9,
+   "top_other": [
+    "en",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e08",
+   "part": 0,
+   "lang": "fr",
+   "text": "Maintenant, une bonne nouvelle. À l’accusatif, un seul article change : le masculin. Regarde les lampes.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 0,
+   "lang": "de",
+   "text": "der Hund",
+   "want": 0.89,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 1,
+   "lang": "fr",
+   "text": "est devenu",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 2,
+   "lang": "de",
+   "text": "den Hund",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 3,
+   "lang": "fr",
+   "text": ". Mais",
+   "want": 0.07,
+   "top_other": [
+    "en",
+    0.2
+   ],
+   "ok": false
+  },
+  {
+   "line": "e09",
+   "part": 4,
+   "lang": "de",
+   "text": "das Lamm, die Katze",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 5,
+   "lang": "fr",
+   "text": "et",
+   "want": 0.05,
+   "top_other": [
+    "en",
+    0.22
+   ],
+   "ok": false
+  },
+  {
+   "line": "e09",
+   "part": 6,
+   "lang": "de",
+   "text": "die Vögel",
+   "want": 0.72,
+   "top_other": [
+    "fr",
+    0.1
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 7,
+   "lang": "fr",
+   "text": "sont restés exactement pareils.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 0,
+   "lang": "fr",
+   "text": "C’est pareil pour un, aucun et mon.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 1,
+   "lang": "de",
+   "text": "ein Hund",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 2,
+   "lang": "fr",
+   "text": "devient",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 3,
+   "lang": "de",
+   "text": "einen Hund, kein Hund",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 4,
+   "lang": "fr",
+   "text": "devient",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 5,
+   "lang": "de",
+   "text": "keinen Hund",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 6,
+   "lang": "fr",
+   "text": ", et enfin",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 7,
+   "lang": "de",
+   "text": "mein Hund",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 8,
+   "lang": "fr",
+   "text": "devient",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 9,
+   "lang": "de",
+   "text": "meinen Hund.",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 0,
+   "lang": "fr",
+   "text": "Tu en auras besoin tout le temps. Au café :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich nehme einen Kaffee",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 2,
+   "lang": "fr",
+   "text": ". Et à la maison, quand tu es encore en retard :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 3,
+   "lang": "de",
+   "text": "Ich suche meinen Schlüssel!",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 0,
+   "lang": "de",
+   "text": "Der Hund jagt den Ball",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 1,
+   "lang": "fr",
+   "text": ". Le chien chasse la balle.",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 0,
+   "lang": "fr",
+   "text": "Maintenant, regarde bien. L’allemand peut mettre l’objet en premier :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 1,
+   "lang": "de",
+   "text": "Den Ball jagt der Hund",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 2,
+   "lang": "fr",
+   "text": ". En français, cet ordre voudrait dire que c’est la balle qui chasse. Mais",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 3,
+   "lang": "de",
+   "text": "den Ball",
+   "want": 0.77,
+   "top_other": [
+    "en",
+    0.13
+   ],
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 4,
+   "lang": "fr",
+   "text": "te dit que la balle est l’objet. Donc c’est toujours le chien qui chasse !",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e14",
+   "part": 0,
+   "lang": "fr",
+   "text": "Mais si on échange les articles :",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e14",
+   "part": 1,
+   "lang": "de",
+   "text": "Der Ball jagt den Hund!",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 0,
+   "lang": "fr",
+   "text": "Donc, avec les noms masculins, c’est l’article qui dit qui fait quoi, pas l’ordre des mots. C’est la grande différence avec le français.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 0,
+   "lang": "fr",
+   "text": "Pour trouver l’objet, pose une question. Pour les personnes et les animaux, le sujet répond à",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 1,
+   "lang": "de",
+   "text": "wer sieht?",
+   "want": 0.46,
+   "top_other": [
+    "fr",
+    0.31
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 2,
+   "lang": "fr",
+   "text": ", et l’objet répond à",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 3,
+   "lang": "de",
+   "text": "wen sieht er?",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 4,
+   "lang": "fr",
+   "text": ". En français, c’est « qui » les deux fois – l’allemand, lui, a deux mots différents !",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 0,
+   "lang": "fr",
+   "text": "Pour les choses, il n’y a qu’un seul mot interrogatif, le même pour le sujet et pour l’objet. Demandons à Max.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 0,
+   "lang": "de",
+   "text": "Was hat der Hund?",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 1,
+   "lang": "fr",
+   "text": "Qu’est-ce que le chien a ?",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 2,
+   "lang": "de",
+   "text": "Den Ball",
+   "want": 0.89,
+   "top_other": [
+    "en",
+    0.08
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 3,
+   "lang": "fr",
+   "text": ". C’est une chose, donc la question est « quoi », et l’article te dit que c’est l’objet.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 0,
+   "lang": "fr",
+   "text": "Résumons. Un : l’objet se met à l’accusatif. Deux : seuls les mots masculins changent,",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 1,
+   "lang": "de",
+   "text": "der wird den, ein wird einen",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 2,
+   "lang": "fr",
+   "text": ". Trois : c’est l’article, et pas l’ordre des mots, qui dit qui fait quoi.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e20",
+   "part": 0,
+   "lang": "fr",
+   "text": "Tu te souviens de « je le vois », au début ? Maintenant, tu connais aussi la version allemande. À toi : fais jouer les animaux !",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  }
+ ],
+ "failed": [
+  {
+   "clip": "audio/e09.mp3",
+   "part": 3,
+   "line": "e09",
+   "lang": "fr",
+   "text": ". Mais",
+   "want": 0.07,
+   "top_other": [
+    "en",
+    0.2
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e09.mp3",
+   "part": 5,
+   "line": "e09",
+   "lang": "fr",
+   "text": "et",
+   "want": 0.05,
+   "top_other": [
+    "en",
+    0.22
+   ],
+   "ok": false
+  }
+ ]
+}

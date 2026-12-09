@@ -1,0 +1,1000 @@
+{
+ "n": 57,
+ "level": "B1",
+ "title": "Verben mit Präfix: trennbar oder untrennbar?",
+ "kicker": "Ich mache auf – ich verkaufe.",
+ "intro": "Viele Verben haben ein Präfix vor dem Verb. Manche Präfixe trennen sich vom Verb und gehen ans Satzende: Ich <b>mache</b> das Fenster <b>auf</b>. Andere bleiben immer fest am Verb: Ich <b>verkaufe</b> mein Fahrrad. Das Präfix entscheidet – und auch die Formen im Perfekt und mit zu.",
+ "hero": "Ich {v:kaufe} heute {t:ein} – du {v:bestellst} Pizza!",
+ "lemmas": {
+  "kaufe": "einkaufen",
+  "bestellst": "bestellen",
+  "mache": "aufmachen",
+  "verkaufe": "verkaufen",
+  "aufgemacht": "aufmachen",
+  "verkauft": "verkaufen",
+  "aufzumachen": "aufmachen",
+  "eingestiegen": "einsteigen",
+  "verstanden": "verstehen",
+  "steige": "einsteigen"
+ },
+ "understand": [
+  {
+   "type": "slots",
+   "title": "Die Schere: Das Präfix wandert ans Ende",
+   "rows": [
+    [
+     [
+      "Ich",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "mache",
+      "v",
+      "Position 2"
+     ],
+     [
+      "auf",
+      "vt",
+      "Ende"
+     ]
+    ],
+    [
+     [
+      "Ich",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "mache",
+      "v",
+      "Position 2"
+     ],
+     [
+      "jetzt",
+      "x",
+      ""
+     ],
+     [
+      "auf",
+      "vt",
+      "Ende"
+     ]
+    ],
+    [
+     [
+      "Ich",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "mache",
+      "v",
+      "Position 2"
+     ],
+     [
+      "jetzt",
+      "x",
+      ""
+     ],
+     [
+      "das Fenster",
+      "a",
+      "Akkusativ"
+     ],
+     [
+      "auf",
+      "vt",
+      "Ende"
+     ]
+    ]
+   ],
+   "note": "Bei einem trennbaren Verb steht der Teil mit der Endung auf <b>Position 2</b>, das Präfix ganz am <b>Ende</b>. Alles andere kommt dazwischen. Der Satz wird länger, aber das Präfix bleibt am Ende – wie die zwei Hälften einer offenen Schere."
+  },
+  {
+   "type": "cards",
+   "title": "Das Präfix entscheidet",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "trennbar",
+     "s": "Präfix betont: AUFmachen",
+     "k": "ac",
+     "icon": "scissors",
+     "p": "Häufige Präfixe: ab-, an-, auf-, aus-, bei-, ein-, fern-, fest-, her-, hin-, los-, mit-, nach-, vor-, weg-, zu-, zurück-, zusammen- … Viele sehen aus wie eine Präposition oder ein Adverb.",
+     "ex": "Der Zug {v:fährt} um acht Uhr {t:ab}."
+    },
+    {
+     "t": "untrennbar",
+     "s": "Präfix unbetont: verKAUfen",
+     "k": "f",
+     "icon": "link",
+     "p": "Diese Präfixe bleiben immer fest am Verb: ver-, be-, ent-, er-, zer-, ge-, emp- (und auch miss-). Sie sind nie betont und stehen nie allein.",
+     "ex": "Leider {v:verspätet} sich der Zug heute."
+    }
+   ],
+   "foot": "Hör auf die Betonung: {e:AN}rufen, {e:AUS}schlafen, {e:MIT}nehmen – aber be{e:ZAH}len, ver{e:STE}hen, emp{e:FEH}len."
+  },
+  {
+   "type": "merk",
+   "text": "Die sieben untrennbaren Präfixe: ver-, be-, ent-, er-, zer-, ge-, emp-. Mit ihnen bleibt das Verb in jeder Form ein Wort."
+  },
+  {
+   "type": "grid",
+   "title": "Ein trennbares und ein untrennbares Verb in allen Formen",
+   "head": [
+    "",
+    "trennbar: aufmachen",
+    "untrennbar: verkaufen"
+   ],
+   "rows": [
+    [
+     "Präsens",
+     "Ich {v:mache} das Fenster {t:auf}.",
+     "Ich {v:verkaufe} mein Fahrrad."
+    ],
+    [
+     "Präteritum",
+     "Ich {v:machte} das Fenster {t:auf}.",
+     "Ich {v:verkaufte} mein Fahrrad."
+    ],
+    [
+     "Perfekt",
+     "Ich habe das Fenster {t:aufgemacht}.",
+     "Ich habe mein Fahrrad {t:verkauft}."
+    ],
+    [
+     "mit Modalverb",
+     "Ich will das Fenster {t:aufmachen}.",
+     "Ich will mein Fahrrad {t:verkaufen}."
+    ],
+    [
+     "im Nebensatz",
+     "Es wird kalt, weil ich das Fenster {t:aufmache}.",
+     "Ich bin traurig, weil ich mein Fahrrad {t:verkaufe}."
+    ],
+    [
+     "zu + Infinitiv",
+     "Vergiss nicht, das Fenster {t:aufzumachen}.",
+     "Es ist schwer, mein Fahrrad {t:zu verkaufen}."
+    ],
+    [
+     "Imperativ",
+     "{v:Mach} bitte das Fenster {t:auf}!",
+     "{v:Verkauf} doch dein Fahrrad!"
+    ]
+   ],
+   "foot": "Getrennt wird nur, wenn das Verb auf Position 2 (oder in der Frage und im Imperativ auf Position 1) steht: im Präsens, im Präteritum und im Imperativ. Steht das Verb am Satzende – mit Modalverb, im Nebensatz, mit zu – schreibt man es zusammen."
+  },
+  {
+   "type": "cards",
+   "title": "Wohin kommen ge- und zu?",
+   "min": "13rem",
+   "items": [
+    {
+     "t": "Perfekt trennbar",
+     "k": "ac",
+     "p": "ge- steht <b>zwischen</b> Präfix und Verb.",
+     "ex": "auf{e:ge}macht, ein{e:ge}stiegen, an{e:ge}kommen"
+    },
+    {
+     "t": "Perfekt untrennbar",
+     "k": "f",
+     "p": "<b>Kein ge-</b>: Das Präfix steht schon vorne.",
+     "ex": "verkauft, bezahlt, verstanden, entschieden"
+    },
+    {
+     "t": "zu + Infinitiv trennbar",
+     "k": "ac",
+     "p": "zu steht in der Mitte – alles ist <b>ein</b> Wort.",
+     "ex": "auf{e:zu}machen, ab{e:zu}holen, ein{e:zu}kaufen"
+    },
+    {
+     "t": "zu + Infinitiv untrennbar",
+     "k": "f",
+     "p": "zu steht <b>vor</b> dem Verb – zwei Wörter.",
+     "ex": "{e:zu} verkaufen, {e:zu} bezahlen, {e:zu} erklären"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "Unregelmäßige Verben: Das Präfix ändert die Form nicht",
+   "head": [
+    "Grundverb",
+    "Partizip",
+    "trennbar",
+    "untrennbar"
+   ],
+   "rows": [
+    [
+     "steigen",
+     "gestiegen",
+     "eingestiegen",
+     "bestiegen"
+    ],
+    [
+     "springen",
+     "gesprungen",
+     "angesprungen",
+     "zersprungen"
+    ],
+    [
+     "scheiden",
+     "geschieden",
+     "ausgeschieden",
+     "entschieden"
+    ],
+    [
+     "fahren",
+     "gefahren",
+     "abgefahren",
+     "erfahren"
+    ],
+    [
+     "halten",
+     "gehalten",
+     "angehalten",
+     "erhalten"
+    ],
+    [
+     "kommen",
+     "gekommen",
+     "angekommen",
+     "bekommen"
+    ],
+    [
+     "stehen",
+     "gestanden",
+     "aufgestanden",
+     "verstanden"
+    ],
+    [
+     "sprechen",
+     "gesprochen",
+     "angesprochen",
+     "versprochen"
+    ],
+    [
+     "schlafen",
+     "geschlafen",
+     "eingeschlafen",
+     "verschlafen"
+    ]
+   ],
+   "foot": "Das Grundverb bestimmt die Form: Ist <b>stehen</b> unregelmäßig, sind auch aufstehen und verstehen unregelmäßig. Trennbar: Präfix + ge + Partizip. Untrennbar: Präfix + Partizip ohne ge."
+  },
+  {
+   "type": "note",
+   "title": "Häufige Frage: Warum nicht „Ich kaufe mein Fahrrad ver“?",
+   "text": "Man sagt: Ich {v:kaufe} am Samstag Brot {t:ein}. Aber man sagt nie: Ich kaufe mein Fahrrad ver. ein- ist ein trennbares Präfix, ver- ist untrennbar. Richtig ist also: Ich {v:verkaufe} mein Fahrrad. Ob ein Verb sich trennt, hängt nur vom Präfix ab – nicht vom Grundverb."
+  },
+  {
+   "type": "cards",
+   "title": "Extra: Präfixe, die beides sein können",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "trennbar (betont)",
+     "k": "ac",
+     "p": "Oft die wörtliche, konkrete Bedeutung.",
+     "ex": "Die Fähre {v:setzt} uns ans andere Ufer {t:über}. ({e:ÜBER}setzen)"
+    },
+    {
+     "t": "untrennbar (unbetont)",
+     "k": "f",
+     "p": "Oft eine übertragene Bedeutung.",
+     "ex": "Kato {v:übersetzt} den Brief ins Englische. (über{e:SET}zen)"
+    }
+   ],
+   "foot": "So funktionieren auch über-, unter-, um-, durch- und wieder-. Achtung: <b>unterschreiben</b> und <b>wiederholen</b> (noch einmal sagen) sind untrennbar: Ich {v:unterschreibe} den Vertrag. Wir {v:wiederholen} die Wörter."
+  }
+ ],
+ "examples": [
+  "Der Film {v:fängt} um acht Uhr {t:an}.",
+  "Ich {v:bezahle} heute das Essen.",
+  "Wir haben gestern lange {t:ferngesehen}.",
+  "Hast du die Aufgabe {t:verstanden}?",
+  "Kannst du mich morgen {t:abholen}?",
+  "Ich hoffe, dass der Bus pünktlich {t:ankommt}.",
+  "Es ist nicht leicht, früh {t:aufzustehen}.",
+  "{v:Nimm} doch einen Schirm {t:mit}!"
+ ],
+ "exercises": [
+  {
+   "id": "u2",
+   "type": "choice",
+   "title": "Trennen oder nicht?",
+   "instr": "Ist das Verb trennbar oder untrennbar? Achte auf das Präfix.",
+   "source": {
+    "chapter": 57,
+    "exercise": "1a"
+   },
+   "items": [
+    "verkaufen: ((untrennbar|trennbar))",
+    "zumachen: ((trennbar|untrennbar))",
+    "beginnen: ((untrennbar|trennbar))",
+    "mitnehmen: ((trennbar|untrennbar))",
+    "entdecken: ((untrennbar|trennbar))",
+    "fernsehen: ((trennbar|untrennbar))",
+    "gehören: ((untrennbar|trennbar))",
+    "zerbrechen: ((untrennbar|trennbar))",
+    "ausschlafen: ((trennbar|untrennbar))",
+    "empfangen: ((untrennbar|trennbar))",
+    "vorlesen: ((trennbar|untrennbar))",
+    "erklären: ((untrennbar|trennbar))"
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "type",
+   "title": "Sätze im Präsens",
+   "instr": "Schreib Sätze im Präsens mit „ich“. Trennt sich das Verb?",
+   "source": {
+    "chapter": 57,
+    "exercise": "1b"
+   },
+   "items": [
+    {
+     "q": "zumachen • die Tür",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "mache die Tür zu"
+     ],
+     "bad": [
+      "zumache die Tür",
+      "mache zu die Tür"
+     ],
+     "spec": "ex1b — separable, prefix to the end"
+    },
+    {
+     "q": "verkaufen • mein altes Handy",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "verkaufe mein altes Handy"
+     ],
+     "bad": [
+      "kaufe mein altes Handy ver"
+     ],
+     "spec": "ex1b — inseparable ver-"
+    },
+    {
+     "q": "mitnehmen • einen Regenschirm",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "nehme einen Regenschirm mit"
+     ],
+     "bad": [
+      "mitnehme einen Regenschirm",
+      "nehme mit einen Regenschirm"
+     ],
+     "spec": "ex1b — separable irregular"
+    },
+    {
+     "q": "beginnen • den Kurs",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "beginne den Kurs"
+     ],
+     "bad": [
+      "ginne den Kurs be"
+     ],
+     "spec": "ex1b — inseparable be-"
+    },
+    {
+     "q": "vorlesen • den Kindern eine Geschichte",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "lese den Kindern eine Geschichte vor"
+     ],
+     "bad": [
+      "vorlese den Kindern eine Geschichte",
+      "lese vor den Kindern eine Geschichte"
+     ],
+     "spec": "ex1b — separable with Dat + Akk object (like 'dem Kind das Computerspielen')"
+    },
+    {
+     "q": "entdecken • einen Fehler",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "entdecke einen Fehler"
+     ],
+     "bad": [
+      "decke einen Fehler ent"
+     ],
+     "spec": "ex1b — inseparable ent-"
+    },
+    {
+     "q": "abholen • meine Schwester am Bahnhof",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "hole meine Schwester am Bahnhof ab",
+      "hole am Bahnhof meine Schwester ab"
+     ],
+     "bad": [
+      "abhole meine Schwester am Bahnhof",
+      "hole ab meine Schwester am Bahnhof"
+     ],
+     "spec": "ex1b — separable, longer middle field"
+    },
+    {
+     "q": "ausschalten • den Fernseher",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "schalte den Fernseher aus"
+     ],
+     "bad": [
+      "ausschalte den Fernseher"
+     ],
+     "spec": "ex1b — separable"
+    },
+    {
+     "q": "empfehlen • meiner Freundin ein Café",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "empfehle meiner Freundin ein Café"
+     ],
+     "bad": [
+      "fehle meiner Freundin ein Café emp",
+      "empfehle meine Freundin ein Café"
+     ],
+     "spec": "ex1b — inseparable emp- with Dat + Akk"
+    }
+   ]
+  },
+  {
+   "id": "u1",
+   "type": "fill",
+   "title": "Der Umzugstag",
+   "instr": "Kato erzählt von seinem Umzug. Ergänze das Partizip Perfekt. Trennbar mit ge in der Mitte – oder untrennbar ohne ge?",
+   "source": {
+    "chapter": 57,
+    "exercise": "2"
+   },
+   "items": [
+    "Am Samstag bin ich schon um fünf Uhr [[aufgewacht]] (aufwachen) und habe die letzten Kisten [[eingepackt]] (einpacken).",
+    "Um sieben ist mein Bruder mit dem Transporter [[vorgefahren]] (vorfahren).",
+    "Leider hat er den Schlüssel für die neue Wohnung [[vergessen]] (vergessen), also ist er noch einmal [[umgekehrt]] (umkehren).",
+    "Inzwischen habe ich das Bett [[abgebaut]] (abbauen) und die Lampen [[abgenommen]] (abnehmen).",
+    "Meine Nachbarin hat uns Kaffee [[vorbeigebracht]] (vorbeibringen).",
+    "Um zehn haben wir den Transporter [[beladen]] (beladen).",
+    "Unterwegs ist plötzlich der Motor [[ausgegangen]] (ausgehen), und wir haben den Pannendienst [[benachrichtigt]] (benachrichtigen).",
+    "Der Mechaniker hat das Problem sofort [[erkannt]] (erkennen) und ein neues Kabel [[eingebaut]] (einbauen).",
+    "Am Nachmittag sind wir endlich in die neue Wohnung [[eingezogen]] (einziehen).",
+    "Am Abend habe ich für alle Helfer Pizza [[bestellt]] (bestellen), und danach bin ich sofort [[eingeschlafen]] (einschlafen)."
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "type",
+   "title": "Nebensätze mit wenn",
+   "instr": "Verbinde die Sätze mit „wenn“. Der Hauptsatz steht schon da. Wohin kommt das Verb im Nebensatz?",
+   "source": {
+    "chapter": 57,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "q": "Meine Katze freut sich. Ich komme nach Hause zurück.",
+     "pre": "Meine Katze freut sich,",
+     "end": ".",
+     "ok": [
+      "wenn ich nach Hause zurückkomme",
+      "wenn ich zurück nach Hause komme"
+     ],
+     "bad": [
+      "wenn ich komme nach Hause zurück",
+      "wenn ich nach Hause komme zurück",
+      "wenn ich nach Hause zurück komme"
+     ],
+     "spec": "ex3 — separable joined at the end of the subordinate clause"
+    },
+    {
+     "q": "Es ist nett. Du meldest dich vorher an.",
+     "pre": "Es ist nett,",
+     "end": ".",
+     "ok": [
+      "wenn du dich vorher anmeldest"
+     ],
+     "bad": [
+      "wenn du meldest dich vorher an",
+      "wenn du dich vorher an meldest"
+     ],
+     "spec": "ex3 — separable reflexive"
+    },
+    {
+     "q": "Wir freuen uns. Ihr besucht uns bald.",
+     "pre": "Wir freuen uns,",
+     "end": ".",
+     "ok": [
+      "wenn ihr uns bald besucht"
+     ],
+     "bad": [
+      "wenn ihr besucht uns bald"
+     ],
+     "spec": "ex3 — inseparable, verb simply at the end"
+    },
+    {
+     "q": "Ich bin nervös. Der Zug fährt gleich ab.",
+     "pre": "Ich bin nervös,",
+     "end": ".",
+     "ok": [
+      "wenn der Zug gleich abfährt"
+     ],
+     "bad": [
+      "wenn der Zug fährt gleich ab",
+      "wenn der Zug gleich ab fährt"
+     ],
+     "spec": "ex3 — separable"
+    },
+    {
+     "q": "Man spart Strom. Man schaltet das Licht aus.",
+     "pre": "Man spart Strom,",
+     "end": ".",
+     "ok": [
+      "wenn man das Licht ausschaltet"
+     ],
+     "bad": [
+      "wenn man schaltet das Licht aus"
+     ],
+     "spec": "ex3 — separable with man"
+    },
+    {
+     "q": "Ich werde sauer. Mein Bruder isst meine Schokolade auf.",
+     "pre": "Ich werde sauer,",
+     "end": ".",
+     "ok": [
+      "wenn mein Bruder meine Schokolade aufisst"
+     ],
+     "bad": [
+      "wenn mein Bruder isst meine Schokolade auf",
+      "wenn mein Bruder meine Schokolade auf isst"
+     ],
+     "spec": "ex3 — separable, irregular stem"
+    },
+    {
+     "q": "Die Lehrerin ist zufrieden. Wir verstehen die Regel.",
+     "pre": "Die Lehrerin ist zufrieden,",
+     "end": ".",
+     "ok": [
+      "wenn wir die Regel verstehen"
+     ],
+     "bad": [
+      "wenn wir verstehen die Regel"
+     ],
+     "spec": "ex3 — inseparable"
+    },
+    {
+     "q": "Lena ist glücklich. Sie bekommt eine Postkarte.",
+     "pre": "Lena ist glücklich,",
+     "end": ".",
+     "ok": [
+      "wenn sie eine Postkarte bekommt"
+     ],
+     "bad": [
+      "wenn sie bekommt eine Postkarte"
+     ],
+     "spec": "ex3 — inseparable be-"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "type",
+   "title": "Keine Zeit!",
+   "instr": "Jonas hat heute zu viel zu tun. Ergänze den Satz mit zu + Infinitiv. Wohin kommt „zu“?",
+   "source": {
+    "chapter": 57,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "abwaschen",
+     "pre": "Ich habe heute keine Zeit,",
+     "end": ".",
+     "ok": [
+      "abzuwaschen"
+     ],
+     "bad": [
+      "zu abwaschen",
+      "ab zu waschen"
+     ],
+     "spec": "ex4 — separable, zu in the middle"
+    },
+    {
+     "q": "den Müll rausbringen",
+     "pre": "Ich habe heute keine Zeit,",
+     "end": ".",
+     "ok": [
+      "den Müll rauszubringen",
+      "den Müll herauszubringen",
+      "den Müll hinauszubringen"
+     ],
+     "bad": [
+      "den Müll zu rausbringen"
+     ],
+     "spec": "ex4 — separable"
+    },
+    {
+     "q": "die Rechnungen bezahlen",
+     "pre": "Ich habe heute keine Zeit,",
+     "end": ".",
+     "ok": [
+      "die Rechnungen zu bezahlen"
+     ],
+     "bad": [
+      "die Rechnungen bezuzahlen"
+     ],
+     "spec": "ex4 — inseparable, zu in front"
+    },
+    {
+     "q": "meine Oma besuchen",
+     "pre": "Ich habe heute keine Zeit,",
+     "end": ".",
+     "ok": [
+      "meine Oma zu besuchen"
+     ],
+     "bad": [
+      "meine Oma bezusuchen"
+     ],
+     "spec": "ex4 — inseparable"
+    },
+    {
+     "q": "die Blumen gießen",
+     "pre": "Ich habe heute keine Zeit,",
+     "end": ".",
+     "ok": [
+      "die Blumen zu gießen"
+     ],
+     "bad": [
+      "die Blumen gießen",
+      "zu die Blumen gießen"
+     ],
+     "spec": "ex4 — verb without prefix (like 'meine Arbeit beginnen' contrast)"
+    },
+    {
+     "q": "den Hund ausführen",
+     "pre": "Ich habe heute keine Zeit,",
+     "end": ".",
+     "ok": [
+      "den Hund auszuführen"
+     ],
+     "bad": [
+      "den Hund zu ausführen"
+     ],
+     "spec": "ex4 — separable"
+    },
+    {
+     "q": "das Formular ausfüllen",
+     "pre": "Ich habe heute keine Zeit,",
+     "end": ".",
+     "ok": [
+      "das Formular auszufüllen"
+     ],
+     "bad": [
+      "das Formular zu ausfüllen"
+     ],
+     "spec": "ex4 — separable"
+    },
+    {
+     "q": "die Kinder vom Sport abholen",
+     "pre": "Ich habe heute keine Zeit,",
+     "end": ".",
+     "ok": [
+      "die Kinder vom Sport abzuholen"
+     ],
+     "bad": [
+      "die Kinder vom Sport zu abholen"
+     ],
+     "spec": "ex4 — separable"
+    },
+    {
+     "q": "die E-Mails beantworten",
+     "pre": "Ich habe heute keine Zeit,",
+     "end": ".",
+     "ok": [
+      "die E-Mails zu beantworten"
+     ],
+     "bad": [
+      "die E-Mails bezuantworten"
+     ],
+     "spec": "ex4 — inseparable be-"
+    },
+    {
+     "q": "meinen Koffer auspacken",
+     "pre": "Ich habe heute keine Zeit,",
+     "end": ".",
+     "ok": [
+      "meinen Koffer auszupacken"
+     ],
+     "bad": [
+      "meinen Koffer zu auspacken"
+     ],
+     "spec": "ex4 — separable"
+    },
+    {
+     "q": "mich umziehen",
+     "pre": "Ich habe heute keine Zeit,",
+     "end": ".",
+     "ok": [
+      "mich umzuziehen"
+     ],
+     "bad": [
+      "mich zu umziehen"
+     ],
+     "spec": "ex4 — separable reflexive"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "fill",
+   "title": "Das Konzert",
+   "instr": "Wanjiru erzählt. Welche Form passt: Präsens, Partizip Perfekt oder zu + Infinitiv? Ergänze. Im Präsens brauchen trennbare Verben zwei Lücken.",
+   "source": {
+    "chapter": 57,
+    "exercise": "5"
+   },
+   "items": [
+    "Amara hat mich gefragt, ob ich Lust habe, mit ihr zu einem Konzert nach Hamburg [[mitzufahren]] (mitfahren). Natürlich habe ich sofort [[zugesagt]] (zusagen).",
+    "Sie hat die Tickets im Internet [[bestellt]] (bestellen) und mir den Plan [[erklärt]] (erklären):",
+    "„Am Samstag [[hole]] ich dich um sieben [[ab]] (abholen). In Köln [[steigen]] wir in den ICE [[um]] (umsteigen). Nach dem Konzert [[übernachten]] (übernachten) wir bei meinem Onkel.“",
+    "Am Samstagmorgen habe ich [[verschlafen]] (verschlafen)! Ich hatte vergessen, den Wecker [[einzuschalten]] (einschalten).",
+    "Amara hat mich mit dem Handy [[aufgeweckt]] (aufwecken). Ich habe mich in fünf Minuten [[angezogen]] (anziehen) und bin zu ihrem Auto [[hinuntergerannt]] (hinunterrennen).",
+    "Am Bahnhof hat uns eine Durchsage [[erschreckt]] (erschrecken): Der Zug fällt aus! Wir haben beschlossen, mit dem Bus [[weiterzufahren]] (weiterfahren).",
+    "Der Bus ist erst nach einer Stunde [[eingetroffen]] (eintreffen), und wir sind zehn Minuten vor dem Konzert [[angekommen]] (ankommen).",
+    "Zum Glück hat die Band erst um neun [[angefangen]] (anfangen), und wir haben jede Minute [[genossen]] (genießen).",
+    "Nächstes Mal [[stelle]] ich zwei Wecker [[ein]] (einstellen). Und wenn Amara mich wieder [[einlädt]] (einladen), [[sage]] ich natürlich sofort [[zu]] (zusagen)!"
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Sprechtraining: Nein!",
+   "instr": "Antworte mit „Nein“ – ohne Modalverb, im Präsens. Wohin kommt „nicht“?",
+   "source": {
+    "chapter": 57,
+    "training": "Trennbare und untrennbare Verben"
+   },
+   "items": [
+    {
+     "q": "Musst du abwaschen?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "wasche nicht ab"
+     ],
+     "bad": [
+      "abwasche nicht",
+      "wasche ab nicht",
+      "muss nicht abwaschen"
+     ],
+     "spec": "drill 1 — separable, nicht before the prefix"
+    },
+    {
+     "q": "Willst du das verkaufen?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "verkaufe das nicht",
+      "verkaufe es nicht"
+     ],
+     "bad": [
+      "kaufe das nicht ver"
+     ],
+     "spec": "drill 2 — inseparable + das"
+    },
+    {
+     "q": "Kannst du mitkommen?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "komme nicht mit"
+     ],
+     "bad": [
+      "mitkomme nicht",
+      "komme mit nicht"
+     ],
+     "spec": "drill 3 — separable"
+    },
+    {
+     "q": "Musst du das unterschreiben?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "unterschreibe das nicht",
+      "unterschreibe es nicht"
+     ],
+     "bad": [
+      "schreibe das nicht unter"
+     ],
+     "spec": "drill 4 — inseparable unter-"
+    },
+    {
+     "q": "Willst du heute ausgehen?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "gehe heute nicht aus"
+     ],
+     "bad": [
+      "ausgehe heute nicht",
+      "gehe heute aus nicht"
+     ],
+     "spec": "drill 5 — separable"
+    },
+    {
+     "q": "Kannst du das übersetzen?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "übersetze das nicht",
+      "übersetze es nicht"
+     ],
+     "bad": [
+      "setze das nicht über"
+     ],
+     "spec": "drill 6 — inseparable über- (translate)"
+    },
+    {
+     "q": "Musst du zurückrufen?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "rufe nicht zurück"
+     ],
+     "bad": [
+      "zurückrufe nicht",
+      "rufe zurück nicht"
+     ],
+     "spec": "drill 7 — separable"
+    },
+    {
+     "q": "Willst du das besprechen?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "bespreche das nicht",
+      "bespreche es nicht"
+     ],
+     "bad": [
+      "spreche das nicht be"
+     ],
+     "spec": "drill 8 — inseparable be-"
+    },
+    {
+     "q": "Musst du in Köln umsteigen?",
+     "pre": "Nein, ich",
+     "end": ".",
+     "ok": [
+      "steige in Köln nicht um",
+      "steige nicht in Köln um"
+     ],
+     "bad": [
+      "umsteige nicht in Köln",
+      "steige in Köln um nicht"
+     ],
+     "spec": "extra — separable with place"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Nein, mache ich nicht!",
+  "intro": "Jemand fragt mit einem Modalverb. Antworte mit Nein – ohne Modalverb.",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "alarm-clock",
+      "Musst du morgen früh aufstehen?"
+     ]
+    ],
+    "say": "Nein, ich {v:stehe} morgen nicht früh {t:auf}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "car",
+      "Willst du dein Auto verkaufen?"
+     ]
+    ],
+    "say": "Nein, ich {v:verkaufe} mein Auto nicht."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "door-closed",
+      "Kannst du die Tür zumachen?"
+     ]
+    ],
+    "say": "Nein, ich {v:mache} die Tür nicht {t:zu}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "receipt",
+      "Musst du die Rechnung bezahlen?"
+     ]
+    ],
+    "say": "Nein, ich {v:bezahle} die Rechnung nicht."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "tv",
+      "Willst du fernsehen?"
+     ]
+    ],
+    "say": "Nein, ich {v:sehe} nicht {t:fern}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "book-open",
+      "Kannst du das Wort erklären?"
+     ]
+    ],
+    "say": "Nein, ich {v:erkläre} das Wort nicht."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "trash-2",
+      "Musst du den Müll rausbringen?"
+     ]
+    ],
+    "say": "Nein, ich {v:bringe} den Müll nicht {t:raus}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "file-x",
+      "Willst du den Brief zerreißen?"
+     ]
+    ],
+    "say": "Nein, ich {v:zerreiße} den Brief nicht."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "school",
+      "Kannst du die Kinder abholen?"
+     ]
+    ],
+    "say": "Nein, ich {v:hole} die Kinder nicht {t:ab}."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 57,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8"
+  ]
+ }
+}

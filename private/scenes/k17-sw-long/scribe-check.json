@@ -1,0 +1,533 @@
+[
+ {
+  "line": "e01",
+  "part": 0,
+  "text": "Habari, na karibu! Leo tunakutana na Akkusativ. Linasikika kama neno la kitaalamu, lakini hii ni siri: tayari unalitumia kwa Kiswahili, kila siku.",
+  "heard": "Habari na karibu. Leo tunakutana na accusative. Linasikika kama neno la kitaalamu lakini hii ni siri, tayari unalitumia kwa Kiswahili kila siku",
+  "lang_detected": "swa",
+  "share": 0.95,
+  "ok": true
+ },
+ {
+  "line": "e02",
+  "part": 0,
+  "text": "Kwa Kiswahili husemi ninaona yeye. Unasema ninamwona. Mwanzoni, ni mimi ninayeona. Na kile kipande kidogo katikati, mw, ni yule anayeonwa. Kipande hicho kinachoonyesha yambwa – hiyo ndiyo kazi ya Akkusativ.",
+  "heard": "Kwa Kiswahili usemi ninaona yeye unasema ninamuona mwanzoni ni mimi ninayeona na kile kipande kidogo katikati mhh ni yule anayeonwa. Kipande hicho kinachoonyesha yambwa hiyo ndio kazi ya accusative",
+  "lang_detected": "swa",
+  "share": 0.86,
+  "ok": true
+ },
+ {
+  "line": "e03",
+  "part": 0,
+  "text": "Kijerumani kinaweka alama kwa yambwa pia, lakini kwa njia yake: kinabadilisha kibainishi, lile neno dogo mbele ya nomino.",
+  "heard": "Kijerumani kinaweka alama kwa yambo pia, lakini kwa njia yake. Kinabadilisha kibainishi, lile neno dogo mbele ya nomino",
+  "lang_detected": "swa",
+  "share": 0.94,
+  "ok": true
+ },
+ {
+  "line": "e03",
+  "part": 2,
+  "text": "inakuwa",
+  "heard": "Inakuwa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e03",
+  "part": 4,
+  "text": "pale mbwa ndiye anayeonwa.",
+  "heard": "Pale mbwa ndiye anaeonwa",
+  "lang_detected": "swa",
+  "share": 0.75,
+  "ok": true
+ },
+ {
+  "line": "e04",
+  "part": 0,
+  "text": "Na hii ndiyo sababu ni muhimu. Kwa Kiswahili, mpangilio wa maneno unakuambia nani anafanya nini. Mbwa anafukuza mpira si sawa na mpira unamfukuza mbwa. Kwa Kijerumani, kibainishi kinaweza kukuambia. Twende uwanjani tuone.",
+  "heard": "Na hii ndiyo sababu ni muhimu. Kwa Kiswahili mpangilio wa maneno unakuambia nani anafanya nini. Mbwa anafukuza mpira si sawa na mpira unaoufukuza mbwa. Kwa Kijerumani, kibaimishi kinaweza kukuambia, \"Twende uwanjani tuone.\"",
+  "lang_detected": "swa",
+  "share": 0.97,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 0,
+  "text": "Huyu hapa Max, anacheza uwanjani. Na tazama nani anakuja!",
+  "heard": "Huyu hapa Max anacheza uwanjani. Natazama nani anakuja",
+  "lang_detected": "swa",
+  "share": 0.78,
+  "ok": true
+ },
+ {
+  "line": "e06",
+  "part": 1,
+  "text": ". Nani anaona? Max. Yeye ndiye kiima, katika Nominativ, kwa hiyo anapata pete ya njano.",
+  "heard": "Nani anaona? Max. Yeye ndiye kiima katika nominative. Kwa hiyo anapata pete ya njano",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e07",
+  "part": 0,
+  "text": "Na Max anamwona nani? Mbwa. Mbwa ndiye yambwa, katika Akkusativ, mwenye pete ya kijani-bluu. Sikiliza kibainishi:",
+  "heard": "Na Max anamuona nani? Mbwa. Mbwa ndiye yambwa katika accusative, mwenye pete ya kijani bluu. Sikiliza kibainishi",
+  "lang_detected": "swa",
+  "share": 0.88,
+  "ok": true
+ },
+ {
+  "line": "e07",
+  "part": 2,
+  "text": ", wala si",
+  "heard": "Walasi",
+  "lang_detected": "swa",
+  "share": 0,
+  "ok": false
+ },
+ {
+  "line": "e08",
+  "part": 0,
+  "text": "Sasa habari njema. Katika Akkusativ, kibainishi kimoja tu kinabadilika: kile cha nomino za kiume. Angalia taa.",
+  "heard": "Sasa habari njema. Katika accusative kibainishi kimoja tu kinabadilika kile cha nominal za kiume. Angalia tabel",
+  "lang_detected": "swa",
+  "share": 0.88,
+  "ok": true
+ },
+ {
+  "line": "e09",
+  "part": 1,
+  "text": "imekuwa",
+  "heard": "Imekuwa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e09",
+  "part": 3,
+  "text": ". Lakini",
+  "heard": "Lakini",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e09",
+  "part": 5,
+  "text": "zimebaki vilevile kabisa.",
+  "heard": "Zimebaki vile vile kabisa",
+  "lang_detected": "swa",
+  "share": 0.67,
+  "ok": false
+ },
+ {
+  "line": "e10",
+  "part": 0,
+  "text": "Vivyo hivyo kwa maneno ya mmoja, hakuna na wangu.",
+  "heard": "Vivo hivyo kwa maneno moja hakuna na wangu",
+  "lang_detected": "swa",
+  "share": 0.67,
+  "ok": false
+ },
+ {
+  "line": "e10",
+  "part": 2,
+  "text": "inakuwa",
+  "heard": "Inakuwa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e10",
+  "part": 4,
+  "text": "inakuwa",
+  "heard": "Inakuwa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e10",
+  "part": 6,
+  "text": ", na mwisho",
+  "heard": "Na mwisho",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e10",
+  "part": 8,
+  "text": "inakuwa",
+  "heard": "Inakuwa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e11",
+  "part": 0,
+  "text": "Utahitaji hili kila wakati. Kwenye mkahawa:",
+  "heard": "Utahitaji hili kila wakati kwenye mkahawa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e11",
+  "part": 2,
+  "text": ". Na marafiki:",
+  "heard": "Na marafiga",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e11",
+  "part": 4,
+  "text": ". Na nyumbani, ukiwa umechelewa tena:",
+  "heard": "Na nyumbani ukiwa umechelewa tena",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "t01",
+  "part": 0,
+  "text": "Mbinu ya kukumbuka: sikiliza n! Kibainishi cha kiume katika Akkusativ kinaishia na n:",
+  "heard": "Binu ya kukumbuka, sikiliza N. Kibainishaji kiume katika accusative kinaishia na N",
+  "lang_detected": "swa",
+  "share": 0.77,
+  "ok": true
+ },
+ {
+  "line": "t01",
+  "part": 2,
+  "text": ". Vibainishi vingine vyote vinabaki kama vilivyo.",
+  "heard": "Bibainishi vingine vyote vinabaki kama vilivyo",
+  "lang_detected": "swa",
+  "share": 0.83,
+  "ok": true
+ },
+ {
+  "line": "e21",
+  "part": 0,
+  "text": "Max anamwita mbwa. Mbwa ni wa kiume,",
+  "heard": "Max anamuita Mbwa. Mbwa ni wa kiume",
+  "lang_detected": "swa",
+  "share": 0.86,
+  "ok": true
+ },
+ {
+  "line": "e21",
+  "part": 2,
+  "text": ", kwa hiyo:",
+  "heard": "Kwa hiyo",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e22",
+  "part": 0,
+  "text": "Paka ni wa kike,",
+  "heard": "Paka ni wa kike",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e22",
+  "part": 2,
+  "text": ". Kibainishi chake kinabaki vilevile:",
+  "heard": "Kibainishi chake kinabaki vilevile",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e23",
+  "part": 0,
+  "text": "Na mpira? Ni wa kiume,",
+  "heard": "Na mpira ni wa kiume",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e23",
+  "part": 2,
+  "text": ", kwa hiyo:",
+  "heard": "Kwa hiyo",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e23",
+  "part": 4,
+  "text": ". Tazama, mbwa anaukimbiza!",
+  "heard": "Tazama, mbwa anukimbiza",
+  "lang_detected": "swa",
+  "share": 0.67,
+  "ok": false
+ },
+ {
+  "line": "e12",
+  "part": 1,
+  "text": ". Mbwa anafukuza mpira.",
+  "heard": "Mbwa anafukuza mpira",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e13",
+  "part": 0,
+  "text": "Sasa angalia hili. Kijerumani kinaweza kuweka yambwa kwanza:",
+  "heard": "Sasa angalia hili. Kijerumani kinaweza kuweka yambo kwanza",
+  "lang_detected": "swa",
+  "share": 0.88,
+  "ok": true
+ },
+ {
+  "line": "e13",
+  "part": 2,
+  "text": ". Kwa Kiswahili, mpangilio huo ungemaanisha mpira ndio unaofukuza. Lakini",
+  "heard": "Kwa Kiswahili mpangilio huu ungenaanisha mpira ndio unaofukuza. Lakini",
+  "lang_detected": "swa",
+  "share": 0.78,
+  "ok": true
+ },
+ {
+  "line": "e13",
+  "part": 4,
+  "text": "inakuambia mpira ni yambwa. Kwa hiyo bado mbwa ndiye anayefukuza!",
+  "heard": "Inakwambia mpira ni ya mbwa, kwa hiyo bado mbwa ndiye anayefukuza",
+  "lang_detected": "swa",
+  "share": 0.8,
+  "ok": true
+ },
+ {
+  "line": "e14",
+  "part": 0,
+  "text": "Lakini tukibadilisha vibainishi:",
+  "heard": "Lakini tukibadilisha vibainishi",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e15",
+  "part": 0,
+  "text": "Kwa hiyo, kwa nomino za kiume, kibainishi ndicho kinachokuambia nani anafanya nini, si mpangilio wa maneno. Hiyo ndiyo tofauti kubwa na Kiswahili.",
+  "heard": "Kwa hiyo kwa nominal za kiume, kibainishi ndicho kinachokwambia nani anafanya nini, si mpangilio wa maneno. Hiyo ndiyo tofauti kubwa na Kiswahili",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "t02",
+  "part": 0,
+  "text": "Kwa hiyo, hili ni dokezo muhimu, hasa kwa sababu Kiswahili hakina vibainishi kama hivi. Jifunze kila nomino pamoja na kibainishi chake:",
+  "heard": "Kwa hiyo, hili ni dokizo muhimu, hasa kwa sababu Kiswahili hakina vibainishi kama hivi. Jifunze kila nomino pamoja na kibainishi chake",
+  "lang_detected": "swa",
+  "share": 0.95,
+  "ok": true
+ },
+ {
+  "line": "t02",
+  "part": 2,
+  "text": ". Hapo utajua mara moja lini",
+  "heard": "Hapo utajua mara moja Lynn",
+  "lang_detected": "swa",
+  "share": 0.8,
+  "ok": true
+ },
+ {
+  "line": "t02",
+  "part": 4,
+  "text": "inakuwa",
+  "heard": "Inakuwa",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e16",
+  "part": 0,
+  "text": "Ili kupata yambwa, uliza swali. Kwa watu na wanyama, kiima kinajibu",
+  "heard": "Ili kupata yambwa, uliza swali. Kwa watu na wanyama, kiima kinajibu",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e16",
+  "part": 2,
+  "text": ", na yambwa inajibu",
+  "heard": "Na yambwa inajibu",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e16",
+  "part": 4,
+  "text": ". Kwa Kiswahili yote mawili ni nani, lakini Kijerumani kina maneno mawili tofauti!",
+  "heard": "Kwa Kiswahili yote mawili minane lakini Kijerumani kina maneno mawili tofauti",
+  "lang_detected": "swa",
+  "share": 0.83,
+  "ok": true
+ },
+ {
+  "line": "e17",
+  "part": 0,
+  "text": "Kwa vitu, kuna neno moja tu la swali, nalo ni lilelile kwa kiima na kwa yambwa. Tumwulize Max.",
+  "heard": "Kwa vitu, kuna neno moja tu la swali nalo ni lile lile kwa kiima na kwa yambwa. Tumuulize Max",
+  "lang_detected": "swa",
+  "share": 0.89,
+  "ok": true
+ },
+ {
+  "line": "e18",
+  "part": 1,
+  "text": "Mbwa ana nini?",
+  "heard": "Mbwana nini?",
+  "lang_detected": "swa",
+  "share": 0.33,
+  "ok": false
+ },
+ {
+  "line": "e18",
+  "part": 3,
+  "text": ". Ni kitu, kwa hiyo swali ni nini, na kibainishi kinakuambia kuwa ni yambwa.",
+  "heard": "Ni kitu. Kwa hiyo swali ni nini? Na kibainishike nakwambia kuwa ni ambwa",
+  "lang_detected": "swa",
+  "share": 0.85,
+  "ok": true
+ },
+ {
+  "line": "t03",
+  "part": 0,
+  "text": "Makosa mawili ya kawaida.",
+  "heard": "Makosa mawili ya kawaida",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "t03",
+  "part": 2,
+  "text": "? Hapana! Mbwa ni wa kiume, kwa hiyo ni",
+  "heard": "Hapana, mbwa ni wa kiume, kwa hiyo ni",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "t03",
+  "part": 4,
+  "text": ". Na",
+  "heard": "Na",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "t03",
+  "part": 6,
+  "text": "? Hapana:",
+  "heard": "Hapaa",
+  "lang_detected": "swa",
+  "share": 0,
+  "ok": false
+ },
+ {
+  "line": "t04",
+  "part": 0,
+  "text": "Na hili hapa ni dokezo la ziada: baada ya",
+  "heard": "Na hili hapa ni idokezo la ziada baada ya",
+  "lang_detected": "swa",
+  "share": 0.89,
+  "ok": true
+ },
+ {
+  "line": "t04",
+  "part": 2,
+  "text": ", yaani kuna, daima tumia Akkusativ. Katika kijiji hiki,",
+  "heard": "Yaani kuna daima tumia accusative. Katika kijiji hiki",
+  "lang_detected": "swa",
+  "share": 0.88,
+  "ok": true
+ },
+ {
+  "line": "t04",
+  "part": 4,
+  "text": "na",
+  "heard": "Na",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "t04",
+  "part": 6,
+  "text": ": mwokaji, kijito na mbwa. Lakini hakuna tembo:",
+  "heard": "Mokadhi, kijito na mbwa lakini hakuna tembo",
+  "lang_detected": "swa",
+  "share": 0.86,
+  "ok": true
+ },
+ {
+  "line": "e19",
+  "part": 0,
+  "text": "Tufunge. Moja: yambwa inakuwa katika Akkusativ. Mbili: maneno ya kiume pekee ndiyo yanabadilika,",
+  "heard": "Tufunge moja, yambwa inakuwa katika accusative. Mbili, maneno ya kiume pekee ndiyo yanabadilika",
+  "lang_detected": "swa",
+  "share": 0.92,
+  "ok": true
+ },
+ {
+  "line": "e19",
+  "part": 2,
+  "text": ". Tatu: kibainishi, si mpangilio wa maneno, ndicho kinachoonyesha nani anafanya nini. Na nne: jifunze kila nomino pamoja na kibainishi chake.",
+  "heard": "Tatu, kibainishi si mpangilio wa maneno ndicho kinachoonyesha nani anafanya nini. Na nne, jifunze kila nomino pamoja na kibainishi chake",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e20",
+  "part": 0,
+  "text": "Unakumbuka ninamwona kutoka mwanzo? Sasa unajua toleo la Kijerumani pia:",
+  "heard": "Unakumbuka ninamwona kutoka mwanzo. Sasa unajua toleo la Kijerumani pia",
+  "lang_detected": "swa",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e20",
+  "part": 2,
+  "text": ". Utaanza kusikia Akkusativ kila mahali!",
+  "heard": "Utaanza kusikia accusative kila mahali",
+  "lang_detected": "swa",
+  "share": 0.8,
+  "ok": true
+ },
+ {
+  "line": "t05",
+  "part": 0,
+  "text": "Sasa ni zamu yako! Bonyeza Cheza pamoja na uwachezeshe wanyama. Chini kwenye sura, katika Jizoeze, utapata mazoezi zaidi, na Upya inakupa sentensi mpya kila mara. Na kwenye kamusi, unaweza kujifunza kila nomino pamoja na kibainishi chake kwa Study as a card.",
+  "heard": "Sasa ni zamu yako. Bonyeza cheza pamoja na uchezeshe wanyama. Chini kwenye sura katika zoezi, utapata mazoezi zaidi na upya inakupa sentensi mpya kila mara. Na kwenye kamusi unaweza kujifunza kila nomino pamoja na kibainishi chake kwa study as a card",
+  "lang_detected": "swa",
+  "share": 0.95,
+  "ok": true
+ }
+]

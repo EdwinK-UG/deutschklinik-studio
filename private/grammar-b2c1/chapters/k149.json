@@ -1,0 +1,932 @@
+{
+ "n": 149,
+ "level": "B2",
+ "title": "Indirekte Rede in der Vergangenheit",
+ "kicker": "Er sagt, er habe den Bus verpasst.",
+ "intro": "Auch Vergangenes kann man im Konjunktiv wiedergeben. Dafür gibt es nur eine einzige Form: haben oder sein im Konjunktiv und das Partizip II. Du übst außerdem Modalverben und Passiv in der Vergangenheit.",
+ "hero": "Der Kellner behauptet, der Gast sei ohne Bezahlung gegangen.",
+ "scene": {
+  "kind": "reported-speech",
+  "bubble": "Er sagt: „Ich habe den Bus verpasst.“",
+  "label": "Vergangenes berichten",
+  "alt": "Ein Junge kommt atemlos ins Klassenzimmer und sagt: „Ich habe den Bus verpasst.“ Die Lehrerin notiert: Er habe den Bus verpasst.",
+  "direct": "Ich habe den Bus verpasst.",
+  "reported": "Er habe den Bus verpasst."
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Eine Form für alle Vergangenheitszeiten",
+   "head": [
+    "direkt",
+    "indirekt"
+   ],
+   "rows": [
+    [
+     "„Ich verpasste den Bus.“ (Präteritum)",
+     "Er sagt, er {v:habe} den Bus {t:verpasst}."
+    ],
+    [
+     "„Ich habe den Bus verpasst.“ (Perfekt)",
+     "Er sagt, er {v:habe} den Bus {t:verpasst}."
+    ],
+    [
+     "„Ich hatte den Bus verpasst.“ (Plusquamperfekt)",
+     "Er sagt, er {v:habe} den Bus {t:verpasst}."
+    ]
+   ],
+   "foot": "Der Konjunktiv kennt nur eine Vergangenheitsform. Sie ist wie das Perfekt gebaut: Das Hilfsverb steht im Konjunktiv, das Partizip II bleibt unverändert.",
+   "scene": {
+    "kind": "timeline",
+    "bubble": "verpasste · hat verpasst · hatte verpasst → *habe verpasst*",
+    "label": "Drei Zeiten, eine Form",
+    "alt": "Drei Pfeile auf einer Zeitleiste laufen in einer Form zusammen: habe verpasst."
+   }
+  },
+  {
+   "type": "grid",
+   "title": "Die Formen mit sein und haben",
+   "head": [
+    "Person",
+    "mit sein (ankommen)",
+    "mit haben (vergessen)"
+   ],
+   "rows": [
+    [
+     "ich",
+     "sei angekommen",
+     "hätte vergessen (habe = Indikativ)"
+    ],
+    [
+     "du",
+     "wär(e)st angekommen",
+     "hättest vergessen"
+    ],
+    [
+     "er / sie / es",
+     "sei angekommen",
+     "habe vergessen"
+    ],
+    [
+     "wir",
+     "seien angekommen",
+     "hätten vergessen (haben = Indikativ)"
+    ],
+    [
+     "ihr",
+     "wär(e)t angekommen",
+     "hättet vergessen"
+    ],
+    [
+     "sie / Sie",
+     "seien angekommen",
+     "hätten vergessen (haben = Indikativ)"
+    ]
+   ],
+   "foot": "Wo der Konjunktiv I aussieht wie der Indikativ Präsens (ich habe, wir haben), nimmt man den Konjunktiv II (hätte). Ob haben oder sein steht, richtet sich nach dem Perfekt des Verbs (siehe Kapitel 36): er sei gelaufen, er habe gelacht."
+  },
+  {
+   "type": "grid",
+   "title": "Modalverb und Passiv in der Vergangenheit",
+   "head": [
+    "",
+    "Bauplan",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "Modalverb",
+     "Konjunktiv von haben + Infinitiv des Vollverbs + Infinitiv des Modalverbs",
+     "Sie erzählt, sie {v:habe} früher {t:gehen müssen}. – Die Gäste sagen, sie {v:hätten} nicht {t:parken dürfen}."
+    ],
+    [
+     "Passiv",
+     "Konjunktiv von sein + Partizip II + worden",
+     "Man berichtet, das Fenster {v:sei} {t:eingeschlagen worden}. – Die Bilder {v:seien} {t:gestohlen worden}."
+    ]
+   ],
+   "foot": "Beim Modalverb steht kein Partizip, sondern zwei Infinitive am Ende (wie im Perfekt: Sie hat gehen müssen). Im Passiv heißt es worden, nicht geworden.",
+   "scene": {
+    "kind": "verb-cluster",
+    "bubble": "sie *habe* früher *gehen müssen*",
+    "label": "Zwei Infinitive am Ende",
+    "alt": "Satzbausteine: sie – habe – früher – gehen – müssen."
+   }
+  },
+  {
+   "type": "cards",
+   "title": "Gegenwart oder Vergangenheit?",
+   "items": [
+    {
+     "t": "Die Einleitung zählt nicht",
+     "k": "sagt / sagte / hat gesagt",
+     "s": "Die Zeit der indirekten Rede hängt nur davon ab, ob das Gesagte gegenwärtig oder vergangen ist.",
+     "ex": "Sie sagt / sagte / hat gesagt, sie sei müde. (jetzt müde) – Sie sagt / sagte / hat gesagt, sie sei müde gewesen. (damals müde)",
+     "icon": "clock"
+    },
+    {
+     "t": "Zurück zur direkten Rede",
+     "k": "Konjunktiv → Indikativ",
+     "s": "sei / habe + Partizip II wird zum Perfekt (oder Präteritum), sei / habe ohne Partizip zum Präsens. Pronomen wieder anpassen.",
+     "ex": "Er sagt, er habe gewonnen. → „Ich habe gewonnen.“",
+     "icon": "corner-up-left"
+    }
+   ]
+  },
+  {
+   "type": "merk",
+   "text": "Vergangenheit indirekt: er habe gearbeitet / sei gefahren; mit Modalverb: er habe arbeiten müssen; im Passiv: es sei repariert worden. Plural und ich: hätten / hätte statt haben / habe."
+  }
+ ],
+ "examples": [
+  "Die Zeugin sagt, sie {v:habe} nichts {t:gesehen}.",
+  "Laut Polizei {v:sei} der Fahrer zu schnell {t:gefahren}.",
+  "Die Kinder behaupten, sie {v:hätten} die Vase nicht {t:berührt}.",
+  "Er erzählte, er {v:habe} lange {t:warten müssen}.",
+  "Es heißt, das Gemälde {v:sei} 1911 {t:gestohlen worden}."
+ ],
+ "exercises": [
+  {
+   "id": "ga60-u1",
+   "type": "type",
+   "title": "Vergangenheit im Konjunktiv",
+   "instr": "Bilde die Vergangenheit für die indirekte Rede: Konjunktiv I; wenn er wie der Indikativ aussieht, Konjunktiv II. Bei du und ihr ist der Konjunktiv II üblich; die seltene Konjunktiv-I-Form gilt aber auch als richtig. Schreibe Pronomen und Verbformen.",
+   "source": {
+    "chapter": 60,
+    "exercise": "1"
+   },
+   "items": [
+    {
+     "q": "sie ist geschwommen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "sie sei geschwommen"
+     ],
+     "bad": [
+      "sie ist geschwommen",
+      "sie habe geschwommen"
+     ],
+     "spec": "ex1.1 — sein-verb, 3rd sg"
+    },
+    {
+     "q": "wir haben gewartet",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "wir hätten gewartet"
+     ],
+     "bad": [
+      "wir haben gewartet",
+      "wir würden gewartet"
+     ],
+     "spec": "ex1.2 — haben plural → KII"
+    },
+    {
+     "q": "es ist geschehen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "es sei geschehen"
+     ],
+     "bad": [
+      "es ist geschehen",
+      "es wäre geschehen"
+     ],
+     "spec": "ex1.3 — sein, 3rd sg"
+    },
+    {
+     "q": "ich bin eingeschlafen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich sei eingeschlafen"
+     ],
+     "bad": [
+      "ich bin eingeschlafen",
+      "ich habe eingeschlafen"
+     ],
+     "spec": "ex1.4 — sein, ich (sei is distinct)"
+    },
+    {
+     "q": "ihr habt gewonnen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ihr hättet gewonnen",
+      "ihr habet gewonnen"
+     ],
+     "bad": [
+      "ihr habt gewonnen",
+      "ihr hattet gewonnen"
+     ],
+     "spec": "ex1.5 — haben ihr → KII üblich (hättet); KI habet selten, aber richtig"
+    },
+    {
+     "q": "er fuhr",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "er sei gefahren"
+     ],
+     "bad": [
+      "er führe",
+      "er habe gefahren"
+     ],
+     "spec": "ex1.6 — Präteritum → perfect-based form, sein"
+    },
+    {
+     "q": "wir dachten",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "wir hätten gedacht"
+     ],
+     "bad": [
+      "wir dächten",
+      "wir haben gedacht"
+     ],
+     "spec": "ex1.7 — Präteritum, plural → hätten"
+    },
+    {
+     "q": "sie (Singular) schrieb",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "sie habe geschrieben"
+     ],
+     "bad": [
+      "sie schriebe",
+      "sie hat geschrieben"
+     ],
+     "spec": "ex1.8 — Präteritum, 3rd sg → habe"
+    },
+    {
+     "q": "ich wurde gerufen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich sei gerufen worden"
+     ],
+     "bad": [
+      "ich sei gerufen geworden",
+      "ich würde gerufen"
+     ],
+     "spec": "ex1.9 — passive past: sei … worden"
+    },
+    {
+     "q": "ich habe warten müssen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich hätte warten müssen"
+     ],
+     "bad": [
+      "ich habe warten müssen",
+      "ich hätte warten gemusst"
+     ],
+     "spec": "ex1.10 — modal past, ich → hätte"
+    },
+    {
+     "q": "sie (Singular) hat anrufen wollen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "sie habe anrufen wollen"
+     ],
+     "bad": [
+      "sie hat anrufen wollen",
+      "sie habe anrufen gewollt"
+     ],
+     "spec": "ex1.11 — modal past, 3rd sg"
+    },
+    {
+     "q": "wir durften nicht mitspielen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "wir hätten nicht mitspielen dürfen"
+     ],
+     "bad": [
+      "wir dürften nicht mitspielen",
+      "wir hätten nicht mitspielen gedurft"
+     ],
+     "spec": "ex1.12 — modal Präteritum plural → hätten + 2 infinitives"
+    },
+    {
+     "q": "er konnte die Tür nicht öffnen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "er habe die Tür nicht öffnen können"
+     ],
+     "bad": [
+      "er könne die Tür nicht öffnen",
+      "er habe die Tür nicht öffnen gekonnt"
+     ],
+     "spec": "ex1.13 — modal Präteritum 3rd sg"
+    },
+    {
+     "q": "ihr seid eingeladen worden",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ihr wärt eingeladen worden",
+      "ihr wäret eingeladen worden",
+      "ihr seiet eingeladen worden"
+     ],
+     "bad": [
+      "ihr seid eingeladen worden",
+      "ihr wärt eingeladen geworden"
+     ],
+     "spec": "ex1.14 — passive past, ihr → wär(e)t"
+    },
+    {
+     "q": "es wurde repariert",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "es sei repariert worden"
+     ],
+     "bad": [
+      "es werde repariert",
+      "es sei repariert geworden"
+     ],
+     "spec": "ex1.15 — passive Präteritum → sei … worden"
+    },
+    {
+     "q": "sie (Plural) sind abgereist",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "sie seien abgereist"
+     ],
+     "bad": [
+      "sie sind abgereist",
+      "sie hätten abgereist"
+     ],
+     "spec": "ex1 extra — sein plural: seien is distinct"
+    }
+   ]
+  },
+  {
+   "id": "ga60-u2",
+   "type": "type",
+   "title": "Streit um einen Kratzer",
+   "instr": "Ein Kunde und eine Autovermietung streiten vor einer Schlichterin. Schreibe jede Aussage in indirekter Rede ohne dass. Nimm den Konjunktiv I, wenn es möglich ist.",
+   "commas": true,
+   "source": {
+    "chapter": 60,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "Der Kunde erklärte: „Ich habe das Auto ohne Kratzer zurückgegeben.“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Kunde erklärte, er habe das Auto ohne Kratzer zurückgegeben"
+     ],
+     "bad": [
+      "Der Kunde erklärte, er hat das Auto ohne Kratzer zurückgegeben",
+      "Der Kunde erklärte, ich habe das Auto ohne Kratzer zurückgegeben"
+     ],
+     "spec": "ex2.1 — habe + Partizip II"
+    },
+    {
+     "q": "Die Mitarbeiterin widersprach: „Ich habe den Kratzer bei der Rückgabe sofort entdeckt.“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Mitarbeiterin widersprach, sie habe den Kratzer bei der Rückgabe sofort entdeckt"
+     ],
+     "bad": [
+      "Die Mitarbeiterin widersprach, sie hat den Kratzer bei der Rückgabe sofort entdeckt"
+     ],
+     "spec": "ex2.2 — habe + Partizip II"
+    },
+    {
+     "q": "Der Kunde entgegnete: „Der Kratzer war schon vorher da.“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Kunde entgegnete, der Kratzer sei schon vorher da gewesen"
+     ],
+     "bad": [
+      "Der Kunde entgegnete, der Kratzer sei schon vorher da",
+      "Der Kunde entgegnete, der Kratzer wäre schon vorher da"
+     ],
+     "spec": "ex2.3 — Präteritum of sein → sei … gewesen"
+    },
+    {
+     "q": "Die Mitarbeiterin sagte: „Im Übergabeprotokoll stand nichts davon.“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Mitarbeiterin sagte, im Übergabeprotokoll habe nichts davon gestanden",
+      "Die Mitarbeiterin sagte, im Übergabeprotokoll sei nichts davon gestanden"
+     ],
+     "bad": [
+      "Die Mitarbeiterin sagte, im Übergabeprotokoll stehe nichts davon",
+      "Die Mitarbeiterin sagte, im Übergabeprotokoll stand nichts davon"
+     ],
+     "spec": "ex2.4 — Präteritum → habe gestanden (southern sei gestanden also standard)"
+    },
+    {
+     "q": "Der Kunde wandte ein: „Ich bin bei der Abholung sehr in Eile gewesen.“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Kunde wandte ein, er sei bei der Abholung sehr in Eile gewesen"
+     ],
+     "bad": [
+      "Der Kunde wandte ein, er ist bei der Abholung sehr in Eile gewesen",
+      "Der Kunde wandte ein, er habe bei der Abholung sehr in Eile gewesen"
+     ],
+     "spec": "ex2.5 — sei gewesen"
+    },
+    {
+     "q": "Die Schlichterin fragte den Kunden: „Warum haben Sie keine Fotos gemacht?“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Schlichterin fragte den Kunden, warum er keine Fotos gemacht habe"
+     ],
+     "bad": [
+      "Die Schlichterin fragte den Kunden, warum er keine Fotos gemacht hat",
+      "Die Schlichterin fragte den Kunden, warum haben Sie keine Fotos gemacht"
+     ],
+     "spec": "ex2.6 — indirect W-question in the past, Sie → er"
+    },
+    {
+     "q": "Der Kunde antwortete: „Ich musste unbedingt meinen Zug erreichen.“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Kunde antwortete, er habe unbedingt seinen Zug erreichen müssen"
+     ],
+     "bad": [
+      "Der Kunde antwortete, er müsse unbedingt seinen Zug erreichen",
+      "Der Kunde antwortete, er habe unbedingt seinen Zug erreichen gemusst"
+     ],
+     "spec": "ex2.7 — modal past: habe + 2 infinitives"
+    },
+    {
+     "q": "Die Mitarbeiterin bemerkte: „Der Wagen ist vor Ihnen von niemandem gemietet worden.“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Mitarbeiterin bemerkte, der Wagen sei vor ihm von niemandem gemietet worden"
+     ],
+     "bad": [
+      "Die Mitarbeiterin bemerkte, der Wagen ist vor ihm von niemandem gemietet worden",
+      "Die Mitarbeiterin bemerkte, der Wagen sei vor Ihnen von niemandem gemietet worden"
+     ],
+     "spec": "ex2.8 — passive past sei … worden, Ihnen → ihm"
+    }
+   ]
+  },
+  {
+   "id": "ga60-u3a",
+   "type": "select",
+   "title": "Gegenwart oder Vergangenheit?",
+   "instr": "Lies die beiden Meldungen. Bezieht sich die markierte Form der indirekten Rede auf die Gegenwart oder auf die Vergangenheit?",
+   "before": {
+    "type": "note",
+    "title": "Zwei Meldungen",
+    "text": "Stromausfall am Flughafen – Am Freitagabend ist am Flughafen für drei Stunden der Strom ausgefallen. Rund vierzig Flüge seien gestrichen worden, sagte ein Sprecher. Die Ursache sei noch unklar. Verletzte habe es nicht gegeben. Reisende berichteten, die Anzeigetafeln seien plötzlich schwarz gewesen. Der Flugbetrieb laufe inzwischen wieder normal.\n\nSeltener Gast im Stadtpark – Ein Spaziergänger hat am Montag einen Seidenschwanz entdeckt. Der Vogel komme normalerweise aus Skandinavien, erklärte ein Experte des Naturschutzbunds. Er habe sich wohl wegen der vielen Beeren in den Park verirrt."
+   },
+   "source": {
+    "chapter": 60,
+    "exercise": "3a"
+   },
+   "items": [
+    {
+     "q": "Rund vierzig Flüge seien gestrichen worden. – Form: seien gestrichen worden",
+     "options": [
+      "Gegenwart",
+      "Vergangenheit"
+     ],
+     "ok": [
+      "Vergangenheit"
+     ],
+     "spec": "ex3a — passive past"
+    },
+    {
+     "q": "Die Ursache sei noch unklar. – Form: sei",
+     "options": [
+      "Gegenwart",
+      "Vergangenheit"
+     ],
+     "ok": [
+      "Gegenwart"
+     ],
+     "spec": "ex3a — present"
+    },
+    {
+     "q": "Verletzte habe es nicht gegeben. – Form: habe … gegeben",
+     "options": [
+      "Gegenwart",
+      "Vergangenheit"
+     ],
+     "ok": [
+      "Vergangenheit"
+     ],
+     "spec": "ex3a — habe + Partizip II"
+    },
+    {
+     "q": "Die Anzeigetafeln seien plötzlich schwarz gewesen. – Form: seien … gewesen",
+     "options": [
+      "Gegenwart",
+      "Vergangenheit"
+     ],
+     "ok": [
+      "Vergangenheit"
+     ],
+     "spec": "ex3a — seien gewesen"
+    },
+    {
+     "q": "Der Flugbetrieb laufe inzwischen wieder normal. – Form: laufe",
+     "options": [
+      "Gegenwart",
+      "Vergangenheit"
+     ],
+     "ok": [
+      "Gegenwart"
+     ],
+     "spec": "ex3a — present KI"
+    },
+    {
+     "q": "Der Vogel komme normalerweise aus Skandinavien. – Form: komme",
+     "options": [
+      "Gegenwart",
+      "Vergangenheit"
+     ],
+     "ok": [
+      "Gegenwart"
+     ],
+     "spec": "ex3a — present KI"
+    },
+    {
+     "q": "Er habe sich wohl in den Park verirrt. – Form: habe sich … verirrt",
+     "options": [
+      "Gegenwart",
+      "Vergangenheit"
+     ],
+     "ok": [
+      "Vergangenheit"
+     ],
+     "spec": "ex3a — reflexive verb, habe + Partizip II"
+    }
+   ]
+  },
+  {
+   "id": "ga60-u3b",
+   "type": "type",
+   "title": "Was wurde wirklich gesagt?",
+   "instr": "Forme die indirekte Rede aus den beiden Meldungen in direkte Rede um. Schreibe nur den gesagten Satz, ohne Einleitung. Für die Vergangenheit kannst du Perfekt oder Präteritum nehmen.",
+   "source": {
+    "chapter": 60,
+    "exercise": "3b"
+   },
+   "items": [
+    {
+     "q": "Rund vierzig Flüge seien gestrichen worden, sagte ein Sprecher.",
+     "pre": "Ein Sprecher sagte: „",
+     "end": ".“",
+     "ok": [
+      "Rund vierzig Flüge sind gestrichen worden",
+      "Rund vierzig Flüge wurden gestrichen"
+     ],
+     "bad": [
+      "Rund vierzig Flüge seien gestrichen worden",
+      "Rund vierzig Flüge sind gestrichen geworden"
+     ],
+     "spec": "ex3b — passive past back to indicative"
+    },
+    {
+     "q": "Die Ursache sei noch unklar.",
+     "pre": "Ein Sprecher sagte: „",
+     "end": ".“",
+     "ok": [
+      "Die Ursache ist noch unklar"
+     ],
+     "bad": [
+      "Die Ursache sei noch unklar",
+      "Die Ursache war noch unklar"
+     ],
+     "spec": "ex3b — present"
+    },
+    {
+     "q": "Verletzte habe es nicht gegeben.",
+     "pre": "Ein Sprecher sagte: „",
+     "end": ".“",
+     "ok": [
+      "Verletzte hat es nicht gegeben",
+      "Verletzte gab es nicht",
+      "Es hat keine Verletzten gegeben",
+      "Es gab keine Verletzten"
+     ],
+     "bad": [
+      "Verletzte habe es nicht gegeben",
+      "Verletzte gibt es nicht"
+     ],
+     "spec": "ex3b — past"
+    },
+    {
+     "q": "Die Anzeigetafeln seien plötzlich schwarz gewesen.",
+     "pre": "Reisende berichteten: „",
+     "end": ".“",
+     "ok": [
+      "Die Anzeigetafeln sind plötzlich schwarz gewesen",
+      "Die Anzeigetafeln waren plötzlich schwarz"
+     ],
+     "bad": [
+      "Die Anzeigetafeln sind plötzlich schwarz",
+      "Die Anzeigetafeln seien plötzlich schwarz gewesen"
+     ],
+     "spec": "ex3b — past of sein"
+    },
+    {
+     "q": "Der Flugbetrieb laufe inzwischen wieder normal.",
+     "pre": "Ein Sprecher sagte: „",
+     "end": ".“",
+     "ok": [
+      "Der Flugbetrieb läuft inzwischen wieder normal"
+     ],
+     "bad": [
+      "Der Flugbetrieb laufe inzwischen wieder normal",
+      "Der Flugbetrieb lief inzwischen wieder normal"
+     ],
+     "spec": "ex3b — present"
+    },
+    {
+     "q": "Der Vogel komme normalerweise aus Skandinavien.",
+     "pre": "Ein Experte erklärte: „",
+     "end": ".“",
+     "ok": [
+      "Der Vogel kommt normalerweise aus Skandinavien"
+     ],
+     "bad": [
+      "Der Vogel komme normalerweise aus Skandinavien",
+      "Der Vogel kam normalerweise aus Skandinavien"
+     ],
+     "spec": "ex3b — present"
+    },
+    {
+     "q": "Er habe sich wohl wegen der vielen Beeren in den Park verirrt.",
+     "pre": "Ein Experte erklärte: „",
+     "end": ".“",
+     "ok": [
+      "Er hat sich wohl wegen der vielen Beeren in den Park verirrt",
+      "Er verirrte sich wohl wegen der vielen Beeren in den Park"
+     ],
+     "bad": [
+      "Er habe sich wohl wegen der vielen Beeren in den Park verirrt",
+      "Er ist wohl wegen der vielen Beeren in den Park verirrt"
+     ],
+     "spec": "ex3b — reflexive past"
+    }
+   ]
+  },
+  {
+   "id": "ga60-u4",
+   "type": "fill",
+   "title": "Eine Nacht im Museum",
+   "instr": "Ergänze die Vergangenheit im Konjunktiv: Konjunktiv I, wenn er eindeutig ist, sonst Konjunktiv II. Die Verben stehen in Klammern.",
+   "before": {
+    "type": "note",
+    "title": "Aus dem Lokalradio",
+    "text": "Ein Besucher hat eine ganze Nacht im Stadtmuseum verbracht. Das berichtete der Lokalsender am Dienstag. Was der Mann und die Museumsleitung erzählt haben, steht unten in indirekter Rede."
+   },
+   "source": {
+    "chapter": 60,
+    "exercise": "4"
+   },
+   "items": [
+    "Der Mann [[sei]] in einem Sessel der Ausstellung [[eingeschlafen]]. (einschlafen)",
+    "Das Personal [[habe]] das Museum um 18 Uhr [[abgeschlossen]], ohne ihn zu bemerken. (abschließen)",
+    "Er [[habe]] noch seine Frau [[anrufen]] [[wollen]], aber sein Akku sei leer gewesen. (anrufen wollen)",
+    "Die Wachleute [[hätten]] ihn erst am nächsten Morgen [[gefunden]]. (finden)",
+    "Er [[habe]] nach eigenen Worten nie besser [[geschlafen]]. (schlafen)",
+    "Die Alarmanlage [[sei]] in der Nacht nicht [[ausgelöst]] [[worden]]. (auslösen, Passiv)",
+    "Die Leitung [[habe]] sich bei dem Besucher [[entschuldigt]]. (sich entschuldigen)"
+   ]
+  },
+  {
+   "id": "ga60-u4-II",
+   "type": "type",
+   "title": "Wenn nur der Konjunktiv II hilft",
+   "instr": "Gib die Aussage in indirekter Rede wieder. In diesen Sätzen sieht der Konjunktiv I genauso aus wie der Indikativ: Nimm deshalb den Konjunktiv II der Vergangenheit (hätte + Partizip II).",
+   "commas": true,
+   "source": {
+    "chapter": 60,
+    "exercise": "4",
+    "focus": "Konjunktiv II Vergangenheit (gedruckte Aufgabenstellung)"
+   },
+   "items": [
+    {
+     "q": "Die anderen Besucher erzählten: „Wir haben nichts gemerkt.“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die anderen Besucher erzählten, sie hätten nichts gemerkt"
+     ],
+     "bad": [
+      "Die anderen Besucher erzählten, sie haben nichts gemerkt",
+      "Die anderen Besucher erzählten, wir hätten nichts gemerkt"
+     ],
+     "spec": "ex4 KII variant — plural haben → hätten"
+    },
+    {
+     "q": "Die Wachleute sagten: „Wir haben wie immer um sechs Uhr aufgeschlossen.“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Wachleute sagten, sie hätten wie immer um sechs Uhr aufgeschlossen"
+     ],
+     "bad": [
+      "Die Wachleute sagten, sie haben wie immer um sechs Uhr aufgeschlossen",
+      "Die Wachleute sagten, wir hätten wie immer um sechs Uhr aufgeschlossen"
+     ],
+     "spec": "ex4 KII variant — plural: sie haben = Indikativ → hätten"
+    },
+    {
+     "q": "Der Besucher sagte zu mir: „Du hast die Durchsage bestimmt nicht gehört.“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Besucher sagte zu mir, ich hätte die Durchsage bestimmt nicht gehört"
+     ],
+     "bad": [
+      "Der Besucher sagte zu mir, ich habe die Durchsage bestimmt nicht gehört",
+      "Der Besucher sagte zu mir, du hättest die Durchsage bestimmt nicht gehört"
+     ],
+     "spec": "ex4 KII variant — du → ich; ich habe = Indikativ → hätte"
+    },
+    {
+     "q": "Ich sagte: „Ich habe so etwas noch nie erlebt.“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich sagte, ich hätte so etwas noch nie erlebt"
+     ],
+     "bad": [
+      "Ich sagte, ich habe so etwas noch nie erlebt"
+     ],
+     "spec": "ex4 KII variant — ich habe = indicative → hätte"
+    },
+    {
+     "q": "Die Kinder riefen: „Wir haben ihn im Fernsehen gesehen!“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Kinder riefen, sie hätten ihn im Fernsehen gesehen"
+     ],
+     "bad": [
+      "Die Kinder riefen, sie haben ihn im Fernsehen gesehen"
+     ],
+     "spec": "ex4 KII variant — plural → hätten"
+    },
+    {
+     "q": "Die Museumsleute meinten: „Wir mussten die Öffnungszeit verschieben.“",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Museumsleute meinten, sie hätten die Öffnungszeit verschieben müssen"
+     ],
+     "bad": [
+      "Die Museumsleute meinten, sie haben die Öffnungszeit verschieben müssen",
+      "Die Museumsleute meinten, sie hätten die Öffnungszeit verschieben gemusst"
+     ],
+     "spec": "ex4 KII variant — modal past plural"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Sprechen: Was ist passiert?",
+  "intro": "Berichte in indirekter Rede, was die Person erzählt hat.",
+  "altLabel": "Lösung",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Jonas: „Ich habe verschlafen.“"
+     ],
+     [
+      "e",
+      "",
+      "Jonas sagt, …"
+     ]
+    ],
+    "say": "Jonas sagt, er {v:habe} {t:verschlafen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Amara: „Ich bin mit dem Rad gekommen.“"
+     ],
+     [
+      "e",
+      "",
+      "Amara erzählt, …"
+     ]
+    ],
+    "say": "Amara erzählt, sie {v:sei} mit dem Rad {t:gekommen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Die Nachbarn: „Wir haben nichts gehört.“"
+     ],
+     [
+      "e",
+      "",
+      "Die Nachbarn behaupten, …"
+     ]
+    ],
+    "say": "Die Nachbarn behaupten, sie {v:hätten} nichts {t:gehört}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Kato: „Ich musste lange warten.“"
+     ],
+     [
+      "e",
+      "",
+      "Kato sagt, …"
+     ]
+    ],
+    "say": "Kato sagt, er {v:habe} lange {t:warten müssen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Die Polizei: „Das Auto wurde gestohlen.“"
+     ],
+     [
+      "e",
+      "",
+      "Die Polizei meldet, …"
+     ]
+    ],
+    "say": "Die Polizei meldet, das Auto {v:sei} {t:gestohlen worden}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Selin: „Ich war gestern krank.“"
+     ],
+     [
+      "e",
+      "",
+      "Selin sagt, …"
+     ]
+    ],
+    "say": "Selin sagt, sie {v:sei} gestern krank {t:gewesen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Mehdi: „Hast du den Film schon gesehen?“"
+     ],
+     [
+      "e",
+      "",
+      "Mehdi fragt, …"
+     ]
+    ],
+    "say": "Mehdi fragt, ob ich den Film schon {t:gesehen} {v:hätte}."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 60,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8"
+  ]
+ }
+}

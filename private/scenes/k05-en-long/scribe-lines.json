@@ -1,0 +1,233 @@
+[
+ {
+  "line": "e01",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Hi, and welcome. Today's topic is one you'll use every single day in German: modal verbs. Little words like ich kann, ich muss and ich will"
+ },
+ {
+  "line": "e02",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Good news first. You already use them in English. Can, must, want to. Here's Liv. Listen to what she says about herself"
+ },
+ {
+  "line": "e03",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "In English, can and dance sit right next to each other. I can dance really well. In German, they split up. Ich kann stays near the front, and the dancing, gut tanzen, moves to the very end of the sentence"
+ },
+ {
+  "line": "e04",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Keep that picture in your head. It's the big rule of today, and we'll come back to it in a minute"
+ },
+ {
+  "line": "e05",
+  "german": 0.08,
+  "own": 1,
+  "ok": false,
+  "heard": "But first, what do these verbs actually mean? 'Ich kann' means I can, I'm able to. 'Ich muss' means I have to. 'Ich darf' means I'm allowed to. 'Ich will' means I want to or I'm planning to. 'Ich soll' means someone else wants me to. And 'ich möchte' means I'd like to. That's the polite one"
+ },
+ {
+  "line": "e06",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "You'll hear them everywhere. In a café, ich möchte einen Kaffee. On a sign, hier darf man nicht parken. And in your German class, you might ask, kann ich das Fenster aufmachen?"
+ },
+ {
+  "line": "e07",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Now let's see the big rule in action in Master Anton's workshop"
+ },
+ {
+  "line": "e08",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "This is Master Anton. He builds furniture, and today he's building sentences too"
+ },
+ {
+  "line": "e09",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "A normal German sentence. The verb \"ich koche\" is in position two"
+ },
+ {
+  "line": "e10",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Now Liv wants to say this is her plan for today, so she adds ich will"
+ },
+ {
+  "line": "e11",
+  "german": 0.25,
+  "own": 1,
+  "ok": false,
+  "heard": "Here's what happened. The modal verb 'ich will' takes position two. The main verb jumps to the very end and goes back to its dictionary form, the infinitive 'Suppe kochen'."
+ },
+ {
+  "line": "e12",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "The two verbs hold the sentence like a clamp with everything else squeezed in between. In German, it's called die Satzklammer. It's exactly what happened with Ich kann richtig gut tanzen."
+ },
+ {
+  "line": "e13",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "And it works the same way with every modal verb. Ich kann heute Suppe kochen. Ich muss heute Suppe kochen. Ich möchte heute Suppe kochen."
+ },
+ {
+  "line": "t01",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Here's a little trick for any sentence. Count the verbs. If one of them is a modal verb, it takes position two and the other verb goes all the way to the end"
+ },
+ {
+  "line": "e14",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Now for the forms. Four modal verbs change their vowel when you talk about yourself, about you, or about one other person: können, müssen, dürfen und wollen."
+ },
+ {
+  "line": "e15",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "So wir können turns into ich kann and wir müssen into ich muss. The same happens with ich darf and ich will"
+ },
+ {
+  "line": "e16",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Did you catch that? Wir können. In the plural, the original vowel comes back. Wir können, ihr könnt, sie können"
+ },
+ {
+  "line": "e17",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "And two of them never change their vowel at all, which is good news for you. Ich soll, wir sollen and ich möchte, wir möchten"
+ },
+ {
+  "line": "t02",
+  "german": 1,
+  "own": 0.96,
+  "ok": true,
+  "heard": "A trick to remember them: Ich kann, ich muss, ich darf, ich will. For short words, each with its own new vowel. Say them out loud three times, and they'll stick."
+ },
+ {
+  "line": "e18",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Here's something English speakers find easy. With I and with he, she, or it, there's no ending at all. Ich kann. Er kann. Just like English. I can. He can."
+ },
+ {
+  "line": "e19",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "The only endings come with you, du kannst and with you all, ihr könnt"
+ },
+ {
+  "line": "e20",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Here's the whole table in one place. Take a moment to look at it"
+ },
+ {
+  "line": "t03",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "A typical mistake: Er kannt or ich kanne. Those forms don't exist. With I and with he, she, or it, the modal verb stays short with no ending."
+ },
+ {
+  "line": "e21",
+  "german": 1,
+  "own": 0.97,
+  "ok": true,
+  "heard": "You'll see this on signs all over Germany. Man darf, man muss. It means people in general, like you and you can't smoke here, and it takes the same form as he or she"
+ },
+ {
+  "line": "e21b",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "You'll see signs like these everywhere. Hier darf man nicht parken. Hier darf man nicht telefonieren. And after work, man muss aufräumen."
+ },
+ {
+  "line": "e22",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "To ask a yes or no question, the modal verb jumps to the very front and the infinitive still waits at the end. Soll ich das Fenster aufmachen? English does something similar. Shall I open the window?"
+ },
+ {
+  "line": "e23",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "With a question word like wann, wo oder was, the question word comes first and the modal verb is back in position two. Wann können wir essen?"
+ },
+ {
+  "line": "m01",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Hmm, almost. That's English word order. I want to go home. But in German, the second verb doesn't stay next to the modal verb. Where does it go?"
+ },
+ {
+  "line": "m02",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "So remember, the modal verb sits in position two and the infinitive waits at the very end. Everything else goes in the middle. Nach Hause, heute Abend, morgen früh."
+ },
+ {
+  "line": "b01",
+  "german": 0.69,
+  "own": 1,
+  "ok": false,
+  "heard": "And here's a bonus tip: two false friends. 'Du musst nicht putzen' doesn't mean you must not clean. It means you don't have to. When something is forbidden, German says 'darf nicht.' 'Hier darf man nicht rauchen.' And 'ich will' always means I want, never I will."
+ },
+ {
+  "line": "e24",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Let's sum up. One, the modal verb in position two, the infinitive at the end. Two, with I and he, she or it, often a new vowel and never an ending. Three, in a yes or no question, the modal verb comes first. And four, muss nicht means not necessary. Darf nicht means forbidden."
+ },
+ {
+  "line": "e25",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Now think about your own day. What do you want to do today? What do you have to do? Say it out loud with the clamp. Ich will heute and your plan at the very end."
+ },
+ {
+  "line": "f01",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Now it's your turn. Tap Play Along and build the clamp yourself. Further down in the chapter under Practice, you'll find more exercises, and New always gives you fresh sentences. And in the dictionary, you can learn every modal verb with Study as a card"
+ }
+]

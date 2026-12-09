@@ -1,0 +1,30 @@
+{
+ "n": 102,
+ "lang": "fr",
+ "map": {
+  "Verben mit Dativ": "Verbes avec Dativ",
+  "Nachschlagen und trainieren": "Consulter et s’entraîner",
+  "Diese Verben haben ein <b>Dativ-Objekt</b> – meistens eine Person – und kein Akkusativ-Objekt. Bei gefallen, schmecken, gehören, passen, fehlen und stehen ist die Sache das Subjekt, die Person steht im Dativ. Die Trainer bringen bei jedem „Neu“ andere Sätze, bis alle Verben dran waren.": "Ces verbes ont un <b>complément au Dativ</b> (datif) – le plus souvent une personne – et pas de complément à l’Akkusativ (accusatif). Avec gefallen, schmecken, gehören, passen, fehlen et stehen, la chose est le sujet, la personne est au Dativ. Chaque fois que tu appuies sur « Recommencer », les exercices proposent d’autres phrases, jusqu’à ce que tous les verbes soient passés.",
+  "Personalpronomen im Dativ": "Pronoms personnels au Dativ",
+  "Artikel im Dativ: dem (maskulin und neutral), der (feminin), den + -n (Plural): den Kinder{e:n}. Mehr in Kapitel 18 und 21.": "Articles au Dativ : dem (masculin et neutre), der (féminin), den + -n (pluriel) : den Kinder{e:n}. Plus d’informations aux chapitres 18 et 21.",
+  "sie, Singular": "sie, singulier",
+  "sie, Plural": "sie, pluriel",
+  "Drei Arten von Dativ-Verben": "Trois sortes de verbes avec Dativ",
+  "Person bekommt etwas": "La personne reçoit quelque chose",
+  "Die Sache ist das Subjekt": "La chose est le sujet",
+  "Mit es oder einer Sache": "Avec es ou une chose",
+  "Achtung: kein Akkusativ!": "Attention : pas d’Akkusativ !",
+  "Viele Lernende sagen „Ich helfe dich“. Richtig ist {e:Ich helfe dir.} Frag nach der Person immer mit {e:Wem?} – Wem hilfst du? Wem gehört die Tasche? Mehr in Kapitel 23 und Kapitel 24.": "Beaucoup d’apprenants disent „Ich helfe dich“. Correct : {e:Ich helfe dir.} Pour demander la personne, utilise toujours {e:Wem?} – Wem hilfst du? Wem gehört die Tasche? Plus d’informations aux chapitres 23 et 24.",
+  "Alle Verben mit Dativ": "Tous les verbes avec Dativ",
+  "Tippe auf ein Verb, um es im Wörterbuch zu sehen.": "Touche un verbe pour le voir dans le dictionnaire.",
+  "Verb": "Verbe",
+  "Beispiel": "Exemple",
+  "Wähle die richtige Form. Bei „Neu“ kommen andere Sätze.": "Choisis la bonne forme. Avec « Recommencer », d’autres phrases apparaissent.",
+  "Dativ oder Akkusativ?": "Dativ ou Akkusativ ?",
+  "Welchen Fall braucht das Objekt des Verbs?": "Quel cas demande le complément du verbe ?",
+  "Das Pronomen": "Le pronom",
+  "Schreib das Pronomen im Dativ.": "Écris le pronom au Dativ.",
+  "Lernkarten": "Cartes d’apprentissage",
+  "Bilde einen Satz mit dem Verb – dann deck auf.": "Forme une phrase avec le verbe – puis découvre la solution."
+ }
+}

@@ -1,0 +1,198 @@
+[
+ {
+  "line": "e01",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Bonjour et bienvenue. Aujourd'hui, on fait connaissance avec l'accusatif. Ça a l'air technique, mais voici un secret : tu l'utilises déjà en français tous les jours"
+ },
+ {
+  "line": "e02",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Tu ne dirais jamais je vois il. Tu dis je le vois. Je, c'est celui qui voit et le, c'est celui qu'on voit. Ce petit changement de il à le, c'est ça l'accusatif"
+ },
+ {
+  "line": "e03",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "L'Allemand fait pareil et il va encore plus loin. Il change aussi l'article, le petit mot devant le nom. Der Hund devient den Hund quand le chien est celui qu'on voit"
+ },
+ {
+  "line": "e04",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Et voici pourquoi c'est important. En français, c'est l'ordre des mots qui dit qui fait quoi. Le chien chasse la balle, ce n'est pas pareil que la balle chasse le chien. En allemand, c'est l'article qui peut te le dire. Allons voir dans le pré"
+ },
+ {
+  "line": "e05",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Voici Max qui joue dans le pré et regarde qui arrive"
+ },
+ {
+  "line": "e06",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Max sieht den Hund. Qui voit ? Max. C'est le sujet au nominatif, alors il reçoit l'anneau jaune"
+ },
+ {
+  "line": "e07",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Et qui est-ce que Max voit ? Le chien. Le chien est le complément d'objet à l'accusatif avec l'anneau bleu vert. Écoute l'article : den Hund et pas der Hund"
+ },
+ {
+  "line": "e08",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Maintenant, une bonne nouvelle. À l'accusatif, un seul article change le masculin. Regarde les lampes"
+ },
+ {
+  "line": "e09",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Der Hund est devenu den Hund. Mais das Lamm, die Katze et die Vögel sont restés exactement pareil."
+ },
+ {
+  "line": "e10",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "C'est pareil pour un, aucun et mon. Ein Hund devient einen Hund, kein Hund devient keinen Hund et enfin mein Hund devient meinen Hund."
+ },
+ {
+  "line": "e11",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Tu en auras besoin tout le temps. Au café, ich nehme einen Kaffee. Avec des amis, ich habe keinen Hund. Et à la maison, quand tu es encore en retard, ich suche meinen Schlüssel"
+ },
+ {
+  "line": "t01",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Une astuce pour le retenir : écoute le N. Au masculin, à l'accusatif, l'article finit par N : den, einen, keinen, meinen. Tous les autres articles restent comme ils sont"
+ },
+ {
+  "line": "e21",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Max appelle le chien. Le chien est masculin, der Hund. Donc ich rufe den Hund."
+ },
+ {
+  "line": "e22",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Attention, en français, on dit le chat, mais en allemand, c'est die Katze au féminin. L'article ne change pas. Ich suche die Katze."
+ },
+ {
+  "line": "e23",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Et la balle ? En allemand, elle est masculine. Der Ball, donc den Ball. Regarde, le chien court après"
+ },
+ {
+  "line": "e12",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Der Hund jagt den Ball. Le chien chasse la balle."
+ },
+ {
+  "line": "e13",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Maintenant, regarde bien. L'Allemand peut mettre l'objet en premier. Den Ball jagt der Hund. En français, cet ordre voudrait dire que c'est la balle qui chasse. Mais den Ball te dit que la balle est l'objet. Donc c'est toujours le chien qui chasse"
+ },
+ {
+  "line": "e14",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Mais si on échange les articles. Der Ball jagt den Hund"
+ },
+ {
+  "line": "e15",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Donc avec les noms masculins, c'est l'article qui dit qui fait quoi, pas l'ordre des mots. C'est la grande différence avec le français"
+ },
+ {
+  "line": "t02",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Alors voici une astuce importante : apprends chaque nom avec son article. Le genre allemand ne suit pas toujours le français : la balle, mais der Ball. Donc der Hund, die Katze, das Lamm. Comme ça, tu sauras tout de suite quand der Hund devient den Hund"
+ },
+ {
+  "line": "e16",
+  "german": 0,
+  "own": 0.94,
+  "ok": false,
+  "heard": "Pour trouver l'objet, pose une question. Pour les personnes et les animaux, le sujet répond avait sit et l'objet répond avait siter. En français, c'est qui les deux fois. L'allemand, lui, a deux mots différents"
+ },
+ {
+  "line": "e17",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Pour les choses, il n'y a qu'un seul mot interrogatif, le même pour le sujet et pour l'objet. Demandons à Max"
+ },
+ {
+  "line": "e18",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Was hat der Hund? Qu'est-ce que le chien a ? Den Ball. C'est une chose. Donc la question est quoi ? Et l'article te dit que c'est l'objet."
+ },
+ {
+  "line": "t03",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Deux erreurs typiques. Ich habe ein Hund. Non. Le chien est masculin, donc ich habe einen Hund. Et ich sehe der Ball. Non, ich sehe den Ball."
+ },
+ {
+  "line": "t04",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Et voici une astuce bonus. Après es gibt, il y a, on met toujours l'accusatif. Dans ce village, es gibt einen Bäcker, einen Bach et einen Hund. Un boulanger, un ruisseau et un chien. Mais pas d'éléphant, keinen Elefanten."
+ },
+ {
+  "line": "e19",
+  "german": 0.83,
+  "own": 1,
+  "ok": true,
+  "heard": "Résumons. Un : l'objet se met à l'accusatif. Deux : seuls les mots masculins changent, der wird ein, ein wird einen. Trois : c'est l'article et pas l'ordre des mots qui dit qui fait quoi. Et quatre : apprends chaque nom avec son article"
+ },
+ {
+  "line": "e20",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Tu te souviens de je le vois au début ? Maintenant, tu connais aussi la version allemande. Ich nehme einen Kaffee, ich suche den Schlüssel. Tu vas entendre l'accusatif partout"
+ },
+ {
+  "line": "t05",
+  "german": 1,
+  "own": 0.98,
+  "ok": true,
+  "heard": "À toi maintenant. Appuie sur Jouer et fais jouer les animaux. Plus bas dans le chapitre, dans S'entraîner, tu trouveras d'autres exercices et recommencer te donne toujours de nouvelles phrases. Et dans le dictionnaire, tu peux apprendre chaque nom avec son article avec Study A Card"
+ }
+]

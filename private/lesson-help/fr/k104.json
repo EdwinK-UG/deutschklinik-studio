@@ -1,0 +1,33 @@
+{
+ "n": 104,
+ "lang": "fr",
+ "map": {
+  "Verben mit Präpositionen": "Verbes avec prépositions",
+  "Nachschlagen und trainieren": "Consulter et s’entraîner",
+  "Viele Verben haben eine feste Präposition. Lerne sie immer als Paket: <b>Verb + Präposition + Fall</b>. Nach Sachen fragst du mit <b>wo(r) + Präposition</b> (Worauf wartest du?), nach Personen mit <b>Präposition + wen/wem</b> (Auf wen wartest du?). Die Trainer bringen bei jedem „Neu“ andere Verben, bis die ganze Liste dran war.": "Beaucoup de verbes ont une préposition fixe. Apprends-les toujours comme un ensemble : <b>verbe + préposition + cas</b>. Pour les choses, tu demandes avec <b>wo(r) + préposition</b> (Worauf wartest du?), pour les personnes avec <b>préposition + wen/wem</b> (Auf wen wartest du?). Chaque fois que tu appuies sur « Recommencer », les exercices proposent d’autres verbes, jusqu’à ce que toute la liste soit passée.",
+  "Fragen": "Questions",
+  "Die Antwort ohne Nomen: dar- + Präposition für Sachen (Ich warte darauf.), Präposition + Pronomen für Personen (Ich warte auf sie.). Mehr in Kapitel 58 und 59.": "La réponse sans nom : dar- + préposition pour les choses (Ich warte darauf.), préposition + pronom pour les personnes (Ich warte auf sie.). Plus d’informations aux chapitres 58 et 59.",
+  "Sache": "Chose",
+  "wo + Präposition, vor Vokal wor-": "wo + préposition, devant une voyelle wor-",
+  "Person": "Personne",
+  "Präposition + wen (Akkusativ) / wem (Dativ)": "préposition + wen (Akkusativ) / wem (Dativ)",
+  "Der Fall ist fest": "Le cas est fixe",
+  "Auch an, auf, in, über und vor haben bei diesen Verben immer denselben Fall – egal ob man „wo?“ oder „wohin?“ fragt: warten {a:auf + Akkusativ}, teilnehmen {d:an + Dativ}, Angst haben {d:vor + Dativ}. Oft wird die Präposition mit dem Artikel kurz: zu dem → {e:zum}, von dem → {e:vom}, an dem → {e:am}, zu der → {e:zur}, bei dem → {e:beim}.": "Même an, auf, in, über et vor ont toujours le même cas avec ces verbes – peu importe si on demande „wo?“ ou „wohin?“ : warten {a:auf + Akkusativ}, teilnehmen {d:an + Dativ}, Angst haben {d:vor + Dativ}. Souvent, la préposition se contracte avec l’article : zu dem → {e:zum}, von dem → {e:vom}, an dem → {e:am}, zu der → {e:zur}, bei dem → {e:beim}.",
+  "Ein Verb – zwei Präpositionen": "Un verbe – deux prépositions",
+  "Manche Verben haben zwei Präpositionen mit verschiedener Bedeutung: sich freuen {a:auf} (etwas kommt noch) und sich freuen {a:über} (etwas ist schon da) · sprechen {d:mit} (die Person) und sprechen {a:über} (das Thema) · sich entschuldigen {d:bei} (die Person) und sich entschuldigen {a:für} (der Grund).": "Certains verbes ont deux prépositions avec des sens différents : sich freuen {a:auf} (quelque chose va encore arriver) et sich freuen {a:über} (quelque chose est déjà là) · sprechen {d:mit} (la personne) et sprechen {a:über} (le sujet de conversation) · sich entschuldigen {d:bei} (la personne) et sich entschuldigen {a:für} (la raison).",
+  "Alle Verben mit Präposition": "Tous les verbes avec préposition",
+  "A = Akkusativ, D = Dativ. Tippe auf ein Verb, um es im Wörterbuch zu sehen.": "A = Akkusativ, D = Dativ. Touche un verbe pour le voir dans le dictionnaire.",
+  "Verb": "Verbe",
+  "Präposition": "Préposition",
+  "Beispiel": "Exemple",
+  "Welche Präposition?": "Quelle préposition ?",
+  "Wähle die feste Präposition. Bei „Neu“ kommen andere Verben.": "Choisis la préposition fixe. Avec « Recommencer », d’autres verbes apparaissent.",
+  "Akkusativ oder Dativ?": "Akkusativ ou Dativ ?",
+  "Welchen Fall hat die Präposition bei diesem Verb?": "Quel cas a la préposition avec ce verbe ?",
+  "Im Satz": "Dans la phrase",
+  "Schreib die Präposition in die Lücke – manchmal mit Artikel (zum, am, beim, vom).": "Écris la préposition dans le trou – parfois avec l’article (zum, am, beim, vom).",
+  "Schreib das Fragewort: wo(r) + Präposition für Sachen, Präposition + wen/wem für Personen.": "Écris le mot interrogatif : wo(r) + préposition pour les choses, préposition + wen/wem pour les personnes.",
+  "Lernkarten": "Cartes d’apprentissage",
+  "Sag Verb + Präposition + Fall – und einen Beispielsatz.": "Dis verbe + préposition + cas – et une phrase d’exemple."
+ }
+}

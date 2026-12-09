@@ -1,0 +1,862 @@
+{
+ "n": 413,
+ "level": "C1",
+ "title": "Irreale Folgen mit als dass und Beinahe-Ereignisse",
+ "kicker": "Beinahe wäre die Vase zerbrochen.",
+ "intro": "Auf C1 sagst du, dass etwas nicht geschehen ist, weil ein Grund zu stark war (zu …, als dass …), und dass etwas um ein Haar passiert wäre (fast, beinahe).",
+ "hero": "Der Fluss war viel zu breit, als dass wir hätten hinüberschwimmen können.",
+ "scene": {
+  "kind": "near-miss",
+  "bubble": "*Beinahe wäre* die Vase *zerbrochen*.",
+  "label": "Knapp vorbei",
+  "alt": "Beinahe wäre die Vase zerbrochen. Knapp vorbei"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "zu + Adjektiv, als dass + Konjunktiv II",
+   "head": [
+    "Zeit",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "Gegenwart",
+     "Die Kiste ist viel zu schwer, als dass ich sie allein {t:tragen} {v:könnte}."
+    ],
+    [
+     "Gegenwart",
+     "Er ist zu ungeduldig, als dass er bis zum Ende {t:zuhören} {v:würde}."
+    ],
+    [
+     "Vergangenheit",
+     "Es war zu dunkel, als dass wir den Weg {t:gefunden} {v:hätten}."
+    ]
+   ],
+   "foot": "Im Hauptsatz steht der Grund: zu (oft viel zu) + Adjektiv. Der Nebensatz mit als dass nennt die Folge, die deshalb nicht eintritt. Deshalb steht er im Konjunktiv II, obwohl kein nicht darin steht.",
+   "scene": {
+    "kind": "verb-cluster",
+    "bubble": "Die Kiste ist zu schwer, *als dass* ich sie tragen *könnte*.",
+    "label": "Die Folge bleibt aus",
+    "alt": "Die Kiste ist zu schwer, als dass ich sie tragen könnte. Die Folge bleibt aus"
+   }
+  },
+  {
+   "type": "note",
+   "title": "Zwei Infinitive im als-dass-Satz",
+   "text": "Steht ein Modalverb in der Vergangenheit dabei, kommt hätte vor die beiden Infinitive: Die Radfahrerin war zu schnell unterwegs, als dass sie noch {v:hätte} {t:bremsen können}. Nicht: … bremsen können hätte."
+  },
+  {
+   "type": "grid",
+   "title": "Beinahe passiert: fast / beinahe + Konjunktiv II Vergangenheit",
+   "head": [
+    "Was wirklich geschah",
+    "Was beinahe geschehen wäre"
+   ],
+   "rows": [
+    [
+     "Ich habe den Bus im letzten Moment erwischt.",
+     "{e:Fast} {v:hätte} ich den Bus {t:verpasst}."
+    ],
+    [
+     "Ich habe mich am Geländer festgehalten.",
+     "{e:Beinahe} {v:wäre} ich {t:gestürzt}."
+    ],
+    [
+     "Mir ist der Name gerade noch eingefallen.",
+     "Ich {v:hätte} ihn {e:fast} {t:vergessen}."
+    ]
+   ],
+   "foot": "Die Folge ist nicht eingetreten, deshalb Konjunktiv II. fast und beinahe bedeuten dasselbe und stehen auf Position 1 oder im Mittelfeld.",
+   "scene": {
+    "kind": "near-miss",
+    "bubble": "*Fast hätte* ich den Bus *verpasst*.",
+    "label": "Um ein Haar",
+    "alt": "Fast hätte ich den Bus verpasst. Um ein Haar"
+   }
+  },
+  {
+   "type": "note",
+   "title": "Kurz wiederholt: irreale Vergleiche",
+   "text": "Auch Vergleiche können irreal sein: Er rannte, als {v:wäre} ein Bär hinter ihm her. In der Schriftsprache steht dort manchmal der Konjunktiv I: …, als {v:sei} ein Bär hinter ihm her."
+  },
+  {
+   "type": "merk",
+   "text": "zu + Adjektiv, {e:als dass} … {v:würde} / {v:hätte} … Mit Modalverb: …, als dass er {v:hätte} {t:kommen können}. Beinahe: {e:Fast} / {e:Beinahe} {v:wäre} / {v:hätte} … + Partizip II."
+  }
+ ],
+ "examples": [
+  "Die Zeit war zu knapp, als dass wir noch hätten essen können.",
+  "Sie ist viel zu ehrlich, als dass sie lügen {v:würde}.",
+  "Beinahe {v:hätte} ich das Geld im Taxi {t:liegen lassen}.",
+  "Ich {v:wäre} vor Schreck fast vom Stuhl {t:gefallen}.",
+  "Das Wasser war zu kalt, als dass wir lange geschwommen {v:wären}."
+ ],
+ "exercises": [
+  {
+   "id": "ga13-u4",
+   "type": "type",
+   "title": "Zu …, als dass …",
+   "instr": "Forme um: Der Grund kommt mit zu + Adjektiv in den Hauptsatz, die ausgebliebene Folge in einen als-dass-Satz im Konjunktiv II. Achte auf die Zeit.",
+   "commas": true,
+   "source": {
+    "chapter": 13,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "Sie fragt nicht nach dem Weg, weil sie viel zu stolz ist.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie ist viel zu stolz, als dass sie nach dem Weg fragen würde"
+     ],
+     "bad": [
+      "Sie ist viel zu stolz, als dass sie nach dem Weg fragt",
+      "Sie ist viel zu stolz, als dass sie würde nach dem Weg fragen"
+     ],
+     "spec": "ex4.1 — Gegenwart: als dass … würde"
+    },
+    {
+     "q": "Er hat die Wahrheit nicht gesagt, weil er zu feige war.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er war zu feige, als dass er die Wahrheit gesagt hätte"
+     ],
+     "bad": [
+      "Er war zu feige, als dass er die Wahrheit gesagt hat",
+      "Er war zu feige, als dass er die Wahrheit sagen würde"
+     ],
+     "spec": "ex4.2 — Vergangenheit: als dass … hätte + Partizip II"
+    },
+    {
+     "q": "Wir konnten nicht mehr umkehren, weil wir schon zu weit gefahren waren.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir waren schon zu weit gefahren, als dass wir hätten umkehren können",
+      "Wir waren schon zu weit gefahren, als dass wir noch hätten umkehren können"
+     ],
+     "bad": [
+      "Wir waren schon zu weit gefahren, als dass wir umkehren können hätten",
+      "Wir waren schon zu weit gefahren, als dass wir hätten umkehren gekonnt"
+     ],
+     "spec": "ex4.3 — zwei Infinitive: hätten vor umkehren können"
+    },
+    {
+     "q": "Das Kind schläft nicht ein, weil es viel zu aufgeregt ist.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Kind ist viel zu aufgeregt, als dass es einschlafen würde",
+      "Das Kind ist viel zu aufgeregt, als dass es einschlafen könnte",
+      "Das Kind ist viel zu aufgeregt, als dass es einschliefe"
+     ],
+     "bad": [
+      "Das Kind ist viel zu aufgeregt, als dass es einschläft",
+      "Das Kind ist viel zu aufgeregt, als dass es einschlafen hätte"
+     ],
+     "spec": "ex4.4 — Gegenwart: würde/könnte + trennbares Verb"
+    },
+    {
+     "q": "Man konnte die Suppe nicht essen, weil sie viel zu heiß war.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Suppe war viel zu heiß, als dass man sie hätte essen können"
+     ],
+     "bad": [
+      "Die Suppe war viel zu heiß, als dass man sie essen können hätte",
+      "Die Suppe war viel zu heiß, als dass man sie essen konnte"
+     ],
+     "spec": "ex4.5 — Modalverb in der Vergangenheit, hätte vor den Infinitiven"
+    },
+    {
+     "q": "Er hat sich nicht entschuldigt, weil er zu wütend war.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er war zu wütend, als dass er sich entschuldigt hätte"
+     ],
+     "bad": [
+      "Er war zu wütend, als dass er sich entschuldigt hat",
+      "Er war zu wütend, als dass er hätte sich entschuldigt"
+     ],
+     "spec": "ex4.6 — reflexiv, Vergangenheit"
+    },
+    {
+     "q": "Sie bittet nie um Hilfe, weil sie zu unabhängig ist.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie ist zu unabhängig, als dass sie um Hilfe bitten würde",
+      "Sie ist zu unabhängig, als dass sie um Hilfe bäte"
+     ],
+     "bad": [
+      "Sie ist zu unabhängig, als dass sie um Hilfe bittet",
+      "Sie ist zu unabhängig, dass sie um Hilfe bitten würde"
+     ],
+     "spec": "ex4.7 — Gegenwart, Konnektor als dass vollständig"
+    },
+    {
+     "q": "Ich habe den Film nicht zu Ende gesehen, weil er viel zu langweilig war.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Film war viel zu langweilig, als dass ich ihn zu Ende gesehen hätte"
+     ],
+     "bad": [
+      "Der Film war viel zu langweilig, als dass ich ihn zu Ende sehen hätte",
+      "Der Film war viel zu langweilig, als dass ich ihn zu Ende gesehen habe"
+     ],
+     "spec": "ex4 Zusatz — Vergangenheit, Pronomen ihn"
+    }
+   ]
+  },
+  {
+   "id": "ga13-u5",
+   "type": "type",
+   "title": "Gerade noch mal gut gegangen",
+   "instr": "Es ist nicht passiert, aber es war knapp. Schreib einen Satz mit fast oder beinahe und dem Verb in Klammern im Konjunktiv II der Vergangenheit. Beginne mit Fast oder Beinahe.",
+   "source": {
+    "chapter": 13,
+    "exercise": "5"
+   },
+   "items": [
+    {
+     "q": "Die Vase ist vom Tisch gerutscht, aber ich habe sie noch aufgefangen. (zerbrechen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Fast wäre die Vase zerbrochen",
+      "Beinahe wäre die Vase zerbrochen",
+      "Fast wäre sie zerbrochen",
+      "Beinahe wäre sie zerbrochen"
+     ],
+     "bad": [
+      "Fast hätte die Vase zerbrochen",
+      "Fast ist die Vase zerbrochen"
+     ],
+     "spec": "ex5.1 — sein-Verb: wäre zerbrochen"
+    },
+    {
+     "q": "Der Kuchen war schon ganz dunkel, als ich ihn aus dem Ofen geholt habe. (verbrennen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Fast wäre der Kuchen verbrannt",
+      "Beinahe wäre der Kuchen verbrannt",
+      "Fast wäre er verbrannt",
+      "Beinahe wäre er verbrannt"
+     ],
+     "bad": [
+      "Fast hätte der Kuchen verbrannt",
+      "Fast würde der Kuchen verbrennen"
+     ],
+     "spec": "ex5.2 — verbrennen (intransitiv) → wäre"
+    },
+    {
+     "q": "Auf dem Eis bin ich ausgerutscht, aber ich habe mich am Geländer festgehalten. (hinfallen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Fast wäre ich hingefallen",
+      "Beinahe wäre ich hingefallen"
+     ],
+     "bad": [
+      "Fast hätte ich hingefallen",
+      "Fast wäre ich hinfallen"
+     ],
+     "spec": "ex5.3 — trennbares sein-Verb"
+    },
+    {
+     "q": "Ich wollte schon auf Senden klicken, da habe ich die falsche Adresse bemerkt. (die Mail an die falsche Person schicken)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Fast hätte ich die Mail an die falsche Person geschickt",
+      "Beinahe hätte ich die Mail an die falsche Person geschickt"
+     ],
+     "bad": [
+      "Fast wäre ich die Mail an die falsche Person geschickt",
+      "Fast hätte ich die Mail an die falsche Person schicken"
+     ],
+     "spec": "ex5.4 — hätte + Partizip II"
+    },
+    {
+     "q": "Der Hund hat das Steak gesehen, aber ich habe den Teller schnell weggestellt. (fressen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Fast hätte der Hund das Steak gefressen",
+      "Beinahe hätte der Hund das Steak gefressen",
+      "Fast hätte der Hund es gefressen",
+      "Beinahe hätte der Hund es gefressen",
+      "Fast hätte es der Hund gefressen",
+      "Beinahe hätte es der Hund gefressen"
+     ],
+     "bad": [
+      "Fast hat der Hund das Steak gefressen",
+      "Fast hätte der Hund das Steak gefresst"
+     ],
+     "spec": "ex5.5 — starkes Partizip gefressen"
+    },
+    {
+     "q": "Der Ball flog direkt auf das Fenster zu, aber er prallte gegen einen Ast. (das Fenster treffen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Fast hätte der Ball das Fenster getroffen",
+      "Beinahe hätte der Ball das Fenster getroffen",
+      "Fast hätte er das Fenster getroffen",
+      "Beinahe hätte er das Fenster getroffen"
+     ],
+     "bad": [
+      "Fast wäre der Ball das Fenster getroffen",
+      "Fast hätte der Ball das Fenster getreffen"
+     ],
+     "spec": "ex5 Zusatz — hätte getroffen"
+    }
+   ]
+  },
+  {
+   "id": "ga13-uwritten11",
+   "type": "type",
+   "title": "Zum Glück nicht, aber fast",
+   "instr": "Antworte: Es ist nicht passiert, aber es war knapp. Nimm fast oder beinahe und den Konjunktiv II der Vergangenheit. Ein Pronomen für das Objekt ist auch richtig.",
+   "source": {
+    "chapter": 13,
+    "training": 10
+   },
+   "items": [
+    {
+     "q": "Bist du ausgerutscht?",
+     "pre": "Zum Glück nicht, aber",
+     "end": ".",
+     "ok": [
+      "ich wäre fast ausgerutscht",
+      "ich wäre beinahe ausgerutscht",
+      "fast wäre ich ausgerutscht",
+      "beinahe wäre ich ausgerutscht"
+     ],
+     "bad": [
+      "ich hätte fast ausgerutscht",
+      "ich bin fast ausgerutscht"
+     ],
+     "spec": "Training 10 — wäre + Partizip II"
+    },
+    {
+     "q": "Hast du das Geschenk vergessen?",
+     "pre": "Zum Glück nicht, aber",
+     "end": ".",
+     "ok": [
+      "ich hätte das Geschenk fast vergessen",
+      "ich hätte das Geschenk beinahe vergessen",
+      "ich hätte fast das Geschenk vergessen",
+      "ich hätte beinahe das Geschenk vergessen",
+      "ich hätte es fast vergessen",
+      "ich hätte es beinahe vergessen",
+      "fast hätte ich das Geschenk vergessen",
+      "beinahe hätte ich das Geschenk vergessen",
+      "fast hätte ich es vergessen",
+      "beinahe hätte ich es vergessen"
+     ],
+     "bad": [
+      "ich wäre fast das Geschenk vergessen",
+      "ich habe das Geschenk fast vergessen"
+     ],
+     "spec": "Training 10 — hätte + Partizip II, Pronomen es"
+    },
+    {
+     "q": "Bist du im Konzert eingeschlafen?",
+     "pre": "Zum Glück nicht, aber",
+     "end": ".",
+     "ok": [
+      "ich wäre im Konzert fast eingeschlafen",
+      "ich wäre im Konzert beinahe eingeschlafen",
+      "ich wäre fast im Konzert eingeschlafen",
+      "ich wäre beinahe im Konzert eingeschlafen",
+      "fast wäre ich im Konzert eingeschlafen",
+      "beinahe wäre ich im Konzert eingeschlafen",
+      "ich wäre fast eingeschlafen",
+      "ich wäre beinahe eingeschlafen",
+      "fast wäre ich eingeschlafen",
+      "beinahe wäre ich eingeschlafen"
+     ],
+     "bad": [
+      "ich hätte im Konzert fast eingeschlafen",
+      "ich wäre im Konzert fast einschlafen"
+     ],
+     "spec": "Training 10 — trennbares sein-Verb"
+    },
+    {
+     "q": "Hast du die Vase umgeworfen?",
+     "pre": "Zum Glück nicht, aber",
+     "end": ".",
+     "ok": [
+      "ich hätte die Vase fast umgeworfen",
+      "ich hätte die Vase beinahe umgeworfen",
+      "ich hätte fast die Vase umgeworfen",
+      "ich hätte beinahe die Vase umgeworfen",
+      "ich hätte sie fast umgeworfen",
+      "ich hätte sie beinahe umgeworfen",
+      "fast hätte ich die Vase umgeworfen",
+      "beinahe hätte ich die Vase umgeworfen",
+      "fast hätte ich sie umgeworfen",
+      "beinahe hätte ich sie umgeworfen"
+     ],
+     "bad": [
+      "ich hätte die Vase fast umgewerft",
+      "ich wäre die Vase fast umgeworfen"
+     ],
+     "spec": "Training 10 — Pronomen sie"
+    },
+    {
+     "q": "Hast du dich verlaufen?",
+     "pre": "Zum Glück nicht, aber",
+     "end": ".",
+     "ok": [
+      "ich hätte mich fast verlaufen",
+      "ich hätte mich beinahe verlaufen",
+      "fast hätte ich mich verlaufen",
+      "beinahe hätte ich mich verlaufen"
+     ],
+     "bad": [
+      "ich wäre mich fast verlaufen",
+      "ich hätte dich fast verlaufen"
+     ],
+     "spec": "Training 10 — reflexiv: mich"
+    },
+    {
+     "q": "Bist du durch die Prüfung gefallen?",
+     "pre": "Zum Glück nicht, aber",
+     "end": ".",
+     "ok": [
+      "ich wäre fast durch die Prüfung gefallen",
+      "ich wäre beinahe durch die Prüfung gefallen",
+      "fast wäre ich durch die Prüfung gefallen",
+      "beinahe wäre ich durch die Prüfung gefallen"
+     ],
+     "bad": [
+      "ich hätte fast durch die Prüfung gefallen",
+      "ich wäre fast durch die Prüfung gefällt"
+     ],
+     "spec": "Training 10 — wäre gefallen"
+    },
+    {
+     "q": "Hast du das Handy fallen lassen?",
+     "pre": "Zum Glück nicht, aber",
+     "end": ".",
+     "ok": [
+      "ich hätte das Handy fast fallen lassen",
+      "ich hätte das Handy beinahe fallen lassen",
+      "ich hätte fast das Handy fallen lassen",
+      "ich hätte beinahe das Handy fallen lassen",
+      "ich hätte es fast fallen lassen",
+      "ich hätte es beinahe fallen lassen",
+      "ich hätte das Handy fast fallen gelassen",
+      "ich hätte das Handy beinahe fallen gelassen",
+      "ich hätte fast das Handy fallen gelassen",
+      "ich hätte beinahe das Handy fallen gelassen",
+      "ich hätte es fast fallen gelassen",
+      "ich hätte es beinahe fallen gelassen",
+      "fast hätte ich das Handy fallen lassen",
+      "beinahe hätte ich das Handy fallen lassen",
+      "fast hätte ich es fallen lassen",
+      "beinahe hätte ich es fallen lassen",
+      "fast hätte ich das Handy fallen gelassen",
+      "beinahe hätte ich das Handy fallen gelassen",
+      "fast hätte ich es fallen gelassen",
+      "beinahe hätte ich es fallen gelassen"
+     ],
+     "bad": [
+      "ich hätte das Handy fast fallen gelassen hätte",
+      "ich wäre das Handy fast fallen lassen"
+     ],
+     "spec": "Training 10 — lassen: Ersatzinfinitiv (fallen gelassen ebenfalls korrekt)"
+    },
+    {
+     "q": "Hast du den Termin verschlafen?",
+     "pre": "Zum Glück nicht, aber",
+     "end": ".",
+     "ok": [
+      "ich hätte den Termin fast verschlafen",
+      "ich hätte den Termin beinahe verschlafen",
+      "ich hätte fast den Termin verschlafen",
+      "ich hätte beinahe den Termin verschlafen",
+      "ich hätte ihn fast verschlafen",
+      "ich hätte ihn beinahe verschlafen",
+      "fast hätte ich den Termin verschlafen",
+      "beinahe hätte ich den Termin verschlafen",
+      "fast hätte ich ihn verschlafen",
+      "beinahe hätte ich ihn verschlafen"
+     ],
+     "bad": [
+      "ich wäre den Termin fast verschlafen",
+      "ich hätte den Termin fast verschlafe"
+     ],
+     "spec": "Training 10 — Pronomen ihn"
+    },
+    {
+     "q": "Bist du zu spät zum Vorstellungsgespräch gekommen?",
+     "pre": "Zum Glück nicht, aber",
+     "end": ".",
+     "ok": [
+      "ich wäre fast zu spät zum Vorstellungsgespräch gekommen",
+      "ich wäre beinahe zu spät zum Vorstellungsgespräch gekommen",
+      "fast wäre ich zu spät zum Vorstellungsgespräch gekommen",
+      "beinahe wäre ich zu spät zum Vorstellungsgespräch gekommen",
+      "ich wäre fast zu spät gekommen",
+      "ich wäre beinahe zu spät gekommen",
+      "fast wäre ich zu spät gekommen",
+      "beinahe wäre ich zu spät gekommen"
+     ],
+     "bad": [
+      "ich hätte fast zu spät zum Vorstellungsgespräch gekommen",
+      "ich wäre fast zu spät zum Vorstellungsgespräch kommen"
+     ],
+     "spec": "Training 10 — wäre gekommen"
+    }
+   ]
+  },
+  {
+   "id": "gap2-u3-5",
+   "type": "type",
+   "title": "Ratespiel: Lottogewinn",
+   "instr": "Ratespiel, Teil 3: Gegenwart oder Vergangenheit? Bilde die Folgen zu deiner Bedingung im Konjunktiv II. Die Zeitangaben zeigen dir die Zeit. Beginne mit dem konjugierten Verb.",
+   "source": {
+    "partner": 2,
+    "exercise": "3a"
+   },
+   "items": [
+    {
+     "q": "ich · heute nicht zur Arbeit gehen",
+     "pre": "Wenn ich letzte Woche im Lotto gewonnen hätte,",
+     "end": ".",
+     "ok": [
+      "würde ich heute nicht zur Arbeit gehen",
+      "ginge ich heute nicht zur Arbeit"
+     ],
+     "bad": [
+      "wäre ich heute nicht zur Arbeit gegangen",
+      "ich würde heute nicht zur Arbeit gehen"
+     ],
+     "spec": "P2 3A.1 — heute → Gegenwart"
+    },
+    {
+     "q": "ich · gestern eine Villa besichtigen",
+     "pre": "Wenn ich letzte Woche im Lotto gewonnen hätte,",
+     "end": ".",
+     "ok": [
+      "hätte ich gestern eine Villa besichtigt"
+     ],
+     "bad": [
+      "würde ich gestern eine Villa besichtigen",
+      "wäre ich gestern eine Villa besichtigt"
+     ],
+     "spec": "P2 3A.2 — gestern → Vergangenheit"
+    },
+    {
+     "q": "ich · jetzt auf einer Insel in der Sonne liegen",
+     "pre": "Wenn ich letzte Woche im Lotto gewonnen hätte,",
+     "end": ".",
+     "ok": [
+      "würde ich jetzt auf einer Insel in der Sonne liegen",
+      "läge ich jetzt auf einer Insel in der Sonne"
+     ],
+     "bad": [
+      "hätte ich jetzt auf einer Insel in der Sonne gelegen",
+      "würde ich jetzt auf einer Insel in der Sonne gelegen"
+     ],
+     "spec": "P2 3A.3 — jetzt → Gegenwart"
+    },
+    {
+     "q": "ich · seit Tagen ständig Anrufe bekommen",
+     "pre": "Wenn ich letzte Woche im Lotto gewonnen hätte,",
+     "end": ".",
+     "ok": [
+      "hätte ich seit Tagen ständig Anrufe bekommen",
+      "würde ich seit Tagen ständig Anrufe bekommen",
+      "bekäme ich seit Tagen ständig Anrufe"
+     ],
+     "bad": [
+      "wäre ich seit Tagen ständig Anrufe bekommen",
+      "hätte ich seit Tagen ständig Anrufe bekommt"
+     ],
+     "spec": "P2 3A.4 — seit Tagen: Vergangenheit oder (andauernd bis jetzt) Gegenwart"
+    },
+    {
+     "q": "meine Familie · sich am letzten Wochenende riesig freuen",
+     "pre": "Wenn ich letzte Woche im Lotto gewonnen hätte,",
+     "end": ".",
+     "ok": [
+      "hätte sich meine Familie am letzten Wochenende riesig gefreut",
+      "hätte meine Familie sich am letzten Wochenende riesig gefreut"
+     ],
+     "bad": [
+      "würde sich meine Familie am letzten Wochenende riesig freuen",
+      "wäre meine Familie sich am letzten Wochenende riesig gefreut"
+     ],
+     "spec": "P2 3A.5 — vergangenes Wochenende → Vergangenheit, reflexiv"
+    },
+    {
+     "q": "ich · jetzt keine Geldsorgen mehr haben",
+     "pre": "Wenn ich letzte Woche im Lotto gewonnen hätte,",
+     "end": ".",
+     "ok": [
+      "hätte ich jetzt keine Geldsorgen mehr"
+     ],
+     "bad": [
+      "hätte ich jetzt keine Geldsorgen mehr gehabt",
+      "würde ich jetzt keine Geldsorgen mehr haben hätte"
+     ],
+     "spec": "P2 3A.6 — jetzt → Gegenwart: hätte"
+    }
+   ]
+  },
+  {
+   "id": "gap2-u3-6",
+   "type": "type",
+   "title": "Ratespiel: ein Hund",
+   "instr": "Ratespiel, Teil 3, andere Rolle. Gegenwart oder Vergangenheit? Bilde die Folgen im Konjunktiv II und beginne mit dem konjugierten Verb.",
+   "source": {
+    "partner": 2,
+    "exercise": "3b"
+   },
+   "items": [
+    {
+     "q": "ich · jetzt jeden Morgen um sechs aufstehen",
+     "pre": "Wenn ich vor einem Jahr einen Hund adoptiert hätte,",
+     "end": ".",
+     "ok": [
+      "würde ich jetzt jeden Morgen um sechs aufstehen",
+      "stünde ich jetzt jeden Morgen um sechs auf",
+      "stände ich jetzt jeden Morgen um sechs auf"
+     ],
+     "bad": [
+      "wäre ich jetzt jeden Morgen um sechs aufgestanden",
+      "würde ich jetzt jeden Morgen um sechs aufgestanden"
+     ],
+     "spec": "P2 3B.1 — jetzt → Gegenwart"
+    },
+    {
+     "q": "ich · im letzten Winter viel spazieren gehen",
+     "pre": "Wenn ich vor einem Jahr einen Hund adoptiert hätte,",
+     "end": ".",
+     "ok": [
+      "wäre ich im letzten Winter viel spazieren gegangen"
+     ],
+     "bad": [
+      "hätte ich im letzten Winter viel spazieren gegangen",
+      "würde ich im letzten Winter viel spazieren gehen"
+     ],
+     "spec": "P2 3B.2 — letzter Winter → Vergangenheit"
+    },
+    {
+     "q": "meine Wohnung · jetzt voller Hundehaare sein",
+     "pre": "Wenn ich vor einem Jahr einen Hund adoptiert hätte,",
+     "end": ".",
+     "ok": [
+      "wäre meine Wohnung jetzt voller Hundehaare"
+     ],
+     "bad": [
+      "wäre meine Wohnung jetzt voller Hundehaare gewesen",
+      "würde meine Wohnung jetzt voller Hundehaare"
+     ],
+     "spec": "P2 3B.3 — jetzt → wäre"
+    },
+    {
+     "q": "ich · letzten Sommer nicht fliegen können",
+     "pre": "Wenn ich vor einem Jahr einen Hund adoptiert hätte,",
+     "end": ".",
+     "ok": [
+      "hätte ich letzten Sommer nicht fliegen können"
+     ],
+     "bad": [
+      "könnte ich letzten Sommer nicht fliegen",
+      "wäre ich letzten Sommer nicht fliegen können"
+     ],
+     "spec": "P2 3B.4 — Vergangenheit mit Modalverb"
+    },
+    {
+     "q": "ich · heute nie allein sein",
+     "pre": "Wenn ich vor einem Jahr einen Hund adoptiert hätte,",
+     "end": ".",
+     "ok": [
+      "wäre ich heute nie allein"
+     ],
+     "bad": [
+      "wäre ich heute nie allein gewesen",
+      "würde ich heute nie allein"
+     ],
+     "spec": "P2 3B.5 — heute → Gegenwart"
+    }
+   ]
+  },
+  {
+   "id": "gap2-uguess-C1",
+   "type": "select",
+   "title": "Welche Bedingung steckt dahinter?",
+   "instr": "Rate die Bedingung: Lies die Folgen und wähle den passenden wenn-Satz. Zu zweit könnt ihr die Bedingung verdecken und euch die Folgen vorlesen.",
+   "source": {
+    "partner": 2,
+    "exercise": "guess"
+   },
+   "items": [
+    {
+     "q": "… würde ich heute nicht zur Arbeit gehen, hätte ich gestern eine Villa besichtigt, hätte ich jetzt keine Geldsorgen mehr.",
+     "options": [
+      "Wenn ich letzte Woche im Lotto gewonnen hätte.",
+      "Wenn ich vor einem Jahr einen Hund adoptiert hätte.",
+      "Wenn ich gestern umgezogen wäre.",
+      "Wenn ich nie Auto fahren gelernt hätte."
+     ],
+     "ok": [
+      "Wenn ich letzte Woche im Lotto gewonnen hätte."
+     ],
+     "spec": "P2 Raten 3A — gemischte Zeiten"
+    },
+    {
+     "q": "… würde ich jetzt jeden Morgen um sechs aufstehen, wäre meine Wohnung voller Hundehaare, wäre ich heute nie allein.",
+     "options": [
+      "Wenn ich letzte Woche im Lotto gewonnen hätte.",
+      "Wenn ich vor einem Jahr einen Hund adoptiert hätte.",
+      "Wenn ich gestern umgezogen wäre.",
+      "Wenn ich nie Auto fahren gelernt hätte."
+     ],
+     "ok": [
+      "Wenn ich vor einem Jahr einen Hund adoptiert hätte."
+     ],
+     "spec": "P2 Raten 3B — gemischte Zeiten"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Puh, das war knapp!",
+  "intro": "Jemand fragt nach einem Missgeschick. Es ist nicht passiert, aber fast. Antworte mit Nein, aber beinahe …",
+  "altLabel": "Lösung",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hast du die Brille liegen lassen?"
+     ]
+    ],
+    "say": "Nein, aber ich {v:hätte} sie beinahe {t:liegen lassen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Bist du vom Fahrrad gefallen?"
+     ]
+    ],
+    "say": "Nein, aber ich {v:wäre} beinahe vom Fahrrad {t:gefallen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hast du die Milch verschüttet?"
+     ]
+    ],
+    "say": "Nein, aber ich {v:hätte} sie beinahe {t:verschüttet}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Bist du im Stau stecken geblieben?"
+     ]
+    ],
+    "say": "Nein, aber ich {v:wäre} beinahe im Stau {t:stecken geblieben}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hast du das Passwort vergessen?"
+     ]
+    ],
+    "say": "Nein, aber ich {v:hätte} es beinahe {t:vergessen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hast du dich verbrannt?"
+     ]
+    ],
+    "say": "Nein, aber ich {v:hätte} mich beinahe {t:verbrannt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Bist du im Kino eingeschlafen?"
+     ]
+    ],
+    "say": "Nein, aber ich {v:wäre} beinahe im Kino {t:eingeschlafen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hast du den Flug verpasst?"
+     ]
+    ],
+    "say": "Nein, aber ich {v:hätte} ihn beinahe {t:verpasst}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "mountain",
+      "der Berg · zu steil"
+     ],
+     [
+      "e",
+      "",
+      "als dass · wir · hinaufklettern können"
+     ]
+    ],
+    "say": "Der Berg ist zu steil, als dass wir hinaufklettern {v:könnten}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "clock",
+      "es · zu spät sein"
+     ],
+     [
+      "e",
+      "",
+      "als dass · ich · sie noch anrufen können (Vergangenheit)"
+     ]
+    ],
+    "say": "Es war schon zu spät, als dass ich sie noch {v:hätte} {t:anrufen können}."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 13,
+  "concepts": [
+   "e4",
+   "e6",
+   "e7",
+   "e8"
+  ]
+ }
+}

@@ -1,0 +1,198 @@
+[
+ {
+  "line": "e01",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Hi, and welcome. Today we're meeting the accusative. It sounds technical, but here's a secret: you already use it in English every day"
+ },
+ {
+  "line": "e02",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "You'd never say I see he. You say I see him. He is the one doing the seeing, and him is the one being seen. That little change from he to him is the accusative"
+ },
+ {
+  "line": "e03",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "German does the same thing, and it goes one step further. It changes the word for the, too. Der Hund becomes den Hund when the dog is the one being seen"
+ },
+ {
+  "line": "e04",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "And here's why that matters. In English, the word order tells you who does what. \"The dog chases the ball\" is not the same as \"The ball chases the dog.\" In German, the article can tell you. Let's go to the meadow and see"
+ },
+ {
+  "line": "e05",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Here's Max playing on the meadow. And look who's coming"
+ },
+ {
+  "line": "e06",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Max sieht den Hund. Who's doing the seeing? Max. He's the subject in the nominative, so he gets the yellow ring."
+ },
+ {
+  "line": "e07",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "And who does Max see? The dog. The dog is the object in the accusative with the teal ring. Listen to the article: den Hund, not der Hund."
+ },
+ {
+  "line": "e08",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Now some good news. In the accusative, only one article changes: the masculine one. Watch the lamps"
+ },
+ {
+  "line": "e09",
+  "german": 1,
+  "own": 0.86,
+  "ok": true,
+  "heard": "Der Hund bekam den Hund. But das Lamm, die Katze and die Vögel stayed exactly the same"
+ },
+ {
+  "line": "e10",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "The same goes for a, no and my. Ein Hund becomes einen Hund, kein Hund becomes keinen Hund and mein Hund becomes meinen Hund"
+ },
+ {
+  "line": "e11",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "You'll need this all the time. At a café, ich nehme einen Kaffee. With friends, ich habe keinen Hund. And at home when you're late again, ich suche meinen Schlüssel"
+ },
+ {
+  "line": "t01",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "A trick to remember it. Listen for the N. A masculine article in the accusative ends in N. Den, einen, keinen, meinen. All the other articles stay as they are"
+ },
+ {
+  "line": "e21",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Max calls the dog. The dog is masculine, der Hund, so: Ich rufe den Hund"
+ },
+ {
+  "line": "e22",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "The cat is feminine, die Katze. Its article stays the same. Ich suche die Katze"
+ },
+ {
+  "line": "e23",
+  "german": 1,
+  "own": 0.91,
+  "ok": true,
+  "heard": "And the ball? Maskuline: der Ball. So den Ball. Look, the dog's running after it"
+ },
+ {
+  "line": "e12",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Der Hund jagt den Ball. The dog chases the ball."
+ },
+ {
+  "line": "e13",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Now watch this. German can put the object first. Den Ball jagt der Hund. In English, that order would mean the ball is chasing, but den Ball tells you the ball is the object, so the dog is still the one chasing"
+ },
+ {
+  "line": "e14",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "But if we swap the articles: Der Ball jagt den Hund"
+ },
+ {
+  "line": "e15",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "So with masculine nouns, the article tells you who does what, not the word order. That's the big difference from English"
+ },
+ {
+  "line": "t02",
+  "german": 1,
+  "own": 0.97,
+  "ok": true,
+  "heard": "So here's an important tip, especially coming from English, where the word 'the' has no gender. Learn every noun together with its article: der Hund, die Katze, das Lamm. Then you'll know straight away when der Hund turns into den Hund."
+ },
+ {
+  "line": "e16",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "To find the object, ask a question. For people and animals, the subject answers wer sieht? Like who, and the object answers wen sieht er? Like whom. German still uses its whom every day"
+ },
+ {
+  "line": "e17",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "For things, there's just one question word, and it's the same for subject and object. Let's ask Max"
+ },
+ {
+  "line": "e18",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Was hat der Hund? What does the dog have? Den Ball. A thing. So the question is what and the article tells you it's the object"
+ },
+ {
+  "line": "t03",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Two typical mistakes. Ich habe ein Hund? No. The dog is masculine, so it's ich habe einen Hund. And ich sehe der Ball? No, ich sehe den Ball."
+ },
+ {
+  "line": "t04",
+  "german": 1,
+  "own": 0.96,
+  "ok": true,
+  "heard": "And here's a bonus tip: after es gibt 'there is,' always use the accusative. In this village, es gibt einen Bäcker, einen Bach and einen Hund: a baker, a stream and a dog, but no elephant, keinen Elefanten."
+ },
+ {
+  "line": "e19",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Let's sum up. One, the object goes in the accusative. Two, only masculine words change. Der wird den, ein wird einen. Three, the article, not the word order, tells you who does what. And four, learn every noun with its article."
+ },
+ {
+  "line": "e20",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Remember him from the beginning? Now you know the German version too. Ich nehme einen Kaffee. Ich suche den Schlüssel. You'll start hearing the accusative everywhere"
+ },
+ {
+  "line": "t05",
+  "german": 1,
+  "own": 0.98,
+  "ok": true,
+  "heard": "Now it's your turn. Tap Play Along and make the animals play. Further down in the chapter under Practice, you'll find more exercises, and New always gives you fresh sentences. And in the dictionary, you can learn every noun with its article with Study as a carte."
+ }
+]

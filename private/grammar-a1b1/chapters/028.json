@@ -1,0 +1,2028 @@
+{
+ "n": 28,
+ "level": "A2",
+ "title": "Das Partizip: Formen für das Perfekt",
+ "kicker": "gekocht, abgeholt, verkauft, studiert",
+ "intro": "Für das Perfekt brauchst du das <b>Partizip</b> (auch Partizip Perfekt oder Partizip II). Es hat vorne meistens <b>ge-</b> und hinten <b>-t</b> oder <b>-en</b>. Trennbare Verben haben ge in der Mitte, untrennbare Verben und Verben auf -ieren haben gar kein ge.",
+ "hero": "Ich {v:habe} {t:eingekauft} und schon {t:bezahlt}.",
+ "lemmas": {
+  "eingekauft": "einkaufen",
+  "bezahlt": "bezahlen",
+  "verstanden": "verstehen",
+  "telefoniert": "telefonieren",
+  "angerufen": "anrufen",
+  "studiert": "studieren",
+  "aufgestanden": "aufstehen",
+  "gekocht": "kochen",
+  "gewartet": "warten",
+  "gelacht": "lachen",
+  "abgeholt": "abholen",
+  "zugemacht": "zumachen",
+  "repariert": "reparieren",
+  "verkauft": "verkaufen",
+  "gelesen": "lesen",
+  "getrunken": "trinken",
+  "geschrieben": "schreiben",
+  "eingeschlafen": "einschlafen",
+  "mitgenommen": "mitnehmen",
+  "bekommen": "bekommen",
+  "empfohlen": "empfehlen",
+  "gemacht": "machen",
+  "aufgemacht": "aufmachen",
+  "gebracht": "bringen",
+  "mitgebracht": "mitbringen",
+  "verbracht": "verbringen",
+  "gesprochen": "sprechen",
+  "versprochen": "versprechen",
+  "besprochen": "besprechen",
+  "gegeben": "geben",
+  "ausgegeben": "ausgeben",
+  "zurückgegeben": "zurückgeben",
+  "gerufen": "rufen",
+  "gezogen": "ziehen",
+  "umgezogen": "umziehen",
+  "angezogen": "anziehen",
+  "gehört": "hören",
+  "aufgehört": "aufhören",
+  "aufgeschrieben": "aufschreiben",
+  "unterschrieben": "unterschreiben",
+  "geladen": "laden",
+  "eingeladen": "einladen",
+  "gefangen": "fangen",
+  "angefangen": "anfangen",
+  "aufgeräumt": "aufräumen",
+  "abgefahren": "abfahren",
+  "eingestiegen": "einsteigen",
+  "vergessen": "vergessen",
+  "gefunden": "finden",
+  "gegangen": "gehen",
+  "gesprungen": "springen",
+  "begonnen": "beginnen",
+  "gewusst": "wissen",
+  "gerannt": "rennen",
+  "geholfen": "helfen",
+  "aufgewacht": "aufwachen",
+  "gewachsen": "wachsen",
+  "gesungen": "singen",
+  "erklärt": "erklären",
+  "gedacht": "denken",
+  "gekannt": "kennen",
+  "gefeiert": "feiern",
+  "geschmückt": "schmücken",
+  "organisiert": "organisieren",
+  "gehalten": "halten",
+  "gedankt": "danken",
+  "gezeigt": "zeigen",
+  "erzählt": "erzählen",
+  "zerbrochen": "zerbrechen",
+  "entschuldigt": "entschuldigen",
+  "gewonnen": "gewinnen",
+  "entschieden": "entscheiden",
+  "angereist": "anreisen",
+  "zurückgefahren": "zurückfahren",
+  "installiert": "installieren",
+  "informiert": "informieren",
+  "probiert": "probieren",
+  "fotografiert": "fotografieren",
+  "gratuliert": "gratulieren",
+  "diskutiert": "diskutieren",
+  "passiert": "passieren",
+  "gestorben": "sterben",
+  "gelegen": "liegen",
+  "gebacken": "backen",
+  "gegessen": "essen",
+  "getroffen": "treffen",
+  "gewaschen": "waschen",
+  "ferngesehen": "fernsehen",
+  "besucht": "besuchen"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Die Partizip-Maschine: sieben Muster",
+   "head": [
+    "Verbtyp",
+    "Muster",
+    "Beispiele"
+   ],
+   "rows": [
+    [
+     "regelmäßig · normal",
+     "{e:ge}…{e:t}",
+     "kochen → {e:ge}koch{e:t} · lachen → {e:ge}lach{e:t} · warten → {e:ge}wart{e:et}"
+    ],
+    [
+     "regelmäßig · trennbar",
+     "…{e:ge}…{e:t}",
+     "abholen → ab{e:ge}hol{e:t} · zumachen → zu{e:ge}mach{e:t}"
+    ],
+    [
+     "regelmäßig · untrennbar",
+     "…{e:t} (kein ge-)",
+     "bezahlen → bezahl{e:t} · erklären → erklär{e:t}"
+    ],
+    [
+     "regelmäßig · auf -ieren",
+     "…{e:t} (kein ge-)",
+     "reparieren → reparier{e:t} · studieren → studier{e:t}"
+    ],
+    [
+     "unregelmäßig · normal",
+     "{e:ge}…{e:en} (oft neuer Vokal)",
+     "finden → {e:ge}fund{e:en} · lesen → {e:ge}les{e:en}"
+    ],
+    [
+     "unregelmäßig · trennbar",
+     "…{e:ge}…{e:en}",
+     "anrufen → an{e:ge}ruf{e:en} · mitnehmen → mit{e:ge}nomm{e:en}"
+    ],
+    [
+     "unregelmäßig · untrennbar",
+     "…{e:en} (kein ge-)",
+     "bekommen → bekomm{e:en} · vergessen → vergess{e:en}"
+    ]
+   ],
+   "hl": [
+    0,
+    4
+   ],
+   "foot": "Regelmäßige Verben enden im Partizip auf <b>-t</b> (nach -t/-d im Stamm auf -et: gewartet, geredet). Unregelmäßige Verben enden auf <b>-en</b> und ändern oft den Vokal."
+  },
+  {
+   "type": "cards",
+   "title": "ge vorne, ge in der Mitte oder gar kein ge?",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "trennbar → ge in der Mitte",
+     "k": "ac",
+     "icon": "scissors",
+     "p": "Die Vorsilbe ist betont und steht im Präsens am Satzende: <i>ich rufe … an</i>. Das ge kommt zwischen Vorsilbe und Verb.",
+     "ex": "an-, auf-, aus-, ein-, mit-, zu-, zurück-, fern- … → {e:ange}rufen, {e:aufge}räumt, {e:fernge}sehen"
+    },
+    {
+     "t": "untrennbar → kein ge",
+     "k": "d",
+     "icon": "lock",
+     "p": "Diese Vorsilben trennt man nie ab. Merke dir alle sieben:",
+     "ex": "{e:ver}- {e:be}- {e:er}- {e:ent}- {e:zer}- {e:emp}- {e:ge}- → verloren, bestellt, erzählt, entschuldigt, zerbrochen, empfohlen, gehört"
+    },
+    {
+     "t": "-ieren → kein ge",
+     "k": "b",
+     "icon": "ban",
+     "p": "Verben auf -ieren sind regelmäßig und haben nie ge-.",
+     "ex": "telefonieren → telefonier{e:t} · fotografieren → fotografier{e:t}"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "Unregelmäßig: oft ein neuer Vokal",
+   "head": [
+    "Infinitiv",
+    "Partizip",
+    "Vokal"
+   ],
+   "rows": [
+    [
+     "sprechen",
+     "gespr{e:o}chen",
+     "e → o"
+    ],
+    [
+     "finden",
+     "gef{e:u}nden",
+     "i → u"
+    ],
+    [
+     "trinken",
+     "getr{e:u}nken",
+     "i → u"
+    ],
+    [
+     "bleiben",
+     "gebl{e:ie}ben",
+     "ei → ie"
+    ],
+    [
+     "ziehen",
+     "gez{e:o}gen",
+     "ie → o"
+    ],
+    [
+     "helfen",
+     "geh{e:o}lfen",
+     "e → o"
+    ],
+    [
+     "sitzen",
+     "ges{e:e}ssen",
+     "i → e"
+    ],
+    [
+     "fahren",
+     "gef{e:a}hren",
+     "bleibt a"
+    ]
+   ],
+   "foot": "Manche unregelmäßige Verben behalten ihren Vokal (fahren – gefahren, schlafen – geschlafen, lesen – gelesen). Lerne das Partizip deshalb immer zusammen mit dem Infinitiv."
+  },
+  {
+   "type": "note",
+   "title": "Mischverben: -t und trotzdem ein neuer Vokal",
+   "text": "Einige Verben haben die Endung -t wie regelmäßige Verben, aber ändern den Vokal wie unregelmäßige: denken → ged{e:a}cht, bringen → gebr{e:a}cht, kennen → gek{e:a}nnt, wissen → gew{e:u}sst, rennen → ger{e:a}nnt, nennen → gen{e:a}nnt. Achtung: bei bringen und denken ändert sich auch der Konsonant (-ach-)."
+  },
+  {
+   "type": "merk",
+   "text": "Trennbar → {e:ge} in der Mitte. Untrennbare Vorsilben (ver-, be-, er-, ent-, zer-, emp-, ge-) und -ieren → kein {e:ge}. Regelmäßig → {e:-t}, unregelmäßig → {e:-en}."
+  },
+  {
+   "type": "cards",
+   "title": "Häufige Frage: Partizip Perfekt oder Partizip 2?",
+   "min": "15rem",
+   "items": [
+    {
+     "t": "Drei Namen – eine Form",
+     "k": "ok",
+     "icon": "equal",
+     "p": "<b>Partizip Perfekt</b>, <b>Partizip 2</b> und <b>Partizip II</b> bedeuten genau dasselbe: die Form gemacht, gegangen, verstanden. Bücher und Lehrkräfte benutzen einfach verschiedene Namen.",
+     "ex": "Ich {v:habe} das Fenster {t:aufgemacht}."
+    },
+    {
+     "t": "Und das Partizip 1?",
+     "k": "n",
+     "icon": "info",
+     "p": "Das ist eine andere Form: Infinitiv + -d (lachend, schlafend). Du lernst sie später (B1).",
+     "ex": "das {e:schlafende} Kind"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Unregelmäßige Verben üben",
+   "text": "Unregelmäßige Partizipien muss man lernen. Am leichtesten geht es in Gruppen mit gleichem Vokalwechsel, laut und im Rhythmus: finden – gefunden, trinken – getrunken, singen – gesungen. Alle Formen findest du in der Liste „Unregelmäßige Verben“."
+  }
+ ],
+ "examples": [
+  "Ich {v:habe} meine Schwester vom Bahnhof {t:abgeholt}.",
+  "Wir {v:haben} das Essen schon {t:bezahlt}.",
+  "{v:Hast} du die Aufgabe {t:verstanden}?",
+  "Kato {v:hat} gestern lange {t:telefoniert}.",
+  "Der Zug {v:ist} pünktlich {t:angekommen}.",
+  "Ich {v:habe} nicht {t:gewusst}, dass du heute Geburtstag hast.",
+  "Sie {v:hat} uns ein Restaurant {t:empfohlen}."
+ ],
+ "exercises": [
+  {
+   "id": "u5",
+   "type": "fill",
+   "title": "Wie heißt der Infinitiv?",
+   "instr": "Schreib den Infinitiv zum Partizip. Achtung: Manchmal gibt es zwei richtige Antworten.",
+   "source": {
+    "chapter": 28,
+    "exercise": "1"
+   },
+   "cols": true,
+   "items": [
+    "eingeladen → [[einladen]]",
+    "verstanden → [[verstehen]]",
+    "gebracht → [[bringen]]",
+    "gewusst → [[wissen]]",
+    "geholfen → [[helfen]]",
+    "vergessen → [[vergessen]]",
+    "gesungen → [[singen]]",
+    "gefallen → [[fallen|gefallen]]",
+    "gegangen → [[gehen]]",
+    "getroffen → [[treffen]]",
+    "mitgenommen → [[mitnehmen]]",
+    "geschrieben → [[schreiben]]",
+    "gelegen → [[liegen]]",
+    "gestorben → [[sterben]]",
+    "begonnen → [[beginnen]]",
+    "gewaschen → [[waschen]]",
+    "zurückgegeben → [[zurückgeben]]",
+    "gebacken → [[backen]]",
+    "ausgegeben → [[ausgeben]]",
+    "bekommen → [[bekommen]]"
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "fill",
+   "title": "Wie beginnt das Partizip?",
+   "instr": "Einfach, trennbar oder untrennbar? Ergänze den Anfang des Partizips (ge, ein Präfix + ge oder nur das Präfix).",
+   "source": {
+    "chapter": 28,
+    "exercise": "2"
+   },
+   "cols": true,
+   "items": [
+    "abholen → [[abge]]holt",
+    "einladen → [[einge]]laden",
+    "besuchen → [[be]]sucht",
+    "erklären → [[er]]klärt",
+    "zerbrechen → [[zer]]brochen",
+    "empfehlen → [[emp]]fohlen",
+    "mitbringen → [[mitge]]bracht",
+    "denken → [[ge]]dacht",
+    "vergessen → [[ver]]gessen",
+    "fernsehen → [[fernge]]sehen",
+    "arbeiten → [[ge]]arbeitet",
+    "aufräumen → [[aufge]]räumt",
+    "entscheiden → [[ent]]schieden",
+    "zumachen → [[zuge]]macht"
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "fill",
+   "title": "Die Ausstellung",
+   "instr": "Ergänze das Partizip der Verben auf -ieren.",
+   "source": {
+    "chapter": 28,
+    "exercise": "3"
+   },
+   "flow": true,
+   "items": [
+    "(organisieren) Letzten Monat hat meine Schwester in Wien eine Ausstellung [[organisiert]].",
+    "(passieren) Am ersten Abend ist etwas Dummes [[passiert]]: Der Beamer war kaputt!",
+    "(informieren) Wir haben sofort den Techniker [[informiert]].",
+    "(telefonieren, installieren) Er hat kurz [[telefoniert]] und dann ein neues Kabel [[installiert]].",
+    "(probieren) Die Gäste haben in der Zwischenzeit Wein [[probiert]].",
+    "(fotografieren) Ein Fotograf hat die Bilder [[fotografiert]].",
+    "(gratulieren) Am Ende haben alle meiner Schwester [[gratuliert]].",
+    "(diskutieren) Wir haben noch lange über die Bilder [[diskutiert]]."
+   ]
+  },
+  {
+   "id": "u1",
+   "type": "choice",
+   "title": "Welches Muster?",
+   "instr": "Welches Muster hat das Partizip? Wähle die richtige Spalte.",
+   "source": {
+    "chapter": 28,
+    "exercise": "4"
+   },
+   "items": [
+    "trinken: ((ge…en|ge…t|…ge…t|…t|…ge…en|…en))",
+    "abholen: ((…ge…t|ge…t|…t|ge…en|…ge…en|…en))",
+    "verstehen: ((…en|ge…t|…ge…t|…t|ge…en|…ge…en))",
+    "kochen: ((ge…t|…ge…t|…t|ge…en|…ge…en|…en))",
+    "reparieren: ((…t|ge…t|…ge…t|ge…en|…ge…en|…en))",
+    "einschlafen: ((…ge…en|ge…t|…ge…t|…t|ge…en|…en))",
+    "zumachen: ((…ge…t|ge…t|…t|ge…en|…ge…en|…en))",
+    "schreiben: ((ge…en|ge…t|…ge…t|…t|…ge…en|…en))",
+    "warten: ((ge…t|…ge…t|…t|ge…en|…ge…en|…en))",
+    "empfehlen: ((…en|ge…t|…ge…t|…t|ge…en|…ge…en))",
+    "verkaufen: ((…t|ge…t|…ge…t|ge…en|…ge…en|…en))",
+    "mitnehmen: ((…ge…en|ge…t|…ge…t|…t|ge…en|…en))",
+    "lachen: ((ge…t|…ge…t|…t|ge…en|…ge…en|…en))",
+    "bezahlen: ((…t|ge…t|…ge…t|ge…en|…ge…en|…en))",
+    "bekommen: ((…en|ge…t|…ge…t|…t|ge…en|…ge…en))",
+    "lesen: ((ge…en|ge…t|…ge…t|…t|…ge…en|…en))",
+    "anrufen: ((…ge…en|ge…t|…ge…t|…t|ge…en|…en))",
+    "einkaufen: ((…ge…t|ge…t|…t|ge…en|…ge…en|…en))"
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "type",
+   "title": "Schreib das Partizip",
+   "instr": "Schreib das Partizip.",
+   "source": {
+    "chapter": 28,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "trinken",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "getrunken"
+     ],
+     "bad": [
+      "getrinkt"
+     ],
+     "spec": "ex4 — Muster ge…en"
+    },
+    {
+     "q": "abholen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "abgeholt"
+     ],
+     "bad": [
+      "geabholt"
+     ],
+     "spec": "ex4 — Muster …ge…t"
+    },
+    {
+     "q": "verstehen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "verstanden"
+     ],
+     "bad": [
+      "verstehen"
+     ],
+     "spec": "ex4 — Muster …en"
+    },
+    {
+     "q": "kochen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gekocht"
+     ],
+     "bad": [
+      "gekochen"
+     ],
+     "spec": "ex4 — Muster ge…t"
+    },
+    {
+     "q": "reparieren",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "repariert"
+     ],
+     "bad": [
+      "gerepariert"
+     ],
+     "spec": "ex4 — Muster …t"
+    },
+    {
+     "q": "einschlafen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "eingeschlafen"
+     ],
+     "bad": [
+      "geeinschlafen"
+     ],
+     "spec": "ex4 — Muster …ge…en"
+    },
+    {
+     "q": "zumachen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "zugemacht"
+     ],
+     "bad": [
+      "gezumacht"
+     ],
+     "spec": "ex4 — Muster …ge…t"
+    },
+    {
+     "q": "schreiben",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "geschrieben"
+     ],
+     "bad": [
+      "geschreibt"
+     ],
+     "spec": "ex4 — Muster ge…en"
+    },
+    {
+     "q": "warten",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gewartet"
+     ],
+     "bad": [
+      "gewartt"
+     ],
+     "spec": "ex4 — Muster ge…t"
+    },
+    {
+     "q": "empfehlen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "empfohlen"
+     ],
+     "bad": [
+      "geempfohlen"
+     ],
+     "spec": "ex4 — Muster …en"
+    },
+    {
+     "q": "verkaufen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "verkauft"
+     ],
+     "bad": [
+      "geverkauft"
+     ],
+     "spec": "ex4 — Muster …t"
+    },
+    {
+     "q": "mitnehmen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "mitgenommen"
+     ],
+     "bad": [
+      "mitgenehmt"
+     ],
+     "spec": "ex4 — Muster …ge…en"
+    },
+    {
+     "q": "lachen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gelacht"
+     ],
+     "bad": [
+      "gelachen"
+     ],
+     "spec": "ex4 — Muster ge…t"
+    },
+    {
+     "q": "bezahlen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "bezahlt"
+     ],
+     "bad": [
+      "gebezahlt"
+     ],
+     "spec": "ex4 — Muster …t"
+    },
+    {
+     "q": "bekommen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "bekommen"
+     ],
+     "bad": [
+      "gebekommen"
+     ],
+     "spec": "ex4 — Muster …en"
+    },
+    {
+     "q": "lesen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gelesen"
+     ],
+     "bad": [
+      "gelest"
+     ],
+     "spec": "ex4 — Muster ge…en"
+    },
+    {
+     "q": "anrufen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "angerufen"
+     ],
+     "bad": [
+      "angeruft"
+     ],
+     "spec": "ex4 — Muster …ge…en"
+    },
+    {
+     "q": "einkaufen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "eingekauft"
+     ],
+     "bad": [
+      "geeinkauft"
+     ],
+     "spec": "ex4 — Muster …ge…t"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "fill",
+   "title": "Omas 80. Geburtstag",
+   "instr": "Ergänze das Partizip.",
+   "source": {
+    "chapter": 28,
+    "exercise": "5"
+   },
+   "flow": true,
+   "items": [
+    "(feiern) Am Samstag hat meine Oma ihren 80. Geburtstag [[gefeiert]].",
+    "(einladen) Meine Eltern haben alle Verwandten [[eingeladen]].",
+    "(anreisen) Ich bin schon am Freitag mit dem Zug [[angereist]].",
+    "(vergessen) Leider habe ich mein Geschenk im Zug [[vergessen]]!",
+    "(finden) Zum Glück hat der Schaffner es [[gefunden]]",
+    "(zurückgeben) und mir [[zurückgegeben]].",
+    "(backen) Am Samstagmorgen haben wir zusammen Kuchen [[gebacken]]",
+    "(schmücken) und den Garten [[geschmückt]].",
+    "(organisieren) Mein Vater hat alles [[organisiert]].",
+    "(ankommen) Um drei sind die ersten Gäste [[angekommen]].",
+    "(halten) Mein Onkel hat eine lustige Rede [[gehalten]],",
+    "(lachen) und alle haben laut [[gelacht]].",
+    "(essen) Dann haben wir [[gegessen]]",
+    "(trinken) und [[getrunken]].",
+    "(rennen) Die Kinder sind durch den ganzen Garten [[gerannt]].",
+    "(spielen) Am Abend hat meine Cousine Gitarre [[gespielt]],",
+    "(singen) und wir haben alte Lieder [[gesungen]].",
+    "(zeigen) Oma hat uns Fotos von früher [[gezeigt]]",
+    "(erzählen) und viele Geschichten [[erzählt]].",
+    "(einschlafen) Um Mitternacht ist mein kleiner Bruder auf dem Sofa [[eingeschlafen]].",
+    "(helfen) Ich habe noch beim Aufräumen [[geholfen]]",
+    "(gehen) und bin erst um zwei ins Bett [[gegangen]].",
+    "(zurückfahren) Am Sonntag bin ich müde, aber glücklich nach Hause [[zurückgefahren]].",
+    "(anrufen) Am Abend hat Oma [[angerufen]]:",
+    "(wissen) „Ich habe nicht [[gewusst]], dass so viele Leute kommen!“"
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "order",
+   "title": "Sätze bauen",
+   "instr": "Bau Sätze im Perfekt: Hilfsverb auf Position 2, Partizip ans Ende.",
+   "source": {
+    "chapter": 28,
+    "exercise": "5"
+   },
+   "items": [
+    {
+     "tiles": [
+      "Ich",
+      "eingekauft",
+      "habe",
+      "im Supermarkt"
+     ],
+     "end": ".",
+     "ok": [
+      "Ich habe im Supermarkt eingekauft"
+     ],
+     "spec": "extra — trennbar …ge…t am Satzende"
+    },
+    {
+     "tiles": [
+      "bezahlt",
+      "Wer",
+      "die Rechnung",
+      "hat"
+     ],
+     "end": "?",
+     "ok": [
+      "Wer hat die Rechnung bezahlt"
+     ],
+     "spec": "extra — untrennbar ohne ge-"
+    },
+    {
+     "tiles": [
+      "Wir",
+      "repariert",
+      "das Fahrrad",
+      "haben",
+      "zusammen"
+     ],
+     "end": ".",
+     "ok": [
+      "Wir haben das Fahrrad zusammen repariert",
+      "Wir haben zusammen das Fahrrad repariert"
+     ],
+     "spec": "extra — -ieren"
+    },
+    {
+     "tiles": [
+      "Hast",
+      "den Film",
+      "du",
+      "verstanden"
+     ],
+     "end": "?",
+     "ok": [
+      "Hast du den Film verstanden"
+     ],
+     "spec": "extra — untrennbar unregelmäßig"
+    },
+    {
+     "tiles": [
+      "ist",
+      "um Mitternacht",
+      "Lena",
+      "eingeschlafen"
+     ],
+     "end": ".",
+     "ok": [
+      "Lena ist um Mitternacht eingeschlafen",
+      "um Mitternacht ist Lena eingeschlafen"
+     ],
+     "spec": "extra — trennbar unregelmäßig, sein"
+    },
+    {
+     "tiles": [
+      "Kuchen",
+      "mitgebracht",
+      "Mein Bruder",
+      "hat"
+     ],
+     "end": ".",
+     "ok": [
+      "Mein Bruder hat Kuchen mitgebracht"
+     ],
+     "spec": "extra — Mischverb trennbar"
+    },
+    {
+     "tiles": [
+      "habe",
+      "an dich",
+      "Ich",
+      "gedacht",
+      "oft"
+     ],
+     "end": ".",
+     "ok": [
+      "Ich habe oft an dich gedacht"
+     ],
+     "spec": "extra — Mischverb"
+    },
+    {
+     "tiles": [
+      "Wann",
+      "angerufen",
+      "Jonas",
+      "hat"
+     ],
+     "end": "?",
+     "ok": [
+      "Wann hat Jonas angerufen"
+     ],
+     "spec": "extra — W-Frage, trennbar"
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Verbfamilien",
+   "instr": "Schreib das Partizip. Achte auf die Vorsilbe: trennbar oder untrennbar?",
+   "source": {
+    "chapter": 28,
+    "training": "Partizip Perfekt 1"
+   },
+   "items": [
+    {
+     "q": "machen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gemacht"
+     ],
+     "bad": [
+      "macht"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von machen"
+    },
+    {
+     "q": "aufmachen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aufgemacht"
+     ],
+     "bad": [
+      "geaufgemacht"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von aufmachen"
+    },
+    {
+     "q": "zumachen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "zugemacht"
+     ],
+     "bad": [
+      "gezugemacht"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von zumachen"
+    },
+    {
+     "q": "bringen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gebracht"
+     ],
+     "bad": [
+      "bracht"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von bringen"
+    },
+    {
+     "q": "mitbringen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "mitgebracht"
+     ],
+     "bad": [
+      "gemitgebracht"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von mitbringen"
+    },
+    {
+     "q": "verbringen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "verbracht"
+     ],
+     "bad": [
+      "geverbracht"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von verbringen"
+    },
+    {
+     "q": "sprechen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gesprochen"
+     ],
+     "bad": [
+      "sprochen"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von sprechen"
+    },
+    {
+     "q": "versprechen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "versprochen"
+     ],
+     "bad": [
+      "geversprochen"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von versprechen"
+    },
+    {
+     "q": "besprechen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "besprochen"
+     ],
+     "bad": [
+      "gebesprochen"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von besprechen"
+    },
+    {
+     "q": "geben",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gegeben"
+     ],
+     "bad": [
+      "geben"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von geben"
+    },
+    {
+     "q": "ausgeben",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ausgegeben"
+     ],
+     "bad": [
+      "geausgegeben"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von ausgeben"
+    },
+    {
+     "q": "zurückgeben",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "zurückgegeben"
+     ],
+     "bad": [
+      "gezurückgegeben"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von zurückgeben"
+    },
+    {
+     "q": "rufen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gerufen"
+     ],
+     "bad": [
+      "rufen"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von rufen"
+    },
+    {
+     "q": "anrufen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "angerufen"
+     ],
+     "bad": [
+      "geangerufen"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von anrufen"
+    },
+    {
+     "q": "ziehen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gezogen"
+     ],
+     "bad": [
+      "zogen"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von ziehen"
+    },
+    {
+     "q": "umziehen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "umgezogen"
+     ],
+     "bad": [
+      "geumgezogen"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von umziehen"
+    },
+    {
+     "q": "anziehen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "angezogen"
+     ],
+     "bad": [
+      "geangezogen"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von anziehen"
+    },
+    {
+     "q": "hören",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gehört"
+     ],
+     "bad": [
+      "hört"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von hören"
+    },
+    {
+     "q": "aufhören",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aufgehört"
+     ],
+     "bad": [
+      "geaufgehört"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von aufhören"
+    },
+    {
+     "q": "gehören",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gehört"
+     ],
+     "bad": [
+      "gegehört"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von gehören"
+    },
+    {
+     "q": "schreiben",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "geschrieben"
+     ],
+     "bad": [
+      "schrieben"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von schreiben"
+    },
+    {
+     "q": "aufschreiben",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aufgeschrieben"
+     ],
+     "bad": [
+      "geaufgeschrieben"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von aufschreiben"
+    },
+    {
+     "q": "unterschreiben",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "unterschrieben"
+     ],
+     "bad": [
+      "geunterschrieben"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von unterschreiben"
+    },
+    {
+     "q": "laden",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "geladen"
+     ],
+     "bad": [
+      "laden"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von laden"
+    },
+    {
+     "q": "einladen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "eingeladen"
+     ],
+     "bad": [
+      "geeingeladen"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von einladen"
+    },
+    {
+     "q": "fangen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "gefangen"
+     ],
+     "bad": [
+      "fangen"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von fangen"
+    },
+    {
+     "q": "anfangen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "angefangen"
+     ],
+     "bad": [
+      "geangefangen"
+     ],
+     "spec": "training 1 — Wortfamilie, Partizip von anfangen"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "title": "ich habe … oder ich bin …?",
+   "instr": "Schreib „ich habe“ oder „ich bin“ + Partizip.",
+   "source": {
+    "chapter": 28,
+    "training": "Partizip Perfekt 2"
+   },
+   "items": [
+    {
+     "q": "aufräumen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe aufgeräumt"
+     ],
+     "bad": [
+      "ich bin aufgeräumt",
+      "ich habe aufgeraumt"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: aufräumen"
+    },
+    {
+     "q": "abfahren",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich bin abgefahren"
+     ],
+     "bad": [
+      "ich habe abgefahren",
+      "ich bin abgefahrt"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: abfahren"
+    },
+    {
+     "q": "aufhören",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe aufgehört"
+     ],
+     "bad": [
+      "ich bin aufgehört",
+      "ich habe geaufhört"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: aufhören"
+    },
+    {
+     "q": "einsteigen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich bin eingestiegen"
+     ],
+     "bad": [
+      "ich habe eingestiegen",
+      "ich bin eingesteigt"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: einsteigen"
+    },
+    {
+     "q": "bezahlen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe bezahlt"
+     ],
+     "bad": [
+      "ich bin bezahlt",
+      "ich habe gebezahlt"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: bezahlen"
+    },
+    {
+     "q": "bringen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe gebracht"
+     ],
+     "bad": [
+      "ich bin gebracht",
+      "ich habe gebringt"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: bringen"
+    },
+    {
+     "q": "anrufen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe angerufen"
+     ],
+     "bad": [
+      "ich bin angerufen",
+      "ich habe angeruft"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: anrufen"
+    },
+    {
+     "q": "vergessen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe vergessen"
+     ],
+     "bad": [
+      "ich bin vergessen",
+      "ich habe gevergessen"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: vergessen"
+    },
+    {
+     "q": "finden",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe gefunden"
+     ],
+     "bad": [
+      "ich bin gefunden",
+      "ich habe gefindet"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: finden"
+    },
+    {
+     "q": "gehen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich bin gegangen"
+     ],
+     "bad": [
+      "ich habe gegangen",
+      "ich bin gegeht"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: gehen"
+    },
+    {
+     "q": "springen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich bin gesprungen"
+     ],
+     "bad": [
+      "ich habe gesprungen",
+      "ich bin gespringt"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: springen"
+    },
+    {
+     "q": "beginnen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe begonnen"
+     ],
+     "bad": [
+      "ich bin begonnen",
+      "ich habe gebeginnt"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: beginnen"
+    },
+    {
+     "q": "wissen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe gewusst"
+     ],
+     "bad": [
+      "ich bin gewusst",
+      "ich habe gewisst"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: wissen"
+    },
+    {
+     "q": "rennen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich bin gerannt"
+     ],
+     "bad": [
+      "ich habe gerannt",
+      "ich bin gerennt"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: rennen"
+    },
+    {
+     "q": "zurückgeben",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe zurückgegeben"
+     ],
+     "bad": [
+      "ich bin zurückgegeben",
+      "ich habe gezurückgegeben"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: zurückgeben"
+    },
+    {
+     "q": "helfen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe geholfen"
+     ],
+     "bad": [
+      "ich bin geholfen",
+      "ich habe gehelft"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: helfen"
+    },
+    {
+     "q": "aufwachen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich bin aufgewacht"
+     ],
+     "bad": [
+      "ich habe aufgewacht",
+      "ich bin aufgewachen"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: aufwachen"
+    },
+    {
+     "q": "wachsen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich bin gewachsen"
+     ],
+     "bad": [
+      "ich habe gewachsen",
+      "ich bin gewacht"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: wachsen"
+    },
+    {
+     "q": "singen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe gesungen"
+     ],
+     "bad": [
+      "ich bin gesungen",
+      "ich habe gesingt"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: singen"
+    },
+    {
+     "q": "lesen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe gelesen"
+     ],
+     "bad": [
+      "ich bin gelesen",
+      "ich habe gelest"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: lesen"
+    },
+    {
+     "q": "erklären",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich habe erklärt"
+     ],
+     "bad": [
+      "ich bin erklärt",
+      "ich habe geerklärt"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: erklären"
+    },
+    {
+     "q": "umziehen (in eine neue Wohnung)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ich bin umgezogen"
+     ],
+     "bad": [
+      "ich habe umgezogen",
+      "ich bin umgeziehen"
+     ],
+     "spec": "training 2 — Hilfsverb + Partizip: umziehen"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Partizip-Training",
+  "intro": "Sag zuerst das Partizip der Verbfamilie, dann „ich habe …“ oder „ich bin …“. Erst laut sagen – dann aufdecken.",
+  "altLabel": "Lösung",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "machen"
+     ]
+    ],
+    "say": "{t:gemacht}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "aufmachen"
+     ]
+    ],
+    "say": "{t:aufgemacht}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "zumachen"
+     ]
+    ],
+    "say": "{t:zugemacht}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "bringen"
+     ]
+    ],
+    "say": "{t:gebracht}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "mitbringen"
+     ]
+    ],
+    "say": "{t:mitgebracht}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "verbringen"
+     ]
+    ],
+    "say": "{t:verbracht}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "sprechen"
+     ]
+    ],
+    "say": "{t:gesprochen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "versprechen"
+     ]
+    ],
+    "say": "{t:versprochen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "besprechen"
+     ]
+    ],
+    "say": "{t:besprochen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "geben"
+     ]
+    ],
+    "say": "{t:gegeben}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "ausgeben"
+     ]
+    ],
+    "say": "{t:ausgegeben}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "zurückgeben"
+     ]
+    ],
+    "say": "{t:zurückgegeben}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "rufen"
+     ]
+    ],
+    "say": "{t:gerufen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "anrufen"
+     ]
+    ],
+    "say": "{t:angerufen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "ziehen"
+     ]
+    ],
+    "say": "{t:gezogen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "umziehen"
+     ]
+    ],
+    "say": "{t:umgezogen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "anziehen"
+     ]
+    ],
+    "say": "{t:angezogen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "hören"
+     ]
+    ],
+    "say": "{t:gehört}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "aufhören"
+     ]
+    ],
+    "say": "{t:aufgehört}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "gehören"
+     ]
+    ],
+    "say": "{t:gehört}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "schreiben"
+     ]
+    ],
+    "say": "{t:geschrieben}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "aufschreiben"
+     ]
+    ],
+    "say": "{t:aufgeschrieben}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "unterschreiben"
+     ]
+    ],
+    "say": "{t:unterschrieben}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "laden"
+     ]
+    ],
+    "say": "{t:geladen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "einladen"
+     ]
+    ],
+    "say": "{t:eingeladen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "fangen"
+     ]
+    ],
+    "say": "{t:gefangen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "anfangen"
+     ]
+    ],
+    "say": "{t:angefangen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "aufräumen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:aufgeräumt}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "abfahren"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:bin} {t:abgefahren}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "aufhören"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:aufgehört}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "einsteigen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:bin} {t:eingestiegen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "bezahlen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:bezahlt}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "bringen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:gebracht}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "anrufen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:angerufen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "vergessen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:vergessen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "finden"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:gefunden}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "gehen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:bin} {t:gegangen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "springen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:bin} {t:gesprungen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "beginnen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:begonnen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "wissen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:gewusst}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "rennen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:bin} {t:gerannt}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "zurückgeben"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:zurückgegeben}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "helfen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:geholfen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "aufwachen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:bin} {t:aufgewacht}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "wachsen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:bin} {t:gewachsen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "singen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:gesungen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "lesen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:gelesen}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "erklären"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:habe} {t:erklärt}"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "puzzle",
+      "umziehen"
+     ],
+     [
+      "n",
+      "user-round",
+      "ich"
+     ]
+    ],
+    "say": "ich {v:bin} {t:umgezogen}"
+   }
+  ]
+ },
+ "source": {
+  "chapter": 28,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7"
+  ]
+ }
+}

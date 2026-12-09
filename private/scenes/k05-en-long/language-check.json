@@ -1,0 +1,824 @@
+{
+ "parts": [
+  {
+   "line": "e01",
+   "part": 0,
+   "lang": "en",
+   "text": "Hi, and welcome! Today's topic is one you'll use every single day in German: modal verbs. Little words like",
+   "de": 0.05,
+   "en": 0.89,
+   "ok": true
+  },
+  {
+   "line": "e01",
+   "part": 1,
+   "lang": "de",
+   "text": "ich kann, ich muss",
+   "de": 0.98,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e01",
+   "part": 2,
+   "lang": "en",
+   "text": "and",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e01",
+   "part": 3,
+   "lang": "de",
+   "text": "ich will.",
+   "de": 0.95,
+   "en": 0.03,
+   "ok": true
+  },
+  {
+   "line": "e02",
+   "part": 0,
+   "lang": "en",
+   "text": "Good news first: you already use them in English. Can, must, want to. Here's Liv. Listen to what she says about herself.",
+   "de": 0.0,
+   "en": 0.97,
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 0,
+   "lang": "en",
+   "text": "In English, can and dance sit right next to each other: I can dance really well. In German they split up.",
+   "de": 0.07,
+   "en": 0.92,
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich kann",
+   "de": 0.96,
+   "en": 0.03,
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 2,
+   "lang": "en",
+   "text": "stays near the front, and the dancing,",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 3,
+   "lang": "de",
+   "text": "gut tanzen",
+   "de": 0.98,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 4,
+   "lang": "en",
+   "text": ", moves to the very end of the sentence.",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e04",
+   "part": 0,
+   "lang": "en",
+   "text": "Keep that picture in your head. It's the big rule of today, and we'll come back to it in a minute.",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 0,
+   "lang": "en",
+   "text": "But first, what do these verbs actually mean?",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich kann",
+   "de": 0.98,
+   "en": 0.02,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 2,
+   "lang": "en",
+   "text": "means I can, I'm able to.",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 3,
+   "lang": "de",
+   "text": "Ich muss",
+   "de": 0.91,
+   "en": 0.05,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 4,
+   "lang": "en",
+   "text": "means I have to.",
+   "de": 0.0,
+   "en": 0.97,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 5,
+   "lang": "de",
+   "text": "Ich darf",
+   "de": 0.98,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 6,
+   "lang": "en",
+   "text": "means I'm allowed to.",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 7,
+   "lang": "de",
+   "text": "Ich will",
+   "de": 0.9,
+   "en": 0.06,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 8,
+   "lang": "en",
+   "text": "means I want to, or I'm planning to.",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 9,
+   "lang": "de",
+   "text": "Ich soll",
+   "de": 0.9,
+   "en": 0.04,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 10,
+   "lang": "en",
+   "text": "means someone else wants me to. And",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 11,
+   "lang": "de",
+   "text": "ich möchte",
+   "de": 0.92,
+   "en": 0.04,
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 12,
+   "lang": "en",
+   "text": "means I'd like to. That's the polite one.",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 0,
+   "lang": "en",
+   "text": "You'll hear them everywhere. In a café:",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich möchte einen Kaffee",
+   "de": 0.99,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 2,
+   "lang": "en",
+   "text": ". On a sign:",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 3,
+   "lang": "de",
+   "text": "Hier darf man nicht parken",
+   "de": 1.0,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 4,
+   "lang": "en",
+   "text": ". And in your German class, you might ask:",
+   "de": 0.04,
+   "en": 0.94,
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 5,
+   "lang": "de",
+   "text": "Kann ich das Fenster aufmachen?",
+   "de": 1.0,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 0,
+   "lang": "en",
+   "text": "Now let's see the big rule in action, in Master Anton's workshop.",
+   "de": 0.03,
+   "en": 0.96,
+   "ok": true
+  },
+  {
+   "line": "e08",
+   "part": 0,
+   "lang": "en",
+   "text": "This is Master Anton. He builds furniture, and today he's building sentences too.",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 0,
+   "lang": "en",
+   "text": "A normal German sentence. The verb,",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 1,
+   "lang": "de",
+   "text": "ich koche",
+   "de": 0.98,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 2,
+   "lang": "en",
+   "text": ", is in position two.",
+   "de": 0.01,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 0,
+   "lang": "en",
+   "text": "Now Liv wants to say this is her plan for today, so she adds",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 1,
+   "lang": "de",
+   "text": "ich will.",
+   "de": 0.71,
+   "en": 0.16,
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 0,
+   "lang": "en",
+   "text": "Here's what happened. The modal verb,",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 1,
+   "lang": "de",
+   "text": "ich will",
+   "de": 0.92,
+   "en": 0.04,
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 2,
+   "lang": "en",
+   "text": ", takes position two. The main verb jumps to the very end and goes back to its dictionary form, the infinitive:",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 3,
+   "lang": "de",
+   "text": "Suppe kochen.",
+   "de": 0.98,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 0,
+   "lang": "en",
+   "text": "The two verbs hold the sentence like a clamp, with everything else squeezed in between. In German it's called",
+   "de": 0.1,
+   "en": 0.86,
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 1,
+   "lang": "de",
+   "text": "die Satzklammer",
+   "de": 0.96,
+   "en": 0.02,
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 2,
+   "lang": "en",
+   "text": ". It's exactly what happened with",
+   "de": 0.02,
+   "en": 0.95,
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 3,
+   "lang": "de",
+   "text": "Ich kann richtig gut tanzen.",
+   "de": 1.0,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 0,
+   "lang": "en",
+   "text": "And it works the same way with every modal verb.",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich muss heute Suppe kochen. Ich möchte heute Suppe kochen.",
+   "de": 1.0,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e14",
+   "part": 0,
+   "lang": "en",
+   "text": "Now for the forms. Four modal verbs change their vowel when you talk about yourself, about you, or about one other person:",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e14",
+   "part": 1,
+   "lang": "de",
+   "text": "können, müssen, dürfen und wollen.",
+   "de": 0.98,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 0,
+   "lang": "en",
+   "text": "So",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 1,
+   "lang": "de",
+   "text": "wir können",
+   "de": 0.9,
+   "en": 0.04,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 2,
+   "lang": "en",
+   "text": "turns into",
+   "de": 0.02,
+   "en": 0.96,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 3,
+   "lang": "de",
+   "text": "ich kann",
+   "de": 0.99,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 4,
+   "lang": "en",
+   "text": ", and",
+   "de": 0.02,
+   "en": 0.75,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 5,
+   "lang": "de",
+   "text": "wir müssen",
+   "de": 0.96,
+   "en": 0.03,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 6,
+   "lang": "en",
+   "text": "into",
+   "de": 0.0,
+   "en": 0.97,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 7,
+   "lang": "de",
+   "text": "ich muss",
+   "de": 0.81,
+   "en": 0.12,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 8,
+   "lang": "en",
+   "text": ". The same happens with",
+   "de": 0.0,
+   "en": 0.97,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 9,
+   "lang": "de",
+   "text": "ich darf",
+   "de": 0.97,
+   "en": 0.02,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 10,
+   "lang": "en",
+   "text": "and",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 11,
+   "lang": "de",
+   "text": "ich will.",
+   "de": 0.8,
+   "en": 0.13,
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 0,
+   "lang": "en",
+   "text": "Did you catch that?",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 1,
+   "lang": "de",
+   "text": "Wir können",
+   "de": 0.96,
+   "en": 0.02,
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 2,
+   "lang": "en",
+   "text": ". In the plural, the original vowel comes back:",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 3,
+   "lang": "de",
+   "text": "wir können, ihr könnt, sie können.",
+   "de": 0.96,
+   "en": 0.02,
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 0,
+   "lang": "en",
+   "text": "And two of them never change their vowel at all, which is good news for you:",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 1,
+   "lang": "de",
+   "text": "ich soll, wir sollen",
+   "de": 0.95,
+   "en": 0.02,
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 2,
+   "lang": "en",
+   "text": ", and",
+   "de": 0.01,
+   "en": 0.88,
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 3,
+   "lang": "de",
+   "text": "ich möchte, wir möchten.",
+   "de": 0.98,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 0,
+   "lang": "en",
+   "text": "Here's something English speakers find easy. With I and with he, she or it, there's no ending at all:",
+   "de": 0.0,
+   "en": 0.97,
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 1,
+   "lang": "de",
+   "text": "ich kann, er kann",
+   "de": 0.99,
+   "en": 0.01,
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 2,
+   "lang": "en",
+   "text": ". Just like English: I can, he can.",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 0,
+   "lang": "en",
+   "text": "The only endings come with you,",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 1,
+   "lang": "de",
+   "text": "du kannst",
+   "de": 0.96,
+   "en": 0.03,
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 2,
+   "lang": "en",
+   "text": ", and with you all,",
+   "de": 0.01,
+   "en": 0.94,
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 3,
+   "lang": "de",
+   "text": "ihr könnt.",
+   "de": 0.74,
+   "en": 0.2,
+   "ok": true
+  },
+  {
+   "line": "e20",
+   "part": 0,
+   "lang": "en",
+   "text": "Here's the whole table in one place. Take a moment to look at it.",
+   "de": 0.0,
+   "en": 1.0,
+   "ok": true
+  },
+  {
+   "line": "e21",
+   "part": 0,
+   "lang": "en",
+   "text": "You'll see this on signs all over Germany.",
+   "de": 0.01,
+   "en": 0.96,
+   "ok": true
+  },
+  {
+   "line": "e21",
+   "part": 1,
+   "lang": "de",
+   "text": "Man darf, man muss",
+   "de": 0.94,
+   "en": 0.04,
+   "ok": true
+  },
+  {
+   "line": "e21",
+   "part": 2,
+   "lang": "en",
+   "text": ". It means people in general, like you in you can't smoke here. And it takes the same form as he or she.",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e22",
+   "part": 0,
+   "lang": "en",
+   "text": "To ask a yes or no question, the modal verb jumps to the very front, and the infinitive still waits at the end:",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e22",
+   "part": 1,
+   "lang": "de",
+   "text": "Soll ich das Fenster aufmachen?",
+   "de": 1.0,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e22",
+   "part": 2,
+   "lang": "en",
+   "text": "English does something similar: Shall I open the window?",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e23",
+   "part": 0,
+   "lang": "en",
+   "text": "With a question word like",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e23",
+   "part": 1,
+   "lang": "de",
+   "text": "wann, wo oder was",
+   "de": 1.0,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e23",
+   "part": 2,
+   "lang": "en",
+   "text": ", the question word comes first, and the modal verb is back in position two:",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e23",
+   "part": 3,
+   "lang": "de",
+   "text": "Wann können wir essen?",
+   "de": 0.99,
+   "en": 0.0,
+   "ok": true
+  },
+  {
+   "line": "e24",
+   "part": 0,
+   "lang": "en",
+   "text": "Let's wrap it up in three steps. One: the modal verb in position two, the infinitive at the end. Two: with I and he, she or it, often a new vowel and never an ending. Three: in a yes or no question, the modal verb comes first.",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  },
+  {
+   "line": "e25",
+   "part": 0,
+   "lang": "en",
+   "text": "Before you practise, say one sentence about your own day, out loud. What do you want to do today?",
+   "de": 0.0,
+   "en": 0.98,
+   "ok": true
+  },
+  {
+   "line": "e25",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich will heute",
+   "de": 0.97,
+   "en": 0.02,
+   "ok": true
+  },
+  {
+   "line": "e25",
+   "part": 2,
+   "lang": "en",
+   "text": "and then your plan, at the end. Now it's your turn: build the clamp!",
+   "de": 0.0,
+   "en": 0.99,
+   "ok": true
+  }
+ ],
+ "failed": []
+}

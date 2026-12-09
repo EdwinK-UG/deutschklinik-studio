@@ -1,0 +1,31 @@
+[k17-en:e01] Max is playing on the meadow. And here comes a dog!
+[k17-en:e02] {de:Max sieht den Hund}. Who sees? Max – he is the subject, in the nominative. Whom does Max see? The dog – {de:den Hund} – is the object, in the accusative.
+[k17-en:e03] In the accusative, only one article changes: the masculine one.
+[k17-en:e04] {de:der Hund} becomes {de:den Hund}. {de:das Lamm, die Katze, die Vögel} stay the same. In the same way, {de:ein Hund} becomes {de:einen Hund}, {de:kein Hund} becomes {de:keinen Hund}, and {de:mein Hund} becomes {de:meinen Hund}.
+[k17-en:e05] {de:Der Hund jagt den Ball} – the dog chases the ball.
+[k17-en:e06] Now the ball comes first: {de:Den Ball jagt der Hund}. Who is chasing? Still the dog!
+[k17-en:e07] But now: {de:Der Ball jagt den Hund} – the ball chases the dog!
+[k17-en:e08] With masculine nouns, the article tells you who does what – not the position in the sentence.
+[k17-en:e09] For people, you ask {de:Wer sieht den Hund?} for the subject, and {de:Wen sieht der Hund?} for the object.
+[k17-en:e10] For things, you always ask with what: {de:Was hat der Hund?}
+[k17-en:e11] Accusative? Just check the masculine. Now it's your turn: let the animals play!
+[k17-en-long:e01] Hi, and welcome! Today we're meeting the accusative. It sounds technical, but here's a secret: you already use it in English, every day.
+[k17-en-long:e02] You'd never say I see he. You say I see him. He is the one doing the seeing, and him is the one being seen. That little change, from he to him, is the accusative.
+[k17-en-long:e03] German does the same thing, and it goes one step further: it changes the word for the, too. {de:der Hund} becomes {de:den Hund} when the dog is the one being seen.
+[k17-en-long:e04] And here's why that matters. In English, the word order tells you who does what. The dog chases the ball is not the same as the ball chases the dog. In German, the article can tell you. Let's go to the meadow and see.
+[k17-en-long:e05] Here's Max, playing on the meadow. And look who's coming!
+[k17-en-long:e06] {de:Max sieht den Hund}. Who's doing the seeing? Max. He's the subject, in the nominative, so he gets the yellow ring.
+[k17-en-long:e07] And who does Max see? The dog. The dog is the object, in the accusative, with the teal ring. Listen to the article: {de:den Hund}, not {de:der Hund}.
+[k17-en-long:e08] Now some good news. In the accusative, only one article changes: the masculine one. Watch the lamps.
+[k17-en-long:e09] {de:der Hund} became {de:den Hund}. But {de:das Lamm}, {de:die Katze} and {de:die Vögel} stayed exactly the same.
+[k17-en-long:e10] The same goes for a, no and my. {de:ein Hund} becomes {de:einen Hund}, {de:kein Hund} becomes {de:keinen Hund}, and {de:mein Hund} becomes {de:meinen Hund}.
+[k17-en-long:e11] You'll need this all the time. At a café: {de:Ich nehme einen Kaffee}. And at home, when you're late again: {de:Ich suche meinen Schlüssel}!
+[k17-en-long:e12] {de:Der Hund jagt den Ball}. The dog chases the ball.
+[k17-en-long:e13] Now watch this. German can put the object first: {de:Den Ball jagt der Hund}. In English, that order would mean the ball is chasing. But {de:den Ball} tells you the ball is the object. So the dog is still the one chasing!
+[k17-en-long:e14] But if we swap the articles: {de:Der Ball jagt den Hund}!
+[k17-en-long:e15] So with masculine nouns, the article tells you who does what, not the word order. That's the big difference from English.
+[k17-en-long:e16] To find the object, ask a question. For people and animals, the subject answers {de:wer sieht?}, like who, and the object answers {de:wen sieht er?}, like whom. German still uses its whom every day!
+[k17-en-long:e17] For things, there's just one question word, and it's the same for subject and object. Let's ask Max.
+[k17-en-long:e18] {de:Was hat der Hund?} What does the dog have? {de:Den Ball}. A thing, so the question is what, and the article tells you it's the object.
+[k17-en-long:e19] Let's wrap it up. One: the object goes in the accusative. Two: only masculine words change, {de:der wird den}, {de:ein wird einen}. Three: the article, not the word order, tells you who does what.
+[k17-en-long:e20] Remember him from the beginning? Now you know the German version too. Your turn: make the animals play!

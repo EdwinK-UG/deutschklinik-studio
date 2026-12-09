@@ -1,0 +1,32 @@
+{
+ "n": 103,
+ "level": "Liste",
+ "title": "Verben mit Dativ und Akkusativ",
+ "strings": [
+  "Verben mit Dativ und Akkusativ",
+  "Nachschlagen und trainieren",
+  "Diese Verben haben zwei Objekte: meistens eine <b>Person im Dativ</b> (wem?) und eine <b>Sache im Akkusativ</b> (was?). Bei zwei Nomen steht der Dativ zuerst. Ist ein Objekt ein Pronomen, steht das Pronomen vorne. Bei zwei Pronomen kommt der Akkusativ vor dem Dativ (Kapitel 22).",
+  "Die Reihenfolge der Objekte",
+  "Kurz gesagt: Pronomen vor Nomen. Und bei zwei Pronomen erst Akkusativ, dann Dativ – wie in „Gib es mir!“",
+  "Beispiel",
+  "zwei Nomen",
+  "Ich zeige {d:der Besucherin} {a:den Garten}.",
+  "Dativ als Pronomen",
+  "Ich zeige {d:ihr} {a:den Garten}.",
+  "Akkusativ als Pronomen",
+  "Ich zeige {a:ihn} {d:der Besucherin}.",
+  "zwei Pronomen",
+  "Ich zeige {a:ihn} {d:ihr}.",
+  "Der Dativ kann fehlen",
+  "Bei vielen Verben ist die Person im Dativ nicht nötig: {n:Ich} koche {a:eine Suppe}. Statt Dativ geht oft auch {e:für} + Akkusativ: Ich koche {a:für meine Freunde} eine Suppe. – Ich koche {d:meinen Freunden} eine Suppe.",
+  "Alle Verben",
+  "Wer? = Nominativ · Wem? = Dativ · Was? = Akkusativ. Tippe auf ein Verb, um es im Wörterbuch zu sehen.",
+  "Verb",
+  "Wer? Wem? Was?",
+  "Tippe auf die markierten Satzteile, bis die richtige Farbe erscheint. Bei „Neu“ kommen andere Sätze.",
+  "Mit Pronomen",
+  "Ersetze die markierten Teile durch Pronomen. Achte auf die Reihenfolge!",
+  "Lernkarten",
+  "Bilde einen Satz mit dem Verb – Wer? Wem? Was?"
+ ]
+}

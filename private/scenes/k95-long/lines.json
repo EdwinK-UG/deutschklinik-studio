@@ -1,0 +1,3984 @@
+{
+ "chapter": 95,
+ "level": "B2",
+ "lang": "de",
+ "title": "Konjunktiv II in der Vergangenheit: hätte oder wäre + Partizip II",
+ "start": {
+  "title": "Das Dorffest im Kleinen",
+  "text": "Konjunktiv II in der Vergangenheit: hätte oder wäre + Partizip II."
+ },
+ "lines": {
+  "e01": {
+   "who": "elisa",
+   "text": "Montagabend bei Herrn Berger im Keller. Hier steht das ganze Dorf in klein, mit Bahnhof, Dorfplatz und Festwiese. Am Samstag war Dorffest. Herr Berger und Frau Huber haben es organisiert. Es lief … nicht ganz nach Plan.",
+   "audio": "audio/e01.mp3",
+   "hash": "47eb122c7e6d5208"
+  },
+  "b01": {
+   "who": "berger",
+   "text": "Es hat in Strömen geregnet, Frau Huber. Und das Zelt lag noch im Anhänger.",
+   "audio": "audio/b01.mp3",
+   "hash": "73ae9d50ae5f9cc7"
+  },
+  "h01": {
+   "who": "huber",
+   "text": "Wenn wir das Zelt früher {t:aufgebaut} {v:hätten}, {v:wären} meine Kuchen nicht nass {t:geworden}.",
+   "audio": "audio/h01.mp3",
+   "hash": "3755cc84edc5218c"
+  },
+  "b02": {
+   "who": "berger",
+   "text": "Und die Band {v:wäre} pünktlich {t:gekommen}, wenn der Bus {t:gefahren} {v:wäre}.",
+   "audio": "audio/b02.mp3",
+   "hash": "c9aa4a784ca2f9da"
+  },
+  "e02": {
+   "who": "elisa",
+   "text": "Die beiden spielen das Fest noch einmal durch, so wie es hätte sein können. Dafür brauchst du den Konjunktiv II der Vergangenheit. Mit ihm sprichst du über verpasste Chancen und über Dinge, die nicht passiert sind.",
+   "audio": "audio/e02.mp3",
+   "hash": "924897b94bf0d8cc"
+  },
+  "e03": {
+   "who": "elisa",
+   "text": "Du hörst ihn ständig: am Bahnsteig, in einer E-Mail, in der du dich entschuldigst, und bei Freunden, die sagen: Du {v:hättest} mich {t:anrufen können}!",
+   "audio": "audio/e03.mp3",
+   "hash": "08d687b831f06c50"
+  },
+  "e04": {
+   "who": "elisa",
+   "text": "Eine Frage zum Nachdenken: Frau Huber sagt einmal hätten und einmal wären. Woher weiß sie, welches Wort sie braucht? Behalte die Frage im Kopf.",
+   "audio": "audio/e04.mp3",
+   "hash": "0541ddb196d6bb50"
+  },
+  "e05": {
+   "who": "elisa",
+   "text": "Schau mal auf die Eisenbahn. In der normalen Vergangenheit hast du drei Zeiten: ich kochte, ich habe gekocht, ich hatte gekocht. Das sind Präteritum, Perfekt und Plusquamperfekt.",
+   "audio": "audio/e05.mp3",
+   "hash": "10ccb07631d4f244"
+  },
+  "e06": {
+   "who": "elisa",
+   "text": "Im Konjunktiv II gibt es für die Vergangenheit nur eine einzige Form: hätte oder wäre, und am Ende das Partizip II. Also: ich {v:hätte} {t:gekocht}. Drei Gleise, ein Zug.",
+   "audio": "audio/e06.mp3",
+   "hash": "7035e8c27e6887e5"
+  },
+  "e07": {
+   "who": "elisa",
+   "text": "Genauso bei fahren: ich {v:wäre} {t:gefahren}. Auch sein und haben selbst machen mit. Dann stehen sie zweimal im Satz: Ich {v:wäre} müde {t:gewesen}. Ich {v:hätte} Hunger {t:gehabt}.",
+   "audio": "audio/e07.mp3",
+   "hash": "1552cbc471f9a7b4"
+  },
+  "h02": {
+   "who": "huber",
+   "text": "Ohne den Regen {v:hätten} wir viel mehr Kuchen {t:verkauft}.",
+   "audio": "audio/h02.mp3",
+   "hash": "eaefd988a7382705"
+  },
+  "e08": {
+   "who": "elisa",
+   "text": "Die Wortstellung kennst du vom Perfekt. Hätte oder wäre steht auf Position 2, das Partizip am Ende, wie eine Klammer. Im wenn-Satz rutscht hätte ganz nach hinten, hinter das Partizip: wenn wir das Zelt früher {t:aufgebaut} {v:hätten}.",
+   "audio": "audio/e08.mp3",
+   "hash": "9a691c28a6e781e7"
+  },
+  "e09": {
+   "who": "elisa",
+   "text": "Jetzt zur Frage vom Anfang: hätte oder wäre? Das ist leichter, als es aussieht. Frag dich einfach: Wie bilde ich das Perfekt? Sage ich: ich habe … oder ich bin …?",
+   "audio": "audio/e09.mp3",
+   "hash": "1b2e5d52fcacb76d"
+  },
+  "e10": {
+   "who": "elisa",
+   "text": "Du sagst ich habe aufgebaut, also: ich {v:hätte} {t:aufgebaut}. Du sagst ich bin geworden, also: ich {v:wäre} {t:geworden}. So weiß Frau Huber, welches Wort sie braucht.",
+   "audio": "audio/e10.mp3",
+   "hash": "ae58d7a9e605fd29"
+  },
+  "e11": {
+   "who": "elisa",
+   "text": "Mit sein gehen vor allem Verben, bei denen man den Ort wechselt, wie kommen und fahren. Dann Verben, bei denen sich ein Zustand ändert, wie werden oder einschlafen. Und dazu sein, bleiben und passieren. Fast alle anderen Verben nehmen hätte, auch haben selbst.",
+   "audio": "audio/e11.mp3",
+   "hash": "6e72c7a57941478e"
+  },
+  "b03": {
+   "who": "berger",
+   "text": "Mit einem Zelt {v:wären} die Gäste bestimmt länger {t:geblieben}.",
+   "audio": "audio/b03.mp3",
+   "hash": "75468cf9b3e5da22"
+  },
+  "h03": {
+   "who": "huber",
+   "text": "Und dem Mikrofon {v:wäre} nichts {t:passiert}.",
+   "audio": "audio/h03.mp3",
+   "hash": "807275fcf8ed7164"
+  },
+  "b04": {
+   "who": "berger",
+   "text": "Dann {v:hätte} der Bürgermeister auch seine Rede {t:gehalten}.",
+   "audio": "audio/b04.mp3",
+   "hash": "0ac64c94da204870"
+  },
+  "b05": {
+   "who": "berger",
+   "text": "Ich {v:hätte} den Wetterbericht {t:lesen sollen}.",
+   "audio": "audio/b05.mp3",
+   "hash": "ac41d9f8a7548eea"
+  },
+  "h04": {
+   "who": "huber",
+   "text": "Und wir {v:hätten} das Fest einfach {t:verschieben können}.",
+   "audio": "audio/h04.mp3",
+   "hash": "83f0a3afb603eb95"
+  },
+  "e12": {
+   "who": "elisa",
+   "text": "Mit einem Modalverb stehen am Ende zwei Infinitive: {t:lesen sollen}, {t:verschieben können}. Auch das Modalverb steht im Infinitiv, nicht als Partizip. Also: ich {v:hätte} {t:warten müssen}, nie hätte warten gemusst.",
+   "audio": "audio/e12.mp3",
+   "hash": "3ff75de0dea0c721"
+  },
+  "e13": {
+   "who": "elisa",
+   "text": "Und mit Modalverb nimmst du immer hätte, auch bei bleiben oder fahren. Ohne Modalverb: Wir {v:wären} {t:geblieben}. Mit Modalverb: Wir {v:hätten} länger {t:bleiben sollen}. Hier entscheidet das Modalverb.",
+   "audio": "audio/e13.mp3",
+   "hash": "e58b0431d232aa00"
+  },
+  "e14": {
+   "who": "elisa",
+   "text": "Übrigens gibt es auch im Passiv für die Vergangenheit nur diese eine Form. Ein Beispiel: Die Datei {v:hätte} nicht {t:gelöscht werden dürfen}. Das lernst du später noch genauer.",
+   "audio": "audio/e14.mp3",
+   "hash": "ce3fabf078c3bbc6"
+  },
+  "e15": {
+   "who": "elisa",
+   "text": "Jetzt musst du gut hinhören. Geht es um jetzt oder um damals? Davon hängt die Form ab.",
+   "audio": "audio/e15.mp3",
+   "hash": "72e4be57470bdaec"
+  },
+  "h05": {
+   "who": "huber",
+   "text": "Heute regnet es schon wieder. {e:Sonst} {v:würden} wir jetzt im Garten {t:sitzen}.",
+   "audio": "audio/h05.mp3",
+   "hash": "395decc3896e24e4"
+  },
+  "b06": {
+   "who": "berger",
+   "text": "Und am Samstag hat es geregnet. {e:Sonst} {v:hätten} wir draußen {t:gefeiert}.",
+   "audio": "audio/b06.mp3",
+   "hash": "8919ccb857241393"
+  },
+  "b07": {
+   "who": "berger",
+   "text": "Und wenn wir ein eigenes Zelt {v:hätten}, {v:müssten} wir nicht jedes Jahr eins {t:leihen}.",
+   "audio": "audio/b07.mp3",
+   "hash": "219e1b15a42fed14"
+  },
+  "e16": {
+   "who": "elisa",
+   "text": "Das ist jetzt, denn Herr Berger hat auch heute kein Zelt. Für den Samstag hieße das: Wenn wir da ein Zelt {t:gehabt} {v:hätten}, {v:wären} wir trocken {t:geblieben}.",
+   "audio": "audio/e16.mp3",
+   "hash": "37f0291efc38e3a2"
+  },
+  "e17": {
+   "who": "elisa",
+   "text": "Für jetzt nimmst du würde und den Infinitiv, oder die kurzen Formen wie hätte, wäre und könnte. Für damals nimmst du hätte oder wäre und das Partizip II. Du würdest laufen heißt also jetzt, du wärst gelaufen heißt damals. Beides geht auch in einem Satz: Wenn wir letztes Jahr ein Zelt {t:gekauft} {v:hätten}, {v:müssten} wir jetzt keins {t:leihen}. Und bei sonst kommt zuerst die Wirklichkeit, dann der gedachte Teil.",
+   "audio": "audio/e17.mp3",
+   "hash": "5ffdd33fc0bd7a99"
+  },
+  "h06": {
+   "who": "huber",
+   "text": "Ohne Regen {e:wären} wir draußen {t:getanzt}.",
+   "audio": "audio/h06.mp3",
+   "hash": "30c724b71ff35cd1"
+  },
+  "e18": {
+   "who": "elisa",
+   "text": "Hm. Sagst du ich bin getanzt? Nein: ich habe getanzt. Beim Tanzen bewegst du dich, aber du bleibst am selben Ort. Also: Wir {v:hätten} draußen {t:getanzt}.",
+   "audio": "audio/e18.mp3",
+   "hash": "0cbea06df57915fe"
+  },
+  "b08": {
+   "who": "berger",
+   "text": "Ich {v:hätte} das Zelt am Freitag {t:aufbauen} {e:gemusst}.",
+   "audio": "audio/b08.mp3",
+   "hash": "3c88e1e4b3ecc7a3"
+  },
+  "e19": {
+   "who": "elisa",
+   "text": "Und mit Modalverb kein Partizip: Ich {v:hätte} das Zelt {t:aufbauen müssen}.",
+   "audio": "audio/e19.mp3",
+   "hash": "e17fb6574a4ef7d2"
+  },
+  "h07": {
+   "who": "huber",
+   "text": "Mit Sonne {v:hätten} wir am Samstag mehr {e:Glück}.",
+   "audio": "audio/h07.mp3",
+   "hash": "af9f086bb2b8f030"
+  },
+  "e20": {
+   "who": "elisa",
+   "text": "Der Samstag ist vorbei. Dann braucht auch haben sein Partizip: Wir {v:hätten} mehr Glück {t:gehabt}.",
+   "audio": "audio/e20.mp3",
+   "hash": "3d9e74d03f705170"
+  },
+  "e21": {
+   "who": "elisa",
+   "text": "Ein Satz zum Merken: Habe wird hätte, bin wird wäre. Und mit Modalverb fährt immer die hätte-Lok, mit zwei Infinitiven hinten dran.",
+   "audio": "audio/e21.mp3",
+   "hash": "5f096e827cd30129"
+  },
+  "h08": {
+   "who": "huber",
+   "text": "Aber wissen Sie was, Herr Berger? Ohne den Regen {v:hätten} wir nie in der Scheune {t:getanzt}.",
+   "audio": "audio/h08.mp3",
+   "hash": "deb1999d6a560464"
+  },
+  "b09": {
+   "who": "berger",
+   "text": "Stimmt. Eigentlich war es das schönste Fest seit Jahren.",
+   "audio": "audio/b09.mp3",
+   "hash": "03df293f500c1a86"
+  },
+  "e22": {
+   "who": "elisa",
+   "text": "Fassen wir zusammen. Erstens: Für die Vergangenheit hat der Konjunktiv II nur eine Form: hätte oder wäre und das Partizip II. Zweitens: Wie im Perfekt wird aus habe hätte und aus bin wäre. Drittens: Mit Modalverb steht immer hätte, und am Ende zwei Infinitive. Und viertens: Hör genau hin, ob es um jetzt oder um damals geht.",
+   "audio": "audio/e22.mp3",
+   "hash": "75dd4d85a8816f50"
+  },
+  "h09": {
+   "who": "huber",
+   "text": "Und {e:fast} {v:wäre} ich am Samstag zu Hause {t:geblieben}.",
+   "audio": "audio/h09.mp3",
+   "hash": "5be03c83036e06d0"
+  },
+  "e23": {
+   "who": "elisa",
+   "text": "Ein Bonus-Tipp: Mit fast oder beinahe und dieser Form erzählst du, dass etwas beinahe passiert wäre. Fast {v:hätte} sie den Zug {t:verpasst}. Sie hat ihn also bekommen, aber nur knapp. Genauso mit beinahe: Beinahe {v:wäre} die Band gar nicht {t:gekommen}.",
+   "audio": "audio/e23.mp3",
+   "hash": "b1f49d11cc778c62"
+  },
+  "e24": {
+   "who": "elisa",
+   "text": "Bei Üben im Kapitel setzt du Sätze in die Vergangenheit, und du entscheidest: jetzt oder damals? Mit Neu setzt du eine Übung zurück und versuchst es noch einmal. Unter Sprechen sagst du laut, was anders gewesen wäre: Wenn ich den Wecker gehört {v:hätte}, {v:wäre} ich pünktlich {t:gewesen}.",
+   "audio": "audio/e24.mp3",
+   "hash": "b7676a012ac15b2f"
+  },
+  "e25": {
+   "who": "elisa",
+   "text": "Aber zuerst tippst du auf Mitspielen. Herr Berger hat schon die Lokomotiven bereitgestellt.",
+   "audio": "audio/e25.mp3",
+   "hash": "d649185e4d4ffac9"
+  },
+  "r01": {
+   "who": "berger",
+   "text": "Kommen bildet das Perfekt mit sein. Die Band ist gekommen. Also: Die Band wäre gekommen.",
+   "audio": "audio/r01.mp3",
+   "hash": "b8d13d05fd660d07"
+  },
+  "r02": {
+   "who": "huber",
+   "text": "Ich habe verkauft, mit haben. Also: wir hätten verkauft.",
+   "audio": "audio/r02.mp3",
+   "hash": "c145820a3d9d3205"
+  },
+  "r03": {
+   "who": "elisa",
+   "text": "In der Vergangenheit braucht auch haben sein Partizip: hätte … gehabt.",
+   "audio": "audio/r03.mp3",
+   "hash": "6ff7797a16dac425"
+  },
+  "r04": {
+   "who": "huber",
+   "text": "Passieren geht mit sein: Es ist nichts passiert. Also: es wäre nichts passiert.",
+   "audio": "audio/r04.mp3",
+   "hash": "74b30c769cd894e4"
+  },
+  "r05": {
+   "who": "berger",
+   "text": "Mit Modalverb stehen am Ende zwei Infinitive. Kein gemusst, kein aufgebaut.",
+   "audio": "audio/r05.mp3",
+   "hash": "248f9bfae4f4366f"
+  },
+  "r06": {
+   "who": "elisa",
+   "text": "Bleiben allein geht mit sein. Aber mit Modalverb nimmst du immer hätte: hätten bleiben sollen.",
+   "audio": "audio/r06.mp3",
+   "hash": "4efe49adb3be53f1"
+  },
+  "r07": {
+   "who": "elisa",
+   "text": "Nach dem wenn-Satz kommt sofort das Verb: hätten wir. Das Partizip aufgebaut steht ganz am Ende.",
+   "audio": "audio/r07.mp3",
+   "hash": "3c27f346c588f204"
+  },
+  "r08": {
+   "who": "huber",
+   "text": "Der Samstag ist vorbei, also Vergangenheit. Und feiern geht mit haben: hätten … gefeiert.",
+   "audio": "audio/r08.mp3",
+   "hash": "4e225b04fa6aff00"
+  },
+  "r09": {
+   "who": "berger",
+   "text": "Es geht um heute, nicht um damals. Für jetzt nimmst du würde und den Infinitiv.",
+   "audio": "audio/r09.mp3",
+   "hash": "356a68ddad33ce2a"
+  },
+  "r10": {
+   "who": "huber",
+   "text": "Nass werden ist eine Veränderung. Also sein: wäre … geworden. Und nach dem Komma steht sofort das Verb.",
+   "audio": "audio/r10.mp3",
+   "hash": "6746898099f226de"
+  },
+  "i01": {
+   "who": "berger",
+   "text": "Die Lokomotiven stehen bereit. Hilfst du uns an der Weiche?",
+   "audio": "audio/i01.mp3",
+   "hash": "8e62d28f7e8d3abf"
+  },
+  "ok1": {
+   "who": "berger",
+   "text": "Richtig gekuppelt.",
+   "audio": "audio/ok1.mp3",
+   "hash": "38cd73e697d32f2c"
+  },
+  "ok2": {
+   "who": "huber",
+   "text": "Wunderbar.",
+   "audio": "audio/ok2.mp3",
+   "hash": "e3f7425a15c961b3"
+  },
+  "ok3": {
+   "who": "berger",
+   "text": "Genau so.",
+   "audio": "audio/ok3.mp3",
+   "hash": "fc4395586ecc6188"
+  },
+  "fin": {
+   "who": "berger",
+   "text": "Was für ein Fest! Danke fürs Mitspielen.",
+   "audio": "audio/fin.mp3",
+   "hash": "c3d6138811d4dde3"
+  }
+ },
+ "strips": {
+  "kuchen": [
+   [
+    "Wir",
+    "n",
+    "sub"
+   ],
+   [
+    "hätten",
+    "v",
+    "verb"
+   ],
+   [
+    "viel mehr Kuchen",
+    "x",
+    "mid"
+   ],
+   [
+    "verkauft.",
+    "t",
+    "end"
+   ]
+  ]
+ },
+ "boards": {
+  "e03": {
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "zugausfall",
+       "t": "Ich {k:hätte} den Zug fast {t:verpasst}.",
+       "at": "Bahnsteig"
+      },
+      {
+       "pic": "email",
+       "t": "Ich {k:hätte} früher {t:antworten sollen}.",
+       "at": "E-Mail"
+      },
+      {
+       "pic": "telefonieren",
+       "t": "Du {k:hättest} mich {t:anrufen können}!",
+       "at": "Freunden"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Wenn wir das Zelt {t:aufgebaut} {k:hätten}, {k:wären} meine Kuchen nicht nass {t:geworden}."
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Warum hätten und wären?",
+       "at": "einmal"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Konjunktiv II Vergangenheit = {k:hätte} / {k:wäre} + {t:Partizip II}",
+       "at": "eine einzige"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "fahren",
+        "ich {k:wäre} {t:gefahren}"
+       ],
+       "at": "fahren"
+      },
+      {
+       "c": [
+        "sein",
+        "ich {k:wäre} müde {t:gewesen}"
+       ],
+       "at": "müde"
+      },
+      {
+       "c": [
+        "haben",
+        "ich {k:hätte} Hunger {t:gehabt}"
+       ],
+       "at": "Hunger"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "items": [
+    {
+     "strip": "kuchen",
+     "steps": [
+      {
+       "at": "Position 2",
+       "mark": "verb",
+       "label": "Position 2"
+      },
+      {
+       "at": "am Ende",
+       "mark": "end",
+       "label": "Ende"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "…, wenn wir das Zelt {t:aufgebaut} {k:hätten} (ganz hinten)",
+       "at": "wenn-Satz"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ich habe …",
+        "→ {k:hätte} + {t:Partizip II}"
+       ],
+       "at": "ich habe aufgebaut"
+      },
+      {
+       "c": [
+        "ich bin …",
+        "→ {k:wäre} + {t:Partizip II}"
+       ],
+       "at": "ich bin geworden"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "wäre",
+        "Ort wechseln: kommen, fahren"
+       ],
+       "at": "Ort"
+      },
+      {
+       "c": [
+        "wäre",
+        "Zustand ändert sich: werden, einschlafen"
+       ],
+       "at": "Zustand"
+      },
+      {
+       "c": [
+        "wäre",
+        "sein · bleiben · passieren"
+       ],
+       "at": "bleiben"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "ich musste warten → ich {k:hätte} {t:warten müssen}",
+       "at": "Infinitiv"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "✗ gemusst · gesollt · gekonnt",
+       "at": "nie"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ohne Modalverb",
+        "Wir {k:wären} {t:geblieben}."
+       ],
+       "at": "Ohne"
+      },
+      {
+       "c": [
+        "mit Modalverb",
+        "Wir {k:hätten} länger {t:bleiben sollen}."
+       ],
+       "at": "Mit Modalverb"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Passiv: Die Datei {k:hätte} nicht {t:gelöscht werden dürfen}.",
+       "at": "Passiv"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "jetzt",
+        "{k:würde} + Infinitiv · {k:hätte} · {k:wäre} · {k:könnte}"
+       ],
+       "at": "Für jetzt"
+      },
+      {
+       "c": [
+        "damals",
+        "{k:hätte} / {k:wäre} + {t:Partizip II}"
+       ],
+       "at": "Für damals"
+      },
+      {
+       "c": [
+        "gemischt",
+        "Wenn wir … {t:gekauft} {k:hätten}, {k:müssten} wir jetzt …"
+       ],
+       "at": "in einem Satz"
+      },
+      {
+       "c": [
+        "sonst",
+        "zuerst die Wirklichkeit"
+       ],
+       "at": "sonst"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ wir {e:wären} getanzt",
+       "to": "✓ wir {k:hätten} {t:getanzt}",
+       "toAt": "ich habe getanzt",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ hätte aufbauen {e:gemusst}",
+       "to": "✓ {k:hätte} {t:aufbauen müssen}",
+       "toAt": "Partizip",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Am Samstag hätten wir mehr Glück.",
+       "to": "✓ Am Samstag {k:hätten} wir mehr Glück {t:gehabt}.",
+       "toAt": "vorbei",
+       "fx": "stamp",
+       "stamp": "✗"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "habe → {k:hätte} · bin → {k:wäre}",
+       "at": "Habe wird hätte"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Modalverb: immer hätte + 2 Infinitive",
+       "at": "Modalverb"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Zusammenfassung",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "Vergangenheit: {k:hätte} / {k:wäre} + {t:Partizip II}"
+       ],
+       "at": "Erstens"
+      },
+      {
+       "c": [
+        "2",
+        "habe → {k:hätte} · bin → {k:wäre}"
+       ],
+       "at": "Zweitens"
+      },
+      {
+       "c": [
+        "3",
+        "Modalverb: {k:hätte} … {t:Infinitiv + Modalverb}"
+       ],
+       "at": "Drittens"
+      },
+      {
+       "c": [
+        "4",
+        "jetzt: {k:würde} + Infinitiv · damals: {t:Partizip II}"
+       ],
+       "at": "viertens"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{e:Fast} {k:hätte} sie den Zug {t:verpasst}.",
+       "at": "Fast"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "= Sie hat den Zug nicht verpasst. Aber knapp!",
+       "at": "bekommen"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "title": "So übst du weiter",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · Neu",
+       "at": "Üben"
+      },
+      {
+       "t": "Sprechen",
+       "at": "Sprechen"
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "title": "So übst du weiter",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Mitspielen",
+       "at": "Mitspielen"
+      },
+      {
+       "t": "Üben · Neu"
+      },
+      {
+       "t": "Sprechen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "parts": {
+  "choice": "Tippe die passende Antwort an.",
+  "act": "Tippe an und schau, was passiert.",
+  "order": "Tippe die Teile in der richtigen Reihenfolge an.",
+  "type": "Schreib den Satz."
+ },
+ "why": {
+  "first": "Schau auf den Anfang.",
+  "mid": "Schau auf die Wortstellung.",
+  "form": "Schau auf die Wortstellung.",
+  "type": "Schau dir die Aufgabe und deinen Satz noch einmal an.",
+  "t_end": "Schau auf das Satzende.",
+  "v_1": "Schau auf das Verb.",
+  "v_2": "Schau auf das Verb.",
+  "caps": "Fast! Schau auf die großen und kleinen Buchstaben."
+ },
+ "practice": [
+  {
+   "src": "p01",
+   "react": [
+    "r01"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "„Die Band ___ pünktlich gekommen.“",
+   "q": "„Die Band ___ pünktlich gekommen.“",
+   "options": [
+    "wäre",
+    "hätte",
+    "würde"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Kommen bildet das Perfekt mit sein. Die Band ist gekommen. Also: Die Band wäre gekommen.",
+    "1": "Kommen bildet das Perfekt mit sein. Die Band ist gekommen. Also: Die Band wäre gekommen.",
+    "2": "Kommen bildet das Perfekt mit sein. Die Band ist gekommen. Also: Die Band wäre gekommen."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     },
+     {
+      "prop": {
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.3499999999999999,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "ploco": {
+        "thing": "lokgruen",
+        "x": 0.050000000000000044,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "pans": {
+        "word": "{k:wäre} … {t:gekommen}",
+        "look": "wood",
+        "x": 1.45,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0.7,
+        "alpha": 1
+       },
+       "ppic": {
+        "pic": "band",
+        "x": 1.3,
+        "y": 1.63,
+        "d": -1.56,
+        "s": 0.62,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.48,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.3499999999999999,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "trig": {
+        "huber": "pull"
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p02",
+   "react": [
+    "r02"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "„Mit einem Zelt ___ wir mehr Kuchen verkauft.“",
+   "q": "„Mit einem Zelt ___ wir mehr Kuchen verkauft.“",
+   "options": [
+    "hätten",
+    "wären",
+    "würden"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Ich habe verkauft, mit haben. Also: wir hätten verkauft.",
+    "1": "Ich habe verkauft, mit haben. Also: wir hätten verkauft.",
+    "2": "Ich habe verkauft, mit haben. Also: wir hätten verkauft."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     },
+     {
+      "prop": {
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.3499999999999999,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "ploco": {
+        "thing": "lokblau",
+        "x": 0.050000000000000044,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "pans": {
+        "word": "{k:hätten} … {t:verkauft}",
+        "look": "wood",
+        "x": 1.45,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0.7,
+        "alpha": 1
+       },
+       "ppic": {
+        "pic": "kuchenstand",
+        "x": 1.3,
+        "y": 1.63,
+        "d": -1.56,
+        "s": 0.62,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.48,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.3499999999999999,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "trig": {
+        "huber": "pull"
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p03",
+   "react": [
+    "r03"
+   ],
+   "part": "type",
+   "kind": "type",
+   "cue": "Konjunktiv II der Vergangenheit: „ich hatte Glück“ → ?",
+   "ok": [
+    "ich hätte Glück gehabt"
+   ],
+   "end": "",
+   "hint": "In der Vergangenheit braucht auch haben sein Partizip: hätte … gehabt.",
+   "why": {
+    "type": "In der Vergangenheit braucht auch haben sein Partizip: hätte … gehabt."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     },
+     {
+      "prop": {
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.3499999999999999,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "ploco": {
+        "thing": "lokblau",
+        "x": 0.050000000000000044,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "pans": {
+        "word": "ich {k:hätte} Glück {t:gehabt}",
+        "look": "wood",
+        "x": 1.45,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0.7,
+        "alpha": 1
+       },
+       "ppic": {
+        "pic": "dorffest",
+        "x": 1.3,
+        "y": 1.63,
+        "d": -1.56,
+        "s": 0.62,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.48,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.3499999999999999,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "trig": {
+        "huber": "pull"
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p04",
+   "react": [
+    "r04"
+   ],
+   "part": "type",
+   "kind": "type",
+   "cue": "Konjunktiv II der Vergangenheit: „es passierte nichts“ → ?",
+   "ok": [
+    "es wäre nichts passiert"
+   ],
+   "end": "",
+   "hint": "Passieren geht mit sein: Es ist nichts passiert. Also: es wäre nichts passiert.",
+   "why": {
+    "type": "Passieren geht mit sein: Es ist nichts passiert. Also: es wäre nichts passiert."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     },
+     {
+      "prop": {
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.3499999999999999,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "ploco": {
+        "thing": "lokgruen",
+        "x": 0.050000000000000044,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "pans": {
+        "word": "es {k:wäre} nichts {t:passiert}",
+        "look": "wood",
+        "x": 1.45,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0.7,
+        "alpha": 1
+       },
+       "ppic": {
+        "pic": "rede",
+        "x": 1.3,
+        "y": 1.63,
+        "d": -1.56,
+        "s": 0.62,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.48,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.3499999999999999,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "trig": {
+        "huber": "pull"
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p05",
+   "react": [
+    "r05"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "„Wir hätten das Zelt am Freitag ___.“",
+   "q": "„Wir hätten das Zelt am Freitag ___.“",
+   "options": [
+    "aufbauen müssen",
+    "aufbauen gemusst",
+    "aufgebaut müssen"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Mit Modalverb stehen am Ende zwei Infinitive. Kein gemusst, kein aufgebaut.",
+    "1": "Mit Modalverb stehen am Ende zwei Infinitive. Kein gemusst, kein aufgebaut.",
+    "2": "Mit Modalverb stehen am Ende zwei Infinitive. Kein gemusst, kein aufgebaut."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     },
+     {
+      "prop": {
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.3499999999999999,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "ploco": {
+        "thing": "lokblau",
+        "x": 0.050000000000000044,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "pans": {
+        "word": "{k:hätten} … {t:aufbauen müssen}",
+        "look": "wood",
+        "x": 1.45,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0.7,
+        "alpha": 1
+       },
+       "ppic": {
+        "pic": "dorffest",
+        "x": 1.3,
+        "y": 1.63,
+        "d": -1.56,
+        "s": 0.62,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.48,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.3499999999999999,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "trig": {
+        "huber": "pull"
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p06",
+   "react": [
+    "r06"
+   ],
+   "part": "act",
+   "kind": "choice",
+   "cue": "„Die Gäste ___ länger bleiben sollen.“",
+   "q": "„Die Gäste ___ länger bleiben sollen.“",
+   "options": [
+    "hätten",
+    "wären"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Bleiben allein geht mit sein. Aber mit Modalverb nimmst du immer hätte: hätten bleiben sollen.",
+    "1": "Bleiben allein geht mit sein. Aber mit Modalverb nimmst du immer hätte: hätten bleiben sollen."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     },
+     {
+      "prop": {
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.3499999999999999,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "ploco": {
+        "thing": "lokblau",
+        "x": 0.050000000000000044,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "pans": {
+        "word": "{k:hätten} … {t:bleiben sollen}",
+        "look": "wood",
+        "x": 1.45,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0.7,
+        "alpha": 1
+       },
+       "ppic": {
+        "pic": "scheune",
+        "x": 1.3,
+        "y": 1.63,
+        "d": -1.56,
+        "s": 0.62,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "prop": {
+        "bgl": {
+         "thing": "lokgruen",
+         "x": 0.19999999999999996,
+         "y": 0.978,
+         "d": -1.5950000000000002,
+         "s": 1.45,
+         "alpha": 1
+        }
+       }
+      },
+      {
+       "move": {
+        "bgl": {
+         "x": 0.6499999999999999,
+         "dur": 0.35
+        }
+       }
+      },
+      {
+       "wait": 0.4
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "bgl": {
+         "x": 0,
+         "alpha": 0,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "wait": 0.45
+      },
+      {
+       "prop": {
+        "bgl": null
+       }
+      }
+     ],
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.48,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.3499999999999999,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "trig": {
+        "huber": "pull"
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p07",
+   "react": [
+    "r07"
+   ],
+   "part": "order",
+   "kind": "order",
+   "cue": "Bau Herrn Bergers Satz.",
+   "tiles": [
+    "Wenn wir den Wetterbericht gelesen hätten,",
+    "hätten",
+    "wir",
+    "das Zelt",
+    "früher",
+    "aufgebaut"
+   ],
+   "roles": [
+    "x",
+    "v",
+    "n",
+    "x",
+    "x",
+    "t"
+   ],
+   "seats": [
+    "1",
+    "2",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "first": 0,
+   "ok": [
+    "Wenn wir den Wetterbericht gelesen hätten, hätten wir das Zelt früher aufgebaut"
+   ],
+   "end": ".",
+   "why": {
+    "first": "Nach dem wenn-Satz kommt sofort das Verb: hätten wir. Das Partizip aufgebaut steht ganz am Ende.",
+    "mid": "Nach dem wenn-Satz kommt sofort das Verb: hätten wir. Das Partizip aufgebaut steht ganz am Ende.",
+    "t_end": "Nach dem wenn-Satz kommt sofort das Verb: hätten wir. Das Partizip aufgebaut steht ganz am Ende.",
+    "v_1": "Nach dem wenn-Satz kommt sofort das Verb: hätten wir. Das Partizip aufgebaut steht ganz am Ende.",
+    "v_2": "Nach dem wenn-Satz kommt sofort das Verb: hätten wir. Das Partizip aufgebaut steht ganz am Ende."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     },
+     {
+      "prop": {
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.3499999999999999,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "ploco": {
+        "thing": "lokblau",
+        "x": 0.050000000000000044,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "pans": {
+        "word": "…, {k:hätten} wir … {t:aufgebaut}",
+        "look": "wood",
+        "x": 1.45,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0.7,
+        "alpha": 1
+       },
+       "ppic": {
+        "pic": "dorffest",
+        "x": 1.3,
+        "y": 1.63,
+        "d": -1.56,
+        "s": 0.62,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.48,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.3499999999999999,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "trig": {
+        "huber": "pull"
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p08",
+   "react": [
+    "r08"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "„Am Samstag hat es geregnet. Sonst ___ wir draußen ___.“",
+   "q": "„Am Samstag hat es geregnet. Sonst ___ wir draußen ___.“",
+   "options": [
+    "hätten … gefeiert",
+    "würden … feiern",
+    "wären … gefeiert"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Der Samstag ist vorbei, also Vergangenheit. Und feiern geht mit haben: hätten … gefeiert.",
+    "1": "Der Samstag ist vorbei, also Vergangenheit. Und feiern geht mit haben: hätten … gefeiert.",
+    "2": "Der Samstag ist vorbei, also Vergangenheit. Und feiern geht mit haben: hätten … gefeiert."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     },
+     {
+      "prop": {
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.3499999999999999,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "ploco": {
+        "thing": "lokblau",
+        "x": 0.050000000000000044,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "pans": {
+        "word": "{k:hätten} … {t:gefeiert}",
+        "look": "wood",
+        "x": 1.45,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0.7,
+        "alpha": 1
+       },
+       "ppic": {
+        "pic": "feier",
+        "x": 1.3,
+        "y": 1.63,
+        "d": -1.56,
+        "s": 0.62,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.48,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.3499999999999999,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "trig": {
+        "huber": "pull"
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p09",
+   "react": [
+    "r09"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "cue": "„Heute regnet es schon wieder. Sonst ___ wir im Garten ___.“",
+   "q": "„Heute regnet es schon wieder. Sonst ___ wir im Garten ___.“",
+   "options": [
+    "würden … grillen",
+    "hätten … gegrillt",
+    "wären … gegrillt"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Es geht um heute, nicht um damals. Für jetzt nimmst du würde und den Infinitiv.",
+    "1": "Es geht um heute, nicht um damals. Für jetzt nimmst du würde und den Infinitiv.",
+    "2": "Es geht um heute, nicht um damals. Für jetzt nimmst du würde und den Infinitiv."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     },
+     {
+      "prop": {
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.3499999999999999,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "ploco": {
+        "thing": "lokblau",
+        "x": 0.050000000000000044,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "pans": {
+        "word": "{k:würden} … {t:grillen}",
+        "look": "wood",
+        "x": 1.45,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0.7,
+        "alpha": 1
+       },
+       "ppic": {
+        "pic": "gartenstuehle",
+        "x": 1.3,
+        "y": 1.63,
+        "d": -1.56,
+        "s": 0.62,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.48,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.3499999999999999,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "trig": {
+        "huber": "pull"
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p10",
+   "react": [
+    "r10"
+   ],
+   "part": "type",
+   "kind": "type",
+   "cue": "Frau Huber hatte am Samstag keinen Schirm dabei. Ergänze: „Wenn ich einen Schirm mitgenommen hätte, …“ (nicht nass werden)",
+   "ok": [
+    "wäre ich nicht nass geworden",
+    "dann wäre ich nicht nass geworden"
+   ],
+   "end": "",
+   "hint": "Nass werden ist eine Veränderung. Also sein: wäre … geworden. Und nach dem Komma steht sofort das Verb.",
+   "why": {
+    "type": "Nass werden ist eine Veränderung. Also sein: wäre … geworden. Und nach dem Komma steht sofort das Verb."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     },
+     {
+      "prop": {
+       "pslot": {
+        "word": "?",
+        "look": "slot",
+        "w": 0.42,
+        "x": 1.3499999999999999,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 1,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pslot": null,
+       "ploco": {
+        "thing": "lokgruen",
+        "x": 0.050000000000000044,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "pans": {
+        "word": "{k:wäre} ich nicht nass {t:geworden}",
+        "look": "wood",
+        "x": 1.45,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0.7,
+        "alpha": 1
+       },
+       "ppic": {
+        "pic": "dorffest",
+        "x": 1.3,
+        "y": 1.63,
+        "d": -1.56,
+        "s": 0.62,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "ploco": null,
+       "pslot": null,
+       "pans": null,
+       "ppic": null,
+       "bgl": null
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.48,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "pslot": {
+         "x": 1.3499999999999999,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "trig": {
+        "huber": "pull"
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "acts": [
+  {
+   "name": "Das Dorffest im Kleinen",
+   "cast": [
+    "berger",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "berger": {
+        "x": -3.1,
+        "d": 0.9,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -5,
+        "d": 0.4,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "berger": false,
+       "huber": false
+      }
+     },
+     {
+      "cam": [
+       -2.6,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "door": 0,
+       "wet": 1,
+       "glow": 0,
+       "rain": 1
+      }
+     },
+     {
+      "cues": [
+       [
+        0.3,
+        {
+         "sfx": "creak"
+        }
+       ],
+       [
+        0.3,
+        {
+         "set": {
+          "door": {
+           "to": 1,
+           "dur": 0.7
+          }
+         }
+        }
+       ],
+       [
+        0.9,
+        {
+         "walk": {
+          "huber": -2
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "set": {
+       "door": {
+        "to": 0,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "turn": {
+       "huber": true
+      }
+     },
+     {
+      "face": {
+       "berger": "sad"
+      }
+     },
+     {
+      "say": "b01"
+     }
+    ],
+    [
+     {
+      "place": {
+       "berger": {
+        "x": 0.3999999999999999,
+        "d": 0.9,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 1.95,
+        "d": 0.9,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "berger": false,
+       "huber": false
+      }
+     },
+     {
+      "cam": [
+       1.2,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "door": 0,
+       "wet": 1,
+       "glow": 0,
+       "rain": 1
+      }
+     },
+     {
+      "trig": {
+       "berger": "pull"
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "cues": [
+       [
+        "aufgebaut",
+        {
+         "prop": {
+          "w1": {
+           "pic": "dorffest",
+           "x": 1.3,
+           "y": 1.553,
+           "d": -1.57,
+           "s": 0.78,
+           "tone": "wish",
+           "bob": 0.02
+          }
+         }
+        }
+       ],
+       [
+        "aufgebaut",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "h01"
+     }
+    ],
+    [
+     {
+      "move": {
+       "w1": {
+        "alpha": 0,
+        "dur": 0.4
+       }
+      }
+     },
+     {
+      "prop": {
+       "aus": {
+        "word": "Ausfall",
+        "look": "paper",
+        "x": 0.09999999999999987,
+        "y": 1.122,
+        "d": -1.58,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "gefahren",
+        {
+         "trig": {
+          "berger": "pull"
+         }
+        }
+       ],
+       [
+        "gefahren",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "gefahren",
+        {
+         "prop": {
+          "w1": null,
+          "w2": {
+           "pic": "band",
+           "x": 1.3499999999999999,
+           "y": 1.553,
+           "d": -1.57,
+           "s": 0.78,
+           "tone": "wish",
+           "bob": 0.02
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "b02"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "aus": null
+      }
+     },
+     {
+      "move": {
+       "w2": {
+        "alpha": 0,
+        "dur": 0.4
+       }
+      }
+     },
+     {
+      "calm": [
+       "berger"
+      ]
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w2": null
+      }
+     },
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Drei Vergangenheiten, eine Form",
+   "cast": [
+    "berger",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "berger": {
+        "x": 0.3999999999999999,
+        "d": 0.9,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 1.95,
+        "d": 0.9,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "berger": false,
+       "huber": false
+      }
+     },
+     {
+      "cam": [
+       1.2,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "door": 0,
+       "wet": 1,
+       "glow": 0,
+       "rain": 1
+      }
+     },
+     {
+      "prop": {
+       "tr": {
+        "word": "ich kochte",
+        "look": "wood",
+        "x": 0.7999999999999999,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.84,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "habe gekocht",
+        {
+         "morph": {
+          "tr": {
+           "to": "ich habe gekocht",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "habe gekocht",
+        {
+         "sfx": "tick"
+        }
+       ],
+       [
+        "hatte gekocht",
+        {
+         "morph": {
+          "tr": {
+           "to": "ich hatte gekocht",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "hatte gekocht",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "eine einzige",
+        {
+         "morph": {
+          "tr": {
+           "to": "ich {k:hätte} {t:gekocht}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "eine einzige",
+        {
+         "move": {
+          "tr": {
+           "x": 1.3,
+           "glow": 1,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "eine einzige",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "tr": null
+      }
+     },
+     {
+      "say": "e07"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "berger": "pull"
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "wc": {
+        "pic": "kuchenstand",
+        "x": 1.3,
+        "y": 1.553,
+        "d": -1.57,
+        "s": 0.78,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "say": "h02"
+     }
+    ],
+    [
+     {
+      "move": {
+       "wc": {
+        "alpha": 0,
+        "dur": 0.4
+       }
+      }
+     },
+     {
+      "say": "e08"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "hätte oder wäre?",
+   "cast": [
+    "berger",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "berger": {
+        "x": 0.3999999999999999,
+        "d": 0.9,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 1.95,
+        "d": 0.9,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "berger": false,
+       "huber": false
+      }
+     },
+     {
+      "cam": [
+       1.2,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "door": 0,
+       "wet": 1,
+       "glow": 0,
+       "rain": 1
+      }
+     },
+     {
+      "prop": {
+       "lb": {
+        "thing": "lokblau",
+        "x": 0.25,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "pb": {
+        "word": "{k:hätte}",
+        "look": "paper",
+        "x": 0.25,
+        "y": 1.122,
+        "d": -1.58,
+        "s": 0.8,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "lg": {
+        "thing": "lokgruen",
+        "x": 2.15,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "pg": {
+        "word": "{k:wäre}",
+        "look": "paper",
+        "x": 2.15,
+        "y": 1.122,
+        "d": -1.58,
+        "s": 0.8,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "sh": {
+        "word": "habe",
+        "look": "paper",
+        "x": 0.25,
+        "y": 1.553,
+        "d": -1.58,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "sb": {
+        "word": "bin",
+        "look": "paper",
+        "x": 2.15,
+        "y": 1.553,
+        "d": -1.58,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "sh": null,
+       "sb": null
+      }
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "lb": null,
+       "pb": null,
+       "lg": null,
+       "pg": null
+      }
+     },
+     {
+      "say": "b03"
+     }
+    ],
+    [
+     {
+      "say": "h03"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "berger": "pull"
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "prop": {
+       "wr": {
+        "pic": "rede",
+        "x": 1.3,
+        "y": 1.553,
+        "d": -1.57,
+        "s": 0.78,
+        "tone": "wish",
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "face": {
+       "huber": "smile"
+      }
+     },
+     {
+      "say": "b04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Mit Modalverb: zwei Infinitive am Ende",
+   "cast": [
+    "berger",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "berger": {
+        "x": 0.3999999999999999,
+        "d": 0.9,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 1.95,
+        "d": 0.9,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "berger": false,
+       "huber": false
+      }
+     },
+     {
+      "cam": [
+       1.2,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "door": 0,
+       "wet": 1,
+       "glow": 0,
+       "rain": 1
+      }
+     },
+     {
+      "say": "b05"
+     }
+    ],
+    [
+     {
+      "say": "h04"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "m0": {
+        "word": "lesen + sollen",
+        "look": "wood",
+        "x": 0.75,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.8,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "bad": {
+        "word": "gesollt",
+        "look": "wood",
+        "x": 2.05,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.78,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "nie",
+        {
+         "sfx": "slip"
+        }
+       ],
+       [
+        "nie",
+        {
+         "move": {
+          "bad": {
+           "x": 2.2,
+           "y": 1.531,
+           "rot": 0.12,
+           "dur": 0.7
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "m0": null,
+       "bad": null,
+       "bs": {
+        "word": "bleiben sollen",
+        "look": "wood",
+        "x": 1.6,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.8,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "lg": {
+        "thing": "lokgruen",
+        "x": 0.25,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "lb": {
+        "thing": "lokblau",
+        "x": 0.25,
+        "y": 1.531,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Mit Modalverb",
+        {
+         "sfx": "slip"
+        }
+       ],
+       [
+        "Mit Modalverb",
+        {
+         "move": {
+          "lg": {
+           "x": -0.19999999999999996,
+           "alpha": 0,
+           "dur": 0.5
+          },
+          "lb": {
+           "y": 0.978,
+           "alpha": 1,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "Mit Modalverb",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "bs": null,
+       "lg": null,
+       "lb": null
+      }
+     },
+     {
+      "say": "e14"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Jetzt oder damals?",
+   "cast": [
+    "berger",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "berger": {
+        "x": 0.3999999999999999,
+        "d": 0.9,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 1.95,
+        "d": 0.9,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "berger": false,
+       "huber": false
+      }
+     },
+     {
+      "cam": [
+       1.2,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "door": 0,
+       "wet": 1,
+       "glow": 0,
+       "rain": 1
+      }
+     },
+     {
+      "prop": {
+       "nowp": {
+        "pic": "regennacht",
+        "x": 0.29999999999999993,
+        "y": 1.553,
+        "d": -1.57,
+        "s": 0.65
+       },
+       "alb": {
+        "thing": "fotoalbum",
+        "x": 2.1,
+        "y": 1.498,
+        "d": -1.57,
+        "s": 1.8
+       }
+      }
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w1": {
+        "pic": "gartenstuehle",
+        "x": 0.35,
+        "y": 1.553,
+        "d": -1.56,
+        "s": 0.68,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "h05"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "w1"
+      ]
+     },
+     {
+      "prop": {
+       "w2": {
+        "pic": "dorffest",
+        "x": 2.05,
+        "y": 1.553,
+        "d": -1.56,
+        "s": 0.68,
+        "tone": "wish"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "b06"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "w2"
+      ]
+     },
+     {
+      "prop": {
+       "nowp": null,
+       "alb": null
+      }
+     },
+     {
+      "say": "b07"
+     }
+    ],
+    [
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "say": "e17"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Tipps & typische Fehler",
+   "cast": [
+    "berger",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "berger": {
+        "x": 0.3999999999999999,
+        "d": 0.9,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 1.95,
+        "d": 0.9,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "berger": false,
+       "huber": false
+      }
+     },
+     {
+      "cam": [
+       1.2,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "door": 0,
+       "wet": 1,
+       "glow": 0,
+       "rain": 1
+      }
+     },
+     {
+      "prop": {
+       "gt": {
+        "word": "getanzt",
+        "look": "wood",
+        "x": 1.5499999999999998,
+        "y": 1.122,
+        "d": -1.59,
+        "s": 0.82,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "lg": {
+        "thing": "lokgruen",
+        "x": 0.44999999999999996,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "lb": {
+        "thing": "lokblau",
+        "x": 0.44999999999999996,
+        "y": 1.531,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 0
+       }
+      }
+     },
+     {
+      "say": "h06"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "ich habe getanzt",
+        {
+         "sfx": "slip"
+        }
+       ],
+       [
+        "ich habe getanzt",
+        {
+         "move": {
+          "lg": {
+           "x": -0.15000000000000013,
+           "alpha": 0,
+           "dur": 0.5
+          },
+          "lb": {
+           "y": 0.978,
+           "alpha": 1,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "ich habe getanzt",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "gt": null,
+       "lg": null,
+       "lb": null
+      }
+     },
+     {
+      "say": "b08"
+     }
+    ],
+    [
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "say": "h07"
+     }
+    ],
+    [
+     {
+      "say": "e20"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [
+    "berger",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "berger": {
+        "x": 0.3999999999999999,
+        "d": 0.9,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 1.95,
+        "d": 0.9,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "berger": false,
+       "huber": false
+      }
+     },
+     {
+      "cam": [
+       1.2,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "door": 0,
+       "wet": 1,
+       "glow": 0,
+       "rain": 1
+      }
+     },
+     {
+      "prop": {
+       "lb": {
+        "thing": "lokblau",
+        "x": 0.25,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "hb": {
+        "word": "habe",
+        "look": "paper",
+        "x": 0.25,
+        "y": 1.122,
+        "d": -1.58,
+        "s": 0.8,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "lg": {
+        "thing": "lokgruen",
+        "x": 2.15,
+        "y": 0.978,
+        "d": -1.5950000000000002,
+        "s": 1.45,
+        "alpha": 1
+       },
+       "bn": {
+        "word": "bin",
+        "look": "paper",
+        "x": 2.15,
+        "y": 1.122,
+        "d": -1.58,
+        "s": 0.8,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Habe wird hätte",
+        {
+         "morph": {
+          "hb": {
+           "to": "{k:hätte}",
+           "fx": "flip"
+          },
+          "bn": {
+           "to": "{k:wäre}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "Habe wird hätte",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "Modalverb",
+        {
+         "move": {
+          "lg": {
+           "alpha": 0,
+           "dur": 0.4
+          },
+          "bn": {
+           "alpha": 0,
+           "dur": 0.4
+          }
+         }
+        }
+       ],
+       [
+        "Modalverb",
+        {
+         "prop": {
+          "bs": {
+           "word": "bleiben + sollen",
+           "look": "wood",
+           "x": 1.5499999999999998,
+           "y": 1.122,
+           "d": -1.59,
+           "s": 0.78,
+           "rot": 0,
+           "glow": 0,
+           "alpha": 1
+          }
+         }
+        }
+       ],
+       [
+        "Modalverb",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e21"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Zusammenfassung",
+   "cast": [
+    "berger",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "berger": {
+        "x": 0.3999999999999999,
+        "d": 0.9,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 1.95,
+        "d": 0.9,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "berger": false,
+       "huber": false
+      }
+     },
+     {
+      "cam": [
+       1.2,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "door": 0,
+       "wet": 0,
+       "glow": 1,
+       "rain": 0
+      }
+     },
+     {
+      "prop": {
+       "bp": {
+        "pic": "scheune",
+        "x": 1.4,
+        "y": 1.553,
+        "d": -1.57,
+        "s": 0.75
+       }
+      }
+     },
+     {
+      "face": {
+       "huber": "smile",
+       "berger": "smile"
+      }
+     },
+     {
+      "say": "h08"
+     }
+    ],
+    [
+     {
+      "say": "b09"
+     }
+    ],
+    [
+     {
+      "say": "e22"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus-Tipp",
+   "cast": [
+    "berger",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "berger": {
+        "x": 0.3999999999999999,
+        "d": 0.9,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 1.95,
+        "d": 0.9,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "berger": false,
+       "huber": false
+      }
+     },
+     {
+      "cam": [
+       1.2,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "door": 0,
+       "wet": 1,
+       "glow": 0,
+       "rain": 1
+      }
+     },
+     {
+      "prop": {
+       "mini": {
+        "word": "Frau Huber",
+        "look": "paper",
+        "x": 0.7,
+        "y": 1.122,
+        "d": -1.58,
+        "s": 0.8,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "umb": {
+        "thing": "schirm",
+        "x": 0.7,
+        "y": 1.409,
+        "d": -1.58,
+        "s": 0.65
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "fast",
+        {
+         "move": {
+          "mini": {
+           "x": 0.09999999999999987,
+           "dur": 0.5
+          },
+          "umb": {
+           "x": 0.09999999999999987,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "fast",
+        {
+         "sfx": "slip"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "h09"
+     }
+    ],
+    [
+     {
+      "move": {
+       "mini": {
+        "x": 1.7999999999999998,
+        "dur": 0.8
+       },
+       "umb": {
+        "x": 1.7999999999999998,
+        "dur": 0.8
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "face": {
+       "huber": "laugh"
+      }
+     },
+     {
+      "say": "e23"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "So übst du weiter",
+   "cast": [
+    "berger",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "berger": {
+        "x": 0.3999999999999999,
+        "d": 0.9,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 1.95,
+        "d": 0.9,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "berger": false,
+       "huber": false
+      }
+     },
+     {
+      "cam": [
+       1.2,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "door": 0,
+       "wet": 1,
+       "glow": 1,
+       "rain": 1
+      }
+     },
+     {
+      "say": "e24"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "du": {
+        "word": "du",
+        "look": "paper",
+        "x": 0.7999999999999999,
+        "y": 1.122,
+        "d": -1.58,
+        "s": 0.85,
+        "rot": 0,
+        "glow": 0,
+        "alpha": 1
+       },
+       "sw": {
+        "thing": "weiche",
+        "x": 1.65,
+        "y": 0.978,
+        "d": -1.59,
+        "s": 0.9
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "e25"
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "keller",
+ "cast": [
+  "berger",
+  "huber"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "door": 0,
+  "wet": 1,
+  "glow": 0,
+  "rain": 1
+ },
+ "camStart": -2.6,
+ "filmStart": [
+  {
+   "place": {
+    "berger": {
+     "x": -3.1,
+     "d": 0.9,
+     "left": false,
+     "show": true
+    },
+    "huber": {
+     "x": -4.6,
+     "d": 0.4,
+     "left": false,
+     "show": true
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "berger",
+   "huber"
+  ],
+  "ask": {
+   "who": "berger",
+   "frame": [
+    "berger",
+    "huber"
+   ]
+  },
+  "start": [
+   {
+    "place": {
+     "berger": {
+      "x": 0.3999999999999999,
+      "d": 0.9,
+      "left": false,
+      "show": true
+     },
+     "huber": {
+      "x": 1.95,
+      "d": 0.9,
+      "left": true,
+      "show": true
+     }
+    }
+   },
+   {
+    "sit": {
+     "berger": false,
+     "huber": false
+    }
+   },
+   {
+    "cam": [
+     1.2,
+     1,
+     0.01
+    ]
+   },
+   {
+    "set": {
+     "door": 0,
+     "wet": 1,
+     "glow": 0,
+     "rain": 0
+    }
+   },
+   {
+    "prop": {
+     "sw": {
+      "thing": "weiche",
+      "x": 0,
+      "y": 0.978,
+      "d": -1.59,
+      "s": 0.85
+     }
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "right": {
+   "*": {
+    "laugh": [
+     "berger",
+     "huber"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "hold": 0.8
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "berger",
+    "say": []
+   }
+  },
+  "afterMiss": 1.8,
+  "end": [
+   {
+    "prop": {
+     "ploco": null,
+     "pslot": null,
+     "pans": null,
+     "ppic": null,
+     "bgl": null
+    }
+   },
+   {
+    "prop": {
+     "sw": null,
+     "flb": {
+      "thing": "lokblau",
+      "x": 0.5,
+      "y": 0.978,
+      "d": -1.5950000000000002,
+      "s": 1.45,
+      "alpha": 1
+     },
+     "flg": {
+      "thing": "lokgruen",
+      "x": 1.9,
+      "y": 0.978,
+      "d": -1.5950000000000002,
+      "s": 1.45,
+      "alpha": 1
+     },
+     "cap": {
+      "thing": "mutze",
+      "on": "berger",
+      "x": 0.2,
+      "y": 0.95,
+      "d": 0.04,
+      "s": 1.25
+     }
+    }
+   },
+   {
+    "set": {
+     "glow": {
+      "to": 1,
+      "dur": 0.8
+     },
+     "wet": {
+      "to": 0,
+      "dur": 0.8
+     }
+    }
+   },
+   {
+    "tint": {
+     "tone": "wish",
+     "to": 0.3,
+     "dur": 0.6
+    }
+   },
+   {
+    "wait": 0.5
+   },
+   {
+    "prop": {
+     "cap": {
+      "on": null
+     }
+    }
+   },
+   {
+    "move": {
+     "cap": {
+      "x": 1.77,
+      "y": 0.98,
+      "arc": 0.18,
+      "dur": 0.7
+     }
+    }
+   },
+   {
+    "wait": 0.75
+   },
+   {
+    "prop": {
+     "cap": {
+      "thing": "mutze",
+      "on": "huber",
+      "x": 0.18,
+      "y": 0.95,
+      "d": 0.04,
+      "s": 1.25
+     }
+    }
+   },
+   {
+    "tint": {
+     "tone": null,
+     "dur": 0.6
+    }
+   },
+   {
+    "face": {
+     "huber": "laugh"
+    }
+   },
+   {
+    "trig": {
+     "berger": "cheer"
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

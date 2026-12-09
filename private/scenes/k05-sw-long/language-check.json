@@ -1,0 +1,1295 @@
+{
+ "parts": [
+  {
+   "line": "e01",
+   "part": 0,
+   "lang": "sw",
+   "text": "Habari, na karibu! Mada ya leo ni kitu utakachotumia kila siku kwa Kijerumani: vitenzi saidizi. Maneno madogo kama",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e01",
+   "part": 1,
+   "lang": "de",
+   "text": "ich kann, ich muss und ich will.",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e02",
+   "part": 0,
+   "lang": "sw",
+   "text": "Habari njema kwanza: unavitumia tayari kwa Kiswahili. Kuweza, kulazimika, kutaka. Huyu hapa Liv. Sikiliza anavyosema kujihusu.",
+   "want": 0.98,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 0,
+   "lang": "sw",
+   "text": "Kwa Kiswahili, ninaweza na kucheza vinakaa pamoja: mimi ninaweza kucheza vizuri sana. Kwa Kijerumani vinatengana.",
+   "want": 0.98,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich kann",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 2,
+   "lang": "sw",
+   "text": "kinakaa mbele, na kucheza,",
+   "want": 0.08,
+   "top_other": [
+    "it",
+    0.83
+   ],
+   "ok": false
+  },
+  {
+   "line": "e03",
+   "part": 3,
+   "lang": "de",
+   "text": "gut tanzen",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e03",
+   "part": 4,
+   "lang": "sw",
+   "text": ", kinahamia mwisho kabisa wa sentensi.",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e04",
+   "part": 0,
+   "lang": "sw",
+   "text": "Weka picha hiyo akilini. Hiyo ndiyo kanuni kubwa ya leo, na tutairudia baada ya dakika moja.",
+   "want": 0.7,
+   "top_other": [
+    "si",
+    0.23
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 0,
+   "lang": "sw",
+   "text": "Lakini kwanza, vitenzi hivi vinamaanisha nini hasa?",
+   "want": 1.0,
+   "top_other": [
+    "sn",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich kann",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 2,
+   "lang": "sw",
+   "text": "ni ninaweza.",
+   "want": 0.0,
+   "top_other": [
+    "pt",
+    0.41
+   ],
+   "ok": false
+  },
+  {
+   "line": "e05",
+   "part": 3,
+   "lang": "de",
+   "text": "Ich muss",
+   "want": 0.84,
+   "top_other": [
+    "en",
+    0.06
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 4,
+   "lang": "sw",
+   "text": "ni lazima nifanye.",
+   "want": 0.01,
+   "top_other": [
+    "hr",
+    0.38
+   ],
+   "ok": false
+  },
+  {
+   "line": "e05",
+   "part": 5,
+   "lang": "de",
+   "text": "Ich darf",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 6,
+   "lang": "sw",
+   "text": "ni nimeruhusiwa.",
+   "want": 0.01,
+   "top_other": [
+    "sl",
+    0.29
+   ],
+   "ok": false
+  },
+  {
+   "line": "e05",
+   "part": 7,
+   "lang": "de",
+   "text": "Ich will",
+   "want": 0.58,
+   "top_other": [
+    "en",
+    0.25
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 8,
+   "lang": "sw",
+   "text": "ni nataka, au nimepanga.",
+   "want": 0.97,
+   "top_other": [
+    "sn",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 9,
+   "lang": "de",
+   "text": "Ich soll",
+   "want": 0.94,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 10,
+   "lang": "sw",
+   "text": "ni ninapaswa, kwa sababu mtu mwingine anataka nifanye hivyo. Na",
+   "want": 0.97,
+   "top_other": [
+    "sn",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 11,
+   "lang": "de",
+   "text": "ich möchte",
+   "want": 0.9,
+   "top_other": [
+    "en",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e05",
+   "part": 12,
+   "lang": "sw",
+   "text": "ni ningependa. Hiyo ndiyo ya adabu.",
+   "want": 0.32,
+   "top_other": [
+    "sn",
+    0.26
+   ],
+   "ok": false
+  },
+  {
+   "line": "e06",
+   "part": 0,
+   "lang": "sw",
+   "text": "Utavisikia kila mahali. Kwenye mkahawa:",
+   "want": 0.86,
+   "top_other": [
+    "pt",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich möchte einen Kaffee",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 2,
+   "lang": "sw",
+   "text": ". Kwenye bango:",
+   "want": 0.0,
+   "top_other": [
+    "pl",
+    0.53
+   ],
+   "ok": false
+  },
+  {
+   "line": "e06",
+   "part": 3,
+   "lang": "de",
+   "text": "Hier darf man nicht parken",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 4,
+   "lang": "sw",
+   "text": ". Na darasani mwa Kijerumani, unaweza kuuliza:",
+   "want": 0.56,
+   "top_other": [
+    "sl",
+    0.18
+   ],
+   "ok": true
+  },
+  {
+   "line": "e06",
+   "part": 5,
+   "lang": "de",
+   "text": "Kann ich das Fenster aufmachen?",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e07",
+   "part": 0,
+   "lang": "sw",
+   "text": "Sasa tuone kanuni kubwa ikifanya kazi, katika karakana ya Fundi Anton.",
+   "want": 0.97,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e08",
+   "part": 0,
+   "lang": "sw",
+   "text": "Huyu ni Fundi Anton. Anatengeneza samani, na leo anatengeneza sentensi pia.",
+   "want": 0.98,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 0,
+   "lang": "sw",
+   "text": "Sentensi ya kawaida ya Kijerumani. Kitenzi,",
+   "want": 0.98,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 1,
+   "lang": "de",
+   "text": "ich koche",
+   "want": 0.98,
+   "top_other": [
+    "pl",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e09",
+   "part": 2,
+   "lang": "sw",
+   "text": ", kiko nafasi ya pili.",
+   "want": 0.27,
+   "top_other": [
+    "it",
+    0.64
+   ],
+   "ok": false
+  },
+  {
+   "line": "e10",
+   "part": 0,
+   "lang": "sw",
+   "text": "Sasa Liv anataka kusema kwamba huu ndio mpango wake wa leo, kwa hiyo anaongeza",
+   "want": 0.98,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e10",
+   "part": 1,
+   "lang": "de",
+   "text": "ich will.",
+   "want": 0.96,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 0,
+   "lang": "sw",
+   "text": "Hiki ndicho kilichotokea. Kitenzi saidizi,",
+   "want": 0.95,
+   "top_other": [
+    "ar",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 1,
+   "lang": "de",
+   "text": "ich will",
+   "want": 0.86,
+   "top_other": [
+    "en",
+    0.1
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 2,
+   "lang": "sw",
+   "text": ", kinachukua nafasi ya pili. Kitenzi kikuu kinaruka hadi mwisho kabisa na kurudi kwenye umbo lake la kamusi, Infinitiv:",
+   "want": 0.98,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e11",
+   "part": 3,
+   "lang": "de",
+   "text": "Suppe kochen.",
+   "want": 0.98,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 0,
+   "lang": "sw",
+   "text": "Vitenzi hivi viwili vinashika sentensi kama kibano, na kila kitu kingine kimebanwa katikati. Kwa Kijerumani kinaitwa",
+   "want": 1.0,
+   "top_other": [
+    "sn",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 1,
+   "lang": "de",
+   "text": "die Satzklammer",
+   "want": 0.95,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 2,
+   "lang": "sw",
+   "text": ". Ni sawa kabisa na kilichotokea katika",
+   "want": 0.76,
+   "top_other": [
+    "sl",
+    0.11
+   ],
+   "ok": true
+  },
+  {
+   "line": "e12",
+   "part": 3,
+   "lang": "de",
+   "text": "Ich kann richtig gut tanzen.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 0,
+   "lang": "sw",
+   "text": "Na inafanya kazi vivyo hivyo kwa kila kitenzi saidizi.",
+   "want": 0.87,
+   "top_other": [
+    "pt",
+    0.07
+   ],
+   "ok": true
+  },
+  {
+   "line": "e13",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich muss heute Suppe kochen. Ich möchte heute Suppe kochen.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e14",
+   "part": 0,
+   "lang": "sw",
+   "text": "Sasa tuangalie maumbo. Vitenzi saidizi vinne hubadilisha irabu unapozungumza kujihusu, kumhusu mtu unayeongea naye, au kuhusu mtu mwingine mmoja:",
+   "want": 0.8,
+   "top_other": [
+    "sn",
+    0.09
+   ],
+   "ok": true
+  },
+  {
+   "line": "e14",
+   "part": 1,
+   "lang": "de",
+   "text": "können, müssen, dürfen und wollen.",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 0,
+   "lang": "sw",
+   "text": "Kwa hiyo",
+   "want": 0.0,
+   "top_other": [
+    "pt",
+    0.7
+   ],
+   "ok": false
+  },
+  {
+   "line": "e15",
+   "part": 1,
+   "lang": "de",
+   "text": "wir können",
+   "want": 0.91,
+   "top_other": [
+    "en",
+    0.04
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 2,
+   "lang": "sw",
+   "text": "inakuwa",
+   "want": 0.0,
+   "top_other": [
+    "pt",
+    0.4
+   ],
+   "ok": false
+  },
+  {
+   "line": "e15",
+   "part": 3,
+   "lang": "de",
+   "text": "ich kann",
+   "want": 0.95,
+   "top_other": [
+    "en",
+    0.04
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 4,
+   "lang": "sw",
+   "text": ", na pia",
+   "want": 0.0,
+   "top_other": [
+    "pl",
+    0.17
+   ],
+   "ok": false
+  },
+  {
+   "line": "e15",
+   "part": 5,
+   "lang": "de",
+   "text": "wir müssen",
+   "want": 0.97,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 6,
+   "lang": "sw",
+   "text": "inakuwa",
+   "want": 0.01,
+   "top_other": [
+    "it",
+    0.22
+   ],
+   "ok": false
+  },
+  {
+   "line": "e15",
+   "part": 7,
+   "lang": "de",
+   "text": "ich muss",
+   "want": 0.89,
+   "top_other": [
+    "en",
+    0.06
+   ],
+   "ok": true
+  },
+  {
+   "line": "e15",
+   "part": 8,
+   "lang": "sw",
+   "text": ". Hali ni hiyo hiyo kwa",
+   "want": 0.18,
+   "top_other": [
+    "zh",
+    0.19
+   ],
+   "ok": false
+  },
+  {
+   "line": "e15",
+   "part": 9,
+   "lang": "de",
+   "text": "ich darf und ich will.",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 0,
+   "lang": "sw",
+   "text": "Umesikia?",
+   "want": 0.0,
+   "top_other": [
+    "pt",
+    0.66
+   ],
+   "ok": false
+  },
+  {
+   "line": "e16",
+   "part": 1,
+   "lang": "de",
+   "text": "Wir können",
+   "want": 0.96,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 2,
+   "lang": "sw",
+   "text": ". Katika wingi, irabu ya asili inarudi:",
+   "want": 0.96,
+   "top_other": [
+    "so",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e16",
+   "part": 3,
+   "lang": "de",
+   "text": "wir können, ihr könnt, sie können.",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 0,
+   "lang": "sw",
+   "text": "Na viwili kati yake havibadilishi irabu kamwe – hiyo ni habari njema kwako:",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 1,
+   "lang": "de",
+   "text": "ich soll, wir sollen",
+   "want": 0.96,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e17",
+   "part": 2,
+   "lang": "sw",
+   "text": ", na pia",
+   "want": 0.0,
+   "top_other": [
+    "fr",
+    0.5
+   ],
+   "ok": false
+  },
+  {
+   "line": "e17",
+   "part": 3,
+   "lang": "de",
+   "text": "ich möchte, wir möchten.",
+   "want": 0.96,
+   "top_other": [
+    "en",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 0,
+   "lang": "sw",
+   "text": "Hapa kuna kitu rahisi. Ukizungumza kujihusu au kuhusu mtu mwingine mmoja, hakuna kiishio chochote:",
+   "want": 0.96,
+   "top_other": [
+    "sn",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 1,
+   "lang": "de",
+   "text": "ich kann, er kann",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 2,
+   "lang": "sw",
+   "text": ". Kwa Kiswahili tunabadilisha mwanzo wa kitenzi: ninaweza, anaweza. Kwa Kijerumani hakuna kinachobadilika:",
+   "want": 0.95,
+   "top_other": [
+    "ar",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e18",
+   "part": 3,
+   "lang": "de",
+   "text": "ich kann, sie kann.",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 0,
+   "lang": "sw",
+   "text": "Viishio vinakuja tu na wewe,",
+   "want": 0.04,
+   "top_other": [
+    "sq",
+    0.25
+   ],
+   "ok": false
+  },
+  {
+   "line": "e19",
+   "part": 1,
+   "lang": "de",
+   "text": "du kannst",
+   "want": 0.92,
+   "top_other": [
+    "en",
+    0.04
+   ],
+   "ok": true
+  },
+  {
+   "line": "e19",
+   "part": 2,
+   "lang": "sw",
+   "text": ", na nyinyi,",
+   "want": 0.0,
+   "top_other": [
+    "ru",
+    0.49
+   ],
+   "ok": false
+  },
+  {
+   "line": "e19",
+   "part": 3,
+   "lang": "de",
+   "text": "ihr könnt.",
+   "want": 0.94,
+   "top_other": [
+    "en",
+    0.04
+   ],
+   "ok": true
+  },
+  {
+   "line": "e20",
+   "part": 0,
+   "lang": "sw",
+   "text": "Hili hapa jedwali zima mahali pamoja. Chukua muda kidogo kuliangalia.",
+   "want": 0.97,
+   "top_other": [
+    "yo",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e21",
+   "part": 0,
+   "lang": "sw",
+   "text": "Utaliona hili kwenye mabango kote Ujerumani.",
+   "want": 0.73,
+   "top_other": [
+    "it",
+    0.03
+   ],
+   "ok": true
+  },
+  {
+   "line": "e21",
+   "part": 1,
+   "lang": "de",
+   "text": "Man darf, man muss",
+   "want": 0.95,
+   "top_other": [
+    "en",
+    0.04
+   ],
+   "ok": true
+  },
+  {
+   "line": "e21",
+   "part": 2,
+   "lang": "sw",
+   "text": ". Linamaanisha watu kwa jumla, kama tunavyosema: hairuhusiwi kuvuta sigara hapa. Na umbo lake ni sawa na la yeye:",
+   "want": 0.85,
+   "top_other": [
+    "am",
+    0.04
+   ],
+   "ok": true
+  },
+  {
+   "line": "e21",
+   "part": 3,
+   "lang": "de",
+   "text": "er darf, man darf.",
+   "want": 0.81,
+   "top_other": [
+    "en",
+    0.16
+   ],
+   "ok": true
+  },
+  {
+   "line": "e22",
+   "part": 0,
+   "lang": "sw",
+   "text": "Kuuliza swali la ndiyo au hapana, kitenzi saidizi kinaruka hadi mbele kabisa, na Infinitiv bado inasubiri mwishoni:",
+   "want": 0.98,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e22",
+   "part": 1,
+   "lang": "de",
+   "text": "Soll ich das Fenster aufmachen?",
+   "want": 1.0,
+   "top_other": [
+    "en",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e22",
+   "part": 2,
+   "lang": "sw",
+   "text": "Kwa Kiswahili hatubadilishi mpangilio, tunabadilisha sauti tu: nifungue dirisha?",
+   "want": 0.99,
+   "top_other": [
+    "yo",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e23",
+   "part": 0,
+   "lang": "sw",
+   "text": "Kukiwa na neno la swali kama",
+   "want": 0.05,
+   "top_other": [
+    "it",
+    0.84
+   ],
+   "ok": false
+  },
+  {
+   "line": "e23",
+   "part": 1,
+   "lang": "de",
+   "text": "wann, wo oder was",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e23",
+   "part": 2,
+   "lang": "sw",
+   "text": ", neno la swali linakuja kwanza, na kitenzi saidizi kinarudi nafasi ya pili:",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e23",
+   "part": 3,
+   "lang": "de",
+   "text": "Wann können wir essen?",
+   "want": 0.99,
+   "top_other": [
+    "en",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e24",
+   "part": 0,
+   "lang": "sw",
+   "text": "Tufunge kwa hatua tatu. Moja: kitenzi saidizi nafasi ya pili, Infinitiv mwishoni. Mbili: ukizungumza kujihusu au kuhusu mtu mwingine mmoja, mara nyingi kuna irabu mpya, na kamwe hakuna kiishio. Tatu: katika swali la ndiyo au hapana, kitenzi saidizi kinakuja kwanza.",
+   "want": 0.98,
+   "top_other": [
+    "sn",
+    0.01
+   ],
+   "ok": true
+  },
+  {
+   "line": "e25",
+   "part": 0,
+   "lang": "sw",
+   "text": "Kabla hujaanza mazoezi, sema sentensi moja kuhusu siku yako, kwa sauti. Unataka kufanya nini leo?",
+   "want": 0.99,
+   "top_other": [
+    "sn",
+    0.0
+   ],
+   "ok": true
+  },
+  {
+   "line": "e25",
+   "part": 1,
+   "lang": "de",
+   "text": "Ich will heute",
+   "want": 0.95,
+   "top_other": [
+    "en",
+    0.02
+   ],
+   "ok": true
+  },
+  {
+   "line": "e25",
+   "part": 2,
+   "lang": "sw",
+   "text": ", na kisha mpango wako, mwishoni. Sasa ni zamu yako: jenga kibano!",
+   "want": 0.77,
+   "top_other": [
+    "sn",
+    0.07
+   ],
+   "ok": true
+  }
+ ],
+ "failed": [
+  {
+   "clip": "audio/e03.mp3",
+   "part": 2,
+   "line": "e03",
+   "lang": "sw",
+   "text": "kinakaa mbele, na kucheza,",
+   "want": 0.08,
+   "top_other": [
+    "it",
+    0.83
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e05.mp3",
+   "part": 2,
+   "line": "e05",
+   "lang": "sw",
+   "text": "ni ninaweza.",
+   "want": 0.0,
+   "top_other": [
+    "pt",
+    0.41
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e05.mp3",
+   "part": 4,
+   "line": "e05",
+   "lang": "sw",
+   "text": "ni lazima nifanye.",
+   "want": 0.01,
+   "top_other": [
+    "hr",
+    0.38
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e05.mp3",
+   "part": 6,
+   "line": "e05",
+   "lang": "sw",
+   "text": "ni nimeruhusiwa.",
+   "want": 0.01,
+   "top_other": [
+    "sl",
+    0.29
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e05.mp3",
+   "part": 12,
+   "line": "e05",
+   "lang": "sw",
+   "text": "ni ningependa. Hiyo ndiyo ya adabu.",
+   "want": 0.32,
+   "top_other": [
+    "sn",
+    0.26
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e06.mp3",
+   "part": 2,
+   "line": "e06",
+   "lang": "sw",
+   "text": ". Kwenye bango:",
+   "want": 0.0,
+   "top_other": [
+    "pl",
+    0.53
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e09.mp3",
+   "part": 2,
+   "line": "e09",
+   "lang": "sw",
+   "text": ", kiko nafasi ya pili.",
+   "want": 0.27,
+   "top_other": [
+    "it",
+    0.64
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e15.mp3",
+   "part": 0,
+   "line": "e15",
+   "lang": "sw",
+   "text": "Kwa hiyo",
+   "want": 0.0,
+   "top_other": [
+    "pt",
+    0.7
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e15.mp3",
+   "part": 2,
+   "line": "e15",
+   "lang": "sw",
+   "text": "inakuwa",
+   "want": 0.0,
+   "top_other": [
+    "pt",
+    0.4
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e15.mp3",
+   "part": 4,
+   "line": "e15",
+   "lang": "sw",
+   "text": ", na pia",
+   "want": 0.0,
+   "top_other": [
+    "pl",
+    0.17
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e15.mp3",
+   "part": 6,
+   "line": "e15",
+   "lang": "sw",
+   "text": "inakuwa",
+   "want": 0.01,
+   "top_other": [
+    "it",
+    0.22
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e15.mp3",
+   "part": 8,
+   "line": "e15",
+   "lang": "sw",
+   "text": ". Hali ni hiyo hiyo kwa",
+   "want": 0.18,
+   "top_other": [
+    "zh",
+    0.19
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e16.mp3",
+   "part": 0,
+   "line": "e16",
+   "lang": "sw",
+   "text": "Umesikia?",
+   "want": 0.0,
+   "top_other": [
+    "pt",
+    0.66
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e17.mp3",
+   "part": 2,
+   "line": "e17",
+   "lang": "sw",
+   "text": ", na pia",
+   "want": 0.0,
+   "top_other": [
+    "fr",
+    0.5
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e19.mp3",
+   "part": 0,
+   "line": "e19",
+   "lang": "sw",
+   "text": "Viishio vinakuja tu na wewe,",
+   "want": 0.04,
+   "top_other": [
+    "sq",
+    0.25
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e19.mp3",
+   "part": 2,
+   "line": "e19",
+   "lang": "sw",
+   "text": ", na nyinyi,",
+   "want": 0.0,
+   "top_other": [
+    "ru",
+    0.49
+   ],
+   "ok": false
+  },
+  {
+   "clip": "audio/e23.mp3",
+   "part": 0,
+   "line": "e23",
+   "lang": "sw",
+   "text": "Kukiwa na neno la swali kama",
+   "want": 0.05,
+   "top_other": [
+    "it",
+    0.84
+   ],
+   "ok": false
+  }
+ ]
+}

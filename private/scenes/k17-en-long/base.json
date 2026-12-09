@@ -1,0 +1,828 @@
+{
+ "chapter": 17,
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "Max is playing on the meadow. And here comes a dog!",
+   "audio": "audio/e01.mp3",
+   "hash": "9d57352245e04b40"
+  },
+  "m01": {
+   "who": "max",
+   "text": "Oh! Ich sehe {a:den Hund}!",
+   "audio": "audio/m01.mp3",
+   "hash": "083720532d4e538c",
+   "en": "Oh! I see the dog!"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "{de:Max sieht den Hund}. Who sees? Max – he is the subject, in the nominative. Whom does Max see? The dog – {de:den Hund} – is the object, in the accusative.",
+   "audio": "audio/e02.mp3",
+   "hash": "81f0875e780ece5d"
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "In the accusative, only one article changes: the masculine one.",
+   "audio": "audio/e03.mp3",
+   "hash": "78cf3b0d59aae814"
+  },
+  "m02": {
+   "who": "max",
+   "text": "Ich sehe {a:den Hund} …",
+   "audio": "audio/m02.mp3",
+   "hash": "1bfd48d75520cae9",
+   "en": "I see the dog …"
+  },
+  "m03": {
+   "who": "max",
+   "text": "… {a:das Lamm} …",
+   "audio": "audio/m03.mp3",
+   "hash": "795ba1b58f961b55",
+   "en": "… the lamb …"
+  },
+  "m04": {
+   "who": "max",
+   "text": "… {a:die Katze} …",
+   "audio": "audio/m04.mp3",
+   "hash": "7bb6a0a0d712e867",
+   "en": "… the cat …"
+  },
+  "m05": {
+   "who": "max",
+   "text": "… und {a:die Vögel}!",
+   "audio": "audio/m05.mp3",
+   "hash": "11b0bb1bad5d8942",
+   "en": "… and the birds!"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "{de:der Hund} becomes {de:den Hund}. {de:das Lamm, die Katze, die Vögel} stay the same. In the same way, {de:ein Hund} becomes {de:einen Hund}, {de:kein Hund} becomes {de:keinen Hund}, and {de:mein Hund} becomes {de:meinen Hund}.",
+   "audio": "audio/e04.mp3",
+   "hash": "ce1b4061527d5736"
+  },
+  "m06": {
+   "who": "max",
+   "text": "Hol den Ball!",
+   "audio": "audio/m06.mp3",
+   "hash": "e93c5e74ac578730",
+   "en": "Fetch the ball!"
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "{de:Der Hund jagt den Ball} – the dog chases the ball.",
+   "audio": "audio/e05.mp3",
+   "hash": "4a4e6ce573fe256e"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "Now the ball comes first: {de:Den Ball jagt der Hund}. Who is chasing? Still the dog!",
+   "audio": "audio/e06.mp3",
+   "hash": "319d81b1d1292a74"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "But now: {de:Der Ball jagt den Hund} – the ball chases the dog!",
+   "audio": "audio/e07.mp3",
+   "hash": "01854c6e5d7f85ef"
+  },
+  "m07": {
+   "who": "max",
+   "text": "Hahaha! Der Ball jagt den Hund!",
+   "audio": "audio/m07.mp3",
+   "hash": "dd8d3ac3857e5d70",
+   "en": "Hahaha! The ball is chasing the dog!"
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "With masculine nouns, the article tells you who does what – not the position in the sentence.",
+   "audio": "audio/e08.mp3",
+   "hash": "98268f1d133a1211"
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "For people, you ask {de:Wer sieht den Hund?} for the subject, and {de:Wen sieht der Hund?} for the object.",
+   "audio": "audio/e09.mp3",
+   "hash": "1f27369107f2e14e"
+  },
+  "m08": {
+   "who": "max",
+   "text": "Wen sieht der Hund? Mich!",
+   "audio": "audio/m08.mp3",
+   "hash": "dfd6d3698ed854a3",
+   "en": "Whom does the dog see? Me!"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "For things, you always ask with what: {de:Was hat der Hund?}",
+   "audio": "audio/e10.mp3",
+   "hash": "69b62f6c6f82b8bd"
+  },
+  "m09": {
+   "who": "max",
+   "text": "Was hat der Hund? {a:Den Ball}!",
+   "audio": "audio/m09.mp3",
+   "hash": "69b90103f72c557f",
+   "en": "What has the dog got? The ball!"
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "Accusative? Just check the masculine. Now it's your turn: let the animals play!",
+   "audio": "audio/e11.mp3",
+   "hash": "cc89f029c47efd9a"
+  },
+  "p01": {
+   "who": "max",
+   "text": "Jetzt du! Die Tiere machen genau, was dein Satz sagt.",
+   "audio": "audio/p01.mp3",
+   "hash": "c0030c97df547368",
+   "en": "Your turn! The animals do exactly what your sentence says."
+  },
+  "p02": {
+   "who": "max",
+   "text": "Ich packe meinen Rucksack. Hilfst du mir?",
+   "audio": "audio/p02.mp3",
+   "hash": "015a723df0e47778",
+   "en": "I'm packing my backpack. Will you help me?"
+  },
+  "p03": {
+   "who": "max",
+   "text": "Hast du keinen Kalender?",
+   "audio": "audio/p03.mp3",
+   "hash": "05001c053c78357a",
+   "en": "Don't you have a calendar?"
+  },
+  "p04": {
+   "who": "max",
+   "text": "Hast du keine Brille?",
+   "audio": "audio/p04.mp3",
+   "hash": "79e7cad3b2b4506e",
+   "en": "Don't you have glasses?"
+  },
+  "p05": {
+   "who": "max",
+   "text": "Hast du kein Wörterbuch?",
+   "audio": "audio/p05.mp3",
+   "hash": "40710f863e3fc2da",
+   "en": "Don't you have a dictionary?"
+  },
+  "p06": {
+   "who": "max",
+   "text": "Danke! Das war super!",
+   "audio": "audio/p06.mp3",
+   "hash": "ece90008df5fcbab",
+   "en": "Thanks! That was great!"
+  },
+  "r01": {
+   "who": "max",
+   "text": "Super!",
+   "audio": "audio/r01.mp3",
+   "hash": "07dc6ac8262f1d3b",
+   "en": "Super!"
+  },
+  "r02": {
+   "who": "max",
+   "text": "Genau!",
+   "audio": "audio/r02.mp3",
+   "hash": "2e168802900fc55c",
+   "en": "Exactly!"
+  },
+  "r03": {
+   "who": "max",
+   "text": "Ha! Das ist lustig – aber falsch!",
+   "audio": "audio/r03.mp3",
+   "hash": "db9a32e1528ccbb1",
+   "en": "Ha! That's funny – but wrong!"
+  },
+  "r04": {
+   "who": "max",
+   "text": "Hm?",
+   "audio": "audio/r04.mp3",
+   "hash": "593f572d8f2a57d1",
+   "en": "Hm?"
+  }
+ },
+ "strips": {
+  "s1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "sehe",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "s2": [
+   [
+    "Max",
+    "n"
+   ],
+   [
+    "sieht",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "s3": [
+   [
+    "Der Hund",
+    "n",
+    "hund"
+   ],
+   [
+    "jagt",
+    "v"
+   ],
+   [
+    "den Ball",
+    "a",
+    "ball"
+   ]
+  ],
+  "s4": [
+   [
+    "Den Ball",
+    "a",
+    "ball"
+   ],
+   [
+    "jagt",
+    "v"
+   ],
+   [
+    "der Hund",
+    "n",
+    "hund"
+   ]
+  ],
+  "s5": [
+   [
+    "Der Ball",
+    "n",
+    "ball"
+   ],
+   [
+    "jagt",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "s6": [
+   [
+    "Wen",
+    "a"
+   ],
+   [
+    "sieht",
+    "v"
+   ],
+   [
+    "der Hund",
+    "n",
+    "hund"
+   ]
+  ],
+  "s7": [
+   [
+    "Was",
+    "a"
+   ],
+   [
+    "hat",
+    "v"
+   ],
+   [
+    "der Hund",
+    "n",
+    "hund"
+   ]
+  ]
+ },
+ "lamps": [
+  [
+   "masculine",
+   "der",
+   "den"
+  ],
+  [
+   "neuter",
+   "das",
+   "das"
+  ],
+  [
+   "feminine",
+   "die",
+   "die"
+  ],
+  [
+   "plural",
+   "die",
+   "die"
+  ]
+ ],
+ "cards": {
+  "merkTitle": "Remember",
+  "merk": "Accusative? Only the masculine changes: der → {a:den}, ein → {a:einen}, kein → {a:keinen}, mein → {a:meinen}.",
+  "nur": "nur maskulin: der → {a:den}",
+  "ein": "ein → {a:einen} · kein → {a:keinen} · mein → {a:meinen}",
+  "wer": "Wer? → {n:Subjekt} (Person)",
+  "wen": "Wen? → {a:Objekt} (Person)",
+  "was": "Was? → Sache"
+ },
+ "names": {
+  "dog": {
+   "n": "der Hund",
+   "a": "den Hund"
+  },
+  "ball": {
+   "n": "der Ball",
+   "a": "den Ball"
+  },
+  "cat": {
+   "n": "die Katze",
+   "a": "die Katze"
+  }
+ },
+ "why": {
+  "v_2": "The verb goes in position 2.",
+  "two_n": "Two nominatives – who is chasing whom? Only one can be the subject.",
+  "no_n": "No nominative – who is chasing? One animal needs der or die.",
+  "same": "An animal doesn't chase itself.",
+  "folge": "Your sentence says: {n} jagt {a}. Check the articles!",
+  "form": "Masculine in the accusative: der → den. das and die stay the same.",
+  "caps": "Almost! Check the capital and small letters.",
+  "type": "Look at the noun: masculine, neuter, feminine or plural?",
+  "first": "Start with the capitalised word – that's the task."
+ },
+ "parts": {
+  "regie": "Build the sentence. The animals do exactly what your sentence says!",
+  "choice": "Fill in the accusative article: den, das or die.",
+  "type": "Answer with Doch. Write only the article and the noun."
+ },
+ "practice": [
+  {
+   "part": "regie",
+   "kind": "regie",
+   "src": "film",
+   "cue": "Make the dog chase the ball!",
+   "want": [
+    "dog",
+    "ball"
+   ],
+   "slots": 3,
+   "tiles": [
+    {
+     "w": "der Hund",
+     "who": "dog",
+     "c": "n"
+    },
+    {
+     "w": "den Hund",
+     "who": "dog",
+     "c": "a"
+    },
+    {
+     "w": "der Ball",
+     "who": "ball",
+     "c": "n"
+    },
+    {
+     "w": "den Ball",
+     "who": "ball",
+     "c": "a"
+    },
+    {
+     "w": "jagt",
+     "v": 1
+    }
+   ],
+   "ok": [
+    "Der Hund jagt den Ball"
+   ]
+  },
+  {
+   "part": "regie",
+   "kind": "regie",
+   "src": "film",
+   "cue": "Make the cat chase the dog!",
+   "want": [
+    "cat",
+    "dog"
+   ],
+   "slots": 3,
+   "tiles": [
+    {
+     "w": "die Katze",
+     "who": "cat",
+     "c": "?"
+    },
+    {
+     "w": "der Hund",
+     "who": "dog",
+     "c": "n"
+    },
+    {
+     "w": "den Hund",
+     "who": "dog",
+     "c": "a"
+    },
+    {
+     "w": "jagt",
+     "v": 1
+    }
+   ],
+   "ok": [
+    "Die Katze jagt den Hund"
+   ]
+  },
+  {
+   "part": "regie",
+   "kind": "regie",
+   "src": "film",
+   "cue": "Make the dog chase the cat – but start with „Die Katze“!",
+   "want": [
+    "dog",
+    "cat"
+   ],
+   "slots": 3,
+   "first": 0,
+   "tiles": [
+    {
+     "w": "Die Katze",
+     "who": "cat",
+     "c": "?"
+    },
+    {
+     "w": "der Hund",
+     "who": "dog",
+     "c": "n"
+    },
+    {
+     "w": "den Hund",
+     "who": "dog",
+     "c": "a"
+    },
+    {
+     "w": "jagt",
+     "v": 1
+    }
+   ],
+   "ok": [
+    "Die Katze jagt der Hund"
+   ]
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.1",
+   "thing": "schlafsack",
+   "q": "Max packt ___ Schlafsack ein. (der)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 0,
+   "why": {
+    "1": "das goes with neuter nouns. Schlafsack is masculine: der → den.",
+    "2": "die goes with feminine and plural. Schlafsack is masculine: der → den."
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.1",
+   "thing": "zelt",
+   "q": "Max packt ___ Zelt ein. (das)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 1,
+   "why": {
+    "0": "Only masculine becomes den. Zelt is neuter: das stays das.",
+    "2": "Zelt is neuter: das stays das."
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.1",
+   "thing": "taschenlampe",
+   "q": "Er nimmt auch ___ Taschenlampe mit. (die)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 2,
+   "why": {
+    "0": "Only masculine becomes den. Taschenlampe is feminine: die stays die.",
+    "1": "Taschenlampe is feminine: die stays die."
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.2",
+   "thing": "schuhe",
+   "q": "Dann packt er ___ Wanderschuhe ein. (Pl.)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 2,
+   "why": {
+    "0": "Plural: die stays die – in the accusative too.",
+    "1": "Plural: die stays die."
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.1",
+   "ask": "p03",
+   "pre": "Doch, ich habe",
+   "ok": [
+    "einen Kalender"
+   ],
+   "end": ".",
+   "chips": [
+    "ein",
+    "einen",
+    "eine",
+    "Kalender"
+   ],
+   "bad": {
+    "ein Kalender": "Kalender is masculine: ein → einen.",
+    "keinen Kalender": "Doch means: I do have one! No kein."
+   },
+   "hint": "masculine: ein → {a:einen}"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.3",
+   "ask": "p04",
+   "pre": "Doch, ich habe",
+   "ok": [
+    "eine Brille"
+   ],
+   "end": ".",
+   "chips": [
+    "ein",
+    "einen",
+    "eine",
+    "Brille"
+   ],
+   "bad": {
+    "einen Brille": "Brille is feminine: eine stays eine.",
+    "ein Brille": "Brille is feminine: eine Brille."
+   },
+   "hint": "feminine: {a:eine} stays eine"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.7",
+   "ask": "p05",
+   "pre": "Doch, ich habe",
+   "ok": [
+    "ein Wörterbuch"
+   ],
+   "end": ".",
+   "chips": [
+    "ein",
+    "einen",
+    "eine",
+    "Wörterbuch"
+   ],
+   "bad": {
+    "einen Wörterbuch": "Wörterbuch is neuter: ein stays ein.",
+    "eine Wörterbuch": "Wörterbuch is neuter: ein Wörterbuch."
+   },
+   "hint": "neuter: {a:ein} stays ein"
+  }
+ ],
+ "boards": {
+  "e02": {
+   "items": [
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "Who sees",
+       "mark": "Max",
+       "label": "Wer? who · subject"
+      },
+      {
+       "at": "Whom does",
+       "mark": "hund",
+       "label": "Wen? whom · object"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "Accusative: only masculine changes",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "der",
+        "→ {a:den}"
+       ],
+       "at": "der Hund becomes"
+      },
+      {
+       "c": [
+        "das · die · die",
+        "stay the same"
+       ],
+       "at": "das Lamm"
+      },
+      {
+       "c": [
+        "ein",
+        "→ {a:einen}"
+       ],
+       "at": "ein Hund becomes"
+      },
+      {
+       "c": [
+        "kein",
+        "→ {a:keinen}"
+       ],
+       "at": "kein Hund becomes"
+      },
+      {
+       "c": [
+        "mein",
+        "→ {a:meinen}"
+       ],
+       "at": "mein Hund becomes"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "items": [
+    {
+     "strip": "s3",
+     "steps": [
+      {
+       "at": "Hund",
+       "mark": "hund",
+       "label": "subject"
+      },
+      {
+       "at": "Ball",
+       "mark": "ball",
+       "label": "object"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "items": [
+    {
+     "strip": "s4",
+     "steps": [
+      {
+       "at": "Den Ball",
+       "mark": "ball",
+       "label": "object · first"
+      },
+      {
+       "at": "Who is chasing",
+       "mark": "hund",
+       "label": "subject · chases"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "items": [
+    {
+     "strip": "s5",
+     "steps": [
+      {
+       "at": "Der Ball",
+       "mark": "ball",
+       "label": "subject"
+      },
+      {
+       "at": "den Hund",
+       "mark": "hund",
+       "label": "object"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "The article shows who chases",
+   "items": [
+    {
+     "strip": "s3",
+     "steps": [
+      {
+       "at": "article",
+       "mark": "hund",
+       "label": "der = subject"
+      }
+     ]
+    },
+    {
+     "strip": "s4",
+     "steps": [
+      {
+       "at": "not the position",
+       "mark": "hund",
+       "label": "der = subject"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Wer? = who → subject",
+       "at": "Wer sieht",
+       "c": "n"
+      },
+      {
+       "t": "Wen? = whom → object",
+       "at": "Wen sieht",
+       "c": "a"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Wer? = who → subject",
+       "c": "n"
+      },
+      {
+       "t": "Wen? = whom → object",
+       "c": "a"
+      },
+      {
+       "t": "Was? = what → a thing",
+       "at": "Was hat"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "Remember",
+   "items": [
+    {
+     "strip": "s3",
+     "steps": [
+      {
+       "at": "masculine",
+       "mark": "ball",
+       "label": "der → den"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "level": "A1",
+ "title": "Who chases whom? (bilingual)",
+ "start": {
+  "title": "Who chases whom?",
+  "text": "The accusative, explained in English with German examples: Max, a dog and a ball show who does what. Then you let the animals play."
+ }
+}

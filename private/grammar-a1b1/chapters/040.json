@@ -1,0 +1,154 @@
+{
+  "n": 40, "level": "A2",
+  "title": "Adjektivendungen im Nominativ und Akkusativ",
+  "kicker": "ein warmer Mantel, den warmen Mantel",
+  "intro": "Steht ein Adjektiv <b>vor</b> dem Nomen, bekommt es eine Endung – mindestens <b>-e</b>. Welche Endung? Das zeigt das <b>Signal</b>: Steht es schon am Artikel (der, das, den), reicht -e oder -en. Fehlt es am Artikel (ein), trägt das Adjektiv das Signal: ein warm<b>er</b> Mantel.",
+  "hero": "Das ist ein rot{e:es} Auto – und das Auto ist rot.",
+  "lemmas": {"rotes": "rot", "warmer": "warm", "warmen": "warm", "neues": "neu", "neue": "neu", "bunten": "bunt", "bunte": "bunt"},
+  "understand": [
+    {"type": "cards", "title": "Mit oder ohne Endung?", "min": "14rem", "items": [
+      {"t": "rechts vom Nomen: keine Endung", "k": "f", "icon": "minus", "p": "Das Adjektiv steht nach sein, werden, finden … – also hinter dem Nomen.", "ex": "Der Mantel ist warm. Die Socken sind bunt. Ich finde das Hemd schön."},
+      {"t": "links vom Nomen: immer eine Endung", "k": "ac", "icon": "plus", "p": "Das Adjektiv steht zwischen Artikel und Nomen. Es hat immer mindestens ein -e.", "ex": "der warm{e:e} Mantel · ein warm{e:er} Mantel · bunt{e:e} Socken"}
+    ]},
+    {"type": "cards", "title": "Das Signal steht einmal", "min": "14rem", "items": [
+      {"t": "Signal am Artikel", "k": "n", "icon": "flag", "p": "der, das, die, den zeigen schon Genus und Kasus (r, s, e, n). Das Adjektiv bekommt nur -e oder -en.", "ex": "de{e:r} warme Mantel · da{e:s} neue Hemd · de{e:n} warmen Mantel"},
+      {"t": "Signal am Adjektiv", "k": "a", "icon": "flag", "p": "ein (maskulin Nominativ, neutral) und kein Artikel im Plural zeigen nichts. Dann trägt das Adjektiv das Signal.", "ex": "ein warm{e:er} Mantel · ein neu{e:es} Hemd · bunt{e:e} Socken"}
+    ], "foot": "Vergleiche: de<b>r</b> warme Mantel – ein warme<b>r</b> Mantel. Das r steht nur einmal: entweder am Artikel oder am Adjektiv."},
+    {"type": "grid", "title": "Die Endungen im Überblick", "head": ["", "maskulin", "neutral", "feminin", "Plural"], "rows": [
+      ["Nominativ", "der warm{e:e} Mantel", "das neu{e:e} Hemd", "die rot{e:e} Mütze", "die bunt{e:en} Socken"],
+      ["", "ein warm{e:er} Mantel", "ein neu{e:es} Hemd", "eine rot{e:e} Mütze", "– bunt{e:e} Socken"],
+      ["", "kein warm{e:er} Mantel", "kein neu{e:es} Hemd", "keine rot{e:e} Mütze", "keine bunt{e:en} Socken"],
+      ["Akkusativ", "den warm{e:en} Mantel", "das neu{e:e} Hemd", "die rot{e:e} Mütze", "die bunt{e:en} Socken"],
+      ["", "einen warm{e:en} Mantel", "ein neu{e:es} Hemd", "eine rot{e:e} Mütze", "– bunt{e:e} Socken"],
+      ["", "keinen warm{e:en} Mantel", "kein neu{e:es} Hemd", "keine rot{e:e} Mütze", "keine bunt{e:en} Socken"]
+    ], "hl": [3, 4, 5], "foot": "Neutral, feminin und Plural: Nominativ und Akkusativ sind gleich. Nur maskulin ändert sich im Akkusativ."},
+    {"type": "cards", "title": "Drei Regeln, die immer helfen", "min": "13rem", "items": [
+      {"t": "Akkusativ maskulin: -en", "k": "a", "icon": "circle-check", "p": "Nach den, einen, keinen, meinen … hat das Adjektiv immer -en.", "ex": "Ich suche {a:einen} warm{e:en} Mantel. Ich nehme {a:den} warm{e:en} Mantel."},
+      {"t": "Plural: -en oder -e", "k": "d", "icon": "circle-check", "p": "Mit Artikel (die, keine, meine …) -en. Ohne Artikel trägt das Adjektiv das Signal -e.", "ex": "die bunt{e:en} Socken · keine bunt{e:en} Socken · bunt{e:e} Socken"},
+      {"t": "mein, dein, sein, ihr, unser … wie kein", "k": "n", "icon": "circle-check", "p": "Possessivartikel haben dieselben Endungen wie kein.", "ex": "mein warm{e:er} Mantel · unser neu{e:es} Hemd · ihre bunt{e:en} Socken"}
+    ]},
+    {"type": "merk", "text": "Links vom Nomen: mindestens {e:-e}. Das Signal (r, s, e, n) steht {e:einmal} – am Artikel oder am Adjektiv."},
+    {"type": "note", "title": "Zwei Adjektive hintereinander", "text": "Beide bekommen dieselbe Endung: ein klein{e:es} grün{e:es} Auto · den lang{e:en} schwarz{e:en} Schal."},
+    {"type": "note", "title": "Besondere Adjektive", "text": "Manche verlieren ein e: teuer → ein {e:teures} Handy, dunkel → eine {e:dunkle} Jacke. hoch → ein {e:hoher} Turm (ohne c). Ohne Endung bleiben lila, rosa, prima: ein lila Kleid."},
+    {"type": "cards", "title": "Häufige Frage: Warum so viele Endungen?", "min": "16rem", "items": [
+      {"t": "Die Endung zeigt, was der Artikel nicht zeigt", "k": "b", "icon": "circle-help", "p": "Im Deutschen muss man Genus (der/das/die), Kasus und Singular/Plural sehen. Zeigt der Artikel das schon, bleibt das Adjektiv bei -e/-en. Zeigt der Artikel es nicht, übernimmt das Adjektiv die Aufgabe. So gibt es nur wenige echte Signal-Endungen: -er, -es, -e, -en.", "ex": "der → ein warm{e:er} · das → ein neu{e:es} · die (Plural) → bunt{e:e}"}
+    ], "foot": "Die Endungen im Dativ kommen in Kapitel 41. Wie der, ein und kein selbst in beiden Fällen aussehen, zeigt Kapitel 17."}
+  ],
+  "examples": [
+    "Das ist ein warm{e:er} Mantel.",
+    "Ich kaufe den warm{e:en} Mantel.",
+    "Die rot{e:e} Mütze gehört Amara.",
+    "Kato hat ein neu{e:es} Hemd.",
+    "Hast du keine bunt{e:en} Socken?",
+    "Wir suchen einen ruhig{e:en} Platz.",
+    "Unser Hotel ist ruhig."
+  ],
+  "exercises": [
+    {"id": "u1", "type": "fill", "title": "Ist das der …? – Ja, das ist ein …", "instr": "Nominativ: Ergänze die Endung – zuerst nach der/das/die, dann nach ein/eine oder ohne Artikel.",
+      "source": {"chapter": 40, "exercise": "1"},
+      "items": [
+        "• Ist das der freundlich[[e]] Trainer? • Ja, das ist ein freundlich[[er]] Trainer.",
+        "• Ist das die neu[[e]] Brille? • Ja, das ist eine neu[[e]] Brille.",
+        "• Ist das das schnell[[e]] Fahrrad? • Ja, das ist ein schnell[[es]] Fahrrad.",
+        "• Sind das die billig[[en]] Teller? • Ja, das sind billig[[e]] Teller.",
+        "• Ist das der lecker[[e]] Kuchen? • Ja, das ist ein lecker[[er]] Kuchen.",
+        "• Ist das das hell[[e]] Zimmer? • Ja, das ist ein hell[[es]] Zimmer.",
+        "• Sind das die laut[[en]] Nachbarn? • Ja, das sind laut[[e]] Nachbarn.",
+        "• Ist das die modern[[e]] Lampe? • Ja, das ist eine modern[[e]] Lampe.",
+        "• Ist das das ruhig[[e]] Hotel? • Ja, das ist ein ruhig[[es]] Hotel.",
+        "• Ist das der alt[[e]] Koffer? • Ja, das ist ein alt[[er]] Koffer."
+      ]},
+    {"id": "u2", "type": "fill", "title": "Wir brauchen … – Nimmst du …?", "instr": "Akkusativ: Ergänze die Endung – zuerst nach ein/eine oder ohne Artikel, dann nach den/das/die.",
+      "source": {"chapter": 40, "exercise": "2"},
+      "items": [
+        "• Wir brauchen einen weich[[en]] Teppich. • Nimmst du den weich[[en]] Teppich?",
+        "• Wir brauchen eine leicht[[e]] Pfanne. • Nimmst du die leicht[[e]] Pfanne?",
+        "• Wir brauchen ein breit[[es]] Bett. • Nimmst du das breit[[e]] Bett?",
+        "• Wir brauchen elegant[[e]] Gläser. • Nimmst du die elegant[[en]] Gläser?",
+        "• Wir brauchen einen billig[[en]] Toaster. • Nimmst du den billig[[en]] Toaster?",
+        "• Wir brauchen ein praktisch[[es]] Regal. • Nimmst du das praktisch[[e]] Regal?"
+      ]},
+    {"id": "u3", "type": "fill", "title": "Unsere Haustiere", "instr": "Ergänze die Endung. Hat das Adjektiv keine Endung (rechts vom Nomen), schreib einen Strich (-) oder lass die Lücke leer.",
+      "source": {"chapter": 40, "exercise": "3"},
+      "items": [
+        "Maskulin, Nominativ: Unser Hamster ist gar nicht schüchtern[[-|–|]]. Er ist ein neugierig[[er]] Hamster. Der neugierig[[e]] Hamster heißt Krümel. Jeden Abend läuft unser neugierig[[er]] Hamster durch die Küche.",
+        "Neutral, Nominativ: Das Pferd ist stark[[-|–|]]. Es ist ein braun[[es]] Pferd mit einem weißen Fleck. Das braun[[e]] Pferd frisst gern Karotten. Mein braun[[es]] Pferd heißt Fuchs.",
+        "Feminin, Nominativ: Die Schildkröte ist langsam[[-|–|]]. Eine langsam[[e]] Schildkröte kommt nie pünktlich. Die langsam[[e]] Schildkröte wohnt im Garten. Unsere langsam[[e]] Schildkröte ist schon 40 Jahre alt.",
+        "Plural, Nominativ: Die Fische sind bunt[[-|–|]]. Die bunt[[en]] Fische schwimmen im Aquarium. Bunt[[e]] Fische sind keine langweilig[[en]] Haustiere.",
+        "Akkusativ: Wir füttern den neugierig[[en]] Hamster, das braun[[e]] Pferd, die langsam[[e]] Schildkröte und die bunt[[en]] Fische. Viele Kinder wünschen sich einen neugierig[[en]] Hamster, ein braun[[es]] Pferd, eine langsam[[e]] Schildkröte oder bunt[[e]] Fische. Ich liebe meinen neugierig[[en]] Hamster, mein braun[[es]] Pferd, meine langsam[[e]] Schildkröte und meine bunt[[en]] Fische."
+      ]},
+    {"id": "u4", "type": "fill", "title": "Im Sportgeschäft", "instr": "Nominativ oder Akkusativ? Ergänze die Endung. Keine Endung? Schreib einen Strich (-) oder lass die Lücke leer.",
+      "source": {"chapter": 40, "exercise": "4"},
+      "items": [
+        "Kunde: Guten Tag, ich brauche einen warm[[en]] Pullover.",
+        "Verkäufer: Einen warm[[en]] Pullover? Wie gefällt Ihnen der dick[[e]] grau[[e]] Pullover hier?",
+        "Kunde: Hm, den dick[[en]] Pullover finde ich zu schwer. Haben Sie auch eine leicht[[e]] Jacke?",
+        "Verkäufer: Ja, die grün[[e]] Jacke hier ist sehr leicht[[-|–|]].",
+        "Kunde: Super, ich nehme die grün[[e]] Jacke. Und ich brauche noch ein bequem[[es]] T-Shirt.",
+        "Verkäufer: Wie finden Sie das schwarz[[e]] T-Shirt? – Kunde: Gut, aber ein weiß[[es]] T-Shirt wäre mir lieber.",
+        "Verkäufer: Brauchen Sie vielleicht auch neu[[e]] Laufschuhe? – Kunde: Ja! Ich probiere die blau[[en]] Laufschuhe an."
+      ]},
+    {"id": "u5", "type": "fill", "title": "Der neue Job", "instr": "Nominativ oder Akkusativ? Ergänze die Endung, wenn nötig. Keine Endung? Schreib einen Strich (-) oder lass die Lücke leer.",
+      "source": {"chapter": 40, "exercise": "5"},
+      "items": [
+        "Liebe Ronja, ich habe einen neu[[en]] Job!",
+        "Mein Büro ist hell[[-|–|]] und gar nicht laut.",
+        "Wir haben einen groß[[en]] Besprechungsraum, eine klein[[e]] Kantine und eine schön[[e]] Dachterrasse.",
+        "Mein Chef ist ein freundlich[[er]] Mann, und meine Kolleginnen sind nett[[-|–|]].",
+        "Nur der Kaffee ist ein echt[[es]] Problem: Die alt[[e]] Kaffeemaschine ist immer kaputt.",
+        "Wir wollen jetzt eine neu[[e]] Maschine kaufen. Viele Grüße, Samira"
+      ]},
+    {"id": "t1", "type": "type", "title": "Ja, das ist ein …", "instr": "Antworte mit ein/eine – oder ohne Artikel im Plural. Achte auf die Endung.",
+      "source": {"chapter": 40, "training": "Nominativ: der → ein"},
+      "items": [
+        {"q": "Ist das der freundliche Busfahrer?", "pre": "Ja, das ist", "end": ".", "ok": ["ein freundlicher Busfahrer"], "bad": ["ein freundliche Busfahrer", "ein freundlichen Busfahrer"], "spec": "drill 45 — mask. der -e → ein -er"},
+        {"q": "Ist das die neue Bäckerei?", "pre": "Ja, das ist", "end": ".", "ok": ["eine neue Bäckerei"], "bad": ["eine neuen Bäckerei", "ein neue Bäckerei"], "spec": "drill 45 — fem. die -e → eine -e"},
+        {"q": "Ist das das gemütliche Café?", "pre": "Ja, das ist", "end": ".", "ok": ["ein gemütliches Café"], "bad": ["ein gemütliche Café", "ein gemütlicher Café"], "spec": "drill 45 — neutr. das -e → ein -es"},
+        {"q": "Sind das die bequemen Turnschuhe?", "pre": "Ja, das sind", "end": ".", "ok": ["bequeme Turnschuhe"], "bad": ["bequemen Turnschuhe", "eine bequeme Turnschuhe"], "spec": "drill 45 — Pl. die -en → Ø -e"},
+        {"q": "Ist das der schnelle Zug?", "pre": "Ja, das ist", "end": ".", "ok": ["ein schneller Zug"], "bad": ["ein schnelle Zug", "ein schnelles Zug"], "spec": "drill 45 — mask."},
+        {"q": "Ist das das kleine Restaurant?", "pre": "Ja, das ist", "end": ".", "ok": ["ein kleines Restaurant"], "bad": ["ein kleine Restaurant", "ein kleiner Restaurant"], "spec": "drill 45 — neutr."},
+        {"q": "Sind das die netten Nachbarn?", "pre": "Ja, das sind", "end": ".", "ok": ["nette Nachbarn"], "bad": ["netten Nachbarn", "ein nette Nachbarn"], "spec": "drill 45 — Pl."},
+        {"q": "Ist das die berühmte Sängerin?", "pre": "Ja, das ist", "end": ".", "ok": ["eine berühmte Sängerin"], "bad": ["eine berühmten Sängerin", "ein berühmte Sängerin"], "spec": "drill 45 — fem."},
+        {"q": "Ist das der junge Arzt?", "pre": "Ja, das ist", "end": ".", "ok": ["ein junger Arzt"], "bad": ["ein junge Arzt", "ein jungen Arzt"], "spec": "drill 45 — mask."},
+        {"q": "Sind das die hilfsbereiten Kolleginnen?", "pre": "Ja, das sind", "end": ".", "ok": ["hilfsbereite Kolleginnen"], "bad": ["hilfsbereiten Kolleginnen"], "spec": "drill 45 — Pl."}
+      ]},
+    {"id": "t2", "type": "type", "title": "Nimmst du den …?", "instr": "Frag mit dem bestimmten Artikel im Akkusativ nach. Achte auf die Endung.",
+      "source": {"chapter": 40, "training": "Akkusativ: ein → den"},
+      "items": [
+        {"q": "Das ist ein warmer Pullover.", "pre": "Nimmst du", "end": "?", "ok": ["den warmen Pullover"], "bad": ["den warmer Pullover", "der warme Pullover", "den warme Pullover"], "spec": "drill 46 — mask. ein -er → den -en"},
+        {"q": "Das ist eine günstige Waschmaschine.", "pre": "Nimmst du", "end": "?", "ok": ["die günstige Waschmaschine"], "bad": ["die günstigen Waschmaschine"], "spec": "drill 46 — fem. → die -e"},
+        {"q": "Das ist ein scharfes Messer.", "pre": "Nimmst du", "end": "?", "ok": ["das scharfe Messer"], "bad": ["das scharfes Messer", "das scharfen Messer"], "spec": "drill 46 — neutr. ein -es → das -e"},
+        {"q": "Das sind bunte Handtücher.", "pre": "Nimmst du", "end": "?", "ok": ["die bunten Handtücher"], "bad": ["die bunte Handtücher"], "spec": "drill 46 — Pl. Ø -e → die -en"},
+        {"q": "Das ist ein leiser Staubsauger.", "pre": "Nimmst du", "end": "?", "ok": ["den leisen Staubsauger"], "bad": ["den leiser Staubsauger", "der leise Staubsauger"], "spec": "drill 46 — mask."},
+        {"q": "Das ist eine kleine Kamera.", "pre": "Nimmst du", "end": "?", "ok": ["die kleine Kamera"], "bad": ["die kleinen Kamera"], "spec": "drill 46 — fem."},
+        {"q": "Das ist ein modernes Handy.", "pre": "Nimmst du", "end": "?", "ok": ["das moderne Handy"], "bad": ["das modernes Handy"], "spec": "drill 46 — neutr."},
+        {"q": "Das sind gute Kopfhörer.", "pre": "Nimmst du", "end": "?", "ok": ["die guten Kopfhörer"], "bad": ["die gute Kopfhörer"], "spec": "drill 46 — Pl."},
+        {"q": "Das ist ein starker Mixer.", "pre": "Nimmst du", "end": "?", "ok": ["den starken Mixer"], "bad": ["den starker Mixer", "der starke Mixer"], "spec": "drill 46 — mask."},
+        {"q": "Das ist eine dicke Decke.", "pre": "Nimmst du", "end": "?", "ok": ["die dicke Decke"], "bad": ["die dicken Decke"], "spec": "drill 46 — fem."}
+      ]}
+  ],
+  "speak": {"title": "Im Laden", "intro": "Karten 1–10: Antworte mit ein/eine. Karten 11–20: Frag mit dem Artikel im Akkusativ nach.",
+    "items": [
+      {"cue": [["x", "message-circle", "Ist das der neue Kellner?"]], "say": "Ja, das ist ein neu{e:er} Kellner."},
+      {"cue": [["x", "message-circle", "Ist das die alte Kirche?"]], "say": "Ja, das ist eine alt{e:e} Kirche."},
+      {"cue": [["x", "message-circle", "Ist das das teure Auto?"]], "say": "Ja, das ist ein teur{e:es} Auto."},
+      {"cue": [["x", "message-circle", "Sind das die frischen Brötchen?"]], "say": "Ja, das sind frisch{e:e} Brötchen."},
+      {"cue": [["x", "message-circle", "Ist das der lustige Clown?"]], "say": "Ja, das ist ein lustig{e:er} Clown."},
+      {"cue": [["x", "message-circle", "Ist das das große Stadion?"]], "say": "Ja, das ist ein groß{e:es} Stadion."},
+      {"cue": [["x", "message-circle", "Ist das die schwere Kiste?"]], "say": "Ja, das ist eine schwer{e:e} Kiste."},
+      {"cue": [["x", "message-circle", "Sind das die süßen Katzen?"]], "say": "Ja, das sind süß{e:e} Katzen."},
+      {"cue": [["x", "message-circle", "Ist das der kalte Saft?"]], "say": "Ja, das ist ein kalt{e:er} Saft."},
+      {"cue": [["x", "message-circle", "Ist das das leere Glas?"]], "say": "Ja, das ist ein leer{e:es} Glas."},
+      {"cue": [["x", "message-circle", "Das ist ein runder Tisch."]], "say": "Nimmst du {a:den} rund{e:en} Tisch?"},
+      {"cue": [["x", "message-circle", "Das ist eine weiche Decke."]], "say": "Nimmst du {a:die} weich{e:e} Decke?"},
+      {"cue": [["x", "message-circle", "Das ist ein buntes Kissen."]], "say": "Nimmst du {a:das} bunt{e:e} Kissen?"},
+      {"cue": [["x", "message-circle", "Das sind billige Gläser."]], "say": "Nimmst du {a:die} billig{e:en} Gläser?"},
+      {"cue": [["x", "message-circle", "Das ist ein blauer Rucksack."]], "say": "Nimmst du {a:den} blau{e:en} Rucksack?"},
+      {"cue": [["x", "message-circle", "Das ist eine schicke Uhr."]], "say": "Nimmst du {a:die} schick{e:e} Uhr?"},
+      {"cue": [["x", "message-circle", "Das ist ein kleines Radio."]], "say": "Nimmst du {a:das} klein{e:e} Radio?"},
+      {"cue": [["x", "message-circle", "Das sind warme Handschuhe."]], "say": "Nimmst du {a:die} warm{e:en} Handschuhe?"},
+      {"cue": [["x", "message-circle", "Das ist ein grüner Schal."]], "say": "Nimmst du {a:den} grün{e:en} Schal?"},
+      {"cue": [["x", "message-circle", "Das ist eine helle Lampe."]], "say": "Nimmst du {a:die} hell{e:e} Lampe?"}
+    ]},
+  "source": {"chapter": 40, "concepts": ["e1", "e2", "e3", "e4", "e5", "e6", "e7", "e8", "e9", "e10"]}
+}

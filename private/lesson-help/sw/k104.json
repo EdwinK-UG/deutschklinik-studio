@@ -1,0 +1,33 @@
+{
+ "n": 104,
+ "lang": "sw",
+ "map": {
+  "Verben mit Präpositionen": "Vitenzi vyenye vihusishi",
+  "Nachschlagen und trainieren": "Rejelea na ujizoeze",
+  "Viele Verben haben eine feste Präposition. Lerne sie immer als Paket: <b>Verb + Präposition + Fall</b>. Nach Sachen fragst du mit <b>wo(r) + Präposition</b> (Worauf wartest du?), nach Personen mit <b>Präposition + wen/wem</b> (Auf wen wartest du?). Die Trainer bringen bei jedem „Neu“ andere Verben, bis die ganze Liste dran war.": "Vitenzi vingi vina kihusishi maalum kisichobadilika. Kila mara jifunze kama kifurushi kimoja: <b>kitenzi + kihusishi + kesi</b>. Kuuliza kuhusu vitu unatumia <b>wo(r) + kihusishi</b> (Worauf wartest du?), kuhusu watu <b>kihusishi + wen/wem</b> (Auf wen wartest du?). Mazoezi yanaleta vitenzi vingine kila unapobonyeza „Upya“, hadi orodha nzima imepitiwa.",
+  "Fragen": "Maswali",
+  "Die Antwort ohne Nomen: dar- + Präposition für Sachen (Ich warte darauf.), Präposition + Pronomen für Personen (Ich warte auf sie.). Mehr in Kapitel 58 und 59.": "Jibu bila nomino: dar- + kihusishi kwa vitu (Ich warte darauf.), kihusishi + kiwakilishi kwa watu (Ich warte auf sie.). Zaidi katika sura ya 58 na 59.",
+  "Sache": "Kitu",
+  "wo + Präposition, vor Vokal wor-": "wo + kihusishi, kabla ya irabu wor-",
+  "Person": "Mtu",
+  "Präposition + wen (Akkusativ) / wem (Dativ)": "kihusishi + wen (Akkusativ) / wem (Dativ)",
+  "Der Fall ist fest": "Kesi haibadiliki",
+  "Auch an, auf, in, über und vor haben bei diesen Verben immer denselben Fall – egal ob man „wo?“ oder „wohin?“ fragt: warten {a:auf + Akkusativ}, teilnehmen {d:an + Dativ}, Angst haben {d:vor + Dativ}. Oft wird die Präposition mit dem Artikel kurz: zu dem → {e:zum}, von dem → {e:vom}, an dem → {e:am}, zu der → {e:zur}, bei dem → {e:beim}.": "Hata an, auf, in, über na vor kwa vitenzi hivi vina kesi ileile kila mara – haijalishi kama unauliza „wo?“ au „wohin?“: warten {a:auf + Akkusativ}, teilnehmen {d:an + Dativ}, Angst haben {d:vor + Dativ}. Mara nyingi kihusishi kinafupishwa pamoja na kibainishi: zu dem → {e:zum}, von dem → {e:vom}, an dem → {e:am}, zu der → {e:zur}, bei dem → {e:beim}.",
+  "Ein Verb – zwei Präpositionen": "Kitenzi kimoja – vihusishi viwili",
+  "Manche Verben haben zwei Präpositionen mit verschiedener Bedeutung: sich freuen {a:auf} (etwas kommt noch) und sich freuen {a:über} (etwas ist schon da) · sprechen {d:mit} (die Person) und sprechen {a:über} (das Thema) · sich entschuldigen {d:bei} (die Person) und sich entschuldigen {a:für} (der Grund).": "Baadhi ya vitenzi vina vihusishi viwili vyenye maana tofauti: sich freuen {a:auf} (kitu bado kinakuja) na sich freuen {a:über} (kitu kipo tayari) · sprechen {d:mit} (mtu) na sprechen {a:über} (mada) · sich entschuldigen {d:bei} (mtu) na sich entschuldigen {a:für} (sababu).",
+  "Alle Verben mit Präposition": "Vitenzi vyote vyenye kihusishi",
+  "A = Akkusativ, D = Dativ. Tippe auf ein Verb, um es im Wörterbuch zu sehen.": "A = Akkusativ, D = Dativ. Gusa kitenzi ili ukione katika kamusi.",
+  "Verb": "Kitenzi",
+  "Präposition": "Kihusishi",
+  "Beispiel": "Mfano",
+  "Welche Präposition?": "Kihusishi kipi?",
+  "Wähle die feste Präposition. Bei „Neu“ kommen andere Verben.": "Chagua kihusishi maalum. Ukibonyeza „Upya“ vinakuja vitenzi vingine.",
+  "Akkusativ oder Dativ?": "Akkusativ au Dativ?",
+  "Welchen Fall hat die Präposition bei diesem Verb?": "Kihusishi kina kesi ipi kwa kitenzi hiki?",
+  "Im Satz": "Katika sentensi",
+  "Schreib die Präposition in die Lücke – manchmal mit Artikel (zum, am, beim, vom).": "Andika kihusishi katika nafasi iliyo wazi – wakati mwingine pamoja na kibainishi (zum, am, beim, vom).",
+  "Schreib das Fragewort: wo(r) + Präposition für Sachen, Präposition + wen/wem für Personen.": "Andika neno la swali: wo(r) + kihusishi kwa vitu, kihusishi + wen/wem kwa watu.",
+  "Lernkarten": "Kadi za kujifunzia",
+  "Sag Verb + Präposition + Fall – und einen Beispielsatz.": "Sema kitenzi + kihusishi + kesi – na sentensi ya mfano."
+ }
+}

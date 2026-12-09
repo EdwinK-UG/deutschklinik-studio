@@ -1,0 +1,1167 @@
+{
+ "n": 167,
+ "level": "B2",
+ "title": "Funktionsverbgefüge: Bauform, Stellung, Verneinung",
+ "kicker": "Der Stadtrat fasst einen Beschluss.",
+ "intro": "In einem Funktionsverbgefüge trägt das Nomen die Bedeutung, das Verb liefert nur die grammatische Form. Du lernst die Bauformen, ihren Platz im Satz und wie man sie richtig verneint.",
+ "hero": "Nach langer Diskussion hat das Team endlich eine Entscheidung getroffen.",
+ "scene": {
+  "kind": "token-path",
+  "bubble": "Der Stadtrat *fasst* morgen einen *Beschluss*.",
+  "label": "Das Nomen trägt die Bedeutung.",
+  "alt": "Der Satz Der Stadtrat fasst morgen einen Beschluss: Die Bedeutung steckt im Nomen Beschluss, das Verb fasst ist fast leer.",
+  "tokens": [
+   "der Stadtrat",
+   "fasst",
+   "morgen",
+   "einen Beschluss"
+  ]
+ },
+ "understand": [
+  {
+   "type": "cards",
+   "title": "Wer trägt die Bedeutung?",
+   "scene": {
+    "kind": "token-path",
+    "bubble": "eine *Wahl* treffen = wählen",
+    "label": "Nomen + schwaches Verb",
+    "alt": "Die Verbindung eine Wahl treffen bedeutet dasselbe wie wählen: Die Bedeutung liegt im Nomen Wahl.",
+    "tokens": [
+     "eine",
+     "Wahl",
+     "treffen",
+     "= wählen"
+    ]
+   },
+   "items": [
+    {
+     "t": "Nomen",
+     "k": "n",
+     "icon": "box",
+     "s": "trägt den Inhalt",
+     "ex": "eine {e:Wahl}"
+    },
+    {
+     "t": "Funktionsverb",
+     "k": "d",
+     "icon": "settings",
+     "s": "fast ohne eigene Bedeutung",
+     "ex": "{v:treffen}"
+    },
+    {
+     "t": "Funktionsverbgefüge",
+     "k": "ac",
+     "icon": "link",
+     "s": "zusammen eine feste Einheit",
+     "ex": "eine Wahl {v:treffen} ≈ wählen"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "Der Platz im Satz",
+   "head": [
+    "Position 1",
+    "Verb 1",
+    "Mittelfeld",
+    "Nomenteil direkt am Verb",
+    "Verb 2"
+   ],
+   "rows": [
+    [
+     "Die Mieter",
+     "wollen",
+     "die höhere Miete nicht",
+     "in Kauf",
+     "nehmen."
+    ],
+    [
+     "Die Firma",
+     "hat",
+     "den Fehler sofort",
+     "zur Sprache",
+     "gebracht."
+    ],
+    [
+     "Wir",
+     "müssen",
+     "bis Freitag",
+     "eine Entscheidung",
+     "treffen."
+    ]
+   ],
+   "foot": "Das Funktionsverb arbeitet nur für das Nomen. Der Nomenteil (oft mit Präposition) verhält sich wie eine feste Verbergänzung: Er steht ganz am Ende des Mittelfelds, direkt vor Verb 2 – wie die Ergänzungen im Kapitel zur Satzklammer. Zeitangaben, Adverbien und nicht stehen davor."
+  },
+  {
+   "type": "note",
+   "title": "Wo man Funktionsverbgefüge hört und liest",
+   "text": "Sehr häufig sind sie in formellen Texten: in Nachrichten und Zeitungsartikeln, in der Wissenschaft und in Briefen von Behörden. Einige gehören aber auch zur Alltagssprache: Bescheid geben, Kritik üben, Abschied nehmen, eine Pause machen, Freundschaft schließen, einen Rat geben."
+  },
+  {
+   "type": "grid",
+   "title": "Bauformen",
+   "head": [
+    "Bauform",
+    "Beispiele"
+   ],
+   "rows": [
+    [
+     "Präposition + Nomen + Verb (mit oder ohne Artikel)",
+     "zur Kenntnis nehmen, in Gang kommen, in Kauf nehmen, zur Sprache bringen"
+    ],
+    [
+     "Akkusativ + Verb (mit oder ohne Artikel, bestimmt oder unbestimmt)",
+     "einen Antrag stellen, eine Entscheidung treffen, den Vorzug geben, Kritik üben"
+    ],
+    [
+     "selten: Dativ + Verb",
+     "sich einer Prüfung unterziehen"
+    ],
+    [
+     "selten (C1): Genitiv + Verb",
+     "der Klärung bedürfen, sich seiner Erfolge rühmen"
+    ]
+   ],
+   "foot": "Der Artikel gehört fest zur Verbindung: Man sagt eine Entscheidung treffen, aber Kritik üben (ohne Artikel) und den Vorzug geben (mit bestimmtem Artikel)."
+  },
+  {
+   "type": "note",
+   "title": "C1-Ausblick: Genitiv",
+   "text": "Ganz selten verlangt das Verb einen Genitiv. Solche Verbindungen klingen sehr gehoben: Der Vorfall {v:bedarf} noch {e:einer genauen Prüfung}. Der Sieger {v:rühmte} sich {e:seines Erfolgs}."
+  },
+  {
+   "type": "grid",
+   "title": "Verneinung: nicht oder kein?",
+   "head": [
+    "Fall",
+    "positiv",
+    "verneint"
+   ],
+   "rows": [
+    [
+     "mit Präposition → immer nicht",
+     "etwas zur Sprache bringen",
+     "etwas {e:nicht} zur Sprache bringen (falsch: zu keiner Sprache)"
+    ],
+    [
+     "ohne Präposition, unbestimmter Artikel → kein",
+     "einen Vorschlag machen",
+     "{e:keinen} Vorschlag machen"
+    ],
+    [
+     "ohne Präposition, bestimmter Artikel oder Possessivartikel → nicht",
+     "die Verantwortung übernehmen, seinen Abschied nehmen",
+     "{e:nicht} die Verantwortung übernehmen, {e:nicht} seinen Abschied nehmen"
+    ],
+    [
+     "ohne Artikel, Singular → nicht oder kein",
+     "Rücksicht nehmen",
+     "{e:nicht} Rücksicht nehmen oder {e:keine} Rücksicht nehmen"
+    ]
+   ],
+   "foot": "Bei Verbindungen ohne Präposition gelten die normalen Regeln der Verneinung. Steht kein Artikel, schwankt der Gebrauch; empfohlen wird nicht. Im Hauptsatz kann nicht bei bestimmtem Artikel auch hinter dem Nomen stehen: Sie übernimmt die Verantwortung {e:nicht}."
+  },
+  {
+   "type": "merk",
+   "text": "Erst das Nomen suchen, dann das passende Verb: Man {v:trifft} eine Entscheidung, {v:stellt} einen Antrag, {v:übt} Kritik, {v:nimmt} Rücksicht. Das Nomen steht am Ende des Mittelfelds, direkt vor dem zweiten Verbteil."
+  }
+ ],
+ "examples": [
+  "Der Arzt hat mir den Rat {t:gegeben}, mehr zu schlafen.",
+  "Die neue Hausordnung {v:tritt} im März {e:in Kraft}.",
+  "Wir haben das Problem in der Sitzung {e:nicht} {e:zur Sprache} {t:gebracht}.",
+  "Auf dem Campingplatz {v:nehmen} alle Rücksicht auf die Nachtruhe.",
+  "Die Opposition {v:übt} scharfe Kritik an dem Plan.",
+  "Kannst du mir {e:Bescheid} {t:geben}, wenn du ankommst?"
+ ],
+ "exercises": [
+  {
+   "id": "ga78-u1",
+   "type": "type",
+   "title": "Im Alltag",
+   "commas": true,
+   "instr": "Formuliere die Sätze mit dem Funktionsverbgefüge in Klammern um. Behalte den Satzanfang bei und achte auf die Wortstellung.",
+   "source": {
+    "chapter": 78,
+    "exercise": "1"
+   },
+   "items": [
+    {
+     "q": "Kannst du mich anrufen, wenn das Paket da ist? (Bescheid geben)",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Kannst du mir Bescheid geben, wenn das Paket da ist"
+     ],
+     "bad": [
+      "Kannst du mich Bescheid geben, wenn das Paket da ist",
+      "Kannst du mir geben Bescheid, wenn das Paket da ist"
+     ],
+     "spec": "ex1 — Verb → FVG, Kasuswechsel (mich → mir), Nomen vor Verb 2"
+    },
+    {
+     "q": "Jonas und Kato haben sich im Fußballverein angefreundet. (Freundschaft schließen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Jonas und Kato haben im Fußballverein Freundschaft geschlossen"
+     ],
+     "bad": [
+      "Jonas und Kato haben Freundschaft im Fußballverein geschlossen",
+      "Jonas und Kato haben sich im Fußballverein Freundschaft geschlossen"
+     ],
+     "spec": "ex1 — FVG ohne Artikel, Nomen direkt vor Partizip, Reflexivpronomen entfällt"
+    },
+    {
+     "q": "Ich rate dir, früher loszufahren. (den Rat geben)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich gebe dir den Rat, früher loszufahren"
+     ],
+     "bad": [
+      "Ich gebe dir den Rat früher loszufahren",
+      "Ich gebe dich den Rat, früher loszufahren"
+     ],
+     "spec": "ex1 — FVG + Infinitivgruppe (Komma, da vom Nomen abhängig)"
+    },
+    {
+     "q": "Morgen müssen wir uns von unserer Gastfamilie verabschieden. (Abschied nehmen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Morgen müssen wir von unserer Gastfamilie Abschied nehmen",
+      "Morgen müssen wir Abschied von unserer Gastfamilie nehmen"
+     ],
+     "bad": [
+      "Morgen müssen wir uns von unserer Gastfamilie Abschied nehmen",
+      "Morgen müssen wir von unserer Gastfamilie nehmen Abschied"
+     ],
+     "spec": "ex1.1 (Beispiel) — Abschied nehmen von, Reflexiv entfällt"
+    },
+    {
+     "q": "Die Lehrerin hat uns vorgeschlagen, ins Museum zu gehen. (einen Vorschlag machen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Lehrerin hat uns den Vorschlag gemacht, ins Museum zu gehen",
+      "Die Lehrerin hat uns einen Vorschlag gemacht, ins Museum zu gehen"
+     ],
+     "bad": [
+      "Die Lehrerin hat uns den Vorschlag gemacht ins Museum zu gehen",
+      "Die Lehrerin hat uns vorgeschlagen, einen Vorschlag zu machen"
+     ],
+     "spec": "ex1.6 — einen Vorschlag machen, Perfekt, Infinitivgruppe"
+    },
+    {
+     "q": "Das Alter ist bei der Bewerbung nicht wichtig. (keine Rolle spielen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Alter spielt bei der Bewerbung keine Rolle"
+     ],
+     "bad": [
+      "Das Alter spielt keine Rolle bei der Bewerbung",
+      "Das Alter spielt bei der Bewerbung nicht eine Rolle"
+     ],
+     "spec": "ex1.7 — eine Rolle spielen, Nomen am Satzende"
+    },
+    {
+     "q": "Darf ich Sie etwas fragen? (eine Frage stellen)",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Darf ich Ihnen eine Frage stellen"
+     ],
+     "bad": [
+      "Darf ich Sie eine Frage stellen",
+      "Darf ich eine Frage Ihnen stellen"
+     ],
+     "spec": "ex1.5 — eine Frage stellen + Dativ (Sie → Ihnen)"
+    },
+    {
+     "q": "Lass uns kurz pausieren. (eine Pause machen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Lass uns kurz eine Pause machen",
+      "Lass uns eine kurze Pause machen"
+     ],
+     "bad": [
+      "Lass uns eine Pause kurz machen",
+      "Lass uns kurz machen eine Pause"
+     ],
+     "spec": "ex1.3/4 — eine Pause machen, Adverb vor dem Nomenteil oder als Attribut"
+    }
+   ]
+  },
+  {
+   "id": "ga78-u2",
+   "type": "type",
+   "title": "Im Stadtrat",
+   "commas": true,
+   "instr": "Formuliere die Sätze mit dem Funktionsverbgefüge in Klammern um. Behalte den Satzanfang bei.",
+   "source": {
+    "chapter": 78,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "Der Stadtrat muss bald über den neuen Radweg beschließen. (einen Beschluss fassen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Stadtrat muss bald einen Beschluss über den neuen Radweg fassen",
+      "Der Stadtrat muss bald über den neuen Radweg einen Beschluss fassen"
+     ],
+     "bad": [
+      "Der Stadtrat muss bald einen Beschluss fassen über den neuen Radweg",
+      "Der Stadtrat muss bald über den neuen Radweg einen Beschluss beschließen"
+     ],
+     "spec": "ex2.1 — Verb → FVG (Akk + Verb), Modalverb"
+    },
+    {
+     "q": "Die Anwohner wollen in der Sitzung auch den Lärm ansprechen. (zur Sprache bringen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Anwohner wollen in der Sitzung auch den Lärm zur Sprache bringen"
+     ],
+     "bad": [
+      "Die Anwohner wollen in der Sitzung auch zur Sprache den Lärm bringen",
+      "Die Anwohner wollen in der Sitzung auch den Lärm zu Sprache bringen"
+     ],
+     "spec": "ex2.2 — zur Sprache bringen, Akkusativobjekt vor dem Nomenteil"
+    },
+    {
+     "q": "Das neue Parkverbot soll im Juli gelten. (in Kraft treten)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das neue Parkverbot soll im Juli in Kraft treten"
+     ],
+     "bad": [
+      "Das neue Parkverbot soll in Kraft im Juli treten",
+      "Das neue Parkverbot soll im Juli in die Kraft treten"
+     ],
+     "spec": "ex2.3 — Präp + Nomen + Verb (in Streik treten → in Kraft treten)"
+    },
+    {
+     "q": "Stadt und Verkehrsbetriebe wollen im Herbst weiter über die Preise verhandeln. (weitere Verhandlungen führen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Stadt und Verkehrsbetriebe wollen im Herbst weitere Verhandlungen über die Preise führen",
+      "Stadt und Verkehrsbetriebe wollen im Herbst über die Preise weitere Verhandlungen führen"
+     ],
+     "bad": [
+      "Stadt und Verkehrsbetriebe wollen im Herbst weiter Verhandlungen über die Preise führen",
+      "Stadt und Verkehrsbetriebe wollen weitere Verhandlungen im Herbst führen über die Preise"
+     ],
+     "spec": "ex2.4 — Adverb weiter → Attribut weitere"
+    },
+    {
+     "q": "Der Bürgermeister soll sich zu den Vorwürfen äußern. (Stellung nehmen)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Bürgermeister soll zu den Vorwürfen Stellung nehmen"
+     ],
+     "bad": [
+      "Der Bürgermeister soll sich zu den Vorwürfen Stellung nehmen",
+      "Der Bürgermeister soll Stellung zu den Vorwürfen nehmen sich"
+     ],
+     "spec": "ex2.5 — Stellung nehmen zu, Reflexiv entfällt"
+    },
+    {
+     "q": "Alle Vereine sollen zum Gelingen des Stadtfests beitragen. (einen Beitrag leisten)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Alle Vereine sollen einen Beitrag zum Gelingen des Stadtfests leisten",
+      "Alle Vereine sollen zum Gelingen des Stadtfests einen Beitrag leisten"
+     ],
+     "bad": [
+      "Alle Vereine sollen einen Beitrag leisten zum Gelingen des Stadtfests",
+      "Alle Vereine sollen zum Gelingen des Stadtfests einen Beitrag beitragen"
+     ],
+     "spec": "ex2.6 — einen Beitrag leisten zu"
+    },
+    {
+     "q": "Die Opposition kritisiert den Haushaltsplan scharf. (Kritik üben an)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Opposition übt scharfe Kritik am Haushaltsplan",
+      "Die Opposition übt scharfe Kritik an dem Haushaltsplan",
+      "Die Opposition übt am Haushaltsplan scharfe Kritik",
+      "Die Opposition übt an dem Haushaltsplan scharfe Kritik"
+     ],
+     "bad": [
+      "Die Opposition übt scharf Kritik den Haushaltsplan",
+      "Die Opposition übt scharfe Kritik auf den Haushaltsplan"
+     ],
+     "spec": "Zusatz zu ex2 — Kritik üben an + Dativ, Adverb → Adjektiv"
+    }
+   ]
+  },
+  {
+   "id": "ga78-u3",
+   "type": "type",
+   "title": "Die Wortstellung korrigieren",
+   "commas": true,
+   "instr": "Umbau im Krankenhaus. In jedem Satz steht ein Teil an der falschen Stelle. Schreib den Satz richtig.",
+   "source": {
+    "chapter": 78,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "q": "Die Klinikleitung hat die Pläne zur Diskussion endlich gestellt.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Klinikleitung hat die Pläne endlich zur Diskussion gestellt",
+      "Die Klinikleitung hat endlich die Pläne zur Diskussion gestellt"
+     ],
+     "bad": [
+      "Die Klinikleitung hat die Pläne zur Diskussion endlich gestellt",
+      "Die Klinikleitung hat zur Diskussion die Pläne endlich gestellt"
+     ],
+     "spec": "ex3.1 (Beispiel) — Adverb vor dem Nomenteil"
+    },
+    {
+     "q": "Wegen der Bauarbeiten gerieten in Zeitnot die Ärzte.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wegen der Bauarbeiten gerieten die Ärzte in Zeitnot"
+     ],
+     "bad": [
+      "Wegen der Bauarbeiten gerieten in Zeitnot die Ärzte",
+      "Wegen der Bauarbeiten die Ärzte gerieten in Zeitnot"
+     ],
+     "spec": "ex3.2 — Subjekt vor dem Nomenteil, Nomenteil am Ende"
+    },
+    {
+     "q": "Die Pflegekräfte wollten Kontakt sofort mit der Leitung aufnehmen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Pflegekräfte wollten sofort Kontakt mit der Leitung aufnehmen",
+      "Die Pflegekräfte wollten sofort mit der Leitung Kontakt aufnehmen"
+     ],
+     "bad": [
+      "Die Pflegekräfte wollten Kontakt sofort mit der Leitung aufnehmen",
+      "Die Pflegekräfte wollten mit der Leitung Kontakt sofort aufnehmen"
+     ],
+     "spec": "ex3.3 — Zeitangabe vor dem Nomenteil"
+    },
+    {
+     "q": "Durch die Umzüge standen die Stationen eine Lösung zu finden unter Zeitdruck.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Durch die Umzüge standen die Stationen unter Zeitdruck, eine Lösung zu finden"
+     ],
+     "bad": [
+      "Durch die Umzüge standen die Stationen eine Lösung zu finden unter Zeitdruck",
+      "Durch die Umzüge standen die Stationen unter Zeitdruck eine Lösung zu finden"
+     ],
+     "spec": "ex3.4 — Infinitivgruppe ins Nachfeld (Komma, da vom Nomen abhängig)"
+    },
+    {
+     "q": "Jede Abteilung muss die Verantwortung selbst für ihre Planung übernehmen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Jede Abteilung muss selbst die Verantwortung für ihre Planung übernehmen",
+      "Jede Abteilung muss die Verantwortung für ihre Planung selbst übernehmen"
+     ],
+     "bad": [
+      "Jede Abteilung muss die Verantwortung selbst für ihre Planung übernehmen",
+      "Jede Abteilung muss die Verantwortung für ihre Planung übernehmen selbst"
+     ],
+     "spec": "ex3.5 — selbst nicht zwischen Nomen und seiner Präpositionalergänzung"
+    },
+    {
+     "q": "Der neue Dienstplan wird in Kraft schon am Montag treten.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der neue Dienstplan wird schon am Montag in Kraft treten"
+     ],
+     "bad": [
+      "Der neue Dienstplan wird in Kraft schon am Montag treten",
+      "Der neue Dienstplan wird schon in Kraft am Montag treten"
+     ],
+     "spec": "ex3.6 — Zeitangabe vor dem Nomenteil"
+    },
+    {
+     "q": "Die Leitung hat die Sorgen der Mitarbeiter zur Kenntnis nicht genommen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Leitung hat die Sorgen der Mitarbeiter nicht zur Kenntnis genommen"
+     ],
+     "bad": [
+      "Die Leitung hat die Sorgen der Mitarbeiter zur Kenntnis nicht genommen",
+      "Die Leitung hat nicht die Sorgen der Mitarbeiter zur Kenntnis genommen"
+     ],
+     "spec": "Zusatz zu ex3 — nicht vor dem Nomenteil mit Präposition"
+    }
+   ]
+  },
+  {
+   "id": "ga78-u4",
+   "type": "type",
+   "title": "Verneinen: nicht oder kein?",
+   "instr": "Verneine die Sätze. Ändere sonst nichts – auch den Artikel nicht. Wenn nicht und kein beide möglich sind, wird beides akzeptiert.",
+   "source": {
+    "chapter": 78,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "Er nimmt sich vor dem Hund in Acht.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Er nimmt sich vor dem Hund nicht in Acht"
+     ],
+     "bad": [
+      "Er nimmt sich vor dem Hund in keine Acht",
+      "Er nimmt sich vor dem Hund in Acht nicht"
+     ],
+     "spec": "ex4.1 — Präp → nicht vor dem Nomenteil"
+    },
+    {
+     "q": "Die Staatsanwältin erhebt Anklage.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Staatsanwältin erhebt keine Anklage",
+      "Die Staatsanwältin erhebt nicht Anklage"
+     ],
+     "bad": [
+      "Die Staatsanwältin erhebt Anklage nicht",
+      "Die Staatsanwältin erhebt kein Anklage"
+     ],
+     "spec": "ex4.2 — ohne Artikel: kein/nicht"
+    },
+    {
+     "q": "Das Projekt kommt in Gang.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Projekt kommt nicht in Gang"
+     ],
+     "bad": [
+      "Das Projekt kommt in keinen Gang",
+      "Das Projekt kommt in Gang nicht"
+     ],
+     "spec": "ex4.3 — Präp → nicht"
+    },
+    {
+     "q": "Die Reform tritt in Kraft.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Reform tritt nicht in Kraft"
+     ],
+     "bad": [
+      "Die Reform tritt in keine Kraft",
+      "Die Reform tritt in Kraft nicht"
+     ],
+     "spec": "ex4.4 — Präp → nicht"
+    },
+    {
+     "q": "Meine Schwester geht ein Risiko ein.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Meine Schwester geht kein Risiko ein"
+     ],
+     "bad": [
+      "Meine Schwester geht nicht ein Risiko ein",
+      "Meine Schwester geht ein Risiko nicht ein"
+     ],
+     "spec": "ex4.5 — unbestimmter Artikel → kein"
+    },
+    {
+     "q": "Der Trainer zieht die Konsequenzen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Trainer zieht nicht die Konsequenzen",
+      "Der Trainer zieht die Konsequenzen nicht"
+     ],
+     "bad": [
+      "Der Trainer zieht kein die Konsequenzen",
+      "Der Trainer nicht zieht die Konsequenzen",
+      "Der Trainer zieht keine Konsequenzen"
+     ],
+     "spec": "ex4.6 — bestimmter Artikel: nicht — keine + ohne Artikel ändert den Satz (Regel der Seite: nicht)"
+    },
+    {
+     "q": "Die Schülerin ergreift die Initiative.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Schülerin ergreift nicht die Initiative",
+      "Die Schülerin ergreift die Initiative nicht"
+     ],
+     "bad": [
+      "Die Schülerin ergreift keine die Initiative",
+      "Die Schülerin nicht ergreift die Initiative",
+      "Die Schülerin ergreift keine Initiative"
+     ],
+     "spec": "ex4.7 — bestimmter Artikel: nicht — keine + ohne Artikel ändert den Satz (Regel der Seite: nicht)"
+    },
+    {
+     "q": "Die Presse übt Kritik.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Presse übt keine Kritik",
+      "Die Presse übt nicht Kritik"
+     ],
+     "bad": [
+      "Die Presse übt kein Kritik",
+      "Die Presse nicht übt Kritik"
+     ],
+     "spec": "ex4.8 — ohne Artikel: nicht/keine"
+    },
+    {
+     "q": "Die Autofahrer nehmen Rücksicht auf Radfahrer.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Autofahrer nehmen keine Rücksicht auf Radfahrer",
+      "Die Autofahrer nehmen nicht Rücksicht auf Radfahrer"
+     ],
+     "bad": [
+      "Die Autofahrer nehmen Rücksicht auf Radfahrer nicht",
+      "Die Autofahrer nehmen kein Rücksicht auf Radfahrer"
+     ],
+     "spec": "ex4.9 — ohne Artikel: nicht/keine"
+    },
+    {
+     "q": "Der Bewerber macht einen guten Eindruck.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Bewerber macht keinen guten Eindruck"
+     ],
+     "bad": [
+      "Der Bewerber macht nicht einen guten Eindruck",
+      "Der Bewerber macht keinen gute Eindruck"
+     ],
+     "spec": "ex4.10 — unbestimmter Artikel → kein"
+    },
+    {
+     "q": "Die Ministerin nimmt ihren Abschied.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Ministerin nimmt nicht ihren Abschied",
+      "Die Ministerin nimmt ihren Abschied nicht"
+     ],
+     "bad": [
+      "Die Ministerin nimmt keinen Abschied",
+      "Die Ministerin nimmt keinen ihren Abschied"
+     ],
+     "spec": "ex4.11 — Possessivartikel → nicht"
+    },
+    {
+     "q": "Die Mieter schließen einen neuen Vertrag.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Mieter schließen keinen neuen Vertrag"
+     ],
+     "bad": [
+      "Die Mieter schließen nicht einen neuen Vertrag",
+      "Die Mieter schließen einen neuen Vertrag nicht"
+     ],
+     "spec": "ex4.12 — unbestimmter Artikel → kein"
+    },
+    {
+     "q": "Der Streit geht zu Ende.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Streit geht nicht zu Ende"
+     ],
+     "bad": [
+      "Der Streit geht zu keinem Ende",
+      "Der Streit geht zu Ende nicht"
+     ],
+     "spec": "ex4.13 — Präp → nicht"
+    },
+    {
+     "q": "Die Party kommt in Schwung.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Party kommt nicht in Schwung"
+     ],
+     "bad": [
+      "Die Party kommt in keinen Schwung",
+      "Die Party kommt in Schwung nicht"
+     ],
+     "spec": "ex4.14 — Präp → nicht"
+    },
+    {
+     "q": "Die Eltern nehmen Einfluss auf die Berufswahl.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Eltern nehmen keinen Einfluss auf die Berufswahl",
+      "Die Eltern nehmen nicht Einfluss auf die Berufswahl"
+     ],
+     "bad": [
+      "Die Eltern nehmen Einfluss auf die Berufswahl nicht",
+      "Die Eltern nehmen kein Einfluss auf die Berufswahl"
+     ],
+     "spec": "ex4.15 — ohne Artikel: nicht/keinen"
+    },
+    {
+     "q": "Die Firma leistet einen Beitrag zum Umweltschutz.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Firma leistet keinen Beitrag zum Umweltschutz"
+     ],
+     "bad": [
+      "Die Firma leistet nicht einen Beitrag zum Umweltschutz",
+      "Die Firma leistet einen Beitrag zum Umweltschutz nicht"
+     ],
+     "spec": "Zusatz — unbestimmter Artikel → kein (Regel 2)"
+    },
+    {
+     "q": "Wir geben das Gutachten in Auftrag.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir geben das Gutachten nicht in Auftrag"
+     ],
+     "bad": [
+      "Wir geben das Gutachten in keinen Auftrag",
+      "Wir geben das Gutachten in Auftrag nicht"
+     ],
+     "spec": "Zusatz — Regel 1, falsche Form in keinen Auftrag"
+    }
+   ]
+  },
+  {
+   "id": "ga78-u5a",
+   "type": "fill",
+   "title": "Welches Verb gehört zum Nomen?",
+   "instr": "Ergänze das passende Funktionsverb im Infinitiv.",
+   "source": {
+    "chapter": 78,
+    "exercise": "5a"
+   },
+   "items": [
+    "Großeltern sollten auf die Erziehung nicht zu viel Einfluss [[nehmen]].",
+    "Kannst du mir bei der Wohnungssuche einen Rat [[geben]]?",
+    "Der Verein will mit dem neuen Sponsor einen Vertrag [[schließen|abschließen]].",
+    "Beim Klettern sollte man kein unnötiges Risiko [[eingehen]].",
+    "Darf ich Ihnen noch eine Frage [[stellen]]?",
+    "Leider muss jeder Urlaub einmal zu Ende [[gehen]].",
+    "Für das Stipendium musst du bis Mai einen Antrag [[stellen]].",
+    "Bis Freitag muss das Team eine Entscheidung [[treffen|fällen]].",
+    "In einer Demokratie darf man offen Kritik an der Regierung [[üben]].",
+    "Die Lehrerin möchte mit Mehdis Eltern ein Gespräch [[führen]].",
+    "Im Zug sollte man auf andere Fahrgäste Rücksicht [[nehmen]].",
+    "Beim ersten Treffen will jeder einen guten Eindruck [[machen|hinterlassen]].",
+    "Am Bahnsteig mussten wir von Tomasz Abschied [[nehmen]].",
+    "Die Firma will morgen zu dem Unfall Stellung [[nehmen]]."
+   ]
+  },
+  {
+   "id": "ga78-u5b",
+   "type": "type",
+   "title": "Ärger in der Restaurantküche",
+   "commas": true,
+   "instr": "Selin arbeitet als Köchin. Forme die Sätze mit einem Funktionsverbgefüge aus der Übung davor um (Hinweis in Klammern). Behalte die Zeitform bei. Aus einem Adverb wird ein passendes Adjektiv vor dem Nomen.",
+   "source": {
+    "chapter": 78,
+    "exercise": "5b"
+   },
+   "items": [
+    {
+     "q": "Ihr Bruder hatte Selin geraten, im Hotel zu bleiben. (Rat)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ihr Bruder hatte Selin den Rat gegeben, im Hotel zu bleiben"
+     ],
+     "bad": [
+      "Ihr Bruder hat Selin den Rat gegeben, im Hotel zu bleiben",
+      "Ihr Bruder hatte Selin den Rat gegeben im Hotel zu bleiben"
+     ],
+     "spec": "ex5b.1 — Rat geben, Plusquamperfekt, Infinitivgruppe"
+    },
+    {
+     "q": "Trotzdem hat sie sich bei einem kleinen Restaurant vertraglich gebunden. (Vertrag)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Trotzdem hat sie mit einem kleinen Restaurant einen Vertrag geschlossen",
+      "Trotzdem hat sie einen Vertrag mit einem kleinen Restaurant geschlossen",
+      "Trotzdem hat sie mit einem kleinen Restaurant einen Vertrag abgeschlossen",
+      "Trotzdem hat sie einen Vertrag mit einem kleinen Restaurant abgeschlossen"
+     ],
+     "bad": [
+      "Trotzdem schloss sie mit einem kleinen Restaurant einen Vertrag",
+      "Trotzdem hat sie mit einem kleinen Restaurant einen Vertrag gemacht"
+     ],
+     "spec": "ex5b.2 — Vertrag schließen, Perfekt"
+    },
+    {
+     "q": "Am ersten Tag fragte sie den Chef nach den Arbeitszeiten. (Frage)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am ersten Tag stellte sie dem Chef eine Frage zu den Arbeitszeiten",
+      "Am ersten Tag stellte sie dem Chef eine Frage nach den Arbeitszeiten"
+     ],
+     "bad": [
+      "Am ersten Tag stellte sie den Chef eine Frage zu den Arbeitszeiten",
+      "Am ersten Tag hat sie dem Chef eine Frage zu den Arbeitszeiten gestellt"
+     ],
+     "spec": "ex5b.3 — Frage stellen + Dativ, Präteritum"
+    },
+    {
+     "q": "Sie riskierte viel, als sie die Speisekarte änderte. (Risiko)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie ging ein großes Risiko ein, als sie die Speisekarte änderte",
+      "Sie ging ein hohes Risiko ein, als sie die Speisekarte änderte"
+     ],
+     "bad": [
+      "Sie ging ein großes Risiko ein als sie die Speisekarte änderte",
+      "Sie ist ein großes Risiko eingegangen, als sie die Speisekarte änderte"
+     ],
+     "spec": "ex5b.3 — Risiko eingehen, trennbar, Präteritum"
+    },
+    {
+     "q": "Danach sprach sie lange mit dem Chef. (Gespräch)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Danach führte sie ein langes Gespräch mit dem Chef",
+      "Danach führte sie mit dem Chef ein langes Gespräch"
+     ],
+     "bad": [
+      "Danach hat sie ein langes Gespräch mit dem Chef geführt",
+      "Danach führte sie lange ein Gespräch mit dem Chef"
+     ],
+     "spec": "ex5b.4 — Gespräch führen, Adverb → Adjektiv"
+    },
+    {
+     "q": "Der Chef kritisierte ihre neuen Gerichte. (Kritik)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Chef übte Kritik an ihren neuen Gerichten"
+     ],
+     "bad": [
+      "Der Chef übte Kritik an ihre neuen Gerichte",
+      "Der Chef hat Kritik an ihren neuen Gerichten geübt"
+     ],
+     "spec": "ex5b.6 — Kritik üben an + Dativ"
+    },
+    {
+     "q": "Sie beantragte eine Woche Urlaub. (Antrag)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie stellte einen Antrag auf eine Woche Urlaub"
+     ],
+     "bad": [
+      "Sie stellte einen Antrag für eine Woche Urlaub machen",
+      "Sie hat einen Antrag auf eine Woche Urlaub gestellt"
+     ],
+     "spec": "ex5b.5 — Antrag stellen auf"
+    },
+    {
+     "q": "Im Urlaub entschied sie sich endgültig. (Entscheidung)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Im Urlaub traf sie eine endgültige Entscheidung",
+      "Im Urlaub fällte sie eine endgültige Entscheidung"
+     ],
+     "bad": [
+      "Im Urlaub traf sie sich eine endgültige Entscheidung",
+      "Im Urlaub hat sie eine endgültige Entscheidung getroffen"
+     ],
+     "spec": "ex5b.6 — Entscheidung treffen, Reflexiv entfällt"
+    },
+    {
+     "q": "Ende Juni endete ihr Vertrag. (zu Ende)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ende Juni ging ihr Vertrag zu Ende"
+     ],
+     "bad": [
+      "Ende Juni ging ihr Vertrag zum Ende",
+      "Ende Juni ist ihr Vertrag zu Ende gegangen"
+     ],
+     "spec": "ex5b.5 — zu Ende gehen (neunte Verbindung)"
+    }
+   ]
+  },
+  {
+   "id": "ga78-utraining36",
+   "type": "type",
+   "title": "Verneint antworten",
+   "instr": "Antworte mit Nein und einem Pronomen. Verneine das Funktionsverbgefüge richtig.",
+   "source": {
+    "chapter": 78,
+    "training": 35
+   },
+   "items": [
+    {
+     "q": "Hast du ihr einen Vorschlag gemacht?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich habe ihr keinen Vorschlag gemacht"
+     ],
+     "bad": [
+      "Nein, ich habe ihr nicht einen Vorschlag gemacht",
+      "Nein, ich habe ihr einen Vorschlag nicht gemacht"
+     ],
+     "spec": "Training 35 Z.1 — unbestimmter Artikel → kein"
+    },
+    {
+     "q": "Hat der Hausmeister Bescheid gegeben?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, er hat nicht Bescheid gegeben",
+      "Nein, er hat keinen Bescheid gegeben"
+     ],
+     "bad": [
+      "Nein, er hat Bescheid nicht gegeben",
+      "Nein, er hat kein Bescheid gegeben"
+     ],
+     "spec": "Training 35 Z.2 — ohne Artikel: nicht/keinen"
+    },
+    {
+     "q": "Haben Sie Anzeige erstattet?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, ich habe keine Anzeige erstattet",
+      "Nein, ich habe nicht Anzeige erstattet",
+      "Nein, wir haben keine Anzeige erstattet",
+      "Nein, wir haben nicht Anzeige erstattet"
+     ],
+     "bad": [
+      "Nein, ich habe Anzeige nicht erstattet",
+      "Nein, Sie haben keine Anzeige erstattet"
+     ],
+     "spec": "Training 35 Z.3 — ohne Artikel: keine/nicht, Sie → ich"
+    },
+    {
+     "q": "Ist der Motor in Gang gekommen?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, er ist nicht in Gang gekommen"
+     ],
+     "bad": [
+      "Nein, er ist in keinen Gang gekommen",
+      "Nein, er ist in Gang nicht gekommen"
+     ],
+     "spec": "Training 35 Z.4 — Präp → nicht"
+    },
+    {
+     "q": "Hat das Thema zur Debatte gestanden?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, es hat nicht zur Debatte gestanden",
+      "Nein, es ist nicht zur Debatte gestanden"
+     ],
+     "bad": [
+      "Nein, es hat zu keiner Debatte gestanden",
+      "Nein, es hat zur Debatte nicht gestanden"
+     ],
+     "spec": "Training 35 Z.5 — Präp → nicht (südd. sein-Perfekt akzeptiert)"
+    },
+    {
+     "q": "Habt ihr Rücksicht auf die Nachbarn genommen?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, wir haben keine Rücksicht auf die Nachbarn genommen",
+      "Nein, wir haben nicht Rücksicht auf die Nachbarn genommen",
+      "Nein, wir haben keine Rücksicht auf sie genommen",
+      "Nein, wir haben nicht Rücksicht auf sie genommen"
+     ],
+     "bad": [
+      "Nein, wir haben Rücksicht auf die Nachbarn nicht genommen",
+      "Nein, ihr habt keine Rücksicht auf die Nachbarn genommen"
+     ],
+     "spec": "Training 35 Z.6 — ohne Artikel: keine/nicht, ihr → wir"
+    },
+    {
+     "q": "Hat die Trainerin die Verantwortung übernommen?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, sie hat nicht die Verantwortung übernommen",
+      "Nein, sie hat die Verantwortung nicht übernommen"
+     ],
+     "bad": [
+      "Nein, sie hat keine die Verantwortung übernommen",
+      "Nein, er hat nicht die Verantwortung übernommen",
+      "Nein, sie hat keine Verantwortung übernommen"
+     ],
+     "spec": "Training 35 Z.7 — bestimmter Artikel → nicht — keine + ohne Artikel ändert den Satz (Regel der Seite: nicht)"
+    },
+    {
+     "q": "Ist der neue Plan zur Anwendung gekommen?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nein, er ist nicht zur Anwendung gekommen"
+     ],
+     "bad": [
+      "Nein, er ist zu keiner Anwendung gekommen",
+      "Nein, es ist nicht zur Anwendung gekommen"
+     ],
+     "spec": "Training 35 Z.8 — Präp → nicht, Pronomen er für der Plan"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Sprechen: Funktionsverbgefüge verneinen",
+  "intro": "Lies die Frage, antworte laut mit Nein und deck dann die Lösung auf.",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hast du ihm einen Tipp gegeben?"
+     ]
+    ],
+    "say": "Nein, ich {v:habe} ihm {e:keinen} Tipp {t:gegeben}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Habt ihr schon eine Entscheidung getroffen?"
+     ]
+    ],
+    "say": "Nein, wir {v:haben} noch {e:keine} Entscheidung {t:getroffen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Ist das Gesetz schon in Kraft getreten?"
+     ]
+    ],
+    "say": "Nein, es {v:ist} noch {e:nicht} in Kraft {t:getreten}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Habt ihr Kritik geübt?"
+     ]
+    ],
+    "say": "Nein, wir {v:haben} {e:nicht} Kritik {t:geübt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hat er den Antrag gestellt?"
+     ]
+    ],
+    "say": "Nein, er {v:hat} den Antrag {e:nicht} {t:gestellt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Kommt die Diskussion in Schwung?"
+     ]
+    ],
+    "say": "Nein, sie {v:kommt} {e:nicht} in Schwung."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Haben Sie einen Vertrag unterschrieben?"
+     ]
+    ],
+    "say": "Nein, ich {v:habe} {e:keinen} Vertrag {t:unterschrieben}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hat Amara das Problem zur Sprache gebracht?"
+     ]
+    ],
+    "say": "Nein, sie {v:hat} es {e:nicht} zur Sprache {t:gebracht}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Nimmst du Rücksicht auf deinen Bruder?"
+     ]
+    ],
+    "say": "Nein, ich {v:nehme} {e:nicht} Rücksicht auf ihn."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hat das Team die Initiative ergriffen?"
+     ]
+    ],
+    "say": "Nein, es {v:hat} {e:nicht} die Initiative {t:ergriffen}."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 78,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8",
+   "e9"
+  ]
+ }
+}

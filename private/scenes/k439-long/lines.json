@@ -1,0 +1,6419 @@
+{
+ "chapter": 439,
+ "level": "C1",
+ "title": "Lenas Umzug auf dem Zeitband",
+ "start": {
+  "title": "Lenas Umzug auf dem Zeitband",
+  "text": "Futur II: Vermutungen über Vergangenes – und was bis zu einem Zeitpunkt in der Zukunft fertig ist. Mit Tipps, typischen Fehlern und einem Bonus. Danach hilfst du Lena beim Umzug."
+ },
+ "lines": {
+  "e01": {
+   "who": "elisa",
+   "text": "Samstagmorgen in Antons Werkstatt. Heute zieht Lena um, und alle sind gekommen, um zu helfen. Alle – außer Lena.",
+   "audio": "audio/e01.mp3",
+   "hash": "5f8e8c86518ce8ac"
+  },
+  "a01": {
+   "who": "anton",
+   "text": "Schon Viertel nach acht. Wo bleibt sie denn?",
+   "audio": "audio/a01.mp3",
+   "hash": "ac6eee0cf6beb942"
+  },
+  "h01": {
+   "who": "huber",
+   "text": "Keine Sorge. Sie {v:wird} den Bus {t:verpasst haben}.",
+   "audio": "audio/h01.mp3",
+   "hash": "007d70c27da35e7e"
+  },
+  "l01": {
+   "who": "lena",
+   "text": "Entschuldigung! Ich {v:habe} den Bus {t:verpasst}.",
+   "audio": "audio/l01.mp3",
+   "hash": "82b659d0b8fe6882"
+  },
+  "h02": {
+   "who": "huber",
+   "text": "Hab ich mir schon gedacht.",
+   "audio": "audio/h02.mp3",
+   "hash": "02e0846bd10dce81"
+  },
+  "l02": {
+   "who": "lena",
+   "text": "Oje. Das schaffen wir nie.",
+   "audio": "audio/l02.mp3",
+   "hash": "51593428ca57728f"
+  },
+  "a02": {
+   "who": "anton",
+   "text": "Doch. Bis Freitag {v:werden} wir alles {t:geschafft haben}.",
+   "audio": "audio/a02.mp3",
+   "hash": "43968a3bf86d351e"
+  },
+  "e02": {
+   "who": "elisa",
+   "text": "Hast du es gehört? Beide Male steckt {v:werden} im Satz, und am Ende stehen zwei Wörter: {t:verpasst haben}, {t:geschafft haben}. Das ist das Futur II.",
+   "audio": "audio/e02.mp3",
+   "hash": "9e62f182a5d8b90f"
+  },
+  "e03": {
+   "who": "elisa",
+   "text": "Aber die beiden Sätze machen etwas ganz Verschiedenes. Frau Huber schaut zurück und vermutet, was passiert ist. Anton springt nach vorn, zum Freitag. Von dort aus ist alles erledigt.",
+   "audio": "audio/e03.mp3",
+   "hash": "c39adb0c85aee058"
+  },
+  "e04": {
+   "who": "elisa",
+   "text": "Das Futur II liest du in Nachrichten und Berichten. Es begegnet dir bei Terminen und Fristen im Beruf. Und im Gespräch hörst du es, wenn jemand rät, was passiert ist.",
+   "audio": "audio/e04.mp3",
+   "hash": "4af56aaad4c6febd"
+  },
+  "e05": {
+   "who": "elisa",
+   "text": "Und eine Frage zum Nachdenken: Frau Huber spricht über etwas, das schon passiert ist. Warum sagt sie dann {v:wird}? Das ist doch ein Wort für die Zukunft.",
+   "audio": "audio/e05.mp3",
+   "hash": "649f2c6d9280738d"
+  },
+  "e06": {
+   "who": "elisa",
+   "text": "Anton baut das Futur II aus einem ganz normalen Perfektsatz: Lena {v:hat} den Bus {t:verpasst}.",
+   "audio": "audio/e06.mp3",
+   "hash": "5a4d8a7459759ea1"
+  },
+  "e07": {
+   "who": "elisa",
+   "text": "Jetzt setzt er {v:wird} auf Position 2. Das Wort hat muss Platz machen. Es rutscht ans Ende und wird zur Grundform: {t:haben}.",
+   "audio": "audio/e07.mp3",
+   "hash": "8a280952c7b85d47"
+  },
+  "e08": {
+   "who": "elisa",
+   "text": "Am Ende stehen jetzt zwei Wörter: zuerst das Partizip, dann haben oder sein. Das nennt man den Infinitiv der Vergangenheit.",
+   "audio": "audio/e08.mp3",
+   "hash": "f11b00568a86cd9a"
+  },
+  "e09": {
+   "who": "elisa",
+   "text": "Vergleich das mit dem Futur I. Das kennst du schon: Lena {v:wird} gleich hier {t:sein}. Da steht am Ende nur ein Verb.",
+   "audio": "audio/e09.mp3",
+   "hash": "4bfeef40d2355696"
+  },
+  "e10": {
+   "who": "elisa",
+   "text": "Beim Futur II stehen dort zwei: Lena {v:wird} den Bus {t:verpasst haben}. Oder: Sie {v:wird} zu Fuß {t:gegangen sein}.",
+   "audio": "audio/e10.mp3",
+   "hash": "053a5668c1afd589"
+  },
+  "e11": {
+   "who": "elisa",
+   "text": "Haben oder sein? Das entscheidet das Perfekt. Es heißt: Sie {v:ist} {t:gegangen}. Also bleibt es bei sein.",
+   "audio": "audio/e11.mp3",
+   "hash": "75b4575041ab773f"
+  },
+  "e12": {
+   "who": "elisa",
+   "text": "Das klappt auch mit sein und haben selbst. Die Prüfung {v:ist} schwer {t:gewesen}, also: Sie {v:wird} schwer {t:gewesen sein}. Und Selin {v:wird} viel Glück {t:gehabt haben}.",
+   "audio": "audio/e12.mp3",
+   "hash": "cdee21ce918428f7"
+  },
+  "e13": {
+   "who": "elisa",
+   "text": "Im Passiv sind es am Ende sogar drei Wörter: Das Paket {v:wird} beim Nachbarn {t:abgegeben worden sein}.",
+   "audio": "audio/e13.mp3",
+   "hash": "e0302a9e9ab1a905"
+  },
+  "e14": {
+   "who": "elisa",
+   "text": "Jetzt zu deiner Frage vom Anfang. Bei Frau Huber zeigt {v:wird} gar keine Zukunft. Es zeigt: Ich weiß es nicht genau, ich vermute es nur.",
+   "audio": "audio/e14.mp3",
+   "hash": "885b5b559a1fad84"
+  },
+  "e15": {
+   "who": "elisa",
+   "text": "Frau Huber war ja nicht an der Haltestelle. Sie hat nichts gesehen. Sie zieht nur einen Schluss.",
+   "audio": "audio/e15.mp3",
+   "hash": "9f7f747db0699d2d"
+  },
+  "l03": {
+   "who": "lena",
+   "text": "Nanu, die Straße ist ja ganz nass.",
+   "audio": "audio/l03.mp3",
+   "hash": "187669e3de08e608"
+  },
+  "h03": {
+   "who": "huber",
+   "text": "Es {v:wird} in der Nacht {t:geregnet haben}.",
+   "audio": "audio/h03.mp3",
+   "hash": "f29e94da763886d4"
+  },
+  "e16": {
+   "who": "elisa",
+   "text": "Oft kommt ein kleines Wort dazu: wohl, sicher oder bestimmt.",
+   "audio": "audio/e16.mp3",
+   "hash": "119fcc39a04f6511"
+  },
+  "a03": {
+   "who": "anton",
+   "text": "Wo ist denn mein Akkuschrauber?",
+   "audio": "audio/a03.mp3",
+   "hash": "d6407354521c13ba"
+  },
+  "h04": {
+   "who": "huber",
+   "text": "Den {v:wirst} du wohl in der Werkstatt {t:gelassen haben}.",
+   "audio": "audio/h04.mp3",
+   "hash": "8cf89999912f6f4e"
+  },
+  "l04": {
+   "who": "lena",
+   "text": "Und Jonas? Der war doch vorhin noch hier.",
+   "audio": "audio/l04.mp3",
+   "hash": "4363abc3c212bda3"
+  },
+  "h05": {
+   "who": "huber",
+   "text": "Der {v:wird} schon nach Hause {t:gegangen sein}.",
+   "audio": "audio/h05.mp3",
+   "hash": "7c0030d2032e8d63"
+  },
+  "a04": {
+   "who": "anton",
+   "text": "Ja. Und jetzt {v:wird} er auf dem Sofa {t:liegen}.",
+   "audio": "audio/a04.mp3",
+   "hash": "b72c829303b8db40"
+  },
+  "e17": {
+   "who": "elisa",
+   "text": "Zwei Vermutungen über Jonas. Er {v:wird} nach Hause {t:gegangen sein}: Das liegt hinter uns. Das ist Futur II. Er {v:wird} auf dem Sofa {t:liegen}: Das ist jetzt. Das ist Futur I.",
+   "audio": "audio/e17.mp3",
+   "hash": "ec8d6ea88a02bdc9"
+  },
+  "l05": {
+   "who": "lena",
+   "text": "Am Montag fängt meine neue Stelle an. Und hier sieht es aus …",
+   "audio": "audio/l05.mp3",
+   "hash": "33d6336b6ac5f495"
+  },
+  "a05": {
+   "who": "anton",
+   "text": "Keine Panik. Bis Freitag {v:werden} wir alle Kisten {t:ausgepackt haben}.",
+   "audio": "audio/a05.mp3",
+   "hash": "5534dd8fd9c792be"
+  },
+  "e18": {
+   "who": "elisa",
+   "text": "Komm mit nach vorn. Stell dich in Gedanken auf den Freitag. Jetzt dreh dich um und schau zurück. Von hier aus ist die Arbeit schon erledigt.",
+   "audio": "audio/e18.mp3",
+   "hash": "225ed675c828dbbc"
+  },
+  "e19": {
+   "who": "elisa",
+   "text": "Genau das sagt das Futur II hier. Diesmal zeigt {v:werden} wirklich nach vorn, in die Zukunft. Dafür brauchst du einen Zeitpunkt: bis Freitag, in einem Jahr, bis Juni.",
+   "audio": "audio/e19.mp3",
+   "hash": "880c4d38d2d00aa4"
+  },
+  "a06": {
+   "who": "anton",
+   "text": "Wenn wir das Regal {t:aufgebaut haben} {v:werden}, {v:werden} wir eine Pause {t:machen}.",
+   "audio": "audio/a06.mp3",
+   "hash": "00f5ccef7c322755"
+  },
+  "e20": {
+   "who": "elisa",
+   "text": "Grammatisch ist das richtig. Im Nebensatz rutscht {v:werden} ganz ans Ende: {t:aufgebaut haben} {v:werden}. Aber hörst du, wie feierlich das klingt?",
+   "audio": "audio/e20.mp3",
+   "hash": "a1aaea1db8cb6e15"
+  },
+  "l06": {
+   "who": "lena",
+   "text": "Anton, so redet doch keiner! Wenn wir das Regal {t:aufgebaut} {v:haben}, machen wir Pause.",
+   "audio": "audio/l06.mp3",
+   "hash": "b13a10041e484737"
+  },
+  "e21": {
+   "who": "elisa",
+   "text": "Lena hat recht. Im Alltag nehmen wir dafür meistens das Perfekt. Das Futur II klingt förmlich, wie in einer Rede oder in den Nachrichten.",
+   "audio": "audio/e21.mp3",
+   "hash": "adbf2b29028debbb"
+  },
+  "e22": {
+   "who": "elisa",
+   "text": "Aber woher weißt du, dass das Perfekt hier Zukunft meint? Durch die Zeitangabe. Bis Freitag {v:haben} wir alles {t:geschafft}. Das Wort Freitag sagt dir: Das kommt erst noch.",
+   "audio": "audio/e22.mp3",
+   "hash": "52ad0b0e28282626"
+  },
+  "e23": {
+   "who": "elisa",
+   "text": "Das Perfekt kann also drei Dinge. Meistens erzählt es Vergangenes: Gestern {v:habe} ich Kato {t:getroffen}.",
+   "audio": "audio/e23.mp3",
+   "hash": "aed7c9d6798918f3"
+  },
+  "e24": {
+   "who": "elisa",
+   "text": "Es kann auch eine Regel zeigen, die immer wieder gilt. Erst ist etwas erledigt, dann folgt das andere: Wer {t:bezahlt} {v:hat}, darf hinein. Das nennt man Abgeschlossenheit in der Gegenwart.",
+   "audio": "audio/e24.mp3",
+   "hash": "5a30c034f6f48d7f"
+  },
+  "e25": {
+   "who": "elisa",
+   "text": "Und es kann das Futur II ersetzen: Morgen um acht {v:habe} ich den Bericht {t:fertiggestellt}. Dann ist er fertig, aber erst in der Zukunft. Das ist Abgeschlossenheit in der Zukunft.",
+   "audio": "audio/e25.mp3",
+   "hash": "ff582c4444f2eeed"
+  },
+  "l07": {
+   "who": "lena",
+   "text": "Frau Huber ist weg? Sie {v:wird} schon nach Hause gegangen haben.",
+   "audio": "audio/l07.mp3",
+   "hash": "b430738a60e6f18b"
+  },
+  "e26": {
+   "who": "elisa",
+   "text": "Fast. Frag dich: Wie heißt das Perfekt? Sie {v:ist} {t:gegangen}. Also brauchst du auch im Futur II sein.",
+   "audio": "audio/e26.mp3",
+   "hash": "55550e83f715c78a"
+  },
+  "l08": {
+   "who": "lena",
+   "text": "Ach so. Sie {v:wird} schon nach Hause {t:gegangen sein}.",
+   "audio": "audio/l08.mp3",
+   "hash": "1e412ffb44cc825e"
+  },
+  "e27": {
+   "who": "elisa",
+   "text": "Achte auch auf die Reihenfolge am Ende. Nicht: Selin wird Glück haben gehabt. Zuerst kommt das Partizip, dann haben: {t:gehabt haben}.",
+   "audio": "audio/e27.mp3",
+   "hash": "ee0bff9dbf5664e7"
+  },
+  "l09": {
+   "who": "lena",
+   "text": "Und mein Paket mit den Lampen ist auch nicht gekommen.",
+   "audio": "audio/l09.mp3",
+   "hash": "4d6ad47787230388"
+  },
+  "a07": {
+   "who": "anton",
+   "text": "Das {v:wird} beim Nachbarn abgegeben geworden sein.",
+   "audio": "audio/a07.mp3",
+   "hash": "953084eab688f7f7"
+  },
+  "e28": {
+   "who": "elisa",
+   "text": "Ein ge zu viel, Anton. Im Passiv heißt es hier {t:worden}: Das Paket {v:wird} beim Nachbarn {t:abgegeben worden sein}.",
+   "audio": "audio/e28.mp3",
+   "hash": "16f7891dd3aae591"
+  },
+  "e29": {
+   "who": "elisa",
+   "text": "Zum Merken: Das Futur II ist ein Perfektsatz mit {v:werden} auf Platz zwei. Aus hat wird haben, aus ist wird sein. Und das rutscht ganz ans Ende.",
+   "audio": "audio/e29.mp3",
+   "hash": "5104a472e1d5ebc5"
+  },
+  "e30": {
+   "who": "elisa",
+   "text": "Und denk an zwei Bilder. Die Lupe: Ich vermute, was passiert ist. Die Zielfahne: Bis dann ist es geschafft.",
+   "audio": "audio/e30.mp3",
+   "hash": "9cb470bad6ca2845"
+  },
+  "e31": {
+   "who": "elisa",
+   "text": "Fassen wir zusammen. Erstens: {v:werden} steht auf Position 2, am Ende Partizip und haben oder sein, wie im Perfekt. Zweitens: Mit dem Futur II vermutest du, was passiert ist, oft mit wohl. Drittens: Es zeigt, was zu einem Zeitpunkt in der Zukunft fertig ist. Und viertens: Im Alltag sagst du dafür meist das Perfekt mit einer Zeitangabe.",
+   "audio": "audio/e31.mp3",
+   "hash": "55994dc90f49a630"
+  },
+  "l10": {
+   "who": "lena",
+   "text": "Ja, alles fertig! Und am Montag {v:fange} ich {t:an}.",
+   "audio": "audio/l10.mp3",
+   "hash": "cd552fd787349145"
+  },
+  "e32": {
+   "who": "elisa",
+   "text": "Noch ein Bonus-Tipp. Für Pläne mit Zeitangabe reicht im Gespräch das Präsens: Am Montag fange ich an. Mit Futur klingt ein reiner Plan schnell förmlich. Im Gespräch hörst du das Futur vor allem bei Vermutungen: Sie {v:wird} schon {t:angekommen sein}.",
+   "audio": "audio/e32.mp3",
+   "hash": "0f57ff7e4a257f62"
+  },
+  "e33": {
+   "who": "elisa",
+   "text": "Unten im Kapitel findest du bei Üben noch mehr: Vermutungen im Futur II, Futur I oder II und die drei Bedeutungen des Perfekts. Mit Prüfen siehst du sofort, ob alles stimmt. Und bei Im Spiel üben spielst du allein oder live mit einer Gruppe.",
+   "audio": "audio/e33.mp3",
+   "hash": "8fd3b6fc8bb0b2db"
+  },
+  "e34": {
+   "who": "elisa",
+   "text": "Aber zuerst: Tippe auf Mitspielen. Lenas Umzug ist noch nicht ganz fertig. Hilf mit – und rate, was passiert ist.",
+   "audio": "audio/e34.mp3",
+   "hash": "1bd0ddbcaa427172"
+  },
+  "r01": {
+   "who": "huber",
+   "text": "Denk ans Perfekt! Da heißt es: Er hat den Bus verpasst. Darum auch hier: verpasst haben.",
+   "audio": "audio/r01.mp3",
+   "hash": "f6473c6c5d000c86"
+  },
+  "r02": {
+   "who": "elisa",
+   "text": "Im Perfekt heißt es: Sie ist gegangen. Darum auch hier: gegangen sein. Und schon kommt sie vom Fleck.",
+   "audio": "audio/r02.mp3",
+   "hash": "51138124a8475a38"
+  },
+  "r03": {
+   "who": "lena",
+   "text": "Es geht um jetzt, nicht um vorhin. Für jetzt reicht das Futur I: wird … sein.",
+   "audio": "audio/r03.mp3",
+   "hash": "3e95ac0f57f8306c"
+  },
+  "r04": {
+   "who": "anton",
+   "text": "Ja, ja, ich geb's zu. Aber die Form geht so: wird auf Platz zwei, ganz am Ende vergessen haben. Wie im Perfekt: Er hat ihn vergessen.",
+   "audio": "audio/r04.mp3",
+   "hash": "750033efb1b25493"
+  },
+  "r05": {
+   "who": "elisa",
+   "text": "Im Passiv stehen am Ende drei Wörter, immer in dieser Reihenfolge: abgegeben worden sein. Geworden bleibt übrig.",
+   "audio": "audio/r05.mp3",
+   "hash": "2ec2965f81d9e43b"
+  },
+  "r06": {
+   "who": "anton",
+   "text": "Werden auf Platz zwei, haben ganz ans Ende! Davor kommt das Partizip: aufgebaut haben.",
+   "audio": "audio/r06.mp3",
+   "hash": "3c22ac2f5adb655a"
+  },
+  "r07": {
+   "who": "lena",
+   "text": "Im Alltag reicht das Perfekt. Haben auf Platz zwei, aufgehängt ans Ende. Bis Freitag zeigt schon, dass es um später geht.",
+   "audio": "audio/r07.mp3",
+   "hash": "af9bd9c7bf16a3d0"
+  },
+  "r08": {
+   "who": "elisa",
+   "text": "Die Lampe hängt noch nicht. Erst hängt Lena sie auf, dann ruft sie an. Das ist später.",
+   "audio": "audio/r08.mp3",
+   "hash": "de668bd1fd9ad29b"
+  },
+  "r09": {
+   "who": "huber",
+   "text": "Das ist eine Regel, die immer gilt: erst auspacken, dann Kuchen. Für jeden, jedes Mal!",
+   "audio": "audio/r09.mp3",
+   "hash": "f1b4ecbe66d66497"
+  },
+  "r10": {
+   "who": "anton",
+   "text": "Werden ganz ans Ende! Im Nebensatz steht es hinter haben: eingeräumt haben werden. Zugegeben, im Alltag sage ich einfach: eingeräumt haben.",
+   "audio": "audio/r10.mp3",
+   "hash": "58dcec6923afd175"
+  },
+  "i01": {
+   "who": "lena",
+   "text": "Dienstag, und noch so viele Kisten! Hilfst du mit? Jede richtige Antwort packt eine aus.",
+   "audio": "audio/i01.mp3",
+   "hash": "76f662bb87d6ad0b"
+  },
+  "ok1": {
+   "who": "lena",
+   "text": "Eine Kiste weniger!",
+   "audio": "audio/ok1.mp3",
+   "hash": "9a272f55c00febab"
+  },
+  "ok2": {
+   "who": "huber",
+   "text": "Genau so.",
+   "audio": "audio/ok2.mp3",
+   "hash": "2f8a51b00255d47d"
+  },
+  "ok3": {
+   "who": "anton",
+   "text": "Erledigt!",
+   "audio": "audio/ok3.mp3",
+   "hash": "885eaae1064c66bb"
+  },
+  "fin": {
+   "who": "lena",
+   "text": "Geschafft! Alles fertig. Danke fürs Mitspielen!",
+   "audio": "audio/fin.mp3",
+   "hash": "bbbf81ecc8e83be9"
+  }
+ },
+ "strips": {
+  "perf": [
+   [
+    "Lena",
+    "n"
+   ],
+   [
+    "hat",
+    "v",
+    "hat"
+   ],
+   [
+    "den Bus",
+    "x"
+   ],
+   [
+    "verpasst",
+    "t"
+   ]
+  ],
+  "fut2": [
+   [
+    "Lena",
+    "n"
+   ],
+   [
+    "wird",
+    "v",
+    "wird"
+   ],
+   [
+    "den Bus",
+    "x"
+   ],
+   [
+    "verpasst haben",
+    "t",
+    "end"
+   ]
+  ],
+  "neben": [
+   [
+    "wenn wir",
+    "c"
+   ],
+   [
+    "das Regal",
+    "x"
+   ],
+   [
+    "aufgebaut haben",
+    "t"
+   ],
+   [
+    "werden",
+    "v",
+    "werden"
+   ]
+  ]
+ },
+ "boards": {
+  "e02": {
+   "title": "Heute: Futur II",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Sie {v:wird} den Bus {t:verpasst haben}.",
+       "at": "verpasst haben"
+      },
+      {
+       "t": "Bis Freitag {v:werden} wir alles {t:geschafft haben}.",
+       "at": "geschafft haben"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "title": "Zwei Richtungen",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "lupe",
+       "t": "Sie {v:wird} den Bus {t:verpasst haben}. → zurück: eine Vermutung",
+       "at": "vermutet"
+      },
+      {
+       "pic": "zielfahne",
+       "t": "Bis Freitag {v:werden} wir alles {t:geschafft haben}. → nach vorn: dann ist es erledigt",
+       "at": "erledigt"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "Wo du es triffst",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "meeresspiegel",
+       "t": "Bis 2050 {v:wird} der Meeresspiegel {t:gestiegen sein}.",
+       "at": "Nachrichten"
+      },
+      {
+       "pic": "abgabe",
+       "t": "Bis Juni {v:wird} sie ihre Arbeit {t:abgegeben haben}.",
+       "at": "Fristen"
+      },
+      {
+       "pic": "schluessel",
+       "t": "Er {v:wird} den Schlüssel {t:verloren haben}.",
+       "at": "Gespräch"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "title": "Eine Frage",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "schon passiert … aber {v:wird}?",
+       "at": "Warum"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "Aus dem Perfekt …",
+   "items": [
+    {
+     "strip": "perf",
+     "steps": [
+      {
+       "at": "Perfektsatz",
+       "mark": "hat",
+       "label": "Perfekt"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "title": "… wird Futur II",
+   "items": [
+    {
+     "strip": "fut2",
+     "steps": [
+      {
+       "at": "Position 2",
+       "mark": "wird",
+       "label": "Position 2"
+      },
+      {
+       "at": "ans Ende",
+       "mark": "end",
+       "label": "Ende"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "Am Ende: zwei Wörter",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Ende = {t:Partizip II} + {t:haben / sein}",
+       "at": "zwei Wörter"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "= Infinitiv der Vergangenheit",
+       "at": "Das nennt man"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "Futur I und Futur II",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "",
+        "Position 2",
+        "Mitte",
+        "Ende"
+       ],
+       "cls": "head"
+      },
+      {
+       "c": [
+        "Futur I: Lena",
+        "{v:wird}",
+        "gleich hier",
+        "{t:sein}."
+       ],
+       "at": "Futur I"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "Futur I und Futur II",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "",
+        "Position 2",
+        "Mitte",
+        "Ende"
+       ],
+       "cls": "head"
+      },
+      {
+       "c": [
+        "Futur I: Lena",
+        "{v:wird}",
+        "gleich hier",
+        "{t:sein}."
+       ]
+      },
+      {
+       "c": [
+        "Futur II: Lena",
+        "{v:wird}",
+        "den Bus",
+        "{t:verpasst haben}."
+       ],
+       "at": "verpasst haben"
+      },
+      {
+       "c": [
+        "Futur II: Lena",
+        "{v:wird}",
+        "zu Fuß",
+        "{t:gegangen sein}."
+       ],
+       "at": "gegangen sein"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "haben oder sein?",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "{v:hat} verpasst",
+        "→ {v:wird} {t:verpasst haben}"
+       ],
+       "at": "entscheidet"
+      },
+      {
+       "c": [
+        "{v:ist} gegangen",
+        "→ {v:wird} {t:gegangen sein}"
+       ],
+       "at": "bleibt es bei sein"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "auch mit sein und haben",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "ist gewesen → {v:wird} {t:gewesen sein}",
+       "at": "gewesen sein"
+      },
+      {
+       "t": "hat gehabt → {v:wird} {t:gehabt haben}",
+       "at": "gehabt haben"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "title": "Passiv: drei Wörter am Ende",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Das Paket {v:wird} beim Nachbarn …",
+       "at": "drei Wörter"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "{t:abgegeben}",
+       "at": "abgegeben"
+      },
+      {
+       "t": "{t:worden}",
+       "at": "worden"
+      },
+      {
+       "t": "{t:sein}",
+       "at": "sein"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "title": "Bedeutung 1: Vermutung",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "hier: {v:wird} = ich vermute",
+       "at": "ich vermute"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Bedeutung 1: Vermutung",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "hier: {v:wird} = ich vermute"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "nichts gesehen",
+       "at": "nichts gesehen"
+      },
+      {
+       "t": "→ ein Schluss",
+       "at": "Schluss"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "title": "Oft dabei",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{e:wohl}",
+       "at": "wohl"
+      },
+      {
+       "t": "{e:sicher}",
+       "at": "sicher"
+      },
+      {
+       "t": "{e:bestimmt}",
+       "at": "bestimmt"
+      }
+     ]
+    }
+   ]
+  },
+  "h04": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Den {v:wirst} du {e:wohl} in der Werkstatt {t:gelassen haben}.",
+       "at": "wohl"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "title": "Zwei Vermutungen über Jonas",
+   "items": [
+    {
+     "timeline": {
+      "now": 0.62,
+      "marks": [
+       {
+        "x": 0.62,
+        "t": "jetzt"
+       }
+      ],
+      "notes": [
+       {
+        "x": 0.2,
+        "t": "Futur II: {v:wird} … {t:gegangen sein}",
+        "at": "hinter uns"
+       },
+       {
+        "x": 0.66,
+        "t": "Futur I: {v:wird} … {t:liegen}",
+        "at": "Das ist jetzt",
+        "row": 1
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "e18": {
+   "title": "Bedeutung 2: zurück aus der Zukunft",
+   "items": [
+    {
+     "timeline": {
+      "now": 0.12,
+      "marks": [
+       {
+        "x": 0.12,
+        "t": "jetzt"
+       },
+       {
+        "x": 0.88,
+        "t": "Freitag",
+        "flag": true,
+        "at": "Freitag"
+       }
+      ],
+      "arcs": [
+       {
+        "from": 0.88,
+        "to": 0.32,
+        "t": "schon erledigt",
+        "at": "schau zurück"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "e19": {
+   "title": "Ein Zeitpunkt in der Zukunft",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{v:werden} zeigt hier nach vorn",
+       "at": "wirklich nach vorn"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "bis Freitag",
+        "Bis Freitag {v:werden} wir alle Kisten {t:ausgepackt haben}."
+       ],
+       "at": "bis Freitag"
+      },
+      {
+       "c": [
+        "in einem Jahr",
+        "In einem Jahr {v:wird} Jonas sein Studium {t:beendet haben}."
+       ],
+       "at": "in einem Jahr"
+      },
+      {
+       "c": [
+        "bis Juni",
+        "Bis Juni {v:wird} Wanjiru ihre Doktorarbeit {t:abgegeben haben}."
+       ],
+       "at": "bis Juni"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "title": "Im Nebensatz",
+   "items": [
+    {
+     "strip": "neben",
+     "steps": [
+      {
+       "at": "ganz ans Ende",
+       "mark": "werden",
+       "label": "ganz am Ende"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "richtig, aber feierlich",
+       "at": "feierlich"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "Im Alltag: Perfekt",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "förmlich · Futur II",
+        "Wenn die Ministerin ihre Rede {t:gehalten haben} {v:wird}, {v:wird} die Fragerunde {t:beginnen}."
+       ],
+       "at": "förmlich"
+      },
+      {
+       "c": [
+        "im Alltag · Perfekt",
+        "Wenn die Ministerin ihre Rede {t:gehalten} {v:hat}, {v:beginnt} die Fragerunde."
+       ],
+       "at": "meistens das Perfekt"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Perfekt + Zeitangabe",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "förmlich · Futur II",
+        "Bis Freitag {v:werden} wir alles {t:geschafft haben}."
+       ],
+       "at": "Zukunft"
+      },
+      {
+       "c": [
+        "im Alltag · Perfekt",
+        "{e:Bis Freitag} {v:haben} wir alles {t:geschafft}."
+       ],
+       "at": "Zeitangabe"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Freitag → Das kommt erst noch.",
+       "at": "erst noch"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "title": "Das Perfekt kann drei Dinge",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Vergangenheit",
+        "Gestern {v:habe} ich Kato {t:getroffen}."
+       ],
+       "at": "Vergangenes"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "title": "Das Perfekt kann drei Dinge",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Vergangenheit",
+        "Gestern {v:habe} ich Kato {t:getroffen}."
+       ]
+      },
+      {
+       "c": [
+        "Abgeschlossenheit in der Gegenwart",
+        "Wer {t:bezahlt} {v:hat}, darf hinein. (immer wieder)"
+       ],
+       "at": "Abgeschlossenheit in der Gegenwart"
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "title": "Das Perfekt kann drei Dinge",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Vergangenheit",
+        "Gestern {v:habe} ich Kato {t:getroffen}."
+       ]
+      },
+      {
+       "c": [
+        "Abgeschlossenheit in der Gegenwart",
+        "Wer {t:bezahlt} {v:hat}, darf hinein. (immer wieder)"
+       ]
+      },
+      {
+       "c": [
+        "Abgeschlossenheit in der Zukunft",
+        "Morgen um acht {v:habe} ich den Bericht {t:fertiggestellt}. (erst später fertig)"
+       ],
+       "at": "Abgeschlossenheit in der Zukunft"
+      }
+     ]
+    }
+   ]
+  },
+  "e26": {
+   "title": "haben oder sein?",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "nach Hause gegangen {e:haben}"
+       ],
+       "at": "Fast"
+      },
+      {
+       "c": [
+        "{v:ist} gegangen →",
+        "✓ {t:gegangen sein}"
+       ],
+       "at": "auch im Futur II sein"
+      }
+     ]
+    }
+   ]
+  },
+  "e27": {
+   "title": "Die Reihenfolge am Ende",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "Selin wird Glück {e:haben gehabt}."
+       ],
+       "at": "Nicht"
+      },
+      {
+       "c": [
+        "✓",
+        "Selin {v:wird} Glück {t:gehabt haben}."
+       ],
+       "at": "Zuerst"
+      }
+     ]
+    }
+   ]
+  },
+  "e28": {
+   "title": "Passiv: worden",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ abgegeben {e:ge}worden sein",
+       "at": "zu viel",
+       "to": "✓ {t:abgegeben worden sein}",
+       "toAt": "Im Passiv",
+       "fx": "cork"
+      }
+     ]
+    }
+   ]
+  },
+  "e29": {
+   "title": "Eselsbrücke",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Perfekt + {v:werden}",
+       "at": "Zum Merken"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "hat → {t:haben}",
+       "at": "Aus hat"
+      },
+      {
+       "t": "ist → {t:sein}",
+       "at": "aus ist"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "… ganz ans Ende",
+       "at": "ganz ans Ende"
+      }
+     ]
+    }
+   ]
+  },
+  "e30": {
+   "title": "Zwei Bilder",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "lupe",
+       "t": "Lupe: Vermutung über Vergangenes",
+       "at": "Die Lupe"
+      },
+      {
+       "pic": "zielfahne",
+       "t": "Zielfahne: fertig bis …",
+       "at": "Die Zielfahne"
+      }
+     ]
+    }
+   ]
+  },
+  "e31": {
+   "title": "Zusammenfassung",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "{v:werden} auf Position 2 · Ende: {t:Partizip II + haben/sein}"
+       ],
+       "at": "Erstens"
+      },
+      {
+       "c": [
+        "2",
+        "Vermutung über Vergangenes: {v:wird} wohl … {t:verpasst haben}"
+       ],
+       "at": "Zweitens"
+      },
+      {
+       "c": [
+        "3",
+        "fertig bis …: Bis Freitag {v:werden} wir … {t:geschafft haben}"
+       ],
+       "at": "Drittens"
+      },
+      {
+       "c": [
+        "4",
+        "Alltag: Bis Freitag {v:haben} wir … {t:geschafft}"
+       ],
+       "at": "viertens"
+      }
+     ]
+    }
+   ]
+  },
+  "e32": {
+   "title": "Bonus-Tipp",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "plan",
+       "t": "Plan: Am Montag {v:fange} ich {t:an}.",
+       "at": "Präsens"
+      },
+      {
+       "pic": "ankommen",
+       "t": "Vermutung: Sie {v:wird} schon {t:angekommen sein}.",
+       "at": "Vermutungen"
+      }
+     ]
+    }
+   ]
+  },
+  "e33": {
+   "title": "So übst du weiter",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · Prüfen",
+       "at": "Üben"
+      },
+      {
+       "t": "Im Spiel üben",
+       "at": "Im Spiel"
+      }
+     ]
+    }
+   ]
+  },
+  "e34": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Mitspielen",
+       "at": "Mitspielen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "parts": {
+  "choice": "Tippe die richtige Form an.",
+  "meaning": "Was bedeutet das Perfekt hier? Tippe an.",
+  "order": "Tippe die Teile in der richtigen Reihenfolge an.",
+  "type": "Schreib den Satz."
+ },
+ "why": {
+  "form": "Frag dich: Wie heißt das Perfekt? Geht es um vorhin, jetzt oder später?",
+  "type": "Futur II: {v:werden} auf Position 2, am Ende Partizip und haben oder sein.",
+  "caps": "Fast! Schau auf die großen und kleinen Buchstaben.",
+  "t_end": "Am Ende stehen Partizip und haben oder sein.",
+  "v_2": "{v:werden} steht auf Position 2.",
+  "v_1": "Das Verb steht auf Position 1.",
+  "first": "Der große Anfangsbuchstabe zeigt den Satzanfang.",
+  "mid": "Anfang und Ende stimmen. Schau noch einmal auf die Mitte."
+ },
+ "practice": [
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p01",
+   "q": "Jonas ist heute nicht gekommen. Frau Huber: „Er wird den Bus verpasst ___.“",
+   "options": [
+    "haben",
+    "sein"
+   ],
+   "right": 0,
+   "why": {
+    "1": "Im Perfekt: Er {v:hat} den Bus verpasst. Also: {t:verpasst haben}."
+   },
+   "react": "r01",
+   "pic": "bus",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "q1": {
+        "pic": "bus",
+        "tone": "guess",
+        "x": -1.1,
+        "y": 2.35,
+        "d": 0.12,
+        "s": 0.7,
+        "bob": 0.02
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "sure": [
+       "q1"
+      ]
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "move": {
+       "q1": {
+        "x": -1.43,
+        "y": 0.3,
+        "d": 0.66,
+        "s": 0.3,
+        "dur": 1,
+        "arc": 0.3
+       }
+      }
+     },
+     {
+      "prop": {
+       "k0": {
+        "thing": "kisteauf"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "pop": [
+       "k0"
+      ]
+     },
+     {
+      "set": {
+       "done": {
+        "to": 0.085,
+        "dur": 0.8
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "q1": {
+         "rot": 0.15,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "q1": {
+         "rot": -0.15,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "q1": {
+         "rot": 0,
+         "dur": 0.15
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p02",
+   "q": "Die Nachbarin ist nicht mehr im Treppenhaus. Lena: „Sie wird schon nach Hause gegangen ___.“",
+   "options": [
+    "sein",
+    "haben"
+   ],
+   "right": 0,
+   "why": {
+    "1": "Im Perfekt: Sie {v:ist} gegangen. Also: {t:gegangen sein}."
+   },
+   "react": "r02",
+   "pic": "nachbarin",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "q2": {
+        "pic": "nachbarin",
+        "tone": "guess",
+        "x": -1.35,
+        "y": 2.3,
+        "d": 0.12,
+        "s": 0.7,
+        "bob": 0.02
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "q2": {
+        "pic": "nachbarin"
+       }
+      }
+     },
+     {
+      "sure": [
+       "q2"
+      ]
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "move": {
+       "q2": {
+        "x": -2.1,
+        "y": 0.3,
+        "d": 0.66,
+        "s": 0.3,
+        "dur": 1,
+        "arc": 0.3
+       }
+      }
+     },
+     {
+      "prop": {
+       "k1": {
+        "thing": "kisteauf"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "pop": [
+       "k1"
+      ]
+     },
+     {
+      "set": {
+       "done": {
+        "to": 0.17,
+        "dur": 0.8
+       }
+      }
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "prop": {
+        "q2": {
+         "pic": "festgeklebt"
+        }
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "q2": {
+         "rot": 0.15,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "q2": {
+         "rot": -0.15,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "q2": {
+         "rot": 0,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.4
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p03",
+   "q": "Anton geht nicht ans Telefon. Was vermutest du über jetzt? „___“",
+   "options": [
+    "Er wird jetzt im Auto sein.",
+    "Er wird jetzt im Auto gewesen sein."
+   ],
+   "right": 0,
+   "why": {
+    "1": "Das wäre eine Vermutung über vorhin. Für jetzt: Futur I, {v:wird} … {t:sein}."
+   },
+   "react": "r03",
+   "pic": "auto",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "phone": {
+        "thing": "handy",
+        "on": "lena",
+        "x": 0.22,
+        "y": 1.42,
+        "d": 0.05
+       },
+       "q3": {
+        "pic": "auto",
+        "tone": "guess",
+        "x": 1,
+        "y": 2.5,
+        "d": 0.12,
+        "s": 0.7,
+        "bob": 0.02
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "phone": null
+      }
+     },
+     {
+      "move": {
+       "q3": {
+        "x": -0.65,
+        "y": 1.1,
+        "d": 0.64,
+        "s": 0.42,
+        "dur": 1,
+        "arc": 0.3
+       }
+      }
+     },
+     {
+      "tape": {
+       "lit": 0
+      }
+     },
+     {
+      "prop": {
+       "k2": {
+        "thing": "kisteauf"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "pop": [
+       "k2"
+      ]
+     },
+     {
+      "set": {
+       "done": {
+        "to": 0.255,
+        "dur": 0.8
+       }
+      }
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "move": {
+        "q3": {
+         "x": -1.43,
+         "y": 0.75,
+         "d": 0.64,
+         "s": 0.42,
+         "dur": 0.9,
+         "arc": 0.3
+        }
+       }
+      },
+      {
+       "wait": 0.6
+      },
+      {
+       "move": {
+        "q3": {
+         "x": 1,
+         "y": 2.5,
+         "d": 0.12,
+         "s": 0.7,
+         "dur": 0.8
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p04",
+   "cue": "Lena: „Hat Anton den Schraubenzieher vergessen?“ Antworte mit „Ja, er wird wohl …“.",
+   "ok": [
+    "Ja, er wird wohl den Schraubenzieher vergessen haben",
+    "Ja er wird wohl den Schraubenzieher vergessen haben",
+    "Ja, er wird den Schraubenzieher wohl vergessen haben",
+    "Ja er wird den Schraubenzieher wohl vergessen haben",
+    "Ja, er wird ihn wohl vergessen haben",
+    "Ja er wird ihn wohl vergessen haben"
+   ],
+   "end": ".",
+   "chips": [
+    "Ja, er wird wohl",
+    "den Schraubenzieher",
+    "vergessen",
+    "haben",
+    "sein"
+   ],
+   "bad": {
+    "Ja, er wird wohl den Schraubenzieher vergessen": "Am Ende fehlt noch {t:haben}: {t:vergessen haben}.",
+    "Ja, er wird wohl den Schraubenzieher vergessen sein": "Im Perfekt: Er {v:hat} ihn vergessen. Also: {t:vergessen haben}.",
+    "Ja, er wird wohl den Schraubenzieher haben vergessen": "Zuerst das Partizip, dann haben: {t:vergessen haben}.",
+    "Ja, er hat wohl den Schraubenzieher vergessen": "Das ist das Perfekt. Für die Vermutung: {v:wird} … {t:vergessen haben}."
+   },
+   "hint": "Ja, er {v:wird} wohl den Schraubenzieher {t:vergessen haben}.",
+   "react": "r04",
+   "pic": "vergessen",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "q3": {
+        "show": false
+       },
+       "q4": {
+        "pic": "vergessen",
+        "tone": "guess",
+        "x": 1,
+        "y": 2.5,
+        "d": 0.12,
+        "s": 0.7,
+        "bob": 0.02
+       }
+      }
+     },
+     {
+      "tape": {
+       "lit": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "face": {
+       "anton": "surprised"
+      }
+     },
+     {
+      "sure": [
+       "q4"
+      ]
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "face": {
+       "anton": "laugh"
+      }
+     },
+     {
+      "move": {
+       "q4": {
+        "x": -0.9,
+        "y": 0.3,
+        "d": 0.66,
+        "s": 0.3,
+        "dur": 1,
+        "arc": 0.3
+       }
+      }
+     },
+     {
+      "prop": {
+       "k3": {
+        "thing": "kisteauf"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "pop": [
+       "k3"
+      ]
+     },
+     {
+      "set": {
+       "done": {
+        "to": 0.34,
+        "dur": 0.8
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "move": {
+        "q4": {
+         "rot": 0.15,
+         "dur": 0.15
+        }
+       }
+      },
+      {
+       "wait": 0.15
+      },
+      {
+       "move": {
+        "q4": {
+         "rot": -0.15,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "q4": {
+         "rot": 0,
+         "dur": 0.15
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p05",
+   "cue": "Bau die Vermutung. Eine Kachel bleibt übrig.",
+   "tiles": [
+    "Das Paket",
+    "wird",
+    "beim Nachbarn",
+    "abgegeben",
+    "worden",
+    "sein",
+    "geworden"
+   ],
+   "roles": [
+    "n",
+    "v",
+    "x",
+    "t",
+    "t",
+    "t",
+    "t"
+   ],
+   "slots": 6,
+   "ok": [
+    "Das Paket wird beim Nachbarn abgegeben worden sein"
+   ],
+   "end": ".",
+   "bad": {
+    "Das Paket wird beim Nachbarn abgegeben geworden sein": "Ein ge zu viel: Im Passiv heißt es {t:worden}."
+   },
+   "why": {
+    "mid": "Am Ende drei Wörter, in dieser Reihenfolge: {t:abgegeben worden sein}.",
+    "t_end": "Am Ende drei Wörter, in dieser Reihenfolge: {t:abgegeben worden sein}."
+   },
+   "react": "r05",
+   "pic": "paket",
+   "stage": {
+    "start": [],
+    "right": [
+     {
+      "sfx": "creak"
+     },
+     {
+      "prop": {
+       "par": {
+        "thing": "paket",
+        "x": -3.4,
+        "y": 1.3,
+        "d": 0.1
+       }
+      }
+     },
+     {
+      "move": {
+       "par": {
+        "x": -1.45,
+        "y": 1.12,
+        "d": 0.1,
+        "dur": 1.2,
+        "arc": 0.5
+       }
+      }
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "par": {
+        "on": "lena",
+        "x": 0.3,
+        "y": 1.12,
+        "d": 0.06
+       }
+      }
+     },
+     {
+      "prop": {
+       "k4": {
+        "thing": "kisteauf"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "pop": [
+       "k4"
+      ]
+     },
+     {
+      "set": {
+       "done": {
+        "to": 0.42500000000000004,
+        "dur": 0.8
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "prop": {
+        "ge": {
+         "word": "{e:ge}worden",
+         "look": "paper",
+         "x": -0.7000000000000001,
+         "y": 2.35,
+         "d": 0.2,
+         "s": 0.9
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "morph": {
+        "ge": {
+         "to": "worden",
+         "fx": "cork"
+        }
+       }
+      },
+      {
+       "wait": 0.6
+      },
+      {
+       "prop": {
+        "ge": {
+         "show": false
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p06",
+   "cue": "Anton steckt die Fahne auf den Freitag. Bau seinen Satz.",
+   "tiles": [
+    "Bis Freitag",
+    "werden",
+    "wir",
+    "das Regal",
+    "aufgebaut",
+    "haben"
+   ],
+   "roles": [
+    "x",
+    "v",
+    "n",
+    "x",
+    "t",
+    "t"
+   ],
+   "first": 0,
+   "ok": [
+    "Bis Freitag werden wir das Regal aufgebaut haben",
+    "Wir werden bis Freitag das Regal aufgebaut haben",
+    "Das Regal werden wir bis Freitag aufgebaut haben"
+   ],
+   "end": ".",
+   "bad": {
+    "Bis Freitag werden wir das Regal haben aufgebaut": "Zuerst das Partizip, dann haben: {t:aufgebaut haben}."
+   },
+   "why": {
+    "t_end": "Ganz am Ende: {t:aufgebaut haben}.",
+    "v_2": "{v:werden} steht auf Position 2.",
+    "mid": "Schau auf die Mitte: Wer baut bis Freitag was auf?"
+   },
+   "react": "r06",
+   "pic": "regal",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "par": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "tint": {
+       "tone": "future",
+       "to": 0.7,
+       "dur": 0.6
+      }
+     },
+     {
+      "cam": [
+       3,
+       1,
+       1.6
+      ]
+     },
+     {
+      "sfx": "roll"
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "pop": [
+       "shelf"
+      ]
+     },
+     {
+      "prop": {
+       "shelf2": {
+        "thing": "regal",
+        "x": 4.6,
+        "y": 0,
+        "d": -1.1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "tape": {
+       "now": 1.5
+      }
+     },
+     {
+      "tape": {
+       "arc": {
+        "from": 1.5,
+        "to": -0.25,
+        "t": "schon erledigt"
+       }
+      }
+     },
+     {
+      "wait": 1.6
+     },
+     {
+      "tint": {
+       "tone": null,
+       "dur": 0.6
+      }
+     },
+     {
+      "tape": {
+       "arc": null,
+       "now": -0.65
+      }
+     },
+     {
+      "cam": [
+       0.1,
+       1,
+       1.4
+      ]
+     },
+     {
+      "wait": 1.4
+     },
+     {
+      "prop": {
+       "k5": {
+        "thing": "kisteauf"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "pop": [
+       "k5"
+      ]
+     },
+     {
+      "set": {
+       "done": {
+        "to": 0.51,
+        "dur": 0.8
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": []
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p07",
+   "cue": "Sag es wie im Alltag, mit Perfekt: „Bis Freitag werden wir alle Lampen aufgehängt haben.“",
+   "ok": [
+    "Bis Freitag haben wir alle Lampen aufgehängt",
+    "Wir haben bis Freitag alle Lampen aufgehängt",
+    "Alle Lampen haben wir bis Freitag aufgehängt"
+   ],
+   "end": ".",
+   "chips": [
+    "Bis Freitag",
+    "haben",
+    "werden",
+    "wir",
+    "alle Lampen",
+    "aufgehängt"
+   ],
+   "bad": {
+    "Bis Freitag haben wir alle Lampen aufgehängt haben": "Im Perfekt steht am Ende nur {t:aufgehängt}.",
+    "Bis Freitag wir haben alle Lampen aufgehängt": "{v:haben} steht auf Position 2.",
+    "Bis Freitag werden wir alle Lampen aufgehängt haben": "Das ist noch das Futur II. Im Alltag: {v:haben} … {t:aufgehängt}.",
+    "Bis Freitag hängen wir alle Lampen auf": "Das ist das Präsens. Gesucht ist das Perfekt: {v:haben} … {t:aufgehängt}."
+   },
+   "hint": "Bis Freitag {v:haben} wir alle Lampen {t:aufgehängt}.",
+   "react": "r07",
+   "pic": "lampen",
+   "stage": {
+    "start": [],
+    "right": [
+     {
+      "set": {
+       "done": {
+        "to": 0.75,
+        "dur": 1
+       }
+      }
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "prop": {
+       "k6": {
+        "thing": "kisteauf"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "pop": [
+       "k6"
+      ]
+     },
+     {
+      "set": {
+       "done": {
+        "to": 0.5950000000000001,
+        "dur": 0.8
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": []
+    }
+   }
+  },
+  {
+   "part": "meaning",
+   "kind": "choice",
+   "src": "p08",
+   "q": "Lena: „Sobald ich die Lampe aufgehängt habe, rufe ich dich an.“ Das Perfekt bedeutet hier: ___",
+   "options": [
+    "Vergangenheit",
+    "Abgeschlossenheit in der Gegenwart",
+    "Abgeschlossenheit in der Zukunft"
+   ],
+   "right": 2,
+   "why": {
+    "0": "Die Lampe hängt noch nicht: Es geht um später.",
+    "1": "Keine Regel für immer: Es geht um einmal, später."
+   },
+   "react": "r08",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ball": {
+        "thing": "murmel",
+        "x": -0.65,
+        "y": 0.08,
+        "d": 0.65,
+        "s": 1.6,
+        "glow": 0.8
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "ball": {
+        "x": 1.5,
+        "rot": 25,
+        "dur": 1.3
+       }
+      }
+     },
+     {
+      "wait": 1.3
+     },
+     {
+      "tape": {
+       "lit": 1
+      }
+     },
+     {
+      "prop": {
+       "k7": {
+        "thing": "kisteauf"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "pop": [
+       "k7"
+      ]
+     },
+     {
+      "set": {
+       "done": {
+        "to": 0.68,
+        "dur": 0.8
+       }
+      }
+     }
+    ],
+    "miss": {
+     "0": [
+      {
+       "move": {
+        "ball": {
+         "x": -2.1,
+         "rot": -25,
+         "dur": 1.1
+        }
+       }
+      },
+      {
+       "wait": 1.2
+      },
+      {
+       "move": {
+        "ball": {
+         "x": -0.65,
+         "rot": 0,
+         "dur": 0.9
+        }
+       }
+      }
+     ],
+     "1": [
+      {
+       "move": {
+        "ball": {
+         "x": -0.30000000000000004,
+         "d": 0.87,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "wait": 0.4
+      },
+      {
+       "move": {
+        "ball": {
+         "x": -1,
+         "d": 0.87,
+         "dur": 0.5
+        }
+       }
+      },
+      {
+       "wait": 0.5
+      },
+      {
+       "move": {
+        "ball": {
+         "x": -0.65,
+         "d": 0.65,
+         "dur": 0.4
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "meaning",
+   "kind": "choice",
+   "src": "p09",
+   "q": "Frau Huber: „Wer seine Kiste ausgepackt hat, bekommt ein Stück Kuchen.“ Das Perfekt bedeutet hier: ___",
+   "options": [
+    "Vergangenheit",
+    "Abgeschlossenheit in der Gegenwart",
+    "Abgeschlossenheit in der Zukunft"
+   ],
+   "right": 1,
+   "why": {
+    "0": "Nicht gestern: Das gilt jedes Mal.",
+    "2": "Nicht nur einmal später: Das gilt immer wieder."
+   },
+   "react": "r09",
+   "stage": {
+    "start": [
+     {
+      "tape": {
+       "lit": null
+      }
+     },
+     {
+      "move": {
+       "ball": {
+        "x": -0.65,
+        "rot": 0,
+        "dur": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "cake": {
+        "thing": "kuchen",
+        "on": "huber",
+        "x": 0.3,
+        "y": 1.1,
+        "d": 0.05
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "gate": {
+        "pic": "drehkreuz",
+        "x": -0.15,
+        "y": 1.6,
+        "d": 0.1,
+        "s": 0.55
+       }
+      }
+     },
+     {
+      "move": {
+       "ball": {
+        "x": -0.30000000000000004,
+        "d": 0.87,
+        "rot": 3,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "wait": 0.45
+     },
+     {
+      "move": {
+       "ball": {
+        "x": -0.65,
+        "d": 1.02,
+        "rot": 6,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "wait": 0.45
+     },
+     {
+      "move": {
+       "ball": {
+        "x": -1,
+        "d": 0.87,
+        "rot": 9,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "wait": 0.45
+     },
+     {
+      "move": {
+       "ball": {
+        "x": -0.65,
+        "d": 0.65,
+        "rot": 12,
+        "dur": 0.45
+       }
+      }
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "pop": [
+       "gate"
+      ]
+     },
+     {
+      "prop": {
+       "k8": {
+        "thing": "kisteauf"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "pop": [
+       "k8"
+      ]
+     },
+     {
+      "set": {
+       "done": {
+        "to": 0.765,
+        "dur": 0.8
+       }
+      }
+     }
+    ],
+    "miss": {
+     "0": [
+      {
+       "move": {
+        "ball": {
+         "x": -2.1,
+         "rot": -25,
+         "dur": 1.1
+        }
+       }
+      },
+      {
+       "wait": 1.2
+      },
+      {
+       "move": {
+        "ball": {
+         "x": -0.65,
+         "rot": 0,
+         "dur": 0.9
+        }
+       }
+      }
+     ],
+     "2": [
+      {
+       "move": {
+        "ball": {
+         "x": 1.5,
+         "rot": 25,
+         "dur": 1.1
+        }
+       }
+      },
+      {
+       "wait": 1.2
+      },
+      {
+       "move": {
+        "ball": {
+         "x": -0.65,
+         "rot": 0,
+         "dur": 0.9
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p10",
+   "cue": "Anton, ganz feierlich: „Wir werden erst Pause machen, wenn wir die Küche …“",
+   "tiles": [
+    "eingeräumt",
+    "werden",
+    "haben"
+   ],
+   "roles": [
+    "t",
+    "t",
+    "t"
+   ],
+   "ok": [
+    "eingeräumt haben werden"
+   ],
+   "end": ".",
+   "why": {
+    "mid": "Im Nebensatz steht {v:werden} ganz am Ende: {t:eingeräumt haben werden}."
+   },
+   "react": "r10",
+   "pic": "rede",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ball": null,
+       "cake": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "pult": {
+        "thing": "pult",
+        "x": 1.1,
+        "y": 0,
+        "d": 0.3
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "anton": "point"
+      }
+     },
+     {
+      "face": {
+       "lena": "laugh",
+       "huber": "smile"
+      }
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "prop": {
+       "pult": {
+        "show": false
+       }
+      }
+     },
+     {
+      "prop": {
+       "k9": {
+        "thing": "kisteauf"
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 0.35
+     },
+     {
+      "pop": [
+       "k9"
+      ]
+     },
+     {
+      "set": {
+       "done": {
+        "to": 0.85,
+        "dur": 0.8
+       }
+      }
+     }
+    ],
+    "miss": {
+     "*": []
+    }
+   }
+  }
+ ],
+ "acts": [
+  {
+   "name": "Wo bleibt Lena?",
+   "cast": [
+    "anton",
+    "huber",
+    "lena"
+   ],
+   "set": "werkstatt",
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 2.7,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       },
+       "huber": {
+        "x": 1.15,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -3.4,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "cam": [
+       2,
+       1,
+       0.1
+      ]
+     },
+     {
+      "sit": {
+       "huber": true
+      }
+     },
+     {
+      "prop": {
+       "clock": {
+        "thing": "wanduhr",
+        "x": 0.4,
+        "y": 2.2,
+        "d": -1.6,
+        "s": 1.4
+       },
+       "seat": {
+        "thing": "kiste",
+        "x": 1.15,
+        "y": 0,
+        "d": 0.2,
+        "s": 0.9
+       },
+       "th": {
+        "thing": "thermos",
+        "x": 1.6,
+        "y": 0.55,
+        "d": 0.21
+       },
+       "b1": {
+        "thing": "kiste",
+        "x": -0.8,
+        "y": 0,
+        "d": -0.6,
+        "s": 1
+       },
+       "b2": {
+        "thing": "kiste",
+        "x": -0.2,
+        "y": 0,
+        "d": -0.7,
+        "s": 1
+       },
+       "b3": {
+        "thing": "kiste",
+        "x": -0.5,
+        "y": 0.45,
+        "d": -0.65,
+        "s": 1
+       },
+       "b4": {
+        "thing": "kiste",
+        "x": 0,
+        "y": 0.45,
+        "d": -0.72,
+        "s": 0.85
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "außer Lena",
+        {
+         "face": {
+          "anton": "surprised"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Viertel nach acht",
+        {
+         "prop": {
+          "clock": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "Wo bleibt",
+        {
+         "prop": {
+          "clock": {
+           "glow": 0
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "a01"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "face": {
+       "huber": "smile"
+      }
+     },
+     {
+      "cues": [
+       [
+        "verpasst haben",
+        {
+         "prop": {
+          "g1": {
+           "pic": "bus",
+           "tone": "guess",
+           "x": 1.15,
+           "y": 2.2,
+           "d": 0.12,
+           "s": 0.8,
+           "bob": 0.02
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "h01"
+     }
+    ],
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -3.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "plant": {
+        "thing": "pflanze",
+        "on": "lena",
+        "x": 0.3,
+        "y": 0.78,
+        "d": 0.05,
+        "s": 0.9
+       }
+      }
+     },
+     {
+      "run": {
+       "lena": 0.3
+      }
+     },
+     {
+      "sfx": "creak"
+     },
+     {
+      "wait": 0.3
+     },
+     {
+      "face": {
+       "lena": "surprised"
+      }
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "verpasst",
+        {
+         "sure": [
+          "g1"
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l01"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "face": {
+       "huber": "laugh"
+      }
+     },
+     {
+      "say": "h02"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "huber"
+      ]
+     },
+     {
+      "turn": {
+       "lena": true
+      }
+     },
+     {
+      "face": {
+       "lena": "sad"
+      }
+     },
+     {
+      "say": "l02"
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "happy"
+      }
+     },
+     {
+      "cues": [
+       [
+        "Bis Freitag",
+        {
+         "prop": {
+          "flag": {
+           "word": "Freitag",
+           "look": "flag",
+           "x": 3.35,
+           "y": 0.95,
+           "d": -0.2,
+           "s": 1
+          }
+         }
+        }
+       ],
+       [
+        "geschafft haben",
+        {
+         "prop": {
+          "glimpse": {
+           "pic": "fertig",
+           "tone": "ghost",
+           "x": 3.85,
+           "y": 2.3,
+           "d": 0.1,
+           "s": 0.7,
+           "bob": 0.02
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "a02"
+     }
+    ],
+    [
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "tape": {
+       "look": "band",
+       "from": -1.6,
+       "to": 5.2,
+       "d": 0.62,
+       "now": 0.75,
+       "marks": [
+        {
+         "x": 0.75,
+         "t": "jetzt"
+        }
+       ],
+       "dur": 1.4
+      }
+     },
+     {
+      "cues": [
+       [
+        "schaut zurück",
+        {
+         "move": {
+          "g1": {
+           "x": -0.55,
+           "y": 0.62,
+           "d": 0.64,
+           "s": 0.46,
+           "dur": 1.1,
+           "arc": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "nach vorn",
+        {
+         "move": {
+          "flag": {
+           "x": 3.85,
+           "y": 0,
+           "d": 0.64,
+           "dur": 1,
+           "arc": 0.4
+          },
+          "glimpse": {
+           "x": 3.85,
+           "y": 1.55,
+           "s": 0.55,
+           "dur": 1
+          }
+         }
+        }
+       ],
+       [
+        "erledigt",
+        {
+         "prop": {
+          "flag": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "flag": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "say": "e04"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "huber": "think"
+      }
+     },
+     {
+      "say": "e05"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Aus dem Perfekt wird Futur II",
+   "cast": [
+    "anton"
+   ],
+   "set": "werkstatt",
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.85,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.9,
+       1,
+       0.1
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Perfektsatz",
+        {
+         "prop": {
+          "t0": {
+           "word": "Lena",
+           "x": 0.45,
+           "y": 1.32,
+           "d": 0.3,
+           "s": 1
+          },
+          "t1": {
+           "word": "{v:hat}",
+           "x": 1.05,
+           "y": 1.32,
+           "d": 0.3,
+           "s": 1
+          },
+          "t2": {
+           "word": "den Bus",
+           "x": 1.82,
+           "y": 1.32,
+           "d": 0.3,
+           "s": 1
+          },
+          "t3": {
+           "word": "{t:verpasst}",
+           "x": 2.78,
+           "y": 1.32,
+           "d": 0.3,
+           "s": 1
+          }
+         }
+        }
+       ],
+       [
+        "Perfektsatz",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "s2": {
+        "word": "Position 2",
+        "look": "slot",
+        "x": 1.05,
+        "y": 1.32,
+        "d": 0.29,
+        "w": 0.72
+       },
+       "sE": {
+        "word": "Ende",
+        "look": "slot",
+        "x": 2.78,
+        "y": 1.32,
+        "d": 0.29,
+        "w": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "setzt er",
+        {
+         "prop": {
+          "wd": {
+           "word": "{v:wird}",
+           "x": 1.05,
+           "y": 2.45,
+           "d": 0.3,
+           "s": 1,
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "setzt er",
+        {
+         "trig": {
+          "anton": "pull"
+         }
+        }
+       ],
+       [
+        "Position 2",
+        {
+         "move": {
+          "t1": {
+           "y": 1.8,
+           "dur": 0.35
+          },
+          "wd": {
+           "y": 1.32,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "Position 2",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "Platz machen",
+        {
+         "move": {
+          "t1": {
+           "x": 3.62,
+           "y": 1.32,
+           "s": 0.85,
+           "dur": 1.3,
+           "arc": 0.3
+          },
+          "sE": {
+           "x": 3.18,
+           "w": 1.9,
+           "dur": 1
+          }
+         }
+        }
+       ],
+       [
+        "Grundform",
+        {
+         "morph": {
+          "t1": {
+           "to": "{t:haben}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "Grundform",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e07"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "wd": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "zwei Wörter",
+        {
+         "prop": {
+          "t3": {
+           "glow": 1
+          },
+          "t1": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "t3": {
+        "glow": 0
+       },
+       "t1": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "t0": null,
+       "t1": null,
+       "t2": null,
+       "t3": null,
+       "wd": null
+      }
+     },
+     {
+      "prop": {
+       "s2": {
+        "word": "Position 2",
+        "look": "slot",
+        "x": 1.05,
+        "y": 1.32,
+        "d": 0.29,
+        "w": 0.72
+       },
+       "sE": {
+        "word": "Ende",
+        "look": "slot",
+        "x": 2.78,
+        "y": 1.32,
+        "d": 0.29,
+        "w": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "t0": {
+        "word": "Lena",
+        "x": 0.45,
+        "y": 1.32,
+        "d": 0.3,
+        "s": 1
+       },
+       "t1": {
+        "word": "{v:ist}",
+        "x": 1.05,
+        "y": 1.32,
+        "d": 0.3,
+        "s": 1
+       },
+       "t2": {
+        "word": "zu Fuß",
+        "x": 1.82,
+        "y": 1.32,
+        "d": 0.3,
+        "s": 1
+       },
+       "t3": {
+        "word": "{t:gegangen}",
+        "x": 2.78,
+        "y": 1.32,
+        "d": 0.3,
+        "s": 1
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "cues": [
+       [
+        "Es heißt",
+        {
+         "prop": {
+          "wd": {
+           "word": "{v:wird}",
+           "x": 1.05,
+           "y": 2.45,
+           "d": 0.3,
+           "s": 1,
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "Es heißt",
+        {
+         "move": {
+          "t1": {
+           "y": 1.8,
+           "dur": 0.35
+          },
+          "wd": {
+           "y": 1.32,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "Es heißt",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "bleibt es bei sein",
+        {
+         "move": {
+          "t1": {
+           "x": 3.55,
+           "y": 1.32,
+           "s": 0.85,
+           "dur": 1.1,
+           "arc": 0.3
+          },
+          "sE": {
+           "x": 3.15,
+           "w": 1.85,
+           "dur": 0.9
+          }
+         }
+        }
+       ],
+       [
+        "bleibt es bei sein",
+        {
+         "morph": {
+          "t1": {
+           "to": "{t:sein}",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "wd": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "t0": null,
+       "t1": null,
+       "t2": null,
+       "t3": null,
+       "wd": null,
+       "s2": null
+      }
+     },
+     {
+      "walk": {
+       "anton": 4.35
+      }
+     },
+     {
+      "prop": {
+       "p0": {
+        "word": "Das Paket {v:wird} beim Nachbarn",
+        "x": 0.95,
+        "y": 1.32,
+        "d": 0.3,
+        "s": 0.8
+       },
+       "sE": {
+        "word": "Ende",
+        "look": "slot",
+        "x": 2.4,
+        "y": 1.32,
+        "d": 0.29,
+        "w": 0.5
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "drei Wörter",
+        {
+         "move": {
+          "sE": {
+           "x": 2.98,
+           "w": 1.72,
+           "dur": 0.8
+          }
+         }
+        }
+       ],
+       [
+        "abgegeben",
+        {
+         "prop": {
+          "q0": {
+           "word": "{t:abgegeben}",
+           "x": 2.45,
+           "y": 2.3,
+           "d": 0.3,
+           "s": 0.8
+          }
+         }
+        }
+       ],
+       [
+        "abgegeben",
+        {
+         "move": {
+          "q0": {
+           "y": 1.32,
+           "dur": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "abgegeben",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "worden",
+        {
+         "prop": {
+          "q1": {
+           "word": "{t:worden}",
+           "x": 3.06,
+           "y": 2.3,
+           "d": 0.3,
+           "s": 0.8
+          }
+         }
+        }
+       ],
+       [
+        "worden",
+        {
+         "move": {
+          "q1": {
+           "y": 1.32,
+           "dur": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "worden",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "sein",
+        {
+         "prop": {
+          "q2": {
+           "word": "{t:sein}",
+           "x": 3.55,
+           "y": 2.3,
+           "d": 0.3,
+           "s": 0.8
+          }
+         }
+        }
+       ],
+       [
+        "sein",
+        {
+         "move": {
+          "q2": {
+           "y": 1.32,
+           "dur": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "sein",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e13"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Vermuten, was passiert ist",
+   "cast": [
+    "lena",
+    "huber",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.55,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.75,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 1.75,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.2,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "wet": 1
+      }
+     },
+     {
+      "prop": {
+       "m0": {
+        "thing": "kiste",
+        "x": 2.3,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m1": {
+        "thing": "kiste",
+        "x": 2.9,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m2": {
+        "thing": "kiste",
+        "x": 2.6,
+        "y": 0.45,
+        "d": -0.96,
+        "s": 1
+       },
+       "m3": {
+        "thing": "kiste",
+        "x": 3.5,
+        "y": 0,
+        "d": -1,
+        "s": 1
+       },
+       "m4": {
+        "thing": "kiste",
+        "x": -3.6,
+        "y": 0,
+        "d": -0.9,
+        "s": 1
+       },
+       "m5": {
+        "thing": "kiste",
+        "x": -4.15,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m6": {
+        "thing": "kiste",
+        "x": -3.85,
+        "y": 0.45,
+        "d": -0.96,
+        "s": 1
+       }
+      }
+     },
+     {
+      "tape": {
+       "look": "band",
+       "from": -6.5,
+       "to": 10.5,
+       "d": 0.62,
+       "now": 0,
+       "marks": [
+        {
+         "x": 0,
+         "t": "jetzt"
+        }
+       ],
+       "dur": 1.4
+      }
+     },
+     {
+      "cues": [
+       [
+        "deiner Frage",
+        {
+         "prop": {
+          "g1": {
+           "pic": "bus",
+           "tone": "guess",
+           "x": 0.75,
+           "y": 2.3,
+           "d": 0.12,
+           "s": 0.8,
+           "bob": 0.02
+          }
+         }
+        }
+       ],
+       [
+        "ich vermute",
+        {
+         "prop": {
+          "g1": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "g1": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Haltestelle",
+        {
+         "move": {
+          "g1": {
+           "x": 0,
+           "y": 2.45,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Schluss",
+        {
+         "trig": {
+          "huber": "think"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "sure": [
+       "g1"
+      ]
+     },
+     {
+      "move": {
+       "g1": {
+        "x": -3.1,
+        "y": 0.62,
+        "d": 0.64,
+        "s": 0.46,
+        "dur": 1.1,
+        "arc": 0.35
+       }
+      }
+     },
+     {
+      "turn": {
+       "lena": true
+      }
+     },
+     {
+      "set": {
+       "win": {
+        "to": 1,
+        "dur": 1
+       }
+      }
+     },
+     {
+      "sfx": "roll"
+     },
+     {
+      "wait": 0.8
+     },
+     {
+      "face": {
+       "lena": "surprised"
+      }
+     },
+     {
+      "say": "l03"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "cues": [
+       [
+        "geregnet haben",
+        {
+         "prop": {
+          "g2": {
+           "pic": "regennacht",
+           "tone": "guess",
+           "x": -2.2,
+           "y": 1.85,
+           "d": -1.4,
+           "s": 0.75,
+           "bob": 0.02
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "h03"
+     }
+    ],
+    [
+     {
+      "move": {
+       "g2": {
+        "x": -2.4,
+        "y": 0.62,
+        "d": 0.64,
+        "s": 0.46,
+        "dur": 1.1,
+        "arc": 0.35
+       }
+      }
+     },
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "turn": {
+       "anton": false
+      }
+     },
+     {
+      "walk": {
+       "anton": 2
+      }
+     },
+     {
+      "cues": [
+       [
+        0.3,
+        {
+         "move": {
+          "m0": {
+           "rot": 0.12,
+           "dur": 0.2
+          }
+         }
+        }
+       ],
+       [
+        0.5,
+        {
+         "move": {
+          "m0": {
+           "rot": -0.1,
+           "dur": 0.2
+          }
+         }
+        }
+       ],
+       [
+        0.7,
+        {
+         "move": {
+          "m0": {
+           "rot": 0,
+           "dur": 0.2
+          }
+         }
+        }
+       ],
+       [
+        0.9,
+        {
+         "move": {
+          "m1": {
+           "rot": -0.12,
+           "dur": 0.2
+          }
+         }
+        }
+       ],
+       [
+        1.1,
+        {
+         "move": {
+          "m1": {
+           "rot": 0.1,
+           "dur": 0.2
+          }
+         }
+        }
+       ],
+       [
+        1.3,
+        {
+         "move": {
+          "m1": {
+           "rot": 0,
+           "dur": 0.2
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "trig": {
+       "anton": "pull"
+      }
+     },
+     {
+      "say": "a03"
+     }
+    ],
+    [
+     {
+      "turn": {
+       "anton": true
+      }
+     },
+     {
+      "cues": [
+       [
+        "gelassen haben",
+        {
+         "prop": {
+          "g3": {
+           "pic": "vergessen",
+           "tone": "guess",
+           "x": 0.75,
+           "y": 2.3,
+           "d": 0.12,
+           "s": 0.8,
+           "bob": 0.02
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "h04"
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "surprised"
+      }
+     },
+     {
+      "trig": {
+       "anton": "think"
+      }
+     },
+     {
+      "sure": [
+       "g3"
+      ]
+     },
+     {
+      "wait": 0.9
+     },
+     {
+      "face": {
+       "anton": "laugh"
+      }
+     },
+     {
+      "wait": 0.6
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "move": {
+       "g3": {
+        "x": -3.7,
+        "y": 0.62,
+        "d": 0.64,
+        "s": 0.46,
+        "dur": 1.1,
+        "arc": 0.35
+       }
+      }
+     },
+     {
+      "say": "l04"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "gegangen sein",
+        {
+         "prop": {
+          "g4": {
+           "pic": "heimweg",
+           "tone": "guess",
+           "x": 0.75,
+           "y": 2.3,
+           "d": 0.12,
+           "s": 0.8,
+           "bob": 0.02
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "h05"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "liegen",
+        {
+         "prop": {
+          "g5": {
+           "pic": "sofachips",
+           "tone": "guess",
+           "x": 1.95,
+           "y": 2.45,
+           "d": 0.12,
+           "s": 0.8,
+           "bob": 0.02
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "a04"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "hinter uns",
+        {
+         "move": {
+          "g4": {
+           "x": -1,
+           "y": 0.66,
+           "d": 0.64,
+           "s": 0.5,
+           "dur": 1.1,
+           "arc": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "Das ist jetzt",
+        {
+         "move": {
+          "g5": {
+           "x": 0,
+           "y": 1.1,
+           "d": 0.64,
+           "s": 0.5,
+           "dur": 1.1,
+           "arc": 0.35
+          }
+         }
+        }
+       ],
+       [
+        "Das ist jetzt",
+        {
+         "tape": {
+          "lit": 0
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e17"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Ein Blick zurück aus der Zukunft",
+   "cast": [
+    "lena",
+    "huber",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -0.85,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 0.95,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.2,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "eve": 1
+      }
+     },
+     {
+      "dim": {
+       "to": 0.12,
+       "dur": 0.1
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "prop": {
+       "m0": {
+        "thing": "kiste",
+        "x": 2.3,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m1": {
+        "thing": "kiste",
+        "x": 2.9,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m2": {
+        "thing": "kiste",
+        "x": 2.6,
+        "y": 0.45,
+        "d": -0.96,
+        "s": 1
+       },
+       "m3": {
+        "thing": "kiste",
+        "x": 3.5,
+        "y": 0,
+        "d": -1,
+        "s": 1
+       },
+       "m4": {
+        "thing": "kiste",
+        "x": -3.6,
+        "y": 0,
+        "d": -0.9,
+        "s": 1
+       },
+       "m5": {
+        "thing": "kiste",
+        "x": -4.15,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m6": {
+        "thing": "kiste",
+        "x": -3.85,
+        "y": 0.45,
+        "d": -0.96,
+        "s": 1
+       },
+       "seat": {
+        "thing": "kiste",
+        "x": -0.85,
+        "y": 0,
+        "d": 0.18,
+        "s": 0.9
+       },
+       "cup": {
+        "thing": "tasse",
+        "on": "huber",
+        "x": 0.25,
+        "y": 1.12,
+        "d": 0.05
+       },
+       "shelf": {
+        "thing": "regalhalb",
+        "x": 4.1,
+        "y": 0,
+        "d": -1.1
+       }
+      }
+     },
+     {
+      "tape": {
+       "look": "band",
+       "from": -6.5,
+       "to": 10.5,
+       "d": 0.62,
+       "now": 0,
+       "marks": [
+        {
+         "x": 0,
+         "t": "jetzt"
+        }
+       ],
+       "dur": 0.001
+      }
+     },
+     {
+      "face": {
+       "lena": "sad"
+      }
+     },
+     {
+      "say": "l05"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Bis Freitag",
+        {
+         "tape": {
+          "marks": [
+           {
+            "x": 0,
+            "t": "jetzt"
+           },
+           {
+            "x": 8.6,
+            "t": "Freitag",
+            "flag": true
+           }
+          ]
+         }
+        }
+       ],
+       [
+        "Bis Freitag",
+        {
+         "trig": {
+          "anton": "point"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "a05"
+     }
+    ],
+    [
+     {
+      "tape": {
+       "marks": [
+        {
+         "x": 0,
+         "t": "jetzt"
+        },
+        {
+         "x": 2.6,
+         "t": "Dienstag"
+        },
+        {
+         "x": 4.6,
+         "t": "Mittwoch"
+        },
+        {
+         "x": 6.6,
+         "t": "Donnerstag"
+        },
+        {
+         "x": 8.6,
+         "t": "Freitag",
+         "flag": true
+        }
+       ]
+      }
+     },
+     {
+      "prop": {
+       "d0": {
+        "thing": "kiste",
+        "x": 2.6,
+        "y": 0,
+        "d": 0.3,
+        "s": 0.8
+       },
+       "d1": {
+        "thing": "kiste",
+        "x": 4.6,
+        "y": 0,
+        "d": 0.3,
+        "s": 0.8
+       },
+       "d2": {
+        "thing": "kiste",
+        "x": 6.6,
+        "y": 0,
+        "d": 0.3,
+        "s": 0.8
+       }
+      }
+     },
+     {
+      "tint": {
+       "tone": "future",
+       "to": 0.8,
+       "dur": 0.8
+      }
+     },
+     {
+      "sfx": "roll"
+     },
+     {
+      "cam": [
+       7.4,
+       1,
+       4.4
+      ]
+     },
+     {
+      "set": {
+       "done": {
+        "from": 0,
+        "to": 1,
+        "dur": 4.4
+       }
+      }
+     },
+     {
+      "dim": {
+       "to": 0,
+       "dur": 2
+      }
+     },
+     {
+      "cues": [
+       [
+        1,
+        {
+         "pop": [
+          "m0",
+          "m1",
+          "m2",
+          "m3"
+         ]
+        }
+       ],
+       [
+        1.5,
+        {
+         "prop": {
+          "d0": {
+           "thing": "kisteauf"
+          }
+         }
+        }
+       ],
+       [
+        1.5,
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        1.9,
+        {
+         "pop": [
+          "d0"
+         ]
+        }
+       ],
+       [
+        1.6,
+        {
+         "prop": {
+          "shelf": {
+           "thing": "regal"
+          }
+         }
+        }
+       ],
+       [
+        2.3,
+        {
+         "prop": {
+          "d1": {
+           "thing": "kisteauf"
+          }
+         }
+        }
+       ],
+       [
+        2.3,
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        2.7,
+        {
+         "pop": [
+          "d1"
+         ]
+        }
+       ],
+       [
+        3,
+        {
+         "prop": {
+          "d2": {
+           "thing": "kisteauf"
+          }
+         }
+        }
+       ],
+       [
+        3,
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        3.4,
+        {
+         "pop": [
+          "d2"
+         ]
+        }
+       ],
+       [
+        3.3,
+        {
+         "prop": {
+          "flat": {
+           "thing": "kartons",
+           "x": 7.6,
+           "y": 0,
+           "d": -1
+          }
+         }
+        }
+       ],
+       [
+        3.6,
+        {
+         "prop": {
+          "lamp": {
+           "thing": "stehlampe",
+           "x": 9.6,
+           "y": 0,
+           "d": -0.6,
+           "glow": 0.8
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "wait": 4.6
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Stell dich",
+        {
+         "tape": {
+          "now": 8.6
+         }
+        }
+       ],
+       [
+        "dreh dich um",
+        {
+         "cam": [
+          6.2,
+          1,
+          2.6
+         ]
+        }
+       ],
+       [
+        "schau zurück",
+        {
+         "tape": {
+          "arc": {
+           "from": 8.6,
+           "to": 3.6,
+           "t": "schon erledigt"
+          }
+         }
+        }
+       ],
+       [
+        "erledigt",
+        {
+         "tape": {
+          "lit": 4
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "tint": {
+       "tone": null,
+       "dur": 0.8
+      }
+     },
+     {
+      "tape": {
+       "arc": null,
+       "lit": null,
+       "now": 0,
+       "marks": [
+        {
+         "x": 0,
+         "t": "jetzt"
+        },
+        {
+         "x": 8.6,
+         "t": "Freitag",
+         "flag": true
+        }
+       ]
+      }
+     },
+     {
+      "prop": {
+       "m0": {
+        "thing": "kiste",
+        "x": 2.3,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m1": {
+        "thing": "kiste",
+        "x": 2.9,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m2": {
+        "thing": "kiste",
+        "x": 2.6,
+        "y": 0.45,
+        "d": -0.96,
+        "s": 1
+       },
+       "m3": {
+        "thing": "kiste",
+        "x": 3.5,
+        "y": 0,
+        "d": -1,
+        "s": 1
+       },
+       "m4": {
+        "thing": "kiste",
+        "x": -3.6,
+        "y": 0,
+        "d": -0.9,
+        "s": 1
+       },
+       "m5": {
+        "thing": "kiste",
+        "x": -4.15,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m6": {
+        "thing": "kiste",
+        "x": -3.85,
+        "y": 0.45,
+        "d": -0.96,
+        "s": 1
+       }
+      }
+     },
+     {
+      "set": {
+       "done": {
+        "to": 0,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "dim": {
+       "to": 0.12,
+       "dur": 1.2
+      }
+     },
+     {
+      "prop": {
+       "shelf": {
+        "thing": "regalhalb"
+       },
+       "flat": null,
+       "lamp": null
+      }
+     },
+     {
+      "cam": [
+       -0.2,
+       1,
+       2.2
+      ]
+     },
+     {
+      "wait": 2.3
+     }
+    ],
+    [
+     {
+      "prop": {
+       "paper": {
+        "thing": "anleitung",
+        "on": "anton",
+        "x": 0.3,
+        "y": 1.3,
+        "d": 0.06
+       },
+       "pult": {
+        "thing": "pult",
+        "x": 0.65,
+        "y": 0,
+        "d": 0.3
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "face": {
+       "anton": "happy"
+      }
+     },
+     {
+      "trig": {
+       "anton": "point"
+      }
+     },
+     {
+      "say": "a06"
+     }
+    ],
+    [
+     {
+      "face": {
+       "lena": "laugh",
+       "huber": "smile"
+      }
+     },
+     {
+      "move": {
+       "cup": {
+        "y": 1.62,
+        "x": 0.12,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 1.4
+     },
+     {
+      "move": {
+       "cup": {
+        "y": 1.12,
+        "x": 0.25,
+        "dur": 0.5
+       }
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "pult": null,
+       "paper": null
+      }
+     },
+     {
+      "calm": [
+       "lena",
+       "huber"
+      ]
+     },
+     {
+      "prop": {
+       "n0": {
+        "word": "wenn",
+        "x": -1.75,
+        "y": 0.3,
+        "d": 0.95,
+        "s": 0.7,
+        "look": "paper"
+       },
+       "n1": {
+        "word": "wir",
+        "x": -1.25,
+        "y": 0.3,
+        "d": 0.95,
+        "s": 0.7,
+        "look": "paper"
+       },
+       "n2": {
+        "word": "{v:werden}",
+        "x": -0.65,
+        "y": 0.3,
+        "d": 0.95,
+        "s": 0.7,
+        "look": "paper"
+       },
+       "n3": {
+        "word": "das Regal",
+        "x": 0.05,
+        "y": 0.3,
+        "d": 0.95,
+        "s": 0.7,
+        "look": "paper"
+       },
+       "n4": {
+        "word": "{t:aufgebaut haben}",
+        "x": 1.15,
+        "y": 0.3,
+        "d": 0.95,
+        "s": 0.7,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "ganz ans Ende",
+        {
+         "move": {
+          "n2": {
+           "x": 1.5,
+           "dur": 1.4,
+           "arc": 0.45
+          },
+          "n3": {
+           "x": -0.6,
+           "dur": 1.2
+          },
+          "n4": {
+           "x": 0.5,
+           "dur": 1.2
+          }
+         }
+        }
+       ],
+       [
+        "ganz ans Ende",
+        {
+         "sfx": "slip"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e20"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Perfekt statt Futur II",
+   "cast": [
+    "lena",
+    "huber",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -2,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -1.25,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 2,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.2,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "m0": {
+        "thing": "kiste",
+        "x": 2.3,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m1": {
+        "thing": "kiste",
+        "x": 2.9,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m2": {
+        "thing": "kiste",
+        "x": 2.6,
+        "y": 0.45,
+        "d": -0.96,
+        "s": 1
+       },
+       "m3": {
+        "thing": "kiste",
+        "x": 3.5,
+        "y": 0,
+        "d": -1,
+        "s": 1
+       },
+       "m4": {
+        "thing": "kiste",
+        "x": -3.6,
+        "y": 0,
+        "d": -0.9,
+        "s": 1
+       },
+       "m5": {
+        "thing": "kiste",
+        "x": -4.15,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m6": {
+        "thing": "kiste",
+        "x": -3.85,
+        "y": 0.45,
+        "d": -0.96,
+        "s": 1
+       }
+      }
+     },
+     {
+      "tape": {
+       "look": "band",
+       "from": -6.5,
+       "to": 10.5,
+       "d": 0.62,
+       "now": 0,
+       "marks": [
+        {
+         "x": 0,
+         "t": "jetzt"
+        },
+        {
+         "x": 1.15,
+         "t": "Freitag",
+         "flag": true
+        }
+       ],
+       "dur": 0.001
+      }
+     },
+     {
+      "face": {
+       "lena": "laugh"
+      }
+     },
+     {
+      "say": "l06"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Rede",
+        {
+         "prop": {
+          "tv": {
+           "pic": "rede",
+           "x": 0.45,
+           "y": 1.55,
+           "d": 0.1,
+           "s": 0.75
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e21"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "tv"
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Zeitangabe",
+        {
+         "tape": {
+          "lit": 1
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e22"
+     }
+    ],
+    [
+     {
+      "tape": {
+       "lit": null
+      }
+     },
+     {
+      "prop": {
+       "ball": {
+        "thing": "murmel",
+        "x": 0,
+        "y": 0.08,
+        "d": 0.65,
+        "s": 1.6,
+        "glow": 0.8
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Vergangenes",
+        {
+         "move": {
+          "ball": {
+           "x": -3.4,
+           "rot": -30,
+           "dur": 2.4
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e23"
+     }
+    ],
+    [
+     {
+      "move": {
+       "ball": {
+        "x": 0,
+        "rot": 0,
+        "dur": 1.2
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "immer wieder",
+        {
+         "move": {
+          "ball": {
+           "x": 0.35,
+           "d": 0.8200000000000001,
+           "rot": 3,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Erst ist",
+        {
+         "move": {
+          "ball": {
+           "x": 0,
+           "d": 0.97,
+           "rot": 6,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "dann folgt",
+        {
+         "move": {
+          "ball": {
+           "x": -0.35,
+           "d": 0.8200000000000001,
+           "rot": 9,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Wer",
+        {
+         "move": {
+          "ball": {
+           "x": 0,
+           "d": 0.65,
+           "rot": 12,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Wer",
+        {
+         "prop": {
+          "gate": {
+           "pic": "drehkreuz",
+           "x": 0.55,
+           "y": 1.5,
+           "d": 0.1,
+           "s": 0.75
+          }
+         }
+        }
+       ],
+       [
+        "darf hinein",
+        {
+         "move": {
+          "ball": {
+           "x": 0.35,
+           "d": 0.8200000000000001,
+           "rot": 15,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Das nennt",
+        {
+         "move": {
+          "ball": {
+           "x": 0,
+           "d": 0.65,
+           "rot": 18,
+           "dur": 0.6
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e24"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "gate"
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Morgen um acht",
+        {
+         "tape": {
+          "marks": [
+           {
+            "x": 0,
+            "t": "jetzt"
+           },
+           {
+            "x": 1.15,
+            "t": "morgen, 8 Uhr",
+            "flag": true
+           }
+          ]
+         }
+        }
+       ],
+       [
+        "fertig, aber",
+        {
+         "move": {
+          "ball": {
+           "x": 1.15,
+           "rot": 40,
+           "dur": 1.4
+          }
+         }
+        }
+       ],
+       [
+        "erst in der Zukunft",
+        {
+         "prop": {
+          "rep": {
+           "pic": "bericht",
+           "x": 0.6,
+           "y": 1.6,
+           "d": 0.1,
+           "s": 0.7
+          }
+         }
+        }
+       ],
+       [
+        "erst in der Zukunft",
+        {
+         "tape": {
+          "lit": 1
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e25"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Typische Fehler",
+   "cast": [
+    "lena",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 3.6,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.4,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "m0": {
+        "thing": "kiste",
+        "x": 2.3,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m1": {
+        "thing": "kiste",
+        "x": 2.9,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m2": {
+        "thing": "kiste",
+        "x": 2.6,
+        "y": 0.45,
+        "d": -0.96,
+        "s": 1
+       },
+       "m3": {
+        "thing": "kiste",
+        "x": 3.5,
+        "y": 0,
+        "d": -1,
+        "s": 1
+       },
+       "m4": {
+        "thing": "kiste",
+        "x": -3.6,
+        "y": 0,
+        "d": -0.9,
+        "s": 1
+       },
+       "m5": {
+        "thing": "kiste",
+        "x": -4.15,
+        "y": 0,
+        "d": -0.95,
+        "s": 1
+       },
+       "m6": {
+        "thing": "kiste",
+        "x": -3.85,
+        "y": 0.45,
+        "d": -0.96,
+        "s": 1
+       },
+       "seat": {
+        "thing": "kiste",
+        "x": 0.55,
+        "y": 0,
+        "d": 0.1,
+        "s": 0.9
+       },
+       "cup": {
+        "thing": "tasse",
+        "x": 0.62,
+        "y": 0.45,
+        "d": 0.11
+       }
+      }
+     },
+     {
+      "turn": {
+       "lena": true
+      }
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "face": {
+       "lena": "surprised"
+      }
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "gegangen haben",
+        {
+         "prop": {
+          "gH": {
+           "pic": "festgeklebt",
+           "tone": "guess",
+           "x": 0.05,
+           "y": 2.25,
+           "d": 0.12,
+           "s": 0.75,
+           "bob": 0.02
+          },
+          "wH": {
+           "word": "gegangen {e:haben}",
+           "look": "paper",
+           "x": 0.05,
+           "y": 1.5,
+           "d": 0.14,
+           "s": 0.9
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l07"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Fast",
+        {
+         "move": {
+          "wH": {
+           "rot": 0.12,
+           "dur": 0.15
+          }
+         }
+        }
+       ],
+       [
+        "Fast",
+        {
+         "move": {
+          "wH": {
+           "rot": 0,
+           "dur": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "auch im Futur II sein",
+        {
+         "morph": {
+          "wH": {
+           "to": "gegangen {e:sein}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "auch im Futur II sein",
+        {
+         "prop": {
+          "gH": {
+           "pic": "nachbarin"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e26"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "gegangen sein",
+        {
+         "prop": {
+          "wH": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l08"
+     }
+    ],
+    [
+     {
+      "pop": [
+       "gH"
+      ]
+     },
+     {
+      "prop": {
+       "wH": null,
+       "sw0": {
+        "word": "{e:haben}",
+        "look": "paper",
+        "x": -0.5,
+        "y": 0.3,
+        "d": 0.95,
+        "s": 0.9
+       },
+       "sw1": {
+        "word": "{e:gehabt}",
+        "look": "paper",
+        "x": 0.35,
+        "y": 0.3,
+        "d": 0.95,
+        "s": 0.9
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Zuerst",
+        {
+         "move": {
+          "sw0": {
+           "x": 0.45,
+           "dur": 0.9,
+           "arc": 0.4
+          },
+          "sw1": {
+           "x": -0.55,
+           "dur": 0.9,
+           "arc": -0.25
+          }
+         }
+        }
+       ],
+       [
+        "Zuerst",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e27"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "sw0": null,
+       "sw1": null
+      }
+     },
+     {
+      "walk": {
+       "lena": -3
+      }
+     },
+     {
+      "cam": [
+       -3.3,
+       1,
+       2
+      ]
+     },
+     {
+      "place": {
+       "anton": {
+        "x": -0.2,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "walk": {
+       "anton": -1.85
+      }
+     },
+     {
+      "wait": 0.4
+     },
+     {
+      "say": "l09"
+     }
+    ],
+    [
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "face": {
+       "anton": "happy"
+      }
+     },
+     {
+      "cues": [
+       [
+        "geworden",
+        {
+         "prop": {
+          "wA": {
+           "word": "abgegeben {e:ge}worden sein",
+           "look": "paper",
+           "x": -2.45,
+           "y": 2.45,
+           "d": 0.2,
+           "s": 0.8
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "a07"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "zu viel",
+        {
+         "morph": {
+          "wA": {
+           "to": "abgegeben worden sein",
+           "fx": "cork"
+          }
+         }
+        }
+       ],
+       [
+        "Das Paket",
+        {
+         "set": {
+          "door": {
+           "to": 1,
+           "dur": 0.9
+          }
+         }
+        }
+       ],
+       [
+        "Das Paket",
+        {
+         "sfx": "creak"
+        }
+       ],
+       [
+        "abgegeben worden",
+        {
+         "prop": {
+          "par": {
+           "thing": "paket",
+           "x": -5.3,
+           "y": 1.15,
+           "d": -1.2
+          }
+         }
+        }
+       ],
+       [
+        "abgegeben worden",
+        {
+         "move": {
+          "par": {
+           "x": -1.6,
+           "y": 1.12,
+           "d": 0.12,
+           "dur": 1.4,
+           "arc": 0.6
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e28"
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "laugh",
+       "lena": "laugh"
+      }
+     },
+     {
+      "prop": {
+       "wA": {
+        "show": false
+       }
+      }
+     },
+     {
+      "wait": 1.2
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [],
+   "beats": [
+    [
+     {
+      "cam": [
+       -0.2,
+       1,
+       0.1
+      ]
+     },
+     {
+      "tape": {
+       "look": "band",
+       "from": -6.5,
+       "to": 10.5,
+       "d": 0.62,
+       "now": 0,
+       "marks": [
+        {
+         "x": 0,
+         "t": "jetzt"
+        }
+       ],
+       "dur": 0.001
+      }
+     },
+     {
+      "prop": {
+       "lupe": {
+        "thing": "lupe",
+        "x": -2.1,
+        "y": 0.4,
+        "d": 0.3,
+        "s": 2.4,
+        "alpha": 0
+       },
+       "ziel": {
+        "word": "fertig bis …",
+        "look": "flag",
+        "x": 1.4,
+        "y": 0,
+        "d": 0.64,
+        "s": 1.2,
+        "alpha": 0
+       }
+      }
+     },
+     {
+      "move": {
+       "lupe": {
+        "y": 1.5,
+        "alpha": 1,
+        "dur": 1.4
+       },
+       "ziel": {
+        "alpha": 1,
+        "dur": 1
+       }
+      }
+     },
+     {
+      "say": "e29"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Die Lupe",
+        {
+         "prop": {
+          "lupe": {
+           "glow": 1
+          }
+         }
+        }
+       ],
+       [
+        "Die Zielfahne",
+        {
+         "prop": {
+          "lupe": {
+           "glow": 0
+          },
+          "ziel": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e30"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Zusammenfassung",
+   "cast": [
+    "lena",
+    "huber",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -0.95,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -0.2,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 0.6,
+        "d": 0.02,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.2,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "done": 1,
+       "eve": 1
+      }
+     },
+     {
+      "sit": {
+       "lena": true,
+       "huber": true,
+       "anton": true
+      }
+     },
+     {
+      "prop": {
+       "sofa": {
+        "thing": "sofa",
+        "x": -0.2,
+        "y": 0,
+        "d": -0.25
+       },
+       "flat": {
+        "thing": "kartons",
+        "x": -3.6,
+        "y": 0,
+        "d": -1
+       },
+       "shelf": {
+        "thing": "regal",
+        "x": 2.5,
+        "y": 0,
+        "d": -1.1
+       },
+       "lamp": {
+        "thing": "stehlampe",
+        "x": 1.7,
+        "y": 0,
+        "d": -0.6,
+        "glow": 0.8
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "laugh",
+       "huber": "laugh",
+       "anton": "laugh"
+      }
+     },
+     {
+      "wait": 1.2
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena",
+       "huber",
+       "anton"
+      ]
+     },
+     {
+      "say": "e31"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus-Tipp",
+   "cast": [
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -0.6,
+        "d": 0.02,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.2,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "done": 1,
+       "eve": 1
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "prop": {
+       "sofa": {
+        "thing": "sofa",
+        "x": -0.2,
+        "y": 0,
+        "d": -0.25
+       },
+       "phone": {
+        "thing": "handy",
+        "on": "lena",
+        "x": 0.17,
+        "y": 1.18,
+        "d": 0.05
+       },
+       "shelf": {
+        "thing": "regal",
+        "x": 2.5,
+        "y": 0,
+        "d": -1.1
+       },
+       "lamp": {
+        "thing": "stehlampe",
+        "x": 1.7,
+        "y": 0,
+        "d": -0.6,
+        "glow": 0.8
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "laugh"
+      }
+     },
+     {
+      "say": "l10"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "prop": {
+       "phone": null
+      }
+     },
+     {
+      "say": "e32"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "So übst du weiter",
+   "cast": [
+    "lena",
+    "huber",
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.3,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -0.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 0.9,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.2,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "done": 1
+      }
+     },
+     {
+      "prop": {
+       "shelf": {
+        "thing": "regal",
+        "x": 2.5,
+        "y": 0,
+        "d": -1.1
+       },
+       "lamp": {
+        "thing": "stehlampe",
+        "x": 1.75,
+        "y": 0,
+        "d": -0.6,
+        "glow": 0.8
+       }
+      }
+     },
+     {
+      "say": "e33"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Mitspielen",
+        {
+         "trig": {
+          "lena": "wave"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "face": {
+       "lena": "laugh"
+      }
+     },
+     {
+      "say": "e34"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "wohnung",
+ "sets": [
+  "werkstatt"
+ ],
+ "cast": [
+  "lena",
+  "huber",
+  "anton"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "win": 0,
+  "wet": 0,
+  "eve": 0,
+  "done": 0,
+  "door": 0
+ },
+ "camStart": -0.2,
+ "filmStart": [
+  {
+   "place": {
+    "lena": {
+     "x": -1.55,
+     "d": 0,
+     "left": false,
+     "show": true
+    },
+    "huber": {
+     "x": 0.75,
+     "d": 0,
+     "left": false,
+     "show": true
+    },
+    "anton": {
+     "x": 1.75,
+     "d": 0,
+     "left": true,
+     "show": true
+    }
+   }
+  },
+  {
+   "prop": {
+    "m0": {
+     "thing": "kiste",
+     "x": 2.3,
+     "y": 0,
+     "d": -0.95,
+     "s": 1
+    },
+    "m1": {
+     "thing": "kiste",
+     "x": 2.9,
+     "y": 0,
+     "d": -0.95,
+     "s": 1
+    },
+    "m2": {
+     "thing": "kiste",
+     "x": 2.6,
+     "y": 0.45,
+     "d": -0.96,
+     "s": 1
+    },
+    "m3": {
+     "thing": "kiste",
+     "x": 3.5,
+     "y": 0,
+     "d": -1,
+     "s": 1
+    },
+    "m4": {
+     "thing": "kiste",
+     "x": -3.6,
+     "y": 0,
+     "d": -0.9,
+     "s": 1
+    },
+    "m5": {
+     "thing": "kiste",
+     "x": -4.15,
+     "y": 0,
+     "d": -0.95,
+     "s": 1
+    },
+    "m6": {
+     "thing": "kiste",
+     "x": -3.85,
+     "y": 0.45,
+     "d": -0.96,
+     "s": 1
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "lena",
+   "huber",
+   "anton"
+  ],
+  "start": [
+   {
+    "place": {
+     "lena": {
+      "x": -1.75,
+      "d": 0,
+      "left": false,
+      "show": true
+     },
+     "huber": {
+      "x": -1.1,
+      "d": 0,
+      "left": false,
+      "show": true
+     },
+     "anton": {
+      "x": 1,
+      "d": 0,
+      "left": true,
+      "show": true
+     }
+    }
+   },
+   {
+    "cam": [
+     0.1,
+     1,
+     0.8
+    ]
+   },
+   {
+    "tape": {
+     "look": "band",
+     "from": -6.5,
+     "to": 10.5,
+     "d": 0.62,
+     "now": -0.65,
+     "marks": [
+      {
+       "x": -0.65,
+       "t": "jetzt"
+      },
+      {
+       "x": 1.5,
+       "t": "Freitag",
+       "flag": true
+      }
+     ],
+     "dur": 1.2
+    }
+   },
+   {
+    "prop": {
+     "k0": {
+      "thing": "kiste",
+      "x": 0,
+      "y": 0.69,
+      "d": 0.16,
+      "s": 0.5
+     },
+     "k1": {
+      "thing": "kiste",
+      "x": -0.15,
+      "y": 0.46,
+      "d": 0.157,
+      "s": 0.5
+     },
+     "k2": {
+      "thing": "kiste",
+      "x": 0.15,
+      "y": 0.46,
+      "d": 0.154,
+      "s": 0.5
+     },
+     "k3": {
+      "thing": "kiste",
+      "x": -0.3,
+      "y": 0.23,
+      "d": 0.151,
+      "s": 0.5
+     },
+     "k4": {
+      "thing": "kiste",
+      "x": 0,
+      "y": 0.23,
+      "d": 0.148,
+      "s": 0.5
+     },
+     "k5": {
+      "thing": "kiste",
+      "x": 0.3,
+      "y": 0.23,
+      "d": 0.14500000000000002,
+      "s": 0.5
+     },
+     "k6": {
+      "thing": "kiste",
+      "x": -0.45,
+      "y": 0,
+      "d": 0.14200000000000002,
+      "s": 0.5
+     },
+     "k7": {
+      "thing": "kiste",
+      "x": -0.15,
+      "y": 0,
+      "d": 0.139,
+      "s": 0.5
+     },
+     "k8": {
+      "thing": "kiste",
+      "x": 0.15,
+      "y": 0,
+      "d": 0.136,
+      "s": 0.5
+     },
+     "k9": {
+      "thing": "kiste",
+      "x": 0.45,
+      "y": 0,
+      "d": 0.133,
+      "s": 0.5
+     },
+     "shelf": {
+      "thing": "regalhalb",
+      "x": 4.6,
+      "y": 0,
+      "d": -1.1
+     }
+    }
+   },
+   {
+    "face": {
+     "lena": "happy"
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "parts": {},
+  "right": {
+   "*": {
+    "laugh": [
+     "lena"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "bubble": true,
+    "hold": 1.6
+   }
+  },
+  "afterMiss": 2,
+  "end": [
+   {
+    "pop": [
+     "k0",
+     "k1",
+     "k2",
+     "k3",
+     "k4",
+     "k5",
+     "k6",
+     "k7",
+     "k8",
+     "k9"
+    ]
+   },
+   {
+    "tint": {
+     "tone": "future",
+     "to": 0.7,
+     "dur": 0.6
+    }
+   },
+   {
+    "cam": [
+     1.6,
+     1,
+     1.4
+    ]
+   },
+   {
+    "set": {
+     "done": {
+      "to": 1,
+      "dur": 1.4
+     }
+    }
+   },
+   {
+    "wait": 1.4
+   },
+   {
+    "tape": {
+     "now": 1.5
+    }
+   },
+   {
+    "tape": {
+     "arc": {
+      "from": 1.5,
+      "to": -0.65,
+      "t": "schon erledigt"
+     },
+     "lit": 1
+    }
+   },
+   {
+    "tint": {
+     "tone": null,
+     "dur": 1
+    }
+   },
+   {
+    "cam": [
+     0.1,
+     1,
+     1.2
+    ]
+   },
+   {
+    "wait": 1.2
+   },
+   {
+    "face": {
+     "lena": "laugh",
+     "anton": "laugh",
+     "huber": "laugh"
+    }
+   },
+   {
+    "trig": {
+     "lena": "cheer"
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

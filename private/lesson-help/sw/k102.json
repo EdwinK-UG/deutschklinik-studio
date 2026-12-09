@@ -1,0 +1,30 @@
+{
+ "n": 102,
+ "lang": "sw",
+ "map": {
+  "Verben mit Dativ": "Vitenzi vyenye Dativ",
+  "Nachschlagen und trainieren": "Rejelea na ujizoeze",
+  "Diese Verben haben ein <b>Dativ-Objekt</b> – meistens eine Person – und kein Akkusativ-Objekt. Bei gefallen, schmecken, gehören, passen, fehlen und stehen ist die Sache das Subjekt, die Person steht im Dativ. Die Trainer bringen bei jedem „Neu“ andere Sätze, bis alle Verben dran waren.": "Vitenzi hivi vina <b>yambwa ya Dativ</b> (kesi ya dativi) – kwa kawaida mtu – na havina yambwa ya Akkusativ. Kwa gefallen, schmecken, gehören, passen, fehlen na stehen, kitu ndicho kiima, na mtu yuko katika Dativ. Mazoezi yanaleta sentensi nyingine kila unapobonyeza „Upya“, hadi vitenzi vyote vimepitiwa.",
+  "Personalpronomen im Dativ": "Viwakilishi vya nafsi katika Dativ",
+  "Artikel im Dativ: dem (maskulin und neutral), der (feminin), den + -n (Plural): den Kinder{e:n}. Mehr in Kapitel 18 und 21.": "Vibainishi katika Dativ: dem (kiume na kati), der (kike), den + -n (wingi): den Kinder{e:n}. Zaidi katika sura ya 18 na 21.",
+  "sie, Singular": "sie, umoja",
+  "sie, Plural": "sie, wingi",
+  "Drei Arten von Dativ-Verben": "Aina tatu za vitenzi vya Dativ",
+  "Person bekommt etwas": "Mtu anapata kitu",
+  "Die Sache ist das Subjekt": "Kitu ndicho kiima",
+  "Mit es oder einer Sache": "Pamoja na es au kitu",
+  "Achtung: kein Akkusativ!": "Zingatia: hakuna Akkusativ!",
+  "Viele Lernende sagen „Ich helfe dich“. Richtig ist {e:Ich helfe dir.} Frag nach der Person immer mit {e:Wem?} – Wem hilfst du? Wem gehört die Tasche? Mehr in Kapitel 23 und Kapitel 24.": "Wanafunzi wengi husema „Ich helfe dich“. Sahihi ni {e:Ich helfe dir.} Kila mara uliza kuhusu mtu kwa {e:Wem?} – Wem hilfst du? Wem gehört die Tasche? Zaidi katika sura ya 23 na sura ya 24.",
+  "Alle Verben mit Dativ": "Vitenzi vyote vyenye Dativ",
+  "Tippe auf ein Verb, um es im Wörterbuch zu sehen.": "Gusa kitenzi ili ukione katika kamusi.",
+  "Verb": "Kitenzi",
+  "Beispiel": "Mfano",
+  "Wähle die richtige Form. Bei „Neu“ kommen andere Sätze.": "Chagua umbo sahihi. Ukibonyeza „Upya“ zinakuja sentensi nyingine.",
+  "Dativ oder Akkusativ?": "Dativ au Akkusativ?",
+  "Welchen Fall braucht das Objekt des Verbs?": "Yambwa ya kitenzi inahitaji kesi ipi?",
+  "Das Pronomen": "Kiwakilishi",
+  "Schreib das Pronomen im Dativ.": "Andika kiwakilishi katika Dativ.",
+  "Lernkarten": "Kadi za kujifunzia",
+  "Bilde einen Satz mit dem Verb – dann deck auf.": "Unda sentensi kwa kitenzi hicho – kisha funua."
+ }
+}

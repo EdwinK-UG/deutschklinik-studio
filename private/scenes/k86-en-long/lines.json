@@ -1,0 +1,8708 @@
+{
+ "chapter": 86,
+ "level": "B2",
+ "lang": "en",
+ "title": "The sentence bracket in main clauses",
+ "start": {
+  "title": "Washing day",
+  "text": "The sentence bracket in main clauses. Then help Frau Huber and Lena with the washing."
+ },
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "Saturday morning in Frau Huber's garden. Lena is helping with the washing. Her phone rings: Jonas, a colleague.",
+   "audio": "audio/e01.mp3",
+   "hash": "0f3be39b4639215e"
+  },
+  "l01": {
+   "who": "lena",
+   "text": "Du, Jonas, ich {v:hänge} gerade Wäsche {t:auf}. Nachher {v:rufe} ich dich {t:zurück}.",
+   "gloss": "Hi Jonas, I'm just hanging up the washing. I'll call you back later.",
+   "audio": "audio/l01.mp3",
+   "hash": "87dd75fc6aa5ae9a"
+  },
+  "h01": {
+   "who": "huber",
+   "text": "Oje! Der Wind {v:hat} meine Socke {t:weggeweht}.",
+   "gloss": "Oh dear! The wind has blown my sock away.",
+   "audio": "audio/h01.mp3",
+   "hash": "7e37959922356762"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "Look at these two sentences. The verb is in two places: one part near the front, the other right at the end. Everything else hangs in between. That's the sentence bracket, {de:die Satzklammer.}",
+   "audio": "audio/e02.mp3",
+   "hash": "87438387add6bd7e"
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "It's typically German, and you'll meet it everywhere. In an email: {de:Ich habe Ihre Nachricht erhalten.} At the station: {de:Der Zug fährt heute später ab.} On the phone: {de:Kannst du mich abholen?}",
+   "audio": "audio/e03.mp3",
+   "hash": "e805218873d7aee6"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "Here's something to think about. Lena says: {de:Nachher rufe ich dich zurück.} English says later I'll call you. So why not {de:Nachher ich rufe}, as many learners say? Where does the subject go when nachher comes first?",
+   "audio": "audio/e04.mp3",
+   "hash": "065aee1cc398ec22"
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "Let's start with the two posts. In statements, and in questions with a question word, position two always holds the conjugated verb: the verb with the ending for the person. Even if it's just a helper verb.",
+   "audio": "audio/e05.mp3",
+   "hash": "adb38ca61fdc0a4d"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "A second verb part waits at the end and closes the bracket. Some call it the sentence bridge, {de:die Satzbrücke.}",
+   "audio": "audio/e06.mp3",
+   "hash": "3c0a894beb7919bc"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "With only one verb, the second post stays empty: {de:Frau Huber gießt morgens die Tomaten.}",
+   "audio": "audio/e07.mp3",
+   "hash": "d5d268b458a49dbe"
+  },
+  "h02": {
+   "who": "huber",
+   "text": "Ich {v:hänge} noch schnell die Handtücher {t:auf}.",
+   "gloss": "I'll just quickly hang up the towels.",
+   "audio": "audio/h02.mp3",
+   "hash": "46a25577255f66b6"
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "With separable verbs, the stem stays in position two, and the prefix, the little front part, goes to the end: {de:ich hänge … auf.} English does something similar: hang the towels up.",
+   "audio": "audio/e08.mp3",
+   "hash": "c98d1f5915a5e772"
+  },
+  "l02": {
+   "who": "lena",
+   "text": "Und ich {v:will} danach noch die Hecke {t:schneiden}.",
+   "gloss": "And afterwards I want to cut the hedge.",
+   "audio": "audio/l02.mp3",
+   "hash": "bc5ce263575aaf7c"
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "After a modal verb, the infinitive goes to the end: {de:die Hecke schneiden.} The same after werden and würde, and after verbs like {de:gehen, lernen oder bleiben}: {de:Frau Huber geht nachher noch einkaufen.}",
+   "audio": "audio/e09.mp3",
+   "hash": "ca9022581ce3a73b"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "In the Perfekt, the Plusquamperfekt and the passive, the past participle, the Partizip II, goes to the end, as with the sock: {de:Der Wind hat sie weggeweht.}",
+   "audio": "audio/e10.mp3",
+   "hash": "3b24ed85e900467b"
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "And then there are fixed pairs that belong together, like two socks: {de:Rad fahren, Klavier spielen, müde sein, krank werden.} Here too, one part waits at the end: {de:Lena fährt jeden Tag Rad.}",
+   "audio": "audio/e11.mp3",
+   "hash": "d15bc1e93b17712d"
+  },
+  "h03": {
+   "who": "huber",
+   "text": "Und ich {v:bin} nach der Gartenarbeit immer {t:müde}.",
+   "gloss": "And I'm always tired after gardening.",
+   "audio": "audio/h03.mp3",
+   "hash": "49b5abcfcde3ee3b"
+  },
+  "e12": {
+   "who": "narrator",
+   "text": "In the future, or in the would form, Konjunktiv II, the pattern stays the same. {de:Der Kürbis wird noch wachsen.} And Frau Huber {de:würde gern ein Gewächshaus bauen.}",
+   "audio": "audio/e12.mp3",
+   "hash": "e661876e0903833c"
+  },
+  "e13": {
+   "who": "narrator",
+   "text": "Now the basket in front of the first post: position one. Often the subject sits here: {de:Lena schneidet heute die Hecke.} In a question, it's the question word: {de:Wann erntest du die Kartoffeln?}",
+   "audio": "audio/e13.mp3",
+   "hash": "f5fab18317241b51"
+  },
+  "e14": {
+   "who": "narrator",
+   "text": "But the basket holds only one thing. When the word heute jumps in, the subject has to get out. It hops over the post and lands right behind the verb: {de:Heute schneidet Lena die Hecke.} English says today Lena cuts. German says today cuts Lena.",
+   "audio": "audio/e14.mp3",
+   "hash": "542f6806fc878d69"
+  },
+  "e15": {
+   "who": "narrator",
+   "text": "So in a normal sentence, the subject stays right before or right after the verb. That's our answer: {de:Nachher rufe ich dich zurück.} Nachher is in the basket, so the subject comes straight after the verb: {de:rufe ich.}",
+   "audio": "audio/e15.mp3",
+   "hash": "6e5f29ea3203f24a"
+  },
+  "h04": {
+   "who": "huber",
+   "text": "Wie fast jeden Samstag {v:will} ich heute einen Pflaumenkuchen {t:backen}.",
+   "gloss": "Like almost every Saturday, I want to bake a plum cake today.",
+   "audio": "audio/h04.mp3",
+   "hash": "2d91bee8dcdbcd9b"
+  },
+  "e16": {
+   "who": "narrator",
+   "text": "Position one can be one word, a long group of words, or even a whole clause, {de:ein Nebensatz.} It's still one position.",
+   "audio": "audio/e16.mp3",
+   "hash": "e7d6884a577bb9eb"
+  },
+  "l03": {
+   "who": "lena",
+   "text": "Wenn die Hecke fertig ist, {v:helfe} ich dir beim Kuchen.",
+   "gloss": "When the hedge is done, I'll help you with the cake.",
+   "audio": "audio/l03.mp3",
+   "hash": "a4969333d6f3da51"
+  },
+  "e17": {
+   "who": "narrator",
+   "text": "When a clause like this comes first, the main clause starts straight with the verb: comma, {de:helfe ich.} Not I help, but help I.",
+   "audio": "audio/e17.mp3",
+   "hash": "5f888ea74bed75c9"
+  },
+  "l04": {
+   "who": "lena",
+   "text": "Diese Socke {v:hast} du bestimmt schon lange {t:gesucht}.",
+   "gloss": "I bet you've been looking for this sock for ages.",
+   "audio": "audio/l04.mp3",
+   "hash": "3bfe8754c2757b44"
+  },
+  "e18": {
+   "who": "narrator",
+   "text": "Almost anything can go first: a time, a place, a reason, or an object, like this sock. What comes first gets weight. In English, starting with the object sounds dramatic; in German, it's everyday.",
+   "audio": "audio/e18.mp3",
+   "hash": "0a09899b5435457e"
+  },
+  "e19": {
+   "who": "narrator",
+   "text": "Here, English habits get in the way: there's no comma after position one. English writes after lunch, comma, we'll bake. German: {de:Nach dem Mittagessen backen wir den Kuchen}, no comma. A comma only comes after a dependent clause.",
+   "audio": "audio/e19.mp3",
+   "hash": "d784856efd993256"
+  },
+  "l05": {
+   "who": "lena",
+   "text": "Ja, am Montag {v:bringe} ich die Schlüssel {t:mit}. Nein, morgen {v:habe} ich keine Zeit.",
+   "gloss": "Yes, I'll bring the keys on Monday. No, I haven't got time tomorrow.",
+   "audio": "audio/l05.mp3",
+   "hash": "e6e4d54a099bcbd0"
+  },
+  "e20": {
+   "who": "narrator",
+   "text": "Little words like {de:ja, nein, also oder na} stand before the sentence with a comma, outside the garden gate. And yes: also, in German, means so. They don't count: after them, you start again at position one, then comes the verb.",
+   "audio": "audio/e20.mp3",
+   "hash": "d348751d98338956"
+  },
+  "l06": {
+   "who": "lena",
+   "text": "Jonas sagt, gestern {v:hat} {e:sich} der Bus um zehn Minuten {t:verspätet}. Und heute {v:hat} er {e:sich} schon wieder {t:verspätet}.",
+   "gloss": "Jonas says the bus was ten minutes late yesterday. And today it was late again.",
+   "audio": "audio/l06.mp3",
+   "hash": "add56fa1acd1e616"
+  },
+  "e21": {
+   "who": "narrator",
+   "text": "The little word sich often causes trouble. In English, the bus was late. In German, it made itself late: {de:Der Bus hat sich verspätet.} If the subject is a noun, sich may stand before it: {de:hat sich der Bus verspätet.} If the subject is a pronoun, the pronoun comes first: {de:hat er sich verspätet.}",
+   "audio": "audio/e21.mp3",
+   "hash": "e48af16761a06d45"
+  },
+  "h05": {
+   "who": "huber",
+   "text": "Du {v:hast} heute mehr Äpfel {t:gepflückt} {e:als ich}.",
+   "gloss": "You've picked more apples than me today.",
+   "audio": "audio/h05.mp3",
+   "hash": "061883d9b28ce9d9"
+  },
+  "l07": {
+   "who": "lena",
+   "text": "Und dein Kürbis {v:ist} größer {t:geworden} {e:als der Kürbis von Herrn Berger beim Dorffest im letzten Herbst}.",
+   "gloss": "And your pumpkin has grown bigger than Herr Berger's pumpkin at the village fair last autumn.",
+   "audio": "audio/l07.mp3",
+   "hash": "a3956e8b8115d173"
+  },
+  "e22": {
+   "who": "narrator",
+   "text": "A comparison with als or wie, than or as, may go after the end. {de:Du hast mehr Äpfel als ich gepflückt}: possible. But often better: {de:Du hast mehr Äpfel gepflückt als ich.}",
+   "audio": "audio/e22.mp3",
+   "hash": "58e051173eb1402a"
+  },
+  "e23": {
+   "who": "narrator",
+   "text": "Long ones, above all, belong at the back: the bracket gets shorter, and the reader finds the verb faster.",
+   "audio": "audio/e23.mp3",
+   "hash": "5da26f595c7a08d6"
+  },
+  "e23b": {
+   "who": "narrator",
+   "text": "It works in a dependent clause too. There, the conjugated verb stands at the very end, and the comparison comes after it: {de:Frau Huber sagt, dass Lena mehr Äpfel gepflückt hat als sie.}",
+   "audio": "audio/e23b.mp3",
+   "hash": "0338d5bc4f0823b6"
+  },
+  "e24": {
+   "who": "narrator",
+   "text": "In conversation, people hang even more on the back: {de:Ich habe so lange gewartet auf deinen Anruf.} That sounds very English. In speech it's normal, in writing rare.",
+   "audio": "audio/e24.mp3",
+   "hash": "15ee3d85383c5e1c"
+  },
+  "l08": {
+   "who": "lena",
+   "text": "{v:Hast} du die Wäscheklammern {t:mitgebracht}?",
+   "gloss": "Have you brought the clothes pegs?",
+   "audio": "audio/l08.mp3",
+   "hash": "264ffa6da938f4f5"
+  },
+  "h06": {
+   "who": "huber",
+   "text": "Hier. Und {v:mach} bitte das Tor {t:zu}! Die Hühner …",
+   "gloss": "Here. And please shut the gate! The hens …",
+   "audio": "audio/h06.mp3",
+   "hash": "b8e8914cad96d7af"
+  },
+  "e25": {
+   "who": "narrator",
+   "text": "Sometimes the verb comes first: in yes or no questions, and in requests. English does it with questions too: have you brought the pegs? The basket stays empty, but the second part still waits at the end. The polite form too: {de:Rufen Sie mich bitte morgen an.}",
+   "audio": "audio/e25.mp3",
+   "hash": "32f54334019f0812"
+  },
+  "l09": {
+   "who": "lena",
+   "text": "Morgen ich komme etwas später ins Büro.",
+   "gloss": "Tomorrow I'm coming into the office a bit later.",
+   "audio": "audio/l09.mp3",
+   "hash": "19a9fe7f5761586b"
+  },
+  "e26": {
+   "who": "narrator",
+   "text": "The classic, and English makes it tempting: tomorrow I'm coming. But the basket holds one thing only. Morgen is in it, so the verb comes next: {de:Morgen komme ich etwas später ins Büro.}",
+   "audio": "audio/e26.mp3",
+   "hash": "9d9e8e522726963a"
+  },
+  "l10": {
+   "who": "lena",
+   "text": "Ich habe gegessen schon drei Äpfel.",
+   "gloss": "I've eaten three apples already.",
+   "audio": "audio/l10.mp3",
+   "hash": "44488cce4408db00"
+  },
+  "e27": {
+   "who": "narrator",
+   "text": "That's English again: I have eaten, side by side. In German, the participle belongs at the end: {de:Ich habe schon drei Äpfel gegessen.}",
+   "audio": "audio/e27.mp3",
+   "hash": "612a501fc27bfd03"
+  },
+  "e28": {
+   "who": "narrator",
+   "text": "And in a polite request, the verb comes first: {de:Schicken Sie bitte einen Techniker vorbei.}",
+   "audio": "audio/e28.mp3",
+   "hash": "3f2c2f06a06e30a9"
+  },
+  "e29": {
+   "who": "narrator",
+   "text": "Here's a little rhythm, in time with the pegs: {de:Eins, Verb, Mitte, Ende.} One, verb, middle, end. And one more: the subject sticks to the verb.",
+   "audio": "audio/e29.mp3",
+   "hash": "e0fb12bc2c81c014"
+  },
+  "e30": {
+   "who": "narrator",
+   "text": "Let's sum up. One: the conjugated verb takes position two, the second verb part the end. Two: position one holds one thing only, the subject sticks to the verb, and a comma comes only after a dependent clause. Three: sich may go before a noun subject, but after a pronoun. And four: long comparisons go after the end, and in yes or no questions and requests, the verb comes first.",
+   "audio": "audio/e30.mp3",
+   "hash": "030ba6023a0a06c3"
+  },
+  "e31": {
+   "who": "narrator",
+   "text": "A tip for your own writing. Before you send an email, find the two verb parts in each sentence. Is the conjugated verb in position two? Is the rest at the end? Only then look at the middle.",
+   "audio": "audio/e31.mp3",
+   "hash": "b8c5fc90a8505c0e"
+  },
+  "e32": {
+   "who": "narrator",
+   "text": "Under {de:Üben}, the practice part, you build sentences and fix emails, and {de:Neu}, that's new, clears an exercise so you can try it again. Under {de:Sprechen}, the speaking part, you answer out loud with yes: {de:Ja, am Dienstag gehe ich zum Zahnarzt.}",
+   "audio": "audio/e32.mp3",
+   "hash": "d94fb9227497ac52"
+  },
+  "e33": {
+   "who": "narrator",
+   "text": "But first, tap Play along. The wind has mixed up Frau Huber's washing. Can you help her hang it back up?",
+   "audio": "audio/e33.mp3",
+   "hash": "818655e0d8c71dd4"
+  },
+  "r01": {
+   "who": "huber",
+   "text": "Pflanzen ist das konjugierte Verb.",
+   "gloss": "Pflanzen is the conjugated verb.",
+   "audio": "audio/r01.mp3",
+   "hash": "a683c49341e1a1b2"
+  },
+  "r01b": {
+   "who": "narrator",
+   "text": "So pflanzen takes position two. The prefix ein waits right at the end.",
+   "audio": "audio/r01b.mp3",
+   "hash": "4813b0bcd9b55af3"
+  },
+  "r02": {
+   "who": "narrator",
+   "text": "The basket only holds one thing. After heute comes the verb straight away, then the subject. And there's no comma after position one.",
+   "audio": "audio/r02.mp3",
+   "hash": "9925a39c6fc3c4cb"
+  },
+  "r03": {
+   "who": "lena",
+   "text": "Der Nebensatz ist schon Position 1.",
+   "gloss": "The weil clause is already position 1.",
+   "audio": "audio/r03.mp3",
+   "hash": "5cc8069225794791"
+  },
+  "r03b": {
+   "who": "narrator",
+   "text": "So right after the comma comes the verb: {de:holen wir die Wäsche rein.}",
+   "audio": "audio/r03b.mp3",
+   "hash": "ebc48b84dcbffc78"
+  },
+  "r04": {
+   "who": "narrator",
+   "text": "With a noun, sich may go before the subject. But here the subject is a pronoun, and the pronoun comes first: {de:hat er sich.}",
+   "audio": "audio/r04.mp3",
+   "hash": "437551963aa6d323"
+  },
+  "r05": {
+   "who": "huber",
+   "text": "Ja mit Komma zählt nicht mit.",
+   "gloss": "Ja with a comma doesn't count.",
+   "audio": "audio/r05.mp3",
+   "hash": "603a550733de60cd"
+  },
+  "r05b": {
+   "who": "narrator",
+   "text": "So {de:am Montag} takes position one. Then comes the verb, {de:bringe ich}, and mit goes at the end.",
+   "audio": "audio/r05b.mp3",
+   "hash": "b024b3bf63a0efbf"
+  },
+  "r06": {
+   "who": "narrator",
+   "text": "In a yes or no question, the verb comes right at the front. The participle still waits at the end: {de:schon weggeräumt.}",
+   "audio": "audio/r06.mp3",
+   "hash": "86ff6e707b0c4dca"
+  },
+  "r07": {
+   "who": "lena",
+   "text": "Habe steht auf Position 2.",
+   "gloss": "Habe stays in position 2.",
+   "audio": "audio/r07.mp3",
+   "hash": "22dd661bb9ff0f3e"
+  },
+  "r07b": {
+   "who": "narrator",
+   "text": "And the participle goes to the end, not the middle: {de:die Tomaten schon gegossen.}",
+   "audio": "audio/r07b.mp3",
+   "hash": "3e2554f6d0f3a5a5"
+  },
+  "r08": {
+   "who": "huber",
+   "text": "Eine Aufforderung beginnt mit dem Verb.",
+   "gloss": "A request starts with the verb.",
+   "audio": "audio/r08.mp3",
+   "hash": "655e13e494cf8d4c"
+  },
+  "r08b": {
+   "who": "narrator",
+   "text": "But the prefix zu still stays at the end: {de:Mach bitte das Tor zu!}",
+   "audio": "audio/r08b.mp3",
+   "hash": "147c23e13909330b"
+  },
+  "r09": {
+   "who": "narrator",
+   "text": "{de:Größer geworden} closes the bracket. The comparison with als hangs behind it, on the hook after the end.",
+   "audio": "audio/r09.mp3",
+   "hash": "56b18baa3024f643"
+  },
+  "r10": {
+   "who": "lena",
+   "text": "Erst ja mit Komma!",
+   "gloss": "First ja with a comma!",
+   "audio": "audio/r10.mp3",
+   "hash": "e3476b77181ac063"
+  },
+  "r10b": {
+   "who": "narrator",
+   "text": "Then {de:nach dem Mittagessen} in position one, then {de:kann ich}, and {de:die Wäsche abnehmen} right at the end.",
+   "audio": "audio/r10b.mp3",
+   "hash": "08a7b556ffc3b292"
+  },
+  "i01": {
+   "who": "huber",
+   "text": "Der Wind hat alles verweht. Hilfst du uns beim Aufhängen?",
+   "gloss": "The wind has scattered everything. Will you help us hang it up?",
+   "audio": "audio/i01.mp3",
+   "hash": "4a02c0f6fcfaf1ad"
+  },
+  "ok1": {
+   "who": "huber",
+   "text": "Genau, das passt.",
+   "gloss": "Exactly, that fits.",
+   "audio": "audio/ok1.mp3",
+   "hash": "31fd67b4f8f5faa0"
+  },
+  "ok2": {
+   "who": "lena",
+   "text": "Klick, hält fest.",
+   "gloss": "Click, holding tight.",
+   "audio": "audio/ok2.mp3",
+   "hash": "34651d52c153aa73"
+  },
+  "ok3": {
+   "who": "huber",
+   "text": "Gut aufgehängt.",
+   "gloss": "Nicely hung up.",
+   "audio": "audio/ok3.mp3",
+   "hash": "0ab17f568db57e3e"
+  },
+  "fin": {
+   "who": "huber",
+   "text": "Alles hängt wieder. Danke für deine Hilfe. Jetzt gibt es Pflaumenkuchen.",
+   "gloss": "Everything is hanging again. Thanks for your help. Time for plum cake.",
+   "audio": "audio/fin.mp3",
+   "hash": "a5dc08d914ec8e9a"
+  }
+ },
+ "strips": {
+  "e02_0": [
+   [
+    "Nachher",
+    "x",
+    "p0"
+   ],
+   [
+    "rufe",
+    "v",
+    "p1"
+   ],
+   [
+    "ich dich",
+    "x",
+    "p2"
+   ],
+   [
+    "zurück.",
+    "t",
+    "p3"
+   ]
+  ],
+  "e02_1": [
+   [
+    "Der Wind",
+    "x",
+    "p0"
+   ],
+   [
+    "hat",
+    "v",
+    "p1"
+   ],
+   [
+    "meine Socke",
+    "x",
+    "p2"
+   ],
+   [
+    "weggeweht.",
+    "t",
+    "p3"
+   ]
+  ],
+  "e07_0": [
+   [
+    "Frau Huber",
+    "x",
+    "p0"
+   ],
+   [
+    "gießt",
+    "v",
+    "p1"
+   ],
+   [
+    "morgens die Tomaten.",
+    "x",
+    "p2"
+   ]
+  ],
+  "e09_0": [
+   [
+    "Frau Huber",
+    "x",
+    "p0"
+   ],
+   [
+    "geht",
+    "v",
+    "p1"
+   ],
+   [
+    "nachher noch",
+    "x",
+    "p2"
+   ],
+   [
+    "einkaufen.",
+    "t",
+    "p3"
+   ]
+  ],
+  "e13_0": [
+   [
+    "Lena",
+    "x",
+    "p0"
+   ],
+   [
+    "schneidet",
+    "v",
+    "p1"
+   ],
+   [
+    "heute die Hecke.",
+    "x",
+    "p2"
+   ]
+  ],
+  "e13_1": [
+   [
+    "Wann",
+    "x",
+    "p0"
+   ],
+   [
+    "erntest",
+    "v",
+    "p1"
+   ],
+   [
+    "du die Kartoffeln?",
+    "x",
+    "p2"
+   ]
+  ],
+  "e15_0": [
+   [
+    "Nachher",
+    "x",
+    "p0"
+   ],
+   [
+    "rufe",
+    "v",
+    "p1"
+   ],
+   [
+    "{n:ich} dich",
+    "n",
+    "p2"
+   ],
+   [
+    "zurück.",
+    "t",
+    "p3"
+   ]
+  ],
+  "e17_0": [
+   [
+    "Wenn die Hecke fertig ist,",
+    "x",
+    "p0"
+   ],
+   [
+    "helfe",
+    "v",
+    "p1"
+   ],
+   [
+    "ich …",
+    "x",
+    "p2"
+   ]
+  ],
+  "e20_0": [
+   [
+    "Ja,",
+    "c",
+    "p0"
+   ],
+   [
+    "am Montag",
+    "x",
+    "p1"
+   ],
+   [
+    "bringe",
+    "v",
+    "p2"
+   ],
+   [
+    "ich …",
+    "x",
+    "p3"
+   ],
+   [
+    "mit.",
+    "t",
+    "p4"
+   ]
+  ],
+  "e21_0": [
+   [
+    "Gestern",
+    "x",
+    "p0"
+   ],
+   [
+    "hat",
+    "v",
+    "p1"
+   ],
+   [
+    "{e:sich} {n:der Bus}",
+    "n",
+    "p2"
+   ],
+   [
+    "verspätet.",
+    "t",
+    "p3"
+   ]
+  ],
+  "e21_1": [
+   [
+    "Gestern",
+    "x",
+    "p0"
+   ],
+   [
+    "hat",
+    "v",
+    "p1"
+   ],
+   [
+    "{n:er} {e:sich}",
+    "n",
+    "p2"
+   ],
+   [
+    "verspätet.",
+    "t",
+    "p3"
+   ]
+  ],
+  "e31_0": [
+   [
+    "Ich",
+    "x",
+    "p0"
+   ],
+   [
+    "habe",
+    "v",
+    "p1"
+   ],
+   [
+    "Ihre Nachricht",
+    "x",
+    "p2"
+   ],
+   [
+    "erhalten.",
+    "t",
+    "p3"
+   ]
+  ],
+  "e10_0": [
+   [
+    "Der Wind",
+    "x",
+    "p0"
+   ],
+   [
+    "hat",
+    "v",
+    "p1"
+   ],
+   [
+    "meine Socke",
+    "x",
+    "p2"
+   ],
+   [
+    "weggeweht.",
+    "t",
+    "p3"
+   ]
+  ],
+  "e11_0": [
+   [
+    "Lena",
+    "x",
+    "p0"
+   ],
+   [
+    "fährt",
+    "v",
+    "p1"
+   ],
+   [
+    "jeden Tag",
+    "x",
+    "p2"
+   ],
+   [
+    "Rad.",
+    "t",
+    "p3"
+   ]
+  ],
+  "e12_0": [
+   [
+    "Der Kürbis",
+    "x",
+    "p0"
+   ],
+   [
+    "wird",
+    "v",
+    "p1"
+   ],
+   [
+    "noch",
+    "x",
+    "p2"
+   ],
+   [
+    "wachsen.",
+    "t",
+    "p3"
+   ]
+  ],
+  "e12_1": [
+   [
+    "Ich",
+    "x",
+    "p0"
+   ],
+   [
+    "würde",
+    "v",
+    "p1"
+   ],
+   [
+    "gern ein Gewächshaus",
+    "x",
+    "p2"
+   ],
+   [
+    "bauen.",
+    "t",
+    "p3"
+   ]
+  ],
+  "e24_0": [
+   [
+    "Ich",
+    "x",
+    "p0"
+   ],
+   [
+    "habe",
+    "v",
+    "p1"
+   ],
+   [
+    "so lange",
+    "x",
+    "p2"
+   ],
+   [
+    "gewartet",
+    "t",
+    "p3"
+   ]
+  ],
+  "e25_0": [
+   [
+    "Hast",
+    "v",
+    "p0"
+   ],
+   [
+    "du die Wäscheklammern",
+    "x",
+    "p1"
+   ],
+   [
+    "mitgebracht?",
+    "t",
+    "p2"
+   ]
+  ],
+  "e25_1": [
+   [
+    "Mach",
+    "v",
+    "p0"
+   ],
+   [
+    "bitte das Tor",
+    "x",
+    "p1"
+   ],
+   [
+    "zu!",
+    "t",
+    "p2"
+   ]
+  ],
+  "e25_2": [
+   [
+    "Rufen",
+    "v",
+    "p0"
+   ],
+   [
+    "Sie mich bitte morgen",
+    "x",
+    "p1"
+   ],
+   [
+    "an.",
+    "t",
+    "p2"
+   ]
+  ]
+ },
+ "boards": {
+  "e02": {
+   "title": "Die Satzklammer · sentence bracket",
+   "items": [
+    {
+     "strip": "e02_0",
+     "steps": [
+      {
+       "at": "one part",
+       "mark": "p1"
+      },
+      {
+       "at": "the other",
+       "mark": "p3"
+      },
+      {
+       "at": "Everything else",
+       "clamp": true
+      }
+     ]
+    },
+    {
+     "strip": "e02_1",
+     "steps": [
+      {
+       "at": "one part",
+       "mark": "p1"
+      },
+      {
+       "at": "the other",
+       "mark": "p3"
+      },
+      {
+       "at": "Everything else",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "email",
+       "t": "Ich {v:habe} Ihre Nachricht {t:erhalten}. · I’ve received your message.",
+       "at": "email"
+      },
+      {
+       "pic": "fahrplan",
+       "t": "Der Zug {v:fährt} heute später {t:ab}. · The train leaves later today.",
+       "at": "station"
+      },
+      {
+       "pic": "anrufen",
+       "t": "{v:Kannst} du mich {t:abholen}? · Can you pick me up?",
+       "at": "phone"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "Why?",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✓",
+        "Nachher {v:rufe} ich dich {t:zurück}."
+       ]
+      },
+      {
+       "c": [
+        "✗",
+        "Nachher ich rufe …"
+       ],
+       "at": "why not"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "title": "Two posts",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{v:Position 2}",
+       "at": "position two"
+      },
+      {
+       "t": "konjugiertes Verb · conjugated"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "The end",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{t:zweiter Verbteil} · verb part",
+       "at": "end"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "title": "Ende: leer · end empty",
+   "items": [
+    {
+     "strip": "e07_0",
+     "steps": [
+      {
+       "at": "only one verb",
+       "mark": "p1"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "What moves to the end?",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "die Vorsilbe · prefix",
+       "at": "prefix"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "der Infinitiv",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "nach",
+        "Modalverben · werden · würde · gehen · lernen · bleiben"
+       ],
+       "at": "modal verb"
+      }
+     ]
+    },
+    {
+     "strip": "e09_0",
+     "steps": [
+      {
+       "at": "Frau Huber",
+       "mark": "p1",
+       "clamp": true
+      },
+      {
+       "at": "Frau Huber",
+       "mark": "p3",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "das Partizip II",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Perfekt · Plusquamperfekt · Passiv",
+       "at": "In the Perfekt"
+      }
+     ]
+    },
+    {
+     "strip": "e10_0",
+     "steps": [
+      {
+       "at": "sock",
+       "mark": "p1",
+       "clamp": true
+      },
+      {
+       "at": "sock",
+       "mark": "p3",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "das feste Paar",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "",
+        "Rad fahren · Klavier spielen · müde sein · krank werden"
+       ],
+       "at": "like two socks"
+      }
+     ]
+    },
+    {
+     "strip": "e11_0",
+     "steps": [
+      {
+       "at": "Lena",
+       "mark": "p1",
+       "clamp": true
+      },
+      {
+       "at": "Lena",
+       "mark": "p3",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "Futur · Konjunktiv II",
+   "items": [
+    {
+     "strip": "e12_0",
+     "steps": [
+      {
+       "at": "future",
+       "mark": "p1",
+       "clamp": true
+      },
+      {
+       "at": "future",
+       "mark": "p3",
+       "clamp": true
+      }
+     ]
+    },
+    {
+     "strip": "e12_1",
+     "steps": [
+      {
+       "at": "would form",
+       "mark": "p1",
+       "clamp": true
+      },
+      {
+       "at": "would form",
+       "mark": "p3",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "title": "Position 1",
+   "items": [
+    {
+     "strip": "e13_0",
+     "steps": [
+      {
+       "at": "subject",
+       "mark": "p1"
+      }
+     ]
+    },
+    {
+     "strip": "e13_1",
+     "steps": [
+      {
+       "at": "question word",
+       "mark": "p1"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "title": "Position 1",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "{n:Lena} {v:schneidet} heute die Hecke.",
+       "to": "Heute {v:schneidet} {n:Lena} die Hecke.",
+       "toAt": "right behind",
+       "fx": "flip",
+       "stamp": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Subject next to the verb",
+   "items": [
+    {
+     "strip": "e15_0",
+     "steps": [
+      {
+       "at": "answer",
+       "mark": "p1",
+       "clamp": true
+      },
+      {
+       "at": "answer",
+       "mark": "p3",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "title": "Position 1 = eine Sache · one thing",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Heute",
+       "at": "one word"
+      },
+      {
+       "t": "Wie fast jeden Samstag",
+       "at": "group of words"
+      },
+      {
+       "t": "Wenn die Hecke fertig ist,",
+       "at": "whole clause"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "title": "Komma + Verb",
+   "items": [
+    {
+     "strip": "e17_0",
+     "steps": [
+      {
+       "at": "straight with the verb",
+       "mark": "p1"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "title": "Fast alles darf nach vorn · almost anything first",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "",
+        "Zeit · Ort · Grund · Objekt"
+       ],
+       "at": "Almost anything"
+      },
+      {
+       "c": [
+        "Gewicht · weight",
+        "Diese Socke {v:hast} du … {t:gesucht}."
+       ],
+       "at": "What comes first"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "title": "Kein Komma · no comma",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "Nach dem Mittagessen{e:,} backen wir."
+       ],
+       "at": "no comma"
+      },
+      {
+       "c": [
+        "✓",
+        "Nach dem Mittagessen {v:backen} wir den Kuchen."
+       ]
+      },
+      {
+       "c": [
+        "✓",
+        "Wenn die Hecke fertig ist{e:,} {v:helfe} ich dir."
+       ],
+       "at": "A comma only"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "title": "Ja, zählt nicht · doesn’t count",
+   "items": [
+    {
+     "strip": "e20_0",
+     "steps": [
+      {
+       "at": "don't count",
+       "mark": "p2",
+       "clamp": true
+      },
+      {
+       "at": "don't count",
+       "mark": "p4",
+       "clamp": true
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Position 1: am Montag",
+       "at": "again at position one"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "sich",
+   "items": [
+    {
+     "strip": "e21_0",
+     "steps": [
+      {
+       "at": "a noun",
+       "mark": "p1",
+       "clamp": true
+      },
+      {
+       "at": "a noun",
+       "mark": "p3",
+       "clamp": true
+      }
+     ]
+    },
+    {
+     "strip": "e21_1",
+     "steps": [
+      {
+       "at": "a pronoun",
+       "mark": "p1",
+       "clamp": true
+      },
+      {
+       "at": "a pronoun",
+       "mark": "p3",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Nach dem Ende · after the end",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "möglich · possible",
+        "Du {v:hast} mehr Äpfel als ich {t:gepflückt}."
+       ],
+       "at": "possible"
+      },
+      {
+       "c": [
+        "oft besser · often better",
+        "Du {v:hast} mehr Äpfel {t:gepflückt} {e:als ich}."
+       ],
+       "at": "often better"
+      }
+     ]
+    }
+   ]
+  },
+  "e23b": {
+   "title": "Nebensatz · dependent clause",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "",
+        "…, dass Lena mehr Äpfel {t:gepflückt} {v:hat}"
+       ],
+       "at": "dependent clause"
+      },
+      {
+       "c": [
+        "danach · after it",
+        "{e:als sie}."
+       ],
+       "at": "after it"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "title": "Im Gespräch · in speech",
+   "items": [
+    {
+     "strip": "e24_0",
+     "steps": [
+      {
+       "at": "In speech",
+       "mark": "p1",
+       "clamp": true
+      },
+      {
+       "at": "In speech",
+       "mark": "p3",
+       "clamp": true
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "",
+        "{e:auf deinen Anruf}."
+       ]
+      },
+      {
+       "c": [
+        "im Gespräch: normal",
+        "im Text: selten"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "title": "Verb first",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Question",
+        "{v:Hast} du die Wäscheklammern {t:mitgebracht}?"
+       ],
+       "at": "yes or no"
+      },
+      {
+       "c": [
+        "Request",
+        "{v:Mach} bitte das Tor {t:zu}!"
+       ],
+       "at": "in requests"
+      },
+      {
+       "c": [
+        "Sie",
+        "{v:Rufen} Sie mich bitte morgen {t:an}."
+       ],
+       "at": "polite form"
+      }
+     ]
+    }
+   ]
+  },
+  "e26": {
+   "title": "Position 1",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Morgen {e:ich komme} …",
+       "to": "✓ Morgen {v:komme} {n:ich} etwas später ins Büro.",
+       "toAt": "one thing",
+       "fx": "flip",
+       "stamp": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  "e27": {
+   "title": "Partizip at the end",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Ich habe {e:gegessen} schon drei Äpfel.",
+       "to": "✓ Ich {v:habe} schon drei Äpfel {t:gegessen}.",
+       "toAt": "belongs at the end",
+       "fx": "flip",
+       "stamp": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  "e28": {
+   "title": "Polite request",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Sie schicken bitte einen Techniker vorbei.",
+       "to": "✓ {v:Schicken} Sie bitte einen Techniker {t:vorbei}.",
+       "toAt": "polite request",
+       "fx": "flip",
+       "stamp": "✓"
+      }
+     ]
+    }
+   ]
+  },
+  "e29": {
+   "title": "Eselsbrücke",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "",
+        "Eins – Verb – Mitte – Ende. · One – verb – middle – end."
+       ],
+       "at": "rhythm"
+      },
+      {
+       "c": [
+        "",
+        "Das Subjekt klebt am Verb. · The subject sticks to the verb."
+       ],
+       "at": "sticks"
+      }
+     ]
+    }
+   ]
+  },
+  "e30": {
+   "title": "Summary",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "Position 2: Verb · Ende: zweiter Verbteil"
+       ],
+       "at": "One"
+      },
+      {
+       "c": [
+        "2",
+        "Position 1: eine Sache · Subjekt am Verb · Komma nur nach Nebensatz"
+       ],
+       "at": "Two"
+      },
+      {
+       "c": [
+        "3",
+        "sich: vor Nomen, nach Pronomen"
+       ],
+       "at": "Three"
+      },
+      {
+       "c": [
+        "4",
+        "Vergleich nach hinten · Frage / Bitte: Verb vorn"
+       ],
+       "at": "four"
+      }
+     ]
+    }
+   ]
+  },
+  "e31": {
+   "title": "Erst die Klammer suchen · find the bracket",
+   "items": [
+    {
+     "strip": "e31_0",
+     "steps": [
+      {
+       "at": "position two",
+       "mark": "p1",
+       "label": "Position 2",
+       "clamp": false
+      },
+      {
+       "at": "rest at the end",
+       "mark": "p3",
+       "label": "Ende",
+       "clamp": true
+      },
+      {
+       "at": "middle",
+       "mark": "p2",
+       "label": "Mitte"
+      }
+     ]
+    }
+   ]
+  },
+  "e32": {
+   "title": "Keep practising",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · Neu",
+       "at": "Üben"
+      },
+      {
+       "t": "Sprechen",
+       "at": "Sprechen"
+      }
+     ]
+    }
+   ]
+  },
+  "e33": {
+   "title": "Play along",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Play along",
+       "at": "Play along"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "acts": [
+  {
+   "name": "Washing day",
+   "cast": [
+    "huber",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "sock": {
+        "thing": "socke",
+        "x": 1,
+        "y": 1.7,
+        "d": -0.6
+       },
+       "sheet": {
+        "word": "Wäsche",
+        "x": -0.125,
+        "y": 1.6,
+        "d": -0.6,
+        "s": 1.1,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "prop": {
+       "phone": {
+        "thing": "handy",
+        "x": 0.25,
+        "y": 1,
+        "on": "lena",
+        "s": 1.3
+       }
+      }
+     },
+     {
+      "bubble": {
+       "who": "lena",
+       "pic": "anrufen"
+      }
+     },
+     {
+      "say": "l01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "huber": "surprised"
+      }
+     },
+     {
+      "cues": [
+       [
+        "weggeweht",
+        {
+         "move": {
+          "sock": {
+           "x": -8,
+           "y": 2.1,
+           "alpha": 0,
+           "arc": 0.6,
+           "dur": 1.5
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "h01"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "sheet": null,
+       "phone": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "Look",
+        {
+         "prop": {
+          "w0": {
+           "word": "Nachher",
+           "x": -2.2,
+           "y": 0.52,
+           "d": 0.9,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0,
+           "alpha": 1
+          },
+          "w1": {
+           "word": "{v:rufe}",
+           "x": -1.6,
+           "y": 1.75,
+           "d": -0.6,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0,
+           "alpha": 1
+          },
+          "w2": {
+           "word": "ich dich",
+           "x": -0.125,
+           "y": 1.75,
+           "d": -0.6,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0,
+           "alpha": 1
+          },
+          "w3": {
+           "word": "{t:zurück}",
+           "x": 1.35,
+           "y": 1.75,
+           "d": -0.6,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0,
+           "alpha": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "one part",
+        {
+         "move": {
+          "w1": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "the other",
+        {
+         "move": {
+          "w3": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": {
+        "word": "Der Wind",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:hat}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "meine Socke",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:weggeweht}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": {
+        "word": "Nachher",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:rufe}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "ich dich",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:zurück}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "lena": "think"
+      }
+     },
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Two posts: position 2 and the end",
+   "cast": [
+    "huber",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": {
+        "word": "{v:Position 2}",
+        "x": -1.6,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       },
+       "tail": {
+        "word": "{t:Ende}",
+        "x": 1.35,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "position two",
+        {
+         "move": {
+          "left": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "end",
+        {
+         "move": {
+          "tail": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "move": {
+       "left": {
+        "glow": 0
+       },
+       "tail": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "prop": {
+       "can": {
+        "thing": "giesskanne",
+        "x": 0.3,
+        "y": 0.62,
+        "on": "huber"
+       }
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Frau Huber",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:gießt}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "morgens die Tomaten",
+        "x": -0.1,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": null
+      }
+     },
+     {
+      "say": "e07"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "can": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Ich",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:hänge}",
+        "x": -1.85,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "noch schnell die Handtücher",
+        "x": -0.072,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.752,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:auf}",
+        "x": 1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "huber": "pull"
+      }
+     },
+     {
+      "say": "h02"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null
+      }
+     },
+     {
+      "prop": {
+       "cut": {
+        "word": "aufhängen",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 1,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "scissors": {
+        "thing": "schere",
+        "x": -0.315,
+        "y": 2.35,
+        "d": -0.6,
+        "s": 1.2,
+        "rot": 1.5707963267948966
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "separable",
+        {
+         "move": {
+          "scissors": {
+           "y": 1.94,
+           "dur": 0.8
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "prefix",
+        {
+         "prop": {
+          "scissors": null,
+          "w3": {
+           "word": "{t:auf}",
+           "x": 0.175,
+           "y": 1.75,
+           "d": -0.6,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0,
+           "alpha": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "prefix",
+        {
+         "morph": {
+          "cut": {
+           "to": "{v:hänge}",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "prefix",
+        {
+         "move": {
+          "cut": {
+           "x": -1.6,
+           "y": 1.75,
+           "s": 0.8,
+           "dur": 0.8,
+           "arc": 0.4
+          },
+          "w3": {
+           "x": 1.35,
+           "dur": 0.8,
+           "arc": 0.4
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "cut": null,
+       "scissors": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Ich",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:will}",
+        "x": -1.8,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "danach noch die Hecke",
+        "x": -0.244,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:schneiden}",
+        "x": 1.55,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "say": "l02"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": {
+        "word": "Frau Huber",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:geht}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "nachher noch",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:einkaufen}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": {
+        "word": "Der Wind",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:hat}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "meine Socke",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:weggeweht}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": {
+        "word": "Lena",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:fährt}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "jeden Tag",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:Rad}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": {
+        "word": "Ich",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:bin}",
+        "x": -1.85,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "nach der Gartenarbeit immer",
+        "x": -0.177,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.744,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:müde}",
+        "x": 1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "face": {
+       "huber": "smile"
+      }
+     },
+     {
+      "say": "h03"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "hen0": null,
+       "hen1": null,
+       "hen2": null,
+       "one": null,
+       "ja": null,
+       "nein": null,
+       "phone": null,
+       "old": null,
+       "duvet": null,
+       "peg": null,
+       "today": null,
+       "eaten": null,
+       "subject": null,
+       "peg0": null,
+       "peg1": null,
+       "peg2": null,
+       "peg3": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "extra": null,
+       "sun": null,
+       "drop": null,
+       "wrong": null,
+       "cloth": null,
+       "sheet": null,
+       "sock": null,
+       "cake": null
+      }
+     },
+     {
+      "prop": {
+       "left": null,
+       "tail": null
+      }
+     },
+     {
+      "cam": [
+       3.45,
+       1,
+       0.8
+      ]
+     },
+     {
+      "place": {
+       "huber": {
+        "x": 1.85,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": 2.85,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "pumpkin": {
+        "thing": "kuerbis",
+        "x": 4.4,
+        "y": 0,
+        "d": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "future",
+        {
+         "move": {
+          "pumpkin": {
+           "s": 1.6,
+           "dur": 6
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Gewächshaus",
+        {
+         "prop": {
+          "wish": {
+           "pic": "gewaechshaus",
+           "x": 5.12,
+           "y": 0.72,
+           "d": 0.75,
+           "s": 0.6,
+           "tone": "wish"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e12"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "The basket: position 1",
+   "cast": [
+    "huber",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Lena",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:schneidet}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "heute die Hecke",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": null
+      }
+     },
+     {
+      "walk": {
+       "lena": -3.45
+      }
+     },
+     {
+      "cues": [
+       [
+        "question word",
+        {
+         "prop": {
+          "w0": {
+           "word": "Wann",
+           "x": -2.2,
+           "y": 0.52,
+           "d": 0.9,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0,
+           "alpha": 1
+          },
+          "w1": {
+           "word": "{v:erntest}",
+           "x": -1.6,
+           "y": 1.75,
+           "d": -0.6,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0,
+           "alpha": 1
+          },
+          "w2": {
+           "word": "du die Kartoffeln?",
+           "x": -0.125,
+           "y": 1.75,
+           "d": -0.6,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0,
+           "alpha": 1
+          },
+          "w3": null
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": {
+        "word": "Lena",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:schneidet}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": null,
+       "w3": null
+      }
+     },
+     {
+      "prop": {
+       "today": {
+        "word": "heute",
+        "x": -0.75,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "die Hecke",
+        "x": 0.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "jumps in",
+        {
+         "move": {
+          "today": {
+           "x": -2.2,
+           "y": 0.52,
+           "d": 0.9,
+           "arc": 0.5,
+           "dur": 0.9
+          },
+          "w0": {
+           "x": -0.68,
+           "y": 1.75,
+           "d": -0.6,
+           "arc": 0.7,
+           "dur": 1.1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "right behind",
+        {
+         "morph": {
+          "today": {
+           "to": "Heute",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "right behind",
+        {
+         "move": {
+          "w0": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "today": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Nachher",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:rufe}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "ich dich",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:zurück}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": null,
+       "w1": {
+        "word": "{v:will}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "ich heute einen Pflaumenkuchen",
+        "x": -0.125,
+        "y": 1.38,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:backen}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "duvet": {
+        "thing": "bettdecke",
+        "x": 0.35,
+        "y": 0.62,
+        "d": 0.95,
+        "s": 0.72
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Wie fast jeden Samstag",
+        {
+         "move": {
+          "duvet": {
+           "x": -2.2,
+           "y": 0.31,
+           "d": 0.92,
+           "arc": 0.45,
+           "dur": 0.9
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "will",
+        {
+         "prop": {
+          "w0": {
+           "word": "Wie fast jeden Samstag",
+           "x": -2.2,
+           "y": 0.86,
+           "d": 0.93,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0,
+           "alpha": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "h04"
+     }
+    ],
+    [
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "duvet": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Wenn die Hecke fertig ist,",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:helfe}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "ich dir beim Kuchen",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": null
+      }
+     },
+     {
+      "walk": {
+       "lena": -1.2
+      }
+     },
+     {
+      "wait": 1.4
+     },
+     {
+      "say": "l03"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "straight with the verb",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "straight with the verb",
+        {
+         "move": {
+          "w0": {
+           "glow": 1
+          },
+          "w1": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "walk": {
+       "lena": -3.45
+      }
+     },
+     {
+      "say": "e17"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": {
+        "word": "Diese Socke",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:hast}",
+        "x": -1.85,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "du bestimmt schon lange",
+        "x": -0.164,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:gesucht}",
+        "x": 1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "old": {
+        "thing": "sockealt",
+        "x": 0.32,
+        "y": 0.95,
+        "on": "lena",
+        "s": 1.5
+       }
+      }
+     },
+     {
+      "walk": {
+       "lena": -1.2
+      }
+     },
+     {
+      "wait": 1.4
+     },
+     {
+      "say": "l04"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "cues": [
+       [
+        "What comes first",
+        {
+         "move": {
+          "w0": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "old": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Nach dem Mittagessen",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:backen}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "wir den Kuchen",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": null
+      }
+     },
+     {
+      "prop": {
+       "worm": {
+        "thing": "regenwurm",
+        "x": -1.72,
+        "y": 0.12,
+        "d": 0.95,
+        "s": 1.8
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "no comma",
+        {
+         "move": {
+          "worm": {
+           "x": 0.45,
+           "y": 0.7,
+           "arc": 0.1,
+           "dur": 1.1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "A comma only",
+        {
+         "move": {
+          "worm": {
+           "x": 3,
+           "y": 0.1,
+           "dur": 1.2,
+           "arc": 0.15
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e19"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "At the garden gate: ja, nein, also",
+   "cast": [
+    "huber",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -5.6,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": -4.25,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -5.5,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "basket": null
+      }
+     },
+     {
+      "set": {
+       "gate": 1
+      }
+     },
+     {
+      "sfx": "creak"
+     },
+     {
+      "prop": {
+       "ja": {
+        "word": "Ja,",
+        "x": -6.95,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "nein": {
+        "word": "Nein,",
+        "x": -6.95,
+        "y": 1.42,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "phone": {
+        "thing": "handy",
+        "x": 0.25,
+        "y": 1,
+        "on": "lena"
+       },
+       "w0": {
+        "word": "am Montag",
+        "x": -5.88,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:bringe}",
+        "x": -4.78,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "…",
+        "x": -4.11,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:mit}",
+        "x": -3.62,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "l05"
+     }
+    ],
+    [
+     {
+      "set": {
+       "gate": 0
+      }
+     },
+     {
+      "cues": [
+       [
+        "don't count",
+        {
+         "move": {
+          "ja": {
+           "glow": 1
+          },
+          "nein": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "again at position one",
+        {
+         "prop": {
+          "one": {
+           "word": "Position 1",
+           "x": -5.88,
+           "y": 1.44,
+           "d": -0.6,
+           "s": 0.7,
+           "look": "wood",
+           "glow": 0,
+           "alpha": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "again at position one",
+        {
+         "move": {
+          "w0": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e20"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "The little word sich",
+   "cast": [
+    "huber",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "phone": {
+        "thing": "handy",
+        "x": 0.25,
+        "y": 1,
+        "on": "lena"
+       }
+      }
+     },
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "say": "l06"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "phone": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Gestern",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:hat}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": null,
+       "w3": {
+        "word": "{t:verspätet}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "w2": {
+        "word": "{n:der Bus}",
+        "x": -0.1,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 1.05,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "peg": {
+        "word": "{e:sich}",
+        "x": -0.95,
+        "y": 1.4,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "a noun",
+        {
+         "move": {
+          "peg": {
+           "y": 1.75,
+           "dur": 0.5
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "a pronoun",
+        {
+         "morph": {
+          "w2": {
+           "to": "{n:er}",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "a pronoun",
+        {
+         "move": {
+          "w2": {
+           "x": -1.08,
+           "s": 0.8,
+           "dur": 0.7,
+           "arc": 0.25
+          },
+          "peg": {
+           "x": -0.5,
+           "dur": 0.7
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e21"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Behind the post: comparisons",
+   "cast": [
+    "huber",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": 5.35,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 7.2,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       6.4,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "basket": null,
+       "more": {
+        "thing": "apfelkorbvoll",
+        "x": 4.75,
+        "y": 0,
+        "d": 0.95
+       },
+       "apples": {
+        "thing": "apfelkorb",
+        "x": 7.9,
+        "y": 0,
+        "d": 0.95
+       }
+      }
+     },
+     {
+      "say": "h05"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "more": null,
+       "apples": null,
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Dein Kürbis",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:ist}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "größer",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:geworden}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "cloth": {
+        "word": "als der Kürbis von Herrn Berger beim Dorffest im letzten Herbst",
+        "x": -0.125,
+        "y": 1.5,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "als der Kürbis",
+        {
+         "move": {
+          "cloth": {
+           "y": 1.32,
+           "dur": 1
+          },
+          "w2": {
+           "y": 1.6,
+           "dur": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "l07"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "after the end",
+        {
+         "morph": {
+          "cloth": {
+           "to": "als der Kürbis …",
+           "fx": "fold"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "after the end",
+        {
+         "move": {
+          "cloth": {
+           "x": 2.0300000000000002,
+           "y": 1.42,
+           "s": 0.8,
+           "dur": 0.9,
+           "arc": 0.2
+          },
+          "w2": {
+           "y": 1.75,
+           "dur": 0.6
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e22"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "say": "e23"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": null,
+       "w1": null,
+       "w2": {
+        "word": "… dass Lena mehr Äpfel",
+        "x": -0.489,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:gepflückt} {v:hat}",
+        "x": 1.5,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "cloth": {
+        "word": "als sie",
+        "x": 2.0300000000000002,
+        "y": 1.42,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e23b"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": {
+        "word": "Ich",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:habe}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "so lange",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:gewartet}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "cloth": null,
+       "extra": {
+        "word": "auf deinen Anruf",
+        "x": 2.0300000000000002,
+        "y": 1.42,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e24"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "The verb up front",
+   "cast": [
+    "huber",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "move": {
+       "basket": {
+        "x": -4.2,
+        "dur": 0.8
+       }
+      }
+     },
+     {
+      "prop": {
+       "w0": null,
+       "w1": {
+        "word": "{v:Hast}",
+        "x": -1.85,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "du die Wäscheklammern",
+        "x": -0.282,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.744,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:mitgebracht}",
+        "x": 1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "move": {
+       "w1": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "say": "l08"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "huber": "point"
+      }
+     },
+     {
+      "prop": {
+       "w0": null,
+       "w1": {
+        "word": "{v:Mach}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "bitte das Tor",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:zu}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "hen0": {
+        "thing": "huhn",
+        "x": 0.9,
+        "y": 0,
+        "d": 0.95,
+        "alpha": 1,
+        "flip": true
+       },
+       "hen1": {
+        "thing": "huhn",
+        "x": 1.4,
+        "y": 0,
+        "d": 0.95,
+        "alpha": 1,
+        "flip": true
+       },
+       "hen2": {
+        "thing": "huhn",
+        "x": 1.9,
+        "y": 0,
+        "d": 0.95,
+        "alpha": 1,
+        "flip": true
+       }
+      }
+     },
+     {
+      "move": {
+       "hen0": {
+        "x": -4.4,
+        "dur": 5,
+        "ease": "linear"
+       },
+       "hen1": {
+        "x": -3.9000000000000004,
+        "dur": 5,
+        "ease": "linear"
+       },
+       "hen2": {
+        "x": -3.4000000000000004,
+        "dur": 5,
+        "ease": "linear"
+       }
+      }
+     },
+     {
+      "say": "h06"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": null,
+       "w1": {
+        "word": "{v:Rufen}",
+        "x": -1.65,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "Sie mich bitte morgen",
+        "x": -0.093,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:an}",
+        "x": 1.4,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e25"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Tips & typical mistakes",
+   "cast": [
+    "huber",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "cam": [
+       7.55,
+       1,
+       0.8
+      ]
+     },
+     {
+      "place": {
+       "lena": {
+        "x": 7.5,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 8.8,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": true
+      }
+     },
+     {
+      "prop": {
+       "phone": {
+        "thing": "handy",
+        "x": 0.25,
+        "y": 0.8,
+        "on": "lena"
+       }
+      }
+     },
+     {
+      "say": "l09"
+     }
+    ],
+    [
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false
+      }
+     },
+     {
+      "prop": {
+       "phone": {
+        "thing": "handy",
+        "x": 0.25,
+        "y": 1,
+        "on": "lena"
+       }
+      }
+     },
+     {
+      "prop": {
+       "w0": null,
+       "w1": null,
+       "w2": {
+        "word": "komme etwas später ins Büro",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Morgen",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "ich",
+        "x": -2.1,
+        "y": 0.78,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "basket": {
+        "thing": "waeschekorbkipp",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "sfx": "slip"
+     },
+     {
+      "cues": [
+       [
+        "one thing",
+        {
+         "prop": {
+          "basket": {
+           "thing": "waeschekorb",
+           "x": -2.2,
+           "y": 0,
+           "d": 0.9
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "one thing",
+        {
+         "prop": {
+          "w0": {
+           "word": "Morgen",
+           "x": -2.2,
+           "y": 0.52,
+           "d": 0.9,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0,
+           "alpha": 1
+          },
+          "w1": {
+           "word": "{v:komme}",
+           "x": -1.6,
+           "y": 1.75,
+           "d": -0.6,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0,
+           "alpha": 1
+          },
+          "w2": {
+           "word": "ich etwas später ins Büro",
+           "x": 0.165,
+           "y": 1.75,
+           "d": -0.6,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0,
+           "alpha": 1
+          },
+          "w3": null
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e26"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "w0": {
+        "word": "Ich",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:habe}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": null,
+       "w3": null
+      }
+     },
+     {
+      "prop": {
+       "w2": {
+        "word": "schon drei Äpfel",
+        "x": 0.76,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "eaten": {
+        "word": "gegessen",
+        "x": -0.67,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "l10"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "belongs at the end",
+        {
+         "move": {
+          "eaten": {
+           "x": 1.35,
+           "dur": 1,
+           "arc": 0.3
+          },
+          "w2": {
+           "x": -0.125,
+           "dur": 0.8
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "belongs at the end",
+        {
+         "morph": {
+          "eaten": {
+           "to": "{t:gegessen}",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "belongs at the end",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e27"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "eaten": null
+      }
+     },
+     {
+      "move": {
+       "basket": {
+        "x": -4.2,
+        "dur": 0.8
+       }
+      }
+     },
+     {
+      "prop": {
+       "w0": null,
+       "w1": {
+        "word": "{v:Schicken}",
+        "x": -1.85,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "Sie bitte einen Techniker",
+        "x": -0.077,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.768,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:vorbei}",
+        "x": 1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e28"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [
+    "huber",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Eins",
+        {
+         "prop": {
+          "peg0": {
+           "word": "Eins",
+           "x": -2.2,
+           "y": 0.52,
+           "d": 0.9,
+           "s": 0.8,
+           "look": "wood",
+           "glow": 0,
+           "alpha": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Eins",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Verb",
+        {
+         "prop": {
+          "peg1": {
+           "word": "Verb",
+           "x": -1.6,
+           "y": 1.75,
+           "d": -0.6,
+           "s": 0.8,
+           "look": "wood",
+           "glow": 0,
+           "alpha": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Verb",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Mitte",
+        {
+         "prop": {
+          "peg2": {
+           "word": "Mitte",
+           "x": -0.125,
+           "y": 1.75,
+           "d": -0.6,
+           "s": 0.8,
+           "look": "wood",
+           "glow": 0,
+           "alpha": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Mitte",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Ende",
+        {
+         "prop": {
+          "peg3": {
+           "word": "Ende",
+           "x": 1.35,
+           "y": 1.75,
+           "d": -0.6,
+           "s": 0.8,
+           "look": "wood",
+           "glow": 0,
+           "alpha": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Ende",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "prop": {
+       "subject": {
+        "word": "{n:Subjekt}",
+        "x": 0.1,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "sticks",
+        {
+         "move": {
+          "subject": {
+           "x": -1,
+           "dur": 0.5
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e29"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Summary",
+   "cast": [
+    "huber",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": 7.5,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 8.8,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       7.55,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 1,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "basket": null
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "lena": true
+      }
+     },
+     {
+      "prop": {
+       "cake": {
+        "thing": "kuchen",
+        "x": 8.2,
+        "y": 0.6,
+        "d": 0,
+        "s": 1.1
+       }
+      }
+     },
+     {
+      "say": "e30"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus tip",
+   "cast": [
+    "huber",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": 7.5,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 8.8,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       7.55,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 1,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "basket": null
+      }
+     },
+     {
+      "sit": {
+       "huber": true,
+       "lena": true
+      }
+     },
+     {
+      "prop": {
+       "phone": {
+        "thing": "handy",
+        "x": 0.25,
+        "y": 0.8,
+        "on": "lena"
+       }
+      }
+     },
+     {
+      "say": "e31"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Keep practising",
+   "cast": [
+    "huber",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 1,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "am Dienstag",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:gehe}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "ich zum Zahnarzt",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": null
+      }
+     },
+     {
+      "prop": {
+       "ja": {
+        "word": "Ja,",
+        "x": -2.2,
+        "y": 1.12,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "say": "e32"
+     }
+    ],
+    [
+     {
+      "set": {
+       "wind": 1
+      }
+     },
+     {
+      "cues": [
+       [
+        "wind",
+        {
+         "move": {
+          "ja": {
+           "x": -1.6,
+           "y": 2.1,
+           "d": -0.6,
+           "arc": 0.4,
+           "dur": 0.9
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "wind",
+        {
+         "move": {
+          "w0": {
+           "x": -0.8,
+           "y": 2.5500000000000003,
+           "d": -0.6,
+           "arc": 0.4,
+           "dur": 0.9
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "wind",
+        {
+         "move": {
+          "w1": {
+           "x": 0,
+           "y": 2.1,
+           "d": -0.6,
+           "arc": 0.4,
+           "dur": 0.9
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "wind",
+        {
+         "move": {
+          "w2": {
+           "x": 0.8000000000000003,
+           "y": 2.5500000000000003,
+           "d": -0.6,
+           "arc": 0.4,
+           "dur": 0.9
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Can you",
+        {
+         "pop": [
+          "ja",
+          "w0",
+          "w1",
+          "w2"
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Can you",
+        {
+         "prop": {
+          "basket": {
+           "thing": "waeschekorb",
+           "x": 0.34,
+           "y": 0.8,
+           "on": "huber"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e33"
+     }
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "src": "p01",
+   "cue": "Frau Huber is planning the spring. Build the sentence: we're planting the strawberries in April.",
+   "react": [
+    "r01",
+    "r01b"
+   ],
+   "part": "order",
+   "kind": "order",
+   "tiles": [
+    "Wir",
+    "pflanzen",
+    "im April die Erdbeeren",
+    "ein"
+   ],
+   "roles": [
+    "n",
+    "v",
+    "x",
+    "t"
+   ],
+   "ok": [
+    "Wir pflanzen im April die Erdbeeren ein"
+   ],
+   "end": ".",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "hen0": null,
+       "hen1": null,
+       "hen2": null,
+       "one": null,
+       "ja": null,
+       "nein": null,
+       "phone": null,
+       "old": null,
+       "duvet": null,
+       "peg": null,
+       "today": null,
+       "eaten": null,
+       "subject": null,
+       "peg0": null,
+       "peg1": null,
+       "peg2": null,
+       "peg3": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "extra": null,
+       "sun": null,
+       "drop": null,
+       "wrong": null,
+       "cloth": null,
+       "sheet": null,
+       "sock": null,
+       "cake": null
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": {
+        "word": "{v:Position 2}",
+        "x": -1.6,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       },
+       "tail": {
+        "word": "{t:Ende}",
+        "x": 1.35,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "rain": 0
+     },
+     {
+      "dim": 0
+     },
+     {
+      "sit": {
+       "huber": false,
+       "lena": false
+      }
+     },
+     {
+      "prop": {
+       "laundry": {
+        "thing": "socke",
+        "x": 0.75,
+        "y": 1.7,
+        "d": -0.6
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "laundry": null,
+       "wrong": null,
+       "drop": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Wir",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:pflanzen}",
+        "x": -1.75,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "im April die Erdbeeren",
+        "x": -0.029,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:ein}",
+        "x": 1.5,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "w0": {
+        "glow": 1
+       },
+       "w1": {
+        "glow": 1
+       },
+       "w2": {
+        "glow": 1
+       },
+       "w3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "sun": {
+        "pic": "sonne",
+        "x": 0.5,
+        "y": 2.3,
+        "d": -0.6,
+        "s": 0.5
+       }
+      }
+     },
+     {
+      "wait": 0.8
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.7,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p02",
+   "cue": "Which sentence is right?",
+   "react": [
+    "r02"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "q": "Which sentence is right? ___",
+   "options": [
+    "Heute schneidet Lena die Hecke.",
+    "Heute Lena schneidet die Hecke.",
+    "Heute, schneidet Lena die Hecke."
+   ],
+   "right": 0,
+   "why": {
+    "1": "Look at the sentence bracket.",
+    "2": "Look at the sentence bracket."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "hen0": null,
+       "hen1": null,
+       "hen2": null,
+       "one": null,
+       "ja": null,
+       "nein": null,
+       "phone": null,
+       "old": null,
+       "duvet": null,
+       "peg": null,
+       "today": null,
+       "eaten": null,
+       "subject": null,
+       "peg0": null,
+       "peg1": null,
+       "peg2": null,
+       "peg3": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "extra": null,
+       "sun": null,
+       "drop": null,
+       "wrong": null,
+       "cloth": null,
+       "sheet": null,
+       "sock": null,
+       "cake": null
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": {
+        "word": "{v:Position 2}",
+        "x": -1.6,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       },
+       "tail": {
+        "word": "{t:Ende}",
+        "x": 1.35,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "rain": 0
+     },
+     {
+      "dim": 0
+     },
+     {
+      "sit": {
+       "huber": false,
+       "lena": false
+      }
+     },
+     {
+      "prop": {
+       "laundry": {
+        "thing": "socke",
+        "x": 0.75,
+        "y": 1.7,
+        "d": -0.6
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "laundry": null,
+       "wrong": null,
+       "drop": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Heute",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:schneidet}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "Lena die Hecke",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": null
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "w0": {
+        "glow": 1
+       },
+       "w1": {
+        "glow": 1
+       },
+       "w2": {
+        "glow": 1
+       },
+       "w3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "sun": {
+        "pic": "sonne",
+        "x": 0.5,
+        "y": 2.3,
+        "d": -0.6,
+        "s": 0.5
+       }
+      }
+     },
+     {
+      "wait": 0.8
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.7,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p03",
+   "cue": "Rain is on its way. Finish the sentence: „Weil es gleich regnet, ___.“",
+   "react": [
+    "r03",
+    "r03b"
+   ],
+   "part": "act",
+   "kind": "choice",
+   "q": "Rain is on its way. Finish the sentence: „Weil es gleich regnet, ___.“",
+   "options": [
+    "holen wir die Wäsche rein",
+    "wir holen die Wäsche rein"
+   ],
+   "right": 0,
+   "why": {
+    "1": "Look at the sentence bracket."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "hen0": null,
+       "hen1": null,
+       "hen2": null,
+       "one": null,
+       "ja": null,
+       "nein": null,
+       "phone": null,
+       "old": null,
+       "duvet": null,
+       "peg": null,
+       "today": null,
+       "eaten": null,
+       "subject": null,
+       "peg0": null,
+       "peg1": null,
+       "peg2": null,
+       "peg3": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "extra": null,
+       "sun": null,
+       "drop": null,
+       "wrong": null,
+       "cloth": null,
+       "sheet": null,
+       "sock": null,
+       "cake": null
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": {
+        "word": "{v:Position 2}",
+        "x": -1.6,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       },
+       "tail": {
+        "word": "{t:Ende}",
+        "x": 1.35,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "rain": 0
+     },
+     {
+      "dim": 0
+     },
+     {
+      "sit": {
+       "huber": false,
+       "lena": false
+      }
+     },
+     {
+      "prop": {
+       "laundry": {
+        "thing": "socke",
+        "x": 0.75,
+        "y": 1.7,
+        "d": -0.6
+       }
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Weil es gleich regnet,",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": null,
+       "w2": null,
+       "w3": null
+      }
+     },
+     {
+      "rain": {
+       "to": 1
+      }
+     },
+     {
+      "dim": 0.3
+     },
+     {
+      "prop": {
+       "laundry": null,
+       "sheet": {
+        "word": "Wäsche",
+        "x": 0.2,
+        "y": 1.6,
+        "d": -0.6,
+        "s": 1,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "laundry": null,
+       "wrong": null,
+       "drop": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Weil es gleich regnet,",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:holen}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "wir die Wäsche",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:rein}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "w0": {
+        "glow": 1
+       },
+       "w1": {
+        "glow": 1
+       },
+       "w2": {
+        "glow": 1
+       },
+       "w3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "sun": {
+        "pic": "sonne",
+        "x": 0.5,
+        "y": 2.3,
+        "d": -0.6,
+        "s": 0.5
+       }
+      }
+     },
+     {
+      "wait": 0.8
+     },
+     {
+      "trig": {
+       "huber": "pull",
+       "lena": "pull"
+      }
+     },
+     {
+      "move": {
+       "sheet": {
+        "x": -0.2,
+        "y": 0.7,
+        "d": 0.95,
+        "dur": 0.8
+       }
+      }
+     },
+     {
+      "wait": 0.8
+     },
+     {
+      "rain": 0
+     },
+     {
+      "dim": 0
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "prop": {
+        "wrong": {
+         "word": "wir",
+         "x": -1.85,
+         "y": 1.08,
+         "d": -0.6,
+         "s": 0.8,
+         "look": "paper",
+         "glow": 0,
+         "alpha": 1
+        },
+        "basket": {
+         "thing": "waeschekorbkipp",
+         "x": -2.2,
+         "y": 0,
+         "d": 0.9
+        },
+        "drop": {
+         "thing": "tropfen",
+         "x": 0.2,
+         "y": 2.5,
+         "d": -0.6,
+         "s": 3
+        }
+       }
+      },
+      {
+       "move": {
+        "drop": {
+         "y": 1.75,
+         "dur": 0.6
+        }
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "wait": 0.8
+      }
+     ],
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.7,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p04",
+   "cue": "Jonas is late. „Leider ___ wieder verspätet.“",
+   "react": [
+    "r04"
+   ],
+   "part": "choice",
+   "kind": "choice",
+   "q": "Jonas is late. „Leider ___ wieder verspätet.“",
+   "options": [
+    "hat er sich",
+    "hat sich er"
+   ],
+   "right": 0,
+   "why": {
+    "1": "Look at the sentence bracket."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "hen0": null,
+       "hen1": null,
+       "hen2": null,
+       "one": null,
+       "ja": null,
+       "nein": null,
+       "phone": null,
+       "old": null,
+       "duvet": null,
+       "peg": null,
+       "today": null,
+       "eaten": null,
+       "subject": null,
+       "peg0": null,
+       "peg1": null,
+       "peg2": null,
+       "peg3": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "extra": null,
+       "sun": null,
+       "drop": null,
+       "wrong": null,
+       "cloth": null,
+       "sheet": null,
+       "sock": null,
+       "cake": null
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": {
+        "word": "{v:Position 2}",
+        "x": -1.6,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       },
+       "tail": {
+        "word": "{t:Ende}",
+        "x": 1.35,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "rain": 0
+     },
+     {
+      "dim": 0
+     },
+     {
+      "sit": {
+       "huber": false,
+       "lena": false
+      }
+     },
+     {
+      "prop": {
+       "laundry": {
+        "thing": "socke",
+        "x": 0.75,
+        "y": 1.7,
+        "d": -0.6
+       }
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Leider",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": null,
+       "w2": {
+        "word": "wieder",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:verspätet}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "laundry": null,
+       "wrong": null,
+       "drop": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Leider",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:hat}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "er sich wieder",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:verspätet}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "w0": {
+        "glow": 1
+       },
+       "w1": {
+        "glow": 1
+       },
+       "w2": {
+        "glow": 1
+       },
+       "w3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "sun": {
+        "pic": "sonne",
+        "x": 0.5,
+        "y": 2.3,
+        "d": -0.6,
+        "s": 0.5
+       }
+      }
+     },
+     {
+      "wait": 0.8
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.7,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p05",
+   "cue": "Jonas asks: „Bringst du am Montag den Kuchen mit?“ Answer with „Ja,“ and put the time in position 1.",
+   "react": [
+    "r05",
+    "r05b"
+   ],
+   "part": "type",
+   "kind": "type",
+   "q": "Jonas asks: „Bringst du am Montag den Kuchen mit?“ Answer with „Ja,“ and put the time in position 1.",
+   "ok": [
+    "Ja, am Montag bringe ich den Kuchen mit",
+    "Ja, am Montag bringe ich ihn mit"
+   ],
+   "end": ".",
+   "hint": "Ja, am Montag bringe ich den Kuchen mit.",
+   "chips": [],
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "hen0": null,
+       "hen1": null,
+       "hen2": null,
+       "one": null,
+       "ja": null,
+       "nein": null,
+       "phone": null,
+       "old": null,
+       "duvet": null,
+       "peg": null,
+       "today": null,
+       "eaten": null,
+       "subject": null,
+       "peg0": null,
+       "peg1": null,
+       "peg2": null,
+       "peg3": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "extra": null,
+       "sun": null,
+       "drop": null,
+       "wrong": null,
+       "cloth": null,
+       "sheet": null,
+       "sock": null,
+       "cake": null
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": {
+        "word": "{v:Position 2}",
+        "x": -1.6,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       },
+       "tail": {
+        "word": "{t:Ende}",
+        "x": 1.35,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "rain": 0
+     },
+     {
+      "dim": 0
+     },
+     {
+      "sit": {
+       "huber": false,
+       "lena": false
+      }
+     },
+     {
+      "prop": {
+       "laundry": {
+        "thing": "socke",
+        "x": 0.75,
+        "y": 1.7,
+        "d": -0.6
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "laundry": null,
+       "wrong": null,
+       "drop": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "am Montag",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:bringe}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "ich den Kuchen",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:mit}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "ja": {
+        "word": "Ja,",
+        "x": -2.2,
+        "y": 1.12,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "w0": {
+        "glow": 1
+       },
+       "w1": {
+        "glow": 1
+       },
+       "w2": {
+        "glow": 1
+       },
+       "w3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "sun": {
+        "pic": "sonne",
+        "x": 0.5,
+        "y": 2.3,
+        "d": -0.6,
+        "s": 0.5
+       }
+      }
+     },
+     {
+      "wait": 0.8
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.7,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p06",
+   "cue": "Frau Huber asks Lena if she has already put the pegs away. Build the yes/no question.",
+   "react": [
+    "r06"
+   ],
+   "part": "order",
+   "kind": "order",
+   "tiles": [
+    "Hast",
+    "du",
+    "die Wäscheklammern schon",
+    "weggeräumt"
+   ],
+   "roles": [
+    "v",
+    "n",
+    "x",
+    "t"
+   ],
+   "ok": [
+    "Hast du die Wäscheklammern schon weggeräumt"
+   ],
+   "end": "?",
+   "q": "yn",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "hen0": null,
+       "hen1": null,
+       "hen2": null,
+       "one": null,
+       "ja": null,
+       "nein": null,
+       "phone": null,
+       "old": null,
+       "duvet": null,
+       "peg": null,
+       "today": null,
+       "eaten": null,
+       "subject": null,
+       "peg0": null,
+       "peg1": null,
+       "peg2": null,
+       "peg3": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "extra": null,
+       "sun": null,
+       "drop": null,
+       "wrong": null,
+       "cloth": null,
+       "sheet": null,
+       "sock": null,
+       "cake": null
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": {
+        "word": "{v:Position 2}",
+        "x": -1.6,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       },
+       "tail": {
+        "word": "{t:Ende}",
+        "x": 1.35,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "rain": 0
+     },
+     {
+      "dim": 0
+     },
+     {
+      "sit": {
+       "huber": false,
+       "lena": false
+      }
+     },
+     {
+      "prop": {
+       "laundry": {
+        "thing": "socke",
+        "x": 0.75,
+        "y": 1.7,
+        "d": -0.6
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": null,
+       "basket": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "laundry": null,
+       "wrong": null,
+       "drop": null
+      }
+     },
+     {
+      "prop": {
+       "w0": null,
+       "w1": {
+        "word": "{v:Hast}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "du die Wäscheklammern schon",
+        "x": -0.125,
+        "y": 1.38,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:weggeräumt}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "w0": {
+        "glow": 1
+       },
+       "w1": {
+        "glow": 1
+       },
+       "w2": {
+        "glow": 1
+       },
+       "w3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "sun": {
+        "pic": "sonne",
+        "x": 0.5,
+        "y": 2.3,
+        "d": -0.6,
+        "s": 0.5
+       }
+      }
+     },
+     {
+      "wait": 0.8
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.7,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p07",
+   "cue": "Lena made a slip: „Ich habe gegossen schon die Tomaten.“ Write the sentence correctly.",
+   "react": [
+    "r07",
+    "r07b"
+   ],
+   "part": "type",
+   "kind": "type",
+   "q": "Lena made a slip: „Ich habe gegossen schon die Tomaten.“ Write the sentence correctly.",
+   "ok": [
+    "Ich habe die Tomaten schon gegossen",
+    "Ich habe schon die Tomaten gegossen"
+   ],
+   "end": ".",
+   "hint": "Ich habe die Tomaten schon gegossen.",
+   "chips": [],
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "hen0": null,
+       "hen1": null,
+       "hen2": null,
+       "one": null,
+       "ja": null,
+       "nein": null,
+       "phone": null,
+       "old": null,
+       "duvet": null,
+       "peg": null,
+       "today": null,
+       "eaten": null,
+       "subject": null,
+       "peg0": null,
+       "peg1": null,
+       "peg2": null,
+       "peg3": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "extra": null,
+       "sun": null,
+       "drop": null,
+       "wrong": null,
+       "cloth": null,
+       "sheet": null,
+       "sock": null,
+       "cake": null
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": {
+        "word": "{v:Position 2}",
+        "x": -1.6,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       },
+       "tail": {
+        "word": "{t:Ende}",
+        "x": 1.35,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "rain": 0
+     },
+     {
+      "dim": 0
+     },
+     {
+      "sit": {
+       "huber": false,
+       "lena": false
+      }
+     },
+     {
+      "prop": {
+       "laundry": {
+        "thing": "socke",
+        "x": 0.75,
+        "y": 1.7,
+        "d": -0.6
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "laundry": null,
+       "wrong": null,
+       "drop": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Ich",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:habe}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "die Tomaten schon",
+        "x": -0.204,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:gegossen}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "w0": {
+        "glow": 1
+       },
+       "w1": {
+        "glow": 1
+       },
+       "w2": {
+        "glow": 1
+       },
+       "w3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "sun": {
+        "pic": "sonne",
+        "x": 0.5,
+        "y": 2.3,
+        "d": -0.6,
+        "s": 0.5
+       }
+      }
+     },
+     {
+      "wait": 0.8
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.7,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p08",
+   "cue": "The hens are heading for the gate. Frau Huber calls out: please shut the gate!",
+   "react": [
+    "r08",
+    "r08b"
+   ],
+   "part": "act",
+   "kind": "choice",
+   "q": "The hens are heading for the gate. Frau Huber calls out: please shut the gate! ___",
+   "options": [
+    "Mach bitte das Tor zu!",
+    "Zumach bitte das Tor!",
+    "Mach zu bitte das Tor!"
+   ],
+   "right": 0,
+   "why": {
+    "1": "Look at the sentence bracket.",
+    "2": "Look at the sentence bracket."
+   },
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "hen0": null,
+       "hen1": null,
+       "hen2": null,
+       "one": null,
+       "ja": null,
+       "nein": null,
+       "phone": null,
+       "old": null,
+       "duvet": null,
+       "peg": null,
+       "today": null,
+       "eaten": null,
+       "subject": null,
+       "peg0": null,
+       "peg1": null,
+       "peg2": null,
+       "peg3": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "extra": null,
+       "sun": null,
+       "drop": null,
+       "wrong": null,
+       "cloth": null,
+       "sheet": null,
+       "sock": null,
+       "cake": null
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": {
+        "word": "{v:Position 2}",
+        "x": -1.6,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       },
+       "tail": {
+        "word": "{t:Ende}",
+        "x": 1.35,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "rain": 0
+     },
+     {
+      "dim": 0
+     },
+     {
+      "sit": {
+       "huber": false,
+       "lena": false
+      }
+     },
+     {
+      "prop": {
+       "laundry": {
+        "thing": "socke",
+        "x": 0.75,
+        "y": 1.7,
+        "d": -0.6
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": null,
+       "basket": null
+      }
+     },
+     {
+      "cam": [
+       -5.5,
+       1,
+       0.8
+      ]
+     },
+     {
+      "place": {
+       "huber": {
+        "x": -4.2,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       },
+       "lena": {
+        "x": -5.3,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "set": {
+       "gate": 1
+      }
+     },
+     {
+      "prop": {
+       "laundry": null,
+       "tail": null
+      }
+     },
+     {
+      "prop": {
+       "hen0": {
+        "thing": "huhn",
+        "x": -7,
+        "y": 0,
+        "d": -0.5,
+        "alpha": 1,
+        "flip": true
+       },
+       "hen1": {
+        "thing": "huhn",
+        "x": -6.64,
+        "y": 0,
+        "d": -0.5,
+        "alpha": 1,
+        "flip": true
+       },
+       "hen2": {
+        "thing": "huhn",
+        "x": -6.28,
+        "y": 0,
+        "d": -0.5,
+        "alpha": 1,
+        "flip": true
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "w1": {
+        "word": "{v:Mach}",
+        "x": -6.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "bitte das Tor",
+        "x": -5.5,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:zu}",
+        "x": -4.4,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "w1": {
+        "glow": 1
+       },
+       "w2": {
+        "glow": 1
+       },
+       "w3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "sun": {
+        "pic": "sonne",
+        "x": -5.5,
+        "y": 2.3,
+        "d": -0.6,
+        "s": 0.5
+       }
+      }
+     },
+     {
+      "set": {
+       "gate": 0
+      }
+     },
+     {
+      "sfx": "creak"
+     },
+     {
+      "prop": {
+       "hen0": {
+        "thing": "huhn",
+        "x": -7,
+        "y": 0,
+        "d": -0.5,
+        "alpha": 1,
+        "flip": false
+       },
+       "hen1": {
+        "thing": "huhn",
+        "x": -6.64,
+        "y": 0,
+        "d": -0.5,
+        "alpha": 1,
+        "flip": false
+       },
+       "hen2": {
+        "thing": "huhn",
+        "x": -6.28,
+        "y": 0,
+        "d": -0.5,
+        "alpha": 1,
+        "flip": false
+       }
+      }
+     },
+     {
+      "move": {
+       "hen0": {
+        "x": -6.7,
+        "dur": 0.8
+       },
+       "hen1": {
+        "x": -6.34,
+        "dur": 0.8
+       },
+       "hen2": {
+        "x": -5.98,
+        "dur": 0.8
+       }
+      }
+     },
+     {
+      "wait": 0.9
+     }
+    ],
+    "miss": {
+     "1": [
+      {
+       "face": {
+        "lena": "surprised"
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "hen0": {
+         "x": -8.4,
+         "alpha": 0,
+         "dur": 1.3
+        },
+        "hen1": {
+         "x": -8.040000000000001,
+         "alpha": 0,
+         "dur": 1.3
+        },
+        "hen2": {
+         "x": -7.680000000000001,
+         "alpha": 0,
+         "dur": 1.3
+        }
+       }
+      },
+      {
+       "wait": 1.5
+      },
+      {
+       "prop": {
+        "hen0": {
+         "thing": "huhn",
+         "x": -7,
+         "y": 0,
+         "d": -0.5,
+         "alpha": 1,
+         "flip": true
+        },
+        "hen1": {
+         "thing": "huhn",
+         "x": -6.64,
+         "y": 0,
+         "d": -0.5,
+         "alpha": 1,
+         "flip": true
+        },
+        "hen2": {
+         "thing": "huhn",
+         "x": -6.28,
+         "y": 0,
+         "d": -0.5,
+         "alpha": 1,
+         "flip": true
+        }
+       }
+      }
+     ],
+     "2": [
+      {
+       "face": {
+        "lena": "surprised"
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "hen0": {
+         "x": -8.4,
+         "alpha": 0,
+         "dur": 1.3
+        },
+        "hen1": {
+         "x": -8.040000000000001,
+         "alpha": 0,
+         "dur": 1.3
+        },
+        "hen2": {
+         "x": -7.680000000000001,
+         "alpha": 0,
+         "dur": 1.3
+        }
+       }
+      },
+      {
+       "wait": 1.5
+      },
+      {
+       "prop": {
+        "hen0": {
+         "thing": "huhn",
+         "x": -7,
+         "y": 0,
+         "d": -0.5,
+         "alpha": 1,
+         "flip": true
+        },
+        "hen1": {
+         "thing": "huhn",
+         "x": -6.64,
+         "y": 0,
+         "d": -0.5,
+         "alpha": 1,
+         "flip": true
+        },
+        "hen2": {
+         "thing": "huhn",
+         "x": -6.28,
+         "y": 0,
+         "d": -0.5,
+         "alpha": 1,
+         "flip": true
+        }
+       }
+      }
+     ],
+     "*": [
+      {
+       "face": {
+        "lena": "surprised"
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "hen0": {
+         "x": -8.4,
+         "alpha": 0,
+         "dur": 1.3
+        },
+        "hen1": {
+         "x": -8.040000000000001,
+         "alpha": 0,
+         "dur": 1.3
+        },
+        "hen2": {
+         "x": -7.680000000000001,
+         "alpha": 0,
+         "dur": 1.3
+        }
+       }
+      },
+      {
+       "wait": 1.5
+      },
+      {
+       "prop": {
+        "hen0": {
+         "thing": "huhn",
+         "x": -7,
+         "y": 0,
+         "d": -0.5,
+         "alpha": 1,
+         "flip": true
+        },
+        "hen1": {
+         "thing": "huhn",
+         "x": -6.64,
+         "y": 0,
+         "d": -0.5,
+         "alpha": 1,
+         "flip": true
+        },
+        "hen2": {
+         "thing": "huhn",
+         "x": -6.28,
+         "y": 0,
+         "d": -0.5,
+         "alpha": 1,
+         "flip": true
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p09",
+   "cue": "Move the comparison right to the end: „Der Kürbis ist dieses Jahr viel größer als im letzten Sommer geworden.“",
+   "react": [
+    "r09"
+   ],
+   "part": "type",
+   "kind": "type",
+   "q": "Move the comparison right to the end: „Der Kürbis ist dieses Jahr viel größer als im letzten Sommer geworden.“",
+   "ok": [
+    "Der Kürbis ist dieses Jahr viel größer geworden als im letzten Sommer"
+   ],
+   "end": ".",
+   "hint": "Der Kürbis ist dieses Jahr viel größer geworden als im letzten Sommer.",
+   "chips": [],
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "hen0": null,
+       "hen1": null,
+       "hen2": null,
+       "one": null,
+       "ja": null,
+       "nein": null,
+       "phone": null,
+       "old": null,
+       "duvet": null,
+       "peg": null,
+       "today": null,
+       "eaten": null,
+       "subject": null,
+       "peg0": null,
+       "peg1": null,
+       "peg2": null,
+       "peg3": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "extra": null,
+       "sun": null,
+       "drop": null,
+       "wrong": null,
+       "cloth": null,
+       "sheet": null,
+       "sock": null,
+       "cake": null
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": {
+        "word": "{v:Position 2}",
+        "x": -1.6,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       },
+       "tail": {
+        "word": "{t:Ende}",
+        "x": 1.35,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "rain": 0
+     },
+     {
+      "dim": 0
+     },
+     {
+      "sit": {
+       "huber": false,
+       "lena": false
+      }
+     },
+     {
+      "prop": {
+       "laundry": {
+        "thing": "socke",
+        "x": 0.75,
+        "y": 1.7,
+        "d": -0.6
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "laundry": null,
+       "wrong": null,
+       "drop": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "Der Kürbis",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:ist}",
+        "x": -1.75,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "dieses Jahr viel größer",
+        "x": -0.261,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:geworden}",
+        "x": 1.5,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "tail": null,
+       "extra": {
+        "word": "als im letzten Sommer",
+        "x": 2.0300000000000002,
+        "y": 1.42,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "w0": {
+        "glow": 1
+       },
+       "w1": {
+        "glow": 1
+       },
+       "w2": {
+        "glow": 1
+       },
+       "w3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "sun": {
+        "pic": "sonne",
+        "x": 0.5,
+        "y": 2.3,
+        "d": -0.6,
+        "s": 0.5
+       }
+      }
+     },
+     {
+      "wait": 0.8
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.7,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p10",
+   "cue": "Jonas asks: „Kannst du nach dem Mittagessen die Wäsche abnehmen?“ Answer with „Ja,“ and put the time in position 1.",
+   "react": [
+    "r10",
+    "r10b"
+   ],
+   "part": "type",
+   "kind": "type",
+   "q": "Jonas asks: „Kannst du nach dem Mittagessen die Wäsche abnehmen?“ Answer with „Ja,“ and put the time in position 1.",
+   "ok": [
+    "Ja, nach dem Mittagessen kann ich die Wäsche abnehmen",
+    "Ja, nach dem Mittagessen kann ich sie abnehmen"
+   ],
+   "end": ".",
+   "hint": "Ja, nach dem Mittagessen kann ich die Wäsche abnehmen.",
+   "chips": [],
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "hen0": null,
+       "hen1": null,
+       "hen2": null,
+       "one": null,
+       "ja": null,
+       "nein": null,
+       "phone": null,
+       "old": null,
+       "duvet": null,
+       "peg": null,
+       "today": null,
+       "eaten": null,
+       "subject": null,
+       "peg0": null,
+       "peg1": null,
+       "peg2": null,
+       "peg3": null,
+       "w0": null,
+       "w1": null,
+       "w2": null,
+       "w3": null,
+       "extra": null,
+       "sun": null,
+       "drop": null,
+       "wrong": null,
+       "cloth": null,
+       "sheet": null,
+       "sock": null,
+       "cake": null
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.2,
+        "d": 0.75,
+        "left": false,
+        "show": true
+       },
+       "huber": {
+        "x": 0.85,
+        "d": 0.75,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.42,
+       1,
+       0.8
+      ]
+     },
+     {
+      "set": {
+       "gate": 0,
+       "eve": 0,
+       "wind": 0.3
+      }
+     },
+     {
+      "prop": {
+       "basket": {
+        "thing": "waeschekorb",
+        "x": -2.2,
+        "y": 0,
+        "d": 0.9
+       }
+      }
+     },
+     {
+      "prop": {
+       "left": {
+        "word": "{v:Position 2}",
+        "x": -1.6,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       },
+       "tail": {
+        "word": "{t:Ende}",
+        "x": 1.35,
+        "y": 1.44,
+        "d": -0.6,
+        "s": 0.7,
+        "look": "wood",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "rain": 0
+     },
+     {
+      "dim": 0
+     },
+     {
+      "sit": {
+       "huber": false,
+       "lena": false
+      }
+     },
+     {
+      "prop": {
+       "laundry": {
+        "thing": "socke",
+        "x": 0.75,
+        "y": 1.7,
+        "d": -0.6
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "laundry": null,
+       "wrong": null,
+       "drop": null
+      }
+     },
+     {
+      "prop": {
+       "w0": {
+        "word": "nach dem Mittagessen",
+        "x": -2.2,
+        "y": 0.52,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w1": {
+        "word": "{v:kann}",
+        "x": -1.6,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w2": {
+        "word": "ich die Wäsche",
+        "x": -0.125,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       },
+       "w3": {
+        "word": "{t:abnehmen}",
+        "x": 1.35,
+        "y": 1.75,
+        "d": -0.6,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "ja": {
+        "word": "Ja,",
+        "x": -2.2,
+        "y": 1.12,
+        "d": 0.9,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0,
+        "alpha": 1
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "move": {
+       "w0": {
+        "glow": 1
+       },
+       "w1": {
+        "glow": 1
+       },
+       "w2": {
+        "glow": 1
+       },
+       "w3": {
+        "glow": 1
+       }
+      }
+     },
+     {
+      "prop": {
+       "sun": {
+        "pic": "sonne",
+        "x": 0.5,
+        "y": 2.3,
+        "d": -0.6,
+        "s": 0.5
+       }
+      }
+     },
+     {
+      "wait": 0.8
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "sfx": "slip"
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.35,
+         "dur": 0.25
+        }
+       }
+      },
+      {
+       "wait": 0.35
+      },
+      {
+       "move": {
+        "laundry": {
+         "y": 1.7,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "parts": {
+  "order": "Tap the pieces in the right order.",
+  "choice": "Tap the right answer.",
+  "act": "Tap an answer and watch what happens.",
+  "type": "Write the sentence."
+ },
+ "why": {
+  "v_2": "The conjugated verb goes in position two.",
+  "v_1": "The verb goes first.",
+  "t_end": "The second verb part goes at the end.",
+  "first": "Look at position one.",
+  "mid": "Look at the middle again.",
+  "type": "Check position one, the verb and the end.",
+  "caps": "Check the capital letters."
+ },
+ "format": 1,
+ "set": "garten",
+ "cast": [
+  "huber",
+  "lena"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "gate": 0,
+  "eve": 0,
+  "wind": 0.3
+ },
+ "camStart": -0.42,
+ "filmStart": [
+  {
+   "place": {
+    "lena": {
+     "x": -1.2,
+     "d": 0.75,
+     "left": false,
+     "show": true
+    },
+    "huber": {
+     "x": 0.85,
+     "d": 0.75,
+     "left": true,
+     "show": true
+    }
+   }
+  },
+  {
+   "cam": [
+    -0.42,
+    1,
+    0.8
+   ]
+  },
+  {
+   "set": {
+    "gate": 0,
+    "eve": 0,
+    "wind": 0.3
+   }
+  },
+  {
+   "prop": {
+    "basket": {
+     "thing": "waeschekorb",
+     "x": -2.2,
+     "y": 0,
+     "d": 0.9
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "huber",
+   "lena"
+  ],
+  "start": [
+   {
+    "place": {
+     "lena": {
+      "x": -1.2,
+      "d": 0.75,
+      "left": false,
+      "show": true
+     },
+     "huber": {
+      "x": 0.85,
+      "d": 0.75,
+      "left": true,
+      "show": true
+     }
+    }
+   },
+   {
+    "cam": [
+     -0.42,
+     1,
+     0.8
+    ]
+   },
+   {
+    "set": {
+     "gate": 0,
+     "eve": 0,
+     "wind": 0.3
+    }
+   },
+   {
+    "prop": {
+     "basket": {
+      "thing": "waeschekorb",
+      "x": -2.2,
+      "y": 0,
+      "d": 0.9
+     }
+    }
+   },
+   {
+    "prop": {
+     "left": {
+      "word": "{v:Position 2}",
+      "x": -1.6,
+      "y": 1.44,
+      "d": -0.6,
+      "s": 0.7,
+      "look": "wood",
+      "glow": 0,
+      "alpha": 1
+     },
+     "tail": {
+      "word": "{t:Ende}",
+      "x": 1.35,
+      "y": 1.44,
+      "d": -0.6,
+      "s": 0.7,
+      "look": "wood",
+      "glow": 0,
+      "alpha": 1
+     }
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "ask": {
+   "who": "huber"
+  },
+  "right": {
+   "*": {
+    "laugh": [
+     "huber",
+     "lena"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "hold": 0.8
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "huber",
+    "say": []
+   }
+  },
+  "afterMiss": 1.8,
+  "end": [
+   {
+    "prop": {
+     "hen0": null,
+     "hen1": null,
+     "hen2": null,
+     "one": null,
+     "ja": null,
+     "nein": null,
+     "phone": null,
+     "old": null,
+     "duvet": null,
+     "peg": null,
+     "today": null,
+     "eaten": null,
+     "subject": null,
+     "peg0": null,
+     "peg1": null,
+     "peg2": null,
+     "peg3": null,
+     "w0": null,
+     "w1": null,
+     "w2": null,
+     "w3": null,
+     "extra": null,
+     "sun": null,
+     "drop": null,
+     "wrong": null,
+     "cloth": null,
+     "sheet": null,
+     "sock": null,
+     "cake": null
+    }
+   },
+   {
+    "prop": {
+     "laundry": null,
+     "left": null,
+     "tail": null
+    }
+   },
+   {
+    "place": {
+     "lena": {
+      "x": -1.2,
+      "d": 0.75,
+      "left": false,
+      "show": true
+     },
+     "huber": {
+      "x": 0.85,
+      "d": 0.75,
+      "left": true,
+      "show": true
+     }
+    }
+   },
+   {
+    "cam": [
+     -0.42,
+     1,
+     0.8
+    ]
+   },
+   {
+    "set": {
+     "gate": 0,
+     "eve": 1,
+     "wind": 0.3
+    }
+   },
+   {
+    "prop": {
+     "basket": {
+      "thing": "waeschekorb",
+      "x": -2.2,
+      "y": 0,
+      "d": 0.9
+     }
+    }
+   },
+   {
+    "rain": 0
+   },
+   {
+    "dim": 0
+   },
+   {
+    "set": {
+     "wind": 0
+    }
+   },
+   {
+    "prop": {
+     "w0": {
+      "word": "Alles",
+      "x": -2.2,
+      "y": 0.52,
+      "d": 0.9,
+      "s": 0.8,
+      "look": "paper",
+      "glow": 0,
+      "alpha": 1
+     },
+     "w1": {
+      "word": "{v:hängt}",
+      "x": -1.6,
+      "y": 1.75,
+      "d": -0.6,
+      "s": 0.8,
+      "look": "paper",
+      "glow": 0,
+      "alpha": 1
+     },
+     "w2": {
+      "word": "wieder",
+      "x": -0.125,
+      "y": 1.75,
+      "d": -0.6,
+      "s": 0.8,
+      "look": "paper",
+      "glow": 0,
+      "alpha": 1
+     },
+     "w3": {
+      "word": "{t:fest}",
+      "x": 1.35,
+      "y": 1.75,
+      "d": -0.6,
+      "s": 0.8,
+      "look": "paper",
+      "glow": 0,
+      "alpha": 1
+     }
+    }
+   },
+   {
+    "prop": {
+     "sock": {
+      "thing": "socke",
+      "x": 0.75,
+      "y": 1.7,
+      "d": -0.6,
+      "bob": 0.04
+     }
+    }
+   },
+   {
+    "wait": 2.4
+   },
+   {
+    "prop": {
+     "hen0": null,
+     "hen1": null,
+     "hen2": null,
+     "one": null,
+     "ja": null,
+     "nein": null,
+     "phone": null,
+     "old": null,
+     "duvet": null,
+     "peg": null,
+     "today": null,
+     "eaten": null,
+     "subject": null,
+     "peg0": null,
+     "peg1": null,
+     "peg2": null,
+     "peg3": null,
+     "w0": null,
+     "w1": null,
+     "w2": null,
+     "w3": null,
+     "extra": null,
+     "sun": null,
+     "drop": null,
+     "wrong": null,
+     "cloth": null,
+     "sheet": null,
+     "sock": null,
+     "cake": null
+    }
+   },
+   {
+    "prop": {
+     "basket": null
+    }
+   },
+   {
+    "cam": [
+     7.55,
+     1,
+     0.8
+    ]
+   },
+   {
+    "place": {
+     "lena": {
+      "x": 7.5,
+      "d": 0,
+      "left": false,
+      "show": true
+     },
+     "huber": {
+      "x": 8.8,
+      "d": 0,
+      "left": true,
+      "show": true
+     }
+    }
+   },
+   {
+    "sit": {
+     "huber": true,
+     "lena": true
+    }
+   },
+   {
+    "prop": {
+     "cake": {
+      "thing": "kuchen",
+      "x": 8.2,
+      "y": 0.6,
+      "d": 0,
+      "s": 1.1
+     }
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

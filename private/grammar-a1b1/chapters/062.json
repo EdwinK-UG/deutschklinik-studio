@@ -1,0 +1,1506 @@
+{
+ "n": 62,
+ "level": "B1",
+ "title": "Passiv Präsens: werden + Partizip II",
+ "kicker": "Das Brot wird frisch gebacken.",
+ "intro": "Im Passiv steht die <b>Handlung</b> im Mittelpunkt, nicht die Person. Du bildest es mit <b>werden</b> und dem <b>Partizip II</b>. Mit einem Modalverb heißt es am Ende: <b>Partizip II + werden</b>.",
+ "hero": "Hier {v:wird} ein neues Haus {t:gebaut}.",
+ "lemmas": {
+  "wird": "werden",
+  "werden": "werden",
+  "wirst": "werden",
+  "gebaut": "bauen",
+  "gebacken": "backen",
+  "gegossen": "gießen",
+  "gesprochen": "sprechen",
+  "geöffnet": "öffnen"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Aktiv oder Passiv?",
+   "head": [
+    "",
+    "Satz",
+    "Was ist wichtig?"
+   ],
+   "rows": [
+    [
+     "Aktiv",
+     "{n:Die Bäckerin} backt {a:das Brot}.",
+     "die Person: Wer macht etwas?"
+    ],
+    [
+     "Passiv",
+     "{n:Das Brot} {v:wird} {t:gebacken}.",
+     "die Handlung: Was passiert?"
+    ]
+   ],
+   "hl": [
+    1
+   ],
+   "foot": "Im Passiv ist die <b>Aktion</b> wichtiger als die Person. Oft weiß man nicht, wer etwas macht – oder es ist egal: Die Post wird jeden Morgen gebracht."
+  },
+  {
+   "type": "slots",
+   "title": "So ist der Passivsatz gebaut",
+   "rows": [
+    [
+     [
+      "Das Brot",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "wird",
+      "v",
+      "Position 2: werden"
+     ],
+     [
+      "jeden Morgen frisch",
+      "x",
+      ""
+     ],
+     [
+      "gebacken.",
+      "vt",
+      "Ende: Partizip II"
+     ]
+    ],
+    [
+     [
+      "Jeden Morgen",
+      "x",
+      "Position 1"
+     ],
+     [
+      "wird",
+      "v",
+      "Position 2: werden"
+     ],
+     [
+      "das Brot",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "gebacken.",
+      "vt",
+      "Ende: Partizip II"
+     ]
+    ]
+   ],
+   "note": "Passiv = <b>werden</b> (konjugiert, auf Position 2) + <b>Partizip II</b> (auch: Partizip Perfekt, am Satzende). werden richtet sich nach dem Subjekt."
+  },
+  {
+   "type": "conj",
+   "title": "werden im Präsens",
+   "intro": "Diese Formen brauchst du für jedes Passiv im Präsens.",
+   "verbs": {
+    "werden": {
+     "f": [
+      "werde",
+      "w{e:irst}",
+      "w{e:ird}",
+      "werde{e:n}",
+      "werde{e:t}",
+      "werde{e:n}"
+     ],
+     "n": "du wirst, er/sie/es/man wird – mit i und ohne e. Bei du kein d!"
+    }
+   }
+  },
+  {
+   "type": "grid",
+   "title": "Vom Aktivsatz zum Passivsatz",
+   "head": [
+    "Schritt",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "Aktiv",
+     "{n:Der Gärtner} gießt {a:die Rosen}."
+    ],
+    [
+     "1. Das Akkusativ-Objekt wird Subjekt (Nominativ).",
+     "{n:Die Rosen} …"
+    ],
+    [
+     "2. werden + Partizip II",
+     "{n:Die Rosen} {v:werden} {t:gegossen}."
+    ],
+    [
+     "3. Die Person aus dem Aktiv fällt meistens weg.",
+     "(Wer gießt? Das ist hier nicht wichtig.)"
+    ],
+    [
+     "oder: Person mit von + Dativ",
+     "{n:Die Rosen} {v:werden} {d:vom Gärtner} {t:gegossen}."
+    ]
+   ],
+   "foot": "Das Verb richtet sich nach dem <b>neuen</b> Subjekt: die Rosen <b>werden</b> (Plural), der Baum <b>wird</b> (Singular). Aus dem Akkusativ wird der Nominativ: man pflückt <b>den</b> Apfel → <b>der</b> Apfel wird gepflückt. Die Person aus dem Aktiv nennt man meistens nicht; wenn sie wichtig ist, steht sie mit <b>von + Dativ</b>: von dem / vom Gärtner, von der Firma, von den Kindern."
+  },
+  {
+   "type": "grid",
+   "title": "Passiv mit Modalverb",
+   "head": [
+    "Position 1",
+    "Position 2: Modalverb",
+    "Mitte",
+    "Ende: Partizip II + werden"
+   ],
+   "rows": [
+    [
+     "Die Rosen",
+     "{v:müssen}",
+     "heute noch",
+     "{t:gegossen werden}."
+    ],
+    [
+     "Das Formular",
+     "{v:kann}",
+     "auch online",
+     "{t:ausgefüllt werden}."
+    ],
+    [
+     "Hier",
+     "{v:darf}",
+     "nicht",
+     "{t:geraucht werden}."
+    ]
+   ],
+   "foot": "Das <b>Modalverb</b> steht auf Position 2 und wird konjugiert. <b>werden</b> steht im Infinitiv ganz am Ende, direkt nach dem Partizip II."
+  },
+  {
+   "type": "cards",
+   "title": "Passiv im Alltag",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "Passiv oder man?",
+     "k": "n",
+     "icon": "users",
+     "p": "Ein Aktivsatz mit <b>man</b> sagt fast dasselbe wie ein Passivsatz. Bei man bleibt das Objekt im Akkusativ.",
+     "ex": "Hier spricht man Spanisch. = Hier {v:wird} Spanisch {t:gesprochen}."
+    },
+    {
+     "t": "Passiv im Nebensatz",
+     "k": "d",
+     "icon": "arrow-right-to-line",
+     "p": "Im Nebensatz steht <b>werden</b> (oder das Modalverb) ganz am Ende.",
+     "ex": "Ich weiß, dass hier Spanisch {t:gesprochen} {v:wird}."
+    },
+    {
+     "t": "Passiv ohne Subjekt",
+     "k": "ac",
+     "icon": "circle-slash",
+     "p": "Auch Verben ohne Akkusativ haben ein Passiv. Dann gibt es kein Subjekt, und werden steht in der 3. Person Singular.",
+     "ex": "Am Sonntag {v:wird} nicht {t:gearbeitet}."
+    }
+   ]
+  },
+  {
+   "type": "merk",
+   "text": "Passiv = {v:werden} + {t:Partizip II} · mit Modalverb: {v:muss} … {t:Partizip II + werden}"
+  }
+ ],
+ "examples": [
+  "In Uganda {v:wird} viel Kaffee {t:angebaut}.",
+  "Die Briefe {v:werden} jeden Vormittag {t:verteilt}.",
+  "Der Patient {v:wird} morgen früh {t:operiert}.",
+  "Das Museum {v:wird} {d:von einer Stiftung} {t:bezahlt}.",
+  "Die Rechnung {v:muss} bis Freitag {t:bezahlt werden}.",
+  "Im Bus {v:darf} nicht {t:gegessen werden}.",
+  "{v:Wird} hier auch Englisch {t:gesprochen}?",
+  "Ich weiß nicht, ob das Paket heute noch {t:gebracht} {v:wird}."
+ ],
+ "exercises": [
+  {
+   "id": "u1",
+   "type": "choice",
+   "title": "Die Form von werden",
+   "instr": "Welche Form von werden passt zum Subjekt? Wähle.",
+   "source": {
+    "chapter": 62,
+    "exercise": "1"
+   },
+   "items": [
+    "Der Rasen ((wird|werden|wirst)) jeden Samstag gemäht.",
+    "Ich ((werde|wird|werden)) morgen um sieben geweckt.",
+    "Du ((wirst|wird|werdest)) am Bahnhof abgeholt.",
+    "Die Briefe ((werden|wird|werdet)) um neun verteilt.",
+    "Ihr ((werdet|werden|wird)) zum Essen eingeladen.",
+    "Wir ((werden|werdet|wird)) vom Hotel abgeholt.",
+    "Man ((wird|werden|wirst)) hier sehr freundlich bedient.",
+    "Die neue Brücke ((wird|werden|werdet)) im Mai eröffnet.",
+    "Frau Okafor, Sie ((werden|wird|werdet)) gleich aufgerufen."
+   ],
+   "note": [
+    "ex1 prep — er/sie/es: wird",
+    "ich: werde",
+    "du: wirst",
+    "Plural: werden",
+    "ihr: werdet",
+    "wir: werden",
+    "man: wird",
+    "Singular feminin: wird",
+    "Sie: werden"
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "fill",
+   "title": "Das Partizip II",
+   "instr": "Ergänze das Partizip II des Verbs in Klammern.",
+   "source": {
+    "chapter": 62,
+    "exercise": "1"
+   },
+   "items": [
+    "(waschen) Die Handtücher werden heute [[gewaschen]].",
+    "(reparieren) Meine Brille wird gerade [[repariert]].",
+    "(einladen) Alle Nachbarn werden zum Fest [[eingeladen]].",
+    "(schreiben) Die Rechnung wird morgen [[geschrieben]].",
+    "(verkaufen) Auf dem Flohmarkt werden alte Möbel [[verkauft]].",
+    "(abholen) Die Kinder werden um vier [[abgeholt]].",
+    "(übersetzen) Der Text wird ins Englische [[übersetzt]].",
+    "(tragen) Im Winter werden dicke Jacken [[getragen]].",
+    "(anrufen) Du wirst später [[angerufen]]."
+   ],
+   "note": [
+    "ex1 prep — stark: gewaschen",
+    "-ieren: ohne ge-",
+    "trennbar: ein-ge-laden",
+    "stark: geschrieben",
+    "untrennbar ver-: ohne ge-",
+    "trennbar: ab-ge-holt",
+    "untrennbar über-: ohne ge-",
+    "stark: getragen",
+    "trennbar stark: an-ge-rufen"
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "type",
+   "title": "Was wird gemacht?",
+   "instr": "Schreib einen Satz im Passiv Präsens: Subjekt + werden + Partizip II.",
+   "source": {
+    "chapter": 62,
+    "exercise": "1"
+   },
+   "items": [
+    {
+     "q": "der Brief • einwerfen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Brief wird eingeworfen"
+     ],
+     "bad": [
+      "Der Brief wird eingewerft",
+      "Der Brief werden eingeworfen",
+      "Der Brief wird einwerfen"
+     ],
+     "spec": "ex1.1 — 3. Sg. wird + Partizip (trennbar, stark)"
+    },
+    {
+     "q": "ich • impfen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich werde geimpft"
+     ],
+     "bad": [
+      "Ich wird geimpft",
+      "Ich werde geimpfen",
+      "Ich werde impfen"
+     ],
+     "spec": "ex1.2 — ich werde + Partizip"
+    },
+    {
+     "q": "die Brötchen • backen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Brötchen werden gebacken"
+     ],
+     "bad": [
+      "Die Brötchen wird gebacken",
+      "Die Brötchen werden gebackt"
+     ],
+     "spec": "ex1.3 — Plural werden + Partizip (stark)"
+    },
+    {
+     "q": "ihr • zum Essen einladen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ihr werdet zum Essen eingeladen"
+     ],
+     "bad": [
+      "Ihr werden zum Essen eingeladen",
+      "Ihr werdet zum Essen geeinladen",
+      "Ihr wird zum Essen eingeladen"
+     ],
+     "spec": "ex1.4 — ihr werdet + Partizip"
+    },
+    {
+     "q": "Sie • gleich aufrufen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sie werden gleich aufgerufen"
+     ],
+     "bad": [
+      "Sie wird gleich aufgerufen",
+      "Sie werden gleich aufgeruft",
+      "Sie werden gleich aufrufen"
+     ],
+     "spec": "ex1.5 — Sie werden + Partizip (trennbar)"
+    },
+    {
+     "q": "du • zum Bahnhof begleiten",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Du wirst zum Bahnhof begleitet"
+     ],
+     "bad": [
+      "Du wird zum Bahnhof begleitet",
+      "Du wirst zum Bahnhof gebegleitet",
+      "Du werdest zum Bahnhof begleitet"
+     ],
+     "spec": "ex1.6 — du wirst + Partizip (untrennbar be-)"
+    },
+    {
+     "q": "der Geburtstag von Oma • feiern",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Geburtstag von Oma wird gefeiert"
+     ],
+     "bad": [
+      "Der Geburtstag von Oma werden gefeiert",
+      "Der Geburtstag von Oma wird feiert"
+     ],
+     "spec": "ex1.7 — Singular wird + Partizip"
+    },
+    {
+     "q": "das Essen • liefern",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Essen wird geliefert"
+     ],
+     "bad": [
+      "Das Essen werden geliefert",
+      "Das Essen wird liefert",
+      "Das Essen wird geliefern"
+     ],
+     "spec": "ex1.8 — Singular wird + Partizip"
+    },
+    {
+     "q": "wir • von der Lehrerin loben",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir werden von der Lehrerin gelobt"
+     ],
+     "bad": [
+      "Wir werden von die Lehrerin gelobt",
+      "Wir wird von der Lehrerin gelobt",
+      "Wir werden von der Lehrerin loben"
+     ],
+     "spec": "ex1.9 — wir werden + von + Dativ"
+    },
+    {
+     "q": "die Fenster • putzen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Fenster werden geputzt"
+     ],
+     "bad": [
+      "Die Fenster wird geputzt",
+      "Die Fenster werden putzt"
+     ],
+     "spec": "extra — Plural werden"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "type",
+   "title": "Passiv mit Modalverb",
+   "instr": "Schreib einen Satz im Passiv mit Modalverb: Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "source": {
+    "chapter": 62,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "das Formular • müssen • unterschreiben",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Formular muss unterschrieben werden"
+     ],
+     "bad": [
+      "Das Formular muss unterschrieben wird",
+      "Das Formular muss werden unterschrieben",
+      "Das Formular müssen unterschrieben werden"
+     ],
+     "spec": "ex2.1 — muss + Partizip + werden"
+    },
+    {
+     "q": "die Reifen vom Fahrrad • müssen • aufpumpen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Reifen vom Fahrrad müssen aufgepumpt werden"
+     ],
+     "bad": [
+      "Die Reifen vom Fahrrad muss aufgepumpt werden",
+      "Die Reifen vom Fahrrad müssen aufgepumpt worden",
+      "Die Reifen vom Fahrrad müssen aufpumpen werden"
+     ],
+     "spec": "ex2.2 — Plural müssen + Partizip (trennbar) + werden"
+    },
+    {
+     "q": "ich • wollen • von der Ärztin beraten",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich will von der Ärztin beraten werden"
+     ],
+     "bad": [
+      "Ich will von der Ärztin beraten wird",
+      "Ich will von die Ärztin beraten werden",
+      "Ich wollen von der Ärztin beraten werden"
+     ],
+     "spec": "ex2.3 — will + von + Dativ + Partizip + werden"
+    },
+    {
+     "q": "wir • müssen • impfen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir müssen geimpft werden"
+     ],
+     "bad": [
+      "Wir müssen geimpft wird",
+      "Wir muss geimpft werden",
+      "Wir müssen impfen werden"
+     ],
+     "spec": "ex2.4 — wir müssen + Partizip + werden"
+    },
+    {
+     "q": "Handys • dürfen • im Kino nicht benutzen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Handys dürfen im Kino nicht benutzt werden"
+     ],
+     "bad": [
+      "Handys darf im Kino nicht benutzt werden",
+      "Handys dürfen im Kino nicht benutzen werden",
+      "Handys dürfen im Kino nicht benutzt wird"
+     ],
+     "spec": "ex2.5 — Verbot: dürfen + nicht + Partizip + werden"
+    },
+    {
+     "q": "der Text • können • bis morgen übersetzen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Text kann bis morgen übersetzt werden"
+     ],
+     "bad": [
+      "Der Text kann bis morgen übersetzt wird",
+      "Der Text können bis morgen übersetzt werden",
+      "Der Text kann bis morgen geübersetzt werden"
+     ],
+     "spec": "extra — kann + Partizip + werden"
+    },
+    {
+     "q": "du • sollen • um acht abholen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Du sollst um acht abgeholt werden"
+     ],
+     "bad": [
+      "Du soll um acht abgeholt werden",
+      "Du sollst um acht abholen werden",
+      "Du wirst um acht abgeholt werden sollen"
+     ],
+     "spec": "extra — sollst + Partizip + werden"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "order",
+   "title": "Vor dem Umzug",
+   "instr": "Was wird vor einem Umzug gemacht? Bau Passivsätze. Das Wort mit dem großen Anfangsbuchstaben steht vorne.",
+   "source": {
+    "chapter": 62,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "tiles": [
+      "in Kisten",
+      "Die Bücher",
+      "werden",
+      "gepackt"
+     ],
+     "ok": [
+      "Die Bücher werden in Kisten gepackt"
+     ],
+     "end": ".",
+     "spec": "ex3.1 — Subjekt, werden Pos. 2, Ort, Partizip am Ende"
+    },
+    {
+     "tiles": [
+      "abgebaut",
+      "Das Bett",
+      "wird",
+      "zuerst"
+     ],
+     "ok": [
+      "Das Bett wird zuerst abgebaut"
+     ],
+     "end": ".",
+     "spec": "ex3.2 — Singular wird"
+    },
+    {
+     "tiles": [
+      "wird",
+      "und geputzt",
+      "ausgeräumt",
+      "Der Backofen"
+     ],
+     "ok": [
+      "Der Backofen wird ausgeräumt und geputzt"
+     ],
+     "end": ".",
+     "spec": "ex3.3 — zwei Partizipien mit und am Ende"
+    },
+    {
+     "tiles": [
+      "die Lampen",
+      "abgehängt",
+      "werden",
+      "In allen Zimmern"
+     ],
+     "ok": [
+      "In allen Zimmern werden die Lampen abgehängt"
+     ],
+     "end": ".",
+     "spec": "ex3.4 — Ort auf Position 1, Subjekt nach dem Verb"
+    },
+    {
+     "tiles": [
+      "abgelesen",
+      "wird",
+      "Der Stromzähler",
+      "am letzten Tag"
+     ],
+     "ok": [
+      "Der Stromzähler wird am letzten Tag abgelesen"
+     ],
+     "end": ".",
+     "spec": "ex3.5 — Zeit im Mittelfeld"
+    },
+    {
+     "tiles": [
+      "getragen",
+      "werden",
+      "Die Möbel",
+      "von Freunden",
+      "zum Lkw"
+     ],
+     "ok": [
+      "Die Möbel werden von Freunden zum Lkw getragen",
+      "Die Möbel werden zum Lkw von Freunden getragen"
+     ],
+     "end": ".",
+     "spec": "ex3.6 — von + Dativ und Richtung im Mittelfeld"
+    },
+    {
+     "tiles": [
+      "geschickt",
+      "wird",
+      "an alle Freunde",
+      "Die neue Adresse"
+     ],
+     "ok": [
+      "Die neue Adresse wird an alle Freunde geschickt"
+     ],
+     "end": ".",
+     "spec": "extra — Singular wird"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "type",
+   "title": "Was isst man wo?",
+   "instr": "Schreib den Satz im Aktiv mit man. Der Anfang ist schon da.",
+   "source": {
+    "chapter": 62,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "In Japan wird viel Reis gegessen.",
+     "pre": "In Japan",
+     "end": ".",
+     "ok": [
+      "isst man viel Reis"
+     ],
+     "bad": [
+      "ist man viel Reis",
+      "man isst viel Reis",
+      "isst man viel Reis gegessen"
+     ],
+     "spec": "ex4.1 — Passiv → Aktiv mit man: isst man"
+    },
+    {
+     "q": "In Äthiopien wird Injera mit den Händen gegessen.",
+     "pre": "In Äthiopien",
+     "end": ".",
+     "ok": [
+      "isst man Injera mit den Händen"
+     ],
+     "bad": [
+      "esst man Injera mit den Händen",
+      "wird man Injera mit den Händen essen",
+      "man isst Injera mit den Händen"
+     ],
+     "spec": "ex4.2 — isst man + Akkusativ"
+    },
+    {
+     "q": "In Neapel kann eine echte Pizza probiert werden.",
+     "pre": "In Neapel",
+     "end": ".",
+     "ok": [
+      "kann man eine echte Pizza probieren"
+     ],
+     "bad": [
+      "kann man eine echte Pizza probiert",
+      "man kann eine echte Pizza probieren",
+      "kann man eine echte Pizza probiert werden"
+     ],
+     "spec": "ex4.3 — Modalverb: kann man + Infinitiv"
+    },
+    {
+     "q": "In Mexiko werden oft Bohnen gekocht.",
+     "pre": "In Mexiko",
+     "end": ".",
+     "ok": [
+      "kocht man oft Bohnen"
+     ],
+     "bad": [
+      "kochen man oft Bohnen",
+      "kocht man oft Bohnen gekocht",
+      "man kocht oft Bohnen"
+     ],
+     "spec": "ex4.4 — Plural-Subjekt wird Akkusativ, Verb im Singular: kocht man"
+    },
+    {
+     "q": "In Uganda wird gern Matoke gegessen.",
+     "pre": "In Uganda",
+     "end": ".",
+     "ok": [
+      "isst man gern Matoke",
+      "isst man gerne Matoke"
+     ],
+     "bad": [
+      "wird man gern Matoke essen",
+      "isst man gern Matoke gegessen",
+      "esst man gern Matoke"
+     ],
+     "spec": "extra — isst man"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "type",
+   "title": "Aktiv → Passiv",
+   "instr": "Schreib den Satz im Passiv ohne man. Achtung: Aus dem Akkusativ wird der Nominativ.",
+   "source": {
+    "chapter": 62,
+    "exercise": "5a"
+   },
+   "items": [
+    {
+     "q": "In England trinkt man viel Tee.",
+     "pre": "In England",
+     "end": ".",
+     "ok": [
+      "wird viel Tee getrunken"
+     ],
+     "bad": [
+      "werden viel Tee getrunken",
+      "wird viel Tee trinkt",
+      "wird man viel Tee getrunken"
+     ],
+     "spec": "ex5a.1 — man trinkt → wird getrunken"
+    },
+    {
+     "q": "In Kenia baut man viel Tee an.",
+     "pre": "In Kenia",
+     "end": ".",
+     "ok": [
+      "wird viel Tee angebaut"
+     ],
+     "bad": [
+      "wird viel Tee angebauen",
+      "wird viel Tee anbaut",
+      "wird man viel Tee angebaut"
+     ],
+     "spec": "ex5a.2 — trennbares Verb: wird angebaut"
+    },
+    {
+     "q": "In Brasilien kann man frischen Saft an jeder Ecke kaufen.",
+     "pre": "In Brasilien",
+     "end": ".",
+     "ok": [
+      "kann frischer Saft an jeder Ecke gekauft werden",
+      "kann an jeder Ecke frischer Saft gekauft werden"
+     ],
+     "bad": [
+      "kann frischen Saft an jeder Ecke gekauft werden",
+      "kann frischer Saft an jeder Ecke gekauft wird",
+      "kann man frischen Saft an jeder Ecke kaufen werden"
+     ],
+     "spec": "ex5a.3 — Modalverb: kann … gekauft werden; Akk. frischen → Nom. frischer"
+    },
+    {
+     "q": "In der Türkei trinkt man zum Frühstück schwarzen Tee.",
+     "pre": "In der Türkei",
+     "end": ".",
+     "ok": [
+      "wird zum Frühstück schwarzer Tee getrunken",
+      "wird schwarzer Tee zum Frühstück getrunken"
+     ],
+     "bad": [
+      "wird zum Frühstück schwarzen Tee getrunken",
+      "werden zum Frühstück schwarzer Tee getrunken",
+      "wird zum Frühstück schwarzer Tee trinkt"
+     ],
+     "spec": "ex5a.4 — Akk. schwarzen → Nom. schwarzer"
+    },
+    {
+     "q": "In Italien trinkt man den Espresso oft im Stehen.",
+     "pre": "In Italien",
+     "end": ".",
+     "ok": [
+      "wird der Espresso oft im Stehen getrunken"
+     ],
+     "bad": [
+      "wird den Espresso oft im Stehen getrunken",
+      "werden der Espresso oft im Stehen getrunken",
+      "wird der Espresso oft im Stehen trinken"
+     ],
+     "spec": "extra — Akk. den → Nom. der"
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "type": "type",
+   "title": "Das wusste ich nicht!",
+   "instr": "Schreib den Nebensatz mit dass zu Ende. Im Nebensatz steht werden (oder das Modalverb) ganz am Ende.",
+   "source": {
+    "chapter": 62,
+    "exercise": "5b"
+   },
+   "items": [
+    {
+     "q": "In England wird viel Tee getrunken.",
+     "pre": "Ich habe nicht gewusst, dass in England",
+     "end": ".",
+     "ok": [
+      "viel Tee getrunken wird"
+     ],
+     "bad": [
+      "viel Tee wird getrunken",
+      "wird viel Tee getrunken",
+      "viel Tee getrunken werden"
+     ],
+     "spec": "ex5b.1 — Nebensatz: Partizip + wird am Ende"
+    },
+    {
+     "q": "In Kenia wird viel Tee angebaut.",
+     "pre": "Ich habe nicht gewusst, dass in Kenia",
+     "end": ".",
+     "ok": [
+      "viel Tee angebaut wird"
+     ],
+     "bad": [
+      "viel Tee wird angebaut",
+      "viel Tee anbaut wird",
+      "wird viel Tee angebaut"
+     ],
+     "spec": "ex5b.2 — Nebensatz: trennbares Partizip + wird"
+    },
+    {
+     "q": "In Brasilien kann frischer Saft an jeder Ecke gekauft werden.",
+     "pre": "Ich habe nicht gewusst, dass in Brasilien",
+     "end": ".",
+     "ok": [
+      "frischer Saft an jeder Ecke gekauft werden kann",
+      "an jeder Ecke frischer Saft gekauft werden kann"
+     ],
+     "bad": [
+      "frischer Saft an jeder Ecke kann gekauft werden",
+      "frischer Saft an jeder Ecke gekauft kann werden",
+      "frischen Saft an jeder Ecke gekauft werden kann"
+     ],
+     "spec": "ex5b.3 — Nebensatz mit Modalverb: Partizip + werden + kann"
+    },
+    {
+     "q": "In der Türkei wird zum Frühstück schwarzer Tee getrunken.",
+     "pre": "Ich habe nicht gewusst, dass in der Türkei",
+     "end": ".",
+     "ok": [
+      "zum Frühstück schwarzer Tee getrunken wird",
+      "schwarzer Tee zum Frühstück getrunken wird"
+     ],
+     "bad": [
+      "zum Frühstück schwarzer Tee wird getrunken",
+      "zum Frühstück schwarzer Tee getrunken werden",
+      "wird zum Frühstück schwarzer Tee getrunken"
+     ],
+     "spec": "ex5b.4 — Nebensatz: … getrunken wird"
+    },
+    {
+     "q": "In Italien wird der Espresso oft im Stehen getrunken.",
+     "pre": "Ich habe nicht gewusst, dass in Italien",
+     "end": ".",
+     "ok": [
+      "der Espresso oft im Stehen getrunken wird"
+     ],
+     "bad": [
+      "der Espresso oft im Stehen wird getrunken",
+      "der Espresso wird oft im Stehen getrunken",
+      "den Espresso oft im Stehen getrunken wird"
+     ],
+     "spec": "extra — Nebensatz: … getrunken wird"
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "type": "type",
+   "title": "Verbotsschilder",
+   "instr": "Was bedeutet das Schild? Schreib zu jedem Schild zwei Sätze: einmal im Passiv mit dürfen, einmal im Aktiv mit man.",
+   "source": {
+    "chapter": 62,
+    "exercise": "6"
+   },
+   "items": [
+    {
+     "q": "Schild: Hunde verboten! (keine Hunde mitbringen) – Passiv mit dürfen",
+     "pre": "Hier",
+     "end": ".",
+     "ok": [
+      "dürfen keine Hunde mitgebracht werden",
+      "dürfen Hunde nicht mitgebracht werden"
+     ],
+     "bad": [
+      "darf keine Hunde mitgebracht werden",
+      "dürfen keine Hunde mitbringen werden",
+      "dürfen keine Hunde mitgebracht wird"
+     ],
+     "spec": "ex6.1 — Verbot im Passiv mit dürfen"
+    },
+    {
+     "q": "Schild: Hunde verboten! (keine Hunde mitbringen) – Aktiv mit man",
+     "pre": "Hier",
+     "end": ".",
+     "ok": [
+      "darf man keine Hunde mitbringen",
+      "darf man Hunde nicht mitbringen"
+     ],
+     "bad": [
+      "dürfen man keine Hunde mitbringen",
+      "darf man keine Hunde mitgebracht werden",
+      "darf man keine Hunde mitgebracht"
+     ],
+     "spec": "ex6.2 — Verbot im Aktiv mit man darf"
+    },
+    {
+     "q": "Schild: Fotografieren verboten! (nicht fotografieren) – Passiv mit dürfen",
+     "pre": "Hier",
+     "end": ".",
+     "ok": [
+      "darf nicht fotografiert werden"
+     ],
+     "bad": [
+      "darf nicht fotografieren werden",
+      "darf nicht fotografiert wird",
+      "wird nicht fotografiert werden"
+     ],
+     "spec": "ex6.3 — Verbot im Passiv mit dürfen"
+    },
+    {
+     "q": "Schild: Fotografieren verboten! (nicht fotografieren) – Aktiv mit man",
+     "pre": "Hier",
+     "end": ".",
+     "ok": [
+      "darf man nicht fotografieren"
+     ],
+     "bad": [
+      "darf man nicht fotografiert",
+      "darf man nicht fotografiert werden",
+      "dürfen man nicht fotografieren"
+     ],
+     "spec": "ex6.4 — Verbot im Aktiv mit man darf"
+    },
+    {
+     "q": "Schild: Keine Fahrräder abstellen! – Passiv mit dürfen",
+     "pre": "Hier",
+     "end": ".",
+     "ok": [
+      "dürfen keine Fahrräder abgestellt werden",
+      "dürfen Fahrräder nicht abgestellt werden"
+     ],
+     "bad": [
+      "darf keine Fahrräder abgestellt werden",
+      "dürfen keine Fahrräder abstellen werden",
+      "dürfen keine Fahrräder abgestellt wird"
+     ],
+     "spec": "ex6.5 — Verbot im Passiv mit dürfen"
+    },
+    {
+     "q": "Schild: Keine Fahrräder abstellen! – Aktiv mit man",
+     "pre": "Hier",
+     "end": ".",
+     "ok": [
+      "darf man keine Fahrräder abstellen",
+      "darf man Fahrräder nicht abstellen"
+     ],
+     "bad": [
+      "dürfen man keine Fahrräder abstellen",
+      "darf man keine Fahrräder abgestellt",
+      "darf man keine Fahrräder stellen ab"
+     ],
+     "spec": "ex6.6 — Verbot im Aktiv mit man darf"
+    },
+    {
+     "q": "Schild: Feuer machen verboten! (kein Feuer machen) – Passiv mit dürfen",
+     "pre": "Hier",
+     "end": ".",
+     "ok": [
+      "darf kein Feuer gemacht werden"
+     ],
+     "bad": [
+      "dürfen kein Feuer gemacht werden",
+      "darf kein Feuer machen werden",
+      "darf kein Feuer gemacht wird"
+     ],
+     "spec": "ex6.7 — Verbot im Passiv mit dürfen"
+    },
+    {
+     "q": "Schild: Feuer machen verboten! (kein Feuer machen) – Aktiv mit man",
+     "pre": "Hier",
+     "end": ".",
+     "ok": [
+      "darf man kein Feuer machen"
+     ],
+     "bad": [
+      "darf man kein Feuer gemacht werden",
+      "dürfen man kein Feuer machen",
+      "darf man kein Feuer gemacht"
+     ],
+     "spec": "ex6.8 — Verbot im Aktiv mit man darf"
+    },
+    {
+     "q": "Schild: Rauchen verboten! (nicht rauchen) – Passiv mit dürfen",
+     "pre": "Hier",
+     "end": ".",
+     "ok": [
+      "darf nicht geraucht werden"
+     ],
+     "bad": [
+      "darf nicht rauchen werden",
+      "darf nicht geraucht wird",
+      "dürfen nicht geraucht werden"
+     ],
+     "spec": "extra (ex6) 9 — Verbot im Passiv mit dürfen"
+    },
+    {
+     "q": "Schild: Rauchen verboten! (nicht rauchen) – Aktiv mit man",
+     "pre": "Hier",
+     "end": ".",
+     "ok": [
+      "darf man nicht rauchen"
+     ],
+     "bad": [
+      "darf man nicht geraucht",
+      "dürfen man nicht rauchen",
+      "darf man nicht geraucht werden"
+     ],
+     "spec": "extra (ex6) 10 — Verbot im Aktiv mit man darf"
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Die neue Kollegin",
+   "instr": "Es geht um die neue Kollegin, also um eine Person. Jemand fragt mit man. Antworte mit Ja und einem Passivsatz. Benutze das Pronomen sie (= die Kollegin, Singular).",
+   "source": {
+    "chapter": 62,
+    "training": "Passiv 1"
+   },
+   "items": [
+    {
+     "q": "Begrüßt man sie herzlich?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "sie wird herzlich begrüßt"
+     ],
+     "bad": [
+      "sie werden herzlich begrüßt",
+      "man wird sie herzlich begrüßt",
+      "sie wird herzlich begrüßen"
+     ],
+     "spec": "training Passiv 1.1 — man-Frage → Passiv mit Pronomen"
+    },
+    {
+     "q": "Lädt man sie zum Mittagessen ein?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "sie wird zum Mittagessen eingeladen"
+     ],
+     "bad": [
+      "sie wird zum Mittagessen einladen",
+      "sie werden zum Mittagessen eingeladen",
+      "sie wird zum Mittagessen eingelädt"
+     ],
+     "spec": "training Passiv 1.2 — man-Frage → Passiv mit Pronomen"
+    },
+    {
+     "q": "Stellt man sie dem Team vor?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "sie wird dem Team vorgestellt"
+     ],
+     "bad": [
+      "sie wird dem Team vorstellt",
+      "sie wird das Team vorgestellt",
+      "man stellt sie dem Team vorgestellt"
+     ],
+     "spec": "training Passiv 1.3 — man-Frage → Passiv mit Pronomen"
+    },
+    {
+     "q": "Unterstützt man sie in der ersten Woche?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "sie wird in der ersten Woche unterstützt"
+     ],
+     "bad": [
+      "sie wird in der ersten Woche geunterstützt",
+      "sie werden in der ersten Woche unterstützt",
+      "sie ist in der ersten Woche unterstützen"
+     ],
+     "spec": "training Passiv 1.4 — man-Frage → Passiv mit Pronomen"
+    },
+    {
+     "q": "Bezahlt man sie gut?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "sie wird gut bezahlt"
+     ],
+     "bad": [
+      "sie wird gut gebezahlt",
+      "sie wird gut bezahlen",
+      "sie werden gut bezahlt"
+     ],
+     "spec": "training Passiv 1.5 — man-Frage → Passiv mit Pronomen"
+    },
+    {
+     "q": "Fragt man sie nach ihrer Meinung?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "sie wird nach ihrer Meinung gefragt"
+     ],
+     "bad": [
+      "sie wird nach ihrer Meinung gefragen",
+      "sie wird nach ihrer Meinung fragt",
+      "man wird sie nach ihrer Meinung gefragt"
+     ],
+     "spec": "training Passiv 1.6 — man-Frage → Passiv mit Pronomen"
+    },
+    {
+     "q": "Schult man sie am Computer?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "sie wird am Computer geschult"
+     ],
+     "bad": [
+      "sie wird am Computer schult",
+      "sie wird am Computer geschulen",
+      "sie werden am Computer geschult"
+     ],
+     "spec": "training Passiv 1.7 — man-Frage → Passiv mit Pronomen"
+    },
+    {
+     "q": "Holt man sie am ersten Tag am Empfang ab?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "sie wird am ersten Tag am Empfang abgeholt"
+     ],
+     "bad": [
+      "sie wird am ersten Tag am Empfang geabholt",
+      "sie wird am ersten Tag am Empfang abholt",
+      "sie werden am ersten Tag am Empfang abgeholt"
+     ],
+     "spec": "training Passiv 1.8 — man-Frage → Passiv mit Pronomen"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "title": "Bevor das Restaurant öffnet",
+   "instr": "Antworte mit Ja und einem Passivsatz mit müssen. Die Sache wird zum Subjekt.",
+   "source": {
+    "chapter": 62,
+    "training": "Passiv 2"
+   },
+   "items": [
+    {
+     "q": "Soll ich die Gläser polieren?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "die Gläser müssen poliert werden"
+     ],
+     "bad": [
+      "die Gläser muss poliert werden",
+      "die Gläser müssen poliert wird",
+      "die Gläser müssen polieren werden"
+     ],
+     "spec": "training Passiv 2.1 — Soll ich …? → … muss + Partizip + werden"
+    },
+    {
+     "q": "Soll ich den Tisch am Fenster decken?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "der Tisch am Fenster muss gedeckt werden"
+     ],
+     "bad": [
+      "den Tisch am Fenster muss gedeckt werden",
+      "der Tisch am Fenster muss gedeckt wird",
+      "der Tisch am Fenster müssen gedeckt werden"
+     ],
+     "spec": "training Passiv 2.2 — Soll ich …? → … muss + Partizip + werden"
+    },
+    {
+     "q": "Soll ich die Kerzen anzünden?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "die Kerzen müssen angezündet werden"
+     ],
+     "bad": [
+      "die Kerzen muss angezündet werden",
+      "die Kerzen müssen anzünden werden",
+      "die Kerzen müssen geanzündet werden"
+     ],
+     "spec": "training Passiv 2.3 — Soll ich …? → … muss + Partizip + werden"
+    },
+    {
+     "q": "Soll ich den Boden wischen?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "der Boden muss gewischt werden"
+     ],
+     "bad": [
+      "den Boden muss gewischt werden",
+      "der Boden muss wischen werden",
+      "der Boden muss gewischt wird"
+     ],
+     "spec": "training Passiv 2.4 — Soll ich …? → … muss + Partizip + werden"
+    },
+    {
+     "q": "Soll ich das Gemüse schneiden?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "das Gemüse muss geschnitten werden"
+     ],
+     "bad": [
+      "das Gemüse muss geschneidet werden",
+      "das Gemüse müssen geschnitten werden",
+      "das Gemüse muss geschnitten wird"
+     ],
+     "spec": "training Passiv 2.5 — Soll ich …? → … muss + Partizip + werden"
+    },
+    {
+     "q": "Soll ich die Speisekarte drucken?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "die Speisekarte muss gedruckt werden"
+     ],
+     "bad": [
+      "die Speisekarte muss drucken werden",
+      "die Speisekarte müssen gedruckt werden",
+      "die Speisekarte muss gedruckt wird"
+     ],
+     "spec": "training Passiv 2.6 — Soll ich …? → … muss + Partizip + werden"
+    },
+    {
+     "q": "Soll ich den Wein bestellen?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "der Wein muss bestellt werden"
+     ],
+     "bad": [
+      "den Wein muss bestellt werden",
+      "der Wein muss gebestellt werden",
+      "der Wein muss bestellt wird"
+     ],
+     "spec": "training Passiv 2.7 — Soll ich …? → … muss + Partizip + werden"
+    },
+    {
+     "q": "Soll ich die Musik anmachen?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "die Musik muss angemacht werden"
+     ],
+     "bad": [
+      "die Musik muss anmachen werden",
+      "die Musik muss geanmacht werden",
+      "die Musik muss angemacht wird"
+     ],
+     "spec": "training Passiv 2.8 — Soll ich …? → … muss + Partizip + werden"
+    },
+    {
+     "q": "Soll ich den Koch anrufen?",
+     "pre": "Ja,",
+     "end": ".",
+     "ok": [
+      "der Koch muss angerufen werden"
+     ],
+     "bad": [
+      "den Koch muss angerufen werden",
+      "der Koch muss anrufen werden",
+      "der Koch muss angeruft werden"
+     ],
+     "spec": "training Passiv 2.9 — Soll ich …? → … muss + Partizip + werden"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Was wird gemacht?",
+  "intro": "Antworte laut im Passiv. Bei man-Fragen: Pronomen + werden + Partizip II. Bei Soll ich …?: Modalverb müssen + Partizip II + werden.",
+  "altLabel": "Weiter",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "plane",
+      "Kontrolliert man den Pass?"
+     ]
+    ],
+    "say": "Ja, er {v:wird} {t:kontrolliert}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "plane",
+      "Wiegt man den Koffer?"
+     ]
+    ],
+    "say": "Ja, er {v:wird} {t:gewogen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "plane",
+      "Druckt man die Bordkarte aus?"
+     ]
+    ],
+    "say": "Ja, sie {v:wird} {t:ausgedruckt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "plane",
+      "Ruft man den Flug bald auf?"
+     ]
+    ],
+    "say": "Ja, er {v:wird} bald {t:aufgerufen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "plane",
+      "Durchsucht man das Handgepäck?"
+     ]
+    ],
+    "say": "Ja, es {v:wird} {t:durchsucht}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "plane",
+      "Begrüßt man die Gäste an Bord?"
+     ]
+    ],
+    "say": "Ja, sie {v:werden} an Bord {t:begrüßt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "plane",
+      "Serviert man das Essen warm?"
+     ]
+    ],
+    "say": "Ja, es {v:wird} warm {t:serviert}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "plane",
+      "Holt man die Gäste am Flughafen ab?"
+     ]
+    ],
+    "say": "Ja, sie {v:werden} am Flughafen {t:abgeholt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "list-checks",
+      "Soll ich die Hecke schneiden?"
+     ]
+    ],
+    "say": "Ja, die Hecke {v:muss} {t:geschnitten werden}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "list-checks",
+      "Soll ich die Blumen gießen?"
+     ]
+    ],
+    "say": "Ja, die Blumen {v:müssen} {t:gegossen werden}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "list-checks",
+      "Soll ich das Auto waschen?"
+     ]
+    ],
+    "say": "Ja, das Auto {v:muss} {t:gewaschen werden}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "list-checks",
+      "Soll ich die Rechnung bezahlen?"
+     ]
+    ],
+    "say": "Ja, die Rechnung {v:muss} {t:bezahlt werden}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "list-checks",
+      "Soll ich den Handwerker anrufen?"
+     ]
+    ],
+    "say": "Ja, der Handwerker {v:muss} {t:angerufen werden}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "list-checks",
+      "Soll ich die Fenster öffnen?"
+     ]
+    ],
+    "say": "Ja, die Fenster {v:müssen} {t:geöffnet werden}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "list-checks",
+      "Soll ich den Hund füttern?"
+     ]
+    ],
+    "say": "Ja, der Hund {v:muss} {t:gefüttert werden}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "list-checks",
+      "Soll ich die Wäsche aufhängen?"
+     ]
+    ],
+    "say": "Ja, die Wäsche {v:muss} {t:aufgehängt werden}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "list-checks",
+      "Soll ich das Licht ausmachen?"
+     ]
+    ],
+    "say": "Ja, das Licht {v:muss} {t:ausgemacht werden}."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 62,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7"
+  ]
+ }
+}

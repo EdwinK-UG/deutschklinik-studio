@@ -1,0 +1,1149 @@
+{
+ "n": 52,
+ "level": "B1",
+ "title": "Verneinung: nie, nichts, noch nicht, nicht mehr",
+ "kicker": "Bist du schon fertig? – Noch nicht.",
+ "intro": "Zu vielen positiven Wörtern gibt es ein negatives Partnerwort: <b>immer → nie</b>, <b>jemand / alle → niemand</b>, <b>etwas / alles → nichts</b>, <b>mit → ohne</b>. Und für die Zeit: <b>schon → noch nicht</b>, <b>noch → nicht mehr</b>.",
+ "hero": "Bist du {e:schon} fertig? – Nein, {e:noch nicht}.",
+ "lemmas": {
+  "nichts": "nichts",
+  "niemand": "niemand",
+  "niemanden": "niemand",
+  "niemandem": "niemand",
+  "nie": "nie",
+  "noch": "noch",
+  "mehr": "mehr",
+  "schon": "schon",
+  "ohne": "ohne"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Positiv und negativ",
+   "head": [
+    "positiv",
+    "negativ",
+    "Beispiel positiv",
+    "Beispiel negativ"
+   ],
+   "rows": [
+    [
+     "immer",
+     "nie",
+     "Lena kommt {e:immer} pünktlich.",
+     "Jonas kommt {e:nie} pünktlich."
+    ],
+    [
+     "jemand · alle",
+     "niemand",
+     "Kennst du {e:jemanden} hier? Ich kenne {e:alle}.",
+     "Ich kenne {e:niemand(en)} hier."
+    ],
+    [
+     "etwas · alles",
+     "nichts",
+     "Hast du {e:etwas} gekauft? – Ja, {e:alles}.",
+     "Nein, ich habe {e:nichts} gekauft."
+    ],
+    [
+     "mit",
+     "ohne",
+     "Ich trinke Tee {e:mit} Zucker.",
+     "Ich trinke Tee {e:ohne} Zucker."
+    ]
+   ],
+   "foot": "Im Satz steht nur <b>ein</b> Negationswort: Ich habe {e:nichts} gesehen. (Nicht: Ich habe nicht nichts gesehen.)"
+  },
+  {
+   "type": "grid",
+   "title": "Die Zeit: schon und noch",
+   "head": [
+    "Frage",
+    "Antwort negativ",
+    "Regel"
+   ],
+   "rows": [
+    [
+     "Warst du {e:schon (mal)} in Wien?",
+     "Nein, in Wien war ich {e:noch nicht}. / Dort war ich {e:noch nie}.",
+     "schon → noch nicht / noch nie"
+    ],
+    [
+     "Hast du {e:schon etwas} eingepackt?",
+     "Nein, ich habe {e:noch nichts} eingepackt.",
+     "schon etwas → noch nichts"
+    ],
+    [
+     "Hast du {e:schon einen} Plan?",
+     "Nein, ich habe {e:noch keinen} Plan.",
+     "schon ein- → noch kein-"
+    ],
+    [
+     "Arbeitest du heute {e:noch}?",
+     "Nein, ich arbeite heute {e:nicht mehr}.",
+     "noch → nicht mehr"
+    ],
+    [
+     "Willst du {e:noch etwas} trinken?",
+     "Nein, ich will {e:nichts mehr} trinken.",
+     "noch etwas → nichts mehr"
+    ],
+    [
+     "Hast du {e:noch} Durst?",
+     "Nein, ich habe {e:keinen} Durst {e:mehr}.",
+     "noch + Nomen → kein- + Nomen + mehr"
+    ]
+   ],
+   "label": false,
+   "foot": "Bei <b>kein- … mehr</b> steht <b>mehr</b> hinter dem Nomen: keine Zeit <b>mehr</b>, kein Geld <b>mehr</b>."
+  },
+  {
+   "type": "cards",
+   "title": "Wann sage ich was?",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "schon ↔ noch nicht",
+     "k": "a",
+     "s": "Ist es schon passiert?",
+     "p": "<b>noch nicht</b> = bis jetzt nicht, aber es kommt wahrscheinlich noch.",
+     "ex": "Ist das Paket {e:schon} da? – Nein, {e:noch nicht}. Es kommt morgen."
+    },
+    {
+     "t": "noch nie",
+     "k": "a",
+     "s": "Ist es überhaupt schon einmal passiert?",
+     "p": "<b>noch nie</b> = kein einziges Mal im ganzen Leben bis jetzt.",
+     "ex": "Hast du {e:schon mal} Ski gefahren? – Nein, {e:noch nie}."
+    },
+    {
+     "t": "noch ↔ nicht mehr",
+     "k": "d",
+     "s": "Geht es immer noch weiter?",
+     "p": "<b>nicht mehr</b> = früher ja, jetzt nicht.",
+     "ex": "Wohnst du {e:noch} in Mombasa? – Nein, {e:nicht mehr}. Jetzt wohne ich in Nairobi."
+    }
+   ]
+  },
+  {
+   "type": "dialog",
+   "title": "Ein kurzes Gespräch",
+   "lines": [
+    [
+     "Amara",
+     "Warst du {e:schon mal} in der neuen Kletterhalle?"
+    ],
+    [
+     "Kato",
+     "Nein, da war ich {e:noch nie}. Klettern ist {e:nichts} für mich."
+    ],
+    [
+     "Amara",
+     "Und spielst du {e:noch} Basketball?"
+    ],
+    [
+     "Kato",
+     "Nein, {e:nicht mehr}. Ich habe {e:keine} Zeit {e:mehr}."
+    ]
+   ],
+   "foot": "Fragen mit <b>schon</b> beantwortest du negativ mit <b>noch</b> + Negationswort: <b>noch nicht</b>, <b>noch nie</b>, <b>noch nichts</b> oder <b>noch kein-</b>. Fragen mit <b>noch</b> beantwortest du mit <b>nicht mehr / kein- … mehr / nichts mehr</b>."
+  },
+  {
+   "type": "cards",
+   "title": "Pronomen: alle, niemand, etwas, alles, nichts",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "allein im Satz",
+     "k": "n",
+     "s": "Diese Wörter sind Pronomen. Sie stehen für Personen oder Dinge.",
+     "ex": "{e:Alle} sind da. {e:Niemand} fehlt. Ich verstehe {e:alles}."
+    },
+    {
+     "t": "niemand mit Endung",
+     "k": "n",
+     "s": "Akkusativ niemanden, Dativ niemandem – du kannst die Endung auch weglassen.",
+     "ex": "Ich sehe {e:niemand} / {e:niemanden}. Er hilft {e:niemand} / {e:niemandem}."
+    },
+    {
+     "t": "nichts und etwas",
+     "k": "n",
+     "s": "Sie haben nie eine Endung.",
+     "ex": "Ich habe {e:etwas} gehört. – Ich habe {e:nichts} gehört."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "nicht oder nichts?",
+   "min": "15rem",
+   "items": [
+    {
+     "t": "nicht",
+     "k": "b",
+     "s": "verneint ein Verb, ein Adjektiv oder eine Aussage",
+     "ex": "Das Wasser ist {e:nicht} kalt. Ich komme heute {e:nicht}."
+    },
+    {
+     "t": "nichts",
+     "k": "b",
+     "s": "= kein Ding, keine Sache (Gegenteil von etwas)",
+     "ex": "Ich habe {e:nichts} gegessen. Das kostet {e:nichts}."
+    }
+   ],
+   "foot": "Test: Kannst du „etwas“ einsetzen? Dann heißt das Negationswort <b>nichts</b>."
+  },
+  {
+   "type": "merk",
+   "text": "{e:schon} ↔ {e:noch nicht} · {e:noch} ↔ {e:nicht mehr}"
+  }
+ ],
+ "examples": [
+  "Ich habe heute {e:noch nichts} gegessen.",
+  "Ist {e:jemand} zu Hause? – Nein, {e:niemand}.",
+  "Wir waren {e:noch nie} in Kanada.",
+  "Mein Vater raucht {e:nicht mehr}.",
+  "Ich habe {e:kein} Kleingeld {e:mehr}.",
+  "Sie trinkt ihren Kaffee immer {e:ohne} Milch.",
+  "Hast du {e:schon} einen Termin? – Nein, {e:noch keinen}."
+ ],
+ "exercises": [
+  {
+   "id": "u2",
+   "type": "fill",
+   "title": "Ein Wochenende allein",
+   "instr": "Ergänze: nie · niemand · nichts · ohne. Manche Wörter brauchst du zweimal.",
+   "source": {
+    "chapter": 52,
+    "exercise": "1"
+   },
+   "items": [
+    "Kato wollte ein ganzes Wochenende [[ohne]] Handy und Laptop verbringen.",
+    "Er ist allein zu einer Hütte im Wald gewandert und hat unterwegs [[niemand|niemanden]] getroffen.",
+    "In der Hütte war es ganz still. Er hat [[nichts]] gehört, nur ein paar Vögel.",
+    "Dann der Schreck: Sein Proviant lag noch im Auto. Er hatte [[nichts]] zu essen dabei.",
+    "„So etwas passiert mir [[nie]] wieder“, dachte er und suchte Pilze.",
+    "Er war vorher noch [[nie]] so lange allein gewesen.",
+    "Am Sonntagabend kam er hungrig nach Hause. [[Niemand]] hatte ihn vermisst – auch sein Handy nicht."
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "type",
+   "title": "Noch nicht!",
+   "instr": "Deine Freundin fragt vor deiner Party. Antworte negativ mit noch nicht, noch nie, noch nichts oder noch kein-. Schreib den ganzen Satz nach „Nein,“.",
+   "source": {
+    "chapter": 52,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "Hast du schon Getränke gekauft?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe noch keine Getränke gekauft"
+     ],
+     "bad": [
+      "ich habe noch nicht Getränke gekauft",
+      "ich habe nicht mehr Getränke gekauft"
+     ],
+     "spec": "ex2.1 — schon + Nomen ohne Artikel (Plural) → noch keine"
+    },
+    {
+     "q": "Hast du die Nachbarn schon eingeladen?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe die Nachbarn noch nicht eingeladen",
+      "ich habe noch nicht die Nachbarn eingeladen"
+     ],
+     "bad": [
+      "ich habe die Nachbarn nicht mehr eingeladen",
+      "ich habe keine Nachbarn eingeladen"
+     ],
+     "spec": "ex2.2/2.4 — definites Objekt → noch nicht; beide Stellungen"
+    },
+    {
+     "q": "Hast du schon einen Kuchen gebacken?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe noch keinen Kuchen gebacken"
+     ],
+     "bad": [
+      "ich habe noch kein Kuchen gebacken",
+      "ich habe keinen Kuchen noch gebacken"
+     ],
+     "spec": "ex2.5 — schon einen → noch keinen (mask. Akk.)"
+    },
+    {
+     "q": "Hast du die Wohnung schon aufgeräumt?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe die Wohnung noch nicht aufgeräumt",
+      "ich habe noch nicht die Wohnung aufgeräumt"
+     ],
+     "bad": [
+      "ich habe die Wohnung nicht mehr aufgeräumt",
+      "ich habe die Wohnung noch nichts aufgeräumt"
+     ],
+     "spec": "ex2.4 — definites Objekt + noch nicht"
+    },
+    {
+     "q": "Hast du für Mira schon ein Geschenk gekauft?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe für Mira noch kein Geschenk gekauft",
+      "ich habe noch kein Geschenk für Mira gekauft"
+     ],
+     "bad": [
+      "ich habe für Mira noch keinen Geschenk gekauft",
+      "ich habe für Mira noch nicht ein Geschenk gekauft"
+     ],
+     "spec": "ex2.3 — schon ein → noch kein (neutr. Akk.)"
+    },
+    {
+     "q": "Warst du schon mal in dem neuen Getränkemarkt?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich war noch nie in dem neuen Getränkemarkt",
+      "ich war noch nicht in dem neuen Getränkemarkt",
+      "ich war noch nie im neuen Getränkemarkt",
+      "ich war noch nicht im neuen Getränkemarkt"
+     ],
+     "bad": [
+      "ich war nicht mehr in dem neuen Getränkemarkt",
+      "ich war nie noch in dem neuen Getränkemarkt"
+     ],
+     "spec": "ex2.6 — schon mal → noch nie / noch nicht (Key: beide)"
+    },
+    {
+     "q": "Hast du schon etwas gegessen?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe noch nichts gegessen"
+     ],
+     "bad": [
+      "ich habe noch nicht etwas gegessen",
+      "ich habe nichts mehr gegessen"
+     ],
+     "spec": "ex2.7 — schon etwas → noch nichts"
+    },
+    {
+     "q": "Hast du schon Servietten besorgt?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe noch keine Servietten besorgt"
+     ],
+     "bad": [
+      "ich habe noch nicht Servietten besorgt",
+      "ich habe keine noch Servietten besorgt"
+     ],
+     "spec": "ex2.8 — Nomen ohne Artikel → noch keine"
+    },
+    {
+     "q": "Hast du schon etwas von Jonas gehört?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe noch nichts von Jonas gehört"
+     ],
+     "bad": [
+      "ich habe noch nicht etwas von Jonas gehört",
+      "ich habe nichts noch von Jonas gehört"
+     ],
+     "spec": "ex2.7 — schon etwas → noch nichts (zweites Item)"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "type",
+   "title": "Nicht mehr!",
+   "instr": "Es ist spät am Abend. Antworte negativ mit nicht mehr, nichts mehr oder kein- … mehr. Schreib den ganzen Satz nach „Nein,“ und beginne mit dem Subjekt.",
+   "source": {
+    "chapter": 52,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "q": "Wohnst du noch in Graz?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich wohne nicht mehr in Graz"
+     ],
+     "bad": [
+      "ich wohne noch nicht in Graz",
+      "ich wohne nicht in Graz mehr"
+     ],
+     "spec": "ex3.1 — noch → nicht mehr"
+    },
+    {
+     "q": "Hast du noch Durst?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe keinen Durst mehr"
+     ],
+     "bad": [
+      "ich habe keinen mehr Durst",
+      "ich habe noch keinen Durst"
+     ],
+     "spec": "ex3.4 — noch + Nomen → kein- … mehr"
+    },
+    {
+     "q": "Spielst du noch Gitarre?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich spiele nicht mehr Gitarre",
+      "ich spiele keine Gitarre mehr"
+     ],
+     "bad": [
+      "ich spiele noch nicht Gitarre",
+      "ich spiele Gitarre nicht mehr noch"
+     ],
+     "spec": "ex3.3 — noch → nicht mehr; bei Gitarre spielen auch keine … mehr"
+    },
+    {
+     "q": "Möchtest du noch etwas trinken?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich möchte nichts mehr trinken"
+     ],
+     "bad": [
+      "ich möchte nicht mehr etwas trinken",
+      "ich möchte noch nichts trinken"
+     ],
+     "spec": "ex3.5 — noch etwas → nichts mehr"
+    },
+    {
+     "q": "Hast du heute noch Termine?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe heute keine Termine mehr"
+     ],
+     "bad": [
+      "ich habe heute nicht mehr Termine",
+      "ich habe heute keine mehr Termine"
+     ],
+     "spec": "ex3.4 — noch + Plural-Nomen → keine … mehr"
+    },
+    {
+     "q": "Arbeitet Sami noch in der Bäckerei?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "Sami arbeitet nicht mehr in der Bäckerei",
+      "er arbeitet nicht mehr in der Bäckerei"
+     ],
+     "bad": [
+      "Sami arbeitet noch nicht in der Bäckerei",
+      "Sami arbeitet nichts mehr in der Bäckerei"
+     ],
+     "spec": "ex3.2 — 3. Person, noch → nicht mehr"
+    },
+    {
+     "q": "Kannst du mir noch etwas erklären?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich kann dir nichts mehr erklären"
+     ],
+     "bad": [
+      "ich kann dir nicht mehr etwas erklären",
+      "ich kann mir nichts mehr erklären"
+     ],
+     "spec": "ex3.6 — Modalverb + noch etwas → nichts mehr, Pronomenwechsel mir → dir"
+    },
+    {
+     "q": "Willst du heute noch fernsehen?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich will heute nicht mehr fernsehen"
+     ],
+     "bad": [
+      "ich will heute nicht fernsehen mehr",
+      "ich will heute noch nicht fernsehen"
+     ],
+     "spec": "ex3.3 — Modalverb + Infinitiv, nicht mehr vor dem Infinitiv"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "fill",
+   "title": "Zwei Wörter fehlen",
+   "instr": "Ergänze die Antwort mit zwei Wörtern. Achte auf die Frage: schon → noch + nicht / nie / kein-; noch → nicht mehr oder kein- … mehr.",
+   "source": {
+    "chapter": 52,
+    "exercise": "4"
+   },
+   "items": [
+    "Hast du die Rechnung schon bezahlt? – Nein, [[noch]] [[nicht]], aber ich mache es morgen.",
+    "Hast du schon mal Kimchi probiert? – Nein, das habe ich [[noch]] [[nie|nicht]] probiert.",
+    "Kannst du heute noch einkaufen gehen? – Tut mir leid, heute kann ich [[nicht]] [[mehr]]. Der Laden schließt gleich.",
+    "Hast du die neue App schon installiert? – Nein, [[noch]] [[nicht]]. Ich habe keinen Speicherplatz.",
+    "Hast du schon einen Termin beim Zahnarzt? – Nein, bis jetzt habe ich [[noch]] [[keinen]] Termin.",
+    "Hast du noch Fieber? – Nein, ich habe [[kein]] Fieber [[mehr]].",
+    "Gibt es noch Brot? – Nein, es gibt [[kein]] Brot [[mehr]]. Ich gehe schnell zum Bäcker."
+   ]
+  },
+  {
+   "id": "u1",
+   "type": "choice",
+   "title": "nicht oder nichts?",
+   "instr": "Wähle nicht oder nichts.",
+   "source": {
+    "chapter": 52,
+    "exercise": "5"
+   },
+   "items": [
+    "Lina trinkt ((nicht|nichts)) gern Kaffee. Im Café bestellt sie meistens ((nichts|nicht)) – nur ein Glas Wasser.",
+    "Warum sagst du ((nichts|nicht))? – Ich bin ((nicht|nichts)) böse, ich bin nur müde.",
+    "Der Eintritt ins Museum kostet heute ((nichts|nicht)). – Super, aber leider habe ich heute ((nicht|nichts)) viel Zeit.",
+    "Ich habe dich angerufen, aber du bist ((nicht|nichts)) ans Telefon gegangen. – Sorry, ich war einkaufen. Im Kühlschrank war ((nichts|nicht)) mehr."
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "type",
+   "title": "Frau Sonnig und Herr Grau",
+   "instr": "Frau Sonnig sieht alles positiv. Herr Grau sagt immer das Gegenteil. Schreib seinen Satz mit einem Negationswort.",
+   "source": {
+    "chapter": 52,
+    "exercise": "6"
+   },
+   "items": [
+    {
+     "q": "Frau Sonnig: Ich bin noch fit.",
+     "pre": "Herr Grau:",
+     "end": ".",
+     "ok": [
+      "Ich bin nicht mehr fit"
+     ],
+     "bad": [
+      "Ich bin noch nicht fit",
+      "Ich bin nicht fit mehr"
+     ],
+     "spec": "ex6.1 — noch + Adjektiv → nicht mehr"
+    },
+    {
+     "q": "Frau Sonnig: Ich habe noch Geduld.",
+     "pre": "Herr Grau:",
+     "end": ".",
+     "ok": [
+      "Ich habe keine Geduld mehr"
+     ],
+     "bad": [
+      "Ich habe nicht mehr Geduld",
+      "Ich habe keine mehr Geduld"
+     ],
+     "spec": "ex6.2 — noch + Nomen → keine … mehr"
+    },
+    {
+     "q": "Frau Sonnig: Ich bin immer pünktlich.",
+     "pre": "Herr Grau:",
+     "end": ".",
+     "ok": [
+      "Ich bin nie pünktlich",
+      "Ich bin niemals pünktlich"
+     ],
+     "bad": [
+      "Ich bin nicht immer pünktlich",
+      "Ich bin nichts pünktlich"
+     ],
+     "spec": "ex6.3 — immer → nie"
+    },
+    {
+     "q": "Frau Sonnig: Ich verstehe alles.",
+     "pre": "Herr Grau:",
+     "end": ".",
+     "ok": [
+      "Ich verstehe nichts"
+     ],
+     "bad": [
+      "Ich verstehe nicht alles",
+      "Ich verstehe nicht"
+     ],
+     "spec": "ex6.4 — alles → nichts"
+    },
+    {
+     "q": "Frau Sonnig: Ich vertraue allen.",
+     "pre": "Herr Grau:",
+     "end": ".",
+     "ok": [
+      "Ich vertraue niemandem",
+      "Ich vertraue niemand",
+      "Ich vertraue keinem"
+     ],
+     "bad": [
+      "Ich vertraue nicht allen",
+      "Ich vertraue niemanden"
+     ],
+     "spec": "ex6.5 — alle → niemand (Dativ niemandem, undekliniert niemand, auch keinem; Key: keinen/niemand(en))"
+    },
+    {
+     "q": "Frau Sonnig: Ich war schon oft in Italien.",
+     "pre": "Herr Grau:",
+     "end": ".",
+     "ok": [
+      "Ich war noch nie in Italien",
+      "Ich war nie in Italien"
+     ],
+     "bad": [
+      "Ich war nicht mehr in Italien",
+      "Ich war noch nicht oft in Italien"
+     ],
+     "spec": "ex6.6 — schon oft → noch nie"
+    },
+    {
+     "q": "Frau Sonnig: Ich mache alles gern.",
+     "pre": "Herr Grau:",
+     "end": ".",
+     "ok": [
+      "Ich mache nichts gern"
+     ],
+     "bad": [
+      "Ich mache nicht alles gern",
+      "Ich mache nicht gern"
+     ],
+     "spec": "ex6.7 — alles → nichts"
+    },
+    {
+     "q": "Frau Sonnig: Ich kenne jemanden in der Stadt.",
+     "pre": "Herr Grau:",
+     "end": ".",
+     "ok": [
+      "Ich kenne niemanden in der Stadt",
+      "Ich kenne niemand in der Stadt"
+     ],
+     "bad": [
+      "Ich kenne nicht jemanden in der Stadt",
+      "Ich kenne nichts in der Stadt"
+     ],
+     "spec": "ex6.5 — jemand → niemand(en) (Akkusativ, Endung optional)"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "fill",
+   "title": "Ein Gespräch über das Wandern",
+   "instr": "Ergänze: noch nie · nie · niemand · nichts · keinen · mehr · ohne",
+   "source": {
+    "chapter": 52,
+    "exercise": "7"
+   },
+   "items": [
+    "Frau Petrović: Waren Sie schon einmal auf der Zugspitze? – Herr Okoth: Nein, ich war [[noch nie|noch nicht]] in den Alpen.",
+    "Frau Petrović: Ich wandere jedes Wochenende. – Herr Okoth: Ich wandere [[nie]]. Ich liege lieber auf dem Sofa.",
+    "Frau Petrović: Aber jeder wandert doch gern! – Herr Okoth: Jeder? In meiner Familie wandert [[niemand]] gern.",
+    "Frau Petrović: Und was machen Sie am Wochenende? – Herr Okoth: Ich mache [[nichts]]. Ich lese und schlafe.",
+    "Später in der Berghütte. Frau Petrović: Haben Sie noch Apfelstrudel? – Wirt: Nein, wir haben leider [[keinen]] Apfelstrudel [[mehr]].",
+    "Wirt: Aber es gibt noch Pfannkuchen – mit Marmelade oder [[ohne]] Marmelade."
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Sprechtraining: schon? – noch nicht!",
+   "instr": "Was sagst du? Antworte negativ. Steht schon in der Frage, nimm noch nicht, noch nie, noch nichts oder noch kein-; ohne schon nimmst du nur nicht oder kein-. Schreib den ganzen Satz nach „Nein,“.",
+   "source": {
+    "chapter": 52,
+    "training": "Negationswörter 1 (schon → noch nicht)"
+   },
+   "items": [
+    {
+     "q": "Hast du schon gefrühstückt?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe noch nicht gefrühstückt"
+     ],
+     "bad": [
+      "ich habe nicht mehr gefrühstückt",
+      "ich habe noch nichts gefrühstückt"
+     ],
+     "spec": "drill 56.1 — schon + Partizip → noch nicht"
+    },
+    {
+     "q": "Hast du schon Durst?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe noch keinen Durst"
+     ],
+     "bad": [
+      "ich habe noch nicht Durst",
+      "ich habe keinen Durst mehr"
+     ],
+     "spec": "drill 56.2 — schon + Nomen → noch kein-"
+    },
+    {
+     "q": "Warst du schon mal im Schlossmuseum?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich war noch nicht im Schlossmuseum",
+      "ich war noch nie im Schlossmuseum"
+     ],
+     "bad": [
+      "ich war nicht mehr im Schlossmuseum",
+      "ich war noch kein im Schlossmuseum"
+     ],
+     "spec": "drill 56.3 — schon mal → noch nicht / noch nie"
+    },
+    {
+     "q": "Hast du Malik schon getroffen?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe Malik noch nicht getroffen",
+      "ich habe noch nicht Malik getroffen"
+     ],
+     "bad": [
+      "ich habe Malik nicht mehr getroffen",
+      "ich habe Malik noch nie nicht getroffen"
+     ],
+     "spec": "drill 56.4 — Name als Objekt + noch nicht"
+    },
+    {
+     "q": "Hast du schon etwas gekauft?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe noch nichts gekauft"
+     ],
+     "bad": [
+      "ich habe noch nicht etwas gekauft",
+      "ich habe nichts mehr gekauft"
+     ],
+     "spec": "drill 56.5 — schon etwas → noch nichts"
+    },
+    {
+     "q": "Hast du schon etwas gehört?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe noch nichts gehört"
+     ],
+     "bad": [
+      "ich habe noch nicht etwas gehört",
+      "ich habe noch keine gehört"
+     ],
+     "spec": "drill 56.6 — schon etwas → noch nichts"
+    },
+    {
+     "q": "Willst du schon ein Taxi rufen?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich will noch kein Taxi rufen",
+      "ich will noch kein Taxi"
+     ],
+     "bad": [
+      "ich will noch nicht ein Taxi rufen",
+      "ich will kein Taxi mehr rufen"
+     ],
+     "spec": "drill 56.7 — Modalverb, schon ein → noch kein (Verb kann wegfallen)"
+    },
+    {
+     "q": "Hast du schon einen Plan?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe noch keinen Plan"
+     ],
+     "bad": [
+      "ich habe noch kein Plan",
+      "ich habe noch nicht einen Plan"
+     ],
+     "spec": "drill 56.8 — schon einen → noch keinen"
+    },
+    {
+     "q": "Möchtest du in ein anderes Café gehen?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich möchte nicht in ein anderes Café gehen",
+      "ich möchte in kein anderes Café gehen"
+     ],
+     "bad": [
+      "ich möchte noch nicht in ein anderes Café gehen",
+      "ich möchte nicht in kein anderes Café gehen"
+     ],
+     "spec": "drill 56.9 — Frage ohne schon → einfaches nicht"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "title": "Sprechtraining: noch? – nicht mehr!",
+   "instr": "Was sagst du? Antworte negativ mit nicht mehr, nichts mehr oder kein- … mehr. Schreib den Satz nach „Nein,“ und beginne mit dem Subjekt.",
+   "source": {
+    "chapter": 52,
+    "training": "Negationswörter 2 (noch → nicht mehr)"
+   },
+   "items": [
+    {
+     "q": "Schläfst du noch?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich schlafe nicht mehr"
+     ],
+     "bad": [
+      "ich schlafe noch nicht",
+      "ich schlafe nichts mehr"
+     ],
+     "spec": "drill 57.1 — noch → nicht mehr"
+    },
+    {
+     "q": "Hast du noch Hunger?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe keinen Hunger mehr"
+     ],
+     "bad": [
+      "ich habe nicht mehr Hunger",
+      "ich habe keinen mehr Hunger"
+     ],
+     "spec": "drill 57.2 — noch + Nomen → kein- … mehr"
+    },
+    {
+     "q": "Kommt Wanjiru noch?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "Wanjiru kommt nicht mehr",
+      "sie kommt nicht mehr"
+     ],
+     "bad": [
+      "Wanjiru kommt noch nicht",
+      "Wanjiru kommt nicht noch"
+     ],
+     "spec": "drill 57.3 — 3. Person, noch → nicht mehr"
+    },
+    {
+     "q": "Willst du ihm noch schreiben?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich will ihm nicht mehr schreiben"
+     ],
+     "bad": [
+      "ich will ihm noch nicht schreiben",
+      "ich will nicht mehr ihm schreiben"
+     ],
+     "spec": "drill 57.4 — Modalverb + Dativpronomen + nicht mehr"
+    },
+    {
+     "q": "Suchst du noch etwas?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich suche nichts mehr"
+     ],
+     "bad": [
+      "ich suche nicht mehr etwas",
+      "ich suche noch nichts"
+     ],
+     "spec": "drill 57.5 — noch etwas → nichts mehr"
+    },
+    {
+     "q": "Hast du noch Lust, Karten zu spielen?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe keine Lust mehr, Karten zu spielen",
+      "ich habe keine Lust mehr"
+     ],
+     "bad": [
+      "ich habe nicht mehr Lust, Karten zu spielen",
+      "ich habe keine mehr Lust, Karten zu spielen"
+     ],
+     "spec": "drill 57.6 — noch Lust → keine Lust mehr (+ zu-Infinitiv)"
+    },
+    {
+     "q": "Dauert es noch lange?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "es dauert nicht mehr lange"
+     ],
+     "bad": [
+      "es dauert noch nicht lange",
+      "es dauert nicht lange mehr"
+     ],
+     "spec": "drill 57.7 — noch lange → nicht mehr lange"
+    },
+    {
+     "q": "Machst du heute noch etwas?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich mache heute nichts mehr"
+     ],
+     "bad": [
+      "ich mache heute nicht mehr etwas",
+      "ich mache heute noch nichts"
+     ],
+     "spec": "drill 57.8 — noch etwas → nichts mehr"
+    },
+    {
+     "q": "Hast du noch Kleingeld?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich habe kein Kleingeld mehr"
+     ],
+     "bad": [
+      "ich habe nicht mehr Kleingeld",
+      "ich habe noch kein Kleingeld"
+     ],
+     "spec": "drill 57.9 — noch + Nomen → kein … mehr"
+    },
+    {
+     "q": "Fährst du heute noch in die Stadt?",
+     "pre": "Nein,",
+     "end": ".",
+     "ok": [
+      "ich fahre heute nicht mehr in die Stadt"
+     ],
+     "bad": [
+      "ich fahre heute noch nicht in die Stadt",
+      "ich fahre heute nicht in die Stadt mehr"
+     ],
+     "spec": "drill 57.10 — Richtungsangabe + nicht mehr"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Nein – genau gesagt",
+  "intro": "Antworte negativ. Auf schon antwortest du mit noch + Negationswort (noch nichts, noch kein-, noch nie …), auf noch mit einer Form mit mehr – zum Beispiel keine Zeit mehr.",
+  "altLabel": "Auch möglich",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Hast du schon geduscht?"
+     ]
+    ],
+    "say": "Nein, ich habe {e:noch nicht} geduscht."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Hast du schon Fieber gemessen?"
+     ]
+    ],
+    "say": "Nein, ich habe {e:noch nicht} Fieber gemessen.",
+    "alt": "Nein, {e:noch nicht}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Warst du schon mal in Sansibar?"
+     ]
+    ],
+    "say": "Nein, ich war {e:noch nie} in Sansibar.",
+    "alt": "Nein, in Sansibar war ich {e:noch nicht}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Hast du Emma schon angerufen?"
+     ]
+    ],
+    "say": "Nein, ich habe Emma {e:noch nicht} angerufen."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Hast du schon etwas geplant?"
+     ]
+    ],
+    "say": "Nein, ich habe {e:noch nichts} geplant."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Hast du schon etwas gespart?"
+     ]
+    ],
+    "say": "Nein, ich habe {e:noch nichts} gespart."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Hast du schon ein Ticket?"
+     ]
+    ],
+    "say": "Nein, ich habe {e:noch kein} Ticket."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Hast du schon eine Antwort?"
+     ]
+    ],
+    "say": "Nein, ich habe {e:noch keine} Antwort."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Willst du schon einen Nachtisch?"
+     ]
+    ],
+    "say": "Nein, ich will {e:noch keinen} Nachtisch."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Lernst du noch Spanisch?"
+     ]
+    ],
+    "say": "Nein, ich lerne {e:nicht mehr} Spanisch.",
+    "alt": "Nein, ich lerne {e:kein} Spanisch {e:mehr}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Hast du noch Kopfschmerzen?"
+     ]
+    ],
+    "say": "Nein, ich habe {e:keine} Kopfschmerzen {e:mehr}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Ist Lena noch im Büro?"
+     ]
+    ],
+    "say": "Nein, Lena ist {e:nicht mehr} im Büro.",
+    "alt": "Nein, sie ist {e:nicht mehr} im Büro."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Musst du heute noch arbeiten?"
+     ]
+    ],
+    "say": "Nein, ich muss heute {e:nicht mehr} arbeiten."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Isst du noch etwas?"
+     ]
+    ],
+    "say": "Nein, ich esse {e:nichts mehr}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Hast du noch Fragen?"
+     ]
+    ],
+    "say": "Nein, ich habe {e:keine} Fragen {e:mehr}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Hast du noch Akku?"
+     ]
+    ],
+    "say": "Nein, ich habe {e:keinen} Akku {e:mehr}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Brauchst du das Auto noch?"
+     ]
+    ],
+    "say": "Nein, ich brauche das Auto {e:nicht mehr}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Siehst du noch etwas?"
+     ]
+    ],
+    "say": "Nein, ich sehe {e:nichts mehr}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Gehst du heute noch tanzen?"
+     ]
+    ],
+    "say": "Nein, ich gehe heute {e:nicht mehr} tanzen."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 52,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8"
+  ]
+ }
+}

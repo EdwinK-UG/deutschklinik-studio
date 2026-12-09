@@ -1,0 +1,888 @@
+{
+ "n": 80,
+ "level": "B1",
+ "title": "Zweiteilige Konnektoren: beides, keins oder eins",
+ "kicker": "weder Kaffee noch Tee",
+ "intro": "Manche Konnektoren haben zwei Teile: weder … noch, entweder … oder, nicht nur …, sondern auch und sowohl … als auch. Sie verbinden zwei Wörter oder Satzteile und sagen: beides, keins von beiden oder nur eins.",
+ "hero": "Ich trinke {e:weder} Kaffee {e:noch} Tee – nur Wasser.",
+ "lemmas": {
+  "weder": "weder",
+  "noch": "noch",
+  "entweder": "entweder",
+  "sowohl": "sowohl",
+  "zwar": "zwar",
+  "sondern": "sondern"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Die vier Paare",
+   "head": [
+    "Paar",
+    "Bedeutung",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "sowohl … als auch",
+     "✓ + ✓ beides",
+     "Ich esse mein Müsli {e:sowohl} mit Joghurt {e:als auch} mit Obst."
+    ],
+    [
+     "nicht nur …, sondern auch",
+     "✓ + ✓ beides – das Zweite ist besonders wichtig",
+     "Sie isst ihr Müsli {e:nicht nur} mit Obst, {e:sondern auch} mit Honig."
+    ],
+    [
+     "weder … noch",
+     "✗ + ✗ keins von beiden",
+     "Er isst sein Müsli {e:weder} mit Milch {e:noch} mit Joghurt."
+    ],
+    [
+     "entweder … oder",
+     "A oder B – nur eins (ein „starkes“ oder)",
+     "Wir frühstücken {e:entweder} Müsli {e:oder} Brötchen."
+    ]
+   ],
+   "foot": "Vor <b>sondern</b> steht immer ein Komma. Bei sowohl … als auch, weder … noch und entweder … oder (mit Wörtern) steht kein Komma."
+  },
+  {
+   "type": "cards",
+   "title": "Auf einen Blick",
+   "min": "11rem",
+   "items": [
+    {
+     "t": "beides",
+     "k": "ok",
+     "icon": "check-check",
+     "ex": "{e:sowohl} A {e:als auch} B"
+    },
+    {
+     "t": "beides – B betont",
+     "k": "n",
+     "icon": "plus",
+     "ex": "{e:nicht nur} A, {e:sondern auch} B"
+    },
+    {
+     "t": "keins",
+     "k": "b",
+     "icon": "x",
+     "ex": "{e:weder} A {e:noch} B"
+    },
+    {
+     "t": "nur eins",
+     "k": "ac",
+     "icon": "split",
+     "ex": "{e:entweder} A {e:oder} B"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Wo stehen die zwei Teile?",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "zwei Nomen",
+     "k": "ac",
+     "ex": "Wir brauchen {e:sowohl} Eier {e:als auch} Mehl."
+    },
+    {
+     "t": "zwei Adjektive",
+     "k": "ac",
+     "ex": "Die Jacke ist {e:weder} warm {e:noch} wasserdicht."
+    },
+    {
+     "t": "zwei Präpositionalgruppen",
+     "k": "ac",
+     "ex": "Wir fahren {e:entweder} mit dem Bus {e:oder} mit dem Rad."
+    },
+    {
+     "t": "zwei Verben (Infinitiv)",
+     "k": "ac",
+     "ex": "Ich will heute {e:entweder} lesen {e:oder} schlafen."
+    }
+   ],
+   "foot": "Jeder Teil steht <b>direkt vor</b> dem Wort oder der Wortgruppe, die er verbindet. Das konjugierte Verb bleibt auf Position 2, der Infinitiv am Ende: Ich {v:kann} weder Ski noch Snowboard fahren."
+  },
+  {
+   "type": "note",
+   "title": "weder … noch ist schon negativ",
+   "text": "Kein extra nicht oder kein! Richtig: Ich habe {e:weder} Zeit {e:noch} Geld. Falsch: Ich habe weder keine Zeit noch kein Geld. Achtung: Aus „ein/eine“ wird hier nicht „kein“: Er besitzt {e:weder} ein Boot {e:noch} ein Motorrad."
+  },
+  {
+   "type": "note",
+   "title": "Das Verb bei zwei Subjekten",
+   "text": "Mit sowohl … als auch steht das Verb im Plural: {e:Sowohl} Lena {e:als auch} Jonas {v:kommen} mit. Bei entweder … oder und weder … noch richtet sich das Verb meistens nach dem nächsten Subjekt: {e:Entweder} du {e:oder} ich {v:hole} die Kinder ab."
+  },
+  {
+   "type": "note",
+   "title": "entweder … oder mit ganzen Sätzen",
+   "text": "entweder … oder kann auch zwei Hauptsätze verbinden: {e:Entweder} du {v:hilfst} mir {e:oder} ich {v:mache} es allein. Steht entweder auf Position 1, folgt das Verb direkt: {e:Entweder} {v:hilfst} du mir oder … Beides ist richtig. Vor oder darfst du hier ein Komma setzen, musst aber nicht."
+  },
+  {
+   "type": "cards",
+   "title": "Noch ein Paar: zwar … aber",
+   "min": "15rem",
+   "items": [
+    {
+     "t": "zwar …, aber",
+     "k": "d",
+     "s": "Ja, das stimmt – aber es gibt ein Problem.",
+     "ex": "Die Wohnung ist {e:zwar} klein, {e:aber} sehr hell."
+    }
+   ],
+   "foot": "zwar … aber bedeutet „das eine ist so, das andere ist anders“. Vor aber steht ein Komma. Vergleiche mit je … desto in Kapitel 81."
+  },
+  {
+   "type": "merk",
+   "text": "beides: {e:nicht nur …, sondern auch} oder {e:sowohl … als auch} · keins: {e:weder … noch} · nur eins: {e:entweder … oder}"
+  }
+ ],
+ "examples": [
+  "Ich trinke {e:entweder} Tee {e:oder} Saft.",
+  "Er hat {e:weder} angerufen {e:noch} geschrieben.",
+  "Die Stadt ist {e:sowohl} schön {e:als auch} günstig.",
+  "Amara spielt {e:nicht nur} Gitarre, {e:sondern auch} Klavier.",
+  "Wir können {e:entweder} heute {e:oder} morgen kommen.",
+  "{e:Sowohl} meine Schwester {e:als auch} mein Bruder {v:wohnen} in Graz.",
+  "Der Film war {e:zwar} lang, {e:aber} spannend."
+ ],
+ "exercises": [
+  {
+   "id": "u1",
+   "type": "match",
+   "title": "Das Festival: Was passt zusammen?",
+   "instr": "Welcher zweite Teil passt? Achte auf das erste Wort des Paares.",
+   "items": [
+    {
+     "l": "Auf dem Festival spielen sowohl Rockbands",
+     "r": "als auch Jazz-Gruppen.",
+     "spec": "ex1.1 — sowohl → als auch"
+    },
+    {
+     "l": "Die Tickets sind nicht nur ziemlich teuer,",
+     "r": "sondern auch schnell ausverkauft.",
+     "spec": "ex1.2 — nicht nur → sondern auch"
+    },
+    {
+     "l": "Leider gibt es dort weder Parkplätze",
+     "r": "noch eine gute Busverbindung.",
+     "spec": "ex1.3 — weder → noch"
+    },
+    {
+     "l": "Wir fahren also entweder mit dem Fahrrad hin",
+     "r": "oder wir bleiben ganz zu Hause.",
+     "spec": "ex1.4 — entweder → oder"
+    }
+   ],
+   "source": {
+    "chapter": 80,
+    "exercise": "1"
+   }
+  },
+  {
+   "id": "u2",
+   "type": "fill",
+   "title": "Urlaubsplanung",
+   "instr": "Ergänze die Sätze. Jedes Paar passt einmal: entweder … oder · nicht nur … sondern auch · weder … noch · sowohl … als auch. Die Zeichen in Klammern helfen.",
+   "items": [
+    "(✓ + ✓) Auf der Insel gibt es [[sowohl]] lange Sandstrände [[als auch]] kleine, ruhige Buchten.",
+    "(✗ + ✗) Wir haben noch nichts gebucht: [[weder]] einen Flug [[noch]] eine Fähre.",
+    "(✓ + ✓, das Zweite ist wichtiger) Die Insel ist [[nicht nur]] wunderschön, [[sondern auch]] ziemlich günstig.",
+    "(A oder B) Wir übernachten [[entweder]] auf dem Campingplatz [[oder]] in einer Jugendherberge."
+   ],
+   "source": {
+    "chapter": 80,
+    "exercise": "2"
+   },
+   "note": [
+    "ex2.1 +/+ sowohl",
+    "ex2.2 −/− weder",
+    "ex2.3 +/+ betont, Komma → nicht nur",
+    "ex2.4 a oder b"
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "type",
+   "commas": true,
+   "title": "Beides: zwei Möglichkeiten",
+   "instr": "Bilde Sätze mit dem Paar in Klammern. Beginne mit dem ersten Wort und achte auf das Komma.",
+   "items": [
+    {
+     "q": "Am Wochenende · fahren · wir · an den See · in die Berge  (sowohl … als auch)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Wochenende fahren wir sowohl an den See als auch in die Berge"
+     ],
+     "bad": [
+      "Am Wochenende fahren wir sowohl an den See sondern auch in die Berge",
+      "Am Wochenende fahren wir sowohl an den See, als auch in die Berge",
+      "Am Wochenende fahren wir sowohl an den See und in die Berge"
+     ],
+     "spec": "ex3.1 — sowohl … als auch, kein Komma"
+    },
+    {
+     "q": "Am Wochenende · fahren · wir · an den See · in die Berge  (nicht nur … sondern auch)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Wochenende fahren wir nicht nur an den See, sondern auch in die Berge"
+     ],
+     "bad": [
+      "Am Wochenende fahren wir nicht nur an den See sondern auch in die Berge",
+      "Am Wochenende fahren wir nicht nur an den See, als auch in die Berge",
+      "Am Wochenende fahren wir nicht nur an den See, aber auch in die Berge"
+     ],
+     "spec": "ex3.1 — nicht nur …, sondern auch, Komma"
+    },
+    {
+     "q": "Der Kuchen · lecker · gesund · ist  (sowohl … als auch)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Kuchen ist sowohl lecker als auch gesund"
+     ],
+     "bad": [
+      "Der Kuchen ist sowohl lecker sondern auch gesund",
+      "Der Kuchen ist sowohl lecker, als auch gesund",
+      "Der Kuchen ist sowohl lecker und gesund"
+     ],
+     "spec": "ex3.2 — sowohl … als auch, kein Komma"
+    },
+    {
+     "q": "Der Kuchen · lecker · gesund · ist  (nicht nur … sondern auch)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Kuchen ist nicht nur lecker, sondern auch gesund"
+     ],
+     "bad": [
+      "Der Kuchen ist nicht nur lecker sondern auch gesund",
+      "Der Kuchen ist nicht nur lecker, als auch gesund",
+      "Der Kuchen ist nicht nur lecker, aber auch gesund"
+     ],
+     "spec": "ex3.2 — nicht nur …, sondern auch, Komma"
+    },
+    {
+     "q": "Der Film · war · lustig · spannend  (sowohl … als auch)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Film war sowohl lustig als auch spannend"
+     ],
+     "bad": [
+      "Der Film war sowohl lustig sondern auch spannend",
+      "Der Film war sowohl lustig, als auch spannend",
+      "Der Film war sowohl lustig und spannend"
+     ],
+     "spec": "ex3.3 — sowohl … als auch, kein Komma"
+    },
+    {
+     "q": "Der Film · war · lustig · spannend  (nicht nur … sondern auch)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Film war nicht nur lustig, sondern auch spannend"
+     ],
+     "bad": [
+      "Der Film war nicht nur lustig sondern auch spannend",
+      "Der Film war nicht nur lustig, als auch spannend",
+      "Der Film war nicht nur lustig, aber auch spannend"
+     ],
+     "spec": "ex3.3 — nicht nur …, sondern auch, Komma"
+    }
+   ],
+   "source": {
+    "chapter": 80,
+    "exercise": "3"
+   }
+  },
+  {
+   "id": "u5",
+   "type": "type",
+   "title": "Nur eins geht: entweder … oder",
+   "instr": "Schreib Sätze mit entweder … oder. Beginne mit dem ersten Wort.",
+   "items": [
+    {
+     "q": "Kemal · möchte · Informatik studieren · eine Lehre machen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Kemal möchte entweder Informatik studieren oder eine Lehre machen"
+     ],
+     "bad": [
+      "Kemal möchte entweder Informatik studieren noch eine Lehre machen",
+      "Kemal entweder möchte Informatik studieren oder eine Lehre machen",
+      "Kemal möchte entweder Informatik studieren oder eine Lehre zu machen"
+     ],
+     "spec": "ex4.1 — entweder … oder mit zwei Infinitivgruppen"
+    },
+    {
+     "q": "Sara · will · fliegen · nach Kenia · nach Tansania",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sara will entweder nach Kenia oder nach Tansania fliegen"
+     ],
+     "bad": [
+      "Sara will fliegen entweder nach Kenia oder nach Tansania",
+      "Sara will entweder nach Kenia oder Tansania nach fliegen",
+      "Sara will entweder nach Kenia noch nach Tansania fliegen"
+     ],
+     "spec": "ex4.2 — entweder … oder, Infinitiv am Ende"
+    },
+    {
+     "q": "Wir · essen · heute Abend · Pizza · Suppe",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir essen heute Abend entweder Pizza oder Suppe"
+     ],
+     "bad": [
+      "Wir essen heute Abend entweder Pizza noch Suppe",
+      "Wir entweder essen heute Abend Pizza oder Suppe"
+     ],
+     "spec": "ex4.3 — entweder … oder mit zwei Nomen"
+    },
+    {
+     "q": "Du · kannst · kommen · mit dem Bus · mit der Bahn",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Du kannst entweder mit dem Bus oder mit der Bahn kommen"
+     ],
+     "bad": [
+      "Du kannst kommen entweder mit dem Bus oder mit der Bahn",
+      "Du kannst entweder mit dem Bus als auch mit der Bahn kommen"
+     ],
+     "spec": "extra — entweder … oder mit Präpositionalgruppen"
+    }
+   ],
+   "source": {
+    "chapter": 80,
+    "exercise": "4"
+   }
+  },
+  {
+   "id": "u6",
+   "type": "type",
+   "title": "Keins von beiden: weder … noch",
+   "instr": "Schreib Sätze mit weder … noch. Beginne mit dem ersten Wort. Denk daran: kein extra nicht oder kein!",
+   "items": [
+    {
+     "q": "Jamal · isst · Fleisch · Fisch  (Er ist Vegetarier.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Jamal isst weder Fleisch noch Fisch"
+     ],
+     "bad": [
+      "Jamal isst weder kein Fleisch noch Fisch",
+      "Jamal isst weder Fleisch oder Fisch",
+      "Jamal isst nicht Fleisch noch Fisch"
+     ],
+     "spec": "ex5.1 — weder … noch mit Nomen"
+    },
+    {
+     "q": "Ines · Französisch · Russisch · kann · sprechen  (Aber Arabisch und Türkisch.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ines kann weder Französisch noch Russisch sprechen"
+     ],
+     "bad": [
+      "Ines kann weder Französisch noch Russisch nicht sprechen",
+      "Ines kann sprechen weder Französisch noch Russisch",
+      "Ines weder kann Französisch noch Russisch sprechen"
+     ],
+     "spec": "ex5.2 — weder … noch, Modalverb + Infinitiv am Ende"
+    },
+    {
+     "q": "Opa · will · fernsehen · Radio hören  (Er liest lieber.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Opa will weder fernsehen noch Radio hören"
+     ],
+     "bad": [
+      "Opa will weder fernsehen oder Radio hören",
+      "Opa will nicht weder fernsehen noch Radio hören"
+     ],
+     "spec": "ex5.3 — weder … noch mit zwei Infinitiven"
+    },
+    {
+     "q": "Das Hotel · hat · einen Pool · eine Sauna",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Hotel hat weder einen Pool noch eine Sauna"
+     ],
+     "bad": [
+      "Das Hotel hat weder keinen Pool noch keine Sauna",
+      "Das Hotel hat weder einen Pool noch keine Sauna",
+      "Das Hotel hat weder ein Pool noch eine Sauna"
+     ],
+     "spec": "extra — weder … noch, Akkusativ bleibt"
+    }
+   ],
+   "source": {
+    "chapter": 80,
+    "exercise": "5"
+   }
+  },
+  {
+   "id": "u7",
+   "type": "type",
+   "commas": true,
+   "title": "Was zeigen die Zeichen?",
+   "instr": "Schreib den Satz zu Ende. ✓ ✓ = beides, ✗ ✗ = keins, ? ? = nur eins von beiden.",
+   "items": [
+    {
+     "q": "Was trinkt Fatma gern? Tee ✓  Kaffee ✓",
+     "pre": "Fatma trinkt gern",
+     "end": ".",
+     "ok": [
+      "sowohl Tee als auch Kaffee",
+      "nicht nur Tee, sondern auch Kaffee"
+     ],
+     "bad": [
+      "weder Tee noch Kaffee",
+      "sowohl Tee sondern auch Kaffee",
+      "nicht nur Tee als auch Kaffee"
+     ],
+     "spec": "ex6.1 — +/+ (beide Paare möglich)"
+    },
+    {
+     "q": "Welche Tiere hat Familie Osei? eine Katze ✓  einen Hund ✓",
+     "pre": "Familie Osei hat",
+     "end": ".",
+     "ok": [
+      "sowohl eine Katze als auch einen Hund",
+      "nicht nur eine Katze, sondern auch einen Hund"
+     ],
+     "bad": [
+      "sowohl eine Katze als auch ein Hund",
+      "sowohl eine Katze sondern auch einen Hund",
+      "entweder eine Katze oder einen Hund"
+     ],
+     "spec": "ex6.2 — +/+, Akkusativ"
+    },
+    {
+     "q": "Lina kann heute nur eins machen. schwimmen ?  Rad fahren ?",
+     "pre": "Sie kann",
+     "end": ".",
+     "ok": [
+      "entweder schwimmen oder Rad fahren"
+     ],
+     "bad": [
+      "sowohl schwimmen als auch Rad fahren",
+      "entweder schwimmen noch Rad fahren",
+      "weder schwimmen noch Rad fahren"
+     ],
+     "spec": "ex6.3 — a oder b: entweder … oder"
+    },
+    {
+     "q": "Karim fährt mit dem Bus. ein Auto ✗  ein Motorrad ✗",
+     "pre": "Er hat",
+     "end": ".",
+     "ok": [
+      "weder ein Auto noch ein Motorrad"
+     ],
+     "bad": [
+      "weder kein Auto noch kein Motorrad",
+      "weder ein Auto oder ein Motorrad",
+      "weder einen Auto noch einen Motorrad"
+     ],
+     "spec": "ex6.4 — −/− weder … noch"
+    },
+    {
+     "q": "Wie wird das Wetter am Wochenende? windig ✓  regnerisch ✓",
+     "pre": "Am Wochenende wird es",
+     "end": ".",
+     "ok": [
+      "sowohl windig als auch regnerisch",
+      "nicht nur windig, sondern auch regnerisch"
+     ],
+     "bad": [
+      "weder windig noch regnerisch",
+      "sowohl windig sondern auch regnerisch"
+     ],
+     "spec": "ex6.5 — +/+ mit Adjektiven"
+    }
+   ],
+   "source": {
+    "chapter": 80,
+    "exercise": "6"
+   }
+  },
+  {
+   "id": "u8",
+   "type": "type",
+   "title": "Keins oder beides?",
+   "instr": "Lies den Satzanfang: Ist es positiv oder negativ? Ergänze mit sowohl … als auch (beides) oder mit weder … noch (keins) und den Wörtern in Klammern.",
+   "items": [
+    {
+     "q": "(sparsam / bequem)",
+     "pre": "Ich miete dieses Auto, denn es ist",
+     "end": ".",
+     "ok": [
+      "sowohl sparsam als auch bequem"
+     ],
+     "bad": [
+      "weder sparsam noch bequem",
+      "sowohl sparsam noch bequem"
+     ],
+     "spec": "ex7.1 — positiv → sowohl … als auch"
+    },
+    {
+     "q": "(schön / bequem)",
+     "pre": "Ich kaufe diese Schuhe nicht, denn sie sind",
+     "end": ".",
+     "ok": [
+      "weder schön noch bequem"
+     ],
+     "bad": [
+      "sowohl schön als auch bequem",
+      "weder schön oder bequem",
+      "weder nicht schön noch bequem"
+     ],
+     "spec": "ex7.5 — negativ → weder … noch"
+    },
+    {
+     "q": "(Schokolade / Gummibärchen)",
+     "pre": "Ich esse keine Süßigkeiten,",
+     "end": ".",
+     "ok": [
+      "weder Schokolade noch Gummibärchen"
+     ],
+     "bad": [
+      "weder keine Schokolade noch Gummibärchen",
+      "sowohl Schokolade als auch Gummibärchen"
+     ],
+     "spec": "ex7.3 — Verneinung im Hauptsatz → weder … noch"
+    },
+    {
+     "q": "(lustig / lehrreich)",
+     "pre": "Ich empfehle dir diesen Kurs, denn er ist",
+     "end": ".",
+     "ok": [
+      "sowohl lustig als auch lehrreich"
+     ],
+     "bad": [
+      "weder lustig noch lehrreich",
+      "sowohl lustig noch lehrreich"
+     ],
+     "spec": "ex7.4 — positiv"
+    },
+    {
+     "q": "(ruhig / sauber)",
+     "pre": "Ich wohne nicht gern in diesem Viertel, denn es ist",
+     "end": ".",
+     "ok": [
+      "weder ruhig noch sauber"
+     ],
+     "bad": [
+      "sowohl ruhig als auch sauber",
+      "weder ruhig oder sauber"
+     ],
+     "spec": "ex7.5 — negativ"
+    },
+    {
+     "q": "(modern / gemütlich)",
+     "pre": "Ich mag unser neues Café, denn es ist",
+     "end": ".",
+     "ok": [
+      "sowohl modern als auch gemütlich"
+     ],
+     "bad": [
+      "weder modern noch gemütlich",
+      "sowohl modern und gemütlich"
+     ],
+     "spec": "ex7.2 — positiv"
+    }
+   ],
+   "source": {
+    "chapter": 80,
+    "exercise": "7"
+   }
+  },
+  {
+   "id": "u9",
+   "type": "type",
+   "commas": true,
+   "title": "Leben auf dem Dorf",
+   "instr": "Ergänze das passende Paar und schreib die beiden Wortgruppen ab, z. B. „weder X noch Y“. Manchmal sind zwei Paare möglich. Achte bei sondern auf das Komma.",
+   "items": [
+    {
+     "q": "Bei uns im Dorf gibt es leider ___ ein Kino ___ ein Theater.",
+     "pre": "Bei uns im Dorf gibt es leider",
+     "end": ".",
+     "ok": [
+      "weder ein Kino noch ein Theater"
+     ],
+     "bad": [
+      "weder ein Kino oder ein Theater",
+      "sowohl ein Kino als auch ein Theater"
+     ],
+     "spec": "ex8 — keins (weder … noch)"
+    },
+    {
+     "q": "Am Wochenende müssen wir also ___ zu Hause bleiben ___ mit dem Zug in die Stadt fahren.",
+     "pre": "Am Wochenende müssen wir also",
+     "end": ".",
+     "ok": [
+      "entweder zu Hause bleiben oder mit dem Zug in die Stadt fahren"
+     ],
+     "bad": [
+      "entweder zu Hause bleiben noch mit dem Zug in die Stadt fahren",
+      "sowohl zu Hause bleiben als auch mit dem Zug in die Stadt fahren"
+     ],
+     "spec": "ex8 — eins (entweder … oder)"
+    },
+    {
+     "q": "Das ist anstrengend, denn der Zug ist ___ langsam ___ ziemlich teuer.",
+     "pre": "Das ist anstrengend, denn der Zug ist",
+     "end": ".",
+     "ok": [
+      "sowohl langsam als auch ziemlich teuer",
+      "nicht nur langsam, sondern auch ziemlich teuer"
+     ],
+     "bad": [
+      "sowohl langsam sondern auch ziemlich teuer",
+      "nicht nur langsam, als auch ziemlich teuer",
+      "weder langsam noch ziemlich teuer"
+     ],
+     "spec": "ex8 — beides (sowohl/nicht nur)"
+    },
+    {
+     "q": "Trotzdem fahre ich gern hin, weil im Stadtkino ___ neue Filme ___ alte Klassiker laufen.",
+     "pre": "Trotzdem fahre ich gern hin, weil im Stadtkino",
+     "end": " laufen.",
+     "ok": [
+      "sowohl neue Filme als auch alte Klassiker",
+      "nicht nur neue Filme, sondern auch alte Klassiker"
+     ],
+     "bad": [
+      "sowohl neue Filme sondern auch alte Klassiker",
+      "nicht nur neue Filme, als auch alte Klassiker",
+      "weder neue Filme noch alte Klassiker"
+     ],
+     "spec": "ex8 — beides (sowohl/nicht nur)"
+    },
+    {
+     "q": "Mein Mann mag ___ Actionfilme ___ Horrorfilme – er schaut nur Komödien.",
+     "pre": "Mein Mann mag",
+     "end": " – er schaut nur Komödien.",
+     "ok": [
+      "weder Actionfilme noch Horrorfilme"
+     ],
+     "bad": [
+      "weder Actionfilme oder Horrorfilme",
+      "sowohl Actionfilme als auch Horrorfilme"
+     ],
+     "spec": "ex8 — keins (weder … noch)"
+    },
+    {
+     "q": "Nach dem Film gehen wir ___ in eine Pizzeria ___ in ein kleines Café – für beides reicht die Zeit nicht, nur für eins.",
+     "pre": "Nach dem Film gehen wir",
+     "end": " – für beides reicht die Zeit nicht, nur für eins.",
+     "ok": [
+      "entweder in eine Pizzeria oder in ein kleines Café"
+     ],
+     "bad": [
+      "entweder in eine Pizzeria noch in ein kleines Café",
+      "sowohl in eine Pizzeria als auch in ein kleines Café"
+     ],
+     "spec": "ex8 — eins (entweder … oder)"
+    },
+    {
+     "q": "Das Café am Markt hat ___ leckeren Kuchen ___ sehr freundliche Bedienungen.",
+     "pre": "Das Café am Markt hat",
+     "end": ".",
+     "ok": [
+      "sowohl leckeren Kuchen als auch sehr freundliche Bedienungen",
+      "nicht nur leckeren Kuchen, sondern auch sehr freundliche Bedienungen"
+     ],
+     "bad": [
+      "sowohl leckeren Kuchen sondern auch sehr freundliche Bedienungen",
+      "nicht nur leckeren Kuchen, als auch sehr freundliche Bedienungen",
+      "weder leckeren Kuchen noch sehr freundliche Bedienungen"
+     ],
+     "spec": "ex8 — beides (sowohl/nicht nur)"
+    },
+    {
+     "q": "Letztes Mal haben wir dort aber ___ Kuchen ___ Kaffee bekommen, weil es schon um sechs zugemacht hat.",
+     "pre": "Letztes Mal haben wir dort aber",
+     "end": " bekommen, weil es schon um sechs zugemacht hat.",
+     "ok": [
+      "weder Kuchen noch Kaffee"
+     ],
+     "bad": [
+      "weder Kuchen oder Kaffee",
+      "sowohl Kuchen als auch Kaffee"
+     ],
+     "spec": "ex8 — keins (weder … noch)"
+    },
+    {
+     "q": "Auf dem Land ist das Leben ___ ruhiger ___ billiger als in der Stadt.",
+     "pre": "Auf dem Land ist das Leben",
+     "end": " als in der Stadt.",
+     "ok": [
+      "sowohl ruhiger als auch billiger",
+      "nicht nur ruhiger, sondern auch billiger"
+     ],
+     "bad": [
+      "sowohl ruhiger sondern auch billiger",
+      "nicht nur ruhiger, als auch billiger",
+      "weder ruhiger noch billiger"
+     ],
+     "spec": "ex8 — beides (sowohl/nicht nur)"
+    },
+    {
+     "q": "Bald müssen wir uns entscheiden: Wir wohnen ___ hier im Dorf ___ in der Stadt – beides zusammen geht nicht.",
+     "pre": "Bald müssen wir uns entscheiden: Wir wohnen",
+     "end": " – beides zusammen geht nicht.",
+     "ok": [
+      "entweder hier im Dorf oder in der Stadt"
+     ],
+     "bad": [
+      "entweder hier im Dorf noch in der Stadt",
+      "sowohl hier im Dorf als auch in der Stadt"
+     ],
+     "spec": "ex8 — eins (entweder … oder)"
+    }
+   ],
+   "source": {
+    "chapter": 80,
+    "exercise": "8"
+   }
+  }
+ ],
+ "speak": {
+  "title": "Was magst du?",
+  "intro": "Antworte mit einem Paar: beides, keins oder nur eins.",
+  "altLabel": "Andere Lösung",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "coffee",
+      "Kaffee ✗"
+     ],
+     [
+      "x",
+      "coffee",
+      "Tee ✗"
+     ]
+    ],
+    "say": "Ich trinke {e:weder} Kaffee {e:noch} Tee."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "languages",
+      "Englisch ✓"
+     ],
+     [
+      "x",
+      "languages",
+      "Suaheli ✓"
+     ]
+    ],
+    "say": "Ich spreche {e:sowohl} Englisch {e:als auch} Suaheli.",
+    "alt": "Ich spreche {e:nicht nur} Englisch, {e:sondern auch} Suaheli."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "bus",
+      "Bus ?"
+     ],
+     [
+      "x",
+      "train-front",
+      "Bahn ?"
+     ]
+    ],
+    "say": "Wir fahren {e:entweder} mit dem Bus {e:oder} mit der Bahn."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "house",
+      "Wohnung · klein"
+     ],
+     [
+      "x",
+      "heart",
+      "aber gemütlich"
+     ]
+    ],
+    "say": "Die Wohnung ist {e:zwar} klein, {e:aber} gemütlich."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "guitar",
+      "Gitarre ✓"
+     ],
+     [
+      "x",
+      "piano",
+      "Klavier ✓ (besonders!)"
+     ]
+    ],
+    "say": "Ich spiele {e:nicht nur} Gitarre, {e:sondern auch} Klavier."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "bike",
+      "Roller ✗"
+     ],
+     [
+      "x",
+      "bike",
+      "Fahrrad ✗"
+     ]
+    ],
+    "say": "Ich habe {e:weder} einen Roller {e:noch} ein Fahrrad."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "pizza",
+      "heute Abend: Pizza ?"
+     ],
+     [
+      "x",
+      "soup",
+      "Suppe ?"
+     ]
+    ],
+    "say": "Heute Abend koche ich {e:entweder} Pizza {e:oder} Suppe.",
+    "alt": "Heute Abend gibt es {e:entweder} Pizza {e:oder} Suppe."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 80,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5"
+  ]
+ }
+}

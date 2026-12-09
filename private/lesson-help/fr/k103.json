@@ -1,0 +1,26 @@
+{
+ "n": 103,
+ "lang": "fr",
+ "map": {
+  "Verben mit Dativ und Akkusativ": "Verbes avec Dativ et Akkusativ",
+  "Nachschlagen und trainieren": "Consulter et s’entraîner",
+  "Diese Verben haben zwei Objekte: meistens eine <b>Person im Dativ</b> (wem?) und eine <b>Sache im Akkusativ</b> (was?). Bei zwei Nomen steht der Dativ zuerst. Ist ein Objekt ein Pronomen, steht das Pronomen vorne. Bei zwei Pronomen kommt der Akkusativ vor dem Dativ (Kapitel 22).": "Ces verbes ont deux compléments : le plus souvent une <b>personne au Dativ</b> (datif) (wem?) et une <b>chose à l’Akkusativ</b> (accusatif) (was?). Avec deux noms, le Dativ vient en premier. Si un complément est un pronom, le pronom est devant. Avec deux pronoms, l’Akkusativ vient avant le Dativ (chapitre 22).",
+  "Die Reihenfolge der Objekte": "L’ordre des compléments",
+  "Kurz gesagt: Pronomen vor Nomen. Und bei zwei Pronomen erst Akkusativ, dann Dativ – wie in „Gib es mir!“": "En bref : pronom avant nom. Et avec deux pronoms, d’abord l’Akkusativ, puis le Dativ – comme dans „Gib es mir!“",
+  "Beispiel": "Exemple",
+  "zwei Nomen": "deux noms",
+  "Dativ als Pronomen": "Dativ sous forme de pronom",
+  "Akkusativ als Pronomen": "Akkusativ sous forme de pronom",
+  "zwei Pronomen": "deux pronoms",
+  "Der Dativ kann fehlen": "Le Dativ peut manquer",
+  "Bei vielen Verben ist die Person im Dativ nicht nötig: {n:Ich} koche {a:eine Suppe}. Statt Dativ geht oft auch {e:für} + Akkusativ: Ich koche {a:für meine Freunde} eine Suppe. – Ich koche {d:meinen Freunden} eine Suppe.": "Avec beaucoup de verbes, la personne au Dativ n’est pas nécessaire : {n:Ich} koche {a:eine Suppe}. Au lieu du Dativ, on peut souvent aussi dire {e:für} + Akkusativ : Ich koche {a:für meine Freunde} eine Suppe. – Ich koche {d:meinen Freunden} eine Suppe.",
+  "Alle Verben": "Tous les verbes",
+  "Wer? = Nominativ · Wem? = Dativ · Was? = Akkusativ. Tippe auf ein Verb, um es im Wörterbuch zu sehen.": "Wer? = Nominativ · Wem? = Dativ · Was? = Akkusativ. Touche un verbe pour le voir dans le dictionnaire.",
+  "Verb": "Verbe",
+  "Tippe auf die markierten Satzteile, bis die richtige Farbe erscheint. Bei „Neu“ kommen andere Sätze.": "Touche les parties de phrase marquées jusqu’à ce que la bonne couleur apparaisse. Avec « Recommencer », d’autres phrases apparaissent.",
+  "Mit Pronomen": "Avec des pronoms",
+  "Ersetze die markierten Teile durch Pronomen. Achte auf die Reihenfolge!": "Remplace les parties marquées par des pronoms. Fais attention à l’ordre !",
+  "Lernkarten": "Cartes d’apprentissage",
+  "Bilde einen Satz mit dem Verb – Wer? Wem? Was?": "Forme une phrase avec le verbe – Wer? Wem? Was?"
+ }
+}

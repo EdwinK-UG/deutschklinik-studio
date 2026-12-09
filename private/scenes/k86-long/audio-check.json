@@ -1,0 +1,12 @@
+{
+  "k86-long": {
+    "recordings": 65,
+    "filmSeconds": 482.66,
+    "decodeErrors": 0
+  },
+  "k86-en-long": {
+    "recordings": 71,
+    "filmSeconds": 503.3,
+    "decodeErrors": 0
+  }
+}

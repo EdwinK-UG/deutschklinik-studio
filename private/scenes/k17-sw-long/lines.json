@@ -1,0 +1,2965 @@
+{
+ "chapter": 17,
+ "lamps": [
+  [
+   "kiume",
+   "der",
+   "den"
+  ],
+  [
+   "kati",
+   "das",
+   "das"
+  ],
+  [
+   "kike",
+   "die",
+   "die"
+  ],
+  [
+   "wingi",
+   "die",
+   "die"
+  ]
+ ],
+ "cards": {
+  "merkTitle": "Kumbuka",
+  "merk": "Akkusativ? Kiume pekee ndicho kinabadilika: der → {a:den}, ein → {a:einen}, kein → {a:keinen}, mein → {a:meinen}.",
+  "nur": "nur maskulin: der → {a:den}",
+  "ein": "ein → {a:einen} · kein → {a:keinen} · mein → {a:meinen}",
+  "wer": "Wer? → {n:Subjekt} (Person)",
+  "wen": "Wen? → {a:Objekt} (Person)",
+  "was": "Was? → Sache"
+ },
+ "names": {
+  "dog": {
+   "n": "der Hund",
+   "a": "den Hund"
+  },
+  "ball": {
+   "n": "der Ball",
+   "a": "den Ball"
+  },
+  "cat": {
+   "n": "die Katze",
+   "a": "die Katze"
+  }
+ },
+ "why": {
+  "v_2": "Kitenzi kinakaa nafasi ya 2.",
+  "two_n": "Nominativ mbili – nani anamfukuza nani? Kiima kinaweza kuwa kimoja tu.",
+  "no_n": "Hakuna Nominativ – nani anafukuza? Mnyama mmoja anahitaji der au die.",
+  "same": "Mnyama hajifukuzi mwenyewe.",
+  "folge": "Sentensi yako inasema: {n} jagt {a}. Angalia vibainishi!",
+  "form": "Kiume katika Akkusativ: der → den. das na die zinabaki vilevile.",
+  "caps": "Karibu! Angalia herufi kubwa na ndogo.",
+  "type": "Angalia nomino: ya kiume, ya kati, ya kike au ya wingi?",
+  "first": "Anza na neno lenye herufi kubwa – hiyo ndiyo kazi."
+ },
+ "parts": {
+  "regie": "Jenga sentensi. Wanyama watafanya hasa kile sentensi yako inachosema!",
+  "choice": "Jaza kibainishi cha Akkusativ: den, das au die.",
+  "type": "Jibu kwa Doch. Andika kibainishi na nomino tu."
+ },
+ "practice": [
+  {
+   "part": "regie",
+   "kind": "regie",
+   "src": "film",
+   "cue": "Mfanye mbwa afukuze mpira!",
+   "want": [
+    "dog",
+    "ball"
+   ],
+   "slots": 3,
+   "tiles": [
+    {
+     "w": "der Hund",
+     "who": "dog",
+     "c": "n"
+    },
+    {
+     "w": "den Hund",
+     "who": "dog",
+     "c": "a"
+    },
+    {
+     "w": "der Ball",
+     "who": "ball",
+     "c": "n"
+    },
+    {
+     "w": "den Ball",
+     "who": "ball",
+     "c": "a"
+    },
+    {
+     "w": "jagt",
+     "v": 1
+    }
+   ],
+   "ok": [
+    "Der Hund jagt den Ball"
+   ]
+  },
+  {
+   "part": "regie",
+   "kind": "regie",
+   "src": "film",
+   "cue": "Mfanye paka amfukuze mbwa!",
+   "want": [
+    "cat",
+    "dog"
+   ],
+   "slots": 3,
+   "tiles": [
+    {
+     "w": "die Katze",
+     "who": "cat",
+     "c": "?"
+    },
+    {
+     "w": "der Hund",
+     "who": "dog",
+     "c": "n"
+    },
+    {
+     "w": "den Hund",
+     "who": "dog",
+     "c": "a"
+    },
+    {
+     "w": "jagt",
+     "v": 1
+    }
+   ],
+   "ok": [
+    "Die Katze jagt den Hund"
+   ]
+  },
+  {
+   "part": "regie",
+   "kind": "regie",
+   "src": "film",
+   "cue": "Mfanye mbwa amfukuze paka – lakini anza na „Die Katze“!",
+   "want": [
+    "dog",
+    "cat"
+   ],
+   "slots": 3,
+   "first": 0,
+   "tiles": [
+    {
+     "w": "Die Katze",
+     "who": "cat",
+     "c": "?"
+    },
+    {
+     "w": "der Hund",
+     "who": "dog",
+     "c": "n"
+    },
+    {
+     "w": "den Hund",
+     "who": "dog",
+     "c": "a"
+    },
+    {
+     "w": "jagt",
+     "v": 1
+    }
+   ],
+   "ok": [
+    "Die Katze jagt der Hund"
+   ]
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.1",
+   "thing": "schlafsack",
+   "q": "Max packt ___ Schlafsack ein. (der)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 0,
+   "why": {
+    "1": "das ni ya nomino za kati. Schlafsack ni ya kiume: der → den.",
+    "2": "die ni ya nomino za kike na za wingi. Schlafsack ni ya kiume: der → den."
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.1",
+   "thing": "zelt",
+   "q": "Max packt ___ Zelt ein. (das)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 1,
+   "why": {
+    "0": "Kiume pekee kinakuwa den. Zelt ni ya kati: das inabaki das.",
+    "2": "Zelt ni ya kati: das inabaki das."
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.1",
+   "thing": "taschenlampe",
+   "q": "Er nimmt auch ___ Taschenlampe mit. (die)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 2,
+   "why": {
+    "0": "Kiume pekee kinakuwa den. Taschenlampe ni ya kike: die inabaki die.",
+    "1": "Taschenlampe ni ya kike: die inabaki die."
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.2",
+   "thing": "schuhe",
+   "q": "Dann packt er ___ Wanderschuhe ein. (Pl.)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 2,
+   "why": {
+    "0": "Wingi: die inabaki die – hata katika Akkusativ.",
+    "1": "Wingi: die inabaki die."
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.1",
+   "ask": "p03",
+   "pre": "Doch, ich habe",
+   "ok": [
+    "einen Kalender"
+   ],
+   "end": ".",
+   "chips": [
+    "ein",
+    "einen",
+    "eine",
+    "Kalender"
+   ],
+   "bad": {
+    "ein Kalender": "Kalender ni ya kiume: ein → einen.",
+    "keinen Kalender": "Doch inamaanisha: ninayo! Bila kein."
+   },
+   "hint": "kiume: ein → {a:einen}"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.3",
+   "ask": "p04",
+   "pre": "Doch, ich habe",
+   "ok": [
+    "eine Brille"
+   ],
+   "end": ".",
+   "chips": [
+    "ein",
+    "einen",
+    "eine",
+    "Brille"
+   ],
+   "bad": {
+    "einen Brille": "Brille ni ya kike: eine inabaki eine.",
+    "ein Brille": "Brille ni ya kike: eine Brille."
+   },
+   "hint": "kike: {a:eine} inabaki eine"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.7",
+   "ask": "p05",
+   "pre": "Doch, ich habe",
+   "ok": [
+    "ein Wörterbuch"
+   ],
+   "end": ".",
+   "chips": [
+    "ein",
+    "einen",
+    "eine",
+    "Wörterbuch"
+   ],
+   "bad": {
+    "einen Wörterbuch": "Wörterbuch ni ya kati: ein inabaki ein.",
+    "eine Wörterbuch": "Wörterbuch ni ya kati: ein Wörterbuch."
+   },
+   "hint": "kati: {a:ein} inabaki ein"
+  }
+ ],
+ "level": "A1",
+ "title": "Nani anamfukuza nani?",
+ "start": {
+  "title": "Nani anamfukuza nani?",
+  "text": "Akkusativ ni nini, kwa nini tayari unaijua kutoka Kiswahili, na jinsi kibainishi cha Kijerumani kinavyoonyesha nani anafanya nini – kwa maelezo ya Kiswahili na mifano ya Kijerumani, mbinu, makosa ya kawaida na dokezo la ziada. Kisha unawachezesha wanyama."
+ },
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "Habari, na karibu! Leo tunakutana na Akkusativ. Linasikika kama neno la kitaalamu, lakini hii ni siri: tayari unalitumia kwa Kiswahili, kila siku.",
+   "audio": "audio/e01.mp3",
+   "hash": "8e867ad3ab6d6881"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "Kwa Kiswahili husemi ninaona yeye. Unasema ninamwona. Mwanzoni, ni mimi ninayeona. Na kile kipande kidogo katikati, mw, ni yule anayeonwa. Kipande hicho kinachoonyesha yambwa – hiyo ndiyo kazi ya Akkusativ.",
+   "audio": "audio/e02.mp3",
+   "hash": "064fdd5c713a9033"
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "Kijerumani kinaweka alama kwa yambwa pia, lakini kwa njia yake: kinabadilisha kibainishi, lile neno dogo mbele ya nomino. {de:der Hund} inakuwa {de:den Hund} pale mbwa ndiye anayeonwa.",
+   "audio": "audio/e03.mp3",
+   "hash": "4cb0b96cbabd9f15"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "Na hii ndiyo sababu ni muhimu. Kwa Kiswahili, mpangilio wa maneno unakuambia nani anafanya nini. Mbwa anafukuza mpira si sawa na mpira unamfukuza mbwa. Kwa Kijerumani, kibainishi kinaweza kukuambia. Twende uwanjani tuone.",
+   "audio": "audio/e04.mp3",
+   "hash": "e1f2180e8b47e223"
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "Huyu hapa Max, anacheza uwanjani. Na tazama nani anakuja!",
+   "audio": "audio/e05.mp3",
+   "hash": "3c556450243df83a"
+  },
+  "m01": {
+   "who": "max",
+   "text": "Oh! Ich sehe {a:den Hund}!",
+   "audio": "audio/m01.mp3",
+   "hash": "083720532d4e538c",
+   "gloss": "Lo! Namwona mbwa!"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "{de:Max sieht den Hund}. Nani anaona? Max. Yeye ndiye kiima, katika Nominativ, kwa hiyo anapata pete ya njano.",
+   "audio": "audio/e06.mp3",
+   "hash": "da3092447ac12df4"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "Na Max anamwona nani? Mbwa. Mbwa ndiye yambwa, katika Akkusativ, mwenye pete ya kijani-bluu. Sikiliza kibainishi: {de:den Hund}, wala si {de:der Hund}.",
+   "audio": "audio/e07.mp3",
+   "hash": "1add06c8753aa62d"
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "Sasa habari njema. Katika Akkusativ, kibainishi kimoja tu kinabadilika: kile cha nomino za kiume. Angalia taa.",
+   "audio": "audio/e08.mp3",
+   "hash": "ed3d81a024f98946"
+  },
+  "m02": {
+   "who": "max",
+   "text": "Ich sehe {a:den Hund} …",
+   "audio": "audio/m02.mp3",
+   "hash": "1bfd48d75520cae9",
+   "gloss": "Namwona mbwa …"
+  },
+  "m03": {
+   "who": "max",
+   "text": "… {a:das Lamm} …",
+   "audio": "audio/m03.mp3",
+   "hash": "795ba1b58f961b55",
+   "gloss": "… mwanakondoo …"
+  },
+  "m04": {
+   "who": "max",
+   "text": "… {a:die Katze} …",
+   "audio": "audio/m04.mp3",
+   "hash": "7bb6a0a0d712e867",
+   "gloss": "… paka …"
+  },
+  "m05": {
+   "who": "max",
+   "text": "… und {a:die Vögel}!",
+   "audio": "audio/m05.mp3",
+   "hash": "11b0bb1bad5d8942",
+   "gloss": "… na ndege!"
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "{de:der Hund} imekuwa {de:den Hund}. Lakini {de:das Lamm, die Katze und die Vögel} zimebaki vilevile kabisa.",
+   "audio": "audio/e09.mp3",
+   "hash": "270259135ab1454b"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "Vivyo hivyo kwa maneno ya mmoja, hakuna na wangu. {de:ein Hund} inakuwa {de:einen Hund}, {de:kein Hund} inakuwa {de:keinen Hund}, na mwisho {de:mein Hund} inakuwa {de:meinen Hund}.",
+   "audio": "audio/e10.mp3",
+   "hash": "80c1ac2f1e11955f"
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "Utahitaji hili kila wakati. Kwenye mkahawa: {de:Ich nehme einen Kaffee}. Na marafiki: {de:Ich habe keinen Hund}. Na nyumbani, ukiwa umechelewa tena: {de:Ich suche meinen Schlüssel}!",
+   "audio": "audio/e11.mp3",
+   "hash": "cecfb52a2b898cb8"
+  },
+  "t01": {
+   "who": "narrator",
+   "text": "Mbinu ya kukumbuka: sikiliza n! Kibainishi cha kiume katika Akkusativ kinaishia na n: {de:den, einen, keinen, meinen}. Vibainishi vingine vyote vinabaki kama vilivyo.",
+   "audio": "audio/t01.mp3",
+   "hash": "4231f849ac588598"
+  },
+  "m11": {
+   "who": "max",
+   "text": "Ich rufe {a:den Hund}!",
+   "audio": "audio/m11.mp3",
+   "hash": "036d898f9ac00451",
+   "gloss": "Ninamwita mbwa!"
+  },
+  "e21": {
+   "who": "narrator",
+   "text": "Max anamwita mbwa. Mbwa ni wa kiume, {de:der Hund}, kwa hiyo: {de:Ich rufe den Hund}.",
+   "audio": "audio/e21.mp3",
+   "hash": "d0e2fe98c5ff46c8"
+  },
+  "m12": {
+   "who": "max",
+   "text": "Und ich suche {a:die Katze}.",
+   "audio": "audio/m12.mp3",
+   "hash": "ee3fecd2309851da",
+   "gloss": "Na ninamtafuta paka."
+  },
+  "e22": {
+   "who": "narrator",
+   "text": "Paka ni wa kike, {de:die Katze}. Kibainishi chake kinabaki vilevile: {de:Ich suche die Katze}.",
+   "audio": "audio/e22.mp3",
+   "hash": "0799a892a4909213"
+  },
+  "m13": {
+   "who": "max",
+   "text": "Jetzt werfe ich {a:den Ball}!",
+   "audio": "audio/m13.mp3",
+   "hash": "3be6c43b470383b7",
+   "gloss": "Sasa ninarusha mpira!"
+  },
+  "e23": {
+   "who": "narrator",
+   "text": "Na mpira? Ni wa kiume, {de:der Ball}, kwa hiyo: {de:den Ball}. Tazama, mbwa anaukimbiza!",
+   "audio": "audio/e23.mp3",
+   "hash": "84cc14f65678846c"
+  },
+  "m06": {
+   "who": "max",
+   "text": "Hol den Ball!",
+   "audio": "audio/m06.mp3",
+   "hash": "e93c5e74ac578730",
+   "gloss": "Lete mpira!"
+  },
+  "e12": {
+   "who": "narrator",
+   "text": "{de:Der Hund jagt den Ball}. Mbwa anafukuza mpira.",
+   "audio": "audio/e12.mp3",
+   "hash": "2dfb813e459810a0"
+  },
+  "e13": {
+   "who": "narrator",
+   "text": "Sasa angalia hili. Kijerumani kinaweza kuweka yambwa kwanza: {de:Den Ball jagt der Hund}. Kwa Kiswahili, mpangilio huo ungemaanisha mpira ndio unaofukuza. Lakini {de:den Ball} inakuambia mpira ni yambwa. Kwa hiyo bado mbwa ndiye anayefukuza!",
+   "audio": "audio/e13.mp3",
+   "hash": "bf0af93c09c43676"
+  },
+  "e14": {
+   "who": "narrator",
+   "text": "Lakini tukibadilisha vibainishi: {de:Der Ball jagt den Hund}!",
+   "audio": "audio/e14.mp3",
+   "hash": "3d2616484e85b37c"
+  },
+  "m07": {
+   "who": "max",
+   "text": "Hahaha! Der Ball jagt den Hund!",
+   "audio": "audio/m07.mp3",
+   "hash": "dd8d3ac3857e5d70",
+   "gloss": "Hahaha! Mpira unamfukuza mbwa!"
+  },
+  "e15": {
+   "who": "narrator",
+   "text": "Kwa hiyo, kwa nomino za kiume, kibainishi ndicho kinachokuambia nani anafanya nini, si mpangilio wa maneno. Hiyo ndiyo tofauti kubwa na Kiswahili.",
+   "audio": "audio/e15.mp3",
+   "hash": "aa0333c9afe04373"
+  },
+  "t02": {
+   "who": "narrator",
+   "text": "Kwa hiyo, hili ni dokezo muhimu, hasa kwa sababu Kiswahili hakina vibainishi kama hivi. Jifunze kila nomino pamoja na kibainishi chake: {de:der Hund}, {de:die Katze}, {de:das Lamm}. Hapo utajua mara moja lini {de:der Hund} inakuwa {de:den Hund}.",
+   "audio": "audio/t02.mp3",
+   "hash": "f5814f3e4148645b"
+  },
+  "e16": {
+   "who": "narrator",
+   "text": "Ili kupata yambwa, uliza swali. Kwa watu na wanyama, kiima kinajibu {de:wer sieht?}, na yambwa inajibu {de:wen sieht er?}. Kwa Kiswahili yote mawili ni nani, lakini Kijerumani kina maneno mawili tofauti!",
+   "audio": "audio/e16.mp3",
+   "hash": "4394d8e1e75acd1d"
+  },
+  "m08": {
+   "who": "max",
+   "text": "Wen sieht der Hund? Mich!",
+   "audio": "audio/m08.mp3",
+   "hash": "dfd6d3698ed854a3",
+   "gloss": "Mbwa anamwona nani? Mimi!"
+  },
+  "e17": {
+   "who": "narrator",
+   "text": "Kwa vitu, kuna neno moja tu la swali, nalo ni lilelile kwa kiima na kwa yambwa. Tumwulize Max.",
+   "audio": "audio/e17.mp3",
+   "hash": "c6c8d5f494ab9f7c"
+  },
+  "m09": {
+   "who": "max",
+   "text": "Was hat der Hund? {a:Den Ball}!",
+   "audio": "audio/m09.mp3",
+   "hash": "69b90103f72c557f",
+   "gloss": "Mbwa ana nini? Mpira!"
+  },
+  "e18": {
+   "who": "narrator",
+   "text": "{de:Was hat der Hund?} Mbwa ana nini? {de:Den Ball}. Ni kitu, kwa hiyo swali ni nini, na kibainishi kinakuambia kuwa ni yambwa.",
+   "audio": "audio/e18.mp3",
+   "hash": "2d00d2fef6b9eca6"
+  },
+  "t03": {
+   "who": "narrator",
+   "text": "Makosa mawili ya kawaida. {de:Ich habe ein Hund}? Hapana! Mbwa ni wa kiume, kwa hiyo ni {de:Ich habe einen Hund}. Na {de:Ich sehe der Ball}? Hapana: {de:Ich sehe den Ball}!",
+   "audio": "audio/t03.mp3",
+   "hash": "e725909c7a357125"
+  },
+  "m10": {
+   "who": "max",
+   "text": "Ich habe {a:einen Hund}!",
+   "audio": "audio/m10.mp3",
+   "hash": "b81a8dc644aca95c",
+   "gloss": "Nina mbwa!"
+  },
+  "t04": {
+   "who": "narrator",
+   "text": "Na hili hapa ni dokezo la ziada: baada ya {de:es gibt}, yaani kuna, daima tumia Akkusativ. Katika kijiji hiki, {de:es gibt einen Bäcker}, {de:einen Bach} na {de:einen Hund}: mwokaji, kijito na mbwa. Lakini hakuna tembo: {de:keinen Elefanten}!",
+   "audio": "audio/t04.mp3",
+   "hash": "227f88d406cf3cdf"
+  },
+  "e19": {
+   "who": "narrator",
+   "text": "Tufunge. Moja: yambwa inakuwa katika Akkusativ. Mbili: maneno ya kiume pekee ndiyo yanabadilika, {de:der wird den}, {de:ein wird einen}. Tatu: kibainishi, si mpangilio wa maneno, ndicho kinachoonyesha nani anafanya nini. Na nne: jifunze kila nomino pamoja na kibainishi chake.",
+   "audio": "audio/e19.mp3",
+   "hash": "87753abf66c0a38d"
+  },
+  "e20": {
+   "who": "narrator",
+   "text": "Unakumbuka ninamwona kutoka mwanzo? Sasa unajua toleo la Kijerumani pia: {de:Ich nehme einen Kaffee}, {de:Ich suche den Schlüssel}. Utaanza kusikia Akkusativ kila mahali!",
+   "audio": "audio/e20.mp3",
+   "hash": "f0e4bf684f01e0a2"
+  },
+  "t05": {
+   "who": "narrator",
+   "text": "Sasa ni zamu yako! Bonyeza Cheza pamoja na uwachezeshe wanyama. Chini kwenye sura, katika Jizoeze, utapata mazoezi zaidi, na Upya inakupa sentensi mpya kila mara. Na kwenye kamusi, unaweza kujifunza kila nomino pamoja na kibainishi chake kwa Study as a card.",
+   "audio": "audio/t05.mp3",
+   "hash": "caef7f7fa5183dc8"
+  },
+  "p01": {
+   "who": "max",
+   "text": "Jetzt du! Die Tiere machen genau, was dein Satz sagt.",
+   "audio": "audio/p01.mp3",
+   "hash": "c0030c97df547368",
+   "gloss": "Zamu yako! Wanyama watafanya hasa kile sentensi yako inachosema."
+  },
+  "p02": {
+   "who": "max",
+   "text": "Ich packe meinen Rucksack. Hilfst du mir?",
+   "audio": "audio/p02.mp3",
+   "hash": "015a723df0e47778",
+   "gloss": "Ninapakia begi langu. Utanisaidia?"
+  },
+  "p03": {
+   "who": "max",
+   "text": "Hast du keinen Kalender?",
+   "audio": "audio/p03.mp3",
+   "hash": "05001c053c78357a",
+   "gloss": "Huna kalenda?"
+  },
+  "p04": {
+   "who": "max",
+   "text": "Hast du keine Brille?",
+   "audio": "audio/p04.mp3",
+   "hash": "79e7cad3b2b4506e",
+   "gloss": "Huna miwani?"
+  },
+  "p05": {
+   "who": "max",
+   "text": "Hast du kein Wörterbuch?",
+   "audio": "audio/p05.mp3",
+   "hash": "40710f863e3fc2da",
+   "gloss": "Huna kamusi?"
+  },
+  "p06": {
+   "who": "max",
+   "text": "Danke! Das war super!",
+   "audio": "audio/p06.mp3",
+   "hash": "ece90008df5fcbab",
+   "gloss": "Asante! Ilikuwa safi sana!"
+  },
+  "r01": {
+   "who": "max",
+   "text": "Super!",
+   "audio": "audio/r01.mp3",
+   "hash": "07dc6ac8262f1d3b",
+   "gloss": "Safi sana!"
+  },
+  "r02": {
+   "who": "max",
+   "text": "Genau!",
+   "audio": "audio/r02.mp3",
+   "hash": "2e168802900fc55c",
+   "gloss": "Kabisa!"
+  },
+  "r03": {
+   "who": "max",
+   "text": "Ha! Das ist lustig – aber falsch!",
+   "audio": "audio/r03.mp3",
+   "hash": "db9a32e1528ccbb1",
+   "gloss": "Ha! Inachekesha – lakini si sahihi!"
+  },
+  "r04": {
+   "who": "max",
+   "text": "Hm?",
+   "audio": "audio/r04.mp3",
+   "hash": "593f572d8f2a57d1",
+   "gloss": "Hm?"
+  }
+ },
+ "strips": {
+  "s1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "sehe",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "s2": [
+   [
+    "Max",
+    "n"
+   ],
+   [
+    "sieht",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "s3": [
+   [
+    "Der Hund",
+    "n",
+    "hund"
+   ],
+   [
+    "jagt",
+    "v"
+   ],
+   [
+    "den Ball",
+    "a",
+    "ball"
+   ]
+  ],
+  "s4": [
+   [
+    "Den Ball",
+    "a",
+    "ball"
+   ],
+   [
+    "jagt",
+    "v"
+   ],
+   [
+    "der Hund",
+    "n",
+    "hund"
+   ]
+  ],
+  "s5": [
+   [
+    "Der Ball",
+    "n",
+    "ball"
+   ],
+   [
+    "jagt",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "s6": [
+   [
+    "Wen",
+    "a"
+   ],
+   [
+    "sieht",
+    "v"
+   ],
+   [
+    "der Hund",
+    "n",
+    "hund"
+   ]
+  ],
+  "s7": [
+   [
+    "Was",
+    "a"
+   ],
+   [
+    "hat",
+    "v"
+   ],
+   [
+    "der Hund",
+    "n",
+    "hund"
+   ]
+  ],
+  "en1": [
+   [
+    "Ni-",
+    "n",
+    "I"
+   ],
+   [
+    "-na-",
+    "x"
+   ],
+   [
+    "-mw-",
+    "a",
+    "him"
+   ],
+   [
+    "-ona",
+    "v"
+   ]
+  ],
+  "en2": [
+   [
+    "Mbwa",
+    "n",
+    "hund"
+   ],
+   [
+    "anafukuza",
+    "v"
+   ],
+   [
+    "mpira",
+    "a",
+    "ball"
+   ]
+  ],
+  "en3": [
+   [
+    "Mpira",
+    "n",
+    "ball"
+   ],
+   [
+    "unamfukuza",
+    "v"
+   ],
+   [
+    "mbwa",
+    "a",
+    "hund"
+   ]
+  ],
+  "x1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "rufe",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "x2": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "suche",
+    "v"
+   ],
+   [
+    "die Katze",
+    "a",
+    "katze"
+   ]
+  ],
+  "x3": [
+   [
+    "Jetzt",
+    "x"
+   ],
+   [
+    "werfe",
+    "v"
+   ],
+   [
+    "ich",
+    "n"
+   ],
+   [
+    "den Ball",
+    "a",
+    "ball"
+   ]
+  ],
+  "x4": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "habe",
+    "v"
+   ],
+   [
+    "einen Hund",
+    "a",
+    "hund"
+   ]
+  ]
+ },
+ "boards": {
+  "e01": {
+   "title": "Leo: Akkusativ",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Akkusativ",
+       "c": "a",
+       "at": "Akkusativ"
+      },
+      {
+       "t": "tayari kwa Kiswahili",
+       "at": "Kiswahili"
+      }
+     ]
+    }
+   ]
+  },
+  "e02": {
+   "title": "Unaifahamu tayari",
+   "items": [
+    {
+     "strip": "en1",
+     "steps": [
+      {
+       "at": "ni mimi ninayeona",
+       "mark": "I",
+       "label": "anayeona"
+      },
+      {
+       "at": "ni yule anayeonwa",
+       "mark": "him",
+       "label": "anayeonwa"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "yeye → {a:-mw-}",
+       "at": "kinachoonyesha yambwa"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "der Hund → {a:den Hund}",
+       "at": "der Hund"
+      }
+     ]
+    },
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "anayeonwa",
+       "mark": "hund",
+       "label": "yambwa"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "Nani anafanya nini?",
+   "items": [
+    {
+     "strip": "en2",
+     "steps": [
+      {
+       "at": "Mbwa anafukuza",
+       "mark": "hund",
+       "label": "wa kwanza = anatenda"
+      }
+     ]
+    },
+    {
+     "strip": "en3",
+     "steps": [
+      {
+       "at": "mpira unamfukuza",
+       "mark": "ball",
+       "label": "wa kwanza = anatenda"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "items": [
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "Nani anaona",
+       "mark": "Max",
+       "label": "nani? · kiima"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "items": [
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": 0,
+       "mark": "Max",
+       "label": "kiima"
+      },
+      {
+       "at": "Max anamwona nani",
+       "mark": "hund",
+       "label": "nani? · yambwa"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "der Hund → {a:den Hund}",
+       "at": "Sikiliza"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "Akkusativ: kiume pekee",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "der",
+        "→ {a:den}"
+       ],
+       "at": "der Hund"
+      },
+      {
+       "c": [
+        "das",
+        "inabaki das"
+       ],
+       "at": "das Lamm"
+      },
+      {
+       "c": [
+        "die",
+        "inabaki die"
+       ],
+       "at": "die Katze"
+      },
+      {
+       "c": [
+        "die (wingi)",
+        "inabaki die"
+       ],
+       "at": "die Vögel"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "Vivyo hivyo: mmoja, hakuna, wangu",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ein",
+        "→ {a:einen}"
+       ],
+       "at": "ein Hund"
+      },
+      {
+       "c": [
+        "kein",
+        "→ {a:keinen}"
+       ],
+       "at": "kein Hund"
+      },
+      {
+       "c": [
+        "mein",
+        "→ {a:meinen}"
+       ],
+       "at": "mein Hund"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "Kila siku",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Ich nehme {a:einen Kaffee}.",
+       "at": "mkahawa"
+      },
+      {
+       "t": "Ich habe {a:keinen Hund}.",
+       "at": "marafiki"
+      },
+      {
+       "t": "Ich suche {a:meinen Schlüssel}!",
+       "at": "nyumbani"
+      }
+     ]
+    }
+   ]
+  },
+  "t01": {
+   "title": "Kukumbuka: n",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "de{a:n}",
+       "c": "a",
+       "at": "den"
+      },
+      {
+       "t": "eine{a:n}",
+       "c": "a",
+       "at": "einen"
+      },
+      {
+       "t": "keine{a:n}",
+       "c": "a",
+       "at": "keinen"
+      },
+      {
+       "t": "meine{a:n}",
+       "c": "a",
+       "at": "meinen"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "das · die: vinabaki",
+       "at": "Vibainishi vingine"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "kiume",
+        "der Hund → {a:den Hund}"
+       ],
+       "at": "wa kiume"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "kike",
+        "die Katze → {a:die Katze}"
+       ],
+       "at": "wa kike"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "kiume",
+        "der Ball → {a:den Ball}"
+       ],
+       "at": "wa kiume"
+      }
+     ]
+    }
+   ]
+  },
+  "t02": {
+   "title": "Dokezo",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{n:der} Hund",
+       "at": "der Hund"
+      },
+      {
+       "t": "die Katze",
+       "at": "die Katze"
+      },
+      {
+       "t": "das Lamm",
+       "at": "das Lamm"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "der → {a:den}",
+       "at": "mara moja"
+      }
+     ]
+    }
+   ]
+  },
+  "t03": {
+   "title": "Makosa ya kawaida",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "Ich habe {e:ein} Hund."
+       ],
+       "at": "ein Hund"
+      },
+      {
+       "c": [
+        "✓",
+        "Ich habe {a:einen Hund}."
+       ],
+       "at": "einen Hund"
+      },
+      {
+       "c": [
+        "✗",
+        "Ich sehe {e:der} Ball."
+       ],
+       "at": "der Ball"
+      },
+      {
+       "c": [
+        "✓",
+        "Ich sehe {a:den Ball}."
+       ],
+       "at": "den Ball"
+      }
+     ]
+    }
+   ]
+  },
+  "t04": {
+   "title": "Dokezo la ziada: es gibt",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Es gibt {a:einen Bäcker}.",
+       "at": "Bäcker"
+      },
+      {
+       "t": "{a:einen Bach}",
+       "at": "Bach"
+      },
+      {
+       "t": "{a:einen Hund}",
+       "at": "einen Hund"
+      },
+      {
+       "t": "… {a:keinen Elefanten}!",
+       "at": "Elefanten"
+      }
+     ]
+    }
+   ]
+  },
+  "t05": {
+   "title": "Endelea kujizoeza",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Cheza pamoja",
+       "at": "Cheza pamoja"
+      },
+      {
+       "t": "Jizoeze · Upya",
+       "at": "Jizoeze"
+      },
+      {
+       "t": "Kamusi · Study as a card",
+       "at": "Study as a card"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "items": [
+    {
+     "strip": "s3",
+     "steps": [
+      {
+       "at": "Der Hund",
+       "mark": "hund",
+       "label": "kiima"
+      },
+      {
+       "at": "den Ball",
+       "mark": "ball",
+       "label": "yambwa"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "items": [
+    {
+     "strip": "s4",
+     "steps": [
+      {
+       "at": "yambwa kwanza",
+       "mark": "ball",
+       "label": "yambwa · kwanza"
+      },
+      {
+       "at": "bado mbwa ndiye",
+       "mark": "hund",
+       "label": "kiima · anafukuza"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "items": [
+    {
+     "strip": "s5",
+     "steps": [
+      {
+       "at": "Der Ball",
+       "mark": "ball",
+       "label": "kiima"
+      },
+      {
+       "at": "den Hund",
+       "mark": "hund",
+       "label": "yambwa"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Kibainishi kinaonyesha nani anafukuza",
+   "items": [
+    {
+     "strip": "s3",
+     "steps": [
+      {
+       "at": "kibainishi",
+       "mark": "hund",
+       "label": "der = kiima"
+      }
+     ]
+    },
+    {
+     "strip": "s4",
+     "steps": [
+      {
+       "at": "si mpangilio wa maneno",
+       "mark": "hund",
+       "label": "der = kiima"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Wer? = nani → kiima",
+       "at": "wer sieht",
+       "c": "n"
+      },
+      {
+       "t": "Wen? = nani → yambwa",
+       "at": "wen sieht",
+       "c": "a"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Wer? → kiima",
+       "c": "n"
+      },
+      {
+       "t": "Wen? → yambwa",
+       "c": "a"
+      },
+      {
+       "t": "Was? → kitu",
+       "at": "neno moja tu la swali"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "items": [
+    {
+     "strip": "s7",
+     "steps": [
+      {
+       "at": "Was hat",
+       "mark": "Was",
+       "label": "nini? · kitu"
+      },
+      {
+       "at": "kibainishi",
+       "mark": "hund",
+       "label": "kiima"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "title": "Muhtasari",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "yambwa → {a:Akkusativ}"
+       ],
+       "at": "Moja"
+      },
+      {
+       "c": [
+        "2",
+        "kiume pekee: der → {a:den} · ein → {a:einen}"
+       ],
+       "at": "Mbili"
+      },
+      {
+       "c": [
+        "3",
+        "kibainishi kinaonyesha nani anafanya nini"
+       ],
+       "at": "Tatu"
+      },
+      {
+       "c": [
+        "4",
+        "jifunza nomino na kibainishi: der Hund"
+       ],
+       "at": "Na nne"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "yeye → {a:-mw-}",
+       "at": "ninamwona"
+      },
+      {
+       "t": "der → {a:den}",
+       "at": "toleo la Kijerumani"
+      }
+     ]
+    },
+    {
+     "cards": [
+      {
+       "pic": "kaffee",
+       "t": "Ich nehme {a:einen Kaffee}.",
+       "at": "Ich nehme"
+      },
+      {
+       "pic": "schluessel",
+       "t": "Ich suche {a:den Schlüssel}.",
+       "at": "Ich suche"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "acts": [
+  {
+   "name": "Mada ya leo",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": false
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": false
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.1
+      ]
+     },
+     {
+      "face": {
+       "max": "happy"
+      }
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "max": "point"
+      }
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "max"
+      ]
+     },
+     {
+      "ring": {
+       "dog": "a"
+      }
+     },
+     {
+      "hop": "dog"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "ringsOff": true
+     },
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Nani anamwona nani?",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": false
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": false
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.6
+      ]
+     },
+     {
+      "place": {
+       "dog": {
+        "x": 3.4,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "walk": {
+       "dog": -0.95
+      }
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "hop": "dog"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "face": {
+       "max": "surprised"
+      }
+     },
+     {
+      "wait": 0.5
+     }
+    ],
+    [
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "max": "point"
+      }
+     },
+     {
+      "ring": {
+       "max": "n",
+       "dog": "a"
+      }
+     },
+     {
+      "line": {
+       "id": "m01",
+       "strip": "s1",
+       "who": "max",
+       "clamp": false
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "max": "happy"
+      }
+     },
+     {
+      "bubble": {
+       "strip": "s2",
+       "clamp": false
+      }
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "say": "e07"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Kiume pekee",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": false
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     },
+     {
+      "lamps": true
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "max": "point"
+      }
+     },
+     {
+      "hop": "dog"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "lamp": 0
+     },
+     {
+      "say": {
+       "id": "m02",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "cam": [
+       -6.3,
+       1,
+       1.2
+      ]
+     },
+     {
+      "wait": 1.2
+     }
+    ],
+    [
+     {
+      "set": {
+       "lambHop": 1
+      }
+     },
+     {
+      "lamp": 1
+     },
+     {
+      "say": {
+       "id": "m03",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "cam": [
+       -1.3,
+       1,
+       1
+      ]
+     },
+     {
+      "wait": 1
+     }
+    ],
+    [
+     {
+      "place": {
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "lamp": 2
+     },
+     {
+      "say": {
+       "id": "m04",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "birds": {
+       "on": true,
+       "x": -1.3,
+       "y": 2
+      }
+     },
+     {
+      "lamp": 3
+     },
+     {
+      "say": {
+       "id": "m05",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "wait": 0.8
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "lamps": false
+     },
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "say": "t01"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Siku ya Max",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": false
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     },
+     {
+      "trig": {
+       "max": "wave"
+      }
+     },
+     {
+      "line": {
+       "id": "m11",
+       "strip": "x1",
+       "who": "max",
+       "clamp": false
+      }
+     }
+    ],
+    [
+     {
+      "mood": {
+       "dog": "happy"
+      }
+     },
+     {
+      "run": {
+       "dog": -1.8
+      }
+     },
+     {
+      "ring": {
+       "max": "n",
+       "dog": "a"
+      }
+     },
+     {
+      "say": "e21"
+     }
+    ],
+    [
+     {
+      "ringsOff": true
+     },
+     {
+      "bubble": false
+     },
+     {
+      "turn": {
+       "dog": true
+      }
+     },
+     {
+      "place": {
+       "cat": {
+        "x": -5.6,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "walk": {
+       "cat": -3.25
+      }
+     },
+     {
+      "trig": {
+       "max": "think"
+      }
+     },
+     {
+      "line": {
+       "id": "m12",
+       "strip": "x2",
+       "who": "max",
+       "clamp": false
+      }
+     }
+    ],
+    [
+     {
+      "ring": {
+       "max": "n",
+       "cat": "a"
+      }
+     },
+     {
+      "say": "e22"
+     }
+    ],
+    [
+     {
+      "ringsOff": true
+     },
+     {
+      "bubble": false
+     },
+     {
+      "trig": {
+       "max": "point"
+      }
+     },
+     {
+      "line": {
+       "id": "m13",
+       "strip": "x3",
+       "who": "max",
+       "clamp": false
+      }
+     }
+    ],
+    [
+     {
+      "ring": {
+       "dog": "n",
+       "ball": "a"
+      }
+     },
+     {
+      "chase": {
+       "by": "dog",
+       "after": "ball",
+       "to": 3.1,
+       "camOut": 0.9,
+       "camBack": -1.3
+      }
+     },
+     {
+      "say": "e23"
+     }
+    ],
+    [
+     {
+      "ringsOff": true
+     },
+     {
+      "walk": {
+       "dog": -0.95,
+       "ball": -0.15,
+       "cat": -3.25
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Nani anamfukuza nani?",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     },
+     {
+      "place": {
+       "ball": {
+        "x": -1.95,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "trig": {
+       "max": "point"
+      }
+     },
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "say": "m06"
+     }
+    ],
+    [
+     {
+      "walk": {
+       "ball": -0.15
+      }
+     },
+     {
+      "wait": 0.6
+     }
+    ],
+    [
+     {
+      "face": {
+       "max": "happy"
+      }
+     },
+     {
+      "ring": {
+       "dog": "n",
+       "ball": "a"
+      }
+     },
+     {
+      "chase": {
+       "by": "dog",
+       "after": "ball",
+       "to": 3.1,
+       "camOut": 0.9,
+       "camBack": -1.3
+      }
+     },
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "chase": {
+       "by": "dog",
+       "after": "ball",
+       "to": 3.1,
+       "camOut": 0.9,
+       "camBack": -1.3
+      }
+     },
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "ring": {
+       "ball": "n",
+       "dog": "a"
+      }
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "chase": {
+       "by": "ball",
+       "after": "dog",
+       "to": 3.1,
+       "camOut": 0.9,
+       "camBack": -1.3
+      }
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "say": {
+       "id": "m07",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "max": "happy"
+      }
+     },
+     {
+      "walk": {
+       "dog": -0.95,
+       "ball": -0.15,
+       "cat": -3.25
+      }
+     }
+    ],
+    [
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "say": "t02"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Wer? Wen? Was?",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     },
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "bubble": {
+       "strip": "s6",
+       "who": "max",
+       "clamp": false
+      }
+     },
+     {
+      "ring": {
+       "dog": "n",
+       "max": "a"
+      }
+     },
+     {
+      "mood": {
+       "dog": "happy"
+      }
+     },
+     {
+      "run": {
+       "dog": -1.8
+      }
+     }
+    ],
+    [
+     {
+      "turn": {
+       "dog": true
+      }
+     },
+     {
+      "hop": "dog"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "say": "m08"
+     }
+    ],
+    [
+     {
+      "face": {
+       "max": "happy"
+      }
+     },
+     {
+      "ringsOff": true
+     },
+     {
+      "bubble": false
+     },
+     {
+      "say": "e17"
+     }
+    ],
+    [
+     {
+      "run": {
+       "dog": -0.6
+      }
+     }
+    ],
+    [
+     {
+      "turn": {
+       "dog": false
+      }
+     },
+     {
+      "hold": {
+       "dog": "ball"
+      }
+     },
+     {
+      "wait": 0.3
+     }
+    ],
+    [
+     {
+      "run": {
+       "dog": -1.8
+      }
+     }
+    ],
+    [
+     {
+      "turn": {
+       "dog": true
+      }
+     },
+     {
+      "mood": {
+       "dog": "happy"
+      }
+     },
+     {
+      "ring": {
+       "dog": "n",
+       "ball": "a"
+      }
+     },
+     {
+      "trig": {
+       "max": "point"
+      }
+     },
+     {
+      "line": {
+       "id": "m09",
+       "strip": "s7",
+       "who": "max",
+       "clamp": false
+      }
+     }
+    ],
+    [
+     {
+      "hold": {
+       "dog": null
+      }
+     },
+     {
+      "place": {
+       "ball": {
+        "x": -2.1
+       }
+      }
+     },
+     {
+      "say": "e18"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Makosa ya kawaida",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     },
+     {
+      "say": "t03"
+     }
+    ],
+    [
+     {
+      "mood": {
+       "dog": "happy"
+      }
+     },
+     {
+      "run": {
+       "dog": -1.8
+      }
+     },
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "ring": {
+       "max": "n",
+       "dog": "a"
+      }
+     },
+     {
+      "line": {
+       "id": "m10",
+       "strip": "x4",
+       "who": "max",
+       "clamp": false
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "max"
+      ]
+     },
+     {
+      "ringsOff": true
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Dokezo la ziada",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     }
+    ],
+    [
+     {
+      "cam": [
+       6,
+       1,
+       2.2
+      ]
+     },
+     {
+      "cues": [
+       [
+        "einen Bach",
+        {
+         "cam": [
+          1.9,
+          1,
+          0.8
+         ]
+        }
+       ],
+       [
+        "einen Hund",
+        {
+         "cam": [
+          -1.3,
+          1,
+          0.7
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "say": "t04"
+     }
+    ],
+    [
+     {
+      "wait": 0.4
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Muhtasari",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     },
+     {
+      "ring": {
+       "dog": "n",
+       "ball": "a"
+      }
+     },
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "card": "merk"
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "hop": "dog"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "mood": {
+       "dog": "happy"
+      }
+     },
+     {
+      "say": "e20"
+     }
+    ],
+    [
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "max": "wave"
+      }
+     },
+     {
+      "hop": "dog"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "say": "t05"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "max"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "dorf",
+ "cast": [
+  "max"
+ ],
+ "animals": {
+  "dog": "dog",
+  "cat": "cat",
+  "ball": "ball"
+ },
+ "cases": true,
+ "setStart": {},
+ "camStart": -1.3,
+ "filmStart": [
+  {
+   "place": {
+    "max": {
+     "x": -2.35,
+     "d": 0,
+     "left": false,
+     "show": true
+    },
+    "dog": {
+     "x": -0.95,
+     "d": 0.12,
+     "left": true,
+     "show": true
+    },
+    "cat": {
+     "x": -3.25,
+     "d": -0.2,
+     "left": false,
+     "show": false
+    },
+    "ball": {
+     "x": -0.15,
+     "d": 0.12,
+     "left": false,
+     "show": false
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "max"
+  ],
+  "start": [
+   {
+    "place": {
+     "max": {
+      "x": -2.35,
+      "d": 0,
+      "left": false,
+      "show": true
+     },
+     "dog": {
+      "x": -0.95,
+      "d": 0.12,
+      "left": true,
+      "show": true
+     },
+     "cat": {
+      "x": -3.25,
+      "d": -0.2,
+      "left": false,
+      "show": true
+     },
+     "ball": {
+      "x": -0.15,
+      "d": 0.12,
+      "left": false,
+      "show": true
+     }
+    }
+   },
+   {
+    "cam": [
+     -1.7,
+     1,
+     0.8
+    ]
+   }
+  ],
+  "parts": {
+   "regie": {
+    "intro": "p01"
+   },
+   "choice": {
+    "start": [
+     {
+      "place": {
+       "ball": {
+        "x": -0.15,
+        "show": false
+       }
+      }
+     },
+     {
+      "pack": {
+       "x": -1.55,
+       "d": 0.35
+      }
+     },
+     {
+      "trig": {
+       "max": "point"
+      }
+     }
+    ],
+    "intro": "p02",
+    "thingAt": {
+     "x": -1.55,
+     "d": 0.35
+    }
+   },
+   "type": {
+    "start": [
+     {
+      "pack": null
+     }
+    ]
+   }
+  },
+  "act": {
+   "camBack": -1.7,
+   "wrong": "r04",
+   "oops": "r03",
+   "home": {
+    "max": -2.35,
+    "dog": -0.95,
+    "ball": -0.15,
+    "cat": -3.25,
+    "pack": -1.55
+   }
+  },
+  "right": {
+   "regie": {
+    "laugh": [
+     "max"
+    ],
+    "hop": "dog",
+    "say": [
+     "r02"
+    ],
+    "hold": 0.6
+   },
+   "*": {
+    "laugh": [
+     "max"
+    ],
+    "hop": "dog",
+    "say": [
+     "r01"
+    ],
+    "hold": 0.6
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "max",
+    "say": [
+     "r04"
+    ]
+   }
+  },
+  "end": [
+   {
+    "pack": null
+   },
+   {
+    "face": {
+     "max": "laugh"
+    }
+   },
+   {
+    "hop": "dog"
+   },
+   {
+    "sfx": "bark"
+   },
+   {
+    "say": "p06"
+   }
+  ]
+ },
+ "lang": "sw"
+}

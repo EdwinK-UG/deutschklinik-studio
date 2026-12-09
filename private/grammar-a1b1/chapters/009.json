@@ -1,0 +1,1398 @@
+{
+ "n": 9,
+ "level": "A1",
+ "title": "Imperativ: Bitten, Ratschläge, Aufforderungen",
+ "kicker": "Komm! Kommt! Kommen Sie!",
+ "intro": "Mit dem Imperativ bittest du jemanden um etwas, gibst einen Rat oder sagst, was jemand tun soll. Es gibt drei Formen: für <b>du</b>, für <b>ihr</b> und für <b>Sie</b>. Mit <b>bitte</b>, <b>doch</b> oder <b>mal</b> klingt er freundlicher.",
+ "hero": "{v:Hilf} mir bitte!",
+ "lemmas": {
+  "Hilf": "helfen",
+  "Komm": "kommen",
+  "Kommt": "kommen",
+  "Hört": "hören",
+  "Gib": "geben",
+  "Fahr": "fahren",
+  "Sei": "sein",
+  "Seid": "sein",
+  "Seien": "sein",
+  "Ruf": "anrufen",
+  "Warte": "warten",
+  "Nehmen": "nehmen",
+  "Nimm": "nehmen",
+  "Nehmt": "nehmen",
+  "Hab": "haben",
+  "Bring": "mitbringen"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Vom Präsens zum Imperativ",
+   "head": [
+    "Person",
+    "Präsens",
+    "So geht's",
+    "Imperativ"
+   ],
+   "rows": [
+    [
+     "du",
+     "du komm{e:st}",
+     "du und -st weg",
+     "{v:Komm}!"
+    ],
+    [
+     "ihr",
+     "ihr kommt",
+     "ihr weg",
+     "{v:Kommt}!"
+    ],
+    [
+     "Sie",
+     "Sie kommen",
+     "Verb und Sie tauschen",
+     "{v:Kommen} Sie!"
+    ]
+   ],
+   "foot": "Bei <b>du</b> und <b>ihr</b> hat der Imperativ <b>kein Subjekt</b> – man weiß ja, wen man anspricht. Bei <b>Sie</b> bleibt das Pronomen, es steht direkt hinter dem Verb. Das Verb steht immer auf <b>Position 1</b>."
+  },
+  {
+   "type": "dialog",
+   "title": "Eine Situation – drei Formen",
+   "lines": [
+    [
+     "Gastgeber zu Frau Weber",
+     "{v:Nehmen} Sie doch noch etwas Salat, Frau Weber!"
+    ],
+    [
+     "Gastgeber zu seiner Tochter",
+     "Amara, {v:nimm} dir doch auch Salat!"
+    ],
+    [
+     "Gastgeber zu den Kindern",
+     "Kinder, {v:nehmt} euch Brot dazu!"
+    ]
+   ],
+   "foot": "Wen sprichst du an? Eine Person, die du siezt → Sie-Form. Eine Person, die du duzt → du-Form. Mehrere Personen, die du duzt → ihr-Form."
+  },
+  {
+   "type": "grid",
+   "title": "Die Formen im Überblick",
+   "head": [
+    "Verbtyp",
+    "Infinitiv",
+    "Sie (formell)",
+    "du (informell)",
+    "ihr (informell)"
+   ],
+   "rows": [
+    [
+     "normale Verben",
+     "trinken",
+     "trinken Sie",
+     "trink",
+     "trinkt"
+    ],
+    [
+     "Stamm auf -t/-d",
+     "warten",
+     "warten Sie",
+     "warte",
+     "wartet"
+    ],
+    [
+     "e → i / ie",
+     "helfen",
+     "helfen Sie",
+     "hilf",
+     "helft"
+    ],
+    [
+     "a → ä (kein Umlaut!)",
+     "schlafen",
+     "schlafen Sie",
+     "schlaf",
+     "schlaft"
+    ],
+    [
+     "trennbare Verben",
+     "an|rufen",
+     "rufen Sie … an",
+     "ruf … an",
+     "ruft … an"
+    ],
+    [
+     "sein",
+     "sein",
+     "seien Sie",
+     "sei",
+     "seid"
+    ],
+    [
+     "haben",
+     "haben",
+     "haben Sie",
+     "hab",
+     "habt"
+    ]
+   ],
+   "hl": [
+    3,
+    5,
+    6
+   ],
+   "foot": "Bei der du-Form darfst du oft ein <b>-e</b> anhängen: Trink! oder Trinke! – beides ist richtig, ohne -e ist es häufiger. Bei Verben mit e → i gibt es <b>nie</b> ein -e: hilf, nimm, lies, gib. Bei Verben mit Stamm auf -t/-d braucht die du-Form das -e: warte, arbeite, finde."
+  },
+  {
+   "type": "note",
+   "title": "Achtung: Umlaut fällt weg",
+   "text": "du fährst → {v:Fahr}! · du schläfst → {v:Schlaf}! · du läufst → {v:Lauf}! Der Vokalwechsel e → i bleibt aber: du nimmst → {v:Nimm}! · du siehst → {v:Sieh}!"
+  },
+  {
+   "type": "cards",
+   "title": "Freundlicher mit bitte, doch und mal",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "bitte",
+     "k": "ok",
+     "icon": "heart-handshake",
+     "p": "macht jeden Imperativ höflicher. bitte steht am Anfang oder nach dem Verb (bei Sie nach Sie).",
+     "ex": "Bitte {v:warten} Sie hier! · {v:Warten} Sie bitte hier!"
+    },
+    {
+     "t": "doch",
+     "k": "d",
+     "icon": "message-circle",
+     "p": "klingt wie ein Tipp oder eine freundliche Einladung: Mach das doch!",
+     "ex": "{v:Setz} dich doch! · {v:Probiert} doch mal den Kuchen!"
+    },
+    {
+     "t": "mal",
+     "k": "a",
+     "icon": "clock",
+     "p": "macht eine Bitte kurz und locker – oft zusammen mit doch.",
+     "ex": "{v:Gib} mir mal den Zucker! · {v:Hör} doch mal zu!"
+    }
+   ]
+  },
+  {
+   "type": "merk",
+   "text": "du-Form: Präsens ohne du und ohne -st: du komm{e:st} → {v:Komm}! · ihr-Form: wie das Präsens ohne ihr · Sie-Form: Verb + Sie."
+  },
+  {
+   "type": "note",
+   "title": "Häufige Frage: Warum hat „Komm!“ kein Subjekt?",
+   "text": "Es gibt keins. Bei du und ihr fällt das Pronomen im Imperativ weg. Die Person ist klar, weil du sie direkt ansprichst – oft mit Namen: Lena, {v:komm}! Kinder, {v:kommt}! Nur bei Sie bleibt das Pronomen: {v:Kommen} Sie!"
+  }
+ ],
+ "examples": [
+  "{v:Komm} bitte pünktlich!",
+  "{v:Hört} gut {t:zu}!",
+  "{v:Nehmen} Sie bitte Platz.",
+  "{v:Gib} mir mal das Salz.",
+  "{v:Fahr} vorsichtig!",
+  "{v:Sei} nicht traurig!",
+  "{v:Ruf} mich doch morgen {t:an}!",
+  "{v:Seien} Sie bitte leise."
+ ],
+ "exercises": [
+  {
+   "id": "u1",
+   "type": "fill",
+   "title": "Drei Formen",
+   "instr": "Schreib die Imperativformen für Sie, du und ihr. Bei trennbaren Verben schreib das Präfix mit.",
+   "source": {
+    "chapter": 9,
+    "exercise": "1"
+   },
+   "note": "ex1: 19 Verben × 3 Formen = 57 Lücken (Buch: 5 Gruppen mit 3+3+4+5+4 Verben). Gruppen: normale Verben (6, inkl. warten), trennbar (4), e→i (5), sein/haben/a→ä (4). du-Form mit/ohne -e akzeptiert, außer bei e→i und -t/-d.",
+   "items": [
+    "(trinken) Sie: [[Trinken Sie]]! · du: [[Trink|Trinke]]! · ihr: [[Trinkt]]!",
+    "(lachen) Sie: [[Lachen Sie]]! · du: [[Lach|Lache]]! · ihr: [[Lacht]]!",
+    "(bleiben) Sie: [[Bleiben Sie]]! · du: [[Bleib|Bleibe]]! · ihr: [[Bleibt]]!",
+    "(suchen) Sie: [[Suchen Sie]]! · du: [[Such|Suche]]! · ihr: [[Sucht]]!",
+    "(zeigen) Sie: [[Zeigen Sie]]! · du: [[Zeig|Zeige]]! · ihr: [[Zeigt]]!",
+    "(warten) Sie: [[Warten Sie]]! · du: [[Warte]]! · ihr: [[Wartet]]!",
+    "(auf|stehen) Sie: [[Stehen Sie auf]]! · du: [[Steh auf|Stehe auf]]! · ihr: [[Steht auf]]!",
+    "(an|fangen) Sie: [[Fangen Sie an]]! · du: [[Fang an|Fange an]]! · ihr: [[Fangt an]]!",
+    "(zu|machen) Sie: [[Machen Sie zu]]! · du: [[Mach zu|Mache zu]]! · ihr: [[Macht zu]]!",
+    "(ein|steigen) Sie: [[Steigen Sie ein]]! · du: [[Steig ein|Steige ein]]! · ihr: [[Steigt ein]]!",
+    "(helfen) Sie: [[Helfen Sie]]! · du: [[Hilf]]! · ihr: [[Helft]]!",
+    "(vergessen) Sie: [[Vergessen Sie]]! · du: [[Vergiss]]! · ihr: [[Vergesst]]!",
+    "(sehen) Sie: [[Sehen Sie]]! · du: [[Sieh]]! · ihr: [[Seht]]!",
+    "(werfen) Sie: [[Werfen Sie]]! · du: [[Wirf]]! · ihr: [[Werft]]!",
+    "(treffen) Sie: [[Treffen Sie]]! · du: [[Triff]]! · ihr: [[Trefft]]!",
+    "(sein) Sie: [[Seien Sie]]! · du: [[Sei]]! · ihr: [[Seid]]!",
+    "(haben) Sie: [[Haben Sie]]! · du: [[Hab|Habe]]! · ihr: [[Habt]]!",
+    "(schlafen) Sie: [[Schlafen Sie]]! · du: [[Schlaf|Schlafe]]! · ihr: [[Schlaft]]!",
+    "(laufen) Sie: [[Laufen Sie]]! · du: [[Lauf|Laufe]]! · ihr: [[Lauft]]!"
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "fill",
+   "title": "Trennbare Verben im Imperativ",
+   "instr": "Schreib das Verb und das Präfix in die Lücken. Wer ist gemeint? Das steht in Klammern.",
+   "source": {
+    "chapter": 9,
+    "exercise": "1"
+   },
+   "note": "Zusatz zu ex1 Gruppe 3 (trennbare Verben) in ganzen Sätzen.",
+   "items": [
+    "(anrufen, du) [[Ruf|Rufe]] mich später [[an]]!",
+    "(aufstehen, ihr) [[Steht]] bitte [[auf]]!",
+    "(mitkommen, du) [[Komm|Komme]] doch [[mit]]!",
+    "(zumachen, Sie) [[Machen]] Sie bitte die Tür [[zu]].",
+    "(einkaufen, du) [[Kauf|Kaufe]] bitte Milch [[ein]]!",
+    "(zuhören, ihr) [[Hört]] gut [[zu]]!"
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "type",
+   "title": "In der Arztpraxis: höflich bitten",
+   "instr": "Schreib höfliche Bitten im Imperativ formell (Sie). Der Satz beginnt mit Bitte.",
+   "source": {
+    "chapter": 9,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "(tief einatmen)",
+     "pre": "Bitte",
+     "end": ".",
+     "ok": [
+      "atmen Sie tief ein"
+     ],
+     "bad": [
+      "atmen Sie tief einatmen",
+      "atmen tief ein",
+      "einatmen Sie tief"
+     ],
+     "spec": "ex2 — Sie-Imperativ, trennbar"
+    },
+    {
+     "q": "(den Mund aufmachen)",
+     "pre": "Bitte",
+     "end": ".",
+     "ok": [
+      "machen Sie den Mund auf"
+     ],
+     "bad": [
+      "machen Sie auf den Mund",
+      "aufmachen Sie den Mund",
+      "mach den Mund auf"
+     ],
+     "spec": "ex2 — Sie-Imperativ, trennbar"
+    },
+    {
+     "q": "(mir ein Rezept geben)",
+     "pre": "Bitte",
+     "end": ".",
+     "ok": [
+      "geben Sie mir ein Rezept"
+     ],
+     "bad": [
+      "gib mir ein Rezept",
+      "Sie geben mir ein Rezept",
+      "geben mir Sie ein Rezept"
+     ],
+     "spec": "ex2 — Sie-Imperativ"
+    },
+    {
+     "q": "(mir die Tabletten erklären)",
+     "pre": "Bitte",
+     "end": ".",
+     "ok": [
+      "erklären Sie mir die Tabletten"
+     ],
+     "bad": [
+      "Sie erklären mir die Tabletten",
+      "erklär mir die Tabletten"
+     ],
+     "spec": "ex2 — Sie-Imperativ"
+    },
+    {
+     "q": "(hier unterschreiben)",
+     "pre": "Bitte",
+     "end": ".",
+     "ok": [
+      "unterschreiben Sie hier"
+     ],
+     "bad": [
+      "schreiben Sie hier unter",
+      "Sie unterschreiben hier"
+     ],
+     "spec": "ex2 — Sie-Imperativ, untrennbares unter-"
+    },
+    {
+     "q": "(langsamer sprechen)",
+     "pre": "Bitte",
+     "end": ".",
+     "ok": [
+      "sprechen Sie langsamer"
+     ],
+     "bad": [
+      "sprich langsamer",
+      "Sie sprechen langsamer"
+     ],
+     "spec": "ex2 — Sie-Imperativ"
+    },
+    {
+     "q": "(das noch einmal sagen)",
+     "pre": "Bitte",
+     "end": ".",
+     "ok": [
+      "sagen Sie das noch einmal"
+     ],
+     "bad": [
+      "sag das noch einmal",
+      "Sie sagen das noch einmal"
+     ],
+     "spec": "ex2 — Sie-Imperativ"
+    },
+    {
+     "q": "(den Arm frei machen)",
+     "pre": "Bitte",
+     "end": ".",
+     "ok": [
+      "machen Sie den Arm frei"
+     ],
+     "bad": [
+      "machen Sie frei den Arm",
+      "Sie machen den Arm frei"
+     ],
+     "spec": "ex2 — Sie-Imperativ"
+    },
+    {
+     "q": "(mir eine Krankmeldung schreiben)",
+     "pre": "Bitte",
+     "end": ".",
+     "ok": [
+      "schreiben Sie mir eine Krankmeldung"
+     ],
+     "bad": [
+      "schreib mir eine Krankmeldung",
+      "Sie schreiben mir eine Krankmeldung"
+     ],
+     "spec": "ex2 — Sie-Imperativ"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "select",
+   "title": "Wer sagt das?",
+   "instr": "Die Ärztin, der Patient oder beide? Wähle alle Personen, die den Satz sagen können.",
+   "source": {
+    "chapter": 9,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "Bitte atmen Sie tief ein.",
+     "options": [
+      "die Ärztin",
+      "der Patient"
+     ],
+     "ok": [
+      "die Ärztin"
+     ],
+     "spec": "ex2 Zuordnung"
+    },
+    {
+     "q": "Bitte machen Sie den Mund auf.",
+     "options": [
+      "die Ärztin",
+      "der Patient"
+     ],
+     "ok": [
+      "die Ärztin"
+     ],
+     "spec": "ex2 Zuordnung"
+    },
+    {
+     "q": "Bitte geben Sie mir ein Rezept.",
+     "options": [
+      "die Ärztin",
+      "der Patient"
+     ],
+     "ok": [
+      "der Patient"
+     ],
+     "spec": "ex2 Zuordnung"
+    },
+    {
+     "q": "Bitte erklären Sie mir die Tabletten.",
+     "options": [
+      "die Ärztin",
+      "der Patient"
+     ],
+     "ok": [
+      "der Patient"
+     ],
+     "spec": "ex2 Zuordnung"
+    },
+    {
+     "q": "Bitte unterschreiben Sie hier, Herr Kaya.",
+     "options": [
+      "die Ärztin",
+      "der Patient"
+     ],
+     "ok": [
+      "die Ärztin"
+     ],
+     "spec": "ex2 Zuordnung"
+    },
+    {
+     "q": "Bitte sprechen Sie langsamer.",
+     "options": [
+      "die Ärztin",
+      "der Patient"
+     ],
+     "ok": [
+      "die Ärztin",
+      "der Patient"
+     ],
+     "spec": "ex2 Zuordnung — beide (wie wiederholen im Buch)"
+    },
+    {
+     "q": "Bitte sagen Sie das noch einmal.",
+     "options": [
+      "die Ärztin",
+      "der Patient"
+     ],
+     "ok": [
+      "die Ärztin",
+      "der Patient"
+     ],
+     "spec": "ex2 Zuordnung — beide"
+    },
+    {
+     "q": "Bitte machen Sie den Arm frei.",
+     "options": [
+      "die Ärztin",
+      "der Patient"
+     ],
+     "ok": [
+      "die Ärztin"
+     ],
+     "spec": "ex2 Zuordnung"
+    },
+    {
+     "q": "Bitte schreiben Sie mir eine Krankmeldung.",
+     "options": [
+      "die Ärztin",
+      "der Patient"
+     ],
+     "ok": [
+      "der Patient"
+     ],
+     "spec": "ex2 Zuordnung"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "select",
+   "title": "Wer ist gemeint?",
+   "instr": "Frau und Herr Yilmaz sind Gäste bei Familie Mensah. Die Mensahs siezen sie. Kofi und Lina sind die Kinder der Mensahs – sie duzt man. Wen kann der Satz meinen? Wähle alle passenden Personen.",
+   "source": {
+    "chapter": 9,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "q": "Wartet bitte kurz draußen.",
+     "options": [
+      "Frau Yilmaz",
+      "Frau und Herr Yilmaz",
+      "Kofi und Lina",
+      "Kofi"
+     ],
+     "ok": [
+      "Kofi und Lina"
+     ],
+     "spec": "ex3.1 — ihr-Form"
+    },
+    {
+     "q": "Setzen Sie sich bitte.",
+     "options": [
+      "Frau Yilmaz",
+      "Frau und Herr Yilmaz",
+      "Kofi und Lina",
+      "Kofi"
+     ],
+     "ok": [
+      "Frau Yilmaz",
+      "Frau und Herr Yilmaz"
+     ],
+     "spec": "ex3.2 — Sie-Form: Singular und Plural"
+    },
+    {
+     "q": "Trinkt doch noch einen Saft.",
+     "options": [
+      "Frau Yilmaz",
+      "Frau und Herr Yilmaz",
+      "Kofi und Lina",
+      "Kofi"
+     ],
+     "ok": [
+      "Kofi und Lina"
+     ],
+     "spec": "ex3.3 — ihr-Form"
+    },
+    {
+     "q": "Reich mir mal das Brot.",
+     "options": [
+      "Frau Yilmaz",
+      "Frau und Herr Yilmaz",
+      "Kofi und Lina",
+      "Kofi"
+     ],
+     "ok": [
+      "Kofi"
+     ],
+     "spec": "ex3.4 — du-Form"
+    },
+    {
+     "q": "Sei doch nicht so traurig.",
+     "options": [
+      "Frau Yilmaz",
+      "Frau und Herr Yilmaz",
+      "Kofi und Lina",
+      "Kofi"
+     ],
+     "ok": [
+      "Kofi"
+     ],
+     "spec": "ex3.5 — du-Form sein"
+    },
+    {
+     "q": "Kommen Sie gut nach Hause.",
+     "options": [
+      "Frau Yilmaz",
+      "Frau und Herr Yilmaz",
+      "Kofi und Lina",
+      "Kofi"
+     ],
+     "ok": [
+      "Frau Yilmaz",
+      "Frau und Herr Yilmaz"
+     ],
+     "spec": "ex3.6 — Sie-Form"
+    },
+    {
+     "q": "Schau mal hier.",
+     "options": [
+      "Frau Yilmaz",
+      "Frau und Herr Yilmaz",
+      "Kofi und Lina",
+      "Kofi"
+     ],
+     "ok": [
+      "Kofi"
+     ],
+     "spec": "ex3.7 — du-Form mit mal"
+    },
+    {
+     "q": "Seid bitte pünktlich zum Essen da.",
+     "options": [
+      "Frau Yilmaz",
+      "Frau und Herr Yilmaz",
+      "Kofi und Lina",
+      "Kofi"
+     ],
+     "ok": [
+      "Kofi und Lina"
+     ],
+     "spec": "Zusatz — ihr-Form sein"
+    },
+    {
+     "q": "Bleiben Sie doch zum Abendessen.",
+     "options": [
+      "Frau Yilmaz",
+      "Frau und Herr Yilmaz",
+      "Kofi und Lina",
+      "Kofi"
+     ],
+     "ok": [
+      "Frau Yilmaz",
+      "Frau und Herr Yilmaz"
+     ],
+     "spec": "Zusatz — Sie-Form mit doch"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "order",
+   "title": "Sätze bauen",
+   "instr": "Im Imperativ steht das Verb auf Position 1. Ein trennbares Präfix steht am Ende.",
+   "source": {
+    "chapter": 9,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "tiles": [
+      "Kommen",
+      "Sie",
+      "bitte",
+      "herein"
+     ],
+     "end": "!",
+     "ok": [
+      "Kommen Sie bitte herein",
+      "Kommen Sie herein bitte"
+     ],
+     "spec": "Zusatz — Sie-Form, bitte nach Sie"
+    },
+    {
+     "tiles": [
+      "Ruf",
+      "mich",
+      "morgen",
+      "an"
+     ],
+     "end": "!",
+     "ok": [
+      "Ruf mich morgen an"
+     ],
+     "spec": "Zusatz — trennbar du"
+    },
+    {
+     "tiles": [
+      "Gib",
+      "mir",
+      "bitte",
+      "den Schlüssel"
+     ],
+     "end": "!",
+     "ok": [
+      "Gib mir bitte den Schlüssel",
+      "Gib mir den Schlüssel bitte"
+     ],
+     "spec": "Zusatz — bitte im Mittelfeld oder am Ende"
+    },
+    {
+     "tiles": [
+      "Mach",
+      "das Licht",
+      "aus"
+     ],
+     "end": "!",
+     "ok": [
+      "Mach das Licht aus"
+     ],
+     "spec": "Zusatz — trennbar"
+    },
+    {
+     "tiles": [
+      "Seid",
+      "bitte",
+      "leise"
+     ],
+     "end": "!",
+     "ok": [
+      "Seid bitte leise",
+      "Seid leise bitte"
+     ],
+     "spec": "Zusatz — sein ihr-Form"
+    },
+    {
+     "tiles": [
+      "Hilf",
+      "mir",
+      "doch",
+      "mal"
+     ],
+     "end": "!",
+     "ok": [
+      "Hilf mir doch mal"
+     ],
+     "spec": "Zusatz — doch mal (Reihenfolge der Partikeln)"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "type",
+   "title": "Ratschläge geben (du)",
+   "instr": "Deine Freundin klagt. Gib ihr einen Rat im Imperativ mit du. Benutze Dann … doch und die Wörter in Klammern.",
+   "source": {
+    "chapter": 9,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "„Ich bin so müde.“ (ins Bett gehen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "geh doch ins Bett",
+      "gehe doch ins Bett"
+     ],
+     "bad": [
+      "gehst doch ins Bett",
+      "geh ins Bett doch",
+      "du gehst doch ins Bett"
+     ],
+     "spec": "ex4 du — Ratschlag mit doch"
+    },
+    {
+     "q": "„Ich habe Fieber.“ (den Arzt anrufen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "ruf doch den Arzt an",
+      "rufe doch den Arzt an",
+      "ruf den Arzt doch an",
+      "rufe den Arzt doch an"
+     ],
+     "bad": [
+      "ruf doch den Arzt",
+      "anruf doch den Arzt",
+      "rufst doch den Arzt an"
+     ],
+     "spec": "ex4 du — trennbar, doch vor/nach bestimmtem Objekt"
+    },
+    {
+     "q": "„Ich komme immer zu spät.“ (früher aufstehen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "steh doch früher auf",
+      "stehe doch früher auf"
+     ],
+     "bad": [
+      "steh doch früher aufstehen",
+      "stehst doch früher auf",
+      "steh auf doch früher"
+     ],
+     "spec": "ex4 du — trennbar"
+    },
+    {
+     "q": "„Ich habe Durst.“ (ein Glas Wasser trinken)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "trink doch ein Glas Wasser",
+      "trinke doch ein Glas Wasser"
+     ],
+     "bad": [
+      "trinkst doch ein Glas Wasser",
+      "trink ein Glas Wasser doch"
+     ],
+     "spec": "ex4 du"
+    },
+    {
+     "q": "„Ich kann mich nicht mehr konzentrieren.“ (eine Pause machen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "mach doch eine Pause",
+      "mache doch eine Pause"
+     ],
+     "bad": [
+      "machst doch eine Pause",
+      "mach eine Pause doch"
+     ],
+     "spec": "ex4 du"
+    },
+    {
+     "q": "„Mir ist kalt.“ (einen Pullover anziehen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "zieh doch einen Pullover an",
+      "ziehe doch einen Pullover an"
+     ],
+     "bad": [
+      "zieh doch einen Pullover",
+      "ziehst doch einen Pullover an",
+      "anzieh doch einen Pullover"
+     ],
+     "spec": "ex4 du — trennbar"
+    },
+    {
+     "q": "„Ich bin so nervös.“ (weniger Kaffee trinken)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "trink doch weniger Kaffee",
+      "trinke doch weniger Kaffee"
+     ],
+     "bad": [
+      "trinkst doch weniger Kaffee",
+      "trink weniger Kaffee doch"
+     ],
+     "spec": "ex4 du"
+    },
+    {
+     "q": "„Hier ist die Luft so schlecht.“ (das Fenster aufmachen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "mach doch das Fenster auf",
+      "mache doch das Fenster auf",
+      "mach das Fenster doch auf",
+      "mache das Fenster doch auf"
+     ],
+     "bad": [
+      "mach doch das Fenster",
+      "machst doch das Fenster auf",
+      "aufmach doch das Fenster"
+     ],
+     "spec": "ex4 du — trennbar"
+    },
+    {
+     "q": "„Bestimmt regnet es bald.“ (einen Schirm mitnehmen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "nimm doch einen Schirm mit"
+     ],
+     "bad": [
+      "nehm doch einen Schirm mit",
+      "nimmst doch einen Schirm mit",
+      "nimm doch einen Schirm"
+     ],
+     "spec": "ex4 du — e→i + trennbar"
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "type": "type",
+   "title": "Ratschläge geben (Sie)",
+   "instr": "Jetzt klagt deine Nachbarin, Frau Okafor. Gib ihr den gleichen Rat mit Sie. Benutze Dann … doch.",
+   "source": {
+    "chapter": 9,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "„Ich bin so müde.“ (ins Bett gehen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "gehen Sie doch ins Bett"
+     ],
+     "bad": [
+      "Sie gehen doch ins Bett",
+      "geh doch ins Bett",
+      "gehen doch Sie ins Bett"
+     ],
+     "spec": "ex4 Sie — Ratschlag mit doch"
+    },
+    {
+     "q": "„Ich habe Fieber.“ (den Arzt anrufen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "rufen Sie doch den Arzt an",
+      "rufen Sie den Arzt doch an"
+     ],
+     "bad": [
+      "rufen Sie doch den Arzt",
+      "Sie rufen doch den Arzt an",
+      "ruf doch den Arzt an"
+     ],
+     "spec": "ex4 Sie — trennbar"
+    },
+    {
+     "q": "„Ich komme immer zu spät.“ (früher aufstehen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "stehen Sie doch früher auf"
+     ],
+     "bad": [
+      "stehen Sie doch früher aufstehen",
+      "Sie stehen doch früher auf"
+     ],
+     "spec": "ex4 Sie — trennbar"
+    },
+    {
+     "q": "„Ich habe Durst.“ (ein Glas Wasser trinken)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "trinken Sie doch ein Glas Wasser"
+     ],
+     "bad": [
+      "Sie trinken doch ein Glas Wasser",
+      "trink doch ein Glas Wasser"
+     ],
+     "spec": "ex4 Sie"
+    },
+    {
+     "q": "„Ich kann mich nicht mehr konzentrieren.“ (eine Pause machen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "machen Sie doch eine Pause"
+     ],
+     "bad": [
+      "Sie machen doch eine Pause",
+      "mach doch eine Pause"
+     ],
+     "spec": "ex4 Sie"
+    },
+    {
+     "q": "„Mir ist kalt.“ (einen Pullover anziehen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "ziehen Sie doch einen Pullover an"
+     ],
+     "bad": [
+      "ziehen Sie doch einen Pullover",
+      "Sie ziehen doch einen Pullover an"
+     ],
+     "spec": "ex4 Sie — trennbar"
+    },
+    {
+     "q": "„Ich bin so nervös.“ (weniger Kaffee trinken)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "trinken Sie doch weniger Kaffee"
+     ],
+     "bad": [
+      "Sie trinken doch weniger Kaffee",
+      "trink doch weniger Kaffee"
+     ],
+     "spec": "ex4 Sie"
+    },
+    {
+     "q": "„Hier ist die Luft so schlecht.“ (das Fenster aufmachen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "machen Sie doch das Fenster auf",
+      "machen Sie das Fenster doch auf"
+     ],
+     "bad": [
+      "machen Sie doch das Fenster",
+      "Sie machen doch das Fenster auf"
+     ],
+     "spec": "ex4 Sie — trennbar"
+    },
+    {
+     "q": "„Bestimmt regnet es bald.“ (einen Schirm mitnehmen)",
+     "pre": "Dann",
+     "end": ".",
+     "ok": [
+      "nehmen Sie doch einen Schirm mit"
+     ],
+     "bad": [
+      "nimm doch einen Schirm mit",
+      "nehmen Sie doch einen Schirm",
+      "Sie nehmen doch einen Schirm mit"
+     ],
+     "spec": "ex4 Sie — trennbar"
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "type": "type",
+   "title": "Brot backen (Sie)",
+   "instr": "So backt man ein Brot. Schreib die Schritte im Imperativ formell (Sie) – ohne bitte.",
+   "source": {
+    "chapter": 9,
+    "exercise": "5a"
+   },
+   "items": [
+    {
+     "q": "1 den Ofen anmachen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Machen Sie den Ofen an"
+     ],
+     "bad": [
+      "Machen Sie den Ofen",
+      "Sie machen den Ofen an",
+      "Anmachen Sie den Ofen"
+     ],
+     "spec": "ex5a.1 — Sie formell Singular, trennbar"
+    },
+    {
+     "q": "2 Mehl und Salz mischen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Mischen Sie Mehl und Salz"
+     ],
+     "bad": [
+      "Sie mischen Mehl und Salz",
+      "Misch Mehl und Salz"
+     ],
+     "spec": "ex5a.2"
+    },
+    {
+     "q": "3 Wasser und Hefe dazugeben",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Geben Sie Wasser und Hefe dazu"
+     ],
+     "bad": [
+      "Geben Sie dazu Wasser und Hefe",
+      "Dazugeben Sie Wasser und Hefe",
+      "Gib Wasser und Hefe dazu"
+     ],
+     "spec": "ex5a.3 — trennbar dazu-"
+    },
+    {
+     "q": "4 den Teig gut kneten",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Kneten Sie den Teig gut"
+     ],
+     "bad": [
+      "Sie kneten den Teig gut",
+      "Knete den Teig gut"
+     ],
+     "spec": "ex5a.4"
+    },
+    {
+     "q": "5 den Teig eine Stunde ruhen lassen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Lassen Sie den Teig eine Stunde ruhen"
+     ],
+     "bad": [
+      "Lassen Sie ruhen den Teig eine Stunde",
+      "Sie lassen den Teig eine Stunde ruhen",
+      "Lass den Teig eine Stunde ruhen"
+     ],
+     "spec": "ex5a.5 — zwei Verben (lassen + Infinitiv)"
+    },
+    {
+     "q": "6 das Brot formen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Formen Sie das Brot"
+     ],
+     "bad": [
+      "Sie formen das Brot",
+      "Form das Brot"
+     ],
+     "spec": "ex5a.6"
+    },
+    {
+     "q": "7 das Brot in den Ofen schieben",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Schieben Sie das Brot in den Ofen"
+     ],
+     "bad": [
+      "Schieben Sie in den Ofen das Brot",
+      "Schieb das Brot in den Ofen"
+     ],
+     "spec": "ex5a.7"
+    },
+    {
+     "q": "8 das Brot nach 40 Minuten herausnehmen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nehmen Sie das Brot nach 40 Minuten heraus",
+      "Nehmen Sie nach 40 Minuten das Brot heraus"
+     ],
+     "bad": [
+      "Nehmen Sie das Brot nach 40 Minuten",
+      "Herausnehmen Sie das Brot nach 40 Minuten",
+      "Nimm das Brot nach 40 Minuten heraus"
+     ],
+     "spec": "ex5a.8 — trennbar heraus-"
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "type": "type",
+   "title": "Brot backen (du)",
+   "instr": "Erklär einem Freund, wie er das Brot backt. Schreib die Schritte im Imperativ mit du – ohne bitte.",
+   "source": {
+    "chapter": 9,
+    "exercise": "5b"
+   },
+   "items": [
+    {
+     "q": "1 den Ofen anmachen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Mach den Ofen an",
+      "Mache den Ofen an"
+     ],
+     "bad": [
+      "Machst den Ofen an",
+      "Mach den Ofen",
+      "Machen Sie den Ofen an"
+     ],
+     "spec": "ex5b.1 — du, trennbar"
+    },
+    {
+     "q": "2 Mehl und Salz mischen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Misch Mehl und Salz",
+      "Mische Mehl und Salz"
+     ],
+     "bad": [
+      "Mischst Mehl und Salz",
+      "Mischen Mehl und Salz"
+     ],
+     "spec": "ex5b.2"
+    },
+    {
+     "q": "3 Wasser und Hefe dazugeben",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Gib Wasser und Hefe dazu"
+     ],
+     "bad": [
+      "Geb Wasser und Hefe dazu",
+      "Gibst Wasser und Hefe dazu",
+      "Gib dazu Wasser und Hefe"
+     ],
+     "spec": "ex5b.3 — e→i, trennbar"
+    },
+    {
+     "q": "4 den Teig gut kneten",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Knete den Teig gut"
+     ],
+     "bad": [
+      "Knetest den Teig gut",
+      "Kneten den Teig gut"
+     ],
+     "spec": "ex5b.4 — Stamm auf -t: Knete"
+    },
+    {
+     "q": "5 den Teig eine Stunde ruhen lassen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Lass den Teig eine Stunde ruhen",
+      "Lasse den Teig eine Stunde ruhen"
+     ],
+     "bad": [
+      "Lässt den Teig eine Stunde ruhen",
+      "Läss den Teig eine Stunde ruhen"
+     ],
+     "spec": "ex5b.5 — a→ä ohne Umlaut"
+    },
+    {
+     "q": "6 das Brot formen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Form das Brot",
+      "Forme das Brot"
+     ],
+     "bad": [
+      "Formst das Brot",
+      "Formen das Brot"
+     ],
+     "spec": "ex5b.6"
+    },
+    {
+     "q": "7 das Brot in den Ofen schieben",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Schieb das Brot in den Ofen",
+      "Schiebe das Brot in den Ofen"
+     ],
+     "bad": [
+      "Schiebst das Brot in den Ofen",
+      "Schieben das Brot in den Ofen"
+     ],
+     "spec": "ex5b.7"
+    },
+    {
+     "q": "8 das Brot nach 40 Minuten herausnehmen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nimm das Brot nach 40 Minuten heraus",
+      "Nimm nach 40 Minuten das Brot heraus"
+     ],
+     "bad": [
+      "Nehm das Brot nach 40 Minuten heraus",
+      "Nimmst das Brot nach 40 Minuten heraus",
+      "Nimm das Brot nach 40 Minuten"
+     ],
+     "spec": "ex5b.8 — e→i, trennbar"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Was sagst du?",
+  "intro": "Wen sprichst du an? Sag den passenden Imperativ. Dann hör die freundlichere Variante.",
+  "altLabel": "Freundlicher",
+  "items": [
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Freund"
+     ],
+     [
+      "x",
+      "zap",
+      "schnell kommen"
+     ]
+    ],
+    "say": "{v:Komm} schnell!",
+    "alt": "{v:Komm} bitte schnell!"
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "users",
+      "Kinder"
+     ],
+     [
+      "x",
+      "bed",
+      "Zimmer aufräumen"
+     ]
+    ],
+    "say": "{v:Räumt} euer Zimmer {t:auf}!",
+    "alt": "{v:Räumt} bitte euer Zimmer {t:auf}!"
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Gast (Sie)"
+     ],
+     [
+      "x",
+      "armchair",
+      "Platz nehmen"
+     ]
+    ],
+    "say": "{v:Nehmen} Sie Platz!",
+    "alt": "{v:Nehmen} Sie bitte Platz!"
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Freundin"
+     ],
+     [
+      "x",
+      "hand-helping",
+      "mir helfen"
+     ]
+    ],
+    "say": "{v:Hilf} mir!",
+    "alt": "{v:Hilf} mir doch mal!"
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Kollege (Sie)"
+     ],
+     [
+      "x",
+      "hourglass",
+      "kurz warten"
+     ]
+    ],
+    "say": "{v:Warten} Sie kurz!",
+    "alt": "{v:Warten} Sie bitte einen Moment!"
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Bruder"
+     ],
+     [
+      "x",
+      "volume-x",
+      "leise sein"
+     ]
+    ],
+    "say": "{v:Sei} leise!",
+    "alt": "{v:Sei} bitte leise!"
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "users",
+      "Freunde"
+     ],
+     [
+      "x",
+      "cake-slice",
+      "Kuchen probieren"
+     ]
+    ],
+    "say": "{v:Probiert} den Kuchen!",
+    "alt": "{v:Probiert} doch mal den Kuchen!"
+   },
+   {
+    "cue": [
+     [
+      "n",
+      "user-round",
+      "Schwester"
+     ],
+     [
+      "x",
+      "car",
+      "langsam fahren"
+     ]
+    ],
+    "say": "{v:Fahr} langsam!",
+    "alt": "{v:Fahr} bitte langsam!"
+   }
+  ]
+ },
+ "source": {
+  "chapter": 9,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11",
+   "e12"
+  ]
+ }
+}

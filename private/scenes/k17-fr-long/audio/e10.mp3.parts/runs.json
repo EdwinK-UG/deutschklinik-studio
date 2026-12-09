@@ -1,0 +1,42 @@
+[
+ {
+  "lang": "fr",
+  "t": "C’est pareil pour un, aucun et mon. "
+ },
+ {
+  "lang": "de",
+  "t": "ein Hund"
+ },
+ {
+  "lang": "fr",
+  "t": " devient "
+ },
+ {
+  "lang": "de",
+  "t": "einen Hund, kein Hund"
+ },
+ {
+  "lang": "fr",
+  "t": " devient "
+ },
+ {
+  "lang": "de",
+  "t": "keinen Hund"
+ },
+ {
+  "lang": "fr",
+  "t": ", et enfin "
+ },
+ {
+  "lang": "de",
+  "t": "mein Hund"
+ },
+ {
+  "lang": "fr",
+  "t": " devient "
+ },
+ {
+  "lang": "de",
+  "t": "meinen Hund."
+ }
+]

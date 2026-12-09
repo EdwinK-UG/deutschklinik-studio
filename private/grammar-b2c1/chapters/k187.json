@@ -1,0 +1,7350 @@
+{
+ "n": 187,
+ "level": "Liste",
+ "title": "Starke und gemischte Verben: alle Stammformen von A bis Z",
+ "kicker": "heute läuft sie, gestern lief sie, jetzt ist sie gelaufen",
+ "intro": "Hier findest du die unregelmäßigen Verben mit ihren vier Formen: Infinitiv, Präsens, Präteritum und Perfekt für er/sie/es. Übe die Formen in kurzen Runden und danach die schwierigen Fälle: haben oder sein, Verben mit zwei Bedeutungen, Präfixverben und Modalverben.",
+ "hero": "Gestern {v:schwamm} Noor durch den ganzen See, heute {v:schläft} sie lange, und morgen {v:fährt} sie heim.",
+ "scene": {
+  "kind": "forms",
+  "bubble": "schwimmen → schwamm → ist geschwommen",
+  "label": "Ein Verb, drei Stammformen",
+  "alt": "schwimmen, schwamm, ist geschwommen: die Stammformen eines starken Verbs."
+ },
+ "understand": [
+  {
+   "type": "note",
+   "title": "So liest du die Tabelle",
+   "text": "Jede Zeile zeigt ein Grundverb in der 3. Person Singular (er/sie/es/man). Verben mit Präfix bilden ihre Formen genauso wie das Grundverb: *stehen – stand – hat gestanden*, also auch *verstehen – verstand – hat verstanden* und *aufstehen – stand auf – ist aufgestanden*. Das Hilfsverb kann sich dabei ändern, weil es von der Bedeutung abhängt: *Sie ist gekommen*, aber *Sie hat einen Brief bekommen*.",
+   "scene": {
+    "kind": "forms",
+    "bubble": "stehen → verstehen → aufstehen",
+    "label": "Das Präfix ändert die Stammformen nicht.",
+    "alt": "stehen, verstehen, aufstehen: gleiche Stammformen."
+   }
+  },
+  {
+   "type": "cards",
+   "title": "Woran du die Formen erkennst",
+   "items": [
+    {
+     "t": "Präsens mit Vokalwechsel",
+     "s": "nur du und er/sie/es",
+     "p": "*e → i/ie*: geben – gibt, sehen – sieht · *a → ä*: fahren – fährt · *au → äu*: laufen – läuft · *o → ö*: stoßen – stößt. In der Tabelle sind diese Formen farbig markiert.",
+     "ex": "Kato {v:liest} viel, aber er {v:spricht} wenig."
+    },
+    {
+     "t": "Präsens ohne Wechsel",
+     "s": "die meisten Verben",
+     "p": "Viele starke Verben ändern den Vokal erst im Präteritum: *beginnen – beginnt – begann*.",
+     "ex": "Der Kurs {v:beginnt} um acht."
+    },
+    {
+     "t": "Präteritum ohne Endung",
+     "s": "starke Verben",
+     "p": "Die 3. Person hat keine Endung: *er ging, sie fand, es fiel*. Eine Endung *-e* wie bei schwachen Verben ist falsch (nicht: *er ginge* im Präteritum).",
+     "ex": "Gestern {v:fand} Amara ihren Schlüssel wieder."
+    },
+    {
+     "t": "Gemischte Verben",
+     "s": "brennen, bringen, denken, kennen, nennen, rennen, senden, wenden, wissen",
+     "p": "Endung *-te* wie die schwachen Verben, aber mit Vokalwechsel: *kennen – kannte – gekannt*, *bringen – brachte – gebracht*.",
+     "ex": "Niemand {v:kannte} den Weg."
+    },
+    {
+     "t": "Partizip auf -en",
+     "s": "starke Verben",
+     "p": "Das Partizip II endet auf *-en*, oft mit anderem Vokal: *finden – gefunden*, *helfen – geholfen*. Verben mit untrennbarem Präfix haben kein *ge-*: *verlieren – verloren*.",
+     "ex": "Er {v:hat} uns {t:geholfen} und den Fehler {t:gefunden}."
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "Perfekt mit haben oder mit sein?",
+   "head": [
+    "Gruppe",
+    "Hilfsverb",
+    "Beispiele"
+   ],
+   "rows": [
+    [
+     "Ortswechsel ohne Akkusativobjekt",
+     "sein",
+     "Sie {v:ist} nach Kiel {t:gefahren}. Er {v:ist} über den Zaun {t:gesprungen}."
+    ],
+    [
+     "Zustandsänderung",
+     "sein",
+     "Der Junge {v:ist} {t:gewachsen}. Das Eis {v:ist} {t:geschmolzen}."
+    ],
+    [
+     "sein, bleiben, werden, gelingen, geschehen",
+     "sein",
+     "Es {v:ist} nichts {t:geschehen}."
+    ],
+    [
+     "mit Akkusativobjekt",
+     "haben",
+     "Sie {v:hat} {a:den Transporter} {t:gefahren}. Er {v:hat} {a:die Butter} {t:geschmolzen}."
+    ],
+    [
+     "reflexive Verben",
+     "haben",
+     "Er {v:hat} sich {t:besonnen}."
+    ],
+    [
+     "die meisten anderen Verben",
+     "haben",
+     "Sie {v:hat} lange {t:geschlafen}."
+    ]
+   ],
+   "foot": "Bei Verben wie *fahren, brechen, frieren, reißen, schmelzen, schwimmen, springen, stoßen, verderben, ziehen* entscheidet die Bedeutung. In der Tabelle ist *ist* farbig markiert. Mit Akkusativobjekt nehmen auch *fliegen* (ein Flugzeug) und *reiten* (ein Pferd) *haben*; *treten* ohne Objekt (*in eine Pfütze*) nimmt *sein*. In Süddeutschland, Österreich und der Schweiz bilden auch *liegen, sitzen, stehen* und *hängen* (ohne Objekt) das Perfekt mit *sein*; diese Formen sind ebenfalls richtig."
+  },
+  {
+   "type": "cards",
+   "title": "Eine Schreibweise, zwei Bedeutungen",
+   "items": [
+    {
+     "t": "bewegen",
+     "p": "veranlassen: *bewog, hat bewogen* · in Bewegung bringen: *bewegte, hat bewegt*",
+     "ex": "Was {v:hat} dich zu dem Umzug {t:bewogen}?"
+    },
+    {
+     "t": "erschrecken",
+     "p": "selbst: *erschrickt, erschrak, ist erschrocken* · jemand anderen: *erschreckt, erschreckte, hat erschreckt*",
+     "ex": "Der Hund {v:hat} mich {t:erschreckt}, und ich {v:bin} {t:erschrocken}."
+    },
+    {
+     "t": "hängen",
+     "p": "ohne Objekt: *hing, hat gehangen* · mit Objekt: *hängte, hat gehängt*",
+     "ex": "Das Bild {v:hing} schief, also {v:hängte} sie es neu auf."
+    },
+    {
+     "t": "schaffen",
+     "p": "erschaffen: *schuf, hat geschaffen* · bewältigen: *schaffte, hat geschafft*",
+     "ex": "Sie {v:hat} die Prüfung {t:geschafft}."
+    },
+    {
+     "t": "senden",
+     "p": "verschicken: *sandte/sendete, hat gesandt/gesendet* · ausstrahlen: nur *sendete, hat gesendet*",
+     "ex": "Das Radio {v:hat} die Nachricht {t:gesendet}."
+    },
+    {
+     "t": "wenden",
+     "p": "sich an jemanden: *wandte sich, hat sich gewandt* (auch: *wendete, gewendet*) · umdrehen: *wendete, hat gewendet*",
+     "ex": "Er {v:wendete} das Auto vor der Schranke."
+    },
+    {
+     "t": "wiegen",
+     "p": "Gewicht: *wog, hat gewogen* · hin und her bewegen: *wiegte, hat gewiegt*",
+     "ex": "Der Koffer {v:wog} dreißig Kilo."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Hilfs- und Modalverben im Perfekt",
+   "text": "Die Hilfsverben bilden ihr Perfekt so: *werden* → *ist geworden*, *sein* → *ist gewesen*, *haben* → *hat gehabt*. Modalverben stehen im Perfekt immer mit *haben*. Ohne zweites Verb steht das Partizip: *Sie hat das nicht gewollt.* Mit einem zweiten Verb steht stattdessen der Infinitiv des Modalverbs am Ende: *Sie hat nicht kommen wollen.* (Ersatzinfinitiv). Im Alltag nimmt man dafür meist das Präteritum: *Sie wollte nicht kommen.*"
+  },
+  {
+   "type": "reflist",
+   "title": "Die vollständige Liste",
+   "intro": "144 Zeilen, Verben mit zwei Bedeutungen in zwei Zeilen; danach Hilfsverben (haben, sein, werden) und Modalverben. Farbig markiert: Präsensformen mit Vokalwechsel oder anderer unregelmäßiger Form und das Hilfsverb *ist* im Perfekt. Ein Schrägstrich trennt zwei richtige Formen; die Klammer erklärt die Bedeutung. *buk* (von backen) ist veraltet.",
+   "head": [
+    "Infinitiv",
+    "Präsens (er/sie/es)",
+    "Präteritum (er/sie/es)",
+    "Perfekt (er/sie/es)"
+   ],
+   "rows": [
+    [
+     "backen",
+     "{e:bäckt}/backt",
+     "backte/buk",
+     "hat gebacken"
+    ],
+    [
+     "beginnen",
+     "beginnt",
+     "begann",
+     "hat begonnen"
+    ],
+    [
+     "beißen",
+     "beißt",
+     "biss",
+     "hat gebissen"
+    ],
+    [
+     "bergen",
+     "{e:birgt}",
+     "barg",
+     "hat geborgen"
+    ],
+    [
+     "sich besinnen",
+     "besinnt sich",
+     "besann sich",
+     "hat sich besonnen"
+    ],
+    [
+     "betrügen",
+     "betrügt",
+     "betrog",
+     "hat betrogen"
+    ],
+    [
+     "bewegen (jemanden zu etwas veranlassen)",
+     "bewegt",
+     "bewog",
+     "hat bewogen"
+    ],
+    [
+     "bewegen (etwas in Bewegung bringen, sich regen)",
+     "bewegt",
+     "bewegte",
+     "hat bewegt"
+    ],
+    [
+     "beweisen",
+     "beweist",
+     "bewies",
+     "hat bewiesen"
+    ],
+    [
+     "bieten",
+     "bietet",
+     "bot",
+     "hat geboten"
+    ],
+    [
+     "binden",
+     "bindet",
+     "band",
+     "hat gebunden"
+    ],
+    [
+     "bitten",
+     "bittet",
+     "bat",
+     "hat gebeten"
+    ],
+    [
+     "bleiben",
+     "bleibt",
+     "blieb",
+     "{v:ist} geblieben"
+    ],
+    [
+     "braten",
+     "{e:brät}",
+     "briet",
+     "hat gebraten"
+    ],
+    [
+     "brechen",
+     "{e:bricht}",
+     "brach",
+     "hat/{v:ist} gebrochen"
+    ],
+    [
+     "brennen",
+     "brennt",
+     "brannte",
+     "hat gebrannt"
+    ],
+    [
+     "bringen",
+     "bringt",
+     "brachte",
+     "hat gebracht"
+    ],
+    [
+     "denken",
+     "denkt",
+     "dachte",
+     "hat gedacht"
+    ],
+    [
+     "dringen",
+     "dringt",
+     "drang",
+     "hat/{v:ist} gedrungen"
+    ],
+    [
+     "empfehlen",
+     "{e:empfiehlt}",
+     "empfahl",
+     "hat empfohlen"
+    ],
+    [
+     "entscheiden",
+     "entscheidet",
+     "entschied",
+     "hat entschieden"
+    ],
+    [
+     "erschrecken (selbst einen Schreck bekommen)",
+     "{e:erschrickt}",
+     "erschrak",
+     "{v:ist} erschrocken"
+    ],
+    [
+     "erschrecken (jemandem einen Schreck einjagen)",
+     "erschreckt",
+     "erschreckte",
+     "hat erschreckt"
+    ],
+    [
+     "essen",
+     "{e:isst}",
+     "aß",
+     "hat gegessen"
+    ],
+    [
+     "fahren",
+     "{e:fährt}",
+     "fuhr",
+     "hat/{v:ist} gefahren"
+    ],
+    [
+     "fallen",
+     "{e:fällt}",
+     "fiel",
+     "{v:ist} gefallen"
+    ],
+    [
+     "fangen",
+     "{e:fängt}",
+     "fing",
+     "hat gefangen"
+    ],
+    [
+     "finden",
+     "findet",
+     "fand",
+     "hat gefunden"
+    ],
+    [
+     "fliegen",
+     "fliegt",
+     "flog",
+     "{v:ist} geflogen"
+    ],
+    [
+     "fliehen",
+     "flieht",
+     "floh",
+     "{v:ist} geflohen"
+    ],
+    [
+     "fließen",
+     "fließt",
+     "floss",
+     "{v:ist} geflossen"
+    ],
+    [
+     "fressen",
+     "{e:frisst}",
+     "fraß",
+     "hat gefressen"
+    ],
+    [
+     "frieren",
+     "friert",
+     "fror",
+     "hat/{v:ist} gefroren"
+    ],
+    [
+     "geben",
+     "{e:gibt}",
+     "gab",
+     "hat gegeben"
+    ],
+    [
+     "gehen",
+     "geht",
+     "ging",
+     "{v:ist} gegangen"
+    ],
+    [
+     "gelingen",
+     "gelingt",
+     "gelang",
+     "{v:ist} gelungen"
+    ],
+    [
+     "gelten",
+     "{e:gilt}",
+     "galt",
+     "hat gegolten"
+    ],
+    [
+     "genießen",
+     "genießt",
+     "genoss",
+     "hat genossen"
+    ],
+    [
+     "geschehen",
+     "{e:geschieht}",
+     "geschah",
+     "{v:ist} geschehen"
+    ],
+    [
+     "gewinnen",
+     "gewinnt",
+     "gewann",
+     "hat gewonnen"
+    ],
+    [
+     "gleichen",
+     "gleicht",
+     "glich",
+     "hat geglichen"
+    ],
+    [
+     "greifen",
+     "greift",
+     "griff",
+     "hat gegriffen"
+    ],
+    [
+     "halten",
+     "{e:hält}",
+     "hielt",
+     "hat gehalten"
+    ],
+    [
+     "hängen (sich irgendwo befinden, ohne Objekt)",
+     "hängt",
+     "hing",
+     "hat gehangen"
+    ],
+    [
+     "hängen (etwas irgendwohin bringen, mit Objekt)",
+     "hängt",
+     "hängte",
+     "hat gehängt"
+    ],
+    [
+     "heben",
+     "hebt",
+     "hob",
+     "hat gehoben"
+    ],
+    [
+     "heißen",
+     "heißt",
+     "hieß",
+     "hat geheißen"
+    ],
+    [
+     "helfen",
+     "{e:hilft}",
+     "half",
+     "hat geholfen"
+    ],
+    [
+     "kennen",
+     "kennt",
+     "kannte",
+     "hat gekannt"
+    ],
+    [
+     "klingen",
+     "klingt",
+     "klang",
+     "hat geklungen"
+    ],
+    [
+     "kommen",
+     "kommt",
+     "kam",
+     "{v:ist} gekommen"
+    ],
+    [
+     "kriechen",
+     "kriecht",
+     "kroch",
+     "{v:ist} gekrochen"
+    ],
+    [
+     "laden",
+     "{e:lädt}",
+     "lud",
+     "hat geladen"
+    ],
+    [
+     "lassen",
+     "{e:lässt}",
+     "ließ",
+     "hat gelassen"
+    ],
+    [
+     "laufen",
+     "{e:läuft}",
+     "lief",
+     "{v:ist} gelaufen"
+    ],
+    [
+     "leiden",
+     "leidet",
+     "litt",
+     "hat gelitten"
+    ],
+    [
+     "leihen",
+     "leiht",
+     "lieh",
+     "hat geliehen"
+    ],
+    [
+     "lesen",
+     "{e:liest}",
+     "las",
+     "hat gelesen"
+    ],
+    [
+     "liegen",
+     "liegt",
+     "lag",
+     "hat gelegen"
+    ],
+    [
+     "lügen",
+     "lügt",
+     "log",
+     "hat gelogen"
+    ],
+    [
+     "meiden",
+     "meidet",
+     "mied",
+     "hat gemieden"
+    ],
+    [
+     "mögen",
+     "{e:mag}",
+     "mochte",
+     "hat gemocht"
+    ],
+    [
+     "nehmen",
+     "{e:nimmt}",
+     "nahm",
+     "hat genommen"
+    ],
+    [
+     "nennen",
+     "nennt",
+     "nannte",
+     "hat genannt"
+    ],
+    [
+     "raten",
+     "{e:rät}",
+     "riet",
+     "hat geraten"
+    ],
+    [
+     "reiben",
+     "reibt",
+     "rieb",
+     "hat gerieben"
+    ],
+    [
+     "reißen",
+     "reißt",
+     "riss",
+     "hat/{v:ist} gerissen"
+    ],
+    [
+     "reiten",
+     "reitet",
+     "ritt",
+     "{v:ist} geritten"
+    ],
+    [
+     "rennen",
+     "rennt",
+     "rannte",
+     "{v:ist} gerannt"
+    ],
+    [
+     "riechen",
+     "riecht",
+     "roch",
+     "hat gerochen"
+    ],
+    [
+     "ringen",
+     "ringt",
+     "rang",
+     "hat gerungen"
+    ],
+    [
+     "rufen",
+     "ruft",
+     "rief",
+     "hat gerufen"
+    ],
+    [
+     "schaffen (etwas Neues hervorbringen)",
+     "schafft",
+     "schuf",
+     "hat geschaffen"
+    ],
+    [
+     "schaffen (etwas bewältigen)",
+     "schafft",
+     "schaffte",
+     "hat geschafft"
+    ],
+    [
+     "scheinen",
+     "scheint",
+     "schien",
+     "hat geschienen"
+    ],
+    [
+     "schieben",
+     "schiebt",
+     "schob",
+     "hat geschoben"
+    ],
+    [
+     "schlafen",
+     "{e:schläft}",
+     "schlief",
+     "hat geschlafen"
+    ],
+    [
+     "schlagen",
+     "{e:schlägt}",
+     "schlug",
+     "hat geschlagen"
+    ],
+    [
+     "schleichen",
+     "schleicht",
+     "schlich",
+     "{v:ist} geschlichen"
+    ],
+    [
+     "schleifen (schärfen, glätten)",
+     "schleift",
+     "schliff",
+     "hat geschliffen"
+    ],
+    [
+     "schließen",
+     "schließt",
+     "schloss",
+     "hat geschlossen"
+    ],
+    [
+     "schlingen",
+     "schlingt",
+     "schlang",
+     "hat geschlungen"
+    ],
+    [
+     "schmeißen",
+     "schmeißt",
+     "schmiss",
+     "hat geschmissen"
+    ],
+    [
+     "schmelzen",
+     "{e:schmilzt}",
+     "schmolz",
+     "hat/{v:ist} geschmolzen"
+    ],
+    [
+     "schneiden",
+     "schneidet",
+     "schnitt",
+     "hat geschnitten"
+    ],
+    [
+     "schreiben",
+     "schreibt",
+     "schrieb",
+     "hat geschrieben"
+    ],
+    [
+     "schreien",
+     "schreit",
+     "schrie",
+     "hat geschrien"
+    ],
+    [
+     "schreiten",
+     "schreitet",
+     "schritt",
+     "{v:ist} geschritten"
+    ],
+    [
+     "schweigen",
+     "schweigt",
+     "schwieg",
+     "hat geschwiegen"
+    ],
+    [
+     "schwellen",
+     "{e:schwillt}",
+     "schwoll",
+     "{v:ist} geschwollen"
+    ],
+    [
+     "schwimmen",
+     "schwimmt",
+     "schwamm",
+     "hat/{v:ist} geschwommen"
+    ],
+    [
+     "schwingen",
+     "schwingt",
+     "schwang",
+     "hat/{v:ist} geschwungen"
+    ],
+    [
+     "schwören",
+     "schwört",
+     "schwor",
+     "hat geschworen"
+    ],
+    [
+     "sehen",
+     "{e:sieht}",
+     "sah",
+     "hat gesehen"
+    ],
+    [
+     "senden (etwas verschicken)",
+     "sendet",
+     "sandte/sendete",
+     "hat gesandt/gesendet"
+    ],
+    [
+     "senden (im Radio oder Fernsehen ausstrahlen)",
+     "sendet",
+     "sendete",
+     "hat gesendet"
+    ],
+    [
+     "singen",
+     "singt",
+     "sang",
+     "hat gesungen"
+    ],
+    [
+     "sinken",
+     "sinkt",
+     "sank",
+     "{v:ist} gesunken"
+    ],
+    [
+     "sitzen",
+     "sitzt",
+     "saß",
+     "hat gesessen"
+    ],
+    [
+     "spinnen",
+     "spinnt",
+     "spann",
+     "hat gesponnen"
+    ],
+    [
+     "sprechen",
+     "{e:spricht}",
+     "sprach",
+     "hat gesprochen"
+    ],
+    [
+     "springen",
+     "springt",
+     "sprang",
+     "{v:ist}/hat gesprungen"
+    ],
+    [
+     "stechen",
+     "{e:sticht}",
+     "stach",
+     "hat gestochen"
+    ],
+    [
+     "stehen",
+     "steht",
+     "stand",
+     "hat gestanden"
+    ],
+    [
+     "stehlen",
+     "{e:stiehlt}",
+     "stahl",
+     "hat gestohlen"
+    ],
+    [
+     "steigen",
+     "steigt",
+     "stieg",
+     "{v:ist} gestiegen"
+    ],
+    [
+     "sterben",
+     "{e:stirbt}",
+     "starb",
+     "{v:ist} gestorben"
+    ],
+    [
+     "stoßen",
+     "{e:stößt}",
+     "stieß",
+     "{v:ist}/hat gestoßen"
+    ],
+    [
+     "streichen",
+     "streicht",
+     "strich",
+     "hat gestrichen"
+    ],
+    [
+     "streiten",
+     "streitet",
+     "stritt",
+     "hat gestritten"
+    ],
+    [
+     "tragen",
+     "{e:trägt}",
+     "trug",
+     "hat getragen"
+    ],
+    [
+     "treffen",
+     "{e:trifft}",
+     "traf",
+     "hat getroffen"
+    ],
+    [
+     "treiben",
+     "treibt",
+     "trieb",
+     "hat getrieben"
+    ],
+    [
+     "treten",
+     "{e:tritt}",
+     "trat",
+     "hat getreten"
+    ],
+    [
+     "trinken",
+     "trinkt",
+     "trank",
+     "hat getrunken"
+    ],
+    [
+     "tun",
+     "tut",
+     "tat",
+     "hat getan"
+    ],
+    [
+     "überwinden",
+     "überwindet",
+     "überwand",
+     "hat überwunden"
+    ],
+    [
+     "unterscheiden",
+     "unterscheidet",
+     "unterschied",
+     "hat unterschieden"
+    ],
+    [
+     "verderben",
+     "{e:verdirbt}",
+     "verdarb",
+     "{v:ist}/hat verdorben"
+    ],
+    [
+     "vergessen",
+     "{e:vergisst}",
+     "vergaß",
+     "hat vergessen"
+    ],
+    [
+     "verlieren",
+     "verliert",
+     "verlor",
+     "hat verloren"
+    ],
+    [
+     "verschwinden",
+     "verschwindet",
+     "verschwand",
+     "{v:ist} verschwunden"
+    ],
+    [
+     "verzeihen",
+     "verzeiht",
+     "verzieh",
+     "hat verziehen"
+    ],
+    [
+     "wachsen (größer werden)",
+     "{e:wächst}",
+     "wuchs",
+     "{v:ist} gewachsen"
+    ],
+    [
+     "waschen",
+     "{e:wäscht}",
+     "wusch",
+     "hat gewaschen"
+    ],
+    [
+     "weichen (Platz machen, zurückgehen)",
+     "weicht",
+     "wich",
+     "{v:ist} gewichen"
+    ],
+    [
+     "weisen",
+     "weist",
+     "wies",
+     "hat gewiesen"
+    ],
+    [
+     "sich wenden (sich mit einer Bitte an jemanden richten)",
+     "wendet sich",
+     "wandte sich/wendete sich",
+     "hat sich gewandt/gewendet"
+    ],
+    [
+     "wenden (die Fahrtrichtung umkehren, umdrehen)",
+     "wendet",
+     "wendete",
+     "hat gewendet"
+    ],
+    [
+     "werben",
+     "{e:wirbt}",
+     "warb",
+     "hat geworben"
+    ],
+    [
+     "werfen",
+     "{e:wirft}",
+     "warf",
+     "hat geworfen"
+    ],
+    [
+     "wiegen (sanft hin und her bewegen)",
+     "wiegt",
+     "wiegte",
+     "hat gewiegt"
+    ],
+    [
+     "wiegen (ein Gewicht haben, das Gewicht bestimmen)",
+     "wiegt",
+     "wog",
+     "hat gewogen"
+    ],
+    [
+     "wissen",
+     "{e:weiß}",
+     "wusste",
+     "hat gewusst"
+    ],
+    [
+     "ziehen",
+     "zieht",
+     "zog",
+     "hat/{v:ist} gezogen"
+    ],
+    [
+     "zwingen",
+     "zwingt",
+     "zwang",
+     "hat gezwungen"
+    ],
+    [
+     "haben",
+     "{e:hat}",
+     "hatte",
+     "hat gehabt"
+    ],
+    [
+     "sein",
+     "{e:ist}",
+     "war",
+     "{v:ist} gewesen"
+    ],
+    [
+     "werden",
+     "{e:wird}",
+     "wurde",
+     "{v:ist} geworden"
+    ],
+    [
+     "dürfen",
+     "{e:darf}",
+     "durfte",
+     "hat gedurft/hat … dürfen"
+    ],
+    [
+     "können",
+     "{e:kann}",
+     "konnte",
+     "hat gekonnt/hat … können"
+    ],
+    [
+     "müssen",
+     "{e:muss}",
+     "musste",
+     "hat gemusst/hat … müssen"
+    ],
+    [
+     "sollen",
+     "{e:soll}",
+     "sollte",
+     "hat gesollt/hat … sollen"
+    ],
+    [
+     "wollen",
+     "{e:will}",
+     "wollte",
+     "hat gewollt/hat … wollen"
+    ]
+   ]
+  }
+ ],
+ "examples": [
+  "Jeden Morgen {v:läuft} Wanjiru fünf Kilometer.",
+  "Gestern {v:vergaß} Jonas seinen Regenschirm im Zug.",
+  "Der Kuchen {v:ist} leider {t:verbrannt}? – Nein, er {v:hat} nur zu lange im Ofen {t:gestanden}.",
+  "Die Nachricht {v:hat} uns sehr {t:überrascht}, aber nicht {t:erschreckt}."
+ ],
+ "exercises": [
+  {
+   "id": "ga-ref187-1-1",
+   "type": "type",
+   "title": "Präsens, Runde 1: backen bis bitten",
+   "instr": "Schreibe die Präsensform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "backen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bäckt",
+      "backt"
+     ],
+     "bad": [
+      "backet"
+     ],
+     "spec": "row 1 — backen, Präsens: bäckt / backt"
+    },
+    {
+     "q": "beginnen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "beginnt"
+     ],
+     "bad": [
+      "begann"
+     ],
+     "spec": "row 2 — beginnen, Präsens: beginnt"
+    },
+    {
+     "q": "beißen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "beißt"
+     ],
+     "bad": [
+      "biss"
+     ],
+     "spec": "row 3 — beißen, Präsens: beißt"
+    },
+    {
+     "q": "bergen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "birgt"
+     ],
+     "bad": [
+      "bergt"
+     ],
+     "spec": "row 4 — bergen, Präsens: birgt"
+    },
+    {
+     "q": "sich besinnen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "besinnt sich"
+     ],
+     "bad": [
+      "besann sich"
+     ],
+     "spec": "row 5 — sich besinnen, Präsens: besinnt sich"
+    },
+    {
+     "q": "betrügen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "betrügt"
+     ],
+     "bad": [
+      "betrog"
+     ],
+     "spec": "row 6 — betrügen, Präsens: betrügt"
+    },
+    {
+     "q": "bewegen (jemanden zu etwas veranlassen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bewegt"
+     ],
+     "bad": [
+      "bewog"
+     ],
+     "spec": "row 7 — bewegen, Präsens: bewegt"
+    },
+    {
+     "q": "bewegen (etwas in Bewegung bringen, sich regen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bewegt"
+     ],
+     "bad": [
+      "bewegte"
+     ],
+     "spec": "row 8 — bewegen, Präsens: bewegt"
+    },
+    {
+     "q": "beweisen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "beweist"
+     ],
+     "bad": [
+      "bewies"
+     ],
+     "spec": "row 9 — beweisen, Präsens: beweist"
+    },
+    {
+     "q": "bieten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bietet"
+     ],
+     "bad": [
+      "bot"
+     ],
+     "spec": "row 10 — bieten, Präsens: bietet"
+    },
+    {
+     "q": "binden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bindet"
+     ],
+     "bad": [
+      "band"
+     ],
+     "spec": "row 11 — binden, Präsens: bindet"
+    },
+    {
+     "q": "bitten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bittet"
+     ],
+     "bad": [
+      "bat"
+     ],
+     "spec": "row 12 — bitten, Präsens: bittet"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präsens",
+    "rows": [
+     1,
+     12
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-1-2",
+   "type": "type",
+   "title": "Präsens, Runde 2: bleiben bis essen",
+   "instr": "Schreibe die Präsensform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "bleiben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bleibt"
+     ],
+     "bad": [
+      "blieb"
+     ],
+     "spec": "row 13 — bleiben, Präsens: bleibt"
+    },
+    {
+     "q": "braten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "brät"
+     ],
+     "bad": [
+      "bratet"
+     ],
+     "spec": "row 14 — braten, Präsens: brät"
+    },
+    {
+     "q": "brechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bricht"
+     ],
+     "bad": [
+      "brecht"
+     ],
+     "spec": "row 15 — brechen, Präsens: bricht"
+    },
+    {
+     "q": "brennen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "brennt"
+     ],
+     "bad": [
+      "brannte"
+     ],
+     "spec": "row 16 — brennen, Präsens: brennt"
+    },
+    {
+     "q": "bringen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bringt"
+     ],
+     "bad": [
+      "brachte"
+     ],
+     "spec": "row 17 — bringen, Präsens: bringt"
+    },
+    {
+     "q": "denken",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "denkt"
+     ],
+     "bad": [
+      "dachte"
+     ],
+     "spec": "row 18 — denken, Präsens: denkt"
+    },
+    {
+     "q": "dringen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "dringt"
+     ],
+     "bad": [
+      "drang"
+     ],
+     "spec": "row 19 — dringen, Präsens: dringt"
+    },
+    {
+     "q": "empfehlen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "empfiehlt"
+     ],
+     "bad": [
+      "empfehlt"
+     ],
+     "spec": "row 20 — empfehlen, Präsens: empfiehlt"
+    },
+    {
+     "q": "entscheiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "entscheidet"
+     ],
+     "bad": [
+      "entschied"
+     ],
+     "spec": "row 21 — entscheiden, Präsens: entscheidet"
+    },
+    {
+     "q": "erschrecken (selbst einen Schreck bekommen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "erschrickt"
+     ],
+     "bad": [
+      "erschreckt"
+     ],
+     "spec": "row 22 — erschrecken, Präsens: erschrickt"
+    },
+    {
+     "q": "erschrecken (jemandem einen Schreck einjagen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "erschreckt"
+     ],
+     "bad": [
+      "erschreckte"
+     ],
+     "spec": "row 23 — erschrecken, Präsens: erschreckt"
+    },
+    {
+     "q": "essen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "isst"
+     ],
+     "bad": [
+      "esst"
+     ],
+     "spec": "row 24 — essen, Präsens: isst"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präsens",
+    "rows": [
+     13,
+     24
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-1-3",
+   "type": "type",
+   "title": "Präsens, Runde 3: fahren bis gelingen",
+   "instr": "Schreibe die Präsensform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "fahren",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "fährt"
+     ],
+     "bad": [
+      "fahrt"
+     ],
+     "spec": "row 25 — fahren, Präsens: fährt"
+    },
+    {
+     "q": "fallen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "fällt"
+     ],
+     "bad": [
+      "fallt"
+     ],
+     "spec": "row 26 — fallen, Präsens: fällt"
+    },
+    {
+     "q": "fangen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "fängt"
+     ],
+     "bad": [
+      "fangt"
+     ],
+     "spec": "row 27 — fangen, Präsens: fängt"
+    },
+    {
+     "q": "finden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "findet"
+     ],
+     "bad": [
+      "fand"
+     ],
+     "spec": "row 28 — finden, Präsens: findet"
+    },
+    {
+     "q": "fliegen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "fliegt"
+     ],
+     "bad": [
+      "flog"
+     ],
+     "spec": "row 29 — fliegen, Präsens: fliegt"
+    },
+    {
+     "q": "fliehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "flieht"
+     ],
+     "bad": [
+      "floh"
+     ],
+     "spec": "row 30 — fliehen, Präsens: flieht"
+    },
+    {
+     "q": "fließen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "fließt"
+     ],
+     "bad": [
+      "floss"
+     ],
+     "spec": "row 31 — fließen, Präsens: fließt"
+    },
+    {
+     "q": "fressen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "frisst"
+     ],
+     "bad": [
+      "fresst"
+     ],
+     "spec": "row 32 — fressen, Präsens: frisst"
+    },
+    {
+     "q": "frieren",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "friert"
+     ],
+     "bad": [
+      "fror"
+     ],
+     "spec": "row 33 — frieren, Präsens: friert"
+    },
+    {
+     "q": "geben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "gibt"
+     ],
+     "bad": [
+      "gebt"
+     ],
+     "spec": "row 34 — geben, Präsens: gibt"
+    },
+    {
+     "q": "gehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "geht"
+     ],
+     "bad": [
+      "ging"
+     ],
+     "spec": "row 35 — gehen, Präsens: geht"
+    },
+    {
+     "q": "gelingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "gelingt"
+     ],
+     "bad": [
+      "gelang"
+     ],
+     "spec": "row 36 — gelingen, Präsens: gelingt"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präsens",
+    "rows": [
+     25,
+     36
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-1-4",
+   "type": "type",
+   "title": "Präsens, Runde 4: gelten bis helfen",
+   "instr": "Schreibe die Präsensform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "gelten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "gilt"
+     ],
+     "bad": [
+      "geltet"
+     ],
+     "spec": "row 37 — gelten, Präsens: gilt"
+    },
+    {
+     "q": "genießen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "genießt"
+     ],
+     "bad": [
+      "genoss"
+     ],
+     "spec": "row 38 — genießen, Präsens: genießt"
+    },
+    {
+     "q": "geschehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "geschieht"
+     ],
+     "bad": [
+      "gescheht"
+     ],
+     "spec": "row 39 — geschehen, Präsens: geschieht"
+    },
+    {
+     "q": "gewinnen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "gewinnt"
+     ],
+     "bad": [
+      "gewann"
+     ],
+     "spec": "row 40 — gewinnen, Präsens: gewinnt"
+    },
+    {
+     "q": "gleichen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "gleicht"
+     ],
+     "bad": [
+      "glich"
+     ],
+     "spec": "row 41 — gleichen, Präsens: gleicht"
+    },
+    {
+     "q": "greifen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "greift"
+     ],
+     "bad": [
+      "griff"
+     ],
+     "spec": "row 42 — greifen, Präsens: greift"
+    },
+    {
+     "q": "halten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hält"
+     ],
+     "bad": [
+      "haltet"
+     ],
+     "spec": "row 43 — halten, Präsens: hält"
+    },
+    {
+     "q": "hängen (sich irgendwo befinden, ohne Objekt)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hängt"
+     ],
+     "bad": [
+      "hing"
+     ],
+     "spec": "row 44 — hängen, Präsens: hängt"
+    },
+    {
+     "q": "hängen (etwas irgendwohin bringen, mit Objekt)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hängt"
+     ],
+     "bad": [
+      "hängte"
+     ],
+     "spec": "row 45 — hängen, Präsens: hängt"
+    },
+    {
+     "q": "heben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hebt"
+     ],
+     "bad": [
+      "hob"
+     ],
+     "spec": "row 46 — heben, Präsens: hebt"
+    },
+    {
+     "q": "heißen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "heißt"
+     ],
+     "bad": [
+      "hieß"
+     ],
+     "spec": "row 47 — heißen, Präsens: heißt"
+    },
+    {
+     "q": "helfen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hilft"
+     ],
+     "bad": [
+      "helft"
+     ],
+     "spec": "row 48 — helfen, Präsens: hilft"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präsens",
+    "rows": [
+     37,
+     48
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-1-5",
+   "type": "type",
+   "title": "Präsens, Runde 5: kennen bis lügen",
+   "instr": "Schreibe die Präsensform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "kennen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "kennt"
+     ],
+     "bad": [
+      "kannte"
+     ],
+     "spec": "row 49 — kennen, Präsens: kennt"
+    },
+    {
+     "q": "klingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "klingt"
+     ],
+     "bad": [
+      "klang"
+     ],
+     "spec": "row 50 — klingen, Präsens: klingt"
+    },
+    {
+     "q": "kommen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "kommt"
+     ],
+     "bad": [
+      "kam"
+     ],
+     "spec": "row 51 — kommen, Präsens: kommt"
+    },
+    {
+     "q": "kriechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "kriecht"
+     ],
+     "bad": [
+      "kroch"
+     ],
+     "spec": "row 52 — kriechen, Präsens: kriecht"
+    },
+    {
+     "q": "laden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "lädt"
+     ],
+     "bad": [
+      "ladet"
+     ],
+     "spec": "row 53 — laden, Präsens: lädt"
+    },
+    {
+     "q": "lassen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "lässt"
+     ],
+     "bad": [
+      "lasst"
+     ],
+     "spec": "row 54 — lassen, Präsens: lässt"
+    },
+    {
+     "q": "laufen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "läuft"
+     ],
+     "bad": [
+      "lauft"
+     ],
+     "spec": "row 55 — laufen, Präsens: läuft"
+    },
+    {
+     "q": "leiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "leidet"
+     ],
+     "bad": [
+      "litt"
+     ],
+     "spec": "row 56 — leiden, Präsens: leidet"
+    },
+    {
+     "q": "leihen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "leiht"
+     ],
+     "bad": [
+      "lieh"
+     ],
+     "spec": "row 57 — leihen, Präsens: leiht"
+    },
+    {
+     "q": "lesen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "liest"
+     ],
+     "bad": [
+      "lest"
+     ],
+     "spec": "row 58 — lesen, Präsens: liest"
+    },
+    {
+     "q": "liegen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "liegt"
+     ],
+     "bad": [
+      "lag"
+     ],
+     "spec": "row 59 — liegen, Präsens: liegt"
+    },
+    {
+     "q": "lügen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "lügt"
+     ],
+     "bad": [
+      "log"
+     ],
+     "spec": "row 60 — lügen, Präsens: lügt"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präsens",
+    "rows": [
+     49,
+     60
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-1-6",
+   "type": "type",
+   "title": "Präsens, Runde 6: meiden bis rufen",
+   "instr": "Schreibe die Präsensform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "meiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "meidet"
+     ],
+     "bad": [
+      "mied"
+     ],
+     "spec": "row 61 — meiden, Präsens: meidet"
+    },
+    {
+     "q": "mögen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "mag"
+     ],
+     "bad": [
+      "mögt"
+     ],
+     "spec": "row 62 — mögen, Präsens: mag"
+    },
+    {
+     "q": "nehmen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "nimmt"
+     ],
+     "bad": [
+      "nehmt"
+     ],
+     "spec": "row 63 — nehmen, Präsens: nimmt"
+    },
+    {
+     "q": "nennen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "nennt"
+     ],
+     "bad": [
+      "nannte"
+     ],
+     "spec": "row 64 — nennen, Präsens: nennt"
+    },
+    {
+     "q": "raten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "rät"
+     ],
+     "bad": [
+      "ratet"
+     ],
+     "spec": "row 65 — raten, Präsens: rät"
+    },
+    {
+     "q": "reiben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "reibt"
+     ],
+     "bad": [
+      "rieb"
+     ],
+     "spec": "row 66 — reiben, Präsens: reibt"
+    },
+    {
+     "q": "reißen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "reißt"
+     ],
+     "bad": [
+      "riss"
+     ],
+     "spec": "row 67 — reißen, Präsens: reißt"
+    },
+    {
+     "q": "reiten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "reitet"
+     ],
+     "bad": [
+      "ritt"
+     ],
+     "spec": "row 68 — reiten, Präsens: reitet"
+    },
+    {
+     "q": "rennen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "rennt"
+     ],
+     "bad": [
+      "rannte"
+     ],
+     "spec": "row 69 — rennen, Präsens: rennt"
+    },
+    {
+     "q": "riechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "riecht"
+     ],
+     "bad": [
+      "roch"
+     ],
+     "spec": "row 70 — riechen, Präsens: riecht"
+    },
+    {
+     "q": "ringen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ringt"
+     ],
+     "bad": [
+      "rang"
+     ],
+     "spec": "row 71 — ringen, Präsens: ringt"
+    },
+    {
+     "q": "rufen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ruft"
+     ],
+     "bad": [
+      "rief"
+     ],
+     "spec": "row 72 — rufen, Präsens: ruft"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präsens",
+    "rows": [
+     61,
+     72
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-1-7",
+   "type": "type",
+   "title": "Präsens, Runde 7: schaffen bis schmelzen",
+   "instr": "Schreibe die Präsensform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "schaffen (etwas Neues hervorbringen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schafft"
+     ],
+     "bad": [
+      "schuf"
+     ],
+     "spec": "row 73 — schaffen, Präsens: schafft"
+    },
+    {
+     "q": "schaffen (etwas bewältigen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schafft"
+     ],
+     "bad": [
+      "schaffte"
+     ],
+     "spec": "row 74 — schaffen, Präsens: schafft"
+    },
+    {
+     "q": "scheinen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "scheint"
+     ],
+     "bad": [
+      "schien"
+     ],
+     "spec": "row 75 — scheinen, Präsens: scheint"
+    },
+    {
+     "q": "schieben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schiebt"
+     ],
+     "bad": [
+      "schob"
+     ],
+     "spec": "row 76 — schieben, Präsens: schiebt"
+    },
+    {
+     "q": "schlafen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schläft"
+     ],
+     "bad": [
+      "schlaft"
+     ],
+     "spec": "row 77 — schlafen, Präsens: schläft"
+    },
+    {
+     "q": "schlagen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schlägt"
+     ],
+     "bad": [
+      "schlagt"
+     ],
+     "spec": "row 78 — schlagen, Präsens: schlägt"
+    },
+    {
+     "q": "schleichen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schleicht"
+     ],
+     "bad": [
+      "schlich"
+     ],
+     "spec": "row 79 — schleichen, Präsens: schleicht"
+    },
+    {
+     "q": "schleifen (schärfen, glätten)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schleift"
+     ],
+     "bad": [
+      "schliff"
+     ],
+     "spec": "row 80 — schleifen, Präsens: schleift"
+    },
+    {
+     "q": "schließen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schließt"
+     ],
+     "bad": [
+      "schloss"
+     ],
+     "spec": "row 81 — schließen, Präsens: schließt"
+    },
+    {
+     "q": "schlingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schlingt"
+     ],
+     "bad": [
+      "schlang"
+     ],
+     "spec": "row 82 — schlingen, Präsens: schlingt"
+    },
+    {
+     "q": "schmeißen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schmeißt"
+     ],
+     "bad": [
+      "schmiss"
+     ],
+     "spec": "row 83 — schmeißen, Präsens: schmeißt"
+    },
+    {
+     "q": "schmelzen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schmilzt"
+     ],
+     "bad": [
+      "schmelzt"
+     ],
+     "spec": "row 84 — schmelzen, Präsens: schmilzt"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präsens",
+    "rows": [
+     73,
+     84
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-1-8",
+   "type": "type",
+   "title": "Präsens, Runde 8: schneiden bis senden",
+   "instr": "Schreibe die Präsensform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "schneiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schneidet"
+     ],
+     "bad": [
+      "schnitt"
+     ],
+     "spec": "row 85 — schneiden, Präsens: schneidet"
+    },
+    {
+     "q": "schreiben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schreibt"
+     ],
+     "bad": [
+      "schrieb"
+     ],
+     "spec": "row 86 — schreiben, Präsens: schreibt"
+    },
+    {
+     "q": "schreien",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schreit"
+     ],
+     "bad": [
+      "schrie"
+     ],
+     "spec": "row 87 — schreien, Präsens: schreit"
+    },
+    {
+     "q": "schreiten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schreitet"
+     ],
+     "bad": [
+      "schritt"
+     ],
+     "spec": "row 88 — schreiten, Präsens: schreitet"
+    },
+    {
+     "q": "schweigen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schweigt"
+     ],
+     "bad": [
+      "schwieg"
+     ],
+     "spec": "row 89 — schweigen, Präsens: schweigt"
+    },
+    {
+     "q": "schwellen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schwillt"
+     ],
+     "bad": [
+      "schwellt"
+     ],
+     "spec": "row 90 — schwellen, Präsens: schwillt"
+    },
+    {
+     "q": "schwimmen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schwimmt"
+     ],
+     "bad": [
+      "schwamm"
+     ],
+     "spec": "row 91 — schwimmen, Präsens: schwimmt"
+    },
+    {
+     "q": "schwingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schwingt"
+     ],
+     "bad": [
+      "schwang"
+     ],
+     "spec": "row 92 — schwingen, Präsens: schwingt"
+    },
+    {
+     "q": "schwören",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schwört"
+     ],
+     "bad": [
+      "schwor"
+     ],
+     "spec": "row 93 — schwören, Präsens: schwört"
+    },
+    {
+     "q": "sehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sieht"
+     ],
+     "bad": [
+      "seht"
+     ],
+     "spec": "row 94 — sehen, Präsens: sieht"
+    },
+    {
+     "q": "senden (etwas verschicken)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sendet"
+     ],
+     "bad": [
+      "sandte"
+     ],
+     "spec": "row 95 — senden, Präsens: sendet"
+    },
+    {
+     "q": "senden (im Radio oder Fernsehen ausstrahlen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sendet"
+     ],
+     "bad": [
+      "sendete"
+     ],
+     "spec": "row 96 — senden, Präsens: sendet"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präsens",
+    "rows": [
+     85,
+     96
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-1-9",
+   "type": "type",
+   "title": "Präsens, Runde 9: singen bis stoßen",
+   "instr": "Schreibe die Präsensform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "singen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "singt"
+     ],
+     "bad": [
+      "sang"
+     ],
+     "spec": "row 97 — singen, Präsens: singt"
+    },
+    {
+     "q": "sinken",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sinkt"
+     ],
+     "bad": [
+      "sank"
+     ],
+     "spec": "row 98 — sinken, Präsens: sinkt"
+    },
+    {
+     "q": "sitzen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sitzt"
+     ],
+     "bad": [
+      "saß"
+     ],
+     "spec": "row 99 — sitzen, Präsens: sitzt"
+    },
+    {
+     "q": "spinnen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "spinnt"
+     ],
+     "bad": [
+      "spann"
+     ],
+     "spec": "row 100 — spinnen, Präsens: spinnt"
+    },
+    {
+     "q": "sprechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "spricht"
+     ],
+     "bad": [
+      "sprecht"
+     ],
+     "spec": "row 101 — sprechen, Präsens: spricht"
+    },
+    {
+     "q": "springen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "springt"
+     ],
+     "bad": [
+      "sprang"
+     ],
+     "spec": "row 102 — springen, Präsens: springt"
+    },
+    {
+     "q": "stechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sticht"
+     ],
+     "bad": [
+      "stecht"
+     ],
+     "spec": "row 103 — stechen, Präsens: sticht"
+    },
+    {
+     "q": "stehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "steht"
+     ],
+     "bad": [
+      "stand"
+     ],
+     "spec": "row 104 — stehen, Präsens: steht"
+    },
+    {
+     "q": "stehlen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "stiehlt"
+     ],
+     "bad": [
+      "stehlt"
+     ],
+     "spec": "row 105 — stehlen, Präsens: stiehlt"
+    },
+    {
+     "q": "steigen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "steigt"
+     ],
+     "bad": [
+      "stieg"
+     ],
+     "spec": "row 106 — steigen, Präsens: steigt"
+    },
+    {
+     "q": "sterben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "stirbt"
+     ],
+     "bad": [
+      "sterbt"
+     ],
+     "spec": "row 107 — sterben, Präsens: stirbt"
+    },
+    {
+     "q": "stoßen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "stößt"
+     ],
+     "bad": [
+      "stoßt"
+     ],
+     "spec": "row 108 — stoßen, Präsens: stößt"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präsens",
+    "rows": [
+     97,
+     108
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-1-10",
+   "type": "type",
+   "title": "Präsens, Runde 10: streichen bis vergessen",
+   "instr": "Schreibe die Präsensform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "streichen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "streicht"
+     ],
+     "bad": [
+      "strich"
+     ],
+     "spec": "row 109 — streichen, Präsens: streicht"
+    },
+    {
+     "q": "streiten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "streitet"
+     ],
+     "bad": [
+      "stritt"
+     ],
+     "spec": "row 110 — streiten, Präsens: streitet"
+    },
+    {
+     "q": "tragen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "trägt"
+     ],
+     "bad": [
+      "tragt"
+     ],
+     "spec": "row 111 — tragen, Präsens: trägt"
+    },
+    {
+     "q": "treffen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "trifft"
+     ],
+     "bad": [
+      "trefft"
+     ],
+     "spec": "row 112 — treffen, Präsens: trifft"
+    },
+    {
+     "q": "treiben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "treibt"
+     ],
+     "bad": [
+      "trieb"
+     ],
+     "spec": "row 113 — treiben, Präsens: treibt"
+    },
+    {
+     "q": "treten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "tritt"
+     ],
+     "bad": [
+      "tretet"
+     ],
+     "spec": "row 114 — treten, Präsens: tritt"
+    },
+    {
+     "q": "trinken",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "trinkt"
+     ],
+     "bad": [
+      "trank"
+     ],
+     "spec": "row 115 — trinken, Präsens: trinkt"
+    },
+    {
+     "q": "tun",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "tut"
+     ],
+     "bad": [
+      "tat"
+     ],
+     "spec": "row 116 — tun, Präsens: tut"
+    },
+    {
+     "q": "überwinden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "überwindet"
+     ],
+     "bad": [
+      "überwand"
+     ],
+     "spec": "row 117 — überwinden, Präsens: überwindet"
+    },
+    {
+     "q": "unterscheiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "unterscheidet"
+     ],
+     "bad": [
+      "unterschied"
+     ],
+     "spec": "row 118 — unterscheiden, Präsens: unterscheidet"
+    },
+    {
+     "q": "verderben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "verdirbt"
+     ],
+     "bad": [
+      "verderbt"
+     ],
+     "spec": "row 119 — verderben, Präsens: verdirbt"
+    },
+    {
+     "q": "vergessen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "vergisst"
+     ],
+     "bad": [
+      "vergesst"
+     ],
+     "spec": "row 120 — vergessen, Präsens: vergisst"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präsens",
+    "rows": [
+     109,
+     120
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-1-11",
+   "type": "type",
+   "title": "Präsens, Runde 11: verlieren bis wiegen",
+   "instr": "Schreibe die Präsensform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "verlieren",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "verliert"
+     ],
+     "bad": [
+      "verlor"
+     ],
+     "spec": "row 121 — verlieren, Präsens: verliert"
+    },
+    {
+     "q": "verschwinden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "verschwindet"
+     ],
+     "bad": [
+      "verschwand"
+     ],
+     "spec": "row 122 — verschwinden, Präsens: verschwindet"
+    },
+    {
+     "q": "verzeihen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "verzeiht"
+     ],
+     "bad": [
+      "verzieh"
+     ],
+     "spec": "row 123 — verzeihen, Präsens: verzeiht"
+    },
+    {
+     "q": "wachsen (größer werden)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wächst"
+     ],
+     "bad": [
+      "wachst"
+     ],
+     "spec": "row 124 — wachsen, Präsens: wächst"
+    },
+    {
+     "q": "waschen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wäscht"
+     ],
+     "bad": [
+      "wascht"
+     ],
+     "spec": "row 125 — waschen, Präsens: wäscht"
+    },
+    {
+     "q": "weichen (Platz machen, zurückgehen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "weicht"
+     ],
+     "bad": [
+      "wich"
+     ],
+     "spec": "row 126 — weichen, Präsens: weicht"
+    },
+    {
+     "q": "weisen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "weist"
+     ],
+     "bad": [
+      "wies"
+     ],
+     "spec": "row 127 — weisen, Präsens: weist"
+    },
+    {
+     "q": "sich wenden (sich mit einer Bitte an jemanden richten)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wendet sich"
+     ],
+     "bad": [
+      "wandte sich"
+     ],
+     "spec": "row 128 — sich wenden, Präsens: wendet sich"
+    },
+    {
+     "q": "wenden (die Fahrtrichtung umkehren, umdrehen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wendet"
+     ],
+     "bad": [
+      "wendete"
+     ],
+     "spec": "row 129 — wenden, Präsens: wendet"
+    },
+    {
+     "q": "werben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wirbt"
+     ],
+     "bad": [
+      "werbt"
+     ],
+     "spec": "row 130 — werben, Präsens: wirbt"
+    },
+    {
+     "q": "werfen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wirft"
+     ],
+     "bad": [
+      "werft"
+     ],
+     "spec": "row 131 — werfen, Präsens: wirft"
+    },
+    {
+     "q": "wiegen (sanft hin und her bewegen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wiegt"
+     ],
+     "bad": [
+      "wiegte"
+     ],
+     "spec": "row 132 — wiegen, Präsens: wiegt"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präsens",
+    "rows": [
+     121,
+     132
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-1-12",
+   "type": "type",
+   "title": "Präsens, Runde 12: wiegen bis wollen",
+   "instr": "Schreibe die Präsensform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "wiegen (ein Gewicht haben, das Gewicht bestimmen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wiegt"
+     ],
+     "bad": [
+      "wog"
+     ],
+     "spec": "row 133 — wiegen, Präsens: wiegt"
+    },
+    {
+     "q": "wissen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "weiß"
+     ],
+     "bad": [
+      "wisst"
+     ],
+     "spec": "row 134 — wissen, Präsens: weiß"
+    },
+    {
+     "q": "ziehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "zieht"
+     ],
+     "bad": [
+      "zog"
+     ],
+     "spec": "row 135 — ziehen, Präsens: zieht"
+    },
+    {
+     "q": "zwingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "zwingt"
+     ],
+     "bad": [
+      "zwang"
+     ],
+     "spec": "row 136 — zwingen, Präsens: zwingt"
+    },
+    {
+     "q": "haben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat"
+     ],
+     "bad": [
+      "habt"
+     ],
+     "spec": "row 137 — haben, Präsens: hat"
+    },
+    {
+     "q": "sein",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist"
+     ],
+     "bad": [
+      "seit"
+     ],
+     "spec": "row 138 — sein, Präsens: ist"
+    },
+    {
+     "q": "werden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wird"
+     ],
+     "bad": [
+      "werdet"
+     ],
+     "spec": "row 139 — werden, Präsens: wird"
+    },
+    {
+     "q": "dürfen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "darf"
+     ],
+     "bad": [
+      "dürft"
+     ],
+     "spec": "row 140 — dürfen, Präsens: darf"
+    },
+    {
+     "q": "können",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "kann"
+     ],
+     "bad": [
+      "könnt"
+     ],
+     "spec": "row 141 — können, Präsens: kann"
+    },
+    {
+     "q": "müssen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "muss"
+     ],
+     "bad": [
+      "müsst"
+     ],
+     "spec": "row 142 — müssen, Präsens: muss"
+    },
+    {
+     "q": "sollen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "soll"
+     ],
+     "bad": [
+      "sollt"
+     ],
+     "spec": "row 143 — sollen, Präsens: soll"
+    },
+    {
+     "q": "wollen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "will"
+     ],
+     "bad": [
+      "wollt"
+     ],
+     "spec": "row 144 — wollen, Präsens: will"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präsens",
+    "rows": [
+     133,
+     144
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-2-1",
+   "type": "type",
+   "title": "Präteritum, Runde 1: backen bis bitten",
+   "instr": "Schreibe die Präteritumform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "backen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "backte",
+      "buk"
+     ],
+     "bad": [
+      "bak"
+     ],
+     "spec": "row 1 — backen, Präteritum: backte / buk"
+    },
+    {
+     "q": "beginnen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "begann"
+     ],
+     "bad": [
+      "beginnte"
+     ],
+     "spec": "row 2 — beginnen, Präteritum: begann"
+    },
+    {
+     "q": "beißen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "biss"
+     ],
+     "bad": [
+      "beißte"
+     ],
+     "spec": "row 3 — beißen, Präteritum: biss"
+    },
+    {
+     "q": "bergen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "barg"
+     ],
+     "bad": [
+      "bergte"
+     ],
+     "spec": "row 4 — bergen, Präteritum: barg"
+    },
+    {
+     "q": "sich besinnen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "besann sich"
+     ],
+     "bad": [
+      "besinnte sich"
+     ],
+     "spec": "row 5 — sich besinnen, Präteritum: besann sich"
+    },
+    {
+     "q": "betrügen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "betrog"
+     ],
+     "bad": [
+      "betrügte"
+     ],
+     "spec": "row 6 — betrügen, Präteritum: betrog"
+    },
+    {
+     "q": "bewegen (jemanden zu etwas veranlassen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bewog"
+     ],
+     "bad": [
+      "bewegte"
+     ],
+     "spec": "row 7 — bewegen, Präteritum: bewog"
+    },
+    {
+     "q": "bewegen (etwas in Bewegung bringen, sich regen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bewegte"
+     ],
+     "bad": [
+      "bewog"
+     ],
+     "spec": "row 8 — bewegen, Präteritum: bewegte"
+    },
+    {
+     "q": "beweisen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bewies"
+     ],
+     "bad": [
+      "beweiste"
+     ],
+     "spec": "row 9 — beweisen, Präteritum: bewies"
+    },
+    {
+     "q": "bieten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bot"
+     ],
+     "bad": [
+      "bietete"
+     ],
+     "spec": "row 10 — bieten, Präteritum: bot"
+    },
+    {
+     "q": "binden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "band"
+     ],
+     "bad": [
+      "bindete"
+     ],
+     "spec": "row 11 — binden, Präteritum: band"
+    },
+    {
+     "q": "bitten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bat"
+     ],
+     "bad": [
+      "bittete"
+     ],
+     "spec": "row 12 — bitten, Präteritum: bat"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präteritum",
+    "rows": [
+     1,
+     12
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-2-2",
+   "type": "type",
+   "title": "Präteritum, Runde 2: bleiben bis essen",
+   "instr": "Schreibe die Präteritumform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "bleiben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "blieb"
+     ],
+     "bad": [
+      "bleibte"
+     ],
+     "spec": "row 13 — bleiben, Präteritum: blieb"
+    },
+    {
+     "q": "braten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "briet"
+     ],
+     "bad": [
+      "bratete"
+     ],
+     "spec": "row 14 — braten, Präteritum: briet"
+    },
+    {
+     "q": "brechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "brach"
+     ],
+     "bad": [
+      "brechte"
+     ],
+     "spec": "row 15 — brechen, Präteritum: brach"
+    },
+    {
+     "q": "brennen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "brannte"
+     ],
+     "bad": [
+      "brennte"
+     ],
+     "spec": "row 16 — brennen, Präteritum: brannte"
+    },
+    {
+     "q": "bringen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "brachte"
+     ],
+     "bad": [
+      "bringte"
+     ],
+     "spec": "row 17 — bringen, Präteritum: brachte"
+    },
+    {
+     "q": "denken",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "dachte"
+     ],
+     "bad": [
+      "denkte"
+     ],
+     "spec": "row 18 — denken, Präteritum: dachte"
+    },
+    {
+     "q": "dringen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "drang"
+     ],
+     "bad": [
+      "dringte"
+     ],
+     "spec": "row 19 — dringen, Präteritum: drang"
+    },
+    {
+     "q": "empfehlen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "empfahl"
+     ],
+     "bad": [
+      "empfehlte"
+     ],
+     "spec": "row 20 — empfehlen, Präteritum: empfahl"
+    },
+    {
+     "q": "entscheiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "entschied"
+     ],
+     "bad": [
+      "entscheidete"
+     ],
+     "spec": "row 21 — entscheiden, Präteritum: entschied"
+    },
+    {
+     "q": "erschrecken (selbst einen Schreck bekommen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "erschrak"
+     ],
+     "bad": [
+      "erschreckte"
+     ],
+     "spec": "row 22 — erschrecken, Präteritum: erschrak"
+    },
+    {
+     "q": "erschrecken (jemandem einen Schreck einjagen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "erschreckte"
+     ],
+     "bad": [
+      "erschrak"
+     ],
+     "spec": "row 23 — erschrecken, Präteritum: erschreckte"
+    },
+    {
+     "q": "essen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "aß"
+     ],
+     "bad": [
+      "esste"
+     ],
+     "spec": "row 24 — essen, Präteritum: aß"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präteritum",
+    "rows": [
+     13,
+     24
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-2-3",
+   "type": "type",
+   "title": "Präteritum, Runde 3: fahren bis gelingen",
+   "instr": "Schreibe die Präteritumform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "fahren",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "fuhr"
+     ],
+     "bad": [
+      "fahrte"
+     ],
+     "spec": "row 25 — fahren, Präteritum: fuhr"
+    },
+    {
+     "q": "fallen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "fiel"
+     ],
+     "bad": [
+      "fallte"
+     ],
+     "spec": "row 26 — fallen, Präteritum: fiel"
+    },
+    {
+     "q": "fangen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "fing"
+     ],
+     "bad": [
+      "fangte"
+     ],
+     "spec": "row 27 — fangen, Präteritum: fing"
+    },
+    {
+     "q": "finden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "fand"
+     ],
+     "bad": [
+      "findete"
+     ],
+     "spec": "row 28 — finden, Präteritum: fand"
+    },
+    {
+     "q": "fliegen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "flog"
+     ],
+     "bad": [
+      "fliegte"
+     ],
+     "spec": "row 29 — fliegen, Präteritum: flog"
+    },
+    {
+     "q": "fliehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "floh"
+     ],
+     "bad": [
+      "fliehte"
+     ],
+     "spec": "row 30 — fliehen, Präteritum: floh"
+    },
+    {
+     "q": "fließen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "floss"
+     ],
+     "bad": [
+      "fließte"
+     ],
+     "spec": "row 31 — fließen, Präteritum: floss"
+    },
+    {
+     "q": "fressen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "fraß"
+     ],
+     "bad": [
+      "fresste"
+     ],
+     "spec": "row 32 — fressen, Präteritum: fraß"
+    },
+    {
+     "q": "frieren",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "fror"
+     ],
+     "bad": [
+      "frierte"
+     ],
+     "spec": "row 33 — frieren, Präteritum: fror"
+    },
+    {
+     "q": "geben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "gab"
+     ],
+     "bad": [
+      "gebte"
+     ],
+     "spec": "row 34 — geben, Präteritum: gab"
+    },
+    {
+     "q": "gehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ging"
+     ],
+     "bad": [
+      "gehte"
+     ],
+     "spec": "row 35 — gehen, Präteritum: ging"
+    },
+    {
+     "q": "gelingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "gelang"
+     ],
+     "bad": [
+      "gelingte"
+     ],
+     "spec": "row 36 — gelingen, Präteritum: gelang"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präteritum",
+    "rows": [
+     25,
+     36
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-2-4",
+   "type": "type",
+   "title": "Präteritum, Runde 4: gelten bis helfen",
+   "instr": "Schreibe die Präteritumform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "gelten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "galt"
+     ],
+     "bad": [
+      "geltete"
+     ],
+     "spec": "row 37 — gelten, Präteritum: galt"
+    },
+    {
+     "q": "genießen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "genoss"
+     ],
+     "bad": [
+      "genießte"
+     ],
+     "spec": "row 38 — genießen, Präteritum: genoss"
+    },
+    {
+     "q": "geschehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "geschah"
+     ],
+     "bad": [
+      "geschehte"
+     ],
+     "spec": "row 39 — geschehen, Präteritum: geschah"
+    },
+    {
+     "q": "gewinnen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "gewann"
+     ],
+     "bad": [
+      "gewinnte"
+     ],
+     "spec": "row 40 — gewinnen, Präteritum: gewann"
+    },
+    {
+     "q": "gleichen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "glich"
+     ],
+     "bad": [
+      "gleichte"
+     ],
+     "spec": "row 41 — gleichen, Präteritum: glich"
+    },
+    {
+     "q": "greifen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "griff"
+     ],
+     "bad": [
+      "greifte"
+     ],
+     "spec": "row 42 — greifen, Präteritum: griff"
+    },
+    {
+     "q": "halten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hielt"
+     ],
+     "bad": [
+      "haltete"
+     ],
+     "spec": "row 43 — halten, Präteritum: hielt"
+    },
+    {
+     "q": "hängen (sich irgendwo befinden, ohne Objekt)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hing"
+     ],
+     "bad": [
+      "hängte"
+     ],
+     "spec": "row 44 — hängen, Präteritum: hing"
+    },
+    {
+     "q": "hängen (etwas irgendwohin bringen, mit Objekt)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hängte"
+     ],
+     "bad": [
+      "hing"
+     ],
+     "spec": "row 45 — hängen, Präteritum: hängte"
+    },
+    {
+     "q": "heben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hob"
+     ],
+     "bad": [
+      "hebte"
+     ],
+     "spec": "row 46 — heben, Präteritum: hob"
+    },
+    {
+     "q": "heißen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hieß"
+     ],
+     "bad": [
+      "heißte"
+     ],
+     "spec": "row 47 — heißen, Präteritum: hieß"
+    },
+    {
+     "q": "helfen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "half"
+     ],
+     "bad": [
+      "helfte"
+     ],
+     "spec": "row 48 — helfen, Präteritum: half"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präteritum",
+    "rows": [
+     37,
+     48
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-2-5",
+   "type": "type",
+   "title": "Präteritum, Runde 5: kennen bis lügen",
+   "instr": "Schreibe die Präteritumform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "kennen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "kannte"
+     ],
+     "bad": [
+      "kennte"
+     ],
+     "spec": "row 49 — kennen, Präteritum: kannte"
+    },
+    {
+     "q": "klingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "klang"
+     ],
+     "bad": [
+      "klingte"
+     ],
+     "spec": "row 50 — klingen, Präteritum: klang"
+    },
+    {
+     "q": "kommen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "kam"
+     ],
+     "bad": [
+      "kommte"
+     ],
+     "spec": "row 51 — kommen, Präteritum: kam"
+    },
+    {
+     "q": "kriechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "kroch"
+     ],
+     "bad": [
+      "kriechte"
+     ],
+     "spec": "row 52 — kriechen, Präteritum: kroch"
+    },
+    {
+     "q": "laden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "lud"
+     ],
+     "bad": [
+      "ladete"
+     ],
+     "spec": "row 53 — laden, Präteritum: lud"
+    },
+    {
+     "q": "lassen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ließ"
+     ],
+     "bad": [
+      "lasste"
+     ],
+     "spec": "row 54 — lassen, Präteritum: ließ"
+    },
+    {
+     "q": "laufen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "lief"
+     ],
+     "bad": [
+      "laufte"
+     ],
+     "spec": "row 55 — laufen, Präteritum: lief"
+    },
+    {
+     "q": "leiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "litt"
+     ],
+     "bad": [
+      "leidete"
+     ],
+     "spec": "row 56 — leiden, Präteritum: litt"
+    },
+    {
+     "q": "leihen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "lieh"
+     ],
+     "bad": [
+      "leihte"
+     ],
+     "spec": "row 57 — leihen, Präteritum: lieh"
+    },
+    {
+     "q": "lesen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "las"
+     ],
+     "bad": [
+      "leste"
+     ],
+     "spec": "row 58 — lesen, Präteritum: las"
+    },
+    {
+     "q": "liegen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "lag"
+     ],
+     "bad": [
+      "liegte"
+     ],
+     "spec": "row 59 — liegen, Präteritum: lag"
+    },
+    {
+     "q": "lügen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "log"
+     ],
+     "bad": [
+      "lügte"
+     ],
+     "spec": "row 60 — lügen, Präteritum: log"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präteritum",
+    "rows": [
+     49,
+     60
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-2-6",
+   "type": "type",
+   "title": "Präteritum, Runde 6: meiden bis rufen",
+   "instr": "Schreibe die Präteritumform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "meiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "mied"
+     ],
+     "bad": [
+      "meidete"
+     ],
+     "spec": "row 61 — meiden, Präteritum: mied"
+    },
+    {
+     "q": "mögen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "mochte"
+     ],
+     "bad": [
+      "mogte"
+     ],
+     "spec": "row 62 — mögen, Präteritum: mochte"
+    },
+    {
+     "q": "nehmen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "nahm"
+     ],
+     "bad": [
+      "nehmte"
+     ],
+     "spec": "row 63 — nehmen, Präteritum: nahm"
+    },
+    {
+     "q": "nennen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "nannte"
+     ],
+     "bad": [
+      "nennte"
+     ],
+     "spec": "row 64 — nennen, Präteritum: nannte"
+    },
+    {
+     "q": "raten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "riet"
+     ],
+     "bad": [
+      "ratete"
+     ],
+     "spec": "row 65 — raten, Präteritum: riet"
+    },
+    {
+     "q": "reiben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "rieb"
+     ],
+     "bad": [
+      "reibte"
+     ],
+     "spec": "row 66 — reiben, Präteritum: rieb"
+    },
+    {
+     "q": "reißen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "riss"
+     ],
+     "bad": [
+      "reißte"
+     ],
+     "spec": "row 67 — reißen, Präteritum: riss"
+    },
+    {
+     "q": "reiten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ritt"
+     ],
+     "bad": [
+      "reitete"
+     ],
+     "spec": "row 68 — reiten, Präteritum: ritt"
+    },
+    {
+     "q": "rennen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "rannte"
+     ],
+     "bad": [
+      "rennte"
+     ],
+     "spec": "row 69 — rennen, Präteritum: rannte"
+    },
+    {
+     "q": "riechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "roch"
+     ],
+     "bad": [
+      "riechte"
+     ],
+     "spec": "row 70 — riechen, Präteritum: roch"
+    },
+    {
+     "q": "ringen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "rang"
+     ],
+     "bad": [
+      "ringte"
+     ],
+     "spec": "row 71 — ringen, Präteritum: rang"
+    },
+    {
+     "q": "rufen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "rief"
+     ],
+     "bad": [
+      "rufte"
+     ],
+     "spec": "row 72 — rufen, Präteritum: rief"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präteritum",
+    "rows": [
+     61,
+     72
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-2-7",
+   "type": "type",
+   "title": "Präteritum, Runde 7: schaffen bis schmelzen",
+   "instr": "Schreibe die Präteritumform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "schaffen (etwas Neues hervorbringen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schuf"
+     ],
+     "bad": [
+      "schaffte"
+     ],
+     "spec": "row 73 — schaffen, Präteritum: schuf"
+    },
+    {
+     "q": "schaffen (etwas bewältigen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schaffte"
+     ],
+     "bad": [
+      "schuf"
+     ],
+     "spec": "row 74 — schaffen, Präteritum: schaffte"
+    },
+    {
+     "q": "scheinen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schien"
+     ],
+     "bad": [
+      "scheinte"
+     ],
+     "spec": "row 75 — scheinen, Präteritum: schien"
+    },
+    {
+     "q": "schieben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schob"
+     ],
+     "bad": [
+      "schiebte"
+     ],
+     "spec": "row 76 — schieben, Präteritum: schob"
+    },
+    {
+     "q": "schlafen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schlief"
+     ],
+     "bad": [
+      "schlafte"
+     ],
+     "spec": "row 77 — schlafen, Präteritum: schlief"
+    },
+    {
+     "q": "schlagen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schlug"
+     ],
+     "bad": [
+      "schlagte"
+     ],
+     "spec": "row 78 — schlagen, Präteritum: schlug"
+    },
+    {
+     "q": "schleichen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schlich"
+     ],
+     "bad": [
+      "schleichte"
+     ],
+     "spec": "row 79 — schleichen, Präteritum: schlich"
+    },
+    {
+     "q": "schleifen (schärfen, glätten)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schliff"
+     ],
+     "bad": [
+      "schleifte"
+     ],
+     "spec": "row 80 — schleifen, Präteritum: schliff"
+    },
+    {
+     "q": "schließen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schloss"
+     ],
+     "bad": [
+      "schließte"
+     ],
+     "spec": "row 81 — schließen, Präteritum: schloss"
+    },
+    {
+     "q": "schlingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schlang"
+     ],
+     "bad": [
+      "schlingte"
+     ],
+     "spec": "row 82 — schlingen, Präteritum: schlang"
+    },
+    {
+     "q": "schmeißen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schmiss"
+     ],
+     "bad": [
+      "schmeißte"
+     ],
+     "spec": "row 83 — schmeißen, Präteritum: schmiss"
+    },
+    {
+     "q": "schmelzen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schmolz"
+     ],
+     "bad": [
+      "schmelzte"
+     ],
+     "spec": "row 84 — schmelzen, Präteritum: schmolz"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präteritum",
+    "rows": [
+     73,
+     84
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-2-8",
+   "type": "type",
+   "title": "Präteritum, Runde 8: schneiden bis senden",
+   "instr": "Schreibe die Präteritumform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "schneiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schnitt"
+     ],
+     "bad": [
+      "schneidete"
+     ],
+     "spec": "row 85 — schneiden, Präteritum: schnitt"
+    },
+    {
+     "q": "schreiben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schrieb"
+     ],
+     "bad": [
+      "schreibte"
+     ],
+     "spec": "row 86 — schreiben, Präteritum: schrieb"
+    },
+    {
+     "q": "schreien",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schrie"
+     ],
+     "bad": [
+      "schreite"
+     ],
+     "spec": "row 87 — schreien, Präteritum: schrie"
+    },
+    {
+     "q": "schreiten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schritt"
+     ],
+     "bad": [
+      "schreitete"
+     ],
+     "spec": "row 88 — schreiten, Präteritum: schritt"
+    },
+    {
+     "q": "schweigen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schwieg"
+     ],
+     "bad": [
+      "schweigte"
+     ],
+     "spec": "row 89 — schweigen, Präteritum: schwieg"
+    },
+    {
+     "q": "schwellen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schwoll"
+     ],
+     "bad": [
+      "schwellte"
+     ],
+     "spec": "row 90 — schwellen, Präteritum: schwoll"
+    },
+    {
+     "q": "schwimmen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schwamm"
+     ],
+     "bad": [
+      "schwimmte"
+     ],
+     "spec": "row 91 — schwimmen, Präteritum: schwamm"
+    },
+    {
+     "q": "schwingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schwang"
+     ],
+     "bad": [
+      "schwingte"
+     ],
+     "spec": "row 92 — schwingen, Präteritum: schwang"
+    },
+    {
+     "q": "schwören",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "schwor"
+     ],
+     "bad": [
+      "schwörte"
+     ],
+     "spec": "row 93 — schwören, Präteritum: schwor"
+    },
+    {
+     "q": "sehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sah"
+     ],
+     "bad": [
+      "sehte"
+     ],
+     "spec": "row 94 — sehen, Präteritum: sah"
+    },
+    {
+     "q": "senden (etwas verschicken)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sandte",
+      "sendete"
+     ],
+     "bad": [
+      "sand"
+     ],
+     "spec": "row 95 — senden, Präteritum: sandte / sendete"
+    },
+    {
+     "q": "senden (im Radio oder Fernsehen ausstrahlen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sendete"
+     ],
+     "bad": [
+      "sandte"
+     ],
+     "spec": "row 96 — senden, Präteritum: sendete"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präteritum",
+    "rows": [
+     85,
+     96
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-2-9",
+   "type": "type",
+   "title": "Präteritum, Runde 9: singen bis stoßen",
+   "instr": "Schreibe die Präteritumform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "singen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sang"
+     ],
+     "bad": [
+      "singte"
+     ],
+     "spec": "row 97 — singen, Präteritum: sang"
+    },
+    {
+     "q": "sinken",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sank"
+     ],
+     "bad": [
+      "sinkte"
+     ],
+     "spec": "row 98 — sinken, Präteritum: sank"
+    },
+    {
+     "q": "sitzen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "saß"
+     ],
+     "bad": [
+      "sitzte"
+     ],
+     "spec": "row 99 — sitzen, Präteritum: saß"
+    },
+    {
+     "q": "spinnen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "spann"
+     ],
+     "bad": [
+      "spinnte"
+     ],
+     "spec": "row 100 — spinnen, Präteritum: spann"
+    },
+    {
+     "q": "sprechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sprach"
+     ],
+     "bad": [
+      "sprechte"
+     ],
+     "spec": "row 101 — sprechen, Präteritum: sprach"
+    },
+    {
+     "q": "springen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sprang"
+     ],
+     "bad": [
+      "springte"
+     ],
+     "spec": "row 102 — springen, Präteritum: sprang"
+    },
+    {
+     "q": "stechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "stach"
+     ],
+     "bad": [
+      "stechte"
+     ],
+     "spec": "row 103 — stechen, Präteritum: stach"
+    },
+    {
+     "q": "stehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "stand"
+     ],
+     "bad": [
+      "stehte"
+     ],
+     "spec": "row 104 — stehen, Präteritum: stand"
+    },
+    {
+     "q": "stehlen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "stahl"
+     ],
+     "bad": [
+      "stehlte"
+     ],
+     "spec": "row 105 — stehlen, Präteritum: stahl"
+    },
+    {
+     "q": "steigen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "stieg"
+     ],
+     "bad": [
+      "steigte"
+     ],
+     "spec": "row 106 — steigen, Präteritum: stieg"
+    },
+    {
+     "q": "sterben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "starb"
+     ],
+     "bad": [
+      "sterbte"
+     ],
+     "spec": "row 107 — sterben, Präteritum: starb"
+    },
+    {
+     "q": "stoßen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "stieß"
+     ],
+     "bad": [
+      "stoßte"
+     ],
+     "spec": "row 108 — stoßen, Präteritum: stieß"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präteritum",
+    "rows": [
+     97,
+     108
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-2-10",
+   "type": "type",
+   "title": "Präteritum, Runde 10: streichen bis vergessen",
+   "instr": "Schreibe die Präteritumform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "streichen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "strich"
+     ],
+     "bad": [
+      "streichte"
+     ],
+     "spec": "row 109 — streichen, Präteritum: strich"
+    },
+    {
+     "q": "streiten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "stritt"
+     ],
+     "bad": [
+      "streitete"
+     ],
+     "spec": "row 110 — streiten, Präteritum: stritt"
+    },
+    {
+     "q": "tragen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "trug"
+     ],
+     "bad": [
+      "tragte"
+     ],
+     "spec": "row 111 — tragen, Präteritum: trug"
+    },
+    {
+     "q": "treffen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "traf"
+     ],
+     "bad": [
+      "treffte"
+     ],
+     "spec": "row 112 — treffen, Präteritum: traf"
+    },
+    {
+     "q": "treiben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "trieb"
+     ],
+     "bad": [
+      "treibte"
+     ],
+     "spec": "row 113 — treiben, Präteritum: trieb"
+    },
+    {
+     "q": "treten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "trat"
+     ],
+     "bad": [
+      "tretete"
+     ],
+     "spec": "row 114 — treten, Präteritum: trat"
+    },
+    {
+     "q": "trinken",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "trank"
+     ],
+     "bad": [
+      "trinkte"
+     ],
+     "spec": "row 115 — trinken, Präteritum: trank"
+    },
+    {
+     "q": "tun",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "tat"
+     ],
+     "bad": [
+      "tute"
+     ],
+     "spec": "row 116 — tun, Präteritum: tat"
+    },
+    {
+     "q": "überwinden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "überwand"
+     ],
+     "bad": [
+      "überwindete"
+     ],
+     "spec": "row 117 — überwinden, Präteritum: überwand"
+    },
+    {
+     "q": "unterscheiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "unterschied"
+     ],
+     "bad": [
+      "unterscheidete"
+     ],
+     "spec": "row 118 — unterscheiden, Präteritum: unterschied"
+    },
+    {
+     "q": "verderben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "verdarb"
+     ],
+     "bad": [
+      "verderbte"
+     ],
+     "spec": "row 119 — verderben, Präteritum: verdarb"
+    },
+    {
+     "q": "vergessen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "vergaß"
+     ],
+     "bad": [
+      "vergesste"
+     ],
+     "spec": "row 120 — vergessen, Präteritum: vergaß"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präteritum",
+    "rows": [
+     109,
+     120
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-2-11",
+   "type": "type",
+   "title": "Präteritum, Runde 11: verlieren bis wiegen",
+   "instr": "Schreibe die Präteritumform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "verlieren",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "verlor"
+     ],
+     "bad": [
+      "verlierte"
+     ],
+     "spec": "row 121 — verlieren, Präteritum: verlor"
+    },
+    {
+     "q": "verschwinden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "verschwand"
+     ],
+     "bad": [
+      "verschwindete"
+     ],
+     "spec": "row 122 — verschwinden, Präteritum: verschwand"
+    },
+    {
+     "q": "verzeihen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "verzieh"
+     ],
+     "bad": [
+      "verzeihte"
+     ],
+     "spec": "row 123 — verzeihen, Präteritum: verzieh"
+    },
+    {
+     "q": "wachsen (größer werden)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wuchs"
+     ],
+     "bad": [
+      "wachste"
+     ],
+     "spec": "row 124 — wachsen, Präteritum: wuchs"
+    },
+    {
+     "q": "waschen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wusch"
+     ],
+     "bad": [
+      "waschte"
+     ],
+     "spec": "row 125 — waschen, Präteritum: wusch"
+    },
+    {
+     "q": "weichen (Platz machen, zurückgehen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wich"
+     ],
+     "bad": [
+      "weichte"
+     ],
+     "spec": "row 126 — weichen, Präteritum: wich"
+    },
+    {
+     "q": "weisen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wies"
+     ],
+     "bad": [
+      "weiste"
+     ],
+     "spec": "row 127 — weisen, Präteritum: wies"
+    },
+    {
+     "q": "sich wenden (sich mit einer Bitte an jemanden richten)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wandte sich",
+      "wendete sich"
+     ],
+     "bad": [
+      "wand sich"
+     ],
+     "spec": "row 128 — sich wenden, Präteritum: wandte sich / wendete sich"
+    },
+    {
+     "q": "wenden (die Fahrtrichtung umkehren, umdrehen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wendete"
+     ],
+     "bad": [
+      "wandte"
+     ],
+     "spec": "row 129 — wenden, Präteritum: wendete"
+    },
+    {
+     "q": "werben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "warb"
+     ],
+     "bad": [
+      "werbte"
+     ],
+     "spec": "row 130 — werben, Präteritum: warb"
+    },
+    {
+     "q": "werfen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "warf"
+     ],
+     "bad": [
+      "werfte"
+     ],
+     "spec": "row 131 — werfen, Präteritum: warf"
+    },
+    {
+     "q": "wiegen (sanft hin und her bewegen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wiegte"
+     ],
+     "bad": [
+      "wog"
+     ],
+     "spec": "row 132 — wiegen, Präteritum: wiegte"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präteritum",
+    "rows": [
+     121,
+     132
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-2-12",
+   "type": "type",
+   "title": "Präteritum, Runde 12: wiegen bis wollen",
+   "instr": "Schreibe die Präteritumform für er/sie/es. Bei reflexiven Verben gehört *sich* dazu. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "wiegen (ein Gewicht haben, das Gewicht bestimmen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wog"
+     ],
+     "bad": [
+      "wiegte"
+     ],
+     "spec": "row 133 — wiegen, Präteritum: wog"
+    },
+    {
+     "q": "wissen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wusste"
+     ],
+     "bad": [
+      "wisste"
+     ],
+     "spec": "row 134 — wissen, Präteritum: wusste"
+    },
+    {
+     "q": "ziehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "zog"
+     ],
+     "bad": [
+      "ziehte"
+     ],
+     "spec": "row 135 — ziehen, Präteritum: zog"
+    },
+    {
+     "q": "zwingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "zwang"
+     ],
+     "bad": [
+      "zwingte"
+     ],
+     "spec": "row 136 — zwingen, Präteritum: zwang"
+    },
+    {
+     "q": "haben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hatte"
+     ],
+     "bad": [
+      "habte"
+     ],
+     "spec": "row 137 — haben, Präteritum: hatte"
+    },
+    {
+     "q": "sein",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "war"
+     ],
+     "bad": [
+      "seite"
+     ],
+     "spec": "row 138 — sein, Präteritum: war"
+    },
+    {
+     "q": "werden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wurde"
+     ],
+     "bad": [
+      "werdete"
+     ],
+     "spec": "row 139 — werden, Präteritum: wurde"
+    },
+    {
+     "q": "dürfen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "durfte"
+     ],
+     "bad": [
+      "darfte"
+     ],
+     "spec": "row 140 — dürfen, Präteritum: durfte"
+    },
+    {
+     "q": "können",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "konnte"
+     ],
+     "bad": [
+      "konnete"
+     ],
+     "spec": "row 141 — können, Präteritum: konnte"
+    },
+    {
+     "q": "müssen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "musste"
+     ],
+     "bad": [
+      "muste"
+     ],
+     "spec": "row 142 — müssen, Präteritum: musste"
+    },
+    {
+     "q": "sollen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "sollte"
+     ],
+     "bad": [
+      "sollete"
+     ],
+     "spec": "row 143 — sollen, Präteritum: sollte"
+    },
+    {
+     "q": "wollen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "wollte"
+     ],
+     "bad": [
+      "wollete"
+     ],
+     "spec": "row 144 — wollen, Präteritum: wollte"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präteritum",
+    "rows": [
+     133,
+     144
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-3-1",
+   "type": "type",
+   "title": "Perfekt, Runde 1: backen bis bitten",
+   "instr": "Schreibe das Perfekt für er/sie/es: Hilfsverb und Partizip II (bei reflexiven Verben mit *sich*). Wo beide Hilfsverben möglich sind, zählt jede richtige Lösung. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "backen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gebacken"
+     ],
+     "bad": [
+      "ist gebacken"
+     ],
+     "spec": "row 1 — backen, Perfekt: hat gebacken"
+    },
+    {
+     "q": "beginnen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat begonnen"
+     ],
+     "bad": [
+      "ist begonnen"
+     ],
+     "spec": "row 2 — beginnen, Perfekt: hat begonnen"
+    },
+    {
+     "q": "beißen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gebissen"
+     ],
+     "bad": [
+      "ist gebissen"
+     ],
+     "spec": "row 3 — beißen, Perfekt: hat gebissen"
+    },
+    {
+     "q": "bergen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geborgen"
+     ],
+     "bad": [
+      "ist geborgen"
+     ],
+     "spec": "row 4 — bergen, Perfekt: hat geborgen"
+    },
+    {
+     "q": "sich besinnen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat sich besonnen"
+     ],
+     "bad": [
+      "ist sich besonnen"
+     ],
+     "spec": "row 5 — sich besinnen, Perfekt: hat sich besonnen"
+    },
+    {
+     "q": "betrügen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat betrogen"
+     ],
+     "bad": [
+      "ist betrogen"
+     ],
+     "spec": "row 6 — betrügen, Perfekt: hat betrogen"
+    },
+    {
+     "q": "bewegen (jemanden zu etwas veranlassen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat bewogen"
+     ],
+     "bad": [
+      "hat bewegt"
+     ],
+     "spec": "row 7 — bewegen, Perfekt: hat bewogen"
+    },
+    {
+     "q": "bewegen (etwas in Bewegung bringen, sich regen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat bewegt"
+     ],
+     "bad": [
+      "hat bewogen"
+     ],
+     "spec": "row 8 — bewegen, Perfekt: hat bewegt"
+    },
+    {
+     "q": "beweisen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat bewiesen"
+     ],
+     "bad": [
+      "ist bewiesen"
+     ],
+     "spec": "row 9 — beweisen, Perfekt: hat bewiesen"
+    },
+    {
+     "q": "bieten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geboten"
+     ],
+     "bad": [
+      "ist geboten"
+     ],
+     "spec": "row 10 — bieten, Perfekt: hat geboten"
+    },
+    {
+     "q": "binden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gebunden"
+     ],
+     "bad": [
+      "ist gebunden"
+     ],
+     "spec": "row 11 — binden, Perfekt: hat gebunden"
+    },
+    {
+     "q": "bitten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gebeten"
+     ],
+     "bad": [
+      "ist gebeten"
+     ],
+     "spec": "row 12 — bitten, Perfekt: hat gebeten"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Perfekt",
+    "rows": [
+     1,
+     12
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-3-2",
+   "type": "type",
+   "title": "Perfekt, Runde 2: bleiben bis essen",
+   "instr": "Schreibe das Perfekt für er/sie/es: Hilfsverb und Partizip II (bei reflexiven Verben mit *sich*). Wo beide Hilfsverben möglich sind, zählt jede richtige Lösung. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "bleiben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist geblieben"
+     ],
+     "bad": [
+      "hat geblieben"
+     ],
+     "spec": "row 13 — bleiben, Perfekt: ist geblieben"
+    },
+    {
+     "q": "braten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gebraten"
+     ],
+     "bad": [
+      "ist gebraten"
+     ],
+     "spec": "row 14 — braten, Perfekt: hat gebraten"
+    },
+    {
+     "q": "brechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gebrochen",
+      "ist gebrochen"
+     ],
+     "bad": [
+      "hat gebrecht"
+     ],
+     "spec": "row 15 — brechen, Perfekt: hat gebrochen / ist gebrochen"
+    },
+    {
+     "q": "brennen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gebrannt"
+     ],
+     "bad": [
+      "ist gebrannt"
+     ],
+     "spec": "row 16 — brennen, Perfekt: hat gebrannt"
+    },
+    {
+     "q": "bringen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gebracht"
+     ],
+     "bad": [
+      "ist gebracht"
+     ],
+     "spec": "row 17 — bringen, Perfekt: hat gebracht"
+    },
+    {
+     "q": "denken",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gedacht"
+     ],
+     "bad": [
+      "ist gedacht"
+     ],
+     "spec": "row 18 — denken, Perfekt: hat gedacht"
+    },
+    {
+     "q": "dringen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gedrungen",
+      "ist gedrungen"
+     ],
+     "bad": [
+      "hat gedringt"
+     ],
+     "spec": "row 19 — dringen, Perfekt: hat gedrungen / ist gedrungen"
+    },
+    {
+     "q": "empfehlen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat empfohlen"
+     ],
+     "bad": [
+      "ist empfohlen"
+     ],
+     "spec": "row 20 — empfehlen, Perfekt: hat empfohlen"
+    },
+    {
+     "q": "entscheiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat entschieden"
+     ],
+     "bad": [
+      "ist entschieden"
+     ],
+     "spec": "row 21 — entscheiden, Perfekt: hat entschieden"
+    },
+    {
+     "q": "erschrecken (selbst einen Schreck bekommen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist erschrocken"
+     ],
+     "bad": [
+      "hat erschreckt"
+     ],
+     "spec": "row 22 — erschrecken, Perfekt: ist erschrocken"
+    },
+    {
+     "q": "erschrecken (jemandem einen Schreck einjagen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat erschreckt"
+     ],
+     "bad": [
+      "ist erschrocken"
+     ],
+     "spec": "row 23 — erschrecken, Perfekt: hat erschreckt"
+    },
+    {
+     "q": "essen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gegessen"
+     ],
+     "bad": [
+      "ist gegessen"
+     ],
+     "spec": "row 24 — essen, Perfekt: hat gegessen"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Perfekt",
+    "rows": [
+     13,
+     24
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-3-3",
+   "type": "type",
+   "title": "Perfekt, Runde 3: fahren bis gelingen",
+   "instr": "Schreibe das Perfekt für er/sie/es: Hilfsverb und Partizip II (bei reflexiven Verben mit *sich*). Wo beide Hilfsverben möglich sind, zählt jede richtige Lösung. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "fahren",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gefahren",
+      "ist gefahren"
+     ],
+     "bad": [
+      "hat gefahrt"
+     ],
+     "spec": "row 25 — fahren, Perfekt: hat gefahren / ist gefahren"
+    },
+    {
+     "q": "fallen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gefallen"
+     ],
+     "bad": [
+      "hat gefallen"
+     ],
+     "spec": "row 26 — fallen, Perfekt: ist gefallen"
+    },
+    {
+     "q": "fangen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gefangen"
+     ],
+     "bad": [
+      "ist gefangen"
+     ],
+     "spec": "row 27 — fangen, Perfekt: hat gefangen"
+    },
+    {
+     "q": "finden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gefunden"
+     ],
+     "bad": [
+      "ist gefunden"
+     ],
+     "spec": "row 28 — finden, Perfekt: hat gefunden"
+    },
+    {
+     "q": "fliegen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist geflogen",
+      "hat geflogen"
+     ],
+     "bad": [
+      "hat gefliegt"
+     ],
+     "spec": "row 29 — fliegen, Perfekt: ist geflogen / hat geflogen"
+    },
+    {
+     "q": "fliehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist geflohen"
+     ],
+     "bad": [
+      "hat geflohen"
+     ],
+     "spec": "row 30 — fliehen, Perfekt: ist geflohen"
+    },
+    {
+     "q": "fließen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist geflossen"
+     ],
+     "bad": [
+      "hat geflossen"
+     ],
+     "spec": "row 31 — fließen, Perfekt: ist geflossen"
+    },
+    {
+     "q": "fressen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gefressen"
+     ],
+     "bad": [
+      "ist gefressen"
+     ],
+     "spec": "row 32 — fressen, Perfekt: hat gefressen"
+    },
+    {
+     "q": "frieren",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gefroren",
+      "ist gefroren"
+     ],
+     "bad": [
+      "hat gefriert"
+     ],
+     "spec": "row 33 — frieren, Perfekt: hat gefroren / ist gefroren"
+    },
+    {
+     "q": "geben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gegeben"
+     ],
+     "bad": [
+      "ist gegeben"
+     ],
+     "spec": "row 34 — geben, Perfekt: hat gegeben"
+    },
+    {
+     "q": "gehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gegangen"
+     ],
+     "bad": [
+      "hat gegangen"
+     ],
+     "spec": "row 35 — gehen, Perfekt: ist gegangen"
+    },
+    {
+     "q": "gelingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gelungen"
+     ],
+     "bad": [
+      "hat gelungen"
+     ],
+     "spec": "row 36 — gelingen, Perfekt: ist gelungen"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Perfekt",
+    "rows": [
+     25,
+     36
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-3-4",
+   "type": "type",
+   "title": "Perfekt, Runde 4: gelten bis helfen",
+   "instr": "Schreibe das Perfekt für er/sie/es: Hilfsverb und Partizip II (bei reflexiven Verben mit *sich*). Wo beide Hilfsverben möglich sind, zählt jede richtige Lösung. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "gelten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gegolten"
+     ],
+     "bad": [
+      "ist gegolten"
+     ],
+     "spec": "row 37 — gelten, Perfekt: hat gegolten"
+    },
+    {
+     "q": "genießen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat genossen"
+     ],
+     "bad": [
+      "ist genossen"
+     ],
+     "spec": "row 38 — genießen, Perfekt: hat genossen"
+    },
+    {
+     "q": "geschehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist geschehen"
+     ],
+     "bad": [
+      "hat geschehen"
+     ],
+     "spec": "row 39 — geschehen, Perfekt: ist geschehen"
+    },
+    {
+     "q": "gewinnen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gewonnen"
+     ],
+     "bad": [
+      "ist gewonnen"
+     ],
+     "spec": "row 40 — gewinnen, Perfekt: hat gewonnen"
+    },
+    {
+     "q": "gleichen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geglichen"
+     ],
+     "bad": [
+      "ist geglichen"
+     ],
+     "spec": "row 41 — gleichen, Perfekt: hat geglichen"
+    },
+    {
+     "q": "greifen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gegriffen"
+     ],
+     "bad": [
+      "ist gegriffen"
+     ],
+     "spec": "row 42 — greifen, Perfekt: hat gegriffen"
+    },
+    {
+     "q": "halten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gehalten"
+     ],
+     "bad": [
+      "ist gehalten"
+     ],
+     "spec": "row 43 — halten, Perfekt: hat gehalten"
+    },
+    {
+     "q": "hängen (sich irgendwo befinden, ohne Objekt)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gehangen",
+      "ist gehangen"
+     ],
+     "bad": [
+      "hat gehängt"
+     ],
+     "spec": "row 44 — hängen, Perfekt: hat gehangen / ist gehangen"
+    },
+    {
+     "q": "hängen (etwas irgendwohin bringen, mit Objekt)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gehängt"
+     ],
+     "bad": [
+      "hat gehangen"
+     ],
+     "spec": "row 45 — hängen, Perfekt: hat gehängt"
+    },
+    {
+     "q": "heben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gehoben"
+     ],
+     "bad": [
+      "ist gehoben"
+     ],
+     "spec": "row 46 — heben, Perfekt: hat gehoben"
+    },
+    {
+     "q": "heißen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geheißen"
+     ],
+     "bad": [
+      "ist geheißen"
+     ],
+     "spec": "row 47 — heißen, Perfekt: hat geheißen"
+    },
+    {
+     "q": "helfen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geholfen"
+     ],
+     "bad": [
+      "ist geholfen"
+     ],
+     "spec": "row 48 — helfen, Perfekt: hat geholfen"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Perfekt",
+    "rows": [
+     37,
+     48
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-3-5",
+   "type": "type",
+   "title": "Perfekt, Runde 5: kennen bis lügen",
+   "instr": "Schreibe das Perfekt für er/sie/es: Hilfsverb und Partizip II (bei reflexiven Verben mit *sich*). Wo beide Hilfsverben möglich sind, zählt jede richtige Lösung. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "kennen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gekannt"
+     ],
+     "bad": [
+      "ist gekannt"
+     ],
+     "spec": "row 49 — kennen, Perfekt: hat gekannt"
+    },
+    {
+     "q": "klingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geklungen"
+     ],
+     "bad": [
+      "ist geklungen"
+     ],
+     "spec": "row 50 — klingen, Perfekt: hat geklungen"
+    },
+    {
+     "q": "kommen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gekommen"
+     ],
+     "bad": [
+      "hat gekommen"
+     ],
+     "spec": "row 51 — kommen, Perfekt: ist gekommen"
+    },
+    {
+     "q": "kriechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gekrochen"
+     ],
+     "bad": [
+      "hat gekrochen"
+     ],
+     "spec": "row 52 — kriechen, Perfekt: ist gekrochen"
+    },
+    {
+     "q": "laden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geladen"
+     ],
+     "bad": [
+      "ist geladen"
+     ],
+     "spec": "row 53 — laden, Perfekt: hat geladen"
+    },
+    {
+     "q": "lassen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gelassen"
+     ],
+     "bad": [
+      "ist gelassen"
+     ],
+     "spec": "row 54 — lassen, Perfekt: hat gelassen"
+    },
+    {
+     "q": "laufen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gelaufen"
+     ],
+     "bad": [
+      "hat gelaufen"
+     ],
+     "spec": "row 55 — laufen, Perfekt: ist gelaufen"
+    },
+    {
+     "q": "leiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gelitten"
+     ],
+     "bad": [
+      "ist gelitten"
+     ],
+     "spec": "row 56 — leiden, Perfekt: hat gelitten"
+    },
+    {
+     "q": "leihen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geliehen"
+     ],
+     "bad": [
+      "ist geliehen"
+     ],
+     "spec": "row 57 — leihen, Perfekt: hat geliehen"
+    },
+    {
+     "q": "lesen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gelesen"
+     ],
+     "bad": [
+      "ist gelesen"
+     ],
+     "spec": "row 58 — lesen, Perfekt: hat gelesen"
+    },
+    {
+     "q": "liegen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gelegen",
+      "ist gelegen"
+     ],
+     "bad": [
+      "hat gelegt"
+     ],
+     "spec": "row 59 — liegen, Perfekt: hat gelegen / ist gelegen"
+    },
+    {
+     "q": "lügen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gelogen"
+     ],
+     "bad": [
+      "ist gelogen"
+     ],
+     "spec": "row 60 — lügen, Perfekt: hat gelogen"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Perfekt",
+    "rows": [
+     49,
+     60
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-3-6",
+   "type": "type",
+   "title": "Perfekt, Runde 6: meiden bis rufen",
+   "instr": "Schreibe das Perfekt für er/sie/es: Hilfsverb und Partizip II (bei reflexiven Verben mit *sich*). Wo beide Hilfsverben möglich sind, zählt jede richtige Lösung. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "meiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gemieden"
+     ],
+     "bad": [
+      "ist gemieden"
+     ],
+     "spec": "row 61 — meiden, Perfekt: hat gemieden"
+    },
+    {
+     "q": "mögen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gemocht"
+     ],
+     "bad": [
+      "ist gemocht"
+     ],
+     "spec": "row 62 — mögen, Perfekt: hat gemocht"
+    },
+    {
+     "q": "nehmen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat genommen"
+     ],
+     "bad": [
+      "ist genommen"
+     ],
+     "spec": "row 63 — nehmen, Perfekt: hat genommen"
+    },
+    {
+     "q": "nennen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat genannt"
+     ],
+     "bad": [
+      "ist genannt"
+     ],
+     "spec": "row 64 — nennen, Perfekt: hat genannt"
+    },
+    {
+     "q": "raten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geraten"
+     ],
+     "bad": [
+      "ist geraten"
+     ],
+     "spec": "row 65 — raten, Perfekt: hat geraten"
+    },
+    {
+     "q": "reiben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gerieben"
+     ],
+     "bad": [
+      "ist gerieben"
+     ],
+     "spec": "row 66 — reiben, Perfekt: hat gerieben"
+    },
+    {
+     "q": "reißen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gerissen",
+      "ist gerissen"
+     ],
+     "bad": [
+      "hat gereißt"
+     ],
+     "spec": "row 67 — reißen, Perfekt: hat gerissen / ist gerissen"
+    },
+    {
+     "q": "reiten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist geritten",
+      "hat geritten"
+     ],
+     "bad": [
+      "hat gereitet"
+     ],
+     "spec": "row 68 — reiten, Perfekt: ist geritten / hat geritten"
+    },
+    {
+     "q": "rennen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gerannt"
+     ],
+     "bad": [
+      "hat gerannt"
+     ],
+     "spec": "row 69 — rennen, Perfekt: ist gerannt"
+    },
+    {
+     "q": "riechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gerochen"
+     ],
+     "bad": [
+      "ist gerochen"
+     ],
+     "spec": "row 70 — riechen, Perfekt: hat gerochen"
+    },
+    {
+     "q": "ringen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gerungen"
+     ],
+     "bad": [
+      "ist gerungen"
+     ],
+     "spec": "row 71 — ringen, Perfekt: hat gerungen"
+    },
+    {
+     "q": "rufen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gerufen"
+     ],
+     "bad": [
+      "ist gerufen"
+     ],
+     "spec": "row 72 — rufen, Perfekt: hat gerufen"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Perfekt",
+    "rows": [
+     61,
+     72
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-3-7",
+   "type": "type",
+   "title": "Perfekt, Runde 7: schaffen bis schmelzen",
+   "instr": "Schreibe das Perfekt für er/sie/es: Hilfsverb und Partizip II (bei reflexiven Verben mit *sich*). Wo beide Hilfsverben möglich sind, zählt jede richtige Lösung. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "schaffen (etwas Neues hervorbringen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschaffen"
+     ],
+     "bad": [
+      "hat geschafft"
+     ],
+     "spec": "row 73 — schaffen, Perfekt: hat geschaffen"
+    },
+    {
+     "q": "schaffen (etwas bewältigen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschafft"
+     ],
+     "bad": [
+      "hat geschaffen"
+     ],
+     "spec": "row 74 — schaffen, Perfekt: hat geschafft"
+    },
+    {
+     "q": "scheinen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschienen"
+     ],
+     "bad": [
+      "ist geschienen"
+     ],
+     "spec": "row 75 — scheinen, Perfekt: hat geschienen"
+    },
+    {
+     "q": "schieben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschoben"
+     ],
+     "bad": [
+      "ist geschoben"
+     ],
+     "spec": "row 76 — schieben, Perfekt: hat geschoben"
+    },
+    {
+     "q": "schlafen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschlafen"
+     ],
+     "bad": [
+      "ist geschlafen"
+     ],
+     "spec": "row 77 — schlafen, Perfekt: hat geschlafen"
+    },
+    {
+     "q": "schlagen (mit Objekt, z. B. Sahne oder einen Nagel)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschlagen"
+     ],
+     "bad": [
+      "ist geschlagen"
+     ],
+     "spec": "row 78 — schlagen, Perfekt: hat geschlagen"
+    },
+    {
+     "q": "schleichen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist geschlichen"
+     ],
+     "bad": [
+      "hat geschlichen"
+     ],
+     "spec": "row 79 — schleichen, Perfekt: ist geschlichen"
+    },
+    {
+     "q": "schleifen (schärfen, glätten)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschliffen"
+     ],
+     "bad": [
+      "ist geschliffen"
+     ],
+     "spec": "row 80 — schleifen, Perfekt: hat geschliffen"
+    },
+    {
+     "q": "schließen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschlossen"
+     ],
+     "bad": [
+      "ist geschlossen"
+     ],
+     "spec": "row 81 — schließen, Perfekt: hat geschlossen"
+    },
+    {
+     "q": "schlingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschlungen"
+     ],
+     "bad": [
+      "ist geschlungen"
+     ],
+     "spec": "row 82 — schlingen, Perfekt: hat geschlungen"
+    },
+    {
+     "q": "schmeißen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschmissen"
+     ],
+     "bad": [
+      "ist geschmissen"
+     ],
+     "spec": "row 83 — schmeißen, Perfekt: hat geschmissen"
+    },
+    {
+     "q": "schmelzen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschmolzen",
+      "ist geschmolzen"
+     ],
+     "bad": [
+      "hat geschmelzt"
+     ],
+     "spec": "row 84 — schmelzen, Perfekt: hat geschmolzen / ist geschmolzen"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Perfekt",
+    "rows": [
+     73,
+     84
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-3-8",
+   "type": "type",
+   "title": "Perfekt, Runde 8: schneiden bis senden",
+   "instr": "Schreibe das Perfekt für er/sie/es: Hilfsverb und Partizip II (bei reflexiven Verben mit *sich*). Wo beide Hilfsverben möglich sind, zählt jede richtige Lösung. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "schneiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschnitten"
+     ],
+     "bad": [
+      "ist geschnitten"
+     ],
+     "spec": "row 85 — schneiden, Perfekt: hat geschnitten"
+    },
+    {
+     "q": "schreiben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschrieben"
+     ],
+     "bad": [
+      "ist geschrieben"
+     ],
+     "spec": "row 86 — schreiben, Perfekt: hat geschrieben"
+    },
+    {
+     "q": "schreien",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschrien"
+     ],
+     "bad": [
+      "ist geschrien"
+     ],
+     "spec": "row 87 — schreien, Perfekt: hat geschrien"
+    },
+    {
+     "q": "schreiten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist geschritten"
+     ],
+     "bad": [
+      "hat geschritten"
+     ],
+     "spec": "row 88 — schreiten, Perfekt: ist geschritten"
+    },
+    {
+     "q": "schweigen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschwiegen"
+     ],
+     "bad": [
+      "ist geschwiegen"
+     ],
+     "spec": "row 89 — schweigen, Perfekt: hat geschwiegen"
+    },
+    {
+     "q": "schwellen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist geschwollen"
+     ],
+     "bad": [
+      "hat geschwollen"
+     ],
+     "spec": "row 90 — schwellen, Perfekt: ist geschwollen"
+    },
+    {
+     "q": "schwimmen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschwommen",
+      "ist geschwommen"
+     ],
+     "bad": [
+      "hat geschwimmt"
+     ],
+     "spec": "row 91 — schwimmen, Perfekt: hat geschwommen / ist geschwommen"
+    },
+    {
+     "q": "schwingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschwungen",
+      "ist geschwungen"
+     ],
+     "bad": [
+      "hat geschwingt"
+     ],
+     "spec": "row 92 — schwingen, Perfekt: hat geschwungen / ist geschwungen"
+    },
+    {
+     "q": "schwören",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geschworen"
+     ],
+     "bad": [
+      "ist geschworen"
+     ],
+     "spec": "row 93 — schwören, Perfekt: hat geschworen"
+    },
+    {
+     "q": "sehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gesehen"
+     ],
+     "bad": [
+      "ist gesehen"
+     ],
+     "spec": "row 94 — sehen, Perfekt: hat gesehen"
+    },
+    {
+     "q": "senden (etwas verschicken)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gesandt",
+      "hat gesendet"
+     ],
+     "bad": [
+      "hat gesendt"
+     ],
+     "spec": "row 95 — senden, Perfekt: hat gesandt / hat gesendet"
+    },
+    {
+     "q": "senden (im Radio oder Fernsehen ausstrahlen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gesendet"
+     ],
+     "bad": [
+      "hat gesandt"
+     ],
+     "spec": "row 96 — senden, Perfekt: hat gesendet"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Perfekt",
+    "rows": [
+     85,
+     96
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-3-9",
+   "type": "type",
+   "title": "Perfekt, Runde 9: singen bis stoßen",
+   "instr": "Schreibe das Perfekt für er/sie/es: Hilfsverb und Partizip II (bei reflexiven Verben mit *sich*). Wo beide Hilfsverben möglich sind, zählt jede richtige Lösung. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "singen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gesungen"
+     ],
+     "bad": [
+      "ist gesungen"
+     ],
+     "spec": "row 97 — singen, Perfekt: hat gesungen"
+    },
+    {
+     "q": "sinken",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gesunken"
+     ],
+     "bad": [
+      "hat gesunken"
+     ],
+     "spec": "row 98 — sinken, Perfekt: ist gesunken"
+    },
+    {
+     "q": "sitzen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gesessen",
+      "ist gesessen"
+     ],
+     "bad": [
+      "hat gesetzt"
+     ],
+     "spec": "row 99 — sitzen, Perfekt: hat gesessen / ist gesessen"
+    },
+    {
+     "q": "spinnen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gesponnen"
+     ],
+     "bad": [
+      "ist gesponnen"
+     ],
+     "spec": "row 100 — spinnen, Perfekt: hat gesponnen"
+    },
+    {
+     "q": "sprechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gesprochen"
+     ],
+     "bad": [
+      "ist gesprochen"
+     ],
+     "spec": "row 101 — sprechen, Perfekt: hat gesprochen"
+    },
+    {
+     "q": "springen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gesprungen",
+      "hat gesprungen"
+     ],
+     "bad": [
+      "hat gespringt"
+     ],
+     "spec": "row 102 — springen, Perfekt: ist gesprungen / hat gesprungen"
+    },
+    {
+     "q": "stechen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gestochen"
+     ],
+     "bad": [
+      "ist gestochen"
+     ],
+     "spec": "row 103 — stechen, Perfekt: hat gestochen"
+    },
+    {
+     "q": "stehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gestanden",
+      "ist gestanden"
+     ],
+     "bad": [
+      "hat gesteht"
+     ],
+     "spec": "row 104 — stehen, Perfekt: hat gestanden / ist gestanden"
+    },
+    {
+     "q": "stehlen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gestohlen"
+     ],
+     "bad": [
+      "ist gestohlen"
+     ],
+     "spec": "row 105 — stehlen, Perfekt: hat gestohlen"
+    },
+    {
+     "q": "steigen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gestiegen"
+     ],
+     "bad": [
+      "hat gestiegen"
+     ],
+     "spec": "row 106 — steigen, Perfekt: ist gestiegen"
+    },
+    {
+     "q": "sterben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gestorben"
+     ],
+     "bad": [
+      "hat gestorben"
+     ],
+     "spec": "row 107 — sterben, Perfekt: ist gestorben"
+    },
+    {
+     "q": "stoßen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gestoßen",
+      "hat gestoßen"
+     ],
+     "bad": [
+      "hat gestoßt"
+     ],
+     "spec": "row 108 — stoßen, Perfekt: ist gestoßen / hat gestoßen"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Perfekt",
+    "rows": [
+     97,
+     108
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-3-10",
+   "type": "type",
+   "title": "Perfekt, Runde 10: streichen bis vergessen",
+   "instr": "Schreibe das Perfekt für er/sie/es: Hilfsverb und Partizip II (bei reflexiven Verben mit *sich*). Wo beide Hilfsverben möglich sind, zählt jede richtige Lösung. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "streichen (mit Objekt, z. B. eine Wand)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gestrichen"
+     ],
+     "bad": [
+      "ist gestrichen"
+     ],
+     "spec": "row 109 — streichen, Perfekt: hat gestrichen"
+    },
+    {
+     "q": "streiten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gestritten"
+     ],
+     "bad": [
+      "ist gestritten"
+     ],
+     "spec": "row 110 — streiten, Perfekt: hat gestritten"
+    },
+    {
+     "q": "tragen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat getragen"
+     ],
+     "bad": [
+      "ist getragen"
+     ],
+     "spec": "row 111 — tragen, Perfekt: hat getragen"
+    },
+    {
+     "q": "treffen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat getroffen"
+     ],
+     "bad": [
+      "ist getroffen"
+     ],
+     "spec": "row 112 — treffen, Perfekt: hat getroffen"
+    },
+    {
+     "q": "treiben (mit Objekt, z. B. Sport oder Tiere)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat getrieben"
+     ],
+     "bad": [
+      "ist getrieben"
+     ],
+     "spec": "row 113 — treiben, Perfekt: hat getrieben"
+    },
+    {
+     "q": "treten",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat getreten",
+      "ist getreten"
+     ],
+     "bad": [
+      "hat getretet"
+     ],
+     "spec": "row 114 — treten, Perfekt: hat getreten / ist getreten"
+    },
+    {
+     "q": "trinken",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat getrunken"
+     ],
+     "bad": [
+      "ist getrunken"
+     ],
+     "spec": "row 115 — trinken, Perfekt: hat getrunken"
+    },
+    {
+     "q": "tun",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat getan"
+     ],
+     "bad": [
+      "ist getan"
+     ],
+     "spec": "row 116 — tun, Perfekt: hat getan"
+    },
+    {
+     "q": "überwinden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat überwunden"
+     ],
+     "bad": [
+      "ist überwunden"
+     ],
+     "spec": "row 117 — überwinden, Perfekt: hat überwunden"
+    },
+    {
+     "q": "unterscheiden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat unterschieden"
+     ],
+     "bad": [
+      "ist unterschieden"
+     ],
+     "spec": "row 118 — unterscheiden, Perfekt: hat unterschieden"
+    },
+    {
+     "q": "verderben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist verdorben",
+      "hat verdorben"
+     ],
+     "bad": [
+      "hat verderbt"
+     ],
+     "spec": "row 119 — verderben, Perfekt: ist verdorben / hat verdorben"
+    },
+    {
+     "q": "vergessen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat vergessen"
+     ],
+     "bad": [
+      "ist vergessen"
+     ],
+     "spec": "row 120 — vergessen, Perfekt: hat vergessen"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Perfekt",
+    "rows": [
+     109,
+     120
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-3-11",
+   "type": "type",
+   "title": "Perfekt, Runde 11: verlieren bis wiegen",
+   "instr": "Schreibe das Perfekt für er/sie/es: Hilfsverb und Partizip II (bei reflexiven Verben mit *sich*). Wo beide Hilfsverben möglich sind, zählt jede richtige Lösung. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "verlieren",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat verloren"
+     ],
+     "bad": [
+      "ist verloren"
+     ],
+     "spec": "row 121 — verlieren, Perfekt: hat verloren"
+    },
+    {
+     "q": "verschwinden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist verschwunden"
+     ],
+     "bad": [
+      "hat verschwunden"
+     ],
+     "spec": "row 122 — verschwinden, Perfekt: ist verschwunden"
+    },
+    {
+     "q": "verzeihen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat verziehen"
+     ],
+     "bad": [
+      "ist verziehen"
+     ],
+     "spec": "row 123 — verzeihen, Perfekt: hat verziehen"
+    },
+    {
+     "q": "wachsen (größer werden)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gewachsen"
+     ],
+     "bad": [
+      "hat gewachsen"
+     ],
+     "spec": "row 124 — wachsen, Perfekt: ist gewachsen"
+    },
+    {
+     "q": "waschen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gewaschen"
+     ],
+     "bad": [
+      "ist gewaschen"
+     ],
+     "spec": "row 125 — waschen, Perfekt: hat gewaschen"
+    },
+    {
+     "q": "weichen (Platz machen, zurückgehen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gewichen"
+     ],
+     "bad": [
+      "hat gewichen"
+     ],
+     "spec": "row 126 — weichen, Perfekt: ist gewichen"
+    },
+    {
+     "q": "weisen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gewiesen"
+     ],
+     "bad": [
+      "ist gewiesen"
+     ],
+     "spec": "row 127 — weisen, Perfekt: hat gewiesen"
+    },
+    {
+     "q": "sich wenden (sich mit einer Bitte an jemanden richten)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat sich gewandt",
+      "hat sich gewendet"
+     ],
+     "bad": [
+      "hat sich gewendt"
+     ],
+     "spec": "row 128 — sich wenden, Perfekt: hat sich gewandt / hat sich gewendet"
+    },
+    {
+     "q": "wenden (die Fahrtrichtung umkehren, umdrehen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gewendet"
+     ],
+     "bad": [
+      "hat gewandt"
+     ],
+     "spec": "row 129 — wenden, Perfekt: hat gewendet"
+    },
+    {
+     "q": "werben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geworben"
+     ],
+     "bad": [
+      "ist geworben"
+     ],
+     "spec": "row 130 — werben, Perfekt: hat geworben"
+    },
+    {
+     "q": "werfen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat geworfen"
+     ],
+     "bad": [
+      "ist geworfen"
+     ],
+     "spec": "row 131 — werfen, Perfekt: hat geworfen"
+    },
+    {
+     "q": "wiegen (sanft hin und her bewegen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gewiegt"
+     ],
+     "bad": [
+      "hat gewogen"
+     ],
+     "spec": "row 132 — wiegen, Perfekt: hat gewiegt"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Perfekt",
+    "rows": [
+     121,
+     132
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-3-12",
+   "type": "type",
+   "title": "Perfekt, Runde 12: wiegen bis wollen",
+   "instr": "Schreibe das Perfekt für er/sie/es: Hilfsverb und Partizip II (bei reflexiven Verben mit *sich*). Wo beide Hilfsverben möglich sind, zählt jede richtige Lösung. Der Hinweis in Klammern zeigt, welche Bedeutung gemeint ist.",
+   "items": [
+    {
+     "q": "wiegen (ein Gewicht haben, das Gewicht bestimmen)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gewogen"
+     ],
+     "bad": [
+      "hat gewiegt"
+     ],
+     "spec": "row 133 — wiegen, Perfekt: hat gewogen"
+    },
+    {
+     "q": "wissen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gewusst"
+     ],
+     "bad": [
+      "ist gewusst"
+     ],
+     "spec": "row 134 — wissen, Perfekt: hat gewusst"
+    },
+    {
+     "q": "ziehen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gezogen",
+      "ist gezogen"
+     ],
+     "bad": [
+      "hat gezieht"
+     ],
+     "spec": "row 135 — ziehen, Perfekt: hat gezogen / ist gezogen"
+    },
+    {
+     "q": "zwingen",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gezwungen"
+     ],
+     "bad": [
+      "ist gezwungen"
+     ],
+     "spec": "row 136 — zwingen, Perfekt: hat gezwungen"
+    },
+    {
+     "q": "haben",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gehabt"
+     ],
+     "bad": [
+      "ist gehabt"
+     ],
+     "spec": "row 137 — haben, Perfekt: hat gehabt"
+    },
+    {
+     "q": "sein",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist gewesen"
+     ],
+     "bad": [
+      "hat gewesen"
+     ],
+     "spec": "row 138 — sein, Perfekt: ist gewesen"
+    },
+    {
+     "q": "werden",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist geworden"
+     ],
+     "bad": [
+      "hat geworden"
+     ],
+     "spec": "row 139 — werden, Perfekt: ist geworden"
+    },
+    {
+     "q": "dürfen (ohne zweites Verb)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gedurft"
+     ],
+     "bad": [
+      "hat dürfen"
+     ],
+     "spec": "row 140 — dürfen, Perfekt: hat gedurft"
+    },
+    {
+     "q": "können (ohne zweites Verb)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gekonnt"
+     ],
+     "bad": [
+      "hat können"
+     ],
+     "spec": "row 141 — können, Perfekt: hat gekonnt"
+    },
+    {
+     "q": "müssen (ohne zweites Verb)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gemusst"
+     ],
+     "bad": [
+      "hat müssen"
+     ],
+     "spec": "row 142 — müssen, Perfekt: hat gemusst"
+    },
+    {
+     "q": "sollen (ohne zweites Verb)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gesollt"
+     ],
+     "bad": [
+      "hat sollen"
+     ],
+     "spec": "row 143 — sollen, Perfekt: hat gesollt"
+    },
+    {
+     "q": "wollen (ohne zweites Verb)",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat gewollt"
+     ],
+     "bad": [
+      "hat wollen"
+     ],
+     "spec": "row 144 — wollen, Perfekt: hat gewollt"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Perfekt",
+    "rows": [
+     133,
+     144
+    ]
+   }
+  },
+  {
+   "id": "ga-ref187-4-1",
+   "type": "choice",
+   "title": "Haben oder sein? Die Bedeutung entscheidet",
+   "instr": "Wähle das richtige Hilfsverb. Achte darauf, ob jemand den Ort wechselt oder sich ein Zustand ändert (sein) oder ob ein Akkusativobjekt da ist (haben).",
+   "items": [
+    "Das Eis auf dem Teich ((ist|hat)) in der Mittagssonne geschmolzen.",
+    "Die Konditorin ((hat|ist)) die Schokolade im Wasserbad geschmolzen.",
+    "Mein Cousin ((ist|hat)) am Wochenende nach Graz gefahren.",
+    "Amara ((hat|ist)) den Umzugswagen selbst gefahren.",
+    "Beim Klettern ((ist|hat)) zum Glück kein Seil gerissen.",
+    "Der Sturm ((hat|ist)) mehrere Ziegel vom Dach gerissen.",
+    "Über Nacht ((ist|hat)) die Pfütze vor der Tür gefroren.",
+    "Ohne Handschuhe ((hat|ist)) Lena an der Bushaltestelle schrecklich gefroren.",
+    "Jonas ((ist|hat)) in zehn Minuten ans andere Ufer geschwommen.",
+    "Die Milch ((ist|hat)) in der Hitze verdorben.",
+    "Der Dauerregen ((hat|ist)) uns das Picknick verdorben.",
+    "Familie Okafor ((ist|hat)) im Frühling nach Bremen gezogen.",
+    "Zwei Ponys ((haben|sind)) die Kutsche durch das Dorf gezogen.",
+    "Beim Aufräumen ((ist|hat)) Malik auf alte Fotos gestoßen.",
+    "Die Vase ((ist|hat)) beim Transport zerbrochen.",
+    "Tomasz ((hat|ist)) sich beim Skifahren den Arm gebrochen.",
+    "Die Antwort aus Nairobi ((ist|hat)) endlich gekommen.",
+    "Wir ((haben|sind)) endlich eine Antwort aus Nairobi bekommen.",
+    "Die Katze ((ist|hat)) mit einem Satz auf den Schrank gesprungen.",
+    "Durch das undichte Dach ((ist|hat)) Wasser in den Keller gedrungen."
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "haben/sein"
+   }
+  },
+  {
+   "id": "ga-ref187-4-2",
+   "type": "fill",
+   "title": "Eine Schreibweise, zwei Bedeutungen",
+   "instr": "Ergänze die Verbform im Präteritum oder als Partizip II. Der Satz zeigt, welche Bedeutung und damit welche Form gemeint ist.",
+   "items": [
+    "(bewegen) Die Aussicht auf mehr Freizeit [[bewog]] Ines zu einem Jobwechsel.",
+    "(bewegen) Ein leichter Wind [[bewegte]] die Vorhänge.",
+    "(erschrecken) Als plötzlich das Licht ausging, [[erschrak]] das Kind.",
+    "(erschrecken) Ein lauter Knall [[erschreckte]] die Pferde auf der Weide.",
+    "(hängen) Das Foto [[hing]] jahrelang über dem Sofa.",
+    "(hängen) Selin [[hängte]] die nasse Wäsche auf den Balkon.",
+    "(schaffen) Der Bildhauer [[schuf]] die Figur aus einem einzigen Marmorblock.",
+    "(schaffen) Trotz Gegenwind [[schaffte]] Kato die Strecke in zwei Stunden.",
+    "(senden) Die Agentur [[sandte|sendete]] uns die Verträge per Post.",
+    "(senden) Der Radiosender [[sendete]] das Konzert live aus der Arena.",
+    "(sich wenden) Mit ihrer Frage [[wandte|wendete]] sich Noor an die Bibliothekarin.",
+    "(wenden) An der Kreuzung [[wendete]] der Fahrer den Kleinbus.",
+    "(wiegen) Der Kürbis aus Opas Garten [[wog]] fast zwanzig Kilo.",
+    "(wiegen) Der Vater [[wiegte]] das Baby sanft in den Schlaf.",
+    "(hängen) Hast du die Lampe schon an die Decke [[gehängt]]?",
+    "(hängen) Der Mantel hat die ganze Nacht im Flur [[gehangen]]."
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Bedeutungsvarianten"
+   }
+  },
+  {
+   "id": "ga-ref187-4-3",
+   "type": "type",
+   "title": "Verben mit Präfix: gleiche Stammformen",
+   "instr": "Bilde die verlangte Form für er/sie/es. Das Präfix ändert die Stammformen nicht, kann aber das Hilfsverb ändern; trennbare Präfixe stehen im Präsens und Präteritum am Ende.",
+   "items": [
+    {
+     "q": "nachdenken – Präteritum",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "dachte nach"
+     ],
+     "bad": [
+      "denkte nach"
+     ],
+     "spec": "prefix verbs — nachdenken, Präteritum"
+    },
+    {
+     "q": "bekommen – Perfekt",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat bekommen"
+     ],
+     "bad": [
+      "ist bekommen"
+     ],
+     "spec": "prefix verbs — bekommen, Perfekt"
+    },
+    {
+     "q": "ankommen – Perfekt",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist angekommen"
+     ],
+     "bad": [
+      "hat angekommen"
+     ],
+     "spec": "prefix verbs — ankommen, Perfekt"
+    },
+    {
+     "q": "verstehen – Präteritum",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "verstand"
+     ],
+     "bad": [
+      "verstehte"
+     ],
+     "spec": "prefix verbs — verstehen, Präteritum"
+    },
+    {
+     "q": "aufstehen – Perfekt",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist aufgestanden"
+     ],
+     "bad": [
+      "hat aufgestanden"
+     ],
+     "spec": "prefix verbs — aufstehen, Perfekt"
+    },
+    {
+     "q": "anbieten – Präsens",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "bietet an"
+     ],
+     "bad": [
+      "anbietet"
+     ],
+     "spec": "prefix verbs — anbieten, Präsens"
+    },
+    {
+     "q": "vorlesen – Präsens",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "liest vor"
+     ],
+     "bad": [
+      "lest vor"
+     ],
+     "spec": "prefix verbs — vorlesen, Präsens"
+    },
+    {
+     "q": "erfahren – Perfekt",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat erfahren"
+     ],
+     "bad": [
+      "ist erfahren"
+     ],
+     "spec": "prefix verbs — erfahren, Perfekt"
+    },
+    {
+     "q": "verlassen – Präteritum",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "verließ"
+     ],
+     "bad": [
+      "verlasste"
+     ],
+     "spec": "prefix verbs — verlassen, Präteritum"
+    },
+    {
+     "q": "einladen – Präsens",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "lädt ein"
+     ],
+     "bad": [
+      "ladet ein"
+     ],
+     "spec": "prefix verbs — einladen, Präsens"
+    },
+    {
+     "q": "zurückgeben – Perfekt",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "hat zurückgegeben"
+     ],
+     "bad": [
+      "hat gezurückgeben"
+     ],
+     "spec": "prefix verbs — zurückgeben, Perfekt"
+    },
+    {
+     "q": "entkommen – Perfekt",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "ist entkommen"
+     ],
+     "bad": [
+      "hat entkommen"
+     ],
+     "spec": "prefix verbs — entkommen, Perfekt"
+    },
+    {
+     "q": "übertreiben – Präteritum",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "übertrieb"
+     ],
+     "bad": [
+      "übertreibte"
+     ],
+     "spec": "prefix verbs — übertreiben, Präteritum"
+    },
+    {
+     "q": "mitnehmen – Präsens",
+     "pre": "er/sie/es",
+     "end": "",
+     "ok": [
+      "nimmt mit"
+     ],
+     "bad": [
+      "nehmt mit"
+     ],
+     "spec": "prefix verbs — mitnehmen, Präsens"
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Präfixverben"
+   }
+  },
+  {
+   "id": "ga-ref187-4-4",
+   "type": "type",
+   "title": "Hilfs- und Modalverben im Perfekt",
+   "instr": "Setze den Satz ins Perfekt. Steht ein zweites Verb im Satz, bleibt das Modalverb im Infinitiv am Ende.",
+   "items": [
+    {
+     "q": "Wir konnten das Rätsel nicht lösen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir haben das Rätsel nicht lösen können"
+     ],
+     "bad": [
+      "Wir haben das Rätsel nicht lösen gekonnt"
+     ],
+     "spec": "modal/auxiliary perfect — Wir konnten das Rätsel nicht lösen."
+    },
+    {
+     "q": "Ravi wollte das nicht.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ravi hat das nicht gewollt"
+     ],
+     "bad": [
+      "Ravi hat das nicht wollen"
+     ],
+     "spec": "modal/auxiliary perfect — Ravi wollte das nicht."
+    },
+    {
+     "q": "Musstest du lange warten?",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Hast du lange warten müssen"
+     ],
+     "bad": [
+      "Hast du lange warten gemusst"
+     ],
+     "spec": "modal/auxiliary perfect — Musstest du lange warten?"
+    },
+    {
+     "q": "Die Kinder durften draußen spielen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Kinder haben draußen spielen dürfen"
+     ],
+     "bad": [
+      "Die Kinder haben draußen spielen gedurft"
+     ],
+     "spec": "modal/auxiliary perfect — Die Kinder durften draußen spielen."
+    },
+    {
+     "q": "Ich mochte Rosenkohl nie.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe Rosenkohl nie gemocht",
+      "Ich habe nie Rosenkohl gemocht"
+     ],
+     "bad": [
+      "Ich habe Rosenkohl nie mögen"
+     ],
+     "spec": "modal/auxiliary perfect — Ich mochte Rosenkohl nie."
+    },
+    {
+     "q": "Selin sollte das Paket abholen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Selin hat das Paket abholen sollen"
+     ],
+     "bad": [
+      "Selin hat das Paket abholen gesollt"
+     ],
+     "spec": "modal/auxiliary perfect — Selin sollte das Paket abholen."
+    },
+    {
+     "q": "Kwame konnte kein Wort Polnisch.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Kwame hat kein Wort Polnisch gekonnt"
+     ],
+     "bad": [
+      "Kwame hat kein Wort Polnisch können"
+     ],
+     "spec": "modal/auxiliary perfect — Kwame konnte kein Wort Polnisch."
+    },
+    {
+     "q": "Der Abend war sehr lang.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Abend ist sehr lang gewesen"
+     ],
+     "bad": [
+      "Der Abend hat sehr lang gewesen"
+     ],
+     "spec": "modal/auxiliary perfect — Der Abend war sehr lang."
+    },
+    {
+     "q": "Das Wetter wurde endlich besser.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Wetter ist endlich besser geworden"
+     ],
+     "bad": [
+      "Das Wetter ist endlich besser worden"
+     ],
+     "spec": "modal/auxiliary perfect — Das Wetter wurde endlich besser."
+    },
+    {
+     "q": "Wir hatten großes Glück.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wir haben großes Glück gehabt"
+     ],
+     "bad": [
+      "Wir sind großes Glück gehabt"
+     ],
+     "spec": "modal/auxiliary perfect — Wir hatten großes Glück."
+    }
+   ],
+   "source": {
+    "reference": 187,
+    "exercise": "Hilfs- und Modalverben"
+   }
+  }
+ ],
+ "speak": {
+  "title": "Was ist passiert?",
+  "intro": "Antworte im Perfekt. Achte auf das Hilfsverb.",
+  "altLabel": "Lösung",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wohin ist Kato geflogen?"
+     ],
+     [
+      "e",
+      "",
+      "fliegen · nach Accra"
+     ]
+    ],
+    "say": "Er {v:ist} nach Accra {t:geflogen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Was hat Lena gelesen?"
+     ],
+     [
+      "e",
+      "",
+      "lesen · ein Krimi"
+     ]
+    ],
+    "say": "Sie {v:hat} einen Krimi {t:gelesen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Was ist mit dem Schneemann passiert?"
+     ],
+     [
+      "e",
+      "",
+      "schmelzen"
+     ]
+    ],
+    "say": "Er {v:ist} {t:geschmolzen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wie lange hat das Baby geschlafen?"
+     ],
+     [
+      "e",
+      "",
+      "schlafen · drei Stunden"
+     ]
+    ],
+    "say": "Es {v:hat} drei Stunden {t:geschlafen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wer hat den Preis gewonnen?"
+     ],
+     [
+      "e",
+      "",
+      "gewinnen · Selin"
+     ]
+    ],
+    "say": "Selin {v:hat} den Preis {t:gewonnen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wo ist Malik gestern geblieben?"
+     ],
+     [
+      "e",
+      "",
+      "bleiben · zu Hause"
+     ]
+    ],
+    "say": "Er {v:ist} zu Hause {t:geblieben}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Was hat Noor der Freundin geschickt?"
+     ],
+     [
+      "e",
+      "",
+      "senden · ein Foto"
+     ]
+    ],
+    "say": "Sie {v:hat} ihr ein Foto {t:gesandt}. / Sie {v:hat} ihr ein Foto {t:gesendet}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wohin hast du die Jacke gehängt?"
+     ],
+     [
+      "e",
+      "",
+      "hängen · an die Garderobe"
+     ]
+    ],
+    "say": "Ich {v:habe} sie an die Garderobe {t:gehängt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Konntest du kommen?"
+     ],
+     [
+      "e",
+      "",
+      "können · nicht kommen"
+     ]
+    ],
+    "say": "Nein, ich {v:habe} nicht {t:kommen können}."
+   }
+  ]
+ },
+ "source": {
+  "reference": 187,
+  "concepts": [
+   "stammformen-144-zeilen",
+   "praesens-vokalwechsel",
+   "praeteritum",
+   "perfekt-hilfsverb",
+   "praefixverben",
+   "bedeutungsvarianten",
+   "hilfsverben",
+   "modalverben-ersatzinfinitiv",
+   "regionale-sein-formen"
+  ]
+ }
+}

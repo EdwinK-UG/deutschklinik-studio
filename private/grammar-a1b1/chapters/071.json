@@ -1,0 +1,569 @@
+{
+ "n": 71,
+ "level": "B1",
+ "title": "Adjektive als Nomen: etwas Neues, nichts Besonderes",
+ "kicker": "Ich habe etwas Schönes für dich!",
+ "intro": "Ein Adjektiv kann ohne Nomen stehen und selbst zum Nomen werden: <b>etwas Süßes</b>, <b>alles Liebe</b>, <b>das Wichtigste</b>. Dann schreibst du es groß. Nach <b>etwas, viel, wenig, nichts</b> und <b>ein bisschen</b> endet es auf <b>-es</b>, nach <b>alles</b> und <b>das</b> auf <b>-e</b>.",
+ "hero": "{e:Alles Gute} zum Geburtstag – und viel {e:Schönes} im neuen Jahr!",
+ "lemmas": {
+  "Gute": "gut",
+  "Neues": "neu",
+  "Schönes": "schön",
+  "Beste": "gut",
+  "Interessantes": "interessant",
+  "Süßes": "süß",
+  "Liebe": "lieb",
+  "Wichtigste": "wichtig",
+  "Warmes": "warm"
+ },
+ "understand": [
+  {
+   "type": "cards",
+   "title": "Was passiert hier?",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "Kein Nomen danach",
+     "k": "n",
+     "icon": "package",
+     "p": "Das Adjektiv steht allein. Es bedeutet: eine Sache (oder Sachen) mit dieser Eigenschaft.",
+     "ex": "Ich möchte etwas {e:Kaltes} trinken. (= ein kaltes Getränk)"
+    },
+    {
+     "t": "Groß schreiben",
+     "k": "b",
+     "icon": "case-upper",
+     "p": "Das Wort ist jetzt ein Nomen. Darum schreibst du es mit großem Anfangsbuchstaben.",
+     "ex": "süß → etwas {e:Süßes} · lieb → alles {e:Liebe}"
+    },
+    {
+     "t": "Immer neutral",
+     "k": "ac",
+     "icon": "circle-dot",
+     "p": "Gemeint ist keine Person, sondern etwas Allgemeines. Das Nomen ist neutral (das) und steht im Singular.",
+     "ex": "{e:das} Neue · {e:das} Gute · {e:das} Schwierige"
+    },
+    {
+     "t": "Personen? Kapitel 70",
+     "k": "d",
+     "icon": "user-round",
+     "p": "Adjektive für Personen (der Kranke, eine Bekannte) haben andere Endungen. Das lernst du in Kapitel 70.",
+     "ex": "ein Bekannter (Person) – etwas Bekanntes (Sache)"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "Welche Endung nach welchem Wort?",
+   "head": [
+    "Wort davor",
+    "Endung",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "etwas",
+     "{e:-es}",
+     "Hast du etwas Süß{e:es} für die Kinder?"
+    ],
+    [
+     "nichts",
+     "{e:-es}",
+     "Heute Abend kommt nichts Spannend{e:es} im Fernsehen."
+    ],
+    [
+     "viel",
+     "{e:-es}",
+     "Im Urlaub haben wir viel Lustig{e:es} erlebt."
+    ],
+    [
+     "wenig",
+     "{e:-es}",
+     "Mein Opa isst nur wenig Fett{e:es}."
+    ],
+    [
+     "ein bisschen",
+     "{e:-es}",
+     "Ich möchte nur ein bisschen Leicht{e:es} essen."
+    ],
+    [
+     "alles",
+     "{e:-e}",
+     "Wir wünschen dir alles Lieb{e:e}!"
+    ],
+    [
+     "das",
+     "{e:-e}",
+     "Das Schwierig{e:e} kommt erst morgen."
+    ]
+   ],
+   "hl": [
+    5,
+    6
+   ],
+   "foot": "Nach etwas, viel, wenig, nichts und ein bisschen: <b>-es</b>. Nach alles und das: <b>-e</b>. Das Nomen schreibst du immer groß."
+  },
+  {
+   "type": "cards",
+   "title": "Das geht auch mit Farben, Partizipien und Superlativen",
+   "min": "14rem",
+   "items": [
+    {
+     "t": "Farben",
+     "k": "ok",
+     "icon": "palette",
+     "p": "Auch Farbadjektive werden so zum Nomen.",
+     "ex": "In der Wohnung ist viel {e:Weißes}. · Das {e:Gelbe} da oben ist die Sonne."
+    },
+    {
+     "t": "Partizipien",
+     "k": "n",
+     "icon": "chef-hat",
+     "p": "Ein Partizip II funktioniert wie ein Adjektiv: gekocht → etwas Gekochtes.",
+     "ex": "Zum Frühstück gibt es etwas {e:Gebackenes}. · Ich trage nichts {e:Geliehenes}."
+    },
+    {
+     "t": "Superlativ mit das",
+     "k": "ac",
+     "icon": "trophy",
+     "p": "Auch der Superlativ kann ohne Nomen stehen: das Best{e:e}, das Wichtigst{e:e}, das Teuerst{e:e}.",
+     "ex": "Das {e:Wichtigste} im Leben ist Gesundheit."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Gute Wünsche",
+   "min": "12rem",
+   "items": [
+    {
+     "t": "Alles Gute!",
+     "k": "n",
+     "icon": "cake",
+     "p": "zum Geburtstag, zur Hochzeit, zum neuen Job",
+     "ex": "{e:Alles Gute} für deine Zukunft!"
+    },
+    {
+     "t": "Alles Liebe!",
+     "k": "b",
+     "icon": "heart",
+     "p": "am Ende einer Karte oder Nachricht an Familie und Freunde",
+     "ex": "{e:Alles Liebe}, deine Amara"
+    },
+    {
+     "t": "Nur das Beste!",
+     "k": "ok",
+     "icon": "star",
+     "p": "Man wünscht jemandem, dass alles sehr gut wird.",
+     "ex": "Für die Prüfung wünsche ich dir {e:das Beste}!"
+    },
+    {
+     "t": "Viel … / nichts …",
+     "k": "ac",
+     "icon": "sparkles",
+     "p": "Auch viel und nichts kommen in Wünschen vor.",
+     "ex": "Ich wünsche dir viel {e:Spannendes} auf deiner Reise und nichts {e:Schlimmes}!"
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "title": "Adjektiv oder Nomen?",
+   "text": "Steht ein Nomen dahinter, bleibt das Adjektiv klein und bekommt die normale Adjektivendung: ein {e:spannendes} Buch, eine {e:neue} Idee, etwas {e:frisches} Brot. Steht kein Nomen dahinter, wird das Adjektiv selbst zum Nomen: etwas {e:Spannendes}, das {e:Neue}."
+  },
+  {
+   "type": "note",
+   "title": "Nach einer Präposition",
+   "text": "Nach Präpositionen mit Dativ ändert sich die Endung: mit etwas Neu{e:em}, von nichts Gut{e:em}, mit allem Gut{e:en}. Das kommt seltener vor – am wichtigsten sind -es und -e."
+  },
+  {
+   "type": "note",
+   "title": "Ausnahme: anders",
+   "text": "etwas anderes, nichts anderes, alles andere schreibt man meistens klein: Ich möchte heute etwas {e:anderes} essen."
+  },
+  {
+   "type": "merk",
+   "text": "etwas · viel · wenig · nichts · ein bisschen → Nomen auf {e:-es}. alles · das → Nomen auf {e:-e}. Und immer groß!"
+  }
+ ],
+ "examples": [
+  "Hast du {e:etwas Neues} von Kato gehört?",
+  "Heute koche ich {e:nichts Kompliziertes}.",
+  "Auf dem Markt gab es {e:viel Frisches}.",
+  "{e:Das Beste} am Wochenende war das Konzert.",
+  "Möchtest du {e:ein bisschen Süßes} zum Kaffee?",
+  "Ich wünsche dir {e:alles Liebe} zum Geburtstag!",
+  "In der Zeitung steht {e:wenig Erfreuliches}."
+ ],
+ "exercises": [
+  {
+   "id": "u1",
+   "type": "fill",
+   "strictCase": true,
+   "title": "Vom Adjektiv zum Nomen",
+   "instr": "Mach aus dem Adjektiv ein Nomen. Achte auf die Endung und auf den großen Anfangsbuchstaben.",
+   "source": {
+    "chapter": 71,
+    "exercise": "1"
+   },
+   "items": [
+    "(warm) etwas [[Warmes]]",
+    "(lieb) alles [[Liebe]]",
+    "(falsch) nichts [[Falsches]]",
+    "(langweilig) wenig [[Langweiliges]]",
+    "(lustig) viel [[Lustiges]]",
+    "(wichtig) das [[Wichtige]]",
+    "(süß) ein bisschen [[Süßes]]",
+    "(praktisch) alles [[Praktische]]",
+    "(spannend) etwas [[Spannendes]]",
+    "(schwierig) nichts [[Schwieriges]]"
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "match",
+   "title": "Was passt zusammen?",
+   "instr": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "source": {
+    "chapter": 71,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "l": "Zur Hochzeit wünschen wir euch alles …",
+     "r": "Liebe und viel Glück.",
+     "spec": "ex2 — alles + -e (fixed wish)"
+    },
+    {
+     "l": "Mein Arzt sagt, ich soll nur wenig …",
+     "r": "Salziges essen.",
+     "spec": "ex2 — wenig + -es"
+    },
+    {
+     "l": "In der Post war heute nichts …",
+     "r": "Wichtiges, nur Werbung.",
+     "spec": "ex2 — nichts + -es"
+    },
+    {
+     "l": "Der neue Job ist super. Das …",
+     "r": "Beste ist das Team.",
+     "spec": "ex2 — das + superlative -e"
+    },
+    {
+     "l": "Auf deiner Reise erlebst du bestimmt viel …",
+     "r": "Schönes am Meer.",
+     "spec": "ex2 — viel + -es"
+    },
+    {
+     "l": "Ich habe Hunger. Hast du etwas …",
+     "r": "Essbares im Rucksack?",
+     "spec": "ex2 — etwas + -es"
+    },
+    {
+     "l": "Gestern hat Wanjiru uns ein bisschen …",
+     "r": "Lustiges aus dem Urlaub erzählt.",
+     "spec": "ex2 — ein bisschen + -es"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "fill",
+   "strictCase": true,
+   "title": "Was ist im Kühlschrank?",
+   "instr": "Ali und seine Mitbewohnerin Lena schauen in Lenas Kühlschrank. Ergänze die Nomen. Das Adjektiv steht in Klammern.",
+   "source": {
+    "chapter": 71,
+    "exercise": "3"
+   },
+   "items": [
+    "Ali: Igitt! Was ist das [[Grüne]] (grün) da auf dem Joghurt?",
+    "Lena: Da ist nichts [[Grünes]] (grün)!",
+    "Ali: Doch, da ist ganz sicher etwas [[Grünes]] (grün).",
+    "Lena: Da hinten ist viel [[Weißes]] (weiß), aber das ist nur Sahne.",
+    "Ali: Ich sehe viel [[Weißes]] (weiß) und auch ein bisschen [[Blaues]] (blau).",
+    "Lena: Das [[Kleine]] (klein) neben der Butter ist ein Stück Käse. Kannst du nicht einmal etwas [[Nettes]] (nett) über meinen Kühlschrank sagen?",
+    "Ali: Na gut. Das [[Saubere]] (sauber) und das [[Leere]] (leer) im obersten Fach ist das [[Beste]] (gut – Superlativ) an deinem Kühlschrank."
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "fill",
+   "strictCase": true,
+   "title": "In der Konditorei",
+   "instr": "Ein Kunde sucht eine Torte für seinen Opa. Ergänze die Nomen. Die Adjektive stehen in Klammern, in der richtigen Reihenfolge.",
+   "source": {
+    "chapter": 71,
+    "exercise": "4"
+   },
+   "items": [
+    "Verkäuferin: Möchten Sie lieber etwas [[Süßes]] oder etwas [[Salziges]]? (süß / salzig)",
+    "Kunde: Bitte nichts [[Salziges]], aber auch nichts allzu [[Süßes]]. (salzig / süß)",
+    "Verkäuferin: Vielleicht etwas [[Leichtes]] mit Obst oder etwas [[Schweres]] mit viel Sahne? (leicht / schwer)",
+    "Kunde: Bloß nichts [[Schweres]]! Lieber etwas [[Leichtes]]. (schwer / leicht)",
+    "Verkäuferin: Und dazu noch etwas [[Kleines]] (klein) zum Mitnehmen?",
+    "Kunde: Gern. Mein Opa liebt Farben. Etwas [[Buntes]] (bunt) macht ihm immer Freude.",
+    "Verkäuferin: Dann nehmen Sie diese Torte: Oben ist viel [[Gelbes]] und [[Rotes]], an der Seite ein bisschen [[Grünes]]. (gelb / rot / grün)",
+    "Kunde: Wunderbar. Aber bitte nichts [[Alkoholisches]] (alkoholisch) in der Torte, er nimmt Medikamente.",
+    "Verkäuferin: Keine Sorge. Wir nehmen nur das [[Beste]] (gut – Superlativ) aus der Region."
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "fill",
+   "strictCase": true,
+   "title": "Pläne für das neue Jahr",
+   "instr": "Adjektiv oder Nomen? Schreib das ganze Wort mit der richtigen Endung. Schreib die Nomen groß und die Adjektive klein.",
+   "source": {
+    "chapter": 71,
+    "exercise": "5"
+   },
+   "items": [
+    "Zu Silvester nehmen sich viele Leute etwas [[Großes]] (groß) vor.",
+    "Manche möchten eine [[neue]] (neu) Sprache lernen, andere wollen einen [[schwierigen]] (schwierig) Marathon laufen.",
+    "Das [[Wichtigste]] (wichtig – Superlativ) ist aber: Man sollte nichts [[Unmögliches]] (unmöglich) planen.",
+    "Ein [[kleines]] (klein) Ziel ist oft besser als ein [[riesiger]] (riesig) Plan.",
+    "Wer jeden Tag ein bisschen [[Neues]] (neu) ausprobiert, erlebt am Ende viel [[Gutes]] (gut).",
+    "Ich wünsche dir für das [[neue]] (neu) Jahr alles [[Gute]] (gut)!"
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "strictCase": true,
+   "title": "Sprechtraining: Ich auch!",
+   "instr": "Jemand erzählt dir, was er Oma Rita oder Onkel Kofi geschenkt hat. Du möchtest Oma Rita bzw. Onkel Kofi auch etwas mit dieser Eigenschaft schenken. Benutze ein Pronomen (ihr oder ihm) und auch. Schreib, was du sagst.",
+   "source": {
+    "chapter": 71,
+    "training": "Adjektive als neutrale Nomen"
+   },
+   "items": [
+    {
+     "q": "Ich habe Oma Rita einen warmen Schal geschenkt.",
+     "pre": "Und ich möchte",
+     "end": "schenken.",
+     "ok": [
+      "ihr auch etwas Warmes",
+      "auch ihr etwas Warmes"
+     ],
+     "bad": [
+      "ihr auch etwas warmes",
+      "ihm auch etwas Warmes",
+      "ihr auch etwas Warme"
+     ],
+     "spec": "training 1 — etwas + -es, ihr"
+    },
+    {
+     "q": "Ich habe Oma Rita leckere Kekse geschenkt.",
+     "pre": "Und ich möchte",
+     "end": "schenken.",
+     "ok": [
+      "ihr auch etwas Leckeres",
+      "auch ihr etwas Leckeres"
+     ],
+     "bad": [
+      "ihr auch etwas leckeres",
+      "ihr auch etwas Leckere"
+     ],
+     "spec": "training 2"
+    },
+    {
+     "q": "Ich habe Oma Rita eine bunte Tasse geschenkt.",
+     "pre": "Und ich möchte",
+     "end": "schenken.",
+     "ok": [
+      "ihr auch etwas Buntes",
+      "auch ihr etwas Buntes"
+     ],
+     "bad": [
+      "ihr auch etwas buntes",
+      "sie auch etwas Buntes"
+     ],
+     "spec": "training 3"
+    },
+    {
+     "q": "Ich habe Oma Rita ein spannendes Buch geschenkt.",
+     "pre": "Und ich möchte",
+     "end": "schenken.",
+     "ok": [
+      "ihr auch etwas Spannendes",
+      "auch ihr etwas Spannendes"
+     ],
+     "bad": [
+      "ihr auch etwas spannendes",
+      "ihr auch etwas Spannende"
+     ],
+     "spec": "training 4"
+    },
+    {
+     "q": "Ich habe Onkel Kofi eine praktische Taschenlampe geschenkt.",
+     "pre": "Und ich möchte",
+     "end": "schenken.",
+     "ok": [
+      "ihm auch etwas Praktisches",
+      "auch ihm etwas Praktisches"
+     ],
+     "bad": [
+      "ihm auch etwas praktisches",
+      "ihr auch etwas Praktisches"
+     ],
+     "spec": "training 5 — ihm"
+    },
+    {
+     "q": "Ich habe Onkel Kofi ein lustiges Spiel geschenkt.",
+     "pre": "Und ich möchte",
+     "end": "schenken.",
+     "ok": [
+      "ihm auch etwas Lustiges",
+      "auch ihm etwas Lustiges"
+     ],
+     "bad": [
+      "ihm auch etwas lustiges",
+      "ihn auch etwas Lustiges"
+     ],
+     "spec": "training 6"
+    },
+    {
+     "q": "Ich habe Onkel Kofi einen teuren Füller geschenkt.",
+     "pre": "Und ich möchte",
+     "end": "schenken.",
+     "ok": [
+      "ihm auch etwas Teures",
+      "auch ihm etwas Teures"
+     ],
+     "bad": [
+      "ihm auch etwas teures",
+      "ihm auch etwas Teueres",
+      "ihm auch etwas Teure"
+     ],
+     "spec": "training 7 — teuer → Teures"
+    },
+    {
+     "q": "Ich habe Onkel Kofi eine elegante Krawatte geschenkt.",
+     "pre": "Und ich möchte",
+     "end": "schenken.",
+     "ok": [
+      "ihm auch etwas Elegantes",
+      "auch ihm etwas Elegantes"
+     ],
+     "bad": [
+      "ihm auch etwas elegantes",
+      "ihm auch etwas Elegante"
+     ],
+     "spec": "training 8"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Ich möchte auch etwas …",
+  "intro": "Jemand hat etwas gekauft. Sag laut: Du möchtest der Person auch etwas mit dieser Eigenschaft kaufen.",
+  "altLabel": "Weiter",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "shopping-bag",
+      "Jonas: eine weiche Decke"
+     ]
+    ],
+    "say": "Ich möchte ihm auch etwas {e:Weiches} kaufen."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "shopping-bag",
+      "Jonas: ein schnelles Fahrrad"
+     ]
+    ],
+    "say": "Ich möchte ihm auch etwas {e:Schnelles} kaufen."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "shopping-bag",
+      "Jonas: eine originelle Lampe"
+     ]
+    ],
+    "say": "Ich möchte ihm auch etwas {e:Originelles} kaufen."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "shopping-bag",
+      "Jonas: ein gesundes Müsli"
+     ]
+    ],
+    "say": "Ich möchte ihm auch etwas {e:Gesundes} kaufen."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "shopping-bag",
+      "Amara: einen roten Rucksack"
+     ]
+    ],
+    "say": "Ich möchte ihr auch etwas {e:Rotes} kaufen."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "shopping-bag",
+      "Amara: ein kleines Parfüm"
+     ]
+    ],
+    "say": "Ich möchte ihr auch etwas {e:Kleines} kaufen."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "shopping-bag",
+      "Amara: einen bequemen Pullover"
+     ]
+    ],
+    "say": "Ich möchte ihr auch etwas {e:Bequemes} kaufen."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "shopping-bag",
+      "Amara: eine witzige Postkarte"
+     ]
+    ],
+    "say": "Ich möchte ihr auch etwas {e:Witziges} kaufen."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "gift",
+      "Geburtstag von Lena"
+     ]
+    ],
+    "say": "{e:Alles Gute} zum Geburtstag, Lena!",
+    "alt": "Ich wünsche dir nur {e:das Beste}!"
+   }
+  ]
+ },
+ "source": {
+  "chapter": 71,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8"
+  ]
+ }
+}

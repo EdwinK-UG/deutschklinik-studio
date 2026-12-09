@@ -1,0 +1,5 @@
+{
+ "elisa": "azure:de-DE-SeraphinaMultilingualNeural",
+ "opa": "azure:de-DE-KlausNeural",
+ "berger": "azure:de-DE-ChristophNeural"
+}

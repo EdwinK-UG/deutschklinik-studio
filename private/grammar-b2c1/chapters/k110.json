@@ -1,0 +1,1131 @@
+{
+ "n": 110,
+ "level": "B2",
+ "title": "Ortsangaben: aus, bei, nach, von, zu und Co.",
+ "kicker": "Ich komme gerade vom Training.",
+ "intro": "Wohin gehst du, wo bist du, woher kommst du? Welche Präposition passt, hängt von der Art des Ortes ab: Raum, Stadt, Fläche, Ufer oder Person. Hier lernst du das System und die wichtigsten Ausnahmen.",
+ "hero": "Kato kommt gerade vom Training, ist jetzt bei seiner Schwester und fährt später nach Hause.",
+ "scene": {
+  "kind": "location",
+  "bubble": "Ich komme gerade *vom* Training.",
+  "label": "Wohin · wo · woher",
+  "alt": "Ich komme gerade vom Training. Wohin, wo, woher"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Welche Präposition für welchen Ort?",
+   "head": [
+    "Art des Ortes",
+    "Wohin?",
+    "Wo?",
+    "Woher?"
+   ],
+   "rows": [
+    [
+     "Räume und Gebäude (hinein), Länder mit Artikel, Gebiete wie Wald, Gebirge, Berge (Pl.), Straßen mit Namen, Wetter",
+     "{a:in die Küche}, {a:in den Irak}, {a:in den Wald}, {a:in die Lindenstraße}, {a:in den Regen}",
+     "{d:in der Küche}, {d:im Irak}, {d:im Wald}, {d:in der Lindenstraße}, {d:im Regen}",
+     "{d:aus der Küche}, {d:aus dem Irak}, {d:aus dem Wald}, {d:aus der Lindenstraße}, {d:aus dem Regen}"
+    ],
+    [
+     "Städte, Länder ohne Artikel, Ortsadverbien",
+     "nach Hamburg, nach Kenia, nach links, nach unten",
+     "in Hamburg, in Kenia, links, unten",
+     "aus Hamburg, aus Kenia, von links, von unten"
+    ],
+    [
+     "an: senkrechter Kontakt, Rand, Gewässer",
+     "{a:an die Tafel}, {a:an den Fluss}, {a:ans Ufer}",
+     "{d:an der Tafel}, {d:am Fluss}, {d:am Ufer}",
+     "{d:von der Tafel}, {d:vom Fluss}, {d:vom Ufer}"
+    ],
+    [
+     "auf: waagerechter Kontakt, Plätze, Ämter, Inseln",
+     "{a:auf den Balkon}, {a:auf den Marktplatz}, {a:auf die Post}",
+     "{d:auf dem Balkon}, {d:auf dem Marktplatz}, {d:auf der Post}",
+     "{d:vom Balkon}, {d:vom Marktplatz}, {d:von der Post}"
+    ],
+    [
+     "Personen, Tätigkeiten, Situationen, Firmen",
+     "{d:zu Amara}, {d:zum Training}, {d:zu Bosch}",
+     "{d:bei Amara}, {d:beim Training}, {d:bei Bosch}",
+     "{d:von Amara}, {d:vom Training}, {d:von Bosch}"
+    ]
+   ],
+   "foot": "Wohin? verlangt bei in, an und auf den Akkusativ; zu und nach stehen immer mit Dativ (nach meist ohne Artikel). Wo? und Woher? stehen immer mit Dativ. Gebäude können auch ein Ziel als Punkt sein: zum Supermarkt (bis vor die Tür), in den Supermarkt (hinein). Feste Wendungen mit auf: auf der Welt, auf dieser Seite, auf der Straße (allgemein).",
+   "scene": {
+    "kind": "spatial",
+    "relation": "an",
+    "bubble": "Das Bild hängt *an der* Wand.",
+    "label": "an: senkrechter Kontakt",
+    "alt": "Das Bild hängt an der Wand. an: senkrechter Kontakt"
+   }
+  },
+  {
+   "type": "cards",
+   "title": "Woher? aus oder von",
+   "items": [
+    {
+     "t": "aus + Dativ",
+     "icon": "log-out",
+     "p": "Für alle Orte, die man mit in oder nach erreicht: Man kommt aus dem Inneren heraus.",
+     "ex": "Sie kommt {d:aus der Küche}, {d:aus dem Wald}, {d:aus Kenia}."
+    },
+    {
+     "t": "von + Dativ",
+     "icon": "undo-2",
+     "p": "Für Orte mit an, auf, zu und bei, für Personen und Tätigkeiten, aber auch für Richtungen und Ränge.",
+     "ex": "Er kommt {d:vom Ufer}, {d:vom Marktplatz}, {d:von Amara}, {d:vom Training}. Er springt {d:von oben}. Sie rückt {d:vom dritten Platz} auf."
+    }
+   ],
+   "scene": {
+    "kind": "route",
+    "bubble": "Sie kommt *aus der* Küche.",
+    "label": "aus = heraus",
+    "alt": "Sie kommt aus der Küche. aus = heraus"
+   }
+  },
+  {
+   "type": "note",
+   "title": "Achtung: Haus ohne Artikel",
+   "text": "Zu Hause ist kein gewöhnlicher Ort: Du bist {e:zu Hause} (Wo?), du gehst {e:nach Hause} (Wohin?) und du kommst {e:von zu Hause} (Woher?). Mit Artikel ist das Gebäude gemeint: Ich gehe ins Haus, ich bin im Haus, ich komme aus dem Haus."
+  },
+  {
+   "type": "grid",
+   "title": "Kurzformen",
+   "head": [
+    "Präposition + Artikel",
+    "Kurzform",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "von + dem",
+     "vom",
+     "Sie kommt {d:vom} Bahnhof."
+    ],
+    [
+     "bei + dem",
+     "beim",
+     "Er ist {d:beim} Friseur."
+    ],
+    [
+     "zu + dem",
+     "zum",
+     "Wir gehen {d:zum} Hafen."
+    ],
+    [
+     "zu + der",
+     "zur",
+     "Ich fahre {d:zur} Uni."
+    ]
+   ],
+   "foot": "Dazu kommen im, am, ins und ans aus dem Kapitel über Wechselpräpositionen."
+  },
+  {
+   "type": "cards",
+   "title": "Himmelsrichtungen",
+   "items": [
+    {
+     "t": "Richtung",
+     "icon": "compass",
+     "p": "nach + Himmelsrichtung ohne Artikel zeigt die Richtung, von die Herkunftsrichtung.",
+     "ex": "Die Vögel fliegen nach Norden. Der Wind kommt von Osten."
+    },
+    {
+     "t": "Region",
+     "icon": "map",
+     "p": "in + Artikel meint eine Region oder Länder, aus + Artikel die Herkunft aus dieser Region.",
+     "ex": "Sie zieht {a:in den Norden}. Er stammt {d:aus dem Osten}."
+    },
+    {
+     "t": "Wo?",
+     "icon": "map-pin",
+     "p": "im + Himmelsrichtung steht für Region und Richtung zugleich.",
+     "ex": "Hamburg liegt {d:im Norden}."
+    }
+   ]
+  },
+  {
+   "type": "merk",
+   "text": "Raum → {a:in} / {d:in} / {d:aus}. Stadt → nach / in / aus. Fläche → {a:auf} / {d:auf} / {d:von}. Rand → {a:an} / {d:an} / {d:von}. Person → {d:zu} / {d:bei} / {d:von}."
+  }
+ ],
+ "examples": [
+  "Wir fahren am Wochenende {a:an die} Ostsee.",
+  "Tomasz arbeitet seit Mai {d:bei} einer Bank.",
+  "Die Kinder kommen gerade {d:vom} Spielplatz.",
+  "Morgen fliege ich nach Lissabon.",
+  "Ich bleibe heute zu Hause."
+ ],
+ "exercises": [
+  {
+   "id": "ga21-u1a",
+   "type": "type",
+   "title": "Wohin? Zwölf Ziele",
+   "instr": "Wohin? Schreibe Präposition und Artikel mit dem Nomen (Kurzformen wie ins, zum). Bei Gebäuden in Klammern geht es um hinein.",
+   "source": {
+    "chapter": 21,
+    "exercise": "1a"
+   },
+   "items": [
+    {
+     "q": "Theater (hinein / drinnen / heraus)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "ins Theater",
+      "in das Theater"
+     ],
+     "bad": [
+      "im Theater",
+      "zum Theater"
+     ],
+     "spec": "ex1 Wohin — Gebäude, Raum"
+    },
+    {
+     "q": "Terrasse",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "auf die Terrasse"
+     ],
+     "bad": [
+      "auf der Terrasse",
+      "in die Terrasse"
+     ],
+     "spec": "ex1 Wohin — waagerechte Fläche"
+    },
+    {
+     "q": "Polen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "nach Polen"
+     ],
+     "bad": [
+      "in Polen",
+      "in Polen"
+     ],
+     "spec": "ex1 Wohin — Land ohne Artikel"
+    },
+    {
+     "q": "mein Onkel",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "zu meinem Onkel"
+     ],
+     "bad": [
+      "bei meinem Onkel",
+      "zu meinen Onkel"
+     ],
+     "spec": "ex1 Wohin — Person"
+    },
+    {
+     "q": "Schnee",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "in den Schnee"
+     ],
+     "bad": [
+      "im Schnee",
+      "im Schnee"
+     ],
+     "spec": "ex1 Wohin — Wetter"
+    },
+    {
+     "q": "rechte Seite",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "auf die rechte Seite",
+      "zur rechten Seite"
+     ],
+     "bad": [
+      "auf der rechten Seite",
+      "auf die rechten Seite"
+     ],
+     "spec": "ex1 Wohin — Seite, Adjektivendung"
+    },
+    {
+     "q": "Tanzen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "zum Tanzen"
+     ],
+     "bad": [
+      "beim Tanzen",
+      "zu Tanzen"
+     ],
+     "spec": "ex1 Wohin — Tätigkeit"
+    },
+    {
+     "q": "Ampel",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "an die Ampel",
+      "zur Ampel"
+     ],
+     "bad": [
+      "an der Ampel",
+      "an der Ampel"
+     ],
+     "spec": "ex1 Wohin — Rand, Punkt"
+    },
+    {
+     "q": "Niederlande (Pl.)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "in die Niederlande"
+     ],
+     "bad": [
+      "in den Niederlanden",
+      "nach Niederlande"
+     ],
+     "spec": "ex1 Wohin — Land mit Artikel, Plural"
+    },
+    {
+     "q": "Bosch (Firma)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "zu Bosch"
+     ],
+     "bad": [
+      "bei Bosch",
+      "nach Bosch"
+     ],
+     "spec": "ex1 Wohin — Firmenname"
+    },
+    {
+     "q": "See",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "an den See",
+      "zum See"
+     ],
+     "bad": [
+      "am See",
+      "an dem See"
+     ],
+     "spec": "ex1 Wohin — Gewässer"
+    },
+    {
+     "q": "Apotheke (hinein / drinnen / heraus)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "in die Apotheke"
+     ],
+     "bad": [
+      "in der Apotheke",
+      "nach der Apotheke"
+     ],
+     "spec": "ex1 Wohin — Gebäude, Raum"
+    }
+   ]
+  },
+  {
+   "id": "ga21-u1b",
+   "type": "type",
+   "title": "Wo? Zwölf Orte",
+   "instr": "Wo? Schreibe Präposition und Artikel mit dem Nomen (Kurzformen wie im, am, beim).",
+   "source": {
+    "chapter": 21,
+    "exercise": "1b"
+   },
+   "items": [
+    {
+     "q": "Theater (hinein / drinnen / heraus)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "im Theater",
+      "in dem Theater"
+     ],
+     "bad": [
+      "ins Theater",
+      "in das Theater"
+     ],
+     "spec": "ex1 Wo — Gebäude, Raum"
+    },
+    {
+     "q": "Terrasse",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "auf der Terrasse"
+     ],
+     "bad": [
+      "auf die Terrasse",
+      "in der Terrasse"
+     ],
+     "spec": "ex1 Wo — waagerechte Fläche"
+    },
+    {
+     "q": "Polen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "in Polen"
+     ],
+     "bad": [
+      "nach Polen",
+      "bei Polen"
+     ],
+     "spec": "ex1 Wo — Land ohne Artikel"
+    },
+    {
+     "q": "mein Onkel",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "bei meinem Onkel"
+     ],
+     "bad": [
+      "zu meinem Onkel",
+      "bei meinen Onkel"
+     ],
+     "spec": "ex1 Wo — Person"
+    },
+    {
+     "q": "Schnee",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "im Schnee",
+      "in dem Schnee"
+     ],
+     "bad": [
+      "in den Schnee",
+      "in den Schnee"
+     ],
+     "spec": "ex1 Wo — Wetter"
+    },
+    {
+     "q": "rechte Seite",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "auf der rechten Seite"
+     ],
+     "bad": [
+      "auf die rechte Seite",
+      "auf der rechte Seite"
+     ],
+     "spec": "ex1 Wo — Seite, Adjektivendung"
+    },
+    {
+     "q": "Tanzen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "beim Tanzen"
+     ],
+     "bad": [
+      "zum Tanzen",
+      "zum Tanzen"
+     ],
+     "spec": "ex1 Wo — Tätigkeit"
+    },
+    {
+     "q": "Ampel",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "an der Ampel"
+     ],
+     "bad": [
+      "an die Ampel",
+      "bei die Ampel"
+     ],
+     "spec": "ex1 Wo — Rand, Punkt"
+    },
+    {
+     "q": "Niederlande (Pl.)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "in den Niederlanden"
+     ],
+     "bad": [
+      "in die Niederlande",
+      "in den Niederlande"
+     ],
+     "spec": "ex1 Wo — Land mit Artikel, Plural"
+    },
+    {
+     "q": "Bosch (Firma)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "bei Bosch"
+     ],
+     "bad": [
+      "zu Bosch",
+      "in Bosch"
+     ],
+     "spec": "ex1 Wo — Firmenname"
+    },
+    {
+     "q": "See",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "am See",
+      "an dem See"
+     ],
+     "bad": [
+      "an den See",
+      "auf dem See"
+     ],
+     "spec": "ex1 Wo — Gewässer"
+    },
+    {
+     "q": "Apotheke (hinein / drinnen / heraus)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "in der Apotheke"
+     ],
+     "bad": [
+      "in die Apotheke",
+      "bei die Apotheke"
+     ],
+     "spec": "ex1 Wo — Gebäude, Raum"
+    }
+   ]
+  },
+  {
+   "id": "ga21-u1c",
+   "type": "type",
+   "title": "Woher? Zwölf Ausgangspunkte",
+   "instr": "Woher? Schreibe Präposition und Artikel mit dem Nomen (Kurzformen wie vom). Bei Gebäuden in Klammern geht es um heraus.",
+   "source": {
+    "chapter": 21,
+    "exercise": "1c"
+   },
+   "items": [
+    {
+     "q": "Theater (hinein / drinnen / heraus)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus dem Theater"
+     ],
+     "bad": [
+      "im Theater",
+      "vom Theater"
+     ],
+     "spec": "ex1 Woher — Gebäude, Raum"
+    },
+    {
+     "q": "Terrasse",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "von der Terrasse"
+     ],
+     "bad": [
+      "auf der Terrasse",
+      "aus der Terrasse"
+     ],
+     "spec": "ex1 Woher — waagerechte Fläche"
+    },
+    {
+     "q": "Polen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus Polen"
+     ],
+     "bad": [
+      "in Polen",
+      "von Polen"
+     ],
+     "spec": "ex1 Woher — Land ohne Artikel"
+    },
+    {
+     "q": "mein Onkel",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "von meinem Onkel"
+     ],
+     "bad": [
+      "bei meinem Onkel",
+      "aus meinem Onkel"
+     ],
+     "spec": "ex1 Woher — Person"
+    },
+    {
+     "q": "Schnee",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus dem Schnee"
+     ],
+     "bad": [
+      "im Schnee",
+      "vom Schnee"
+     ],
+     "spec": "ex1 Woher — Wetter"
+    },
+    {
+     "q": "rechte Seite",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "von der rechten Seite"
+     ],
+     "bad": [
+      "auf der rechten Seite",
+      "aus der rechten Seite"
+     ],
+     "spec": "ex1 Woher — Seite, Adjektivendung"
+    },
+    {
+     "q": "Tanzen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "vom Tanzen"
+     ],
+     "bad": [
+      "beim Tanzen",
+      "aus dem Tanzen"
+     ],
+     "spec": "ex1 Woher — Tätigkeit"
+    },
+    {
+     "q": "Ampel",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "von der Ampel"
+     ],
+     "bad": [
+      "an der Ampel",
+      "aus der Ampel"
+     ],
+     "spec": "ex1 Woher — Rand, Punkt"
+    },
+    {
+     "q": "Niederlande (Pl.)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus den Niederlanden"
+     ],
+     "bad": [
+      "in den Niederlanden",
+      "von den Niederlanden"
+     ],
+     "spec": "ex1 Woher — Land mit Artikel, Plural"
+    },
+    {
+     "q": "Bosch (Firma)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "von Bosch"
+     ],
+     "bad": [
+      "bei Bosch",
+      "aus Bosch"
+     ],
+     "spec": "ex1 Woher — Firmenname"
+    },
+    {
+     "q": "See",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "vom See",
+      "von dem See"
+     ],
+     "bad": [
+      "am See",
+      "aus dem See"
+     ],
+     "spec": "ex1 Woher — Gewässer"
+    },
+    {
+     "q": "Apotheke (hinein / drinnen / heraus)",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus der Apotheke"
+     ],
+     "bad": [
+      "in der Apotheke",
+      "von der Apotheke"
+     ],
+     "spec": "ex1 Woher — Gebäude, Raum"
+    }
+   ]
+  },
+  {
+   "id": "ga21-u2",
+   "type": "type",
+   "title": "Woher? aus oder von",
+   "instr": "Woher kommt jemand oder etwas? Nimm aus, wenn es möglich ist, sonst von, und ergänze den Artikel (Kurzform vom ist erlaubt).",
+   "source": {
+    "chapter": 21,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "Wiese",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "von der Wiese"
+     ],
+     "bad": [
+      "aus der Wiese",
+      "von die Wiese"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Arzt",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "vom Arzt",
+      "von dem Arzt"
+     ],
+     "bad": [
+      "aus dem Arzt",
+      "von Arzt"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Garten",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus dem Garten"
+     ],
+     "bad": [
+      "vom Garten",
+      "aus den Garten"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Training",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "vom Training",
+      "von dem Training"
+     ],
+     "bad": [
+      "aus dem Training",
+      "von Training"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Bäcker",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "vom Bäcker",
+      "von dem Bäcker"
+     ],
+     "bad": [
+      "aus dem Bäcker",
+      "von Bäcker"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Bad",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus dem Bad"
+     ],
+     "bad": [
+      "vom Bad",
+      "aus den Bad"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Balkon",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "vom Balkon",
+      "von dem Balkon"
+     ],
+     "bad": [
+      "aus dem Balkon",
+      "von Balkon"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Insel",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "von der Insel"
+     ],
+     "bad": [
+      "aus der Insel",
+      "von die Insel"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Wald",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus dem Wald"
+     ],
+     "bad": [
+      "vom Wald",
+      "aus den Wald"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Briefkasten",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus dem Briefkasten"
+     ],
+     "bad": [
+      "vom Briefkasten",
+      "aus den Briefkasten"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Brücke",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "von der Brücke"
+     ],
+     "bad": [
+      "aus der Brücke",
+      "von die Brücke"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Radio",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus dem Radio"
+     ],
+     "bad": [
+      "vom Radio",
+      "aus den Radio"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Ausland",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus dem Ausland"
+     ],
+     "bad": [
+      "vom Ausland",
+      "aus den Ausland"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Feier",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "von der Feier"
+     ],
+     "bad": [
+      "aus der Feier",
+      "von die Feier"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Kühlschrank",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus dem Kühlschrank"
+     ],
+     "bad": [
+      "vom Kühlschrank",
+      "aus den Kühlschrank"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Spielplatz",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "vom Spielplatz",
+      "von dem Spielplatz"
+     ],
+     "bad": [
+      "aus dem Spielplatz",
+      "von Spielplatz"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Tisch",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "vom Tisch",
+      "von dem Tisch"
+     ],
+     "bad": [
+      "aus dem Tisch",
+      "von Tisch"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Bahnsteig",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "vom Bahnsteig",
+      "von dem Bahnsteig"
+     ],
+     "bad": [
+      "aus dem Bahnsteig",
+      "von Bahnsteig"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    },
+    {
+     "q": "Dusche",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "aus der Dusche"
+     ],
+     "bad": [
+      "von der Dusche",
+      "aus die Dusche"
+     ],
+     "spec": "ex2 — aus oder von + Dativ"
+    }
+   ]
+  },
+  {
+   "id": "ga21-u3",
+   "type": "choice",
+   "title": "Mehdis erste Woche in Leipzig",
+   "instr": "Wähle die richtige Präposition.",
+   "source": {
+    "chapter": 21,
+    "exercise": "3"
+   },
+   "items": [
+    "Mehdi ist letzte Woche ((aus|von)) Marokko weggezogen.",
+    "Jetzt wohnt er ((in|nach)) Leipzig.",
+    "Die Möbel hat er ((von|aus)) seiner Tante bekommen.",
+    "Die Lampe stammt ((vom|aus dem)) Flohmarkt.",
+    "Am ersten Morgen fährt er mit der Straßenbahn ((zur|nach der)) Arbeit.",
+    "Sein Büro liegt ((im|am)) dritten Stock.",
+    "Sein Schreibtisch steht direkt ((am|im)) Fenster.",
+    "Mittags essen alle Kolleginnen und Kollegen ((in der|auf der)) Kantine.",
+    "Nach der Arbeit geht er noch schnell ((zum|nach)) Friseur.",
+    "Abends ist er ((bei|zu)) seiner Nachbarin eingeladen.",
+    "Sie wohnt ((auf|an)) der anderen Seite des Flurs.",
+    "Sie kommt ursprünglich ((aus|von)) der Türkei.",
+    "Später sitzen beide ((auf dem|im)) Balkon.",
+    "Um zehn geht Mehdi ((nach|zu)) Hause.",
+    "Dort sucht er ((im|aus dem)) Internet nach einem Sportverein.",
+    "Am Wochenende möchte er ((an die|in die)) Ostsee fahren.",
+    "Oder fährt er lieber ((in die|nach die)) Berge, um ((in der|an der)) Sonne zu wandern?"
+   ]
+  },
+  {
+   "id": "ga21-u4",
+   "type": "fill",
+   "title": "Wo ist er? Wohin geht er?",
+   "instr": "Ergänze Präposition und Artikel (wenn nötig). Manchmal sind zwei Lösungen richtig.",
+   "source": {
+    "chapter": 21,
+    "exercise": "4"
+   },
+   "items": [
+    "Er ist [[bei]] seiner Oma, danach fährt er [[an einen|zu einem|an den|zum]] ruhigen See.",
+    "Er ist [[im|in dem]] Fitnessstudio, danach geht er [[nach]] Hause.",
+    "Er lebt [[im]] Osten, jetzt zieht er [[auf eine|auf die]] Insel.",
+    "Er ist [[auf dem|im]] Rathaus, danach geht er [[zur|in die]] Bank.",
+    "Er liegt [[am|an dem]] Strand, dann rennt er [[ins|in das|zum]] Meer.",
+    "Er sitzt [[am|an dem]] Schreibtisch, dann geht er [[zu]] seinem Chef.",
+    "Er war [[beim|bei dem]] Zahnarzt, jetzt fährt er [[ins|zum|in das]] Büro.",
+    "Er steht [[auf der]] Bühne, dann springt er [[ins|in das]] Publikum.",
+    "Er wohnt [[in der]] Bergstraße, morgen fährt er [[in die]] Schweiz."
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Sprich: wohin, wo, woher?",
+  "intro": "Antworte mit der passenden Präposition.",
+  "altLabel": "Lösung",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wo ist Lena gerade?"
+     ],
+     [
+      "d",
+      "",
+      "der Zahnarzt"
+     ]
+    ],
+    "say": "Lena ist gerade {d:beim} Zahnarzt."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wohin fährt Jonas im Sommer?"
+     ],
+     [
+      "e",
+      "",
+      "Portugal"
+     ]
+    ],
+    "say": "Jonas fährt im Sommer nach Portugal."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Woher kommt Selin gerade?"
+     ],
+     [
+      "d",
+      "",
+      "das Schwimmen"
+     ]
+    ],
+    "say": "Selin kommt gerade {d:vom} Schwimmen."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wohin gehst du jetzt?"
+     ],
+     [
+      "d",
+      "",
+      "meine Schwester"
+     ]
+    ],
+    "say": "Ich gehe jetzt {d:zu meiner} Schwester."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wo wohnt Kato?"
+     ],
+     [
+      "d",
+      "",
+      "die Schillerstraße"
+     ]
+    ],
+    "say": "Kato wohnt {d:in der} Schillerstraße."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Woher kommt der Lärm?"
+     ],
+     [
+      "d",
+      "",
+      "die Baustelle"
+     ]
+    ],
+    "say": "Der Lärm kommt {d:von der} Baustelle."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wohin legst du dich?"
+     ],
+     [
+      "a",
+      "",
+      "die Wiese"
+     ]
+    ],
+    "say": "Ich lege mich {a:auf die} Wiese."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Wo bist du heute Abend?"
+     ],
+     [
+      "e",
+      "",
+      "Haus"
+     ]
+    ],
+    "say": "Heute Abend bin ich zu Hause."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 21,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7"
+  ]
+ }
+}

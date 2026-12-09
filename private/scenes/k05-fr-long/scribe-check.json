@@ -1,0 +1,452 @@
+[
+ {
+  "line": "e01",
+  "part": 0,
+  "text": "Bonjour et bienvenue ! Le sujet d’aujourd’hui, tu vas t’en servir tous les jours en allemand : les verbes de modalité. De petits mots comme",
+  "heard": "Bonjour et bienvenue. Le sujet d'aujourd'hui, tu vas t'en servir tous les jours en allemand : les verbes de modalité. De petits mots comme",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e02",
+  "part": 0,
+  "text": "D’abord, une bonne nouvelle : tu les utilises déjà en français. Pouvoir, devoir, vouloir. Voici Liv. Écoute ce qu’elle dit d’elle-même.",
+  "heard": "D'abord, une bonne nouvelle. Tu les utilises déjà en français : pouvoir, devoir, vouloir. Voici Liv. Écoute ce qu'elle dit d'elle-même",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e03",
+  "part": 0,
+  "text": "En français, peux et danser restent côte à côte : je peux danser toute la nuit. En allemand, ils se séparent.",
+  "heard": "En français, \"peut\" et \"danser\" restent côte à côte. Je peux danser toute la nuit. En allemand, ils se séparent",
+  "lang_detected": "fra",
+  "share": 0.95,
+  "ok": true
+ },
+ {
+  "line": "e03",
+  "part": 2,
+  "text": "reste devant, et la danse,",
+  "heard": "Reste devant et la danse",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e03",
+  "part": 4,
+  "text": ", part tout au bout de la phrase.",
+  "heard": "Par tout au bout de la phrase",
+  "lang_detected": "fra",
+  "share": 0.86,
+  "ok": true
+ },
+ {
+  "line": "e04",
+  "part": 0,
+  "text": "Garde bien cette image en tête. C’est la grande règle du jour, et on y revient dans une minute.",
+  "heard": "Garde bien cette image en tête. C'est la grande règle du jour et on y revient dans une minute",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 0,
+  "text": "Mais d’abord, que veulent dire ces verbes ?",
+  "heard": "Mais d'abord, que veulent dire ces verbes ?",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 2,
+  "text": ", c’est je peux, je suis capable.",
+  "heard": "C'est je peux, je suis capable",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 4,
+  "text": ", je dois.",
+  "heard": "Je dois",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 6,
+  "text": ", j’ai le droit.",
+  "heard": "J'ai le droit",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 8,
+  "text": ", je veux, ou j’ai l’intention de.",
+  "heard": "Je veux ou j'ai l'intention de",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 10,
+  "text": ", quelqu’un d’autre veut que je le fasse. Et",
+  "heard": "Quelqu'un d'autre veut que je le fasse et",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e05",
+  "part": 12,
+  "text": ", je voudrais, j’aimerais bien. C’est la forme polie.",
+  "heard": "Je voudrais, j'aimerais bien. C'est la forme polie",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e06",
+  "part": 0,
+  "text": "Tu vas les entendre partout. Au café :",
+  "heard": "Tu vas les entendre partout, au café",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e06",
+  "part": 2,
+  "text": ". Sur un panneau :",
+  "heard": "Sur un panneau",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e06",
+  "part": 4,
+  "text": ". Et en cours d’allemand, tu peux demander :",
+  "heard": "Et en cours d'allemand, tu peux demander",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e07",
+  "part": 0,
+  "text": "Voyons maintenant la grande règle en action, dans l’atelier de maître Anton.",
+  "heard": "Voyons maintenant la grande règle en action dans l'atelier de Maître Anton",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e08",
+  "part": 0,
+  "text": "Voici maître Anton. Il fabrique des meubles, et aujourd’hui, il fabrique aussi des phrases.",
+  "heard": "Voici Maître Anton. Il fabrique des meubles et aujourd'hui, il fabrique aussi des phrases",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e09",
+  "part": 0,
+  "text": "Une phrase allemande normale. Le verbe,",
+  "heard": "Une phrase allemande normale. Le verbe",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e09",
+  "part": 2,
+  "text": ", est en position deux.",
+  "heard": "est en position deux",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e10",
+  "part": 0,
+  "text": "Maintenant, Liv veut dire que c’est son programme du jour, alors elle ajoute",
+  "heard": "Maintenant, Liv veut dire que c'est son programme du jour, alors elle ajoute",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e11",
+  "part": 0,
+  "text": "Voilà ce qui s’est passé. Le verbe de modalité,",
+  "heard": "Voilà ce qui s'est passé. Le verbe de modalité",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e11",
+  "part": 2,
+  "text": ", prend la position deux. Le verbe principal saute tout à la fin et reprend sa forme du dictionnaire, l’infinitif :",
+  "heard": "Prends la position deux. Le verbe principal saute tout à la fin et reprend sa forme du dictionnaire, l'infinitif",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e12",
+  "part": 0,
+  "text": "Les deux verbes tiennent la phrase comme une pince, avec tout le reste serré entre les deux. En allemand, on appelle ça",
+  "heard": "Les deux verbes tiennent la phrase comme une pince, avec tout le reste serré entre les deux. En allemand, on appelle ça",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e12",
+  "part": 2,
+  "text": ". C’est exactement ce qui s’est passé avec",
+  "heard": "C'est exactement ce qui s'est passé avec",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e13",
+  "part": 0,
+  "text": "Et ça marche de la même façon avec tous les verbes de modalité.",
+  "heard": "Et ça marche de la même façon avec tous les verbes de modalité",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e14",
+  "part": 0,
+  "text": "Passons aux formes. Quatre verbes de modalité changent de voyelle quand tu parles de toi, de la personne à qui tu parles, ou d’une autre personne :",
+  "heard": "Passons aux formes. Quatre verbes de modalité changent de voyelle quand tu parles de toi, de la personne à qui tu parles ou d'une autre personne",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e15",
+  "part": 0,
+  "text": "Ainsi,",
+  "heard": "Ainsi",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e15",
+  "part": 2,
+  "text": "devient",
+  "heard": "Deviens",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e15",
+  "part": 4,
+  "text": ", et aussi",
+  "heard": "est aussi",
+  "lang_detected": "fra",
+  "share": 0.5,
+  "ok": true
+ },
+ {
+  "line": "e15",
+  "part": 6,
+  "text": "devient",
+  "heard": "Deviens",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e15",
+  "part": 8,
+  "text": ". Même chose avec",
+  "heard": "Même chose avec",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e16",
+  "part": 0,
+  "text": "Tu as remarqué ?",
+  "heard": "Tu as remarqué?",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e16",
+  "part": 2,
+  "text": ". Au pluriel, la voyelle d’origine revient :",
+  "heard": "Au pluriel, la voyelle d'origine revient",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e17",
+  "part": 0,
+  "text": "Et deux d’entre eux ne changent jamais de voyelle – bonne nouvelle pour toi :",
+  "heard": "Et deux d'entre eux ne changent jamais de voyelle. Bonne nouvelle pour toi",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e17",
+  "part": 2,
+  "text": ", et aussi",
+  "heard": "Et aussi",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e18",
+  "part": 0,
+  "text": "Voilà quelque chose de familier pour toi. Quand tu parles de toi ou d’une autre personne, il n’y a aucune terminaison :",
+  "heard": "Voilà quelque chose de familier pour toi. Quand tu parles de toi ou d'une autre personne, il n'y a aucune terminaison",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e18",
+  "part": 2,
+  "text": ". Un peu comme en français à l’oral : je peux, il peut – ça se prononce presque pareil.",
+  "heard": "Un peu comme en français à l'oral. Je peux, il peut, ça se prononce presque pareil",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e19",
+  "part": 0,
+  "text": "Les seules terminaisons arrivent avec tu,",
+  "heard": "Les seules terminaisons arrivent avec tu.",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e19",
+  "part": 2,
+  "text": ", et avec vous,",
+  "heard": "Et avec vous ?",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e20",
+  "part": 0,
+  "text": "Voici tout le tableau d’un coup d’œil. Prends un moment pour le regarder.",
+  "heard": "Voici tout le tableau d'un coup d'œil. Prends un moment pour le regarder",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e21",
+  "part": 0,
+  "text": "Tu verras ça sur les panneaux partout en Allemagne.",
+  "heard": "Tu verras ça sur les panneaux partout en Allemagne",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e21",
+  "part": 2,
+  "text": ". Ça veut dire les gens en général – exactement comme notre « on » : on ne fume pas ici. Et il prend la même forme que il ou elle.",
+  "heard": "Ça veut dire les gens en général, exactement comme notre on. On ne fume pas ici et il prend la même forme que il ou elle",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e22",
+  "part": 0,
+  "text": "Pour poser une question à laquelle on répond par oui ou non, le verbe de modalité saute tout devant, et l’infinitif attend toujours à la fin :",
+  "heard": "Pour poser une question à laquelle on répond par oui ou non, le verbe de modalité saute tout devant et l'infinitif attend toujours à la fin",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e22",
+  "part": 2,
+  "text": "En français soutenu, on inverse aussi : dois-je ouvrir la fenêtre ?",
+  "heard": "En français soutenu, on inverse aussi. Dois-je ouvrir la fenêtre?",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e23",
+  "part": 0,
+  "text": "Avec un mot interrogatif comme",
+  "heard": "Avec un mot interrogatif comme",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e23",
+  "part": 2,
+  "text": ", le mot interrogatif vient en premier, et le verbe de modalité revient en position deux :",
+  "heard": "Le mot interrogatif vient en premier et le verbe de modalité revient en position deux",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e24",
+  "part": 0,
+  "text": "Résumons en trois étapes. Un : le verbe de modalité en position deux, l’infinitif à la fin. Deux : quand tu parles de toi ou d’une autre personne, souvent une nouvelle voyelle, et jamais de terminaison. Trois : dans une question oui ou non, le verbe de modalité vient en premier.",
+  "heard": "Résumons en trois étapes. Un, le verbe de modalité en position deux, l'infinitif à la fin. Deux, quand tu parles de toi ou d'une autre personne. Souvent une nouvelle voyelle et jamais de terminaison. Trois, dans une question oui ou non, le verbe de modalité vient en premier",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e25",
+  "part": 0,
+  "text": "Avant de t’exercer, dis à voix haute une phrase sur ta journée. Qu’est-ce que tu veux faire aujourd’hui ?",
+  "heard": "Avant de t'exercer, dis à voix haute une phrase sur ta journée. Qu'est-ce que tu veux faire aujourd'hui",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ },
+ {
+  "line": "e25",
+  "part": 2,
+  "text": ", puis ton programme, à la fin. Maintenant, à toi : construis la pince !",
+  "heard": "Puis ton programme à la fin. Maintenant, à toi. Construis la pince",
+  "lang_detected": "fra",
+  "share": 1,
+  "ok": true
+ }
+]

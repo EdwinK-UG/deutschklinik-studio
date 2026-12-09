@@ -1,0 +1,4712 @@
+{
+ "chapter": 99,
+ "level": "B2",
+ "title": "The workshop of invisible hands",
+ "start": {
+  "title": "The workshop of invisible hands",
+  "text": "The passive: who does something – and when doesn’t it matter? Forms, use and the doer, explained in English with German examples, tips, typical mistakes and a bonus. Then you let the invisible hands do the work."
+ },
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "Monday morning in Anton's workshop. Lena brings in her bike. The back tyre is flat, and the chain squeaks.",
+   "audio": "audio/e01.mp3",
+   "hash": "e47349be8088e441"
+  },
+  "l01": {
+   "who": "lena",
+   "text": "Anton, kannst du dir das mal anschauen?",
+   "gloss": "Anton, could you have a look at this?",
+   "audio": "audio/l01.mp3",
+   "hash": "2f3730b9e1f740e1"
+  },
+  "a01": {
+   "who": "anton",
+   "text": "Kein Problem. Der Reifen {v:wird} {t:geflickt}, die Kette {v:wird} {t:geölt}, und die Bremsen {v:werden} {t:geprüft}.",
+   "gloss": "No problem. The tyre gets patched, the chain gets oiled, and the brakes get checked.",
+   "audio": "audio/a01.mp3",
+   "hash": "21f9db3b8a6fa8f5"
+  },
+  "l02": {
+   "who": "lena",
+   "text": "Äh … und wer macht das alles?",
+   "gloss": "Er … and who does all that?",
+   "audio": "audio/l02.mp3",
+   "hash": "504ad6b3dc0495fa"
+  },
+  "a02": {
+   "who": "anton",
+   "text": "Ist doch egal. Hauptsache, es {v:wird} {t:gemacht}.",
+   "gloss": "Who cares? The main thing is, it gets done.",
+   "audio": "audio/a02.mp3",
+   "hash": "e1d9cee4a828e787"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "In Anton's sentences, nobody does anything, and yet everything gets done. That's the passive, {de:das Passiv.} What counts is what happens, not who does it.",
+   "audio": "audio/e02.mp3",
+   "hash": "bdb92da01afc2406"
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "You'll meet it everywhere. On signs: {de:Hier wird nicht geraucht.} In the news: {de:Die Bürgermeisterin ist wiedergewählt worden.} And in a text from the delivery service: {de:Ihr Paket wird morgen zugestellt.}",
+   "audio": "audio/e03.mp3",
+   "hash": "43638aa788d43996"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "A question to think about. Who actually patches the tyre? The sentence doesn't say. So how can a sentence work without the person doing the job? And how do you bring that person back when you need them?",
+   "audio": "audio/e04.mp3",
+   "hash": "d4c2fa0d7540811b"
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "Let's look closer. {de:Anton flickt den Reifen.} That's the active, {de:das Aktiv.} Anton does the job, so he's the subject. And the tyre? That's the object, in the Akkusativ.",
+   "audio": "audio/e05.mp3",
+   "hash": "f060baa62060d052"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "Now let's turn the sentence around: {de:Der Reifen wird geflickt.} The object becomes the subject, so {de:den Reifen} turns into {de:der Reifen.} And Anton? He disappears from the sentence. Only the work is left.",
+   "audio": "audio/e06.mp3",
+   "hash": "2be89fcffd2eeb2a"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "Grammar books call the person doing the action {de:der Täter.} That's literally the culprit, but no crime is needed. In the passive, the doer can simply drop out. If you do need him, bring him back with {de:von Anton}, just like by Anton in English: {de:Der Reifen wird von Anton geflickt.}",
+   "audio": "audio/e07.mp3",
+   "hash": "70863e8fee055225"
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "The form is always the same: werden plus the past participle, the Partizip II. English uses be, or get: it gets repaired. German always takes werden, the verb that also means become. Werden changes with the subject: {de:Die Kette wird geölt.} {de:Die Bremsen werden geprüft.} And you? {de:Du wirst nach der Reparatur angerufen.}",
+   "audio": "audio/e08.mp3",
+   "hash": "ad1fe518476c637c"
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "When is the passive the better choice? For example, when only the action counts: {de:Hier wird nicht geraucht.} Who exactly? Doesn't matter. It's for everyone.",
+   "audio": "audio/e09.mp3",
+   "hash": "a0af0cf5cc239391"
+  },
+  "l03": {
+   "who": "lena",
+   "text": "Mein altes Fahrrad {v:wurde} letztes Jahr {t:gestohlen}.",
+   "gloss": "My old bike was stolen last year.",
+   "audio": "audio/l03.mp3",
+   "hash": "16dd611b9e9a4a60"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "Or when you don't know who did it. Who stole Lena's bike? No idea.",
+   "audio": "audio/e10.mp3",
+   "hash": "2d8cf3b32bb98f80"
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "Or when everybody knows who does it: {de:Die Post wird um zehn gebracht.} By the postman, of course. No need to say so.",
+   "audio": "audio/e11.mp3",
+   "hash": "75e3cb85fe8e1d45"
+  },
+  "h01": {
+   "who": "huber",
+   "text": "Guten Morgen! Dieser Kuchen {v:wurde} {d:von mir} selbst {t:gebacken}.",
+   "gloss": "Good morning! This cake was baked by me myself.",
+   "audio": "audio/h01.mp3",
+   "hash": "ef9cd0eee74b0ee5"
+  },
+  "e12": {
+   "who": "narrator",
+   "text": "That sounds stiff, like a press conference. English is no different: nobody says this cake was baked by me. When the person matters, especially with I and we, use the active. More natural: {de:Ich habe den Kuchen selbst gebacken.}",
+   "audio": "audio/e12.mp3",
+   "hash": "59e478a31ae0c8fc"
+  },
+  "e13": {
+   "who": "narrator",
+   "text": "The passive builds a sentence bracket, like the one you know from modal verbs. The form of werden sits in position two, and the participle goes at the end. In between comes everything else.",
+   "audio": "audio/e13.mp3",
+   "hash": "f67a0e18db23a153"
+  },
+  "e14": {
+   "who": "narrator",
+   "text": "Let's walk along Anton's timeline, always with the same sentence.",
+   "audio": "audio/e14.mp3",
+   "hash": "153216b10be4c6ed"
+  },
+  "e15": {
+   "who": "narrator",
+   "text": "In the present: {de:Das Dach wird heute repariert.} The roof is being repaired today. In the simple past, the Präteritum: {de:Das Dach wurde im Mai repariert.}",
+   "audio": "audio/e15.mp3",
+   "hash": "8dc0c0cb131038d3"
+  },
+  "e16": {
+   "who": "narrator",
+   "text": "The Perfekt is where it gets interesting: {de:Das Dach ist im Mai repariert worden.} The helper verb is always sein, never haben. And at the very end comes {de:repariert worden.} That worden does the job of been in has been repaired.",
+   "audio": "audio/e16.mp3",
+   "hash": "a8ac876f3795c2da"
+  },
+  "a03": {
+   "who": "anton",
+   "text": "Im Passiv hobeln wir das ge weg.",
+   "gloss": "In the passive, we plane off the \"ge\".",
+   "audio": "audio/a03.mp3",
+   "hash": "e4f3b68ae2bbbbf2"
+  },
+  "e17": {
+   "who": "narrator",
+   "text": "Exactly. In the passive it's {de:worden, ohne ge.} {de:Der Vertrag ist unterschrieben worden}: the contract has been signed. {de:Ist geworden} only appears when werden stands alone, as a normal verb meaning become: {de:Sie ist Ärztin geworden.} She became a doctor.",
+   "audio": "audio/e17.mp3",
+   "hash": "85af68ceac17ab30"
+  },
+  "e18": {
+   "who": "narrator",
+   "text": "And the future? {de:Das Dach wird bald repariert werden.} The roof will soon be repaired. Werden twice: at the front for the future, at the back for the passive.",
+   "audio": "audio/e18.mp3",
+   "hash": "8211b31e26e9e0a9"
+  },
+  "a04": {
+   "who": "anton",
+   "text": "Hm. Das {v:wird} wahrscheinlich erst nächste Woche {t:repariert werden}.",
+   "gloss": "Hm. That probably won't get repaired until next week.",
+   "audio": "audio/a04.mp3",
+   "hash": "146e0da4ccc49047"
+  },
+  "e19": {
+   "who": "narrator",
+   "text": "Often this future form is really a guess, {de:eine Vermutung.} Then you'll hear words like {de:wahrscheinlich oder bestimmt}: probably, or surely.",
+   "audio": "audio/e19.mp3",
+   "hash": "0dbe4a1742185b83"
+  },
+  "l04": {
+   "who": "lena",
+   "text": "In einer besseren Welt {v:würde} der Müll jeden Tag {t:abgeholt}.",
+   "gloss": "In a better world, the rubbish would be collected every day.",
+   "audio": "audio/l04.mp3",
+   "hash": "378e23be0a1e316e"
+  },
+  "e20": {
+   "who": "narrator",
+   "text": "The passive has a Konjunktiv II too. For wishes and what-ifs, you use {de:der Müll würde}, with the past participle at the end. When people speak, many add werden: {de:Der Müll würde jeden Tag abgeholt werden.} Both are correct.",
+   "audio": "audio/e20.mp3",
+   "hash": "243115e64323dd87"
+  },
+  "h02": {
+   "who": "huber",
+   "text": "Mein Enkel Lukas hat angerufen. Er sagt, er {v:werde} im Ferienlager gut {t:betreut}.",
+   "gloss": "My grandson Lukas called. He says he's being well looked after at summer camp.",
+   "audio": "audio/h02.mp3",
+   "hash": "22307c8a862317e4"
+  },
+  "e21": {
+   "who": "narrator",
+   "text": "Frau Huber is passing on what Lukas said. That's reported speech, {de:die indirekte Rede.} It uses another form, Konjunktiv I: {de:er werde}, and the past participle at the end.",
+   "audio": "audio/e21.mp3",
+   "hash": "9f8778fd5423a489"
+  },
+  "e22": {
+   "who": "narrator",
+   "text": "But careful. Only two forms look different: {de:du werdest} and {de:er werde.} All the others look exactly the same as the normal form. For those, you take the würde form from before: {de:sie würden.} That's the replacement form, {de:die Ersatzform.}",
+   "audio": "audio/e22.mp3",
+   "hash": "b4ad6bfbf9e6aa93"
+  },
+  "h03": {
+   "who": "huber",
+   "text": "Und die Eltern sagen, die Kinder {v:würden} dort gut {t:betreut}.",
+   "gloss": "And the parents say the children are well looked after there.",
+   "audio": "audio/h03.mp3",
+   "hash": "39499b910bd98d31"
+  },
+  "e23": {
+   "who": "narrator",
+   "text": "Back to the doer. Who or what makes the action happen? In the passive, German has three prepositions for that: {de:von, durch und mit.}",
+   "audio": "audio/e23.mp3",
+   "hash": "09d838e31e9880f4"
+  },
+  "e24": {
+   "who": "narrator",
+   "text": "Von is for people and institutions, the real doer. It takes the Dativ: {de:von unserer Nachbarin}, {de:vom Stadtrat.} For tools and things that help, you take mit, like English with. It takes the Dativ too: {de:mit einem Bohrer}, {de:mit einer App.} All together: {de:Das Loch wird von Anton mit einem Bohrer gebohrt.}",
+   "audio": "audio/e24.mp3",
+   "hash": "9e045b29b351d93e"
+  },
+  "e25": {
+   "who": "narrator",
+   "text": "And durch? It's for causes and processes, and it takes the Akkusativ: {de:Der Stromausfall wurde durch die Bauarbeiten verursacht.} English says by for both. German splits them: a person, von; a cause, durch. You also use durch for someone who only passes something on: {de:Die Ersatzteile werden durch einen Kurier geliefert.}",
+   "audio": "audio/e25.mp3",
+   "hash": "a35b8af54f00f0c6"
+  },
+  "e26": {
+   "who": "narrator",
+   "text": "And you can combine them: {de:Die Mieter wurden von der Verwaltung durch einen Aushang über die Bauarbeiten informiert.} The tenants were told by the management, through a notice on the door.",
+   "audio": "audio/e26.mp3",
+   "hash": "2de8632cd60eecbc"
+  },
+  "l05": {
+   "who": "lena",
+   "text": "Und die Bremsen? {v:Sind} die schon {t:geprüft} {e:geworden}?",
+   "gloss": "And the brakes? Have they been checked yet? ✗",
+   "audio": "audio/l05.mp3",
+   "hash": "f8a9bfb0859fbd2a"
+  },
+  "a05": {
+   "who": "anton",
+   "text": "Die {v:sind} schon {t:geprüft worden}. Ohne ge!",
+   "gloss": "They've already been checked. Without \"ge\"!",
+   "audio": "audio/a05.mp3",
+   "hash": "64f3457608ffeb4c"
+  },
+  "e27": {
+   "who": "narrator",
+   "text": "Those are two classics. {de:Geprüft geworden} instead of {de:geprüft worden}: you just heard that one. And haben instead of sein, because English has been makes it tempting: {de:Der Tisch hat gedeckt worden}? No. {de:Der Tisch ist gedeckt worden.}",
+   "audio": "audio/e27.mp3",
+   "hash": "72e5d052f9297b95"
+  },
+  "a06": {
+   "who": "anton",
+   "text": "Nur das Licht fehlt noch. Sobald es fertig ist, {v:wirst} du {t:angerufen}.",
+   "gloss": "Just the light left to do. As soon as it's done, you'll get a call.",
+   "audio": "audio/a06.mp3",
+   "hash": "7592ff7f8d67b2c2"
+  },
+  "l06": {
+   "who": "lena",
+   "text": "Gut, dann {v:werde} ich dich {t:anrufen}.",
+   "gloss": "OK, then I'll call you.",
+   "audio": "audio/l06.mp3",
+   "hash": "cf4ef5fd8cb109f6"
+  },
+  "e28": {
+   "who": "narrator",
+   "text": "Listen carefully. {de:Du wirst angerufen} means someone calls you. That's passive, with the participle. {de:Ich werde dich anrufen} means I'll call you myself. That's future, with the infinitive.",
+   "audio": "audio/e28.mp3",
+   "hash": "fedb801d01cc54da"
+  },
+  "e29": {
+   "who": "narrator",
+   "text": "To remember it: in the passive Perfekt, Anton planes off the ge: {de:worden, nicht geworden.} And for the three little words, ask yourself: {de:Von wem? Wodurch? Womit?} By whom? Through what? With what? Person, cause, tool.",
+   "audio": "audio/e29.mp3",
+   "hash": "af055be91723d480"
+  },
+  "e30": {
+   "who": "narrator",
+   "text": "Let's sum up. One: in the passive, the action counts. The object becomes the subject, and the doer comes with von, or drops out. With I and we, the active sounds more natural. Two: the passive is werden plus past participle, as a sentence bracket. In the Perfekt: {de:ist … worden.} Three: for wishes, {de:es würde … gemacht}; in reported speech, {de:es werde … gemacht.} And four: {de:von, durch, mit}: person, cause, tool.",
+   "audio": "audio/e30.mp3",
+   "hash": "acba1a26dca3ce77"
+  },
+  "e31": {
+   "who": "narrator",
+   "text": "A bonus tip for the news. Headlines often leave out the article and the helper verb, just like English: Mayor re-elected. So {de:Bürgermeisterin wiedergewählt} means {de:Die Bürgermeisterin ist wiedergewählt worden.} When you pass the news on, just put the missing words back in.",
+   "audio": "audio/e31.mp3",
+   "hash": "8d4bfb5b39f88894"
+  },
+  "e32": {
+   "who": "narrator",
+   "text": "Under {de:Üben}, the practice part, you'll find before-and-after puzzles and headlines to retell, and {de:Neu}, that's new, clears an exercise so you can try it again. Under {de:Sprechen}, the speaking part, you help someone move and say aloud: {de:Lass nur, die Kisten sind schon gepackt worden.}",
+   "audio": "audio/e32.mp3",
+   "hash": "70bed425ad79f04e"
+  },
+  "e33": {
+   "who": "narrator",
+   "text": "But first, tap Play along. The invisible hands are waiting for your sentences.",
+   "audio": "audio/e33.mp3",
+   "hash": "88f5f9f67121c3c5"
+  },
+  "r01": {
+   "who": "anton",
+   "text": "Die Bremsen, das sind mehrere.",
+   "gloss": "The brakes – there's more than one.",
+   "audio": "audio/r01.mp3",
+   "hash": "97af43df5e9be5ea"
+  },
+  "r01b": {
+   "who": "narrator",
+   "text": "{de:Die Bremsen} is plural, so it's {de:die Bremsen werden.} {de:Ihr werdet} only goes with you all.",
+   "audio": "audio/r01b.mp3",
+   "hash": "30404ff3508ecff0"
+  },
+  "r02": {
+   "who": "anton",
+   "text": "Halt, du rufst doch nicht an!",
+   "gloss": "Stop, you're not the one calling!",
+   "audio": "audio/r02.mp3",
+   "hash": "695a55d1316d8333"
+  },
+  "r02b": {
+   "who": "narrator",
+   "text": "Werden with the participle is the passive: {de:Du wirst angerufen.} Someone calls you.",
+   "audio": "audio/r02b.mp3",
+   "hash": "8251b765e599c3f8"
+  },
+  "r03": {
+   "who": "narrator",
+   "text": "The passive in the simple past: {de:Die Gitarre wurde}, and the participle at the end: {de:wurde gestimmt.}",
+   "audio": "audio/r03.mp3",
+   "hash": "dabfb1b761f1fdf7"
+  },
+  "r04": {
+   "who": "anton",
+   "text": "Am Ende steht worden!",
+   "gloss": "It ends in worden!",
+   "audio": "audio/r04.mp3",
+   "hash": "2da597f903bed864"
+  },
+  "r04b": {
+   "who": "narrator",
+   "text": "That's the passive Perfekt: {de:geölt worden.} {de:Geölt geworden} loses its ge, and {de:geölt werden} doesn't fit here at all.",
+   "audio": "audio/r04b.mp3",
+   "hash": "8ee001046728ba77"
+  },
+  "r05": {
+   "who": "huber",
+   "text": "Das Perfekt im Passiv geht mit sein!",
+   "gloss": "The passive Perfekt takes sein!",
+   "audio": "audio/r05.mp3",
+   "hash": "e987646b0880cebd"
+  },
+  "r05b": {
+   "who": "narrator",
+   "text": "So it's sein, with worden at the very end: {de:Die Kerzen sind schon angezündet worden.}",
+   "audio": "audio/r05b.mp3",
+   "hash": "48133f79fcce921d"
+  },
+  "r06": {
+   "who": "narrator",
+   "text": "A guess about the future is Futur I. {de:Es wird} at the front, {de:repariert werden} at the back.",
+   "audio": "audio/r06.mp3",
+   "hash": "309ced5b55ce42bf"
+  },
+  "r07": {
+   "who": "anton",
+   "text": "Der Ball ist kein Täter und kein Werkzeug.",
+   "gloss": "The ball isn't a doer, and it isn't a tool.",
+   "audio": "audio/r07.mp3",
+   "hash": "c3d53f15f750fe3d"
+  },
+  "r07b": {
+   "who": "narrator",
+   "text": "It's the cause, so: {de:durch einen Fußball}, with the Akkusativ.",
+   "audio": "audio/r07b.mp3",
+   "hash": "faa1be3f3dfe5d45"
+  },
+  "r08": {
+   "who": "narrator",
+   "text": "{de:Das Loch wurde}: the verb in position two, and the participle at the end. {de:Von Anton} and {de:mit einem Bohrer} go in the middle.",
+   "audio": "audio/r08.mp3",
+   "hash": "cda5ce75396d0112"
+  },
+  "r09": {
+   "who": "lena",
+   "text": "Ist ja nur ein Traum!",
+   "gloss": "It's only a dream!",
+   "audio": "audio/r09.mp3",
+   "hash": "cf72ab28aa79d0d8"
+  },
+  "r09b": {
+   "who": "narrator",
+   "text": "A what-if needs Konjunktiv II: {de:Fahrräder würden.} {de:Fahrräder wurden} is the past, and {de:Fahrräder werden} is reality.",
+   "audio": "audio/r09b.mp3",
+   "hash": "c02d053ea696e9dc"
+  },
+  "r10": {
+   "who": "huber",
+   "text": "Hm, fast.",
+   "gloss": "Hm, almost.",
+   "audio": "audio/r10.mp3",
+   "hash": "075a80fb8b63120e"
+  },
+  "r10b": {
+   "who": "narrator",
+   "text": "{de:Der Reifen wird} is the normal form; in reported speech it's {de:der Reifen werde.} But {de:die Bremsen werden} looks just like the normal form, so it becomes {de:die Bremsen würden.}",
+   "audio": "audio/r10b.mp3",
+   "hash": "ee2be12f215afbb6"
+  },
+  "i01": {
+   "who": "anton",
+   "text": "Jetzt bist du dran. Sag mir, was in der Werkstatt gemacht wird. Im Passiv, natürlich.",
+   "gloss": "Your turn now. Tell me what gets done in the workshop. In the passive, of course.",
+   "audio": "audio/i01.mp3",
+   "hash": "b45e5bc3bb19dd64"
+  },
+  "ok1": {
+   "who": "anton",
+   "text": "Genau so wird es gemacht.",
+   "gloss": "That's exactly how it's done.",
+   "audio": "audio/ok1.mp3",
+   "hash": "774c8f17be21f648"
+  },
+  "ok2": {
+   "who": "lena",
+   "text": "Stimmt!",
+   "gloss": "Right!",
+   "audio": "audio/ok2.mp3",
+   "hash": "f45a19d77b6c75d2"
+  },
+  "ok3": {
+   "who": "huber",
+   "text": "Sehr schön.",
+   "gloss": "Very nice.",
+   "audio": "audio/ok3.mp3",
+   "hash": "d94c4284148d2225"
+  },
+  "fin": {
+   "who": "anton",
+   "text": "Alles erledigt. Danke für deine Hilfe!",
+   "gloss": "All done. Thanks for your help!",
+   "audio": "audio/fin.mp3",
+   "hash": "2ff0212b576032e6"
+  }
+ },
+ "strips": {
+  "anton": [
+   [
+    "Anton",
+    "n"
+   ],
+   [
+    "flickt",
+    "v"
+   ],
+   [
+    "den Reifen",
+    "a",
+    "reifen"
+   ]
+  ],
+  "reifen": [
+   [
+    "Der Reifen",
+    "n",
+    "reifen"
+   ],
+   [
+    "wird",
+    "v"
+   ],
+   [
+    "geflickt",
+    "t"
+   ]
+  ],
+  "von": [
+   [
+    "Der Reifen",
+    "n",
+    "reifen"
+   ],
+   [
+    "wird",
+    "v"
+   ],
+   [
+    "(von Anton)",
+    "d",
+    "von"
+   ],
+   [
+    "geflickt",
+    "t"
+   ]
+  ],
+  "dach": [
+   [
+    "Das Dach",
+    "n"
+   ],
+   [
+    "wird",
+    "v"
+   ],
+   [
+    "morgen",
+    "x"
+   ],
+   [
+    "repariert",
+    "t"
+   ]
+  ],
+  "perf": [
+   [
+    "Das Dach",
+    "n"
+   ],
+   [
+    "ist",
+    "v"
+   ],
+   [
+    "im Mai",
+    "x"
+   ],
+   [
+    "repariert",
+    "t",
+    "rep"
+   ],
+   [
+    "worden",
+    "t",
+    "worden"
+   ]
+  ],
+  "fut": [
+   [
+    "Das Dach",
+    "n"
+   ],
+   [
+    "wird",
+    "v"
+   ],
+   [
+    "bald",
+    "x"
+   ],
+   [
+    "repariert",
+    "t",
+    "rep"
+   ],
+   [
+    "werden",
+    "t",
+    "werden"
+   ]
+  ],
+  "l03": [
+   [
+    "Mein altes Fahrrad",
+    "n"
+   ],
+   [
+    "wurde",
+    "v"
+   ],
+   [
+    "letztes Jahr",
+    "x"
+   ],
+   [
+    "gestohlen",
+    "t"
+   ]
+  ],
+  "a04": [
+   [
+    "Das",
+    "n"
+   ],
+   [
+    "wird",
+    "v"
+   ],
+   [
+    "wahrscheinlich erst nächste Woche",
+    "x"
+   ],
+   [
+    "repariert werden",
+    "t"
+   ]
+  ],
+  "l04": [
+   [
+    "In einer besseren Welt",
+    "x"
+   ],
+   [
+    "würde",
+    "v"
+   ],
+   [
+    "der Müll",
+    "n"
+   ],
+   [
+    "jeden Tag",
+    "x"
+   ],
+   [
+    "abgeholt",
+    "t"
+   ]
+  ],
+  "h02": [
+   [
+    "er",
+    "n"
+   ],
+   [
+    "werde",
+    "v"
+   ],
+   [
+    "im Ferienlager gut",
+    "x"
+   ],
+   [
+    "betreut",
+    "t"
+   ]
+  ],
+  "h03": [
+   [
+    "die Kinder",
+    "n"
+   ],
+   [
+    "würden",
+    "v"
+   ],
+   [
+    "dort gut",
+    "x"
+   ],
+   [
+    "betreut",
+    "t"
+   ]
+  ],
+  "l05": [
+   [
+    "Sind",
+    "v"
+   ],
+   [
+    "die",
+    "n"
+   ],
+   [
+    "schon",
+    "x"
+   ],
+   [
+    "geprüft geworden",
+    "t"
+   ]
+  ],
+  "a06": [
+   [
+    "Sobald es fertig ist,",
+    "x"
+   ],
+   [
+    "wirst",
+    "v"
+   ],
+   [
+    "du",
+    "n"
+   ],
+   [
+    "angerufen",
+    "t"
+   ]
+  ],
+  "l06": [
+   [
+    "Dann",
+    "x"
+   ],
+   [
+    "werde",
+    "v"
+   ],
+   [
+    "ich",
+    "n"
+   ],
+   [
+    "dich",
+    "x"
+   ],
+   [
+    "anrufen",
+    "t"
+   ]
+  ]
+ },
+ "boards": {
+  "e02": {
+   "title": "Das Passiv · the passive",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "What happens? ✓",
+       "at": "what happens"
+      },
+      {
+       "t": "Who does it? –",
+       "at": "who does it"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "title": "Passiv im Alltag · everyday passive",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "rauchen",
+       "t": "Hier {v:wird} nicht {t:geraucht}.\nNo smoking here.",
+       "at": "signs"
+      },
+      {
+       "pic": "zeitung",
+       "t": "Die Bürgermeisterin {v:ist} {t:wiedergewählt worden}.\nThe mayor has been re-elected.",
+       "at": "news"
+      },
+      {
+       "pic": "paket",
+       "t": "Ihr Paket {v:wird} morgen {t:zugestellt}.\nYour parcel will be delivered tomorrow.",
+       "at": "delivery"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "wer",
+       "t": "Wer flickt den Reifen?\nWho patches the tyre?",
+       "at": "Who actually"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "without the person?",
+       "at": "without the person"
+      },
+      {
+       "t": "bring them back?",
+       "at": "bring that person back"
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "title": "Aktiv · active",
+   "items": [
+    {
+     "strip": "anton",
+     "steps": [
+      {
+       "at": "subject",
+       "mark": "Anton",
+       "label": "Subjekt · subject"
+      },
+      {
+       "at": "Akkusativ",
+       "mark": "reifen",
+       "label": "Akkusativ · object"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "Passiv · passive",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "{a:den Reifen}",
+       "to": "{n:der Reifen}",
+       "toAt": "turns into",
+       "fx": "flip"
+      }
+     ]
+    },
+    {
+     "strip": "reifen",
+     "steps": [
+      {
+       "at": "becomes the subject",
+       "mark": "reifen",
+       "label": "Subjekt · subject"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "title": "Der Täter · the doer",
+   "items": [
+    {
+     "strip": "von",
+     "steps": [
+      {
+       "at": "drop out",
+       "mark": "von",
+       "label": "can drop out"
+      },
+      {
+       "at": "bring him back",
+       "mark": "von",
+       "label": "von + Dativ"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Passiv = {v:werden} + Partizip II",
+       "at": "always the same"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "die Kette",
+        "{v:wird} {t:geölt}"
+       ],
+       "at": "Kette"
+      },
+      {
+       "c": [
+        "die Bremsen",
+        "{v:werden} {t:geprüft}"
+       ],
+       "at": "Bremsen"
+      },
+      {
+       "c": [
+        "du",
+        "{v:wirst} {t:angerufen}"
+       ],
+       "at": "And you"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "Wann Passiv? · When passive?",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "rauchen",
+       "t": "Die Handlung zählt\nthe action counts",
+       "at": "action counts"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "Wann Passiv? · When passive?",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "rauchen",
+       "t": "Die Handlung zählt\nthe action counts"
+      },
+      {
+       "pic": "gestohlen",
+       "t": "Täter unbekannt\ndoer unknown",
+       "at": "don't know"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "Wann Passiv? · When passive?",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "rauchen",
+       "t": "Die Handlung zählt\nthe action counts"
+      },
+      {
+       "pic": "gestohlen",
+       "t": "Täter unbekannt\ndoer unknown"
+      },
+      {
+       "pic": "post",
+       "t": "Täter selbstverständlich\ndoer obvious",
+       "at": "everybody knows"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "Better active: ich · wir",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "Dieser Kuchen {v:wurde} {d:von mir} {t:gebacken}."
+       ],
+       "at": "stiff"
+      },
+      {
+       "c": [
+        "✓",
+        "Ich {v:habe} den Kuchen selbst {t:gebacken}."
+       ],
+       "at": "More natural"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "person matters → active",
+       "at": "person matters"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "title": "The passive bracket",
+   "items": [
+    {
+     "strip": "dach",
+     "steps": [
+      {
+       "at": "position two",
+       "mark": "wird",
+       "label": "Position 2"
+      },
+      {
+       "at": "at the end",
+       "mark": "repariert",
+       "label": "Ende · end"
+      },
+      {
+       "at": "In between",
+       "mark": "morgen",
+       "label": "Mittelfeld · middle"
+      },
+      {
+       "at": "everything else",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "title": "Anton's timeline",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "always the same sentence: Das Dach … {t:repariert}",
+       "at": "same sentence"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "The tenses in the passive",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Präsens · present",
+        "Das Dach {v:wird} heute {t:repariert}."
+       ],
+       "at": "present"
+      },
+      {
+       "c": [
+        "Präteritum · simple past",
+        "Das Dach {v:wurde} im Mai {t:repariert}."
+       ],
+       "at": "simple past"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "title": "Perfekt",
+   "items": [
+    {
+     "strip": "perf",
+     "steps": [
+      {
+       "at": "always sein",
+       "mark": "ist",
+       "label": "always sein, never haben"
+      },
+      {
+       "at": "very end",
+       "mark": "worden",
+       "label": "worden"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "title": "worden or geworden?",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "{e:ge}worden",
+       "to": "worden",
+       "toAt": "ohne ge",
+       "fx": "shave"
+      }
+     ]
+    },
+    {
+     "cards": [
+      {
+       "pic": "vertrag",
+       "t": "Passiv: Der Vertrag {v:ist} {t:unterschrieben} {e:worden}.\nThe contract has been signed.",
+       "at": "contract"
+      },
+      {
+       "pic": "aerztin",
+       "t": "werden alone: Sie {v:ist} Ärztin {e:geworden}.\nShe became a doctor.",
+       "at": "stands alone"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "title": "Futur I",
+   "items": [
+    {
+     "strip": "fut",
+     "steps": [
+      {
+       "at": "front",
+       "mark": "wird",
+       "label": "Zukunft · future"
+      },
+      {
+       "at": "back",
+       "mark": "werden",
+       "label": "Passiv · passive"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Vermutung · a guess: wahrscheinlich · bestimmt",
+       "at": "guess"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "title": "Konjunktiv II in the passive",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "wish · what if",
+        "{v:würde} + Partizip II"
+       ],
+       "at": "wishes"
+      },
+      {
+       "c": [
+        "in speech also",
+        "{v:würde} … {t:abgeholt werden}"
+       ],
+       "at": "When people speak"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "Indirekte Rede · reported speech",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Konjunktiv I",
+        "{v:werde} + Partizip II"
+       ],
+       "at": "Konjunktiv I"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Er sagt, er {v:werde} gut {t:betreut}.",
+       "at": "er werde"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Konjunktiv I of werden",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "du {e:werdest}",
+       "at": "du werdest"
+      },
+      {
+       "t": "er · sie · es {e:werde}",
+       "at": "er werde"
+      }
+     ]
+    },
+    {
+     "morph": [
+      {
+       "t": "ich werde",
+       "at": "All the others",
+       "twin": "= normal form",
+       "twinAt": "the same",
+       "to": "ich {v:würde}",
+       "toAt": "würde form",
+       "fx": "stamp",
+       "stamp": "gleich!"
+      },
+      {
+       "t": "wir werden",
+       "at": "All the others",
+       "twin": "= normal form",
+       "twinAt": "the same",
+       "to": "wir {v:würden}",
+       "toAt": "würde form",
+       "fx": "stamp",
+       "stamp": "gleich!"
+      },
+      {
+       "t": "ihr werdet",
+       "at": "All the others",
+       "twin": "= normal form",
+       "twinAt": "the same",
+       "to": "ihr {v:würdet}",
+       "toAt": "würde form",
+       "fx": "stamp",
+       "stamp": "gleich!"
+      },
+      {
+       "t": "sie werden",
+       "at": "All the others",
+       "twin": "= normal form",
+       "twinAt": "the same",
+       "to": "sie {v:würden}",
+       "toAt": "würde form",
+       "fx": "stamp",
+       "stamp": "gleich!"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "title": "By whom? Through what? With what?",
+   "items": [
+    {
+     "drawers": [
+      {
+       "t": "von",
+       "c": "d",
+       "at": "von,"
+      },
+      {
+       "t": "durch",
+       "c": "a",
+       "at": "durch und"
+      },
+      {
+       "t": "mit",
+       "c": "d",
+       "at": "und mit"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "items": [
+    {
+     "drawers": [
+      {
+       "t": "von",
+       "c": "d",
+       "open": "people",
+       "items": [
+        "+ Dativ: people, institutions",
+        {
+         "t": "{d:von unserer Nachbarin}",
+         "at": "von unserer"
+        },
+        {
+         "t": "{d:vom Stadtrat}",
+         "at": "vom Stadtrat"
+        }
+       ]
+      },
+      {
+       "t": "durch",
+       "c": "a"
+      },
+      {
+       "t": "mit",
+       "c": "d",
+       "open": "tools",
+       "items": [
+        "+ Dativ: tools, aids",
+        {
+         "t": "{d:mit einem Bohrer}",
+         "at": "mit einem Bohrer"
+        },
+        {
+         "t": "{d:mit einer App}",
+         "at": "mit einer App"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Das Loch {v:wird} {d:von Anton} {d:mit einem Bohrer} {t:gebohrt}.",
+       "at": "Das Loch"
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "items": [
+    {
+     "drawers": [
+      {
+       "t": "von",
+       "c": "d"
+      },
+      {
+       "t": "durch",
+       "c": "a",
+       "open": "causes",
+       "items": [
+        "+ Akkusativ: causes, processes, go-betweens",
+        {
+         "t": "{a:durch die Bauarbeiten}",
+         "at": "durch die Bauarbeiten"
+        },
+        {
+         "t": "{a:durch einen Kurier}",
+         "at": "durch einen Kurier"
+        }
+       ]
+      },
+      {
+       "t": "mit",
+       "c": "d"
+      }
+     ]
+    },
+    {
+     "cards": [
+      {
+       "pic": "stromausfall",
+       "t": "Der Stromausfall {v:wurde} {a:durch die Bauarbeiten} {t:verursacht}.",
+       "at": "Der Stromausfall"
+      },
+      {
+       "pic": "kurier",
+       "t": "Die Ersatzteile {v:werden} {a:durch einen Kurier} {t:geliefert}.",
+       "at": "Die Ersatzteile"
+      }
+     ]
+    }
+   ]
+  },
+  "e26": {
+   "title": "Combined",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Die Mieter {v:wurden} {d:von der Verwaltung} {a:durch einen Aushang} über die Bauarbeiten {t:informiert}.",
+       "at": "Die Mieter"
+      }
+     ]
+    },
+    {
+     "rows": [
+      {
+       "c": [
+        "{d:von der Verwaltung}",
+        "by whom?"
+       ],
+       "at": "von der Verwaltung"
+      },
+      {
+       "c": [
+        "{a:durch einen Aushang}",
+        "through what?"
+       ],
+       "at": "durch einen Aushang"
+      }
+     ]
+    },
+    {
+     "cards": [
+      {
+       "pic": "aushang",
+       "t": "Aushang = a notice on the door",
+       "at": "notice on the door"
+      }
+     ]
+    }
+   ]
+  },
+  "e27": {
+   "title": "Two classics",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "geprüft {e:geworden}"
+       ],
+       "at": "Geprüft geworden"
+      },
+      {
+       "c": [
+        "✓",
+        "geprüft {e:worden}"
+       ],
+       "at": "just heard"
+      },
+      {
+       "c": [
+        "✗",
+        "Der Tisch {e:hat} gedeckt worden."
+       ],
+       "at": "Tisch hat"
+      },
+      {
+       "c": [
+        "✓",
+        "Der Tisch {v:ist} {t:gedeckt worden}."
+       ],
+       "at": "Tisch ist"
+      }
+     ]
+    }
+   ]
+  },
+  "e28": {
+   "title": "Listen carefully",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "angerufen",
+       "t": "Du {v:wirst} {t:angerufen}.\n= passive: someone calls you",
+       "at": "participle"
+      },
+      {
+       "pic": "anrufen",
+       "t": "Ich {v:werde} dich {t:anrufen}.\n= future: I'll call you",
+       "at": "Ich werde dich"
+      }
+     ]
+    }
+   ]
+  },
+  "e29": {
+   "title": "To remember",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "{e:ge}worden",
+       "to": "worden",
+       "toAt": "planes off",
+       "fx": "shave"
+      }
+     ]
+    },
+    {
+     "drawers": [
+      {
+       "t": "Von wem?",
+       "c": "d",
+       "at": "Von wem",
+       "open": "Person",
+       "items": [
+        "person"
+       ]
+      },
+      {
+       "t": "Wodurch?",
+       "c": "a",
+       "at": "Wodurch",
+       "open": "cause",
+       "items": [
+        "cause"
+       ]
+      },
+      {
+       "t": "Womit?",
+       "c": "d",
+       "at": "Womit",
+       "open": "tool",
+       "items": [
+        "tool"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "e30": {
+   "title": "Summary",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "the action counts: object → subject · doer with {d:von} or gone · ich / wir: better active"
+       ],
+       "at": "One"
+      },
+      {
+       "c": [
+        "2",
+        "{v:werden} … Partizip II · Perfekt: {v:ist} … {t:worden}"
+       ],
+       "at": "Two"
+      },
+      {
+       "c": [
+        "3",
+        "{v:würde} … Partizip II · reported: {v:werde} … Partizip II"
+       ],
+       "at": "Three"
+      },
+      {
+       "c": [
+        "4",
+        "{d:von} person · {a:durch} cause · {d:mit} tool"
+       ],
+       "at": "four"
+      }
+     ]
+    }
+   ]
+  },
+  "e31": {
+   "title": "Bonus tip: headlines",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "zeitung",
+       "t": "Bürgermeisterin wiedergewählt",
+       "at": "Headlines"
+      }
+     ]
+    },
+    {
+     "morph": [
+      {
+       "t": "Bürgermeisterin wiedergewählt",
+       "to": "{e:Die} Bürgermeisterin {e:ist} wiedergewählt {e:worden}.",
+       "at": "Bürgermeisterin wiedergewählt",
+       "toAt": "means",
+       "fx": "grow"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "like English: Mayor re-elected",
+       "at": "Mayor"
+      }
+     ]
+    }
+   ]
+  },
+  "e32": {
+   "title": "Keep practising",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben · practise",
+       "at": "Üben"
+      },
+      {
+       "t": "Neu · new",
+       "at": "Neu"
+      },
+      {
+       "t": "Sprechen · speak",
+       "at": "Sprechen"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Lass nur, die Kisten {v:sind} schon {t:gepackt worden}.",
+       "at": "Lass nur"
+      }
+     ]
+    }
+   ]
+  },
+  "e33": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Play along",
+       "at": "Play along"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "signs": {
+  "geraucht": "Hier {v:wird} nicht {t:geraucht}."
+ },
+ "cards": {
+  "merkTitle": "Remember",
+  "merk": "Passive = {v:werden} + Partizip II · Perfekt: {v:ist} … {t:worden}"
+ },
+ "parts": {
+  "choice": "Tap the right form.",
+  "type": "Write the sentence in the passive.",
+  "order": "Tap the pieces in the right order: the form of werden in position 2, the participle at the end."
+ },
+ "why": {
+  "form": "Look at the subject and at the tense.",
+  "type": "Passive: a form of werden, and the Partizip II at the end.",
+  "caps": "Almost! Check the capital and small letters.",
+  "t_end": "The participle goes at the end.",
+  "v_2": "The form of werden goes in position 2.",
+  "first": "The capital letter shows where the sentence starts.",
+  "mid": "The start and the end are right. Look at the middle again."
+ },
+ "practice": [
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p01",
+   "q": "Lena’s bike: „Die Bremsen ___ gerade geprüft.“",
+   "options": [
+    "wird",
+    "werden",
+    "werdet"
+   ],
+   "right": 1,
+   "why": {
+    "0": "Die Bremsen is plural. So: {v:werden}.",
+    "2": "{e:werdet} only goes with ihr (you all)."
+   },
+   "react": [
+    "r01",
+    "r01b"
+   ]
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p02",
+   "q": "Anton makes Lena a promise: „Du wirst nach der Reparatur ___.“",
+   "options": [
+    "anrufen",
+    "angerufen"
+   ],
+   "right": 1,
+   "why": {
+    "0": "{v:werden} + infinitive is the future: then you make the call yourself."
+   },
+   "react": [
+    "r02",
+    "r02b"
+   ],
+   "pic": "angerufen",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "phone": {
+        "thing": "handy",
+        "on": "lena",
+        "x": 0.25,
+        "y": 1.42,
+        "d": 0.05,
+        "show": false
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "phone": {
+        "show": true,
+        "on": null,
+        "x": 2.55,
+        "y": 1.3,
+        "d": 0.2,
+        "bob": 0.015
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "move": {
+       "gr": {
+        "x": 1.55,
+        "y": 1.3,
+        "dur": 0.6
+       },
+       "phone": {
+        "x": 1.4,
+        "y": 1.32,
+        "dur": 0.6
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "prop": {
+       "phone": {
+        "show": false
+       }
+      }
+     },
+     {
+      "move": {
+       "gr": {
+        "x": 2.75,
+        "y": 1.55,
+        "dur": 0.5
+       }
+      }
+     }
+    ],
+    "miss": {
+     "0": [
+      {
+       "prop": {
+        "phone": {
+         "show": true
+        }
+       }
+      },
+      {
+       "trig": {
+        "lena": "point"
+       }
+      },
+      {
+       "move": {
+        "gl": {
+         "y": 1.7,
+         "dur": 0.22
+        },
+        "gr": {
+         "y": 1.75,
+         "dur": 0.22
+        }
+       }
+      },
+      {
+       "wait": 0.25
+      },
+      {
+       "move": {
+        "gl": {
+         "y": 1.5,
+         "dur": 0.22
+        },
+        "gr": {
+         "y": 1.55,
+         "dur": 0.22
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "prop": {
+        "phone": {
+         "show": false
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p03",
+   "cue": "Before and after: „Die Gitarre klang schief. Jetzt klingt sie sauber.“ What was done? Answer in the passive, in the simple past (Präteritum), with stimmen.",
+   "ok": [
+    "Die Gitarre wurde gestimmt",
+    "Sie wurde gestimmt"
+   ],
+   "end": ".",
+   "chips": [
+    "Die Gitarre",
+    "wurde",
+    "wird",
+    "ist",
+    "gestimmt",
+    "worden"
+   ],
+   "bad": {
+    "Die Gitarre wird gestimmt": "That’s the present. The task asks for the simple past: {v:wurde}.",
+    "Die Gitarre ist gestimmt worden": "That’s the Perfekt. The task asks for the simple past: {v:wurde} … {t:gestimmt}.",
+    "Die Gitarre wurde gestimmt worden": "No worden in the simple past: {v:wurde} … {t:gestimmt}.",
+    "Die Gitarre wurde stimmt": "The Partizip II goes at the end: {t:gestimmt}."
+   },
+   "hint": "Die Gitarre + {v:wurde} + {t:gestimmt}.",
+   "react": "r03",
+   "pic": "gitarre"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p04",
+   "q": "„Die Kette ist schon ___.“",
+   "options": [
+    "geölt geworden",
+    "geölt worden",
+    "geölt werden"
+   ],
+   "right": 1,
+   "why": {
+    "0": "The passive Perfekt has no ge: {e:worden}.",
+    "2": "After {v:ist}, the Perfekt needs {e:worden}, not werden."
+   },
+   "react": [
+    "r04",
+    "r04b"
+   ],
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "oil": {
+        "thing": "oelkanne",
+        "x": 1.95,
+        "y": 0.95,
+        "d": 0.3,
+        "rot": 0
+       }
+      }
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "oil": {
+        "rot": 0.75,
+        "x": 1.7,
+        "y": 0.62,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "move": {
+       "oil": {
+        "rot": 0,
+        "x": 1.95,
+        "y": 0.95,
+        "dur": 0.4
+       }
+      }
+     }
+    ],
+    "miss": {
+     "0": [
+      {
+       "prop": {
+        "w4": {
+         "word": "geölt {e:ge}worden",
+         "x": 1.6,
+         "y": 2.25,
+         "d": 0.3,
+         "look": "paper"
+        },
+        "plane": {
+         "thing": "hobel",
+         "x": 3,
+         "y": 2.4,
+         "d": 0.31,
+         "flip": true
+        }
+       }
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "move": {
+        "plane": {
+         "x": 0.4,
+         "dur": 1
+        }
+       }
+      },
+      {
+       "morph": {
+        "w4": {
+         "to": "geölt worden",
+         "fx": "shave"
+        }
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "wait": 0.3
+      },
+      {
+       "prop": {
+        "w4": {
+         "show": false
+        },
+        "plane": {
+         "show": false
+        }
+       }
+      }
+     ],
+     "2": [
+      {
+       "move": {
+        "oil": {
+         "rot": 0.4,
+         "y": 1.35,
+         "dur": 0.3
+        },
+        "gl": {
+         "x": 1.8,
+         "y": 1.3,
+         "dur": 0.3
+        }
+       }
+      },
+      {
+       "prop": {
+        "gl": {
+         "bob": 0
+        },
+        "gr": {
+         "bob": 0
+        }
+       }
+      },
+      {
+       "wait": 1.2
+      },
+      {
+       "prop": {
+        "gl": {
+         "bob": 0.025
+        },
+        "gr": {
+         "bob": 0.025
+        }
+       }
+      },
+      {
+       "move": {
+        "oil": {
+         "rot": 0,
+         "y": 0.95,
+         "dur": 0.4
+        },
+        "gl": {
+         "x": 2.35,
+         "y": 1.5,
+         "dur": 0.4
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "p05",
+   "cue": "Frau Huber is getting a party ready. Lena asks: „Soll ich die Kerzen anzünden?“ Answer in the passive Perfekt, start with „Lass nur, …“ and use schon.",
+   "pre": "Lass nur,",
+   "ok": [
+    "die Kerzen sind schon angezündet worden",
+    "sie sind schon angezündet worden",
+    "die sind schon angezündet worden",
+    "Lass nur, die Kerzen sind schon angezündet worden",
+    "Lass nur, sie sind schon angezündet worden",
+    "Lass nur, die sind schon angezündet worden"
+   ],
+   "end": ".",
+   "chips": [
+    "die Kerzen",
+    "sind",
+    "haben",
+    "schon",
+    "angezündet",
+    "worden",
+    "geworden"
+   ],
+   "bad": {
+    "die Kerzen sind schon angezündet geworden": "The passive Perfekt says {e:worden}, without ge.",
+    "die Kerzen haben schon angezündet worden": "The passive Perfekt takes sein: {v:sind} … {t:worden}.",
+    "die Kerzen wurden schon angezündet": "That’s the simple past. The task asks for the Perfekt: {v:sind} … {t:angezündet worden}.",
+    "die Kerzen sind schon angezündet": "The passive Perfekt still needs {e:worden} at the end."
+   },
+   "hint": "die Kerzen + {v:sind} + schon + {t:angezündet worden}.",
+   "react": [
+    "r05",
+    "r05b"
+   ],
+   "pic": "kerzen"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p06",
+   "q": "Frau Huber asks: „Wird das Dach bis Freitag repariert?“ Anton makes a guess, in Futur I: „Ja, es wird bestimmt bis Freitag ___.“",
+   "options": [
+    "repariert",
+    "repariert werden",
+    "repariert worden"
+   ],
+   "right": 1,
+   "why": {
+    "0": "The task asks for Futur I: {v:wird} at the front, {t:repariert werden} at the back.",
+    "2": "{e:worden} belongs to the Perfekt. In Futur I: {t:repariert werden}."
+   },
+   "react": "r06",
+   "pic": "dach"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p07",
+   "q": "A football crashes through the workshop window. „Das Fenster ist ___ zerbrochen worden.“",
+   "options": [
+    "von einem Fußball",
+    "durch einen Fußball",
+    "mit einem Fußball"
+   ],
+   "right": 1,
+   "why": {
+    "0": "{d:von} is for people. The ball isn’t a person.",
+    "2": "{d:mit} is for tools. Nobody used the ball as a tool."
+   },
+   "react": [
+    "r07",
+    "r07b"
+   ],
+   "pic": "scheibe",
+   "stage": {
+    "start": [
+     {
+      "prop": {
+       "ball": {
+        "thing": "fussball",
+        "x": -1.3,
+        "y": 1.9,
+        "d": 0.35
+       }
+      }
+     },
+     {
+      "move": {
+       "ball": {
+        "x": 0.35,
+        "y": 0.11,
+        "rot": 6,
+        "dur": 0.9,
+        "arc": 0.4
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     }
+    ],
+    "right": [
+     {
+      "move": {
+       "ball": {
+        "y": 0.6,
+        "dur": 0.25
+       }
+      }
+     },
+     {
+      "move": {
+       "ball": {
+        "y": 0.11,
+        "dur": 0.25
+       }
+      }
+     }
+    ],
+    "miss": {
+     "0": [
+      {
+       "move": {
+        "ball": {
+         "rot": 6.6,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "ball": {
+         "rot": 5.9,
+         "dur": 0.2
+        }
+       }
+      },
+      {
+       "wait": 0.2
+      },
+      {
+       "move": {
+        "ball": {
+         "rot": 6,
+         "dur": 0.2
+        }
+       }
+      }
+     ],
+     "2": [
+      {
+       "move": {
+        "gr": {
+         "x": 0.55,
+         "y": 0.35,
+         "dur": 0.6
+        }
+       }
+      },
+      {
+       "wait": 0.6
+      },
+      {
+       "prop": {
+        "ball": {
+         "on": null
+        }
+       }
+      },
+      {
+       "move": {
+        "ball": {
+         "x": 0.5,
+         "y": 0.75,
+         "rot": 4,
+         "dur": 0.4
+        },
+        "gr": {
+         "y": 0.95,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "wait": 0.6
+      },
+      {
+       "move": {
+        "ball": {
+         "x": 0.35,
+         "y": 0.11,
+         "dur": 0.4
+        },
+        "gr": {
+         "x": 2.75,
+         "y": 1.55,
+         "dur": 0.6
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "p08",
+   "cue": "Build the sentence: the hole was drilled by Anton with a drill.",
+   "tiles": [
+    "mit einem Bohrer",
+    "gebohrt",
+    "Das Loch",
+    "von Anton",
+    "wurde"
+   ],
+   "roles": [
+    "d",
+    "t",
+    "n",
+    "d",
+    "v"
+   ],
+   "first": 2,
+   "ok": [
+    "Das Loch wurde von Anton mit einem Bohrer gebohrt",
+    "Das Loch wurde mit einem Bohrer von Anton gebohrt"
+   ],
+   "end": ".",
+   "react": "r08",
+   "pic": "bohren",
+   "stage": {
+    "right": [
+     {
+      "prop": {
+       "board": {
+        "thing": "brett",
+        "x": 2.6,
+        "y": 1.12,
+        "d": -0.3
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.62,
+        "y": 1.5,
+        "d": -0.28,
+        "rot": 1.5707963267948966,
+        "glow": 1
+       }
+      }
+     },
+     {
+      "move": {
+       "drill": {
+        "y": 1.38,
+        "dur": 0.4
+       }
+      }
+     },
+     {
+      "move": {
+       "drill": {
+        "y": 1.5,
+        "dur": 0.3
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p09",
+   "q": "Lena dreams: „In einer besseren Welt ___ Fahrräder nie gestohlen.“",
+   "options": [
+    "würden",
+    "wurden",
+    "werden"
+   ],
+   "right": 0,
+   "why": {
+    "1": "{e:wurden} is the past. For a dream: {v:würden}.",
+    "2": "{e:werden} is reality. For a dream: {v:würden}."
+   },
+   "react": [
+    "r09",
+    "r09b"
+   ]
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "p10",
+   "q": "Frau Huber passes on Anton’s words in reported speech, with Konjunktiv I: „Anton sagt, der Reifen ___ heute noch geflickt, und die Bremsen ___ auch geprüft.“",
+   "options": [
+    "werde … würden",
+    "wird … werden",
+    "werde … werden"
+   ],
+   "right": 0,
+   "why": {
+    "1": "{e:wird} and {e:werden} are the normal forms. In reported speech: der Reifen {v:werde}.",
+    "2": "die Bremsen {e:werden} looks just like the normal form. So: {v:würden}."
+   },
+   "react": [
+    "r10",
+    "r10b"
+   ]
+  }
+ ],
+ "acts": [
+  {
+   "name": "The invisible hands",
+   "cast": [
+    "anton",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       },
+       "lena": {
+        "x": -2.6,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "bike": {
+        "thing": "fahrrad",
+        "x": 0.95,
+        "y": 0,
+        "d": 0.2,
+        "on": "lena"
+       },
+       "mug": {
+        "thing": "tasse",
+        "on": "anton",
+        "x": 0.3,
+        "y": 1.12,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "walk": {
+       "lena": 1
+      }
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "bike": {
+        "thing": "fahrrad",
+        "x": 1.95,
+        "y": 0,
+        "d": 0.2,
+        "on": null
+       },
+       "tyre": {
+        "thing": "reifen",
+        "x": 1.43,
+        "y": 0.34,
+        "d": 0.21
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "happy"
+      }
+     },
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "say": "l01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "happy"
+      }
+     },
+     {
+      "cues": [
+       [
+        "Kein Problem",
+        {
+         "move": {
+          "mug": {
+           "y": 1.55,
+           "x": 0.18,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Reifen",
+        {
+         "prop": {
+          "gl": {
+           "thing": "handschuh",
+           "x": 1.13,
+           "y": 0.75,
+           "d": 0.25,
+           "s": 1.35,
+           "glow": 1,
+           "bob": 0.025,
+           "show": true
+          },
+          "gr": {
+           "thing": "handschuh",
+           "x": 1.75,
+           "y": 0.8,
+           "d": 0.25,
+           "s": 1.35,
+           "glow": 1,
+           "bob": 0.025,
+           "flip": true
+          }
+         }
+        }
+       ],
+       [
+        "Reifen",
+        {
+         "move": {
+          "tyre": {
+           "y": 0.95,
+           "rot": 0.25,
+           "dur": 0.7
+          }
+         }
+        }
+       ],
+       [
+        "geflickt",
+        {
+         "prop": {
+          "patch": {
+           "thing": "flicken",
+           "x": 3,
+           "y": 1.7,
+           "d": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "geflickt",
+        {
+         "move": {
+          "patch": {
+           "x": 1.43,
+           "y": 1.27,
+           "dur": 0.6,
+           "arc": 0.3
+          },
+          "mug": {
+           "y": 1.12,
+           "x": 0.3,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Kette",
+        {
+         "move": {
+          "tyre": {
+           "y": 0.34,
+           "rot": 0,
+           "dur": 0.5
+          },
+          "patch": {
+           "y": 0.65,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "Kette",
+        {
+         "prop": {
+          "oil": {
+           "thing": "oelkanne",
+           "x": 1.8499999999999999,
+           "y": 0.85,
+           "d": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "Kette",
+        {
+         "move": {
+          "oil": {
+           "rot": 0.75,
+           "x": 1.7,
+           "y": 0.62,
+           "dur": 0.6
+          },
+          "gl": {
+           "x": 1.5,
+           "y": 0.7,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Bremsen",
+        {
+         "move": {
+          "oil": {
+           "alpha": 0,
+           "dur": 0.4
+          },
+          "gr": {
+           "x": 2.45,
+           "y": 1.08,
+           "dur": 0.6
+          },
+          "gl": {
+           "x": 2.15,
+           "y": 1.1,
+           "dur": 0.6
+          },
+          "mug": {
+           "y": 1.55,
+           "x": 0.18,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "geprüft",
+        {
+         "move": {
+          "gr": {
+           "y": 1,
+           "dur": 0.18
+          }
+         }
+        }
+       ],
+       [
+        "geprüft",
+        {
+         "wait": 0.25
+        }
+       ],
+       [
+        "geprüft",
+        {
+         "move": {
+          "gr": {
+           "y": 1.08,
+           "dur": 0.18
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "a01"
+     }
+    ],
+    [
+     {
+      "move": {
+       "mug": {
+        "y": 1.12,
+        "x": 0.3,
+        "dur": 0.5
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "surprised"
+      }
+     },
+     {
+      "trig": {
+       "lena": "think"
+      }
+     },
+     {
+      "say": "l02"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "face": {
+       "anton": "laugh"
+      }
+     },
+     {
+      "say": "a02"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "move": {
+       "gl": {
+        "x": 1.18,
+        "y": 0.7,
+        "dur": 0.8
+       },
+       "gr": {
+        "x": 1.73,
+        "y": 0.75,
+        "dur": 0.8
+       }
+      }
+     },
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Who acts?",
+   "cast": [
+    "anton",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": 1,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "bike": {
+        "thing": "fahrrad",
+        "x": 1.95,
+        "y": 0,
+        "d": 0.2,
+        "on": null
+       },
+       "tyre": {
+        "thing": "reifen",
+        "x": 1.43,
+        "y": 0.34,
+        "d": 0.21
+       },
+       "mug": {
+        "thing": "tasse",
+        "x": 2.55,
+        "y": 1.1,
+        "d": -0.3
+       },
+       "patch": {
+        "thing": "flicken",
+        "on": "anton",
+        "x": 0.42,
+        "y": 1.12,
+        "d": 0.06
+       }
+      }
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "disappears",
+        {
+         "ghost": {
+          "anton": 1
+         }
+        }
+       ],
+       [
+        "Only the work",
+        {
+         "prop": {
+          "gl": {
+           "thing": "handschuh",
+           "x": 1.13,
+           "y": 0.75,
+           "d": 0.25,
+           "s": 1.35,
+           "glow": 1,
+           "bob": 0.025
+          },
+          "gr": {
+           "thing": "handschuh",
+           "x": 1.75,
+           "y": 0.8,
+           "d": 0.25,
+           "s": 1.35,
+           "glow": 1,
+           "bob": 0.025,
+           "flip": true
+          },
+          "patch": {
+           "on": null
+          }
+         }
+        }
+       ],
+       [
+        "Only the work",
+        {
+         "move": {
+          "patch": {
+           "x": 1.43,
+           "y": 0.67,
+           "dur": 0.8,
+           "arc": 0.25
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "von Anton",
+        {
+         "ghost": {
+          "anton": {
+           "to": 0,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "von Anton",
+        {
+         "trig": {
+          "anton": "wave"
+         }
+        }
+       ],
+       [
+        "von Anton",
+        {
+         "face": {
+          "anton": "laugh"
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e07"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "cues": [
+       [
+        "Die Kette",
+        {
+         "prop": {
+          "oil": {
+           "thing": "oelkanne",
+           "x": 1.8499999999999999,
+           "y": 0.85,
+           "d": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "Die Kette",
+        {
+         "move": {
+          "oil": {
+           "rot": 0.75,
+           "x": 1.7,
+           "y": 0.62,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Die Bremsen",
+        {
+         "move": {
+          "oil": {
+           "alpha": 0,
+           "dur": 0.4
+          },
+          "gr": {
+           "x": 2.45,
+           "y": 1.08,
+           "dur": 0.6
+          },
+          "gl": {
+           "x": 2.15,
+           "y": 1.1,
+           "dur": 0.6
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "When passive?",
+   "cast": [
+    "anton",
+    "lena",
+    "huber"
+   ],
+   "need": [
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -3.1,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": false
+       }
+      }
+     },
+     {
+      "cam": [
+       -4.3,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "sign": "geraucht",
+       "signPic": "rauchen",
+       "signGlow": {
+        "from": 1,
+        "to": 0,
+        "dur": 1.6
+       }
+      }
+     },
+     {
+      "prop": {
+       "gl": {
+        "thing": "handschuh",
+        "x": -5.75,
+        "y": 1.55,
+        "d": -1.2,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.025
+       },
+       "gr": {
+        "thing": "handschuh",
+        "x": -4.25,
+        "y": 1.6,
+        "d": -1.2,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.025,
+        "flip": true
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "place": {
+       "lena": {
+        "x": 1,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "bike": {
+        "thing": "fahrrad",
+        "x": 1.95,
+        "y": 0,
+        "d": 0.2,
+        "on": null
+       },
+       "mug": {
+        "thing": "tasse",
+        "x": 2.55,
+        "y": 1.1,
+        "d": -0.3
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "sad"
+      }
+     },
+     {
+      "line": {
+       "id": "l03",
+       "kind": "think",
+       "pic": "gestohlen",
+       "strip": "l03"
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "sfx": "tick"
+     },
+     {
+      "cues": [
+       [
+        "Die Post",
+        {
+         "prop": {
+          "b1": {
+           "thing": "brief",
+           "x": -1.6,
+           "y": 1.3,
+           "d": 0.1
+          },
+          "b2": {
+           "thing": "brief",
+           "x": -1.9,
+           "y": 1.5,
+           "d": 0.1
+          },
+          "b3": {
+           "thing": "brief",
+           "x": -2.2,
+           "y": 1.2,
+           "d": 0.1
+          }
+         }
+        }
+       ],
+       [
+        "Die Post",
+        {
+         "move": {
+          "b1": {
+           "x": 2.35,
+           "y": 1.1,
+           "d": -0.3,
+           "rot": 0.2,
+           "dur": 1.4,
+           "arc": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "Die Post",
+        {
+         "move": {
+          "b2": {
+           "x": 2.5,
+           "y": 1.12,
+           "d": -0.3,
+           "rot": -0.15,
+           "dur": 1.7,
+           "arc": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Die Post",
+        {
+         "move": {
+          "b3": {
+           "x": 2.62,
+           "y": 1.14,
+           "d": -0.3,
+           "rot": 0.1,
+           "dur": 2,
+           "arc": 0.4
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "place": {
+       "huber": {
+        "x": -2.4,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "cake": {
+        "thing": "kuchen",
+        "on": "huber",
+        "x": 0.34,
+        "y": 1.05,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "walk": {
+       "huber": -0.1
+      }
+     },
+     {
+      "turn": {
+       "lena": true
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "huber": "happy"
+      }
+     },
+     {
+      "cues": [
+       [
+        "von mir",
+        {
+         "prop": {
+          "pult": {
+           "thing": "pult",
+           "x": 0.05,
+           "y": 0,
+           "d": 0.3
+          }
+         }
+        }
+       ],
+       [
+        "von mir",
+        {
+         "sfx": "pop"
+        }
+       ],
+       [
+        "selbst",
+        {
+         "prop": {
+          "f1": {
+           "thing": "blitz",
+           "x": -0.9,
+           "y": 1.9,
+           "d": 0.4
+          }
+         }
+        }
+       ],
+       [
+        "selbst",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "gebacken",
+        {
+         "prop": {
+          "f1": {
+           "show": false
+          },
+          "f2": {
+           "thing": "blitz",
+           "x": 1,
+           "y": 2,
+           "d": 0.4
+          }
+         }
+        }
+       ],
+       [
+        "gebacken",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "h01"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "f2": {
+        "show": false
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "surprised",
+       "anton": "surprised"
+      }
+     },
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "wait": 0.8
+     },
+     {
+      "prop": {
+       "pult": {
+        "show": false
+       }
+      }
+     },
+     {
+      "turn": {
+       "lena": true
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena",
+       "anton",
+       "huber"
+      ]
+     },
+     {
+      "say": "e12"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bracket and tenses",
+   "cast": [
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "cam": [
+       0.6,
+       1,
+       2
+      ]
+     },
+     {
+      "tape": {
+       "from": -3.4,
+       "to": 6,
+       "d": 0.55,
+       "marks": [
+        {
+         "x": -2.1,
+         "t": "Mai"
+        },
+        {
+         "x": 0.8,
+         "t": "heute"
+        },
+        {
+         "x": 4.75,
+         "t": "bald"
+        }
+       ],
+       "dur": 2.2
+      }
+     },
+     {
+      "prop": {
+       "r0": {
+        "thing": "dach",
+        "x": -2.1,
+        "y": 0,
+        "d": 0.05,
+        "s": 0.85,
+        "tone": "sepia"
+       },
+       "r1": {
+        "thing": "dach",
+        "x": 0.8,
+        "y": 0,
+        "d": 0.05,
+        "s": 0.85
+       },
+       "r2": {
+        "thing": "dach",
+        "x": 4.75,
+        "y": 0,
+        "d": 0.05,
+        "s": 0.85,
+        "tone": "ghost",
+        "alpha": 0.85
+       },
+       "g0": {
+        "thing": "handschuh",
+        "x": -1.55,
+        "y": 0.95,
+        "d": 0.25,
+        "s": 1.35,
+        "glow": 0,
+        "bob": 0.025,
+        "tone": "sepia"
+       },
+       "g1": {
+        "thing": "handschuh",
+        "x": 1.35,
+        "y": 0.95,
+        "d": 0.25,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.025,
+        "flip": true
+       },
+       "g2": {
+        "thing": "handschuh",
+        "x": 5.3,
+        "y": 0.95,
+        "d": 0.25,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.025,
+        "flip": true,
+        "tone": "ghost"
+       }
+      }
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "present",
+        {
+         "cam": [
+          0.8,
+          1,
+          1
+         ]
+        }
+       ],
+       [
+        "present",
+        {
+         "tape": {
+          "lit": 1
+         }
+        }
+       ],
+       [
+        "simple past",
+        {
+         "cam": [
+          -1.7,
+          1,
+          1.4
+         ]
+        }
+       ],
+       [
+        "simple past",
+        {
+         "tape": {
+          "lit": 0
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "cam": [
+       2.2,
+       1,
+       0.1
+      ]
+     },
+     {
+      "tape": false
+     },
+     {
+      "prop": {
+       "gw": {
+        "word": "{e:ge}worden",
+        "x": 2.45,
+        "y": 1.2,
+        "d": -0.3
+       },
+       "plane": {
+        "thing": "hobel",
+        "x": 1.75,
+        "y": 1.25,
+        "d": -0.29
+       }
+      }
+     },
+     {
+      "wait": 0.4
+     },
+     {
+      "cues": [
+       [
+        "hobeln",
+        {
+         "move": {
+          "plane": {
+           "x": 3,
+           "dur": 1
+          }
+         }
+        }
+       ],
+       [
+        "hobeln",
+        {
+         "morph": {
+          "gw": {
+           "to": "worden",
+           "fx": "shave"
+          }
+         }
+        }
+       ],
+       [
+        "hobeln",
+        {
+         "sfx": "slip"
+        }
+       ],
+       [
+        "ge weg",
+        {
+         "prop": {
+          "curl": {
+           "thing": "span",
+           "x": 2.2,
+           "y": 1.35,
+           "d": -0.28
+          }
+         }
+        }
+       ],
+       [
+        "ge weg",
+        {
+         "move": {
+          "curl": {
+           "x": 1.9,
+           "y": 1.9,
+           "rot": 2,
+           "alpha": 0,
+           "dur": 1.2
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "trig": {
+       "anton": "pull"
+      }
+     },
+     {
+      "say": "a03"
+     }
+    ],
+    [
+     {
+      "say": "e17"
+     }
+    ],
+    [
+     {
+      "cam": [
+       3.9,
+       1,
+       1.6
+      ]
+     },
+     {
+      "tape": {
+       "from": -3.4,
+       "to": 6,
+       "d": 0.55,
+       "marks": [
+        {
+         "x": -2.1,
+         "t": "Mai"
+        },
+        {
+         "x": 0.8,
+         "t": "heute"
+        },
+        {
+         "x": 4.75,
+         "t": "bald"
+        }
+       ],
+       "lit": 2,
+       "dur": 0.001
+      }
+     },
+     {
+      "prop": {
+       "gw": {
+        "show": false
+       },
+       "plane": {
+        "show": false
+       },
+       "r1": {
+        "thing": "dach",
+        "x": 0.8,
+        "y": 0,
+        "d": 0.05,
+        "s": 0.85
+       },
+       "r2": {
+        "thing": "dach",
+        "x": 4.75,
+        "y": 0,
+        "d": 0.05,
+        "s": 0.85,
+        "tone": "ghost",
+        "alpha": 0.85
+       },
+       "g2": {
+        "thing": "handschuh",
+        "x": 5.3,
+        "y": 0.95,
+        "d": 0.25,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.025,
+        "flip": true,
+        "tone": "ghost"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "future",
+        {
+         "prop": {
+          "cloud": {
+           "thing": "wolke",
+           "x": 4.9,
+           "y": 1.55,
+           "d": 0.04,
+           "bob": 0.03
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "turn": {
+       "anton": false
+      }
+     },
+     {
+      "face": {
+       "anton": "surprised"
+      }
+     },
+     {
+      "line": {
+       "id": "a04",
+       "kind": "think",
+       "pic": "dach",
+       "strip": "a04"
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "say": "e19"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Konjunktiv in the passive",
+   "cast": [
+    "lena",
+    "huber"
+   ],
+   "need": [
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -2.75,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "huber": {
+        "x": -0.6,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -2.2,
+       1,
+       0.1
+      ]
+     },
+     {
+      "set": {
+       "win": {
+        "to": 1,
+        "dur": 1
+       }
+      }
+     },
+     {
+      "sfx": "roll"
+     },
+     {
+      "wait": 0.6
+     },
+     {
+      "line": {
+       "id": "l04",
+       "kind": "think",
+       "pic": "muell",
+       "strip": "l04"
+      }
+     }
+    ],
+    [
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "say": "e20"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "phone": {
+        "thing": "handy",
+        "on": "huber",
+        "x": 0.2,
+        "y": 1.45,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "face": {
+       "huber": "happy"
+      }
+     },
+     {
+      "cues": [
+       [
+        "Er sagt",
+        {
+         "prop": {
+          "plane": {
+           "thing": "papierflieger",
+           "x": -0.9,
+           "y": 1.75,
+           "d": 0.3,
+           "flip": true
+          }
+         }
+        }
+       ],
+       [
+        "Er sagt",
+        {
+         "move": {
+          "plane": {
+           "x": -4.4,
+           "y": 2.3,
+           "dur": 2.4,
+           "arc": 0.35,
+           "rot": -0.1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "h02",
+       "pic": "ferienlager",
+       "strip": "h02"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "plane": {
+        "show": false
+       }
+      }
+     },
+     {
+      "say": "e21"
+     }
+    ],
+    [
+     {
+      "say": "e22"
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "h03",
+       "pic": "ferienlager",
+       "strip": "h03"
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "name": "By whom? Through what? With what?",
+   "cast": [
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "ghost": {
+       "anton": {
+        "to": 1,
+        "dur": 0.001
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "board": {
+        "thing": "brett",
+        "x": 2.6,
+        "y": 1.12,
+        "d": -0.3
+       },
+       "drill": {
+        "thing": "bohrer",
+        "x": 2.62,
+        "y": 1.5,
+        "d": -0.28,
+        "rot": 1.5707963267948966
+       },
+       "gl": {
+        "thing": "handschuh",
+        "x": 2.35,
+        "y": 1.45,
+        "d": -0.27,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.025
+       },
+       "gr": {
+        "thing": "handschuh",
+        "x": 2.9,
+        "y": 1.5,
+        "d": -0.27,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.025,
+        "flip": true
+       }
+      }
+     },
+     {
+      "say": "e23"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Das Loch",
+        {
+         "move": {
+          "drill": {
+           "y": 1.38,
+           "dur": 0.5
+          }
+         }
+        }
+       ],
+       [
+        "von Anton",
+        {
+         "ghost": {
+          "anton": {
+           "to": 0,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "von Anton",
+        {
+         "trig": {
+          "anton": "point"
+         }
+        }
+       ],
+       [
+        "mit einem Bohrer",
+        {
+         "prop": {
+          "drill": {
+           "glow": 1
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e24"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "drill": {
+        "glow": 0
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Stromausfall",
+        {
+         "dim": {
+          "to": 0.72,
+          "dur": 0.25
+         }
+        }
+       ],
+       [
+        "Stromausfall",
+        {
+         "sfx": "slip"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e25"
+     }
+    ],
+    [
+     {
+      "dim": {
+       "to": 0,
+       "dur": 0.5
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "say": "e26"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Typical mistakes",
+   "cast": [
+    "anton",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": 1,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "bike": {
+        "thing": "fahrrad",
+        "x": 1.95,
+        "y": 0.45,
+        "d": 0.2,
+        "on": null
+       },
+       "gl": {
+        "thing": "handschuh",
+        "x": 1.45,
+        "y": 1.3,
+        "d": 0.25,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.025
+       },
+       "gr": {
+        "thing": "handschuh",
+        "x": 2.45,
+        "y": 1.35,
+        "d": 0.25,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.025,
+        "flip": true
+       }
+      }
+     },
+     {
+      "move": {
+       "bike": {
+        "y": 0,
+        "dur": 0.7
+       }
+      }
+     },
+     {
+      "wait": 0.4
+     },
+     {
+      "face": {
+       "lena": "happy"
+      }
+     },
+     {
+      "line": {
+       "id": "l05",
+       "strip": "l05"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "gw": {
+        "word": "geprüft {e:ge}worden",
+        "x": 1.9,
+        "y": 2.3,
+        "d": 0.3,
+        "look": "paper"
+       },
+       "plane": {
+        "thing": "hobel",
+        "x": 3.4,
+        "y": 2.45,
+        "d": 0.31,
+        "flip": true
+       }
+      }
+     },
+     {
+      "face": {
+       "anton": "laugh"
+      }
+     },
+     {
+      "cues": [
+       [
+        "Ohne ge",
+        {
+         "move": {
+          "plane": {
+           "x": 0.6,
+           "dur": 1
+          }
+         }
+        }
+       ],
+       [
+        "Ohne ge",
+        {
+         "morph": {
+          "gw": {
+           "to": "geprüft worden",
+           "fx": "shave"
+          }
+         }
+        }
+       ],
+       [
+        "Ohne ge",
+        {
+         "sfx": "slip"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "a05"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "prop": {
+       "plane": {
+        "show": false
+       }
+      }
+     },
+     {
+      "say": "e27"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "gw": {
+        "show": false
+       }
+      }
+     },
+     {
+      "line": {
+       "id": "a06",
+       "pic": "angerufen",
+       "strip": "a06"
+      }
+     }
+    ],
+    [
+     {
+      "prop": {
+       "phone": {
+        "thing": "handy",
+        "on": "lena",
+        "x": 0.25,
+        "y": 1.42,
+        "d": 0.05
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "happy"
+      }
+     },
+     {
+      "line": {
+       "id": "l06",
+       "pic": "anrufen",
+       "strip": "l06"
+      }
+     }
+    ],
+    [
+     {
+      "trig": {
+       "anton": "wave"
+      }
+     },
+     {
+      "face": {
+       "anton": "surprised",
+       "lena": "surprised"
+      }
+     },
+     {
+      "wait": 0.9
+     },
+     {
+      "say": "e28"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "phone": {
+        "show": false
+       }
+      }
+     },
+     {
+      "face": {
+       "lena": "laugh",
+       "anton": "laugh"
+      }
+     },
+     {
+      "wait": 1
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Memory trick",
+   "cast": [
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "plane": {
+        "thing": "hobel",
+        "x": 2.5,
+        "y": 1.17,
+        "d": -0.3
+       },
+       "gl": {
+        "thing": "handschuh",
+        "x": 2,
+        "y": 1.45,
+        "d": -0.25,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.025
+       }
+      }
+     },
+     {
+      "say": "e29"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Summary",
+   "cast": [
+    "anton",
+    "lena",
+    "huber"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": 1,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       },
+       "huber": {
+        "x": -0.1,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "bike": {
+        "thing": "fahrrad",
+        "x": 1.95,
+        "y": 0,
+        "d": 0.2,
+        "on": null,
+        "glow": 0.8
+       },
+       "cake": {
+        "thing": "kuchen",
+        "x": 2.5,
+        "y": 1.15,
+        "d": -0.3
+       },
+       "gl": {
+        "thing": "handschuh",
+        "x": 2.75,
+        "y": 1.4,
+        "d": -0.25,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.025
+       }
+      }
+     },
+     {
+      "prop": {
+       "t1": {
+        "thing": "teller",
+        "x": 2.75,
+        "y": 1.3,
+        "d": -0.25
+       },
+       "t2": {
+        "thing": "teller",
+        "x": 2.85,
+        "y": 1.32,
+        "d": -0.25
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        1.2,
+        {
+         "move": {
+          "t1": {
+           "x": 1.3,
+           "y": 1.05,
+           "d": 0.06,
+           "dur": 1.4,
+           "arc": 0.4
+          }
+         }
+        }
+       ],
+       [
+        2.4,
+        {
+         "move": {
+          "t2": {
+           "x": 0.2,
+           "y": 1.05,
+           "d": 0.06,
+           "dur": 1.6,
+           "arc": 0.5
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e30"
+     }
+    ],
+    [
+     {
+      "face": {
+       "lena": "laugh",
+       "huber": "laugh",
+       "anton": "laugh"
+      }
+     },
+     {
+      "wait": 0.8
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus tip",
+   "cast": [
+    "anton"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "paper": {
+        "thing": "zeitung",
+        "x": 2.55,
+        "y": 2.6,
+        "d": -0.28,
+        "rot": -0.4
+       }
+      }
+     },
+     {
+      "move": {
+       "paper": {
+        "y": 1.17,
+        "rot": 0.06,
+        "dur": 0.8
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "say": "e31"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Keep practising",
+   "cast": [
+    "anton",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": 1,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       0.1
+      ]
+     },
+     {
+      "prop": {
+       "bike": {
+        "thing": "fahrrad",
+        "x": 1.95,
+        "y": 0,
+        "d": 0.2,
+        "on": null
+       },
+       "gl": {
+        "thing": "handschuh",
+        "x": 2.35,
+        "y": 1.3,
+        "d": -0.25,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.04
+       },
+       "gr": {
+        "thing": "handschuh",
+        "x": 2.7,
+        "y": 1.32,
+        "d": -0.25,
+        "s": 1.35,
+        "glow": 1,
+        "bob": 0.04,
+        "flip": true
+       }
+      }
+     },
+     {
+      "say": "e32"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "lena": "wave"
+      }
+     },
+     {
+      "face": {
+       "lena": "laugh",
+       "anton": "happy"
+      }
+     },
+     {
+      "say": "e33"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "lena"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "werkstatt",
+ "cast": [
+  "anton",
+  "lena",
+  "huber"
+ ],
+ "animals": {},
+ "cases": true,
+ "setStart": {
+  "win": 0,
+  "sign": null,
+  "signPic": null,
+  "signGlow": 0,
+  "sweep": null
+ },
+ "camStart": 1.6,
+ "filmStart": [
+  {
+   "place": {
+    "anton": {
+     "x": 3.2,
+     "d": -0.5,
+     "left": true,
+     "show": true
+    },
+    "lena": {
+     "x": 1,
+     "d": 0,
+     "left": false,
+     "show": true
+    }
+   }
+  },
+  {
+   "prop": {
+    "bike": {
+     "thing": "fahrrad",
+     "x": 1.95,
+     "y": 0,
+     "d": 0.2
+    },
+    "tyre": {
+     "thing": "reifen",
+     "x": 1.43,
+     "y": 0.34,
+     "d": 0.21
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "anton",
+   "lena",
+   "huber"
+  ],
+  "start": [
+   {
+    "place": {
+     "anton": {
+      "x": 3.2,
+      "d": -0.5,
+      "left": true,
+      "show": true
+     },
+     "lena": {
+      "x": 1,
+      "d": 0,
+      "left": false,
+      "show": true
+     },
+     "huber": {
+      "x": -0.2,
+      "d": 0,
+      "left": false,
+      "show": true
+     }
+    }
+   },
+   {
+    "cam": [
+     1.3,
+     1,
+     0.8
+    ]
+   },
+   {
+    "prop": {
+     "bike": {
+      "thing": "fahrrad",
+      "x": 1.95,
+      "y": 0,
+      "d": 0.2,
+      "on": null
+     },
+     "mug": {
+      "thing": "tasse",
+      "x": 2.55,
+      "y": 1.1,
+      "d": -0.3
+     },
+     "gl": {
+      "thing": "handschuh",
+      "x": 2.35,
+      "y": 1.5,
+      "d": -0.25,
+      "s": 1.35,
+      "glow": 1,
+      "bob": 0.025
+     },
+     "gr": {
+      "thing": "handschuh",
+      "x": 2.75,
+      "y": 1.55,
+      "d": -0.25,
+      "s": 1.35,
+      "glow": 1,
+      "bob": 0.025,
+      "flip": true
+     }
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "parts": {},
+  "right": {
+   "*": {
+    "laugh": [
+     "anton"
+    ],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "bubble": true,
+    "hold": 1.6
+   }
+  },
+  "afterMiss": 2,
+  "end": [
+   {
+    "trig": {
+     "anton": "clap"
+    }
+   },
+   {
+    "face": {
+     "anton": "laugh",
+     "lena": "laugh",
+     "huber": "laugh"
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

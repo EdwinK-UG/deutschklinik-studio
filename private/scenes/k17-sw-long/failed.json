@@ -1,0 +1,44 @@
+[
+ {
+  "clip": "audio/e07.mp3",
+  "part": 2,
+  "lang": "sw",
+  "text": ", wala si",
+  "heard": "Walasi"
+ },
+ {
+  "clip": "audio/e09.mp3",
+  "part": 5,
+  "lang": "sw",
+  "text": "zimebaki vilevile kabisa.",
+  "heard": "Zimebaki vile vile kabisa"
+ },
+ {
+  "clip": "audio/e10.mp3",
+  "part": 0,
+  "lang": "sw",
+  "text": "Vivyo hivyo kwa maneno ya mmoja, hakuna na wangu.",
+  "heard": "Vivo hivyo kwa maneno moja hakuna na wangu"
+ },
+ {
+  "clip": "audio/e23.mp3",
+  "part": 4,
+  "lang": "sw",
+  "text": ". Tazama, mbwa anaukimbiza!",
+  "heard": "Tazama, mbwa anukimbiza"
+ },
+ {
+  "clip": "audio/e18.mp3",
+  "part": 1,
+  "lang": "sw",
+  "text": "Mbwa ana nini?",
+  "heard": "Mbwana nini?"
+ },
+ {
+  "clip": "audio/t03.mp3",
+  "part": 6,
+  "lang": "sw",
+  "text": "? Hapana:",
+  "heard": "Hapaa"
+ }
+]

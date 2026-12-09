@@ -1,0 +1,26 @@
+{
+ "n": 103,
+ "lang": "sw",
+ "map": {
+  "Verben mit Dativ und Akkusativ": "Vitenzi vyenye Dativ na Akkusativ",
+  "Nachschlagen und trainieren": "Rejelea na ujizoeze",
+  "Diese Verben haben zwei Objekte: meistens eine <b>Person im Dativ</b> (wem?) und eine <b>Sache im Akkusativ</b> (was?). Bei zwei Nomen steht der Dativ zuerst. Ist ein Objekt ein Pronomen, steht das Pronomen vorne. Bei zwei Pronomen kommt der Akkusativ vor dem Dativ (Kapitel 22).": "Vitenzi hivi vina yambwa mbili: kwa kawaida <b>mtu katika Dativ</b> (wem?) na <b>kitu katika Akkusativ</b> (was?). Zikiwa nomino mbili, Dativ inakuja kwanza. Ikiwa yambwa moja ni kiwakilishi, kiwakilishi kinakaa mbele. Vikiwa viwakilishi viwili, Akkusativ inakuja kabla ya Dativ (sura ya 22).",
+  "Die Reihenfolge der Objekte": "Mpangilio wa yambwa",
+  "Kurz gesagt: Pronomen vor Nomen. Und bei zwei Pronomen erst Akkusativ, dann Dativ – wie in „Gib es mir!“": "Kwa ufupi: kiwakilishi kabla ya nomino. Na vikiwa viwakilishi viwili, kwanza Akkusativ, kisha Dativ – kama katika „Gib es mir!“",
+  "Beispiel": "Mfano",
+  "zwei Nomen": "nomino mbili",
+  "Dativ als Pronomen": "Dativ kama kiwakilishi",
+  "Akkusativ als Pronomen": "Akkusativ kama kiwakilishi",
+  "zwei Pronomen": "viwakilishi viwili",
+  "Der Dativ kann fehlen": "Dativ inaweza kukosekana",
+  "Bei vielen Verben ist die Person im Dativ nicht nötig: {n:Ich} koche {a:eine Suppe}. Statt Dativ geht oft auch {e:für} + Akkusativ: Ich koche {a:für meine Freunde} eine Suppe. – Ich koche {d:meinen Freunden} eine Suppe.": "Kwa vitenzi vingi, mtu katika Dativ si lazima: {n:Ich} koche {a:eine Suppe}. Badala ya Dativ mara nyingi inawezekana pia {e:für} + Akkusativ: Ich koche {a:für meine Freunde} eine Suppe. – Ich koche {d:meinen Freunden} eine Suppe.",
+  "Alle Verben": "Vitenzi vyote",
+  "Wer? = Nominativ · Wem? = Dativ · Was? = Akkusativ. Tippe auf ein Verb, um es im Wörterbuch zu sehen.": "Wer? = Nominativ · Wem? = Dativ · Was? = Akkusativ. Gusa kitenzi ili ukione katika kamusi.",
+  "Verb": "Kitenzi",
+  "Tippe auf die markierten Satzteile, bis die richtige Farbe erscheint. Bei „Neu“ kommen andere Sätze.": "Gusa sehemu za sentensi zilizowekwa alama hadi rangi sahihi itokee. Ukibonyeza „Upya“ zinakuja sentensi nyingine.",
+  "Mit Pronomen": "Pamoja na viwakilishi",
+  "Ersetze die markierten Teile durch Pronomen. Achte auf die Reihenfolge!": "Badilisha sehemu zilizowekwa alama kwa viwakilishi. Zingatia mpangilio!",
+  "Lernkarten": "Kadi za kujifunzia",
+  "Bilde einen Satz mit dem Verb – Wer? Wem? Was?": "Unda sentensi kwa kitenzi hicho – Wer? Wem? Was?"
+ }
+}

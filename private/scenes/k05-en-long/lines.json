@@ -1,0 +1,3401 @@
+{
+ "chapter": 5,
+ "wheels": {
+  "können": [
+   "k",
+   "ö",
+   "a",
+   "nn",
+   "nnen"
+  ],
+  "müssen": [
+   "m",
+   "ü",
+   "u",
+   "ss",
+   "ssen"
+  ],
+  "dürfen": [
+   "d",
+   "ü",
+   "a",
+   "rf",
+   "rfen"
+  ],
+  "wollen": [
+   "w",
+   "o",
+   "i",
+   "ll",
+   "llen"
+  ]
+ },
+ "signs": {
+  "rauchen": "Hier {v:darf} man nicht {t:rauchen}.",
+  "aufräumen": "Nach der Arbeit {v:muss} man {t:aufräumen}."
+ },
+ "cards": {
+  "merk": "{v:Modal verb} in position 2 – {t:infinitive} at the end.",
+  "merkTitle": "Remember",
+  "vokal": "Singular: k{e:a}nn · m{e:u}ss · d{e:a}rf · w{e:i}ll",
+  "plural": "Plural: wir k{e:ö}nnen · ihr k{e:ö}nnt",
+  "ohne": "ich {v:kann} = sie {v:kann} – ohne Endung",
+  "man": "man = alle Leute → man {v:darf}, man {v:muss}",
+  "frage": "Ja/Nein-Frage: Modalverb auf Position 1",
+  "trennbar": "trennbar am Ende zusammen: {t:aufmachen}"
+ },
+ "why": {
+  "t_end": "The infinitive goes to the end. Then the clamp closes.",
+  "v_2": "The modal verb goes in position 2.",
+  "v_1": "In a yes/no question, the modal verb goes in position 1.",
+  "first": "The capital letter shows where the sentence starts.",
+  "mid": "The clamp and the start are right. Look at the middle again.",
+  "form": "Look at the person and at the vowel.",
+  "caps": "Almost! Check the capital and small letters.",
+  "type": "Modal verb in the right form in position 2, infinitive at the end."
+ },
+ "parts": {
+  "order": "Tap the pieces in the right order. Modal verb in position 2, infinitive at the end!",
+  "choice": "Fill in the modal verb from the brackets, in the right form.",
+  "sign": "Make a sign with man. The start stays the same.",
+  "type": "Answer positively, without nicht. Start with Ich."
+ },
+ "practice": [
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "u2.1",
+   "tiles": [
+    "Am Samstag",
+    "wir",
+    "früh",
+    "müssen",
+    "aufstehen"
+   ],
+   "roles": [
+    "x",
+    "n",
+    "x",
+    "v",
+    "t"
+   ],
+   "first": 0,
+   "ok": [
+    "Am Samstag müssen wir früh aufstehen"
+   ],
+   "end": ".",
+   "pic": "aufstehen",
+   "icon": "muss"
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "u2.3",
+   "tiles": [
+    "tanzen",
+    "Meine Oma",
+    "kann",
+    "sehr gut"
+   ],
+   "roles": [
+    "t",
+    "n",
+    "v",
+    "x"
+   ],
+   "first": 1,
+   "ok": [
+    "Meine Oma kann sehr gut tanzen"
+   ],
+   "end": ".",
+   "pic": "tanzen",
+   "icon": "kann"
+  },
+  {
+   "part": "order",
+   "kind": "order",
+   "src": "u2.8",
+   "q": "yn",
+   "tiles": [
+    "helfen",
+    "du",
+    "mir",
+    "Kannst"
+   ],
+   "roles": [
+    "t",
+    "n",
+    "x",
+    "v"
+   ],
+   "first": 3,
+   "ok": [
+    "Kannst du mir helfen"
+   ],
+   "end": "?",
+   "pic": "helfen",
+   "icon": "kann"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u3.7",
+   "q": "(können) Du ___ Pfannkuchen machen, aber ich kann Brot backen.",
+   "options": [
+    "kannst",
+    "könnst",
+    "kann"
+   ],
+   "right": 0,
+   "why": {
+    "1": "In the singular the vowel changes: du k{e:a}nnst.",
+    "2": "With du the verb ends in {e:-st}."
+   },
+   "pic": "pfannkuchen",
+   "icon": "kann"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u3.12",
+   "q": "(müssen) Jonas und Lena, ihr ___ die Küche putzen.",
+   "options": [
+    "musst",
+    "müssen",
+    "müsst"
+   ],
+   "right": 2,
+   "why": {
+    "0": "In the plural the vowel comes back: ihr m{e:ü}sst.",
+    "1": "müssen goes with wir and sie/Sie. With ihr the verb ends in {e:-t}."
+   },
+   "pic": "putzen",
+   "icon": "muss"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u5.4",
+   "q": "(wollen) Doch, ich ___ fit werden!",
+   "options": [
+    "wolle",
+    "will",
+    "willst"
+   ],
+   "right": 1,
+   "why": {
+    "0": "In the singular it's w{e:i}ll – no ending.",
+    "2": "{e:-st} belongs to du. With ich: no ending."
+   },
+   "pic": "fit",
+   "icon": "will"
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u5.7",
+   "q": "(dürfen) Warum ___ ich das nicht?",
+   "options": [
+    "darf",
+    "darfst",
+    "dürfe"
+   ],
+   "right": 0,
+   "why": {
+    "1": "{e:-st} belongs to du. With ich: no ending.",
+    "2": "In the singular the vowel changes: ich d{e:a}rf."
+   },
+   "icon": "darf"
+  },
+  {
+   "part": "sign",
+   "kind": "order",
+   "src": "u6.8",
+   "cue": "Man parkt hier nicht. (dürfen) – no parking here",
+   "tiles": [
+    "Man",
+    "parken",
+    "hier",
+    "darf",
+    "nicht"
+   ],
+   "roles": [
+    "n",
+    "t",
+    "x",
+    "v",
+    "x"
+   ],
+   "first": 0,
+   "ok": [
+    "Man darf hier nicht parken"
+   ],
+   "end": ".",
+   "sign": "Man {v:darf} hier nicht {t:parken}.",
+   "pic": "parken",
+   "icon": "nicht"
+  },
+  {
+   "part": "sign",
+   "kind": "order",
+   "src": "u4.4",
+   "cue": "dürfen: man • hier • nicht • telefonieren – no phoning here",
+   "tiles": [
+    "nicht",
+    "Man",
+    "telefonieren",
+    "darf",
+    "hier"
+   ],
+   "roles": [
+    "x",
+    "n",
+    "t",
+    "v",
+    "x"
+   ],
+   "first": 1,
+   "ok": [
+    "Man darf hier nicht telefonieren"
+   ],
+   "end": ".",
+   "sign": "Man {v:darf} hier nicht {t:telefonieren}.",
+   "pic": "telefonieren",
+   "icon": "nicht"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.1",
+   "ask": "p04",
+   "ok": [
+    "Ich kann kochen",
+    "Ich kann aber kochen"
+   ],
+   "end": ".",
+   "chips": [
+    "Ich",
+    "kann",
+    "können",
+    "kochen"
+   ],
+   "bad": {
+    "Ich können kochen": "In the singular the vowel changes: ich k{e:a}nn.",
+    "Ich kannst kochen": "{e:-st} belongs to du. With ich: no ending.",
+    "Ich kann kochen nicht": "No nicht – and the infinitive goes to the end."
+   },
+   "hint": "Ich + k{e:a}nn + kochen.",
+   "pic": "suppe",
+   "icon": "kann"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.3",
+   "ask": "p05",
+   "ok": [
+    "Ich will schwimmen",
+    "Ich will aber schwimmen"
+   ],
+   "end": ".",
+   "chips": [
+    "Ich",
+    "will",
+    "wolle",
+    "schwimmen"
+   ],
+   "bad": {
+    "Ich wolle schwimmen": "In the singular it's w{e:i}ll – no ending.",
+    "Ich willst schwimmen": "{e:-st} belongs to du. With ich: no ending.",
+    "Ich wollen schwimmen": "In the singular the vowel changes: ich w{e:i}ll."
+   },
+   "hint": "Ich + w{e:i}ll + schwimmen.",
+   "pic": "schwimmen",
+   "icon": "will"
+  }
+ ],
+ "level": "A1",
+ "title": "The clamp workshop",
+ "start": {
+  "title": "The clamp workshop",
+  "text": "What modal verbs mean, where you meet them, and how they shape a German sentence – explained in English, with German examples, tips, typical mistakes and a bonus. Then you build sentences yourself."
+ },
+ "lines": {
+  "e01": {
+   "who": "narrator",
+   "text": "Hi, and welcome! Today's topic is one you'll use every single day in German: modal verbs. Little words like {de:ich kann}, {de:ich muss} and {de:ich will}.",
+   "audio": "audio/e01.mp3",
+   "hash": "0103658b98f101ab"
+  },
+  "e02": {
+   "who": "narrator",
+   "text": "Good news first: you already use them in English. Can, must, want to. Here's Liv. Listen to what she says about herself.",
+   "audio": "audio/e02.mp3",
+   "hash": "e2fb94e0a220e310"
+  },
+  "i01": {
+   "who": "liv",
+   "text": "Ich {v:kann} richtig gut {t:tanzen}!",
+   "en": "I can dance really well!",
+   "audio": "audio/i01.mp3",
+   "hash": "6d73661dbcb806af"
+  },
+  "e03": {
+   "who": "narrator",
+   "text": "In English, can and dance sit right next to each other: I can dance really well. In German they split up. {de:Ich kann} stays near the front, and the dancing, {de:gut tanzen}, moves to the very end of the sentence.",
+   "audio": "audio/e03.mp3",
+   "hash": "7f5122772f960e0b"
+  },
+  "e04": {
+   "who": "narrator",
+   "text": "Keep that picture in your head. It's the big rule of today, and we'll come back to it in a minute.",
+   "audio": "audio/e04.mp3",
+   "hash": "017735c7f1577896"
+  },
+  "e05": {
+   "who": "narrator",
+   "text": "But first, what do these verbs actually mean? {de:Ich kann} means I can, I'm able to. {de:Ich muss} means I have to. {de:Ich darf} means I'm allowed to. {de:Ich will} means I want to, or I'm planning to. {de:Ich soll} means someone else wants me to. And {de:ich möchte} means I'd like to. That's the polite one.",
+   "audio": "audio/e05.mp3",
+   "hash": "1999e609363ee743"
+  },
+  "e06": {
+   "who": "narrator",
+   "text": "You'll hear them everywhere. In a café: {de:Ich möchte einen Kaffee}. On a sign: {de:Hier darf man nicht parken}. And in your German class, you might ask: {de:Kann ich das Fenster aufmachen?}",
+   "audio": "audio/e06.mp3",
+   "hash": "20bd622d81a5698c"
+  },
+  "e07": {
+   "who": "narrator",
+   "text": "Now let's see the big rule in action, in Master Anton's workshop.",
+   "audio": "audio/e07.mp3",
+   "hash": "a5db6afd165b95d3"
+  },
+  "e08": {
+   "who": "narrator",
+   "text": "This is Master Anton. He builds furniture, and today he's building sentences too.",
+   "audio": "audio/e08.mp3",
+   "hash": "6d670be47e9ef489"
+  },
+  "a01": {
+   "who": "anton",
+   "text": "Hallo, Liv! Komm rein!",
+   "audio": "audio/a01.mp3",
+   "hash": "4ca16cc5a8348f55",
+   "en": "Hello, Liv! Come in!"
+  },
+  "l01": {
+   "who": "liv",
+   "text": "Hallo, Anton! Ich {v:koche} heute Suppe!",
+   "audio": "audio/l01.mp3",
+   "hash": "8382585223828e51",
+   "en": "Hello, Anton! I'm cooking soup today!"
+  },
+  "e09": {
+   "who": "narrator",
+   "text": "A normal German sentence. The verb, {de:ich koche}, is in position two.",
+   "audio": "audio/e09.mp3",
+   "hash": "f09c2aaa20ee7621"
+  },
+  "e10": {
+   "who": "narrator",
+   "text": "Now Liv wants to say this is her plan for today, so she adds {de:ich will}.",
+   "audio": "audio/e10.mp3",
+   "hash": "f4bc63d9a676f2fe"
+  },
+  "l02": {
+   "who": "liv",
+   "text": "Ich {v:will} heute Suppe {t:kochen}!",
+   "audio": "audio/l02.mp3",
+   "hash": "132476e04be0dacb",
+   "en": "I want to cook soup today!"
+  },
+  "a02": {
+   "who": "anton",
+   "text": "Klick! Die Klammer ist zu.",
+   "audio": "audio/a02.mp3",
+   "hash": "682ae9ed56759090",
+   "en": "Click! The clamp is shut."
+  },
+  "e11": {
+   "who": "narrator",
+   "text": "Here's what happened. The modal verb, {de:ich will}, takes position two. The main verb jumps to the very end and goes back to its dictionary form, the infinitive: {de:Suppe kochen}.",
+   "audio": "audio/e11.mp3",
+   "hash": "da288d873471c4d2"
+  },
+  "e12": {
+   "who": "narrator",
+   "text": "The two verbs hold the sentence like a clamp, with everything else squeezed in between. In German it's called {de:die Satzklammer}. It's exactly what happened with {de:Ich kann richtig gut tanzen}.",
+   "audio": "audio/e12.mp3",
+   "hash": "d289e29bfbccb6d4"
+  },
+  "e13": {
+   "who": "narrator",
+   "text": "And it works the same way with every modal verb. {de:Ich kann heute Suppe kochen}. {de:Ich muss heute Suppe kochen}. {de:Ich möchte heute Suppe kochen}.",
+   "audio": "audio/e13.mp3",
+   "hash": "5abd69e1b001010f"
+  },
+  "a09": {
+   "who": "anton",
+   "text": "Und ich {v:möchte} jetzt einen Kaffee {t:trinken}.",
+   "en": "And I'd like to drink a coffee now.",
+   "audio": "audio/a09.mp3",
+   "hash": "e0ba31ec9da388f8"
+  },
+  "t01": {
+   "who": "narrator",
+   "text": "Here's a little trick for any sentence: count the verbs. If one of them is a modal verb, it takes position two, and the other verb goes all the way to the end.",
+   "audio": "audio/t01.mp3",
+   "hash": "ffcbcfe795719691"
+  },
+  "e14": {
+   "who": "narrator",
+   "text": "Now for the forms. Four modal verbs change their vowel when you talk about yourself, about you, or about one other person: {de:können, müssen, dürfen und wollen}.",
+   "audio": "audio/e14.mp3",
+   "hash": "618b70a3ae3a4d52"
+  },
+  "a03": {
+   "who": "anton",
+   "text": "Ich {v:kann} fast alles {t:reparieren}.",
+   "audio": "audio/a03.mp3",
+   "hash": "1bfb0739a27a0229",
+   "en": "I can repair almost anything."
+  },
+  "l03": {
+   "who": "liv",
+   "text": "Und ich {v:muss} morgen früh {t:aufstehen}.",
+   "audio": "audio/l03.mp3",
+   "hash": "86770ef6d6ed089d",
+   "en": "And I have to get up early tomorrow."
+  },
+  "e15": {
+   "who": "narrator",
+   "text": "So {de:wir können} turns into {de:ich kann}, and {de:wir müssen} into {de:ich muss}. The same happens with {de:ich darf} and {de:ich will}.",
+   "audio": "audio/e15.mp3",
+   "hash": "e85f6e09f5ceed0d"
+  },
+  "n01": {
+   "who": "lena",
+   "text": "Hallo, ihr zwei!",
+   "audio": "audio/n01.mp3",
+   "hash": "761edaa5426b1fc9",
+   "en": "Hello, you two!"
+  },
+  "n02": {
+   "who": "lena",
+   "text": "Liv, wir {v:können} zusammen {t:kochen}!",
+   "audio": "audio/n02.mp3",
+   "hash": "d59575fa762596ab",
+   "en": "Liv, we can cook together!"
+  },
+  "e16": {
+   "who": "narrator",
+   "text": "Did you catch that? {de:Wir können}. In the plural, the original vowel comes back: {de:wir können, ihr könnt, sie können}.",
+   "audio": "audio/e16.mp3",
+   "hash": "cf9424dda443e0fe"
+  },
+  "e17": {
+   "who": "narrator",
+   "text": "And two of them never change their vowel at all, which is good news for you: {de:ich soll, wir sollen}, and {de:ich möchte, wir möchten}.",
+   "audio": "audio/e17.mp3",
+   "hash": "444cb76d1e80972c"
+  },
+  "t02": {
+   "who": "narrator",
+   "text": "A trick to remember them: {de:ich kann, ich muss, ich darf, ich will}. Four short words, each with its own new vowel. Say them out loud three times, and they'll stick.",
+   "audio": "audio/t02.mp3",
+   "hash": "0e653d32ba369d3d"
+  },
+  "e18": {
+   "who": "narrator",
+   "text": "Here's something English speakers find easy. With I and with he, she or it, there's no ending at all: {de:ich kann, er kann}. Just like English: I can, he can.",
+   "audio": "audio/e18.mp3",
+   "hash": "d3dc90de5081c6bc"
+  },
+  "a04": {
+   "who": "anton",
+   "text": "Ich {v:kann} gut {t:sägen}.",
+   "audio": "audio/a04.mp3",
+   "hash": "fbb1c546a6bf9332",
+   "en": "I can saw well."
+  },
+  "n03": {
+   "who": "lena",
+   "text": "Und Liv {v:kann} gut {t:malen}.",
+   "audio": "audio/n03.mp3",
+   "hash": "f68e6c7dbeef1651",
+   "en": "And Liv can paint well."
+  },
+  "e19": {
+   "who": "narrator",
+   "text": "The only endings come with you, {de:du kannst}, and with you all, {de:ihr könnt}.",
+   "audio": "audio/e19.mp3",
+   "hash": "15fef03821ea9b08"
+  },
+  "e20": {
+   "who": "narrator",
+   "text": "Here's the whole table in one place. Take a moment to look at it.",
+   "audio": "audio/e20.mp3",
+   "hash": "c25856ce327ad116"
+  },
+  "t03": {
+   "who": "narrator",
+   "text": "A typical mistake: {de:er kannt}, or {de:ich kanne}. Those forms don't exist! With I and with he, she or it, the modal verb stays short, with no ending.",
+   "audio": "audio/t03.mp3",
+   "hash": "bf07a44e5f99fc05"
+  },
+  "a05": {
+   "who": "anton",
+   "text": "Hier {v:darf} man nicht {t:rauchen}.",
+   "audio": "audio/a05.mp3",
+   "hash": "676ab16d5ec6400e",
+   "en": "You're not allowed to smoke here."
+  },
+  "e21": {
+   "who": "narrator",
+   "text": "You'll see this on signs all over Germany. {de:Man darf}, {de:man muss}. It means people in general, like you in you can't smoke here. And it takes the same form as he or she.",
+   "audio": "audio/e21.mp3",
+   "hash": "399716ca5639341d"
+  },
+  "a06": {
+   "who": "anton",
+   "text": "Und das hier: Nach der Arbeit {v:muss} man {t:aufräumen}.",
+   "audio": "audio/a06.mp3",
+   "hash": "0d6c305c05ccd0b3",
+   "en": "And this one: after work, you have to tidy up."
+  },
+  "l05": {
+   "who": "liv",
+   "text": "Oh nein!",
+   "audio": "audio/l05.mp3",
+   "hash": "4ad025fb8aa7b777",
+   "en": "Oh no!"
+  },
+  "e21b": {
+   "who": "narrator",
+   "text": "You'll see signs like these everywhere. {de:Hier darf man nicht parken}. {de:Hier darf man nicht telefonieren}. And after work: {de:Man muss aufräumen}.",
+   "audio": "audio/e21b.mp3",
+   "hash": "98d3769a270455ca"
+  },
+  "n04": {
+   "who": "lena",
+   "text": "Puh, hier ist es warm. {v:Soll} ich das Fenster {t:aufmachen}?",
+   "audio": "audio/n04.mp3",
+   "hash": "213237698c61e4ef",
+   "en": "Phew, it's warm in here. Shall I open the window?"
+  },
+  "a07": {
+   "who": "anton",
+   "text": "Ja, gern!",
+   "audio": "audio/a07.mp3",
+   "hash": "97bb3cf1be722176",
+   "en": "Yes, please!"
+  },
+  "e22": {
+   "who": "narrator",
+   "text": "To ask a yes or no question, the modal verb jumps to the very front, and the infinitive still waits at the end: {de:Soll ich das Fenster aufmachen?} English does something similar: Shall I open the window?",
+   "audio": "audio/e22.mp3",
+   "hash": "cd71ed0af8026f86"
+  },
+  "l06": {
+   "who": "liv",
+   "text": "Wann {v:können} wir {t:essen}?",
+   "audio": "audio/l06.mp3",
+   "hash": "63afbd45868491e7",
+   "en": "When can we eat?"
+  },
+  "a08": {
+   "who": "anton",
+   "text": "Nach dem Aufräumen!",
+   "audio": "audio/a08.mp3",
+   "hash": "1f6643ca7eb7d3ca",
+   "en": "After tidying up!"
+  },
+  "e23": {
+   "who": "narrator",
+   "text": "With a question word like {de:wann, wo oder was}, the question word comes first, and the modal verb is back in position two: {de:Wann können wir essen?}",
+   "audio": "audio/e23.mp3",
+   "hash": "2c5131c6d07c4aa7"
+  },
+  "l07": {
+   "who": "liv",
+   "text": "Ich {v:will} {t:gehen} nach Hause!",
+   "en": "I want go home! (wrong order)",
+   "audio": "audio/l07.mp3",
+   "hash": "5601a83d69881191"
+  },
+  "m01": {
+   "who": "narrator",
+   "text": "Hmm, almost! That's English word order: I want to go home. But in German, the second verb doesn't stay next to the modal verb. Where does it go?",
+   "audio": "audio/m01.mp3",
+   "hash": "c99501ad9b8cf358"
+  },
+  "l08": {
+   "who": "liv",
+   "text": "Ich {v:will} nach Hause {t:gehen}!",
+   "en": "I want to go home!",
+   "audio": "audio/l08.mp3",
+   "hash": "6592c4d220c673dd"
+  },
+  "a10": {
+   "who": "anton",
+   "text": "Genau! Die Klammer ist zu.",
+   "en": "Exactly! The clamp is shut.",
+   "audio": "audio/a10.mp3",
+   "hash": "15d445387b19f88e"
+  },
+  "m02": {
+   "who": "narrator",
+   "text": "So remember: the modal verb sits in position two, and the infinitive waits at the very end. Everything else goes in the middle: {de:nach Hause}, {de:heute Abend}, {de:morgen früh}.",
+   "audio": "audio/m02.mp3",
+   "hash": "350e136f2a775a34"
+  },
+  "a11": {
+   "who": "anton",
+   "text": "Heute {v:musst} du nicht {t:putzen}, Liv.",
+   "en": "You don't have to clean today, Liv.",
+   "audio": "audio/a11.mp3",
+   "hash": "4a7513d8980a9a3c"
+  },
+  "l09": {
+   "who": "liv",
+   "text": "Juhu!",
+   "en": "Yay!",
+   "audio": "audio/l09.mp3",
+   "hash": "5244d1bd99a0e09d"
+  },
+  "b01": {
+   "who": "narrator",
+   "text": "And here's a bonus tip: two false friends. {de:Du musst nicht putzen} doesn't mean you must not clean. It means you don't have to. When something is forbidden, German says {de:darf nicht}: {de:Hier darf man nicht rauchen}. And {de:ich will} always means I want, never I will.",
+   "audio": "audio/b01.mp3",
+   "hash": "253da2a21af02f13"
+  },
+  "e24": {
+   "who": "narrator",
+   "text": "Let's sum up. One: the modal verb in position two, the infinitive at the end. Two: with I and he, she or it, often a new vowel and never an ending. Three: in a yes or no question, the modal verb comes first. And four: {de:muss nicht} means not necessary, {de:darf nicht} means forbidden.",
+   "audio": "audio/e24.mp3",
+   "hash": "b8dd5700b292033c"
+  },
+  "e25": {
+   "who": "narrator",
+   "text": "Now think about your own day. What do you want to do today? What do you have to do? Say it out loud, with the clamp: {de:Ich will heute}, and your plan at the very end.",
+   "audio": "audio/e25.mp3",
+   "hash": "68cf07cc819e12fa"
+  },
+  "f01": {
+   "who": "narrator",
+   "text": "Now it's your turn! Tap Play along and build the clamp yourself. Further down in the chapter, under Practise, you'll find more exercises, and New always gives you fresh sentences. And in the dictionary, you can learn every modal verb with Study as a card.",
+   "audio": "audio/f01.mp3",
+   "hash": "f1baef2825850f0e"
+  },
+  "p01": {
+   "who": "anton",
+   "text": "Jetzt du! Bau den Satz.",
+   "audio": "audio/p01.mp3",
+   "hash": "9989aef10c0fa82d",
+   "en": "Your turn! Build the sentence."
+  },
+  "p02": {
+   "who": "anton",
+   "text": "Welche Form passt?",
+   "audio": "audio/p02.mp3",
+   "hash": "6ba11afc3132243a",
+   "en": "Which form fits?"
+  },
+  "p03": {
+   "who": "anton",
+   "text": "Ich brauche neue Schilder. Hilfst du mir?",
+   "audio": "audio/p03.mp3",
+   "hash": "da2913061c8c3741",
+   "en": "I need new signs. Will you help me?"
+  },
+  "p04": {
+   "who": "liv+lena",
+   "text": "Wir {v:können} nicht {t:kochen}. Und du?",
+   "audio": "audio/p04.mp3",
+   "hash": "26596af14cef4664",
+   "en": "We can't cook. And you?"
+  },
+  "p05": {
+   "who": "liv+lena",
+   "text": "Wir {v:wollen} nicht {t:schwimmen}. Und du?",
+   "audio": "audio/p05.mp3",
+   "hash": "c3210e617ceb8524",
+   "en": "We don't want to swim. And you?"
+  },
+  "p06": {
+   "who": "anton",
+   "text": "Klasse! Danke für deine Hilfe.",
+   "audio": "audio/p06.mp3",
+   "hash": "464d3f134b14a068",
+   "en": "Great! Thanks for your help."
+  },
+  "r01": {
+   "who": "anton",
+   "text": "Genau!",
+   "audio": "audio/r01.mp3",
+   "hash": "a0aab80fcc397ca5",
+   "en": "Exactly!"
+  },
+  "r02": {
+   "who": "anton",
+   "text": "Klick! Perfekt.",
+   "audio": "audio/r02.mp3",
+   "hash": "c9f1bbaf0b62f669",
+   "en": "Click! Perfect."
+  },
+  "r03": {
+   "who": "anton",
+   "text": "Sehr gut!",
+   "audio": "audio/r03.mp3",
+   "hash": "0fb661f8f16bed2c",
+   "en": "Very good!"
+  },
+  "r04": {
+   "who": "anton",
+   "text": "Hm, das klemmt.",
+   "audio": "audio/r04.mp3",
+   "hash": "48777c87b261a9cc",
+   "en": "Hm, it's stuck."
+  },
+  "r05": {
+   "who": "anton",
+   "text": "Noch einmal!",
+   "audio": "audio/r05.mp3",
+   "hash": "2b62245861f8276b",
+   "en": "Once more!"
+  },
+  "r06": {
+   "who": "liv",
+   "text": "Super!",
+   "audio": "audio/r06.mp3",
+   "hash": "bf45da5ff9ce6897",
+   "en": "Super!"
+  },
+  "r07": {
+   "who": "lena",
+   "text": "Toll!",
+   "audio": "audio/r07.mp3",
+   "hash": "85cfaeb7fa855fe4",
+   "en": "Great!"
+  },
+  "r08": {
+   "who": "liv",
+   "text": "Hm?",
+   "audio": "audio/r08.mp3",
+   "hash": "badaa4b3ac315c41",
+   "en": "Hm?"
+  }
+ },
+ "strips": {
+  "s1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "koche",
+    "v",
+    "koche"
+   ],
+   [
+    "heute",
+    "x"
+   ],
+   [
+    "Suppe",
+    "x"
+   ]
+  ],
+  "s2": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "will",
+    "v",
+    "will"
+   ],
+   [
+    "heute",
+    "x"
+   ],
+   [
+    "Suppe",
+    "x"
+   ],
+   [
+    "kochen",
+    "t",
+    "koche"
+   ]
+  ],
+  "s3": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "kann",
+    "v"
+   ],
+   [
+    "fast alles",
+    "x"
+   ],
+   [
+    "reparieren",
+    "t"
+   ]
+  ],
+  "s4": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "muss",
+    "v"
+   ],
+   [
+    "morgen früh",
+    "x"
+   ],
+   [
+    "aufstehen",
+    "t"
+   ]
+  ],
+  "s5": [
+   [
+    "Wir",
+    "n"
+   ],
+   [
+    "können",
+    "v"
+   ],
+   [
+    "zusammen",
+    "x"
+   ],
+   [
+    "kochen",
+    "t"
+   ]
+  ],
+  "s6": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "kann",
+    "v"
+   ],
+   [
+    "gut",
+    "x"
+   ],
+   [
+    "sägen",
+    "t"
+   ]
+  ],
+  "s6b": [
+   [
+    "Liv",
+    "n"
+   ],
+   [
+    "kann",
+    "v"
+   ],
+   [
+    "gut",
+    "x"
+   ],
+   [
+    "malen",
+    "t"
+   ]
+  ],
+  "s7": [
+   [
+    "Hier",
+    "x"
+   ],
+   [
+    "darf",
+    "v"
+   ],
+   [
+    "man",
+    "n"
+   ],
+   [
+    "nicht",
+    "x"
+   ],
+   [
+    "rauchen",
+    "t"
+   ]
+  ],
+  "s8": [
+   [
+    "Nach der Arbeit",
+    "x"
+   ],
+   [
+    "muss",
+    "v"
+   ],
+   [
+    "man",
+    "n"
+   ],
+   [
+    "aufräumen",
+    "t"
+   ]
+  ],
+  "s9": [
+   [
+    "Soll",
+    "v"
+   ],
+   [
+    "ich",
+    "n"
+   ],
+   [
+    "das Fenster",
+    "x"
+   ],
+   [
+    "aufmachen",
+    "t"
+   ]
+  ],
+  "s10": [
+   [
+    "Wann",
+    "x"
+   ],
+   [
+    "können",
+    "v"
+   ],
+   [
+    "wir",
+    "n"
+   ],
+   [
+    "essen",
+    "t"
+   ]
+  ],
+  "en1": [
+   [
+    "I",
+    "n"
+   ],
+   [
+    "can",
+    "v",
+    "kann"
+   ],
+   [
+    "dance",
+    "t",
+    "tanzen"
+   ],
+   [
+    "really well",
+    "x"
+   ]
+  ],
+  "i1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "kann",
+    "v"
+   ],
+   [
+    "richtig gut",
+    "x"
+   ],
+   [
+    "tanzen",
+    "t"
+   ]
+  ],
+  "k1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "möchte",
+    "v"
+   ],
+   [
+    "jetzt",
+    "x"
+   ],
+   [
+    "einen Kaffee",
+    "x"
+   ],
+   [
+    "trinken",
+    "t"
+   ]
+  ],
+  "w1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "will",
+    "v"
+   ],
+   [
+    "gehen",
+    "t",
+    "gehen"
+   ],
+   [
+    "nach Hause",
+    "x",
+    "haus"
+   ]
+  ],
+  "w2": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "will",
+    "v"
+   ],
+   [
+    "nach Hause",
+    "x",
+    "haus"
+   ],
+   [
+    "gehen",
+    "t",
+    "gehen"
+   ]
+  ],
+  "b1": [
+   [
+    "Heute",
+    "x"
+   ],
+   [
+    "musst",
+    "v"
+   ],
+   [
+    "du",
+    "n"
+   ],
+   [
+    "nicht",
+    "x"
+   ],
+   [
+    "putzen",
+    "t"
+   ]
+  ]
+ },
+ "boards": {
+  "e01": {
+   "title": "Today: modal verbs",
+   "items": [
+    {
+     "cards": [
+      {
+       "icon": "kann",
+       "t": "ich {v:kann}",
+       "at": "ich kann"
+      },
+      {
+       "icon": "muss",
+       "t": "ich {v:muss}",
+       "at": "ich muss"
+      },
+      {
+       "icon": "will",
+       "t": "ich {v:will}",
+       "at": "ich will"
+      }
+     ]
+    }
+   ]
+  },
+  "e02": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "can",
+       "at": "Can"
+      },
+      {
+       "t": "must",
+       "at": "must"
+      },
+      {
+       "t": "want to",
+       "at": "want to"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "title": "English vs. German",
+   "items": [
+    {
+     "strip": "en1",
+     "steps": [
+      {
+       "at": "can and dance",
+       "mark": "kann",
+       "label": "can"
+      },
+      {
+       "at": "next to each other",
+       "mark": "tanzen",
+       "label": "together"
+      }
+     ]
+    },
+    {
+     "strip": "i1",
+     "steps": [
+      {
+       "at": "Ich kann",
+       "mark": "kann",
+       "label": "front"
+      },
+      {
+       "at": "very end",
+       "mark": "tanzen",
+       "label": "the end"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "items": [
+    {
+     "strip": "i1",
+     "steps": [
+      {
+       "at": "picture",
+       "mark": "kann",
+       "label": "position 2"
+      },
+      {
+       "at": "big rule",
+       "mark": "tanzen",
+       "label": "end"
+      },
+      {
+       "at": "big rule",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "title": "What do they mean?",
+   "items": [
+    {
+     "cards": [
+      {
+       "icon": "kann",
+       "t": "{de:ich kann}\nI can",
+       "at": "Ich kann"
+      },
+      {
+       "icon": "muss",
+       "t": "{de:ich muss}\nI have to",
+       "at": "Ich muss"
+      },
+      {
+       "icon": "darf",
+       "t": "{de:ich darf}\nI'm allowed to",
+       "at": "Ich darf"
+      },
+      {
+       "icon": "will",
+       "t": "{de:ich will}\nI want to",
+       "at": "Ich will"
+      },
+      {
+       "icon": "soll",
+       "t": "{de:ich soll}\nI'm supposed to",
+       "at": "Ich soll"
+      },
+      {
+       "icon": "moechte",
+       "t": "{de:ich möchte}\nI'd like to",
+       "at": "ich möchte"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "Out and about",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "kaffee",
+       "icon": "moechte",
+       "t": "Ich {v:möchte} einen Kaffee.",
+       "at": "café"
+      },
+      {
+       "pic": "parken",
+       "icon": "darf",
+       "t": "Hier {v:darf} man nicht {t:parken}.",
+       "at": "sign"
+      },
+      {
+       "pic": "fenster",
+       "icon": "kann",
+       "t": "{v:Kann} ich das Fenster {t:aufmachen}?",
+       "at": "class"
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "Master Anton's workshop",
+   "items": [
+    {
+     "pic": "reparieren"
+    },
+    {
+     "chips": [
+      {
+       "t": "furniture",
+       "at": "furniture"
+      },
+      {
+       "t": "+ sentences",
+       "at": "sentences"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "items": [
+    {
+     "strip": "s1",
+     "steps": [
+      {
+       "at": "ich koche",
+       "mark": "koche",
+       "label": "position 2"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "items": [
+    {
+     "strip": "s1",
+     "steps": [
+      {
+       "at": "Liv",
+       "mark": "koche",
+       "label": "verb"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "+ {v:wollen}: ich will = I want",
+       "at": "ich will"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "The sentence clamp",
+   "items": [
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "takes position two",
+       "mark": "will",
+       "label": "position 2"
+      },
+      {
+       "at": "very end",
+       "mark": "koche",
+       "label": "end · infinitive"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "Die Satzklammer",
+   "items": [
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "two verbs",
+       "mark": "will",
+       "label": "position 2"
+      },
+      {
+       "at": "clamp",
+       "mark": "koche",
+       "label": "end"
+      },
+      {
+       "at": "clamp",
+       "clamp": true
+      }
+     ]
+    },
+    {
+     "strip": "i1",
+     "steps": [
+      {
+       "at": "exactly",
+       "mark": "kann",
+       "label": ""
+      },
+      {
+       "at": "exactly",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "title": "Every modal verb",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Ich {v:kann} heute Suppe {t:kochen}.",
+       "at": "Ich kann"
+      },
+      {
+       "t": "Ich {v:muss} heute Suppe {t:kochen}.",
+       "at": "Ich muss"
+      },
+      {
+       "t": "Ich {v:möchte} heute Suppe {t:kochen}.",
+       "at": "Ich möchte"
+      }
+     ]
+    }
+   ]
+  },
+  "t01": {
+   "title": "Trick: count the verbs",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "1 verb: Ich {v:koche} Suppe.",
+       "at": "count the verbs"
+      },
+      {
+       "t": "2 verbs: Ich {v:will} Suppe {t:kochen}.",
+       "at": "modal verb"
+      }
+     ]
+    },
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "position two",
+       "mark": "will",
+       "label": "position 2"
+      },
+      {
+       "at": "to the end",
+       "mark": "koche",
+       "label": "end"
+      },
+      {
+       "at": "to the end",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "title": "Singular: a new vowel",
+   "items": [
+    {
+     "wheels": [
+      [
+       "k",
+       "ö",
+       "a",
+       "nn",
+       "nnen"
+      ],
+      [
+       "m",
+       "ü",
+       "u",
+       "ss",
+       "ssen"
+      ],
+      [
+       "d",
+       "ü",
+       "a",
+       "rf",
+       "rfen"
+      ],
+      [
+       "w",
+       "o",
+       "i",
+       "ll",
+       "llen"
+      ]
+     ],
+     "at": [
+      "können",
+      "müssen",
+      "dürfen",
+      "wollen"
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Singular: a new vowel",
+   "items": [
+    {
+     "wheels": [
+      [
+       "k",
+       "ö",
+       "a",
+       "nn",
+       "nnen"
+      ],
+      [
+       "m",
+       "ü",
+       "u",
+       "ss",
+       "ssen"
+      ],
+      [
+       "d",
+       "ü",
+       "a",
+       "rf",
+       "rfen"
+      ],
+      [
+       "w",
+       "o",
+       "i",
+       "ll",
+       "llen"
+      ]
+     ],
+     "at": [
+      "ich kann",
+      "ich muss",
+      "ich darf",
+      "ich will"
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "title": "Plural: the vowel comes back",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ich",
+        "k{e:a}nn"
+       ]
+      },
+      {
+       "c": [
+        "wir",
+        "k{e:ö}nnen"
+       ],
+       "at": "plural"
+      },
+      {
+       "c": [
+        "ihr",
+        "k{e:ö}nnt"
+       ],
+       "at": "ihr"
+      },
+      {
+       "c": [
+        "sie",
+        "k{e:ö}nnen"
+       ],
+       "at": "sie können"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "title": "Never changes",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ich · wir",
+        "s{e:o}ll · s{e:o}llen"
+       ],
+       "at": "ich soll"
+      },
+      {
+       "c": [
+        "ich · wir",
+        "m{e:ö}chte · m{e:ö}chten"
+       ],
+       "at": "ich möchte"
+      }
+     ]
+    }
+   ]
+  },
+  "t02": {
+   "title": "To remember",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "ich k{e:a}nn",
+       "at": "ich kann"
+      },
+      {
+       "t": "ich m{e:u}ss",
+       "at": "ich muss"
+      },
+      {
+       "t": "ich d{e:a}rf",
+       "at": "ich darf"
+      },
+      {
+       "t": "ich w{e:i}ll",
+       "at": "ich will"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "3 × out loud!",
+       "at": "three times"
+      }
+     ]
+    }
+   ]
+  },
+  "t03": {
+   "title": "A typical mistake",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "er kann{e:t}"
+       ],
+       "at": "er kannt"
+      },
+      {
+       "c": [
+        "✗",
+        "ich kann{e:e}"
+       ],
+       "at": "ich kanne"
+      },
+      {
+       "c": [
+        "✓",
+        "ich · er · sie · es {v:kann}"
+       ],
+       "at": "stays short"
+      }
+     ]
+    }
+   ]
+  },
+  "e21b": {
+   "title": "Signs",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "parken",
+       "icon": "nicht",
+       "t": "Hier {v:darf} man nicht {t:parken}.",
+       "at": "nicht parken"
+      },
+      {
+       "pic": "telefonieren",
+       "icon": "nicht",
+       "t": "Hier {v:darf} man nicht {t:telefonieren}.",
+       "at": "telefonieren"
+      },
+      {
+       "pic": "aufraeumen",
+       "icon": "muss",
+       "t": "Man {v:muss} {t:aufräumen}.",
+       "at": "aufräumen"
+      }
+     ]
+    }
+   ]
+  },
+  "m02": {
+   "title": "Die Satzklammer",
+   "items": [
+    {
+     "strip": "w2",
+     "steps": [
+      {
+       "at": "position two",
+       "mark": "will",
+       "label": "position 2"
+      },
+      {
+       "at": "very end",
+       "mark": "gehen",
+       "label": "end"
+      },
+      {
+       "at": "middle",
+       "mark": "haus",
+       "label": "middle"
+      },
+      {
+       "at": "middle",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "b01": {
+   "title": "Bonus tip: false friends",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "putzen",
+       "icon": "muss",
+       "t": "{v:muss} nicht = don't have to",
+       "at": "don't have to"
+      },
+      {
+       "pic": "rauchen",
+       "icon": "nicht",
+       "t": "{v:darf} nicht = must not",
+       "at": "forbidden"
+      },
+      {
+       "icon": "will",
+       "t": "ich {v:will} = I want",
+       "at": "always means"
+      }
+     ]
+    }
+   ]
+  },
+  "f01": {
+   "title": "Keep practising",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Play along",
+       "at": "Play along"
+      },
+      {
+       "t": "Practise · New",
+       "at": "Practise"
+      },
+      {
+       "t": "Dictionary · Study as a card",
+       "at": "Study as a card"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "title": "No ending",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ich",
+        "kann {e:–}"
+       ],
+       "at": "ich kann"
+      },
+      {
+       "c": [
+        "er · sie · es",
+        "kann {e:–}"
+       ],
+       "at": "er kann"
+      },
+      {
+       "c": [
+        "I · he",
+        "can · can"
+       ],
+       "at": "Just like"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "du",
+        "kann{e:st}"
+       ],
+       "at": "du kannst"
+      },
+      {
+       "c": [
+        "ihr",
+        "könn{e:t}"
+       ],
+       "at": "ihr könnt"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "title": "können",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ich",
+        "kann"
+       ]
+      },
+      {
+       "c": [
+        "du",
+        "kann{e:st}"
+       ]
+      },
+      {
+       "c": [
+        "er · sie · es · man",
+        "kann"
+       ]
+      },
+      {
+       "c": [
+        "wir",
+        "können"
+       ]
+      },
+      {
+       "c": [
+        "ihr",
+        "könn{e:t}"
+       ]
+      },
+      {
+       "c": [
+        "sie · Sie",
+        "können"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "man",
+   "items": [
+    {
+     "pic": "leute"
+    },
+    {
+     "chips": [
+      {
+       "t": "man {v:darf}",
+       "at": "Man darf"
+      },
+      {
+       "t": "man {v:muss}",
+       "at": "man muss"
+      },
+      {
+       "t": "man = people in general",
+       "at": "people"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Yes/no question",
+   "items": [
+    {
+     "strip": "s9",
+     "steps": [
+      {
+       "at": "very front",
+       "mark": "Soll",
+       "label": "position 1"
+      },
+      {
+       "at": "at the end",
+       "mark": "aufmachen",
+       "label": "end"
+      },
+      {
+       "at": "Soll ich",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "title": "Question word",
+   "items": [
+    {
+     "strip": "s10",
+     "steps": [
+      {
+       "at": "question word",
+       "mark": "Wann",
+       "label": "question word"
+      },
+      {
+       "at": "position two",
+       "mark": "können",
+       "label": "position 2"
+      },
+      {
+       "at": "position two",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "title": "Summary",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "{v:modal verb} position 2 · {t:infinitive} at the end"
+       ],
+       "at": "One"
+      },
+      {
+       "c": [
+        "2",
+        "ich · er · sie · es: k{e:a}nn, no ending"
+       ],
+       "at": "Two"
+      },
+      {
+       "c": [
+        "3",
+        "yes/no question: {v:modal verb} first"
+       ],
+       "at": "Three"
+      },
+      {
+       "c": [
+        "4",
+        "{v:muss} nicht = not necessary · {v:darf} nicht = forbidden"
+       ],
+       "at": "four"
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "items": [
+    {
+     "cards": [
+      {
+       "icon": "will",
+       "t": "Ich {v:will} heute …",
+       "at": "want to do"
+      },
+      {
+       "icon": "muss",
+       "t": "Ich {v:muss} heute …",
+       "at": "have to do"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "acts": [
+  {
+   "name": "Today's topic",
+   "cast": [
+    "liv"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "liv": {
+        "x": 0.9,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       0.9,
+       1,
+       0.1
+      ]
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "happy"
+      }
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "liv": "cheer"
+      }
+     },
+     {
+      "line": {
+       "id": "i01",
+       "pic": "tanzen",
+       "icon": "kann",
+       "strip": "i1"
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "say": "e04"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "liv": "think"
+      }
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "liv": "wave"
+      }
+     },
+     {
+      "say": "e07"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "The clamp",
+   "cast": [
+    "anton",
+    "liv"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "liv": {
+        "x": -2.6,
+        "d": 0,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       2.5
+      ]
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "anton": "wave"
+      }
+     },
+     {
+      "face": {
+       "anton": "happy"
+      }
+     },
+     {
+      "run": {
+       "liv": 0.8
+      }
+     },
+     {
+      "say": {
+       "id": "a01",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "happy"
+      }
+     },
+     {
+      "line": {
+       "id": "l01",
+       "pic": "suppe",
+       "strip": "s1"
+      }
+     }
+    ],
+    [
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "line": {
+       "id": "l02",
+       "pic": "suppe",
+       "icon": "will",
+       "strip": "s2",
+       "kind": "think"
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "face": {
+       "anton": "laugh"
+      }
+     },
+     {
+      "say": "a02"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "happy"
+      }
+     },
+     {
+      "line": {
+       "id": "a09",
+       "pic": "kaffee",
+       "icon": "moechte",
+       "strip": "k1"
+      }
+     }
+    ],
+    [
+     {
+      "say": "t01"
+     }
+    ],
+    [
+     {
+      "card": "merk"
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "wait": 2.2
+     }
+    ]
+   ]
+  },
+  {
+   "name": "The vowel wheel",
+   "cast": [
+    "anton",
+    "liv"
+   ],
+   "need": [
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "liv": {
+        "x": 0.8,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.6,
+       1,
+       1
+      ]
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "anton": "pull"
+      }
+     },
+     {
+      "line": {
+       "id": "a03",
+       "pic": "reparieren",
+       "icon": "kann",
+       "strip": "s3"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "sad"
+      }
+     },
+     {
+      "line": {
+       "id": "l03",
+       "pic": "aufstehen",
+       "icon": "muss",
+       "strip": "s4",
+       "kind": "think"
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -6.1,
+        "d": -0.25,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "cam": [
+       -0.6,
+       1,
+       1.6
+      ]
+     },
+     {
+      "turn": {
+       "liv": true
+      }
+     },
+     {
+      "walk": {
+       "lena": -0.2
+      }
+     }
+    ],
+    [
+     {
+      "turn": {
+       "lena": false
+      }
+     },
+     {
+      "trig": {
+       "lena": "wave"
+      }
+     },
+     {
+      "face": {
+       "lena": "happy"
+      }
+     },
+     {
+      "say": "n01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "line": {
+       "id": "n02",
+       "pic": "zusammen",
+       "icon": "kann",
+       "strip": "s5"
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "cam": [
+       1.5,
+       1,
+       1.2
+      ]
+     },
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "say": "e17"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh",
+       "lena": "laugh"
+      }
+     },
+     {
+      "say": "t02"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv",
+       "lena"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "name": "No ending",
+   "cast": [
+    "anton",
+    "liv",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -0.2,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "liv": {
+        "x": 0.9,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.5,
+       1,
+       1
+      ]
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        0,
+        {
+         "trig": {
+          "anton": "pull"
+         }
+        }
+       ],
+       [
+        1.6,
+        {
+         "trig": {
+          "anton": "pull"
+         }
+        }
+       ],
+       [
+        3.2,
+        {
+         "trig": {
+          "anton": "pull"
+         }
+        }
+       ],
+       [
+        4.8,
+        {
+         "wait": 0
+        }
+       ]
+      ]
+     },
+     {
+      "line": {
+       "id": "a04",
+       "pic": "saegen",
+       "icon": "kann",
+       "strip": "s6"
+      }
+     }
+    ],
+    [
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "turn": {
+       "liv": true
+      }
+     },
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "line": {
+       "id": "n03",
+       "pic": "malen",
+       "icon": "kann",
+       "strip": "s6b",
+       "frame": [
+        "lena",
+        "liv"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "say": "e20"
+     },
+     {
+      "wait": 2.5
+     }
+    ],
+    [
+     {
+      "say": "t03"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "man",
+   "cast": [
+    "anton",
+    "liv"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "liv": {
+        "x": -2.9,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "anton": {
+        "x": -4.2,
+        "d": 0,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -4,
+       1,
+       1.2
+      ]
+     }
+    ],
+    [
+     {
+      "trig": {
+       "anton": "point"
+      }
+     },
+     {
+      "line": {
+       "id": "a05",
+       "pic": "rauchen",
+       "icon": "nicht",
+       "strip": "s7",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "say": "e21"
+     }
+    ],
+    [
+     {
+      "set": {
+       "sign": "aufräumen",
+       "signPic": "aufraeumen",
+       "signGlow": {
+        "from": 1,
+        "to": 0,
+        "dur": 1.4
+       }
+      }
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "trig": {
+       "anton": "point"
+      }
+     },
+     {
+      "line": {
+       "id": "a06",
+       "pic": "aufraeumen",
+       "icon": "muss",
+       "strip": "s8",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "sfx": "roll"
+     },
+     {
+      "set": {
+       "sweep": {
+        "from": -8,
+        "to": 7,
+        "dur": 6,
+        "ease": "linear"
+       }
+      }
+     },
+     {
+      "face": {
+       "liv": "sad"
+      }
+     },
+     {
+      "say": {
+       "id": "l05",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "say": "e21b"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Questions",
+   "cast": [
+    "anton",
+    "liv",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 0.3,
+        "d": -0.1,
+        "left": true,
+        "show": true
+       },
+       "liv": {
+        "x": -0.8,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -1.9,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.5,
+       1,
+       1.2
+      ]
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "n04",
+       "pic": "fenster",
+       "icon": "soll",
+       "strip": "s9"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "laugh"
+      }
+     },
+     {
+      "say": "a07"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "walk": {
+       "lena": -3.05
+      }
+     }
+    ],
+    [
+     {
+      "turn": {
+       "lena": true
+      }
+     },
+     {
+      "trig": {
+       "lena": "pull"
+      }
+     },
+     {
+      "wait": 0.5
+     }
+    ],
+    [
+     {
+      "sfx": "roll"
+     },
+     {
+      "set": {
+       "win": {
+        "to": 1,
+        "dur": 1
+       }
+      }
+     },
+     {
+      "turn": {
+       "lena": false
+      }
+     }
+    ],
+    [
+     {
+      "say": "e22"
+     }
+    ],
+    [
+     {
+      "line": {
+       "id": "l06",
+       "pic": "essen",
+       "icon": "kann",
+       "strip": "s10",
+       "kind": "think"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "laugh"
+      }
+     },
+     {
+      "say": "a08"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "say": "e23"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Typical mistakes",
+   "cast": [
+    "anton",
+    "liv"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "liv": {
+        "x": 0.9,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.5,
+       1,
+       1
+      ]
+     },
+     {
+      "face": {
+       "liv": "happy"
+      }
+     },
+     {
+      "line": {
+       "id": "l07",
+       "strip": "w1"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "surprised"
+      }
+     },
+     {
+      "trig": {
+       "liv": "think"
+      }
+     },
+     {
+      "say": "m01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "line": {
+       "id": "l08",
+       "strip": "w2"
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "face": {
+       "anton": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "anton": "clap"
+      }
+     },
+     {
+      "say": "a10"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton"
+      ]
+     },
+     {
+      "say": "m02"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus tip",
+   "cast": [
+    "anton",
+    "liv"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "liv": {
+        "x": 0.9,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.5,
+       1,
+       1
+      ]
+     },
+     {
+      "face": {
+       "anton": "happy"
+      }
+     },
+     {
+      "line": {
+       "id": "a11",
+       "pic": "putzen",
+       "icon": "muss",
+       "strip": "b1"
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "liv": "cheer"
+      }
+     },
+     {
+      "say": "l09"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "liv"
+      ]
+     },
+     {
+      "say": "b01"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Summary",
+   "cast": [
+    "anton",
+    "liv",
+    "lena"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -0.2,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       },
+       "liv": {
+        "x": 0.9,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.5,
+       1,
+       1
+      ]
+     },
+     {
+      "say": "e24"
+     }
+    ],
+    [
+     {
+      "face": {
+       "liv": "laugh"
+      }
+     },
+     {
+      "say": "e25"
+     }
+    ],
+    [
+     {
+      "face": {
+       "anton": "laugh",
+       "liv": "laugh",
+       "lena": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "anton": "clap"
+      }
+     },
+     {
+      "say": "f01"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "anton",
+       "liv",
+       "lena"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "werkstatt",
+ "cast": [
+  "anton",
+  "liv",
+  "lena"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "win": 0,
+  "sign": "rauchen",
+  "signPic": "rauchen",
+  "signGlow": 0,
+  "sweep": null
+ },
+ "camStart": 1.6,
+ "filmStart": [
+  {
+   "place": {
+    "anton": {
+     "x": 3.2,
+     "d": -0.5,
+     "left": true,
+     "show": true
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "anton",
+   "liv",
+   "lena"
+  ],
+  "start": [
+   {
+    "place": {
+     "anton": {
+      "x": 3.2,
+      "d": -0.5,
+      "left": true,
+      "show": true
+     },
+     "liv": {
+      "x": 0.8,
+      "d": 0,
+      "left": false,
+      "show": true
+     },
+     "lena": {
+      "x": -0.3,
+      "d": 0.05,
+      "left": false,
+      "show": true
+     }
+    }
+   },
+   {
+    "cam": [
+     1.5,
+     1,
+     1
+    ]
+   }
+  ],
+  "parts": {
+   "order": {
+    "intro": "p01"
+   },
+   "choice": {
+    "intro": "p02"
+   },
+   "sign": {
+    "intro": "p03",
+    "start": [
+     {
+      "place": {
+       "anton": {
+        "x": -4.2,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "liv": {
+        "x": -2.9,
+        "d": 0,
+        "left": true,
+        "show": true
+       },
+       "lena": {
+        "x": -2.2,
+        "d": 0.05,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "set": {
+       "sign": ""
+      }
+     },
+     {
+      "cam": [
+       -4,
+       1.05,
+       1.2
+      ]
+     }
+    ]
+   },
+   "type": {
+    "start": [
+     {
+      "place": {
+       "anton": {
+        "x": 3.2,
+        "d": -0.5,
+        "left": true,
+        "show": true
+       },
+       "liv": {
+        "x": 0.8,
+        "d": 0,
+        "left": false,
+        "show": true
+       },
+       "lena": {
+        "x": -0.3,
+        "d": 0.05,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       1.5,
+       1,
+       1
+      ]
+     }
+    ]
+   }
+  },
+  "ask": {
+   "who": "liv",
+   "frame": [
+    "liv",
+    "lena"
+   ]
+  },
+  "right": {
+   "type": {
+    "laugh": [
+     "liv",
+     "lena"
+    ],
+    "say": [
+     "r07"
+    ],
+    "bubble": true,
+    "hold": 2.2
+   },
+   "choice": {
+    "laugh": [
+     "liv"
+    ],
+    "say": [
+     "r06"
+    ],
+    "bubble": true,
+    "hold": 2.2
+   },
+   "*": {
+    "laugh": [
+     "anton"
+    ],
+    "say": [
+     "r01",
+     "r02",
+     "r03"
+    ],
+    "bubble": true,
+    "hold": 2.2
+   }
+  },
+  "miss": {
+   "order": {
+    "who": "anton",
+    "say": [
+     "r04",
+     "r05"
+    ]
+   },
+   "sign": {
+    "who": "anton",
+    "say": [
+     "r04",
+     "r05"
+    ]
+   },
+   "*": {
+    "who": "liv",
+    "say": [
+     "r08"
+    ]
+   }
+  },
+  "end": [
+   {
+    "trig": {
+     "anton": "clap"
+    }
+   },
+   {
+    "face": {
+     "anton": "laugh",
+     "liv": "laugh",
+     "lena": "laugh"
+    }
+   },
+   {
+    "say": {
+     "id": "p06",
+     "frame": false
+    }
+   }
+  ]
+ }
+}

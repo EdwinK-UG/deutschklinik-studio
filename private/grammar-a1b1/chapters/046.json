@@ -1,0 +1,1943 @@
+{
+ "n": 46,
+ "level": "A2",
+ "title": "weil, dass, wenn: Nebensätze mit Verb am Ende",
+ "kicker": "…, weil ich müde bin.",
+ "intro": "Mit <b>weil</b>, <b>dass</b> und <b>wenn</b> hängst du einen <b>Nebensatz</b> an einen Hauptsatz. Im Nebensatz wandert das konjugierte Verb ganz ans <b>Ende</b>, und ein <b>Komma</b> trennt die beiden Sätze.",
+ "hero": "Ich bleibe heute zu Hause, {e:weil} ich krank {v:bin}.",
+ "lemmas": {
+  "weil": "weil",
+  "dass": "dass",
+  "wenn": "wenn",
+  "wann": "wann",
+  "dann": "dann",
+  "denn": "denn",
+  "bin": "sein",
+  "habe": "haben"
+ },
+ "understand": [
+  {
+   "type": "cards",
+   "title": "Ein Satz aus zwei Teilen",
+   "min": "12rem",
+   "items": [
+    {
+     "t": "Hauptsatz",
+     "k": "n",
+     "icon": "train-front",
+     "s": "kann allein stehen",
+     "p": "Er ist ein vollständiger Satz. Das Verb steht wie immer auf Position 2.",
+     "ex": "Ich {v:trinke} einen Tee."
+    },
+    {
+     "t": "weil · wenn · dass",
+     "k": "ac",
+     "icon": "link",
+     "s": "die Kupplung",
+     "p": "Die Konjunktion verbindet die beiden Teile. Sie steht direkt nach dem Komma, am Anfang vom Nebensatz."
+    },
+    {
+     "t": "Nebensatz",
+     "k": "d",
+     "icon": "container",
+     "s": "kann nicht allein stehen",
+     "p": "Er hängt am Hauptsatz wie ein Waggon an der Lok. Allein ist er kein vollständiger Satz.",
+     "ex": "…, {e:weil} mir kalt {v:ist}."
+    }
+   ],
+   "foot": "Hauptsatz + Komma + Konjunktion + Nebensatz: <i>Ich trinke einen Tee, weil mir kalt ist.</i>"
+  },
+  {
+   "type": "q3",
+   "title": "Welche Frage beantwortet der Nebensatz?",
+   "items": [
+    {
+     "k": "n",
+     "icon": "circle-help",
+     "q": "Warum?",
+     "c": "weil",
+     "t": "Der Nebensatz nennt den Grund.",
+     "ex": "Kofi lernt Spanisch, {e:weil} seine Freundin aus Chile {v:kommt}."
+    },
+    {
+     "k": "d",
+     "icon": "clock",
+     "q": "Wann? Unter welcher Bedingung?",
+     "c": "wenn",
+     "t": "Der Nebensatz nennt die Zeit oder die Bedingung.",
+     "ex": "Ich fahre mit dem Rad, {e:wenn} das Wetter gut {v:ist}."
+    },
+    {
+     "k": "a",
+     "icon": "message-circle",
+     "q": "Was?",
+     "c": "dass",
+     "t": "Der Nebensatz nennt den Inhalt: was jemand glaubt, sagt, weiß, hofft, denkt …",
+     "ex": "Amara sagt, {e:dass} der Kurs heute später {v:beginnt}."
+    }
+   ]
+  },
+  {
+   "type": "slots",
+   "title": "Das konjugierte Verb geht ans Ende",
+   "rows": [
+    [
+     [
+      "Ich bleibe heute drinnen,",
+      "x",
+      "Hauptsatz"
+     ],
+     [
+      "weil",
+      "q",
+      "Konjunktion"
+     ],
+     [
+      "es",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "draußen sehr stark",
+      "x",
+      "…"
+     ],
+     [
+      "schneit",
+      "v",
+      "Verb"
+     ]
+    ],
+    [
+     [
+      "Wir gehen spazieren,",
+      "x",
+      "Hauptsatz"
+     ],
+     [
+      "wenn",
+      "q",
+      "Konjunktion"
+     ],
+     [
+      "der Regen",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "endlich",
+      "x",
+      "…"
+     ],
+     [
+      "aufhört",
+      "v",
+      "trennbar: zusammen"
+     ]
+    ],
+    [
+     [
+      "Jonas erzählt,",
+      "x",
+      "Hauptsatz"
+     ],
+     [
+      "dass",
+      "q",
+      "Konjunktion"
+     ],
+     [
+      "er",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "am Montag zum Zahnarzt gehen",
+      "x",
+      "… + Infinitiv"
+     ],
+     [
+      "muss",
+      "v",
+      "Modalverb"
+     ]
+    ]
+   ],
+   "note": "Reihenfolge im Nebensatz: <b>Konjunktion – Subjekt – … – konjugiertes Verb</b>. Das Subjekt folgt meistens direkt nach der Konjunktion."
+  },
+  {
+   "type": "grid",
+   "title": "Was passiert mit den Verbteilen?",
+   "head": [
+    "Verbtyp",
+    "Hauptsatz",
+    "Nebensatz (Verb am Ende)"
+   ],
+   "rows": [
+    [
+     "einfaches Verb",
+     "Der Laden {v:schließt} um acht.",
+     "…, dass der Laden um acht {v:schließt}."
+    ],
+    [
+     "trennbares Verb",
+     "Der Film {v:fängt} um acht {t:an}.",
+     "…, wenn der Film um acht {v:anfängt}."
+    ],
+    [
+     "Modalverb",
+     "Ben {v:muss} heute lange {t:arbeiten}.",
+     "…, weil Ben heute lange {t:arbeiten} {v:muss}."
+    ],
+    [
+     "Perfekt",
+     "Lea {v:hat} den Bus {t:verpasst}.",
+     "…, weil Lea den Bus {t:verpasst} {v:hat}."
+    ],
+    [
+     "reflexives Verb",
+     "Er {v:freut} sich auf den Urlaub.",
+     "…, dass er sich auf den Urlaub {v:freut}."
+    ]
+   ],
+   "foot": "Trennbare Verben stehen im Nebensatz wieder <b>zusammen</b> in einem Wort am Ende (anfängt, aufhört, einkauft). Bei zwei Verben steht der Infinitiv oder das Partizip vor dem konjugierten Verb – das konjugierte Verb ist immer das allerletzte Wort. Das Reflexivpronomen <i>sich</i> steht nach dem Subjekt."
+  },
+  {
+   "type": "grid",
+   "title": "Der Nebensatz steht vorn: Verb, Verb",
+   "head": [
+    "Position 1 (Nebensatz)",
+    "Position 2",
+    "Rest"
+   ],
+   "label": false,
+   "rows": [
+    [
+     "{e:Wenn} ich Kopfschmerzen {v:habe},",
+     "{v:nehme}",
+     "ich eine Tablette."
+    ],
+    [
+     "{e:Weil} der Bus nicht {v:kommt},",
+     "{v:gehen}",
+     "wir zu Fuß."
+    ],
+    [
+     "{e:Dass} du mitkommst,",
+     "{v:freut}",
+     "mich sehr."
+    ]
+   ],
+   "foot": "Der ganze Nebensatz zählt als <b>Position 1</b>. Danach kommt sofort das konjugierte Verb vom Hauptsatz auf <b>Position 2</b> und erst dann das Subjekt. So stehen zwei Verben direkt nebeneinander, nur getrennt durch das Komma: <i>… habe, nehme …</i>"
+  },
+  {
+   "type": "note",
+   "title": "Wenn …, dann …",
+   "text": "Nach einem wenn-Satz beginnt der Hauptsatz oft mit {e:dann}. {e:dann} steht auf Position 1 im Hauptsatz, das Verb bleibt auf Position 2: {e:Wenn} ich Kopfschmerzen {v:habe}, {e:dann} {v:nehme} ich eine Tablette. Beides ist richtig – mit und ohne dann."
+  },
+  {
+   "type": "note",
+   "title": "Was steht gern vorn?",
+   "text": "wenn-Sätze stehen sehr oft am Satzanfang ({e:Wenn} es regnet, …). weil-Sätze und dass-Sätze stehen meistens hinter dem Hauptsatz. Am Anfang findest du sie nur selten."
+  },
+  {
+   "type": "note",
+   "title": "Komma nicht vergessen",
+   "text": "Zwischen Hauptsatz und Nebensatz steht immer ein Komma – egal, welcher Satz zuerst kommt: Ich komme mit{e:,} wenn ich Zeit habe. / Wenn ich Zeit habe{e:,} komme ich mit."
+  },
+  {
+   "type": "grid",
+   "title": "wann oder wenn?",
+   "head": [
+    "",
+    "Wortart",
+    "Beispiel"
+   ],
+   "rows": [
+    [
+     "wann?",
+     "Fragewort",
+     "{e:Wann} {v:beginnt} das Konzert? – Um acht."
+    ],
+    [
+     "wenn",
+     "Konjunktion",
+     "Ich rufe dich an, {e:wenn} das Konzert {v:beginnt}."
+    ]
+   ],
+   "foot": "Mit <b>wann</b> fragst du nach der Zeit. <b>wenn</b> stellt keine Frage, sondern verbindet zwei Sätze."
+  },
+  {
+   "type": "grid",
+   "title": "Vergleich: weil oder denn?",
+   "head": [
+    "",
+    "Beispiel",
+    "Verb"
+   ],
+   "rows": [
+    [
+     "denn (Hauptsatz)",
+     "Ich bleibe zu Hause, {e:denn} ich {v:bin} krank.",
+     "Position 2"
+    ],
+    [
+     "weil (Nebensatz)",
+     "Ich bleibe zu Hause, {e:weil} ich krank {v:bin}.",
+     "am Ende"
+    ]
+   ],
+   "foot": "Beide nennen einen Grund. Nach <b>denn</b> folgt ein Hauptsatz (Kapitel 44), nach <b>weil</b> ein Nebensatz mit dem Verb am Ende."
+  },
+  {
+   "type": "merk",
+   "text": "weil · dass · wenn → Komma → das Verb ans Ende!"
+  }
+ ],
+ "examples": [
+  "Ich mache das Fenster auf, {e:weil} es hier so warm {v:ist}.",
+  "Wanjiru hofft, {e:dass} sie die Wohnung {v:bekommt}.",
+  "{e:Wenn} du Hilfe {v:brauchst}, {v:ruf} mich an.",
+  "Ich weiß, {e:dass} du morgen früh {t:aufstehen} {v:musst}.",
+  "Er ist sauer, {e:weil} er den Zug {t:verpasst} {v:hat}.",
+  "{e:Wenn} der Film {v:anfängt}, {e:dann} {v:mache} ich das Handy aus.",
+  "{e:Wann} {v:kommst} du? – {e:Wenn} ich mit der Arbeit fertig {v:bin}."
+ ],
+ "exercises": [
+  {
+   "id": "u1",
+   "type": "choice",
+   "title": "weil, dass oder wenn?",
+   "instr": "Wähle die Konjunktion, die passt.",
+   "source": {
+    "chapter": 46,
+    "exercise": "6"
+   },
+   "items": [
+    "Kofi trinkt schon den dritten Kaffee, ((weil|dass|wenn)) er heute sehr müde ist.",
+    "Ich hoffe, ((dass|weil|wenn)) der Regen bald aufhört.",
+    "Ruf mich bitte an, ((wenn|dass|weil)) dein Zug in Bremen ankommt.",
+    "Mira erzählt, ((dass|wenn|weil)) ihre Schwester ein Baby bekommen hat.",
+    "Wir können heute nicht picknicken, ((weil|dass|wenn)) es seit dem Morgen regnet.",
+    "((Wenn|Dass|Weil)) das Wasser kocht, gibst du die Nudeln hinein.",
+    "Weißt du, ((dass|weil|wenn)) der Supermarkt heute geschlossen ist?",
+    "Tarek lernt jeden Abend Vokabeln, ((weil|dass|wenn)) er im Mai eine Prüfung hat."
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "order",
+   "title": "Nebensätze bauen",
+   "instr": "Bau den ganzen Satz. Im Nebensatz kommt das konjugierte Verb ans Ende.",
+   "source": {
+    "chapter": 46,
+    "exercise": "1"
+   },
+   "items": [
+    {
+     "tiles": [
+      "Ich glaube,",
+      "dass",
+      "Jonas",
+      "gern",
+      "kocht"
+     ],
+     "ok": [
+      "Ich glaube, dass Jonas gern kocht"
+     ],
+     "end": ".",
+     "spec": "ex1.1 — dass, simple verb at end"
+    },
+    {
+     "tiles": [
+      "Er kocht oft für Freunde,",
+      "weil",
+      "er",
+      "nicht",
+      "allein essen",
+      "will"
+     ],
+     "ok": [
+      "Er kocht oft für Freunde, weil er nicht allein essen will"
+     ],
+     "end": ".",
+     "spec": "ex1.2 — weil, modal verb after infinitive"
+    },
+    {
+     "tiles": [
+      "Er freut sich sehr,",
+      "wenn",
+      "seine Gäste",
+      "alles",
+      "aufessen"
+     ],
+     "ok": [
+      "Er freut sich sehr, wenn seine Gäste alles aufessen"
+     ],
+     "end": ".",
+     "spec": "ex1.3 — wenn, separable verb together at end"
+    },
+    {
+     "tiles": [
+      "Amara bleibt im Bett,",
+      "weil",
+      "sie",
+      "Fieber",
+      "hat"
+     ],
+     "ok": [
+      "Amara bleibt im Bett, weil sie Fieber hat"
+     ],
+     "end": ".",
+     "spec": "ex1.4 — weil, haben at end"
+    },
+    {
+     "tiles": [
+      "Ihre Mutter meint,",
+      "dass",
+      "sie",
+      "viel Tee",
+      "trinken",
+      "soll"
+     ],
+     "ok": [
+      "Ihre Mutter meint, dass sie viel Tee trinken soll"
+     ],
+     "end": ".",
+     "spec": "ex1.5 — dass, sollen after infinitive"
+    },
+    {
+     "tiles": [
+      "Sie geht morgen zur Ärztin,",
+      "wenn",
+      "das Fieber",
+      "nicht",
+      "weggeht"
+     ],
+     "ok": [
+      "Sie geht morgen zur Ärztin, wenn das Fieber nicht weggeht"
+     ],
+     "end": ".",
+     "spec": "ex1.6 — wenn, separable verb, nicht before verb"
+    },
+    {
+     "tiles": [
+      "Ich weiß,",
+      "dass",
+      "du",
+      "morgen",
+      "früh aufstehen",
+      "musst"
+     ],
+     "ok": [
+      "Ich weiß, dass du morgen früh aufstehen musst"
+     ],
+     "end": ".",
+     "spec": "extra — dass, separable infinitive + modal"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "type",
+   "title": "Warum? Antworte mit weil",
+   "instr": "Antworte im ganzen Satz: erst der Hauptsatz, dann der weil-Satz. Bei einer du-Frage beginnst du mit ich. Den Grund findest du in Klammern.",
+   "commas": true,
+   "source": {
+    "chapter": 46,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "Warum isst du nichts? (Ich habe keinen Hunger.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich esse nichts, weil ich keinen Hunger habe"
+     ],
+     "bad": [
+      "Ich esse nichts, weil ich habe keinen Hunger",
+      "Ich esse nichts weil ich keinen Hunger habe"
+     ],
+     "spec": "ex2.1 — weil + haben at end"
+    },
+    {
+     "q": "Warum bist du so müde? (Ich musste die ganze Nacht lernen.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich bin so müde, weil ich die ganze Nacht lernen musste"
+     ],
+     "bad": [
+      "Ich bin so müde, weil ich musste die ganze Nacht lernen",
+      "Ich bin so müde, weil ich die ganze Nacht musste lernen"
+     ],
+     "spec": "ex2.2 — modal verb in Präteritum at end"
+    },
+    {
+     "q": "Warum machst du die Heizung an? (Es ist so kalt.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich mache die Heizung an, weil es so kalt ist"
+     ],
+     "bad": [
+      "Ich mache die Heizung an, weil es ist so kalt"
+     ],
+     "spec": "ex2.3 — es ist → weil es … ist"
+    },
+    {
+     "q": "Warum antwortet Lena nicht? (Sie räumt gerade die Küche auf.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Lena antwortet nicht, weil sie gerade die Küche aufräumt",
+      "Sie antwortet nicht, weil sie gerade die Küche aufräumt"
+     ],
+     "bad": [
+      "Lena antwortet nicht, weil sie gerade die Küche räumt auf",
+      "Lena antwortet nicht, weil sie räumt gerade die Küche auf"
+     ],
+     "spec": "ex2.4 — 3rd person, separable verb joined at end"
+    },
+    {
+     "q": "Warum hast du nicht geschrieben? (Ich wollte dich nicht nerven.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich habe nicht geschrieben, weil ich dich nicht nerven wollte"
+     ],
+     "bad": [
+      "Ich habe nicht geschrieben, weil ich wollte dich nicht nerven"
+     ],
+     "spec": "ex2.5 — Perfekt main clause, modal Präteritum at end"
+    },
+    {
+     "q": "Warum nimmst du ein Taxi? (Der letzte Bus ist schon weg.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich nehme ein Taxi, weil der letzte Bus schon weg ist"
+     ],
+     "bad": [
+      "Ich nehme ein Taxi, weil der letzte Bus ist schon weg"
+     ],
+     "spec": "extra — noun subject, sein at end"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "choice",
+   "title": "weil oder denn?",
+   "instr": "Schau, wo das Verb steht: am Ende → weil, auf Position 2 → denn.",
+   "source": {
+    "chapter": 46,
+    "exercise": "2"
+   },
+   "items": [
+    "Ich koche heute nicht, ((weil|denn)) ich keine Lust habe.",
+    "Ich koche heute nicht, ((denn|weil)) ich habe keine Lust.",
+    "Sami fehlt heute, ((weil|denn)) er zum Arzt gehen muss.",
+    "Sami fehlt heute, ((denn|weil)) er muss zum Arzt gehen.",
+    "Wir nehmen die Bahn, ((weil|denn)) das billiger ist.",
+    "Wir nehmen die Bahn, ((denn|weil)) das ist billiger."
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "type",
+   "title": "Was glaubst du? (dass)",
+   "instr": "Kato ist heute nicht zur Arbeit gekommen. Die Kolleginnen raten. Schreib den dass-Satz.",
+   "commas": true,
+   "source": {
+    "chapter": 46,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "q": "Er ist erkältet.",
+     "pre": "Ich glaube,",
+     "end": ".",
+     "ok": [
+      "dass er erkältet ist"
+     ],
+     "bad": [
+      "dass er ist erkältet"
+     ],
+     "spec": "ex3 — sein at end"
+    },
+    {
+     "q": "Er hat verschlafen.",
+     "pre": "Ich denke,",
+     "end": ".",
+     "ok": [
+      "dass er verschlafen hat"
+     ],
+     "bad": [
+      "dass er hat verschlafen"
+     ],
+     "spec": "ex3 — Perfekt: haben after participle"
+    },
+    {
+     "q": "Sein Sohn hat Fieber.",
+     "pre": "Ich glaube,",
+     "end": ".",
+     "ok": [
+      "dass sein Sohn Fieber hat"
+     ],
+     "bad": [
+      "dass sein Sohn hat Fieber"
+     ],
+     "spec": "ex3 — noun subject, haben at end"
+    },
+    {
+     "q": "Er muss zum Zahnarzt.",
+     "pre": "Ich vermute,",
+     "end": ".",
+     "ok": [
+      "dass er zum Zahnarzt muss"
+     ],
+     "bad": [
+      "dass er muss zum Zahnarzt"
+     ],
+     "spec": "ex3 — modal without infinitive at end"
+    },
+    {
+     "q": "Er will heute zu Hause arbeiten.",
+     "pre": "Ich denke,",
+     "end": ".",
+     "ok": [
+      "dass er heute zu Hause arbeiten will"
+     ],
+     "bad": [
+      "dass er will heute zu Hause arbeiten",
+      "dass er heute zu Hause will arbeiten"
+     ],
+     "spec": "ex3 — modal + infinitive"
+    },
+    {
+     "q": "Er zieht heute um.",
+     "pre": "Ich glaube,",
+     "end": ".",
+     "ok": [
+      "dass er heute umzieht"
+     ],
+     "bad": [
+      "dass er heute zieht um",
+      "dass er zieht heute um"
+     ],
+     "spec": "ex3 — separable verb joined"
+    },
+    {
+     "q": "Er bringt seine Tochter zur Schule.",
+     "pre": "Ich vermute,",
+     "end": ".",
+     "ok": [
+      "dass er seine Tochter zur Schule bringt"
+     ],
+     "bad": [
+      "dass er bringt seine Tochter zur Schule"
+     ],
+     "spec": "ex3 — simple verb at end"
+    },
+    {
+     "q": "Er holt seine Eltern vom Bahnhof ab.",
+     "pre": "Ich denke,",
+     "end": ".",
+     "ok": [
+      "dass er seine Eltern vom Bahnhof abholt"
+     ],
+     "bad": [
+      "dass er seine Eltern vom Bahnhof holt ab",
+      "dass er abholt seine Eltern vom Bahnhof"
+     ],
+     "spec": "ex3 — separable verb with object"
+    },
+    {
+     "q": "Er hat den Termin vergessen.",
+     "pre": "Ich glaube,",
+     "end": ".",
+     "ok": [
+      "dass er den Termin vergessen hat"
+     ],
+     "bad": [
+      "dass er hat den Termin vergessen"
+     ],
+     "spec": "ex3 — Perfekt"
+    },
+    {
+     "q": "Er erholt sich von einer langen Reise.",
+     "pre": "Ich vermute,",
+     "end": ".",
+     "ok": [
+      "dass er sich von einer langen Reise erholt"
+     ],
+     "bad": [
+      "dass er erholt sich von einer langen Reise",
+      "dass sich er von einer langen Reise erholt"
+     ],
+     "spec": "ex3 — reflexive: sich after subject pronoun"
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "type",
+   "title": "Wann? Antworte mit wenn",
+   "instr": "Was macht Wanjiru, wenn …? Schreib den wenn-Satz mit der Information in Klammern.",
+   "commas": true,
+   "source": {
+    "chapter": 46,
+    "exercise": "4a"
+   },
+   "items": [
+    {
+     "q": "Wann fährt sie mit dem Rad zur Arbeit? (Es regnet nicht.)",
+     "pre": "Sie fährt mit dem Rad zur Arbeit,",
+     "end": ".",
+     "ok": [
+      "wenn es nicht regnet"
+     ],
+     "bad": [
+      "wenn es regnet nicht"
+     ],
+     "spec": "ex4a.1 — wenn + nicht before verb"
+    },
+    {
+     "q": "Wann backt sie einen Kuchen? (Ihre Freundinnen kommen zu Besuch.)",
+     "pre": "Sie backt einen Kuchen,",
+     "end": ".",
+     "ok": [
+      "wenn ihre Freundinnen zu Besuch kommen"
+     ],
+     "bad": [
+      "wenn ihre Freundinnen kommen zu Besuch"
+     ],
+     "spec": "ex4a.2 — plural subject, verb at end"
+    },
+    {
+     "q": "Wann ruft sie ihre Mutter an? (Sie hat am Abend frei.)",
+     "pre": "Sie ruft ihre Mutter an,",
+     "end": ".",
+     "ok": [
+      "wenn sie am Abend frei hat"
+     ],
+     "bad": [
+      "wenn sie hat am Abend frei"
+     ],
+     "spec": "ex4a.3 — haben at end"
+    },
+    {
+     "q": "Wann freut sie sich besonders? (Sie trifft sich mit ihrem Bruder.)",
+     "pre": "Sie freut sich besonders,",
+     "end": ".",
+     "ok": [
+      "wenn sie sich mit ihrem Bruder trifft"
+     ],
+     "bad": [
+      "wenn sie trifft sich mit ihrem Bruder"
+     ],
+     "spec": "ex4a.3 — reflexive verb in wenn-clause"
+    },
+    {
+     "q": "Wann ist sie schlecht gelaunt? (Sie muss am Wochenende arbeiten.)",
+     "pre": "Sie ist schlecht gelaunt,",
+     "end": ".",
+     "ok": [
+      "wenn sie am Wochenende arbeiten muss"
+     ],
+     "bad": [
+      "wenn sie muss am Wochenende arbeiten"
+     ],
+     "spec": "ex4a.4 — modal at end"
+    },
+    {
+     "q": "Wann macht sie das Handy aus? (Sie schaut einen Film an.)",
+     "pre": "Sie macht das Handy aus,",
+     "end": ".",
+     "ok": [
+      "wenn sie einen Film anschaut"
+     ],
+     "bad": [
+      "wenn sie einen Film schaut an"
+     ],
+     "spec": "ex4a.5 — separable verb joined"
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "type",
+   "title": "Der wenn-Satz nach vorn",
+   "instr": "Schreib den Satz neu und beginne mit dem wenn-Satz. Achtung: Verb, Verb! Du darfst den Hauptsatz auch mit dann beginnen.",
+   "commas": true,
+   "source": {
+    "chapter": 46,
+    "exercise": "4b"
+   },
+   "items": [
+    {
+     "q": "Sie fährt mit dem Rad zur Arbeit, wenn es nicht regnet.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn es nicht regnet, fährt sie mit dem Rad zur Arbeit",
+      "Wenn es nicht regnet, dann fährt sie mit dem Rad zur Arbeit"
+     ],
+     "bad": [
+      "Wenn es nicht regnet, sie fährt mit dem Rad zur Arbeit",
+      "Wenn es nicht regnet fährt sie mit dem Rad zur Arbeit"
+     ],
+     "spec": "ex4b.1 — Nebensatz on position 1, verb position 2"
+    },
+    {
+     "q": "Sie backt einen Kuchen, wenn ihre Freundinnen zu Besuch kommen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn ihre Freundinnen zu Besuch kommen, backt sie einen Kuchen",
+      "Wenn ihre Freundinnen zu Besuch kommen, dann backt sie einen Kuchen"
+     ],
+     "bad": [
+      "Wenn ihre Freundinnen zu Besuch kommen, sie backt einen Kuchen"
+     ],
+     "spec": "ex4b.2"
+    },
+    {
+     "q": "Sie ruft ihre Mutter an, wenn sie am Abend frei hat.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn sie am Abend frei hat, ruft sie ihre Mutter an",
+      "Wenn sie am Abend frei hat, dann ruft sie ihre Mutter an"
+     ],
+     "bad": [
+      "Wenn sie am Abend frei hat, sie ruft ihre Mutter an",
+      "Wenn sie am Abend frei hat, anruft sie ihre Mutter"
+     ],
+     "spec": "ex4b.3 — separable verb in main clause stays split"
+    },
+    {
+     "q": "Sie freut sich besonders, wenn sie sich mit ihrem Bruder trifft.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn sie sich mit ihrem Bruder trifft, freut sie sich besonders",
+      "Wenn sie sich mit ihrem Bruder trifft, dann freut sie sich besonders"
+     ],
+     "bad": [
+      "Wenn sie sich mit ihrem Bruder trifft, sie freut sich besonders"
+     ],
+     "spec": "ex4b.4 — reflexive in both clauses"
+    },
+    {
+     "q": "Sie ist schlecht gelaunt, wenn sie am Wochenende arbeiten muss.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn sie am Wochenende arbeiten muss, ist sie schlecht gelaunt",
+      "Wenn sie am Wochenende arbeiten muss, dann ist sie schlecht gelaunt"
+     ],
+     "bad": [
+      "Wenn sie am Wochenende arbeiten muss, sie ist schlecht gelaunt"
+     ],
+     "spec": "ex4b.5 — modal at end, sein on position 2"
+    },
+    {
+     "q": "Sie macht das Handy aus, wenn sie einen Film anschaut.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn sie einen Film anschaut, macht sie das Handy aus",
+      "Wenn sie einen Film anschaut, dann macht sie das Handy aus"
+     ],
+     "bad": [
+      "Wenn sie einen Film anschaut, sie macht das Handy aus",
+      "Wenn sie einen Film schaut an, macht sie das Handy aus"
+     ],
+     "spec": "extra — separable verbs in both clauses"
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "type": "fill",
+   "title": "wann oder wenn?",
+   "instr": "Ergänze wann (Fragewort) oder wenn (Konjunktion).",
+   "source": {
+    "chapter": 46,
+    "exercise": "5"
+   },
+   "items": [
+    "[[Wann]] fängt der Film an? – Um halb neun.",
+    "[[Wenn]] du Hunger hast, mache ich dir ein Brot.",
+    "[[Wann]] besuchst du deine Oma? – Vielleicht am Sonntag, [[wenn]] das Wetter schön ist.",
+    "[[Wann]] ist die Prüfung? – Das weiß ich noch nicht. [[Wenn]] ich es weiß, sage ich es dir.",
+    "Ich rufe dich an, [[wenn]] ich zu Hause bin."
+   ]
+  },
+  {
+   "id": "u9",
+   "type": "fill",
+   "title": "Ein Brief an Oma",
+   "instr": "Elif hat eine neue Stelle. Ergänze weil, dass oder wenn.",
+   "source": {
+    "chapter": 46,
+    "exercise": "6"
+   },
+   "items": [
+    "Liebe Oma, ich schreibe dir, [[weil]] ich eine tolle Neuigkeit habe.",
+    "Der Bäcker hat gestern gesagt, [[dass]] ich ab Montag bei ihm arbeiten kann.",
+    "Ich muss um vier Uhr aufstehen, [[weil]] die Bäckerei schon um sechs öffnet.",
+    "[[Wenn]] ich mittags nach Hause komme, schlafe ich erst einmal.",
+    "Mama glaubt, [[dass]] die Arbeit zu anstrengend für mich ist.",
+    "Ich bringe dir immer ein frisches Brot mit, [[wenn]] ich dich sonntags besuche.",
+    "Ich hoffe, [[dass]] es dir gut geht.",
+    "Schreib mir bitte, [[wenn]] du Zeit hast. Deine Elif"
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Training: Ja, weil …",
+   "instr": "Antworte mit Ja und einem weil-Satz. Das Verb kommt ans Ende.",
+   "commas": true,
+   "source": {
+    "chapter": 46,
+    "training": "weil-Antworten"
+   },
+   "items": [
+    {
+     "q": "Du bleibst zu Hause? Regnet es?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ja, ich bleibe zu Hause, weil es regnet",
+      "Ich bleibe zu Hause, weil es regnet",
+      "Ja, weil es regnet"
+     ],
+     "bad": [
+      "Ja, ich bleibe zu Hause, weil regnet es"
+     ],
+     "spec": "drill weil 1"
+    },
+    {
+     "q": "Du kaufst die Schuhe nicht? Sind sie zu teuer?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ja, ich kaufe die Schuhe nicht, weil sie zu teuer sind",
+      "Ja, ich kaufe sie nicht, weil sie zu teuer sind",
+      "Ich kaufe die Schuhe nicht, weil sie zu teuer sind",
+      "Ich kaufe sie nicht, weil sie zu teuer sind",
+      "Ja, weil sie zu teuer sind"
+     ],
+     "bad": [
+      "Ja, ich kaufe die Schuhe nicht, weil sie sind zu teuer"
+     ],
+     "spec": "drill weil 2"
+    },
+    {
+     "q": "Du gehst früh ins Bett? Bist du müde?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ja, ich gehe früh ins Bett, weil ich müde bin",
+      "Ich gehe früh ins Bett, weil ich müde bin",
+      "Ja, weil ich müde bin"
+     ],
+     "bad": [
+      "Ja, ich gehe früh ins Bett, weil ich bin müde"
+     ],
+     "spec": "drill weil 3"
+    },
+    {
+     "q": "Du rufst Ben an? Hast du eine Frage?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ja, ich rufe Ben an, weil ich eine Frage habe",
+      "Ja, ich rufe ihn an, weil ich eine Frage habe",
+      "Ich rufe Ben an, weil ich eine Frage habe",
+      "Ich rufe ihn an, weil ich eine Frage habe",
+      "Ja, weil ich eine Frage habe"
+     ],
+     "bad": [
+      "Ja, ich rufe Ben an, weil ich habe eine Frage"
+     ],
+     "spec": "drill weil 4"
+    },
+    {
+     "q": "Du lernst am Wochenende? Schreibst du am Montag einen Test?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ja, ich lerne am Wochenende, weil ich am Montag einen Test schreibe",
+      "Ich lerne am Wochenende, weil ich am Montag einen Test schreibe",
+      "Ja, weil ich am Montag einen Test schreibe"
+     ],
+     "bad": [
+      "Ja, ich lerne am Wochenende, weil ich schreibe am Montag einen Test"
+     ],
+     "spec": "drill weil 5"
+    },
+    {
+     "q": "Du fährst mit dem Rad? Ist das Auto in der Werkstatt?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ja, ich fahre mit dem Rad, weil das Auto in der Werkstatt ist",
+      "Ich fahre mit dem Rad, weil das Auto in der Werkstatt ist",
+      "Ja, weil das Auto in der Werkstatt ist"
+     ],
+     "bad": [
+      "Ja, ich fahre mit dem Rad, weil das Auto ist in der Werkstatt"
+     ],
+     "spec": "drill weil 6"
+    },
+    {
+     "q": "Du kochst heute nicht? Gehst du essen?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ja, ich koche heute nicht, weil ich essen gehe",
+      "Ich koche heute nicht, weil ich essen gehe",
+      "Ja, weil ich essen gehe"
+     ],
+     "bad": [
+      "Ja, ich koche heute nicht, weil ich gehe essen"
+     ],
+     "spec": "drill weil 7"
+    },
+    {
+     "q": "Du ziehst eine Jacke an? Ist es draußen kalt?",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ja, ich ziehe eine Jacke an, weil es draußen kalt ist",
+      "Ich ziehe eine Jacke an, weil es draußen kalt ist",
+      "Ja, weil es draußen kalt ist"
+     ],
+     "bad": [
+      "Ja, ich ziehe eine Jacke an, weil es ist draußen kalt"
+     ],
+     "spec": "drill weil 8"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "type": "type",
+   "title": "Training: Gut, dass …",
+   "instr": "Reagiere auf die gute Nachricht mit „Gut, dass …“.",
+   "commas": true,
+   "source": {
+    "chapter": 46,
+    "training": "Schade, dass …"
+   },
+   "items": [
+    {
+     "q": "Der Bus kommt pünktlich.",
+     "pre": "Gut,",
+     "end": ".",
+     "ok": [
+      "dass der Bus pünktlich kommt"
+     ],
+     "bad": [
+      "dass der Bus kommt pünktlich"
+     ],
+     "spec": "drill dass 1"
+    },
+    {
+     "q": "Du bist wieder gesund.",
+     "pre": "Gut,",
+     "end": ".",
+     "ok": [
+      "dass du wieder gesund bist"
+     ],
+     "bad": [
+      "dass du bist wieder gesund"
+     ],
+     "spec": "drill dass 2"
+    },
+    {
+     "q": "Die Sonne scheint wieder.",
+     "pre": "Gut,",
+     "end": ".",
+     "ok": [
+      "dass die Sonne wieder scheint"
+     ],
+     "bad": [
+      "dass die Sonne scheint wieder"
+     ],
+     "spec": "drill dass 3"
+    },
+    {
+     "q": "Lea ruft gleich zurück.",
+     "pre": "Gut,",
+     "end": ".",
+     "ok": [
+      "dass Lea gleich zurückruft"
+     ],
+     "bad": [
+      "dass Lea gleich ruft zurück"
+     ],
+     "spec": "drill dass 4 — separable"
+    },
+    {
+     "q": "Wir können morgen ausschlafen.",
+     "pre": "Gut,",
+     "end": ".",
+     "ok": [
+      "dass wir morgen ausschlafen können"
+     ],
+     "bad": [
+      "dass wir können morgen ausschlafen"
+     ],
+     "spec": "drill dass 5 — modal"
+    },
+    {
+     "q": "Ihr habt den Schlüssel gefunden.",
+     "pre": "Gut,",
+     "end": ".",
+     "ok": [
+      "dass ihr den Schlüssel gefunden habt"
+     ],
+     "bad": [
+      "dass ihr habt den Schlüssel gefunden"
+     ],
+     "spec": "drill dass 6 — Perfekt"
+    },
+    {
+     "q": "Er entschuldigt sich.",
+     "pre": "Gut,",
+     "end": ".",
+     "ok": [
+      "dass er sich entschuldigt"
+     ],
+     "bad": [
+      "dass er entschuldigt sich"
+     ],
+     "spec": "drill dass 7 — reflexive"
+    },
+    {
+     "q": "Sie muss heute nicht arbeiten.",
+     "pre": "Gut,",
+     "end": ".",
+     "ok": [
+      "dass sie heute nicht arbeiten muss"
+     ],
+     "bad": [
+      "dass sie muss heute nicht arbeiten"
+     ],
+     "spec": "drill dass 8 — modal + nicht"
+    },
+    {
+     "q": "Der Laden hat noch offen.",
+     "pre": "Gut,",
+     "end": ".",
+     "ok": [
+      "dass der Laden noch offen hat"
+     ],
+     "bad": [
+      "dass der Laden hat noch offen"
+     ],
+     "spec": "drill dass 9"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "type": "type",
+   "title": "Training: Ich freue mich, wenn …",
+   "instr": "Vielleicht passiert das. Sag, dass du dich dann freust: „Ich freue mich, wenn …“.",
+   "commas": true,
+   "source": {
+    "chapter": 46,
+    "training": "froh, wenn …"
+   },
+   "items": [
+    {
+     "q": "Vielleicht ruft Oma heute an.",
+     "pre": "Ich freue mich,",
+     "end": ".",
+     "ok": [
+      "wenn Oma heute anruft"
+     ],
+     "bad": [
+      "wenn Oma heute ruft an",
+      "wenn Oma ruft heute an"
+     ],
+     "spec": "drill wenn 1 — separable"
+    },
+    {
+     "q": "Vielleicht bekommen wir ein Geschenk.",
+     "pre": "Ich freue mich,",
+     "end": ".",
+     "ok": [
+      "wenn wir ein Geschenk bekommen"
+     ],
+     "bad": [
+      "wenn wir bekommen ein Geschenk"
+     ],
+     "spec": "drill wenn 2"
+    },
+    {
+     "q": "Vielleicht hat Pia am Freitag Zeit.",
+     "pre": "Ich freue mich,",
+     "end": ".",
+     "ok": [
+      "wenn Pia am Freitag Zeit hat"
+     ],
+     "bad": [
+      "wenn Pia hat am Freitag Zeit"
+     ],
+     "spec": "drill wenn 3"
+    },
+    {
+     "q": "Vielleicht schneit es morgen.",
+     "pre": "Ich freue mich,",
+     "end": ".",
+     "ok": [
+      "wenn es morgen schneit"
+     ],
+     "bad": [
+      "wenn schneit es morgen",
+      "wenn es schneit morgen"
+     ],
+     "spec": "drill wenn 4 — inversion undone"
+    },
+    {
+     "q": "Vielleicht kann Ali mitkommen.",
+     "pre": "Ich freue mich,",
+     "end": ".",
+     "ok": [
+      "wenn Ali mitkommen kann"
+     ],
+     "bad": [
+      "wenn Ali kann mitkommen"
+     ],
+     "spec": "drill wenn 5 — modal"
+    },
+    {
+     "q": "Vielleicht gewinnt unser Team.",
+     "pre": "Ich freue mich,",
+     "end": ".",
+     "ok": [
+      "wenn unser Team gewinnt"
+     ],
+     "bad": [
+      "wenn gewinnt unser Team"
+     ],
+     "spec": "drill wenn 6"
+    },
+    {
+     "q": "Vielleicht muss ich nicht so früh aufstehen.",
+     "pre": "Ich freue mich,",
+     "end": ".",
+     "ok": [
+      "wenn ich nicht so früh aufstehen muss"
+     ],
+     "bad": [
+      "wenn ich muss nicht so früh aufstehen"
+     ],
+     "spec": "drill wenn 7 — modal + separable infinitive"
+    },
+    {
+     "q": "Vielleicht kommt das Paket heute an.",
+     "pre": "Ich freue mich,",
+     "end": ".",
+     "ok": [
+      "wenn das Paket heute ankommt"
+     ],
+     "bad": [
+      "wenn das Paket heute kommt an"
+     ],
+     "spec": "drill wenn 8 — separable"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "type": "type",
+   "title": "Training: Wenn …, … ich auch.",
+   "instr": "Du machst mit! Beginne mit dem wenn-Satz. Im Hauptsatz kommt zuerst das Verb, dann „ich auch“ (bei trennbaren Verben steht die Vorsilbe wie mit- oder aus- ganz am Ende). Achtung: Verb, Verb.",
+   "commas": true,
+   "source": {
+    "chapter": 46,
+    "training": "Wenn-Satz vorn"
+   },
+   "items": [
+    {
+     "q": "Lina tanzt.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn Lina tanzt, tanze ich auch",
+      "Wenn Lina tanzt, dann tanze ich auch"
+     ],
+     "bad": [
+      "Wenn Lina tanzt, ich tanze auch"
+     ],
+     "spec": "drill Wenn vorn 1"
+    },
+    {
+     "q": "Die Kinder schwimmen im See.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn die Kinder im See schwimmen, schwimme ich auch",
+      "Wenn die Kinder im See schwimmen, dann schwimme ich auch"
+     ],
+     "bad": [
+      "Wenn die Kinder schwimmen im See, schwimme ich auch",
+      "Wenn die Kinder im See schwimmen, ich schwimme auch"
+     ],
+     "spec": "drill Wenn vorn 2"
+    },
+    {
+     "q": "Mein Bruder fährt ans Meer.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn mein Bruder ans Meer fährt, fahre ich auch",
+      "Wenn mein Bruder ans Meer fährt, dann fahre ich auch",
+      "Wenn mein Bruder ans Meer fährt, fahre ich auch ans Meer",
+      "Wenn mein Bruder ans Meer fährt, dann fahre ich auch ans Meer"
+     ],
+     "bad": [
+      "Wenn mein Bruder fährt ans Meer, fahre ich auch"
+     ],
+     "spec": "drill Wenn vorn 3"
+    },
+    {
+     "q": "Sie lacht.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn sie lacht, lache ich auch",
+      "Wenn sie lacht, dann lache ich auch"
+     ],
+     "bad": [
+      "Wenn sie lacht, ich lache auch"
+     ],
+     "spec": "drill Wenn vorn 4"
+    },
+    {
+     "q": "Die Nachbarn feiern.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn die Nachbarn feiern, feiere ich auch",
+      "Wenn die Nachbarn feiern, dann feiere ich auch"
+     ],
+     "bad": [
+      "Wenn die Nachbarn feiern, ich feiere auch"
+     ],
+     "spec": "drill Wenn vorn 5"
+    },
+    {
+     "q": "Er wartet.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn er wartet, warte ich auch",
+      "Wenn er wartet, dann warte ich auch"
+     ],
+     "bad": [
+      "Wenn er wartet, ich warte auch"
+     ],
+     "spec": "drill Wenn vorn 6"
+    },
+    {
+     "q": "Ihr kommt mit.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn ihr mitkommt, komme ich auch mit",
+      "Wenn ihr mitkommt, dann komme ich auch mit",
+      "Wenn ihr mitkommt, komme ich auch",
+      "Wenn ihr mitkommt, dann komme ich auch"
+     ],
+     "bad": [
+      "Wenn ihr kommt mit, komme ich auch mit",
+      "Wenn ihr mitkommt, ich komme auch mit"
+     ],
+     "spec": "drill Wenn vorn 7 — separable in both clauses"
+    },
+    {
+     "q": "Du steigst aus.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn du aussteigst, steige ich auch aus",
+      "Wenn du aussteigst, dann steige ich auch aus"
+     ],
+     "bad": [
+      "Wenn du steigst aus, steige ich auch aus",
+      "Wenn du aussteigst, aussteige ich auch"
+     ],
+     "spec": "drill Wenn vorn 8 — separable"
+    },
+    {
+     "q": "Meine Kollegin geht nach Hause.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn meine Kollegin nach Hause geht, gehe ich auch",
+      "Wenn meine Kollegin nach Hause geht, dann gehe ich auch",
+      "Wenn meine Kollegin nach Hause geht, gehe ich auch nach Hause",
+      "Wenn meine Kollegin nach Hause geht, dann gehe ich auch nach Hause"
+     ],
+     "bad": [
+      "Wenn meine Kollegin geht nach Hause, gehe ich auch"
+     ],
+     "spec": "drill Wenn vorn 9"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "weil, dass, wenn – laut gesagt",
+  "intro": "Lies den Impuls, sag den ganzen Satz laut und deck dann die Lösung auf. Bei den wenn-Karten zeigt „Mit dann“ die zweite Variante.",
+  "altLabel": "Mit dann",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "umbrella",
+      "Du nimmst den Schirm mit?"
+     ],
+     [
+      "x",
+      "cloud-rain",
+      "Regnet es gleich?"
+     ]
+    ],
+    "say": "Ja, ich nehme den Schirm mit, {e:weil} es gleich {v:regnet}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "bed",
+      "Du bleibst im Bett?"
+     ],
+     [
+      "x",
+      "thermometer",
+      "Hast du Fieber?"
+     ]
+    ],
+    "say": "Ja, ich bleibe im Bett, {e:weil} ich Fieber {v:habe}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "party-popper",
+      "Du kommst nicht zur Party?"
+     ],
+     [
+      "x",
+      "briefcase",
+      "Musst du arbeiten?"
+     ]
+    ],
+    "say": "Ja, ich komme nicht zur Party, {e:weil} ich {t:arbeiten} {v:muss}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "salad",
+      "Du isst kein Fleisch?"
+     ],
+     [
+      "x",
+      "leaf",
+      "Bist du Vegetarier?"
+     ]
+    ],
+    "say": "Ja, ich esse kein Fleisch, {e:weil} ich Vegetarier {v:bin}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "footprints",
+      "Du gehst zu Fuß?"
+     ],
+     [
+      "x",
+      "bike",
+      "Ist dein Fahrrad kaputt?"
+     ]
+    ],
+    "say": "Ja, ich gehe zu Fuß, {e:weil} mein Fahrrad kaputt {v:ist}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "app-window",
+      "Du machst das Fenster zu?"
+     ],
+     [
+      "x",
+      "volume-2",
+      "Ist es zu laut?"
+     ]
+    ],
+    "say": "Ja, ich mache das Fenster zu, {e:weil} es zu laut {v:ist}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "laugh",
+      "Du lachst?"
+     ],
+     [
+      "x",
+      "clapperboard",
+      "Ist der Film lustig?"
+     ]
+    ],
+    "say": "Ja, ich lache, {e:weil} der Film lustig {v:ist}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "flower",
+      "Du kaufst Blumen?"
+     ],
+     [
+      "x",
+      "cake",
+      "Hat deine Mutter Geburtstag?"
+     ]
+    ],
+    "say": "Ja, ich kaufe Blumen, {e:weil} meine Mutter Geburtstag {v:hat}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "coffee",
+      "Das Café ist heute zu."
+     ],
+     [
+      "b",
+      "",
+      "Schade, dass …"
+     ]
+    ],
+    "say": "Schade, {e:dass} das Café heute zu {v:ist}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "user-round",
+      "Tom kann nicht kommen."
+     ],
+     [
+      "b",
+      "",
+      "Schade, dass …"
+     ]
+    ],
+    "say": "Schade, {e:dass} Tom nicht {t:kommen} {v:kann}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "palmtree",
+      "Der Urlaub ist vorbei."
+     ],
+     [
+      "b",
+      "",
+      "Schade, dass …"
+     ]
+    ],
+    "say": "Schade, {e:dass} der Urlaub vorbei {v:ist}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "ticket",
+      "Es gibt keine Karten mehr."
+     ],
+     [
+      "b",
+      "",
+      "Schade, dass …"
+     ]
+    ],
+    "say": "Schade, {e:dass} es keine Karten mehr {v:gibt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "train-front",
+      "Der Zug fällt aus."
+     ],
+     [
+      "b",
+      "",
+      "Schade, dass …"
+     ]
+    ],
+    "say": "Schade, {e:dass} der Zug {v:ausfällt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "truck",
+      "Mia zieht nach Hamburg."
+     ],
+     [
+      "b",
+      "",
+      "Schade, dass …"
+     ]
+    ],
+    "say": "Schade, {e:dass} Mia nach Hamburg {v:zieht}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "clock",
+      "Du hast keine Zeit."
+     ],
+     [
+      "b",
+      "",
+      "Schade, dass …"
+     ]
+    ],
+    "say": "Schade, {e:dass} du keine Zeit {v:hast}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "door-open",
+      "Wir müssen schon gehen."
+     ],
+     [
+      "b",
+      "",
+      "Schade, dass …"
+     ]
+    ],
+    "say": "Schade, {e:dass} wir schon {t:gehen} {v:müssen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "music",
+      "Sie hat das Konzert verpasst."
+     ],
+     [
+      "b",
+      "",
+      "Schade, dass …"
+     ]
+    ],
+    "say": "Schade, {e:dass} sie das Konzert {t:verpasst} {v:hat}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "circle-help",
+      "Kommt Lisa heute?"
+     ],
+     [
+      "ok",
+      "",
+      "Ich bin glücklich, wenn …"
+     ]
+    ],
+    "say": "Ich bin glücklich, {e:wenn} Lisa heute {v:kommt}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "graduation-cap",
+      "Bestehe ich die Prüfung?"
+     ],
+     [
+      "ok",
+      "",
+      "Ich bin glücklich, wenn …"
+     ]
+    ],
+    "say": "Ich bin glücklich, {e:wenn} ich die Prüfung {v:bestehe}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "cake-slice",
+      "Ist der Kuchen lecker?"
+     ],
+     [
+      "ok",
+      "",
+      "Ich bin glücklich, wenn …"
+     ]
+    ],
+    "say": "Ich bin glücklich, {e:wenn} der Kuchen lecker {v:ist}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "calendar",
+      "Haben wir am Freitag frei?"
+     ],
+     [
+      "ok",
+      "",
+      "Ich bin glücklich, wenn …"
+     ]
+    ],
+    "say": "Ich bin glücklich, {e:wenn} wir am Freitag frei {v:haben}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "phone",
+      "Ruft er zurück?"
+     ],
+     [
+      "ok",
+      "",
+      "Ich bin glücklich, wenn …"
+     ]
+    ],
+    "say": "Ich bin glücklich, {e:wenn} er {v:zurückruft}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "log-out",
+      "Kann ich heute früher gehen?"
+     ],
+     [
+      "ok",
+      "",
+      "Ich bin glücklich, wenn …"
+     ]
+    ],
+    "say": "Ich bin glücklich, {e:wenn} ich heute früher {t:gehen} {v:kann}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "sun",
+      "Scheint morgen die Sonne?"
+     ],
+     [
+      "ok",
+      "",
+      "Ich bin glücklich, wenn …"
+     ]
+    ],
+    "say": "Ich bin glücklich, {e:wenn} morgen die Sonne {v:scheint}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "house",
+      "Wird die Wohnung bald fertig?"
+     ],
+     [
+      "ok",
+      "",
+      "Ich bin glücklich, wenn …"
+     ]
+    ],
+    "say": "Ich bin glücklich, {e:wenn} die Wohnung bald fertig {v:wird}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "calendar",
+      "Zeit haben"
+     ],
+     [
+      "x",
+      "house",
+      "dich besuchen"
+     ]
+    ],
+    "say": "{e:Wenn} ich Zeit {v:habe}, {v:besuche} ich dich.",
+    "alt": "{e:Wenn} ich Zeit {v:habe}, {e:dann} {v:besuche} ich dich."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "moon",
+      "müde sein"
+     ],
+     [
+      "x",
+      "coffee",
+      "Kaffee trinken"
+     ]
+    ],
+    "say": "{e:Wenn} ich müde {v:bin}, {v:trinke} ich Kaffee.",
+    "alt": "{e:Wenn} ich müde {v:bin}, {e:dann} {v:trinke} ich Kaffee."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "cloud-rain",
+      "es regnet"
+     ],
+     [
+      "x",
+      "house",
+      "zu Hause bleiben"
+     ]
+    ],
+    "say": "{e:Wenn} es {v:regnet}, {v:bleibe} ich zu Hause.",
+    "alt": "{e:Wenn} es {v:regnet}, {e:dann} {v:bleibe} ich zu Hause."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "utensils",
+      "Hunger haben"
+     ],
+     [
+      "x",
+      "cooking-pot",
+      "etwas kochen"
+     ]
+    ],
+    "say": "{e:Wenn} ich Hunger {v:habe}, {v:koche} ich etwas.",
+    "alt": "{e:Wenn} ich Hunger {v:habe}, {e:dann} {v:koche} ich etwas."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "clapperboard",
+      "der Film · langweilig sein"
+     ],
+     [
+      "x",
+      "bed",
+      "einschlafen"
+     ]
+    ],
+    "say": "{e:Wenn} der Film langweilig {v:ist}, {v:schlafe} ich {t:ein}.",
+    "alt": "{e:Wenn} der Film langweilig {v:ist}, {e:dann} {v:schlafe} ich {t:ein}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "wallet",
+      "Geld haben"
+     ],
+     [
+      "x",
+      "plane",
+      "nach Japan fliegen"
+     ]
+    ],
+    "say": "{e:Wenn} ich Geld {v:habe}, {v:fliege} ich nach Japan.",
+    "alt": "{e:Wenn} ich Geld {v:habe}, {e:dann} {v:fliege} ich nach Japan."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "thermometer",
+      "krank sein"
+     ],
+     [
+      "x",
+      "stethoscope",
+      "zum Arzt gehen"
+     ]
+    ],
+    "say": "{e:Wenn} ich krank {v:bin}, {v:gehe} ich zum Arzt.",
+    "alt": "{e:Wenn} ich krank {v:bin}, {e:dann} {v:gehe} ich zum Arzt."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "alarm-clock",
+      "der Wecker · klingeln"
+     ],
+     [
+      "x",
+      "sunrise",
+      "sofort aufstehen"
+     ]
+    ],
+    "say": "{e:Wenn} der Wecker {v:klingelt}, {v:stehe} ich sofort {t:auf}.",
+    "alt": "{e:Wenn} der Wecker {v:klingelt}, {e:dann} {v:stehe} ich sofort {t:auf}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "users",
+      "meine Freunde · kommen"
+     ],
+     [
+      "x",
+      "guitar",
+      "wir · Musik machen"
+     ]
+    ],
+    "say": "{e:Wenn} meine Freunde {v:kommen}, {v:machen} wir Musik.",
+    "alt": "{e:Wenn} meine Freunde {v:kommen}, {e:dann} {v:machen} wir Musik."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 46,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8",
+   "e9",
+   "e10",
+   "e11"
+  ]
+ }
+}

@@ -1,0 +1,2872 @@
+{
+ "chapter": 17,
+ "lamps": [
+  [
+   "maskulin",
+   "der",
+   "den"
+  ],
+  [
+   "neutral",
+   "das",
+   "das"
+  ],
+  [
+   "feminin",
+   "die",
+   "die"
+  ],
+  [
+   "Plural",
+   "die",
+   "die"
+  ]
+ ],
+ "cards": {
+  "merkTitle": "Merksatz",
+  "merk": "Akkusativ? Schau nur auf maskulin: der → {a:den}, ein → {a:einen}, kein → {a:keinen}, mein → {a:meinen}.",
+  "nur": "nur maskulin: der → {a:den}",
+  "ein": "ein → {a:einen} · kein → {a:keinen} · mein → {a:meinen}",
+  "wer": "Wer? → {n:Subjekt} (Person)",
+  "wen": "Wen? → {a:Objekt} (Person)",
+  "was": "Was? → Sache"
+ },
+ "names": {
+  "dog": {
+   "n": "der Hund",
+   "a": "den Hund"
+  },
+  "ball": {
+   "n": "der Ball",
+   "a": "den Ball"
+  },
+  "cat": {
+   "n": "die Katze",
+   "a": "die Katze"
+  }
+ },
+ "why": {
+  "v_2": "Das Verb steht auf Position 2.",
+  "two_n": "Zweimal Nominativ – wer jagt hier wen? Nur einer ist das Subjekt.",
+  "no_n": "Kein Nominativ – wer jagt denn? Ein Tier braucht der oder die.",
+  "same": "Ein Tier jagt sich nicht selbst.",
+  "folge": "Dein Satz sagt: {n} jagt {a}. Schau auf die Artikel!",
+  "form": "Maskulin im Akkusativ: der → den. Das und die bleiben gleich.",
+  "caps": "Fast! Schau auf die großen und kleinen Buchstaben.",
+  "type": "Schau auf das Nomen: maskulin, neutral, feminin oder Plural?",
+  "first": "Fang mit dem großen Wort an – so steht es in der Aufgabe."
+ },
+ "parts": {
+  "regie": "Bau den Satz. Die Tiere machen genau, was dein Satz sagt!",
+  "choice": "Ergänze den Artikel im Akkusativ: den, das oder die.",
+  "type": "Antworte mit Doch. Schreib nur Artikel und Nomen."
+ },
+ "practice": [
+  {
+   "part": "regie",
+   "kind": "regie",
+   "src": "film",
+   "cue": "Lass den Hund den Ball jagen!",
+   "want": [
+    "dog",
+    "ball"
+   ],
+   "slots": 3,
+   "tiles": [
+    {
+     "w": "der Hund",
+     "who": "dog",
+     "c": "n"
+    },
+    {
+     "w": "den Hund",
+     "who": "dog",
+     "c": "a"
+    },
+    {
+     "w": "der Ball",
+     "who": "ball",
+     "c": "n"
+    },
+    {
+     "w": "den Ball",
+     "who": "ball",
+     "c": "a"
+    },
+    {
+     "w": "jagt",
+     "v": 1
+    }
+   ],
+   "ok": [
+    "Der Hund jagt den Ball"
+   ]
+  },
+  {
+   "part": "regie",
+   "kind": "regie",
+   "src": "film",
+   "cue": "Lass die Katze den Hund jagen!",
+   "want": [
+    "cat",
+    "dog"
+   ],
+   "slots": 3,
+   "tiles": [
+    {
+     "w": "die Katze",
+     "who": "cat",
+     "c": "?"
+    },
+    {
+     "w": "der Hund",
+     "who": "dog",
+     "c": "n"
+    },
+    {
+     "w": "den Hund",
+     "who": "dog",
+     "c": "a"
+    },
+    {
+     "w": "jagt",
+     "v": 1
+    }
+   ],
+   "ok": [
+    "Die Katze jagt den Hund"
+   ]
+  },
+  {
+   "part": "regie",
+   "kind": "regie",
+   "src": "film",
+   "cue": "Lass den Hund die Katze jagen – aber fang mit „Die Katze“ an!",
+   "want": [
+    "dog",
+    "cat"
+   ],
+   "slots": 3,
+   "first": 0,
+   "tiles": [
+    {
+     "w": "Die Katze",
+     "who": "cat",
+     "c": "?"
+    },
+    {
+     "w": "der Hund",
+     "who": "dog",
+     "c": "n"
+    },
+    {
+     "w": "den Hund",
+     "who": "dog",
+     "c": "a"
+    },
+    {
+     "w": "jagt",
+     "v": 1
+    }
+   ],
+   "ok": [
+    "Die Katze jagt der Hund"
+   ]
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.1",
+   "thing": "schlafsack",
+   "q": "Max packt ___ Schlafsack ein. (der)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 0,
+   "why": {
+    "1": "das passt zu neutralen Nomen. Schlafsack ist maskulin: der → den.",
+    "2": "die passt zu feminin und Plural. Schlafsack ist maskulin: der → den."
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.1",
+   "thing": "zelt",
+   "q": "Max packt ___ Zelt ein. (das)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 1,
+   "why": {
+    "0": "Nur maskulin wird zu den. Zelt ist neutral: das bleibt das.",
+    "2": "Zelt ist neutral: das bleibt das."
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.1",
+   "thing": "taschenlampe",
+   "q": "Er nimmt auch ___ Taschenlampe mit. (die)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 2,
+   "why": {
+    "0": "Nur maskulin wird zu den. Taschenlampe ist feminin: die bleibt die.",
+    "1": "Taschenlampe ist feminin: die bleibt die."
+   }
+  },
+  {
+   "part": "choice",
+   "kind": "choice",
+   "src": "u2.2",
+   "thing": "schuhe",
+   "q": "Dann packt er ___ Wanderschuhe ein. (Pl.)",
+   "options": [
+    "den",
+    "das",
+    "die"
+   ],
+   "right": 2,
+   "why": {
+    "0": "Plural: die bleibt die – auch im Akkusativ.",
+    "1": "Plural: die bleibt die."
+   }
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.1",
+   "ask": "p03",
+   "pre": "Doch, ich habe",
+   "ok": [
+    "einen Kalender"
+   ],
+   "end": ".",
+   "chips": [
+    "ein",
+    "einen",
+    "eine",
+    "Kalender"
+   ],
+   "bad": {
+    "ein Kalender": "Kalender ist maskulin: ein → einen.",
+    "keinen Kalender": "Doch heißt: Ich habe einen! Ohne kein."
+   },
+   "hint": "maskulin: ein → {a:einen}"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.3",
+   "ask": "p04",
+   "pre": "Doch, ich habe",
+   "ok": [
+    "eine Brille"
+   ],
+   "end": ".",
+   "chips": [
+    "ein",
+    "einen",
+    "eine",
+    "Brille"
+   ],
+   "bad": {
+    "einen Brille": "Brille ist feminin: eine bleibt eine.",
+    "ein Brille": "Brille ist feminin: eine Brille."
+   },
+   "hint": "feminin: {a:eine} bleibt eine"
+  },
+  {
+   "part": "type",
+   "kind": "type",
+   "src": "t1.7",
+   "ask": "p05",
+   "pre": "Doch, ich habe",
+   "ok": [
+    "ein Wörterbuch"
+   ],
+   "end": ".",
+   "chips": [
+    "ein",
+    "einen",
+    "eine",
+    "Wörterbuch"
+   ],
+   "bad": {
+    "einen Wörterbuch": "Wörterbuch ist neutral: ein bleibt ein.",
+    "eine Wörterbuch": "Wörterbuch ist neutral: ein Wörterbuch."
+   },
+   "hint": "neutral: {a:ein} bleibt ein"
+  }
+ ],
+ "level": "A1",
+ "title": "Wer jagt wen?",
+ "start": {
+  "title": "Wer jagt wen?",
+  "text": "Was ist der Akkusativ, wo brauchst du ihn, und wie zeigt der Artikel, wer was macht? Mit Tipps, typischen Fehlern und einem Bonus. Danach lässt du die Tiere spielen."
+ },
+ "lines": {
+  "e01": {
+   "who": "elisa",
+   "text": "Hallo und herzlich willkommen! Heute geht es um den Akkusativ. Das klingt schwierig, aber du benutzt ihn schon jeden Tag.",
+   "audio": "audio/e01.mp3",
+   "hash": "2292c57cf6105a10"
+  },
+  "e02": {
+   "who": "elisa",
+   "text": "Denk an deinen Alltag. Im Café sagst du: Ich nehme einen Kaffee. Zu Hause rufst du: Ich suche den Schlüssel! Und bei Freunden fragst du: Habt ihr einen Hund?",
+   "audio": "audio/e02.mp3",
+   "hash": "4171207d54b57f01"
+  },
+  "e03": {
+   "who": "elisa",
+   "text": "In allen drei Sätzen macht jemand etwas. Und etwas bekommt die Aktion ab: der Kaffee, der Schlüssel, der Hund. Das ist das Objekt, und das Objekt steht im Akkusativ.",
+   "audio": "audio/e03.mp3",
+   "hash": "821857016d6711d2"
+  },
+  "e04": {
+   "who": "elisa",
+   "text": "Heute lernst du, wie du den Akkusativ erkennst, und warum er so praktisch ist. Max zeigt es dir, auf seiner Wiese.",
+   "audio": "audio/e04.mp3",
+   "hash": "7d13a6f2e19dda5e"
+  },
+  "e05": {
+   "who": "elisa",
+   "text": "Max spielt auf der Wiese. Und da kommt ein Hund!",
+   "audio": "audio/e05.mp3",
+   "hash": "adf4c316f01cb394"
+  },
+  "m01": {
+   "who": "max",
+   "text": "Oh! Ich sehe {a:den Hund}!",
+   "audio": "audio/m01.mp3",
+   "hash": "083720532d4e538c"
+  },
+  "e06": {
+   "who": "elisa",
+   "text": "{n:Max} sieht {a:den Hund}. Wer sieht? Max. Max ist das Subjekt, er steht im Nominativ. Er bekommt einen gelben Ring.",
+   "audio": "audio/e06.mp3",
+   "hash": "a4dfdf1d2739567f"
+  },
+  "e07": {
+   "who": "elisa",
+   "text": "Und wen sieht Max? Den Hund. Der Hund ist das Objekt, er steht im Akkusativ, mit einem türkisen Ring. Und hör genau hin: nicht der Hund, sondern {a:den Hund}.",
+   "audio": "audio/e07.mp3",
+   "hash": "3a64f0353b6e1314"
+  },
+  "e08": {
+   "who": "elisa",
+   "text": "Jetzt kommt die gute Nachricht: Im Akkusativ ändert sich nur ein einziger Artikel, und zwar der von maskulinen Nomen.",
+   "audio": "audio/e08.mp3",
+   "hash": "0f2bdb942c4f2bee"
+  },
+  "m02": {
+   "who": "max",
+   "text": "Ich sehe {a:den Hund} …",
+   "audio": "audio/m02.mp3",
+   "hash": "1bfd48d75520cae9"
+  },
+  "m03": {
+   "who": "max",
+   "text": "… {a:das Lamm} …",
+   "audio": "audio/m03.mp3",
+   "hash": "795ba1b58f961b55"
+  },
+  "m04": {
+   "who": "max",
+   "text": "… {a:die Katze} …",
+   "audio": "audio/m04.mp3",
+   "hash": "7bb6a0a0d712e867"
+  },
+  "m05": {
+   "who": "max",
+   "text": "… und {a:die Vögel}!",
+   "audio": "audio/m05.mp3",
+   "hash": "11b0bb1bad5d8942"
+  },
+  "e09": {
+   "who": "elisa",
+   "text": "Aus der wird {a:den}. Aber das bleibt das, die bleibt die, und auch im Plural bleibt die.",
+   "audio": "audio/e09.mp3",
+   "hash": "e7f0ea8c5c49c947"
+  },
+  "e10": {
+   "who": "elisa",
+   "text": "Andere Wörter machen es genauso: Aus ein wird {a:einen}, aus kein wird {a:keinen}, und aus mein wird {a:meinen}. Immer nur bei maskulinen Nomen.",
+   "audio": "audio/e10.mp3",
+   "hash": "51bb0a4963ce2567"
+  },
+  "e11": {
+   "who": "elisa",
+   "text": "Zum Beispiel: Ich habe {a:einen Bruder}. Ich habe {a:keinen Hund}. Ich suche {a:meinen Schlüssel}.",
+   "audio": "audio/e11.mp3",
+   "hash": "e777dcd4f05175be"
+  },
+  "m06": {
+   "who": "max",
+   "text": "Hol den Ball!",
+   "audio": "audio/m06.mp3",
+   "hash": "e93c5e74ac578730"
+  },
+  "e12": {
+   "who": "elisa",
+   "text": "{n:Der Hund} jagt {a:den Ball}.",
+   "audio": "audio/e12.mp3",
+   "hash": "97e19fa2e5153b71"
+  },
+  "e13": {
+   "who": "elisa",
+   "text": "Im Deutschen kann das Objekt auch vorne stehen: {a:Den Ball} jagt {n:der Hund}. Wer jagt? Immer noch der Hund! Der Artikel den zeigt: Der Ball ist das Objekt.",
+   "audio": "audio/e13.mp3",
+   "hash": "aacc77d80ce321ca"
+  },
+  "e14": {
+   "who": "elisa",
+   "text": "Aber jetzt tauschen wir die Artikel: {n:Der Ball} jagt {a:den Hund}!",
+   "audio": "audio/e14.mp3",
+   "hash": "dde034d409a07a4f"
+  },
+  "m07": {
+   "who": "max",
+   "text": "Hahaha! Der Ball jagt den Hund!",
+   "audio": "audio/m07.mp3",
+   "hash": "dd8d3ac3857e5d70"
+  },
+  "e15": {
+   "who": "elisa",
+   "text": "Bei maskulinen Nomen zeigt also der Artikel, wer was macht – nicht die Position im Satz. Darum ist der Akkusativ so wichtig.",
+   "audio": "audio/e15.mp3",
+   "hash": "6d0b5418c9ab4184"
+  },
+  "e16": {
+   "who": "elisa",
+   "text": "Wie findest du das Objekt? Mit einer Frage. Bei Personen und Tieren fragst du: Wer? Das ist das Subjekt. Und: Wen? Das ist das Objekt.",
+   "audio": "audio/e16.mp3",
+   "hash": "f6a9d3380b9555eb"
+  },
+  "m08": {
+   "who": "max",
+   "text": "Wen sieht der Hund? Mich!",
+   "audio": "audio/m08.mp3",
+   "hash": "dfd6d3698ed854a3"
+  },
+  "e17": {
+   "who": "elisa",
+   "text": "Bei Sachen fragst du immer gleich: Was? Frag mal Max.",
+   "audio": "audio/e17.mp3",
+   "hash": "14fc032b33ffefd1"
+  },
+  "m09": {
+   "who": "max",
+   "text": "Was hat der Hund? {a:Den Ball}!",
+   "audio": "audio/m09.mp3",
+   "hash": "69b90103f72c557f"
+  },
+  "e18": {
+   "who": "elisa",
+   "text": "Der Ball ist eine Sache, also fragst du: Was? Und der Artikel den zeigt dir: Akkusativ.",
+   "audio": "audio/e18.mp3",
+   "hash": "74f7dd9c37e16039"
+  },
+  "e19": {
+   "who": "elisa",
+   "text": "Fassen wir zusammen. Erstens: Das Objekt steht im Akkusativ. Zweitens: Nur maskuline Artikel ändern sich: der wird den, ein wird einen. Drittens: Der Artikel zeigt, wer was macht, nicht die Position. Und viertens: Lern jedes Nomen mit seinem Artikel.",
+   "audio": "audio/e19.mp3",
+   "hash": "7755919d107ccfbd"
+  },
+  "e20": {
+   "who": "elisa",
+   "text": "Und denk an den Anfang: Ich nehme einen Kaffee. Ich suche den Schlüssel. Jetzt hörst du den Akkusativ überall!",
+   "audio": "audio/e20.mp3",
+   "hash": "f05905a52d942910"
+  },
+  "t01": {
+   "who": "elisa",
+   "text": "Ein Trick zum Merken: Hör auf das n! Maskulin im Akkusativ endet der Artikel auf n: den, einen, keinen, meinen. Alle anderen Artikel bleiben, wie sie sind.",
+   "audio": "audio/t01.mp3",
+   "hash": "ed0130af6634de2e"
+  },
+  "m11": {
+   "who": "max",
+   "text": "Ich rufe {a:den Hund}!",
+   "audio": "audio/m11.mp3",
+   "hash": "036d898f9ac00451"
+  },
+  "e21": {
+   "who": "elisa",
+   "text": "Max ruft den Hund. Hund ist maskulin, also: den Hund.",
+   "audio": "audio/e21.mp3",
+   "hash": "d107aa689a19901c"
+  },
+  "m12": {
+   "who": "max",
+   "text": "Und ich suche {a:die Katze}.",
+   "audio": "audio/m12.mp3",
+   "hash": "ee3fecd2309851da"
+  },
+  "e22": {
+   "who": "elisa",
+   "text": "Die Katze ist feminin. Der Artikel bleibt: die Katze.",
+   "audio": "audio/e22.mp3",
+   "hash": "da5990945b3c0a99"
+  },
+  "m13": {
+   "who": "max",
+   "text": "Jetzt werfe ich {a:den Ball}!",
+   "audio": "audio/m13.mp3",
+   "hash": "3be6c43b470383b7"
+  },
+  "e23": {
+   "who": "elisa",
+   "text": "Und der Ball? Maskulin, also: den Ball. Schau, der Hund rennt hinterher!",
+   "audio": "audio/e23.mp3",
+   "hash": "2902c7ec0da1bdbb"
+  },
+  "t02": {
+   "who": "elisa",
+   "text": "Darum ein wichtiger Tipp: Lern jedes Nomen mit seinem Artikel. Also der Hund, nicht nur Hund. Dann weißt du sofort: Aus der wird den.",
+   "audio": "audio/t02.mp3",
+   "hash": "f15616ee08bd6391"
+  },
+  "t03": {
+   "who": "elisa",
+   "text": "Zwei typische Fehler. Ich habe ein Hund? Nein! Hund ist maskulin, also: Ich habe einen Hund. Und: Ich sehe der Ball? Nein: Ich sehe den Ball!",
+   "audio": "audio/t03.mp3",
+   "hash": "4c116b09c8e7e033"
+  },
+  "m10": {
+   "who": "max",
+   "text": "Ich habe {a:einen Hund}!",
+   "audio": "audio/m10.mp3",
+   "hash": "b81a8dc644aca95c"
+  },
+  "t04": {
+   "who": "elisa",
+   "text": "Und hier ein Bonus-Tipp: Nach es gibt steht immer der Akkusativ. Im Dorf gibt es einen Bäcker, einen Bach und einen Hund. Aber keinen Elefanten!",
+   "audio": "audio/t04.mp3",
+   "hash": "a87f9658bacd2374"
+  },
+  "t05": {
+   "who": "elisa",
+   "text": "Jetzt bist du dran! Tippe auf Mitspielen und lass die Tiere spielen. Unten im Kapitel findest du bei Üben noch mehr Aufgaben, und mit Neu bekommst du immer neue Sätze. Im Wörterbuch kannst du jedes Nomen mit seinem Artikel als Karte lernen.",
+   "audio": "audio/t05.mp3",
+   "hash": "26ab161f1aa046a8"
+  },
+  "p01": {
+   "who": "max",
+   "text": "Jetzt du! Die Tiere machen genau, was dein Satz sagt.",
+   "audio": "audio/p01.mp3",
+   "hash": "c0030c97df547368"
+  },
+  "p02": {
+   "who": "max",
+   "text": "Ich packe meinen Rucksack. Hilfst du mir?",
+   "audio": "audio/p02.mp3",
+   "hash": "015a723df0e47778"
+  },
+  "p03": {
+   "who": "max",
+   "text": "Hast du keinen Kalender?",
+   "audio": "audio/p03.mp3",
+   "hash": "05001c053c78357a"
+  },
+  "p04": {
+   "who": "max",
+   "text": "Hast du keine Brille?",
+   "audio": "audio/p04.mp3",
+   "hash": "79e7cad3b2b4506e"
+  },
+  "p05": {
+   "who": "max",
+   "text": "Hast du kein Wörterbuch?",
+   "audio": "audio/p05.mp3",
+   "hash": "40710f863e3fc2da"
+  },
+  "p06": {
+   "who": "max",
+   "text": "Danke! Das war super!",
+   "audio": "audio/p06.mp3",
+   "hash": "ece90008df5fcbab"
+  },
+  "r01": {
+   "who": "max",
+   "text": "Super!",
+   "audio": "audio/r01.mp3",
+   "hash": "07dc6ac8262f1d3b"
+  },
+  "r02": {
+   "who": "max",
+   "text": "Genau!",
+   "audio": "audio/r02.mp3",
+   "hash": "2e168802900fc55c"
+  },
+  "r03": {
+   "who": "max",
+   "text": "Ha! Das ist lustig – aber falsch!",
+   "audio": "audio/r03.mp3",
+   "hash": "db9a32e1528ccbb1"
+  },
+  "r04": {
+   "who": "max",
+   "text": "Hm?",
+   "audio": "audio/r04.mp3",
+   "hash": "593f572d8f2a57d1"
+  }
+ },
+ "strips": {
+  "s1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "sehe",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "s2": [
+   [
+    "Max",
+    "n"
+   ],
+   [
+    "sieht",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "s3": [
+   [
+    "Der Hund",
+    "n",
+    "hund"
+   ],
+   [
+    "jagt",
+    "v"
+   ],
+   [
+    "den Ball",
+    "a",
+    "ball"
+   ]
+  ],
+  "s4": [
+   [
+    "Den Ball",
+    "a",
+    "ball"
+   ],
+   [
+    "jagt",
+    "v"
+   ],
+   [
+    "der Hund",
+    "n",
+    "hund"
+   ]
+  ],
+  "s5": [
+   [
+    "Der Ball",
+    "n",
+    "ball"
+   ],
+   [
+    "jagt",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "s6": [
+   [
+    "Wen",
+    "a"
+   ],
+   [
+    "sieht",
+    "v"
+   ],
+   [
+    "der Hund",
+    "n",
+    "hund"
+   ]
+  ],
+  "s7": [
+   [
+    "Was",
+    "a"
+   ],
+   [
+    "hat",
+    "v"
+   ],
+   [
+    "der Hund",
+    "n",
+    "hund"
+   ]
+  ],
+  "ik1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "nehme",
+    "v"
+   ],
+   [
+    "einen Kaffee",
+    "a",
+    "kaffee"
+   ]
+  ],
+  "x1": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "rufe",
+    "v"
+   ],
+   [
+    "den Hund",
+    "a",
+    "hund"
+   ]
+  ],
+  "x2": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "suche",
+    "v"
+   ],
+   [
+    "die Katze",
+    "a",
+    "katze"
+   ]
+  ],
+  "x3": [
+   [
+    "Jetzt",
+    "x"
+   ],
+   [
+    "werfe",
+    "v"
+   ],
+   [
+    "ich",
+    "n"
+   ],
+   [
+    "den Ball",
+    "a",
+    "ball"
+   ]
+  ],
+  "x4": [
+   [
+    "Ich",
+    "n"
+   ],
+   [
+    "habe",
+    "v"
+   ],
+   [
+    "einen Hund",
+    "a",
+    "hund"
+   ]
+  ]
+ },
+ "boards": {
+  "e01": {
+   "title": "Heute: der Akkusativ",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Akkusativ",
+       "c": "a",
+       "at": "Akkusativ"
+      },
+      {
+       "t": "jeden Tag",
+       "at": "jeden Tag"
+      }
+     ]
+    }
+   ]
+  },
+  "e02": {
+   "title": "Akkusativ im Alltag",
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "kaffee",
+       "t": "Ich nehme {a:einen Kaffee}.",
+       "at": "Im Café"
+      },
+      {
+       "pic": "schluessel",
+       "t": "Ich suche {a:den Schlüssel}!",
+       "at": "Zu Hause"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "items": [
+    {
+     "strip": "ik1",
+     "steps": [
+      {
+       "at": "macht jemand",
+       "mark": "Ich",
+       "label": "macht etwas"
+      },
+      {
+       "at": "bekommt",
+       "mark": "kaffee",
+       "label": "Objekt · Akkusativ"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "erkennen",
+       "at": "erkennst"
+      },
+      {
+       "t": "praktisch",
+       "at": "praktisch"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "items": [
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "Wer sieht",
+       "mark": "Max",
+       "label": "Wer? · Subjekt"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "items": [
+    {
+     "strip": "s2",
+     "steps": [
+      {
+       "at": "Wer sieht",
+       "mark": "Max",
+       "label": "Subjekt"
+      },
+      {
+       "at": "wen sieht",
+       "mark": "hund",
+       "label": "Wen? · Objekt"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "der Hund → {a:den Hund}",
+       "at": "nicht der Hund"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "Akkusativ: nur maskulin",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "der",
+        "→ {a:den}"
+       ],
+       "at": "der wird"
+      },
+      {
+       "c": [
+        "das",
+        "bleibt das"
+       ],
+       "at": "das bleibt"
+      },
+      {
+       "c": [
+        "die",
+        "bleibt die"
+       ],
+       "at": "die bleibt"
+      },
+      {
+       "c": [
+        "die (Plural)",
+        "bleibt die"
+       ],
+       "at": "Plural"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "Genauso",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ein",
+        "→ {a:einen}"
+       ],
+       "at": "ein wird"
+      },
+      {
+       "c": [
+        "kein",
+        "→ {a:keinen}"
+       ],
+       "at": "kein wird"
+      },
+      {
+       "c": [
+        "mein",
+        "→ {a:meinen}"
+       ],
+       "at": "mein wird"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Ich habe {a:einen Bruder}.",
+       "at": "einen Bruder"
+      },
+      {
+       "t": "Ich habe {a:keinen Hund}.",
+       "at": "keinen Hund"
+      },
+      {
+       "t": "Ich suche {a:meinen Schlüssel}.",
+       "at": "meinen Schlüssel"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "items": [
+    {
+     "strip": "s3",
+     "steps": [
+      {
+       "at": "Hund",
+       "mark": "hund",
+       "label": "Subjekt"
+      },
+      {
+       "at": "Ball",
+       "mark": "ball",
+       "label": "Objekt"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "items": [
+    {
+     "strip": "s4",
+     "steps": [
+      {
+       "at": "Den Ball",
+       "mark": "ball",
+       "label": "Objekt · vorne"
+      },
+      {
+       "at": "Wer jagt",
+       "mark": "hund",
+       "label": "Subjekt · jagt"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "items": [
+    {
+     "strip": "s5",
+     "steps": [
+      {
+       "at": "Der Ball",
+       "mark": "ball",
+       "label": "Subjekt"
+      },
+      {
+       "at": "den Hund",
+       "mark": "hund",
+       "label": "Objekt"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Der Artikel zeigt, wer jagt",
+   "items": [
+    {
+     "strip": "s3",
+     "steps": [
+      {
+       "at": "Artikel",
+       "mark": "hund",
+       "label": "der = Subjekt"
+      }
+     ]
+    },
+    {
+     "strip": "s4",
+     "steps": [
+      {
+       "at": "nicht die Position",
+       "mark": "hund",
+       "label": "der = Subjekt"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Wer? → Subjekt",
+       "at": "Wer?",
+       "c": "n"
+      },
+      {
+       "t": "Wen? → Objekt",
+       "at": "Wen?",
+       "c": "a"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Wer? → Subjekt",
+       "c": "n"
+      },
+      {
+       "t": "Wen? → Objekt",
+       "c": "a"
+      },
+      {
+       "t": "Was? → Sache",
+       "at": "Was?"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "items": [
+    {
+     "strip": "s7",
+     "steps": [
+      {
+       "at": "Sache",
+       "mark": "Was",
+       "label": "Was? · Sache"
+      },
+      {
+       "at": "den zeigt",
+       "mark": "hund",
+       "label": "Subjekt"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "title": "Zusammenfassung",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "Objekt → {a:Akkusativ}"
+       ],
+       "at": "Erstens"
+      },
+      {
+       "c": [
+        "2",
+        "nur maskulin: der → {a:den} · ein → {a:einen}"
+       ],
+       "at": "Zweitens"
+      },
+      {
+       "c": [
+        "3",
+        "der Artikel zeigt, wer was macht"
+       ],
+       "at": "Drittens"
+      },
+      {
+       "c": [
+        "4",
+        "Nomen mit Artikel lernen: der Hund"
+       ],
+       "at": "viertens"
+      }
+     ]
+    }
+   ]
+  },
+  "t01": {
+   "title": "Zum Merken: das n",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "de{a:n}",
+       "c": "a",
+       "at": "den"
+      },
+      {
+       "t": "eine{a:n}",
+       "c": "a",
+       "at": "einen"
+      },
+      {
+       "t": "keine{a:n}",
+       "c": "a",
+       "at": "keinen"
+      },
+      {
+       "t": "meine{a:n}",
+       "c": "a",
+       "at": "meinen"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "das · die: bleiben",
+       "at": "Alle anderen"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "maskulin",
+        "der Hund → {a:den Hund}"
+       ],
+       "at": "maskulin"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "feminin",
+        "die Katze → {a:die Katze}"
+       ],
+       "at": "feminin"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "maskulin",
+        "der Ball → {a:den Ball}"
+       ],
+       "at": "Maskulin"
+      }
+     ]
+    }
+   ]
+  },
+  "t02": {
+   "title": "Tipp",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "{n:der} Hund",
+       "at": "Nomen"
+      },
+      {
+       "t": "die Katze",
+       "at": "Artikel"
+      },
+      {
+       "t": "das Lamm",
+       "at": "Also"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "der → {a:den}",
+       "at": "Aus der"
+      }
+     ]
+    }
+   ]
+  },
+  "t03": {
+   "title": "Typische Fehler",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "✗",
+        "Ich habe {e:ein} Hund."
+       ],
+       "at": "ein Hund"
+      },
+      {
+       "c": [
+        "✓",
+        "Ich habe {a:einen Hund}."
+       ],
+       "at": "einen Hund"
+      },
+      {
+       "c": [
+        "✗",
+        "Ich sehe {e:der} Ball."
+       ],
+       "at": "der Ball"
+      },
+      {
+       "c": [
+        "✓",
+        "Ich sehe {a:den Ball}."
+       ],
+       "at": "den Ball"
+      }
+     ]
+    }
+   ]
+  },
+  "t04": {
+   "title": "Bonus-Tipp: es gibt",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Es gibt {a:einen Bäcker}.",
+       "at": "Bäcker"
+      },
+      {
+       "t": "{a:einen Bach}",
+       "at": "Bach"
+      },
+      {
+       "t": "{a:einen Hund}",
+       "at": "einen Hund"
+      },
+      {
+       "t": "… {a:keinen Elefanten}!",
+       "at": "Elefanten"
+      }
+     ]
+    }
+   ]
+  },
+  "t05": {
+   "title": "So übst du weiter",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Mitspielen",
+       "at": "Mitspielen"
+      },
+      {
+       "t": "Üben · Neu",
+       "at": "Üben"
+      },
+      {
+       "t": "Wörterbuch · Als Karte lernen",
+       "at": "Wörterbuch"
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "kaffee",
+       "t": "Ich nehme {a:einen Kaffee}.",
+       "at": "Ich nehme"
+      },
+      {
+       "pic": "schluessel",
+       "t": "Ich suche {a:den Schlüssel}.",
+       "at": "Ich suche"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "acts": [
+  {
+   "name": "Heute: der Akkusativ",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": false
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": false
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.1
+      ]
+     },
+     {
+      "face": {
+       "max": "happy"
+      }
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "place": {
+       "dog": {
+        "x": 3.4,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "walk": {
+       "dog": -0.95
+      }
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "hop": "dog"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "max": "point"
+      }
+     },
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "max"
+      ]
+     },
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Wer sieht wen?",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": false
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": false
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.6
+      ]
+     },
+     {
+      "place": {
+       "dog": {
+        "x": 3.4,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "walk": {
+       "dog": -0.95
+      }
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "hop": "dog"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "face": {
+       "max": "surprised"
+      }
+     },
+     {
+      "wait": 0.5
+     }
+    ],
+    [
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "max": "point"
+      }
+     },
+     {
+      "ring": {
+       "max": "n",
+       "dog": "a"
+      }
+     },
+     {
+      "line": {
+       "id": "m01",
+       "strip": "s1",
+       "who": "max",
+       "clamp": false
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "max": "happy"
+      }
+     },
+     {
+      "bubble": {
+       "strip": "s2",
+       "clamp": false
+      }
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "say": "e07"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Nur maskulin",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": false
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     },
+     {
+      "lamps": true
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "trig": {
+       "max": "point"
+      }
+     },
+     {
+      "hop": "dog"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "lamp": 0
+     },
+     {
+      "say": {
+       "id": "m02",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "cam": [
+       -6.3,
+       1,
+       1.2
+      ]
+     },
+     {
+      "wait": 1.2
+     }
+    ],
+    [
+     {
+      "set": {
+       "lambHop": 1
+      }
+     },
+     {
+      "lamp": 1
+     },
+     {
+      "say": {
+       "id": "m03",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "cam": [
+       -1.3,
+       1,
+       1
+      ]
+     },
+     {
+      "wait": 1
+     }
+    ],
+    [
+     {
+      "place": {
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "lamp": 2
+     },
+     {
+      "say": {
+       "id": "m04",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "birds": {
+       "on": true,
+       "x": -1.3,
+       "y": 2
+      }
+     },
+     {
+      "lamp": 3
+     },
+     {
+      "say": {
+       "id": "m05",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "wait": 0.8
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "lamps": false
+     },
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "say": "t01"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Max im Alltag",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": false
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     },
+     {
+      "trig": {
+       "max": "wave"
+      }
+     },
+     {
+      "line": {
+       "id": "m11",
+       "strip": "x1",
+       "who": "max",
+       "clamp": false
+      }
+     }
+    ],
+    [
+     {
+      "mood": {
+       "dog": "happy"
+      }
+     },
+     {
+      "run": {
+       "dog": -1.8
+      }
+     },
+     {
+      "ring": {
+       "max": "n",
+       "dog": "a"
+      }
+     },
+     {
+      "say": "e21"
+     }
+    ],
+    [
+     {
+      "ringsOff": true
+     },
+     {
+      "bubble": false
+     },
+     {
+      "turn": {
+       "dog": true
+      }
+     },
+     {
+      "place": {
+       "cat": {
+        "x": -5.6,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "walk": {
+       "cat": -3.25
+      }
+     },
+     {
+      "trig": {
+       "max": "think"
+      }
+     },
+     {
+      "line": {
+       "id": "m12",
+       "strip": "x2",
+       "who": "max",
+       "clamp": false
+      }
+     }
+    ],
+    [
+     {
+      "ring": {
+       "max": "n",
+       "cat": "a"
+      }
+     },
+     {
+      "say": "e22"
+     }
+    ],
+    [
+     {
+      "ringsOff": true
+     },
+     {
+      "bubble": false
+     },
+     {
+      "trig": {
+       "max": "point"
+      }
+     },
+     {
+      "line": {
+       "id": "m13",
+       "strip": "x3",
+       "who": "max",
+       "clamp": false
+      }
+     }
+    ],
+    [
+     {
+      "ring": {
+       "dog": "n",
+       "ball": "a"
+      }
+     },
+     {
+      "chase": {
+       "by": "dog",
+       "after": "ball",
+       "to": 3.1,
+       "camOut": 0.9,
+       "camBack": -1.3
+      }
+     },
+     {
+      "say": "e23"
+     }
+    ],
+    [
+     {
+      "ringsOff": true
+     },
+     {
+      "walk": {
+       "dog": -0.95,
+       "ball": -0.15,
+       "cat": -3.25
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Wer jagt wen?",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": false
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     },
+     {
+      "place": {
+       "ball": {
+        "x": -1.95,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     }
+    ],
+    [
+     {
+      "trig": {
+       "max": "point"
+      }
+     },
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "say": "m06"
+     }
+    ],
+    [
+     {
+      "walk": {
+       "ball": -0.15
+      }
+     },
+     {
+      "wait": 0.6
+     }
+    ],
+    [
+     {
+      "face": {
+       "max": "happy"
+      }
+     },
+     {
+      "ring": {
+       "dog": "n",
+       "ball": "a"
+      }
+     },
+     {
+      "chase": {
+       "by": "dog",
+       "after": "ball",
+       "to": 3.1,
+       "camOut": 0.9,
+       "camBack": -1.3
+      }
+     },
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "chase": {
+       "by": "dog",
+       "after": "ball",
+       "to": 3.1,
+       "camOut": 0.9,
+       "camBack": -1.3
+      }
+     },
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "ring": {
+       "ball": "n",
+       "dog": "a"
+      }
+     },
+     {
+      "say": "e14"
+     }
+    ],
+    [
+     {
+      "chase": {
+       "by": "ball",
+       "after": "dog",
+       "to": 3.1,
+       "camOut": 0.9,
+       "camBack": -1.3
+      }
+     },
+     {
+      "wait": 1.2
+     },
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "say": {
+       "id": "m07",
+       "frame": false
+      }
+     }
+    ],
+    [
+     {
+      "face": {
+       "max": "happy"
+      }
+     },
+     {
+      "walk": {
+       "dog": -0.95,
+       "ball": -0.15,
+       "cat": -3.25
+      }
+     }
+    ],
+    [
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "say": "t02"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Wer? Wen? Was?",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     },
+     {
+      "say": "e16"
+     }
+    ],
+    [
+     {
+      "bubble": {
+       "strip": "s6",
+       "who": "max",
+       "clamp": false
+      }
+     },
+     {
+      "ring": {
+       "dog": "n",
+       "max": "a"
+      }
+     },
+     {
+      "mood": {
+       "dog": "happy"
+      }
+     },
+     {
+      "run": {
+       "dog": -1.8
+      }
+     }
+    ],
+    [
+     {
+      "turn": {
+       "dog": true
+      }
+     },
+     {
+      "hop": "dog"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "say": "m08"
+     }
+    ],
+    [
+     {
+      "face": {
+       "max": "happy"
+      }
+     },
+     {
+      "ringsOff": true
+     },
+     {
+      "bubble": false
+     },
+     {
+      "say": "e17"
+     }
+    ],
+    [
+     {
+      "run": {
+       "dog": -0.6
+      }
+     }
+    ],
+    [
+     {
+      "turn": {
+       "dog": false
+      }
+     },
+     {
+      "hold": {
+       "dog": "ball"
+      }
+     },
+     {
+      "wait": 0.3
+     }
+    ],
+    [
+     {
+      "run": {
+       "dog": -1.8
+      }
+     }
+    ],
+    [
+     {
+      "turn": {
+       "dog": true
+      }
+     },
+     {
+      "mood": {
+       "dog": "happy"
+      }
+     },
+     {
+      "ring": {
+       "dog": "n",
+       "ball": "a"
+      }
+     },
+     {
+      "trig": {
+       "max": "point"
+      }
+     },
+     {
+      "line": {
+       "id": "m09",
+       "strip": "s7",
+       "who": "max",
+       "clamp": false
+      }
+     }
+    ],
+    [
+     {
+      "hold": {
+       "dog": null
+      }
+     },
+     {
+      "place": {
+       "ball": {
+        "x": -2.1
+       }
+      }
+     },
+     {
+      "say": "e18"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Typische Fehler",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     },
+     {
+      "say": "t03"
+     }
+    ],
+    [
+     {
+      "mood": {
+       "dog": "happy"
+      }
+     },
+     {
+      "run": {
+       "dog": -1.8
+      }
+     },
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "ring": {
+       "max": "n",
+       "dog": "a"
+      }
+     },
+     {
+      "line": {
+       "id": "m10",
+       "strip": "x4",
+       "who": "max",
+       "clamp": false
+      }
+     }
+    ],
+    [
+     {
+      "calm": [
+       "max"
+      ]
+     },
+     {
+      "ringsOff": true
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus-Tipp",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     }
+    ],
+    [
+     {
+      "cam": [
+       6,
+       1,
+       2.2
+      ]
+     },
+     {
+      "cues": [
+       [
+        "einen Bach",
+        {
+         "cam": [
+          1.9,
+          1,
+          0.8
+         ]
+        }
+       ],
+       [
+        "einen Hund",
+        {
+         "cam": [
+          -1.3,
+          1,
+          0.7
+         ]
+        }
+       ]
+      ]
+     },
+     {
+      "say": "t04"
+     }
+    ],
+    [
+     {
+      "wait": 0.4
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Zusammenfassung",
+   "cast": [
+    "max"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "dog": {
+        "x": -0.95,
+        "d": 0.12,
+        "left": true,
+        "show": true
+       },
+       "cat": {
+        "x": -3.25,
+        "d": -0.2,
+        "left": false,
+        "show": true
+       },
+       "ball": {
+        "x": -0.15,
+        "d": 0.12,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "place": {
+       "max": {
+        "x": -2.35,
+        "d": 0,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "cam": [
+       -1.3,
+       1,
+       0.8
+      ]
+     },
+     {
+      "ring": {
+       "dog": "n",
+       "ball": "a"
+      }
+     },
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "card": "merk"
+     },
+     {
+      "sfx": "pop"
+     },
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "hop": "dog"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "mood": {
+       "dog": "happy"
+      }
+     },
+     {
+      "say": "e20"
+     }
+    ],
+    [
+     {
+      "face": {
+       "max": "laugh"
+      }
+     },
+     {
+      "trig": {
+       "max": "wave"
+      }
+     },
+     {
+      "hop": "dog"
+     },
+     {
+      "sfx": "bark"
+     },
+     {
+      "say": "t05"
+     }
+    ],
+    [
+     {
+      "calm": [
+       "max"
+      ]
+     }
+    ]
+   ]
+  }
+ ],
+ "format": 1,
+ "set": "dorf",
+ "cast": [
+  "max"
+ ],
+ "animals": {
+  "dog": "dog",
+  "cat": "cat",
+  "ball": "ball"
+ },
+ "cases": true,
+ "setStart": {},
+ "camStart": -1.3,
+ "filmStart": [
+  {
+   "place": {
+    "max": {
+     "x": -2.35,
+     "d": 0,
+     "left": false,
+     "show": true
+    },
+    "dog": {
+     "x": -0.95,
+     "d": 0.12,
+     "left": true,
+     "show": true
+    },
+    "cat": {
+     "x": -3.25,
+     "d": -0.2,
+     "left": false,
+     "show": false
+    },
+    "ball": {
+     "x": -0.15,
+     "d": 0.12,
+     "left": false,
+     "show": false
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "max"
+  ],
+  "start": [
+   {
+    "place": {
+     "max": {
+      "x": -2.35,
+      "d": 0,
+      "left": false,
+      "show": true
+     },
+     "dog": {
+      "x": -0.95,
+      "d": 0.12,
+      "left": true,
+      "show": true
+     },
+     "cat": {
+      "x": -3.25,
+      "d": -0.2,
+      "left": false,
+      "show": true
+     },
+     "ball": {
+      "x": -0.15,
+      "d": 0.12,
+      "left": false,
+      "show": true
+     }
+    }
+   },
+   {
+    "cam": [
+     -1.7,
+     1,
+     0.8
+    ]
+   }
+  ],
+  "parts": {
+   "regie": {
+    "intro": "p01"
+   },
+   "choice": {
+    "start": [
+     {
+      "place": {
+       "ball": {
+        "x": -0.15,
+        "show": false
+       }
+      }
+     },
+     {
+      "pack": {
+       "x": -1.55,
+       "d": 0.35
+      }
+     },
+     {
+      "trig": {
+       "max": "point"
+      }
+     }
+    ],
+    "intro": "p02",
+    "thingAt": {
+     "x": -1.55,
+     "d": 0.35
+    }
+   },
+   "type": {
+    "start": [
+     {
+      "pack": null
+     }
+    ]
+   }
+  },
+  "act": {
+   "camBack": -1.7,
+   "wrong": "r04",
+   "oops": "r03",
+   "home": {
+    "max": -2.35,
+    "dog": -0.95,
+    "ball": -0.15,
+    "cat": -3.25,
+    "pack": -1.55
+   }
+  },
+  "right": {
+   "regie": {
+    "laugh": [
+     "max"
+    ],
+    "hop": "dog",
+    "say": [
+     "r02"
+    ],
+    "hold": 0.6
+   },
+   "*": {
+    "laugh": [
+     "max"
+    ],
+    "hop": "dog",
+    "say": [
+     "r01"
+    ],
+    "hold": 0.6
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "max",
+    "say": [
+     "r04"
+    ]
+   }
+  },
+  "end": [
+   {
+    "pack": null
+   },
+   {
+    "face": {
+     "max": "laugh"
+    }
+   },
+   {
+    "hop": "dog"
+   },
+   {
+    "sfx": "bark"
+   },
+   {
+    "say": "p06"
+   }
+  ]
+ }
+}

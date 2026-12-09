@@ -1,0 +1,295 @@
+{
+  "de": {
+    "right": [
+      {
+        "src": "p01",
+        "reaction": true
+      },
+      {
+        "src": "p02",
+        "reaction": true
+      },
+      {
+        "src": "p03",
+        "reaction": true
+      },
+      {
+        "src": "p04",
+        "reaction": true
+      },
+      {
+        "src": "p05",
+        "reaction": true
+      },
+      {
+        "src": "p06",
+        "reaction": true
+      },
+      {
+        "src": "p07",
+        "reaction": true
+      },
+      {
+        "src": "p08",
+        "reaction": true
+      },
+      {
+        "src": "p09",
+        "reaction": true
+      },
+      {
+        "src": "p10",
+        "reaction": true
+      }
+    ],
+    "wrong": [
+      {
+        "src": "p01",
+        "locked": true,
+        "reactions": [
+          "r01"
+        ],
+        "lastWrong": true
+      },
+      {
+        "src": "p02",
+        "locked": true,
+        "reactions": [
+          "r02"
+        ]
+      },
+      {
+        "src": "p03",
+        "locked": true,
+        "reactions": [
+          "r03"
+        ],
+        "lastWrong": true
+      },
+      {
+        "src": "p04",
+        "locked": true,
+        "reactions": [
+          "r04"
+        ]
+      },
+      {
+        "src": "p05",
+        "locked": true,
+        "reactions": [
+          "r05"
+        ]
+      },
+      {
+        "src": "p06",
+        "locked": true,
+        "reactions": [
+          "r06"
+        ]
+      },
+      {
+        "src": "p07",
+        "locked": true,
+        "reactions": [
+          "r07"
+        ]
+      },
+      {
+        "src": "p08",
+        "locked": true,
+        "reactions": [
+          "r08"
+        ]
+      },
+      {
+        "src": "p09",
+        "locked": true,
+        "reactions": [
+          "r09"
+        ]
+      },
+      {
+        "src": "p10",
+        "locked": true,
+        "reactions": [
+          "r10"
+        ]
+      }
+    ],
+    "errors": [],
+    "shown": {
+      "p01": "[\"n0\",\"w1\",\"w2\",\"w3\"]",
+      "p02": "[\"w0\",\"w1\",\"w2\",\"w3\"]",
+      "p03": "[\"w0\",\"w1\",\"w2\",\"w3\",\"w4\"]",
+      "p04": "[\"n0\",\"w1\",\"w2\",\"w3\",\"w4\"]",
+      "p05": "[\"w0\",\"w1\",\"w2\",\"w3\"]",
+      "p06": "[\"w0\",\"w1\",\"w2\",\"w3\"]",
+      "p07": "[\"n0\",\"w1\",\"w2\",\"w3\"]",
+      "p08": "[\"w0\",\"n1\",\"w2\",\"w3\",\"w4\"]",
+      "p09": "[\"n0\",\"w1\",\"w2\",\"w3\",\"w4\"]",
+      "p10": "[\"n0\",\"w1\",\"w2\",\"w3\"]"
+    },
+    "reasons": {
+      "p01": "Passt nicht. Weil schickt das Verb ganz ans Ende. Direkt nac",
+      "p02": "Noch nicht. Der Nebensatz steht auf Position 1. Danach begin",
+      "p03": "Passt nicht. Hat steht hier auf Position 2. Das passt nur zu",
+      "p04": "Noch nicht. Schau dir die Aufgabe und deinen Satz noch einma",
+      "p05": "Passt nicht. Deshalb ist Position 1. Danach kommt sofort das",
+      "p06": "Passt nicht. In der Mitte steht trotzdem immer hinter den kl",
+      "p07": "Passt nicht. Aber ist aduso und zählt nicht. Danach kommt Po",
+      "p08": "Noch nicht. Schau dir die Aufgabe und deinen Satz noch einma",
+      "p09": "Noch nicht. Am Ende stehen zwei Infinitive, verschieben und ",
+      "p10": "Noch nicht. Schau dir die Aufgabe und deinen Satz noch einma"
+    }
+  },
+  "en": {
+    "right": [
+      {
+        "src": "p01",
+        "reaction": true
+      },
+      {
+        "src": "p02",
+        "reaction": true
+      },
+      {
+        "src": "p03",
+        "reaction": true
+      },
+      {
+        "src": "p04",
+        "reaction": true
+      },
+      {
+        "src": "p05",
+        "reaction": true
+      },
+      {
+        "src": "p06",
+        "reaction": true
+      },
+      {
+        "src": "p07",
+        "reaction": true
+      },
+      {
+        "src": "p08",
+        "reaction": true
+      },
+      {
+        "src": "p09",
+        "reaction": true
+      },
+      {
+        "src": "p10",
+        "reaction": true
+      }
+    ],
+    "wrong": [
+      {
+        "src": "p01",
+        "locked": true,
+        "reactions": [
+          "r01",
+          "r01b"
+        ],
+        "lastWrong": true
+      },
+      {
+        "src": "p02",
+        "locked": true,
+        "reactions": [
+          "r02",
+          "r02b"
+        ]
+      },
+      {
+        "src": "p03",
+        "locked": true,
+        "reactions": [
+          "r03"
+        ],
+        "lastWrong": true
+      },
+      {
+        "src": "p04",
+        "locked": true,
+        "reactions": [
+          "r04",
+          "r04b"
+        ]
+      },
+      {
+        "src": "p05",
+        "locked": true,
+        "reactions": [
+          "r05",
+          "r05b"
+        ]
+      },
+      {
+        "src": "p06",
+        "locked": true,
+        "reactions": [
+          "r06"
+        ]
+      },
+      {
+        "src": "p07",
+        "locked": true,
+        "reactions": [
+          "r07",
+          "r07b"
+        ]
+      },
+      {
+        "src": "p08",
+        "locked": true,
+        "reactions": [
+          "r08"
+        ]
+      },
+      {
+        "src": "p09",
+        "locked": true,
+        "reactions": [
+          "r09",
+          "r09b"
+        ]
+      },
+      {
+        "src": "p10",
+        "locked": true,
+        "reactions": [
+          "r10",
+          "r10b"
+        ]
+      }
+    ],
+    "errors": [],
+    "shown": {
+      "p01": "[\"n0\",\"w1\",\"w2\",\"w3\"]",
+      "p02": "[\"w0\",\"w1\",\"w2\",\"w3\"]",
+      "p03": "[\"w0\",\"w1\",\"w2\",\"w3\",\"w4\"]",
+      "p04": "[\"n0\",\"w1\",\"w2\",\"w3\",\"w4\"]",
+      "p05": "[\"w0\",\"w1\",\"w2\",\"w3\"]",
+      "p06": "[\"w0\",\"w1\",\"w2\",\"w3\"]",
+      "p07": "[\"n0\",\"w1\",\"w2\",\"w3\"]",
+      "p08": "[\"w0\",\"n1\",\"w2\",\"w3\",\"w4\"]",
+      "p09": "[\"n0\",\"w1\",\"w2\",\"w3\",\"w4\"]",
+      "p10": "[\"n0\",\"w1\",\"w2\",\"w3\"]"
+    },
+    "reasons": {
+      "p01": "That doesn't fit. And straight after weil comes the subject:",
+      "p02": "Not yet. So the main clause starts straight with the verb: n",
+      "p03": "That doesn't fit. Here hat is in position two. That only fit",
+      "p04": "Not yet. Look at the task and your sentence again.",
+      "p05": "That doesn't fit. So the verb comes straight after it: desha",
+      "p06": "That doesn't fit. In the middle, trotzdem always comes after",
+      "p07": "That doesn't fit. Then comes position one, morgen früh, and ",
+      "p08": "Not yet. Look at the task and your sentence again.",
+      "p09": "Not yet. So habe moves in front of both: habe verschieben kö",
+      "p10": "Not yet. Look at the task and your sentence again."
+    }
+  }
+}

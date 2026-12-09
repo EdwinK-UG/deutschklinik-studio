@@ -1,0 +1,2139 @@
+{
+ "n": 105,
+ "level": "B2",
+ "title": "Passiv ohne werden: sich lassen, sein + zu, -bar",
+ "kicker": "Der Koffer lässt sich schließen.",
+ "intro": "Nicht jedes Passiv braucht *werden*. Mit *sich lassen*, *sein + zu* oder Adjektiven auf -bar, -lich und -abel sagst du, was möglich, nötig oder verboten ist – oft kürzer und eleganter.",
+ "hero": "Der alte Koffer lässt sich zum Glück noch schließen.",
+ "scene": {
+  "kind": "puzzle",
+  "bubble": "Der Koffer *lässt sich* noch *schließen*.",
+  "label": "Möglichkeit ohne werden",
+  "alt": "Der Koffer lässt sich noch schließen. Möglichkeit ohne werden"
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Statt werden: vier andere Möglichkeiten",
+   "head": [
+    "Alternative",
+    "Beispiel",
+    "Bedeutung als Passiv",
+    "Hinweis"
+   ],
+   "rows": [
+    [
+     "sich lassen + Infinitiv",
+     "Der Koffer {v:lässt} sich nicht {t:schließen}.",
+     "Der Koffer kann nicht geschlossen werden.",
+     "immer: Möglichkeit"
+    ],
+    [
+     "sein + zu + Infinitiv",
+     "Der Koffer {v:ist} leicht {t:zu schließen}.",
+     "… kann leicht geschlossen werden.",
+     "Bedeutung hängt vom Kontext ab (siehe unten)"
+    ],
+    [
+     "sein + Adjektiv auf -bar",
+     "Der Koffer {v:ist} {e:verschließbar}.",
+     "… kann verschlossen werden.",
+     "häufigstes Suffix; mit un-: kann nicht"
+    ],
+    [
+     "sein + Adjektiv auf -abel",
+     "Der Preis {v:ist} {e:akzeptabel}.",
+     "… kann akzeptiert werden.",
+     "nur bei Verben auf -ieren"
+    ],
+    [
+     "sein + Adjektiv auf -lich",
+     "Die Erklärung {v:ist} {e:verständlich}.",
+     "… kann verstanden werden.",
+     "oft eine andere Verbform, fast immer mit Umlaut"
+    ]
+   ],
+   "foot": "Alle vier Formen kommen ohne *werden* aus und nennen keinen Handelnden. Sie klingen oft kürzer und eleganter als das Passiv mit *können*.",
+   "scene": {
+    "kind": "puzzle",
+    "bubble": "Der Koffer *lässt sich* nicht *schließen*.",
+    "label": "Möglichkeit ohne werden",
+    "alt": "Der Koffer lässt sich nicht schließen. Möglichkeit ohne werden"
+   }
+  },
+  {
+   "type": "grid",
+   "title": "sein + zu + Infinitiv: Was ist gemeint?",
+   "head": [
+    "Satz",
+    "entspricht",
+    "Bedeutung"
+   ],
+   "rows": [
+    [
+     "Der Text {v:ist} leicht {t:zu übersetzen}.",
+     "kann … übersetzt werden",
+     "Möglichkeit"
+    ],
+    [
+     "Der Antrag {v:ist} bis Montag {t:einzureichen}.",
+     "muss / soll … eingereicht werden",
+     "Pflicht, Anweisung"
+    ],
+    [
+     "Das Ladekabel {v:ist} nicht im Regen {t:zu benutzen}.",
+     "darf nicht … benutzt werden",
+     "Verbot"
+    ]
+   ],
+   "foot": "Die Form ist immer gleich – nur der Zusammenhang zeigt, ob es um Möglichkeit, Pflicht oder Verbot geht. Hausordnungen und Anleitungen meinen meist eine Pflicht. Bei trennbaren Verben steht *zu* zwischen Präfix und Verb: einzureichen, aufzuschließen.",
+   "scene": {
+    "kind": "obligation",
+    "bubble": "Der Antrag *ist* bis Montag *einzureichen*.",
+    "label": "Pflicht oder Möglichkeit?",
+    "alt": "Der Antrag ist bis Montag einzureichen. Pflicht oder Möglichkeit?"
+   }
+  },
+  {
+   "type": "cards",
+   "title": "Adjektive mit passiver Bedeutung bilden",
+   "items": [
+    {
+     "t": "-bar",
+     "p": "Infinitiv ohne *-en* + *bar*. Verben auf *-igen* verlieren *-igen*.",
+     "ex": "lesen → {e:lesbar}, trinken → {e:trinkbar}, entschuldigen → {e:entschuldbar}"
+    },
+    {
+     "t": "-bar aus anderer Form",
+     "p": "Manchmal steckt eine andere Form des Verbs darin.",
+     "ex": "sehen → {e:sichtbar}, gehen → {e:gangbar}"
+    },
+    {
+     "t": "un- + -bar",
+     "p": "*un-* verneint: kann nicht … werden.",
+     "ex": "Der Schaden ist {e:unübersehbar}."
+    },
+    {
+     "t": "-abel",
+     "p": "Nur bei Verben auf *-ieren* – aber nicht bei allen!",
+     "ex": "akzeptieren → {e:akzeptabel}, aber: kontrollieren → {e:kontrollierbar}"
+    },
+    {
+     "t": "-lich",
+     "p": "Andere Verbformen, fast immer mit Umlaut.",
+     "ex": "verstehen → {e:verständlich}, verkaufen → {e:verkäuflich}, zerbrechen → {e:zerbrechlich}"
+    },
+    {
+     "t": "Achtung",
+     "p": "*-bar* bedeutet nicht immer „kann … werden“.",
+     "ex": "{e:dankbar} = voller Dank, {e:fruchtbar} = bringt viel Ertrag"
+    }
+   ],
+   "scene": {
+    "kind": "forms",
+    "bubble": "Die Schrift ist kaum *lesbar*.",
+    "label": "Verb → Adjektiv",
+    "alt": "Die Schrift ist kaum lesbar. Verb → Adjektiv"
+   }
+  },
+  {
+   "type": "note",
+   "title": "Zwei Suffixe – zwei Bedeutungen",
+   "text": "Manche Verben bilden zwei Adjektive, und die bedeuten nicht immer dasselbe: Zucker ist in Tee {e:löslich} (er löst sich auf). Die Rechenaufgabe ist {e:lösbar} (man kann sie lösen). Bei anderen Paaren ist die Bedeutung gleich: {e:erklärbar} = {e:erklärlich}, {e:reparabel} = {e:reparierbar}.",
+   "scene": {
+    "kind": "dissolve",
+    "bubble": "Zucker ist in Tee *löslich*.",
+    "label": "löslich ≠ lösbar",
+    "alt": "Zucker ist in Tee löslich. löslich ≠ lösbar"
+   }
+  },
+  {
+   "type": "grid",
+   "title": "Zeitformen und Konjunktive der Alternativen",
+   "head": [
+    "Form",
+    "sich lassen",
+    "sein + zu"
+   ],
+   "rows": [
+    [
+     "Präteritum",
+     "Der Koffer {v:ließ} sich {t:schließen}.",
+     "Der Koffer {v:war} {t:zu schließen}."
+    ],
+    [
+     "Perfekt",
+     "Der Koffer {v:hat} sich {t:schließen lassen}.",
+     "Der Koffer {v:ist} {t:zu schließen gewesen}."
+    ],
+    [
+     "Plusquamperfekt",
+     "Der Koffer {v:hatte} sich {t:schließen lassen}.",
+     "Der Koffer {v:war} {t:zu schließen gewesen}."
+    ],
+    [
+     "Futur",
+     "Der Koffer {v:wird} sich {t:schließen lassen}.",
+     "Der Koffer {v:wird} {t:zu schließen sein}."
+    ],
+    [
+     "Konjunktiv II Gegenwart",
+     "Der Koffer {v:ließe} sich {t:schließen}. / {v:würde} sich {t:schließen lassen}.",
+     "Der Koffer {v:wäre} {t:zu schließen}."
+    ],
+    [
+     "Konjunktiv II Vergangenheit",
+     "Der Koffer {v:hätte} sich {t:schließen lassen}.",
+     "Der Koffer {v:wäre} {t:zu schließen gewesen}."
+    ],
+    [
+     "Konjunktiv I Gegenwart",
+     "…, der Koffer {v:lasse} sich {t:schließen}.",
+     "…, der Koffer {v:sei} {t:zu schließen}."
+    ],
+    [
+     "Konjunktiv I Vergangenheit",
+     "…, der Koffer {v:habe} sich {t:schließen lassen}.",
+     "…, der Koffer {v:sei} {t:zu schließen gewesen}."
+    ]
+   ],
+   "foot": "*sich lassen* bildet das Perfekt mit *haben* und dem Infinitiv *lassen* (nicht *gelassen*). *sein + zu* bildet das Perfekt mit *sein … gewesen*. Bei den Adjektiven ändert sich nur *sein*: Der Koffer war / ist … gewesen / wäre verschließbar.",
+   "scene": {
+    "kind": "timeline",
+    "bubble": "Der Koffer *hat sich* nicht *schließen lassen*.",
+    "label": "Perfekt: haben + Infinitiv + lassen",
+    "alt": "Der Koffer hat sich nicht schließen lassen. Perfekt: haben + Infinitiv + lassen"
+   }
+  },
+  {
+   "type": "merk",
+   "text": "{v:sich lassen} = kann … werden. {v:sein + zu} = kann, muss oder darf nicht … werden (Kontext!). {e:-bar}, {e:-abel}, {e:-lich} machen aus einem Verb ein Adjektiv mit passiver Bedeutung."
+  }
+ ],
+ "examples": [
+  "Die Tür {v:lässt} sich nur von innen {t:öffnen}.",
+  "Die Rechnung {v:ist} innerhalb von 14 Tagen {t:zu bezahlen}.",
+  "Das Wasser aus dieser Quelle ist {e:trinkbar}.",
+  "Ihre Wut ist gut {e:verständlich}.",
+  "Der Fehler {v:hätte} sich leicht {t:vermeiden lassen}."
+ ],
+ "exercises": [
+  {
+   "id": "ga16-u1",
+   "type": "type",
+   "title": "Kochen lernen: mit sich lassen",
+   "instr": "Formuliere jeden Satz mit *sich lassen* + Infinitiv. Behalte die Reihenfolge der Satzglieder bei; ein Akkusativobjekt wird zum Subjekt (Nominativ).",
+   "commas": true,
+   "source": {
+    "chapter": 16,
+    "exercise": 1
+   },
+   "items": [
+    {
+     "q": "Kann man Kochen wirklich lernen?",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Lässt sich Kochen wirklich lernen"
+     ],
+     "bad": [
+      "Lässt man Kochen wirklich lernen"
+     ],
+     "spec": "ex1.1 — kann (man) / kann … werden → sich lassen"
+    },
+    {
+     "q": "Viele Grundtechniken kann man in wenigen Wochen üben.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Viele Grundtechniken lassen sich in wenigen Wochen üben"
+     ],
+     "bad": [
+      "Viele Grundtechniken lässt sich in wenigen Wochen üben"
+     ],
+     "spec": "ex1.2 — kann (man) / kann … werden → sich lassen"
+    },
+    {
+     "q": "Mit etwas Geduld kann man auch schwierige Gerichte zubereiten.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Mit etwas Geduld lassen sich auch schwierige Gerichte zubereiten"
+     ],
+     "bad": [
+      "Mit etwas Geduld lassen sich auch schwierige Gerichte zubereitet"
+     ],
+     "spec": "ex1.3 — kann (man) / kann … werden → sich lassen"
+    },
+    {
+     "q": "Kleine Fehler können meistens korrigiert werden.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Kleine Fehler lassen sich meistens korrigieren"
+     ],
+     "bad": [
+      "Kleine Fehler lassen sich meistens korrigiert werden"
+     ],
+     "spec": "ex1.4 — kann (man) / kann … werden → sich lassen"
+    },
+    {
+     "q": "Ein verbrannter Kuchen kann allerdings nicht mehr gerettet werden.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ein verbrannter Kuchen lässt sich allerdings nicht mehr retten"
+     ],
+     "bad": [
+      "Ein verbrannter Kuchen lässt allerdings nicht mehr retten"
+     ],
+     "spec": "ex1.5 — kann (man) / kann … werden → sich lassen"
+    },
+    {
+     "q": "Auch Talent kann man nicht kaufen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Auch Talent lässt sich nicht kaufen"
+     ],
+     "bad": [
+      "Auch Talent lassen sich nicht kaufen"
+     ],
+     "spec": "ex1.6 — kann (man) / kann … werden → sich lassen"
+    },
+    {
+     "q": "Wenn man frische Zutaten verwenden kann, schmeckt das Essen besser.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn sich frische Zutaten verwenden lassen, schmeckt das Essen besser",
+      "Wenn frische Zutaten sich verwenden lassen, schmeckt das Essen besser"
+     ],
+     "bad": [
+      "Wenn sich frische Zutaten verwenden lässt, schmeckt das Essen besser"
+     ],
+     "spec": "ex1.7 — kann (man) / kann … werden → sich lassen"
+    },
+    {
+     "q": "Den Erfolg eines Abends kann man aber nie ganz planen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Erfolg eines Abends lässt sich aber nie ganz planen"
+     ],
+     "bad": [
+      "Den Erfolg eines Abends lässt sich aber nie ganz planen"
+     ],
+     "spec": "ex1.8 — kann (man) / kann … werden → sich lassen"
+    }
+   ]
+  },
+  {
+   "id": "ga16-u2",
+   "type": "fill",
+   "title": "Was ist (nicht) möglich? sein + zu",
+   "instr": "Ergänze *sein* + *zu* + Infinitiv. Verwende jedes Verb aus dem Kasten einmal.",
+   "bank": [
+    "schlichten",
+    "austauschen",
+    "finden",
+    "verstehen",
+    "beheben",
+    "aufschließen",
+    "beantworten",
+    "vergleichen",
+    "erreichen",
+    "vermeiden"
+   ],
+   "source": {
+    "chapter": 16,
+    "exercise": 2
+   },
+   "items": [
+    "[[Ist]] der Streit zwischen den Nachbarn noch [[zu schlichten]]?",
+    "Der Akku dieses Handys [[ist]] leider nicht [[auszutauschen]].",
+    "Meine Brille [[ist]] heute einfach nicht [[zu finden]].",
+    "Der Dialekt meiner Großmutter [[ist]] für Fremde schwer [[zu verstehen]].",
+    "Der Wasserschaden [[ist|war]] zum Glück schnell [[zu beheben]].",
+    "Das Gartentor [[ist]] nur mit dem großen Schlüssel [[aufzuschließen]].",
+    "Wie [[ist]] diese Frage eigentlich [[zu beantworten]]?",
+    "Die beiden Handytarife [[sind]] kaum [[zu vergleichen]].",
+    "Die Bestzeit [[ist]] nur mit hartem Training [[zu erreichen]].",
+    "Kleine Pannen [[sind]] bei einer Premiere nie ganz [[zu vermeiden]]."
+   ]
+  },
+  {
+   "id": "ga16-u3",
+   "type": "type",
+   "title": "Ein Adjektiv statt Passiv",
+   "instr": "Forme den Satz mit *sein* + Adjektiv um. Das Suffix steht in Klammern.",
+   "source": {
+    "chapter": 16,
+    "exercise": 3
+   },
+   "items": [
+    {
+     "q": "Dieser Becher kann mehrmals verwendet werden. (-bar)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Dieser Becher ist mehrmals verwendbar"
+     ],
+     "bad": [
+      "Dieser Becher ist mehrmals verwendlich"
+     ],
+     "spec": "ex3.1 — Adjektiv mit Passivbedeutung, Suffix vorgegeben"
+    },
+    {
+     "q": "Der Esstisch kann ausgezogen werden. (-bar)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Esstisch ist ausziehbar"
+     ],
+     "bad": [
+      "Der Esstisch ist ausgeziehbar"
+     ],
+     "spec": "ex3.2 — Adjektiv mit Passivbedeutung, Suffix vorgegeben"
+    },
+    {
+     "q": "Die Lösung kann akzeptiert werden. (-abel)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Lösung ist akzeptabel"
+     ],
+     "bad": [
+      "Die Lösung ist akzeptierbar"
+     ],
+     "spec": "ex3.3 — Adjektiv mit Passivbedeutung, Suffix vorgegeben"
+    },
+    {
+     "q": "Diesen Fehler kann man verzeihen. (-lich)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Dieser Fehler ist verzeihlich"
+     ],
+     "bad": [
+      "Diesen Fehler ist verzeihlich"
+     ],
+     "spec": "ex3.4 — Adjektiv mit Passivbedeutung, Suffix vorgegeben"
+    },
+    {
+     "q": "Das Wasser kann getrunken werden. (-bar)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Wasser ist trinkbar"
+     ],
+     "bad": [
+      "Das Wasser ist trinklich"
+     ],
+     "spec": "ex3.5 — Adjektiv mit Passivbedeutung, Suffix vorgegeben"
+    },
+    {
+     "q": "Der alte Schrank kann kaum noch transportiert werden. (-abel)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der alte Schrank ist kaum noch transportabel"
+     ],
+     "bad": [
+      "Der alte Schrank ist kaum noch transportierabel"
+     ],
+     "spec": "ex3.6 — Adjektiv mit Passivbedeutung, Suffix vorgegeben"
+    },
+    {
+     "q": "Ihre Gründe kann man gut verstehen. (-lich)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ihre Gründe sind gut verständlich"
+     ],
+     "bad": [
+      "Ihre Gründe sind gut verstehlich"
+     ],
+     "spec": "ex3.7 — Adjektiv mit Passivbedeutung, Suffix vorgegeben"
+    },
+    {
+     "q": "Der Schaden kann nicht übersehen werden. (un- … -bar)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Schaden ist unübersehbar"
+     ],
+     "bad": [
+      "Der Schaden ist unübersehlich"
+     ],
+     "spec": "ex3.8 — Adjektiv mit Passivbedeutung, Suffix vorgegeben"
+    }
+   ]
+  },
+  {
+   "id": "ga16-u4",
+   "type": "type",
+   "title": "Die Alternativen in andere Zeiten setzen",
+   "instr": "Setze den Satz in die angegebene Zeit oder den angegebenen Konjunktiv.",
+   "source": {
+    "chapter": 16,
+    "exercise": 4
+   },
+   "items": [
+    {
+     "q": "Die Brücke ist befahrbar. (Präteritum)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Brücke war befahrbar"
+     ],
+     "bad": [
+      "Die Brücke wurde befahrbar"
+     ],
+     "spec": "ex4.1 — Zeit/Modus der Passiv-Alternative"
+    },
+    {
+     "q": "Der Koffer lässt sich nicht schließen. (Perfekt)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Koffer hat sich nicht schließen lassen"
+     ],
+     "bad": [
+      "Der Koffer hat sich nicht schließen gelassen"
+     ],
+     "spec": "ex4.2 — Zeit/Modus der Passiv-Alternative"
+    },
+    {
+     "q": "Diese Einwände sind nicht zu übersehen. (Futur)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Diese Einwände werden nicht zu übersehen sein"
+     ],
+     "bad": [
+      "Diese Einwände werden nicht zu übersehen werden"
+     ],
+     "spec": "ex4.3 — Zeit/Modus der Passiv-Alternative"
+    },
+    {
+     "q": "Das Konzert lässt sich kaum verschieben. (Konjunktiv II Gegenwart)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Konzert ließe sich kaum verschieben",
+      "Das Konzert würde sich kaum verschieben lassen"
+     ],
+     "bad": [
+      "Das Konzert ließ sich kaum verschieben"
+     ],
+     "spec": "ex4.4 — Zeit/Modus der Passiv-Alternative"
+    },
+    {
+     "q": "Der Vermieter behauptet: Die Wohnung ist sofort beziehbar. (Konjunktiv I)",
+     "pre": "Der Vermieter behauptet, ",
+     "end": ".",
+     "ok": [
+      "die Wohnung sei sofort beziehbar"
+     ],
+     "bad": [
+      "die Wohnung ist sofort beziehbar"
+     ],
+     "spec": "ex4.5 — Zeit/Modus der Passiv-Alternative"
+    },
+    {
+     "q": "Meine Kollegin meint: Der Fehler ist leicht zu finden. (Konjunktiv I)",
+     "pre": "Meine Kollegin meint, ",
+     "end": ".",
+     "ok": [
+      "der Fehler sei leicht zu finden"
+     ],
+     "bad": [
+      "der Fehler wäre leicht gefunden"
+     ],
+     "spec": "ex4.6 — Zeit/Modus der Passiv-Alternative"
+    },
+    {
+     "q": "Die Unterschrift ist kaum lesbar. (Präteritum)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Unterschrift war kaum lesbar"
+     ],
+     "bad": [
+      "Die Unterschrift ist kaum lesbar gewesen"
+     ],
+     "spec": "ex4.7 — Zeit/Modus der Passiv-Alternative"
+    },
+    {
+     "q": "Der Fleck lässt sich entfernen. (Perfekt)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Fleck hat sich entfernen lassen"
+     ],
+     "bad": [
+      "Der Fleck ist sich entfernen lassen"
+     ],
+     "spec": "ex4.8 — Zeit/Modus der Passiv-Alternative"
+    },
+    {
+     "q": "Der Unfall ist zu verhindern. (Konjunktiv II Vergangenheit)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Unfall wäre zu verhindern gewesen"
+     ],
+     "bad": [
+      "Der Unfall hätte zu verhindern gewesen"
+     ],
+     "spec": "ex4.9 — Zeit/Modus der Passiv-Alternative"
+    },
+    {
+     "q": "Die Aufgabe ist lösbar. (Plusquamperfekt)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Aufgabe war lösbar gewesen"
+     ],
+     "bad": [
+      "Die Aufgabe hatte lösbar gewesen"
+     ],
+     "spec": "ex4.10 — Zeit/Modus der Passiv-Alternative"
+    },
+    {
+     "q": "Das Fenster lässt sich öffnen. (Futur)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Fenster wird sich öffnen lassen"
+     ],
+     "bad": [
+      "Das Fenster wird sich öffnen gelassen"
+     ],
+     "spec": "ex4.11 — Zeit/Modus der Passiv-Alternative"
+    }
+   ]
+  },
+  {
+   "id": "ga16-u5",
+   "type": "type",
+   "title": "Fünf Formen für eine Aussage",
+   "instr": "Ergänze die leeren Felder der Tabelle. Zeit, Modus und Satzart der Zeile bleiben gleich.",
+   "before": {
+    "type": "grid",
+    "title": "Die Tabelle",
+    "head": [
+     "Zeile",
+     "Aktiv",
+     "Passiv",
+     "sich lassen",
+     "sein + zu",
+     "-bar / -lich / -abel"
+    ],
+    "rows": [
+     [
+      "1",
+      "…",
+      "Die Regeln können angepasst werden.",
+      "…",
+      "Die Regeln sind anzupassen.",
+      "…"
+     ],
+     [
+      "2",
+      "Man konnte den Fleck nicht entfernen.",
+      "…",
+      "Der Fleck ließ sich nicht entfernen.",
+      "…",
+      "Der Fleck war nicht entfernbar."
+     ],
+     [
+      "3",
+      "…",
+      "Wie wird der Erfolg gemessen werden können?",
+      "…",
+      "Wie wird der Erfolg zu messen sein?",
+      "…"
+     ],
+     [
+      "4",
+      "Man hat das Display austauschen können.",
+      "…",
+      "Das Display hat sich austauschen lassen.",
+      "…",
+      "Das Display ist austauschbar gewesen."
+     ],
+     [
+      "5",
+      "…",
+      "Der Streit könnte vermieden werden.",
+      "…",
+      "Der Streit wäre zu vermeiden.",
+      "…"
+     ],
+     [
+      "6",
+      "Man hätte die Rechnung bezahlen können.",
+      "…",
+      "Die Rechnung hätte sich bezahlen lassen.",
+      "…",
+      "Die Rechnung wäre bezahlbar gewesen."
+     ],
+     [
+      "7",
+      "…",
+      "Man sagt, die Strecke könne nicht befahren werden.",
+      "…",
+      "Man sagt, die Strecke sei nicht zu befahren.",
+      "…"
+     ],
+     [
+      "8",
+      "Man hatte die Uhr reparieren können.",
+      "…",
+      "Die Uhr hatte sich reparieren lassen.",
+      "…",
+      "Die Uhr war reparabel gewesen."
+     ]
+    ]
+   },
+   "source": {
+    "chapter": 16,
+    "exercise": 5
+   },
+   "items": [
+    {
+     "q": "Zeile 1 → Aktiv (mit man)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Man kann die Regeln anpassen"
+     ],
+     "bad": [
+      "Man kann die Regeln angepasst"
+     ],
+     "spec": "ex5 — Tabellenfeld, Präsens"
+    },
+    {
+     "q": "Zeile 1 → sich lassen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Regeln lassen sich anpassen"
+     ],
+     "bad": [
+      "Die Regeln lässt sich anpassen"
+     ],
+     "spec": "ex5 — Tabellenfeld, Präsens"
+    },
+    {
+     "q": "Zeile 1 → Adjektiv",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Regeln sind anpassbar"
+     ],
+     "bad": [
+      "Die Regeln sind anpasslich"
+     ],
+     "spec": "ex5 — Tabellenfeld, Präsens"
+    },
+    {
+     "q": "Zeile 2 → Passiv",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Fleck konnte nicht entfernt werden"
+     ],
+     "bad": [
+      "Der Fleck wurde nicht entfernt werden"
+     ],
+     "spec": "ex5 — Tabellenfeld, Präteritum"
+    },
+    {
+     "q": "Zeile 2 → sein + zu",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Fleck war nicht zu entfernen"
+     ],
+     "bad": [
+      "Der Fleck war nicht entfernen"
+     ],
+     "spec": "ex5 — Tabellenfeld, Präteritum"
+    },
+    {
+     "q": "Zeile 3 → Aktiv (mit man)",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Wie wird man den Erfolg messen können"
+     ],
+     "bad": [
+      "Wie wird man der Erfolg messen können"
+     ],
+     "spec": "ex5 — Tabellenfeld, Futur, Frage"
+    },
+    {
+     "q": "Zeile 3 → sich lassen",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Wie wird sich der Erfolg messen lassen",
+      "Wie wird der Erfolg sich messen lassen"
+     ],
+     "bad": [
+      "Wie wird sich der Erfolg messen gelassen"
+     ],
+     "spec": "ex5 — Tabellenfeld, Futur, Frage"
+    },
+    {
+     "q": "Zeile 3 → Adjektiv",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Wie wird der Erfolg messbar sein"
+     ],
+     "bad": [
+      "Wie wird der Erfolg messbar werden sein"
+     ],
+     "spec": "ex5 — Tabellenfeld, Futur, Frage"
+    },
+    {
+     "q": "Zeile 4 → Passiv",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Display hat ausgetauscht werden können"
+     ],
+     "bad": [
+      "Das Display ist ausgetauscht werden können"
+     ],
+     "spec": "ex5 — Tabellenfeld, Perfekt"
+    },
+    {
+     "q": "Zeile 4 → sein + zu",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Display ist auszutauschen gewesen"
+     ],
+     "bad": [
+      "Das Display hat auszutauschen gewesen"
+     ],
+     "spec": "ex5 — Tabellenfeld, Perfekt"
+    },
+    {
+     "q": "Zeile 5 → Aktiv (mit man)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Man könnte den Streit vermeiden"
+     ],
+     "bad": [
+      "Man konnte den Streit vermeiden"
+     ],
+     "spec": "ex5 — Tabellenfeld, Konjunktiv II Gegenwart"
+    },
+    {
+     "q": "Zeile 5 → sich lassen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Streit ließe sich vermeiden",
+      "Der Streit würde sich vermeiden lassen"
+     ],
+     "bad": [
+      "Der Streit ließ sich vermeiden"
+     ],
+     "spec": "ex5 — Tabellenfeld, Konjunktiv II Gegenwart"
+    },
+    {
+     "q": "Zeile 5 → Adjektiv",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Streit wäre vermeidbar"
+     ],
+     "bad": [
+      "Der Streit war vermeidbar"
+     ],
+     "spec": "ex5 — Tabellenfeld, Konjunktiv II Gegenwart"
+    },
+    {
+     "q": "Zeile 6 → Passiv",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Rechnung hätte bezahlt werden können"
+     ],
+     "bad": [
+      "Die Rechnung wäre bezahlt werden können"
+     ],
+     "spec": "ex5 — Tabellenfeld, Konjunktiv II Vergangenheit"
+    },
+    {
+     "q": "Zeile 6 → sein + zu",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Rechnung wäre zu bezahlen gewesen"
+     ],
+     "bad": [
+      "Die Rechnung hätte zu bezahlen gewesen"
+     ],
+     "spec": "ex5 — Tabellenfeld, Konjunktiv II Vergangenheit"
+    },
+    {
+     "q": "Zeile 7 → Aktiv (mit man)",
+     "pre": "Man sagt, ",
+     "end": ".",
+     "ok": [
+      "man könne die Strecke nicht befahren"
+     ],
+     "bad": [
+      "man kann die Strecke nicht befahren"
+     ],
+     "spec": "ex5 — Tabellenfeld, Konjunktiv I"
+    },
+    {
+     "q": "Zeile 7 → sich lassen",
+     "pre": "Man sagt, ",
+     "end": ".",
+     "ok": [
+      "die Strecke lasse sich nicht befahren"
+     ],
+     "bad": [
+      "die Strecke lässt sich nicht befahren"
+     ],
+     "spec": "ex5 — Tabellenfeld, Konjunktiv I"
+    },
+    {
+     "q": "Zeile 7 → Adjektiv",
+     "pre": "Man sagt, ",
+     "end": ".",
+     "ok": [
+      "die Strecke sei nicht befahrbar",
+      "die Strecke sei unbefahrbar"
+     ],
+     "bad": [
+      "die Strecke ist nicht befahrbar"
+     ],
+     "spec": "ex5 — Tabellenfeld, Konjunktiv I"
+    },
+    {
+     "q": "Zeile 8 → Passiv",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Uhr hatte repariert werden können"
+     ],
+     "bad": [
+      "Die Uhr war repariert werden können"
+     ],
+     "spec": "ex5 — Tabellenfeld, Plusquamperfekt"
+    },
+    {
+     "q": "Zeile 8 → sein + zu",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Uhr war zu reparieren gewesen"
+     ],
+     "bad": [
+      "Die Uhr hatte zu reparieren gewesen"
+     ],
+     "spec": "ex5 — Tabellenfeld, Plusquamperfekt"
+    }
+   ]
+  },
+  {
+   "id": "ga16-u6a",
+   "type": "type",
+   "title": "Im Haushalt: -bar, -lich oder -abel?",
+   "instr": "Bilde aus jedem Verb das Adjektiv mit passiver Bedeutung. Wenn es zwei Formen gibt, genügt eine.",
+   "source": {
+    "chapter": 16,
+    "exercise": "6a"
+   },
+   "items": [
+    {
+     "q": "bedienen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "bedienbar"
+     ],
+     "bad": [
+      "bedienlich"
+     ],
+     "spec": "ex6a.1 — Suffixwahl -bar/-lich/-abel"
+    },
+    {
+     "q": "zerbrechen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "zerbrechlich"
+     ],
+     "bad": [
+      "zerbrechbar"
+     ],
+     "spec": "ex6a.2 — Suffixwahl -bar/-lich/-abel"
+    },
+    {
+     "q": "akzeptieren",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "akzeptabel"
+     ],
+     "bad": [
+      "akzeptierlich"
+     ],
+     "spec": "ex6a.3 — Suffixwahl -bar/-lich/-abel"
+    },
+    {
+     "q": "lesen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "lesbar",
+      "leserlich"
+     ],
+     "bad": [
+      "leslich"
+     ],
+     "spec": "ex6a.4 — Suffixwahl -bar/-lich/-abel"
+    },
+    {
+     "q": "kontrollieren",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "kontrollierbar"
+     ],
+     "bad": [
+      "kontrollabel"
+     ],
+     "spec": "ex6a.5 — Suffixwahl -bar/-lich/-abel"
+    },
+    {
+     "q": "bewegen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "beweglich",
+      "bewegbar"
+     ],
+     "bad": [
+      "bewegabel"
+     ],
+     "spec": "ex6a.6 — Suffixwahl -bar/-lich/-abel"
+    },
+    {
+     "q": "waschen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "waschbar"
+     ],
+     "bad": [
+      "wäschlich"
+     ],
+     "spec": "ex6a.7 — Suffixwahl -bar/-lich/-abel"
+    },
+    {
+     "q": "verkaufen",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "verkäuflich",
+      "verkaufbar"
+     ],
+     "bad": [
+      "verkaufabel"
+     ],
+     "spec": "ex6a.8 — Suffixwahl -bar/-lich/-abel"
+    },
+    {
+     "q": "vermeiden",
+     "pre": "",
+     "end": "",
+     "ok": [
+      "vermeidbar"
+     ],
+     "bad": [
+      "vermeidlich"
+     ],
+     "spec": "ex6a.9 — Suffixwahl -bar/-lich/-abel"
+    }
+   ]
+  },
+  {
+   "id": "ga16-u6b",
+   "type": "fill",
+   "title": "Die Adjektive im Satz",
+   "instr": "Setze die Adjektive aus 6a ein. Achte auf Endungen.",
+   "source": {
+    "chapter": 16,
+    "exercise": "6b"
+   },
+   "items": [
+    "Die neue Waschmaschine ist auch ohne Anleitung leicht [[bedienbar]].",
+    "Vorsicht, die Glasschüssel ist sehr [[zerbrechlich]]!",
+    "Ein Preis von 50 Euro ist für mich gerade noch [[akzeptabel]].",
+    "Deine Handschrift ist leider kaum [[lesbar|leserlich]].",
+    "Ohne Thermostat ist die Temperatur im Zimmer kaum [[kontrollierbar]].",
+    "Ein Sofa mit [[beweglichen|bewegbaren]] Rückenlehnen ist praktisch.",
+    "Diese Wolldecke ist bei 30 Grad [[waschbar]].",
+    "Das alte Familienfoto ist für mich un[[verkäuflich|verkaufbar]].",
+    "Viele Streitigkeiten in einer WG wären [[vermeidbar]]."
+   ]
+  },
+  {
+   "id": "ga16-u7",
+   "type": "type",
+   "title": "Im Fitnessstudio: zurück zum Passiv",
+   "instr": "Forme die Regeln ins Passiv mit *werden* um. Verwende je nach Bedeutung *können*, *müssen* oder *nicht dürfen*.",
+   "source": {
+    "chapter": 16,
+    "exercise": 7
+   },
+   "items": [
+    {
+     "q": "Die Geräte sind nach der Benutzung abzuwischen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Geräte müssen nach der Benutzung abgewischt werden"
+     ],
+     "bad": [
+      "Die Geräte können nach der Benutzung abgewischt werden"
+     ],
+     "spec": "ex7.1 — sein + zu → Modalpassiv, Pflicht → müssen"
+    },
+    {
+     "q": "Mit einer Monatskarte sind alle Kurse zu besuchen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Mit einer Monatskarte können alle Kurse besucht werden"
+     ],
+     "bad": [
+      "Mit einer Monatskarte müssen alle Kurse besucht werden"
+     ],
+     "spec": "ex7.2 — sein + zu → Modalpassiv, Möglichkeit → können"
+    },
+    {
+     "q": "Die Sauna ist nicht mit Straßenschuhen zu betreten.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Sauna darf nicht mit Straßenschuhen betreten werden"
+     ],
+     "bad": [
+      "Die Sauna muss nicht mit Straßenschuhen betreten werden"
+     ],
+     "spec": "ex7.3 — sein + zu → Modalpassiv, Verbot → nicht dürfen"
+    },
+    {
+     "q": "Die Spinde sind nur mit einer Münze zu öffnen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Spinde können nur mit einer Münze geöffnet werden"
+     ],
+     "bad": [
+      "Die Spinde dürfen nur mit einer Münze geöffnet werden"
+     ],
+     "spec": "ex7.4 — sein + zu → Modalpassiv, Möglichkeit → können"
+    },
+    {
+     "q": "Ein Handtuch ist auf jedes Gerät zu legen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ein Handtuch muss auf jedes Gerät gelegt werden"
+     ],
+     "bad": [
+      "Ein Handtuch kann auf jedes Gerät gelegt werden"
+     ],
+     "spec": "ex7.5 — sein + zu → Modalpassiv, Pflicht → müssen"
+    },
+    {
+     "q": "Getränke sind an der Theke zu kaufen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Getränke können an der Theke gekauft werden",
+      "Getränke müssen an der Theke gekauft werden"
+     ],
+     "bad": [
+      "Getränke sind an der Theke gekauft werden"
+     ],
+     "spec": "ex7.6 — sein + zu → Modalpassiv, Möglichkeit oder Pflicht (beides)"
+    },
+    {
+     "q": "Glasflaschen sind im Trainingsbereich nicht mitzubringen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Glasflaschen dürfen im Trainingsbereich nicht mitgebracht werden"
+     ],
+     "bad": [
+      "Glasflaschen müssen im Trainingsbereich nicht mitgebracht werden"
+     ],
+     "spec": "ex7.7 — sein + zu → Modalpassiv, Verbot → nicht dürfen"
+    },
+    {
+     "q": "Der Trainingsplan ist jederzeit mit der Trainerin zu ändern.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Trainingsplan kann jederzeit mit der Trainerin geändert werden"
+     ],
+     "bad": [
+      "Der Trainingsplan muss jederzeit mit der Trainerin geändert werden"
+     ],
+     "spec": "ex7.8 — sein + zu → Modalpassiv, Möglichkeit → können"
+    },
+    {
+     "q": "Verletzungen sind sofort an der Rezeption zu melden.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Verletzungen müssen sofort an der Rezeption gemeldet werden"
+     ],
+     "bad": [
+      "Verletzungen können sofort an der Rezeption gemeldet werden"
+     ],
+     "spec": "ex7.9 — sein + zu → Modalpassiv, Pflicht → müssen"
+    }
+   ]
+  },
+  {
+   "id": "ga16-u8a",
+   "type": "select",
+   "title": "Küchenregeln: Passiv und Alternativen finden",
+   "instr": "Das sind die Regeln für die Gemeinschaftsküche im Wohnheim. Wähle in jeder Regel die Teile, die das Passiv oder die Alternative zum Passiv bilden – auch ein Modalverb, das dazugehört.",
+   "source": {
+    "chapter": 16,
+    "exercise": "8a"
+   },
+   "items": [
+    {
+     "q": "Das Geschirr ist direkt nach dem Essen abzuspülen.",
+     "options": [
+      "Das Geschirr",
+      "ist",
+      "direkt nach dem Essen",
+      "abzuspülen"
+     ],
+     "ok": [
+      "ist",
+      "abzuspülen"
+     ],
+     "spec": "ex8a.1 — markieren: Alternative sein + zu"
+    },
+    {
+     "q": "Im Kühlschrank dürfen keine offenen Lebensmittel gelagert werden.",
+     "options": [
+      "Im Kühlschrank",
+      "dürfen",
+      "keine offenen Lebensmittel",
+      "gelagert werden"
+     ],
+     "ok": [
+      "dürfen",
+      "gelagert werden"
+     ],
+     "spec": "ex8a.2 — markieren: Passiv mit Modalverb"
+    },
+    {
+     "q": "Die Herdplatten sind nach dem Kochen sofort auszuschalten.",
+     "options": [
+      "Die Herdplatten",
+      "sind",
+      "nach dem Kochen sofort",
+      "auszuschalten"
+     ],
+     "ok": [
+      "sind",
+      "auszuschalten"
+     ],
+     "spec": "ex8a.3 — markieren: Alternative sein + zu"
+    },
+    {
+     "q": "Beschädigte Geräte müssen der Hausverwaltung gemeldet werden.",
+     "options": [
+      "Beschädigte Geräte",
+      "müssen",
+      "der Hausverwaltung",
+      "gemeldet werden"
+     ],
+     "ok": [
+      "müssen",
+      "gemeldet werden"
+     ],
+     "spec": "ex8a.4 — markieren: Passiv mit Modalverb"
+    },
+    {
+     "q": "Der Backofen lässt sich nur mit der Kindersicherung öffnen.",
+     "options": [
+      "Der Backofen",
+      "lässt sich",
+      "nur mit der Kindersicherung",
+      "öffnen"
+     ],
+     "ok": [
+      "lässt sich",
+      "öffnen"
+     ],
+     "spec": "ex8a.5 — markieren: Alternative sich lassen"
+    },
+    {
+     "q": "Der Müll ist bis Sonntagabend nach unten zu bringen.",
+     "options": [
+      "Der Müll",
+      "ist",
+      "bis Sonntagabend nach unten",
+      "zu bringen"
+     ],
+     "ok": [
+      "ist",
+      "zu bringen"
+     ],
+     "spec": "ex8a.6 — markieren: Alternative sein + zu"
+    },
+    {
+     "q": "Nach 22 Uhr darf in der Küche keine laute Musik gespielt werden.",
+     "options": [
+      "Nach 22 Uhr",
+      "darf",
+      "in der Küche keine laute Musik",
+      "gespielt werden"
+     ],
+     "ok": [
+      "darf",
+      "gespielt werden"
+     ],
+     "spec": "ex8a.7 — markieren: Passiv mit Modalverb"
+    },
+    {
+     "q": "Die Arbeitsflächen sind jederzeit sauber zu halten.",
+     "options": [
+      "Die Arbeitsflächen",
+      "sind",
+      "jederzeit",
+      "sauber zu halten"
+     ],
+     "ok": [
+      "sind",
+      "sauber zu halten"
+     ],
+     "spec": "ex8a.8 — markieren: Alternative sein + zu"
+    }
+   ]
+  },
+  {
+   "id": "ga16-u8b",
+   "type": "type",
+   "title": "Küchenregeln umformulieren",
+   "instr": "Forme jede Regel um: Passiv mit *werden* → *sein* + *zu* + Infinitiv; Alternative zum Passiv → Passiv mit *werden* (Pflicht: *müssen* oder *sollen*, Möglichkeit: *können*).",
+   "source": {
+    "chapter": 16,
+    "exercise": "8b"
+   },
+   "items": [
+    {
+     "q": "Das Geschirr ist direkt nach dem Essen abzuspülen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Geschirr muss direkt nach dem Essen abgespült werden",
+      "Das Geschirr soll direkt nach dem Essen abgespült werden"
+     ],
+     "bad": [
+      "Das Geschirr ist direkt nach dem Essen abgespült werden"
+     ],
+     "spec": "ex8b.1 — Passiv ↔ Alternative"
+    },
+    {
+     "q": "Im Kühlschrank dürfen keine offenen Lebensmittel gelagert werden.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Im Kühlschrank sind keine offenen Lebensmittel zu lagern"
+     ],
+     "bad": [
+      "Im Kühlschrank sind keine offenen Lebensmittel lagern"
+     ],
+     "spec": "ex8b.2 — Passiv ↔ Alternative"
+    },
+    {
+     "q": "Die Herdplatten sind nach dem Kochen sofort auszuschalten.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Herdplatten müssen nach dem Kochen sofort ausgeschaltet werden",
+      "Die Herdplatten sollen nach dem Kochen sofort ausgeschaltet werden"
+     ],
+     "bad": [
+      "Die Herdplatten müssen nach dem Kochen sofort ausschalten werden"
+     ],
+     "spec": "ex8b.3 — Passiv ↔ Alternative"
+    },
+    {
+     "q": "Beschädigte Geräte müssen der Hausverwaltung gemeldet werden.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Beschädigte Geräte sind der Hausverwaltung zu melden"
+     ],
+     "bad": [
+      "Beschädigte Geräte sind der Hausverwaltung melden"
+     ],
+     "spec": "ex8b.4 — Passiv ↔ Alternative"
+    },
+    {
+     "q": "Der Backofen lässt sich nur mit der Kindersicherung öffnen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Backofen kann nur mit der Kindersicherung geöffnet werden"
+     ],
+     "bad": [
+      "Der Backofen muss nur mit der Kindersicherung geöffnet werden"
+     ],
+     "spec": "ex8b.5 — Passiv ↔ Alternative"
+    },
+    {
+     "q": "Der Müll ist bis Sonntagabend nach unten zu bringen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Müll muss bis Sonntagabend nach unten gebracht werden",
+      "Der Müll soll bis Sonntagabend nach unten gebracht werden"
+     ],
+     "bad": [
+      "Der Müll muss bis Sonntagabend nach unten gebringt werden"
+     ],
+     "spec": "ex8b.6 — Passiv ↔ Alternative"
+    },
+    {
+     "q": "Nach 22 Uhr darf in der Küche keine laute Musik gespielt werden.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nach 22 Uhr ist in der Küche keine laute Musik zu spielen"
+     ],
+     "bad": [
+      "Nach 22 Uhr ist in der Küche keine laute Musik gespielt"
+     ],
+     "spec": "ex8b.7 — Passiv ↔ Alternative"
+    },
+    {
+     "q": "Die Arbeitsflächen sind jederzeit sauber zu halten.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Arbeitsflächen müssen jederzeit sauber gehalten werden",
+      "Die Arbeitsflächen sollen jederzeit sauber gehalten werden"
+     ],
+     "bad": [
+      "Die Arbeitsflächen müssen jederzeit sauber halten werden"
+     ],
+     "spec": "ex8b.8 — Passiv ↔ Alternative"
+    }
+   ]
+  },
+  {
+   "id": "ga16-uwritten14",
+   "type": "type",
+   "title": "Stimmt – das lässt sich machen",
+   "instr": "Stimme zu und formuliere die Aussage mit *sich lassen* + Infinitiv.",
+   "source": {
+    "chapter": 16,
+    "training": 13
+   },
+   "items": [
+    {
+     "q": "Der Schrank ist leicht aufzubauen.",
+     "pre": "Stimmt, ",
+     "end": ".",
+     "ok": [
+      "der Schrank lässt sich leicht aufbauen",
+      "er lässt sich leicht aufbauen"
+     ],
+     "bad": [
+      "der Schrank lässt sich leicht aufzubauen"
+     ],
+     "spec": "training 13.1 — sein + zu / kann man → sich lassen"
+    },
+    {
+     "q": "Diese Pflanze ist leicht zu pflegen.",
+     "pre": "Stimmt, ",
+     "end": ".",
+     "ok": [
+      "diese Pflanze lässt sich leicht pflegen",
+      "sie lässt sich leicht pflegen"
+     ],
+     "bad": [
+      "diese Pflanze lässt leicht pflegen"
+     ],
+     "spec": "training 13.2 — sein + zu / kann man → sich lassen"
+    },
+    {
+     "q": "Der Weg ist gut zu finden.",
+     "pre": "Stimmt, ",
+     "end": ".",
+     "ok": [
+      "der Weg lässt sich gut finden",
+      "er lässt sich gut finden"
+     ],
+     "bad": [
+      "der Weg lässt sich gut gefunden"
+     ],
+     "spec": "training 13.3 — sein + zu / kann man → sich lassen"
+    },
+    {
+     "q": "Sein Ärger ist leicht nachzuvollziehen.",
+     "pre": "Stimmt, ",
+     "end": ".",
+     "ok": [
+      "sein Ärger lässt sich leicht nachvollziehen",
+      "er lässt sich leicht nachvollziehen"
+     ],
+     "bad": [
+      "sein Ärger lässt sich leicht nachzuvollziehen"
+     ],
+     "spec": "training 13.4 — sein + zu / kann man → sich lassen"
+    },
+    {
+     "q": "Das Gerät ist einfach zu reinigen.",
+     "pre": "Stimmt, ",
+     "end": ".",
+     "ok": [
+      "das Gerät lässt sich einfach reinigen",
+      "es lässt sich einfach reinigen"
+     ],
+     "bad": [
+      "das Gerät lässt sich einfach zu reinigen"
+     ],
+     "spec": "training 13.5 — sein + zu / kann man → sich lassen"
+    },
+    {
+     "q": "Das ist bis morgen gut zu erledigen.",
+     "pre": "Stimmt, ",
+     "end": ".",
+     "ok": [
+      "das lässt sich bis morgen gut erledigen"
+     ],
+     "bad": [
+      "das lässt sich bis morgen gut erledigt"
+     ],
+     "spec": "training 13.6 — sein + zu / kann man → sich lassen"
+    },
+    {
+     "q": "Der Fehler ist schnell zu beheben.",
+     "pre": "Stimmt, ",
+     "end": ".",
+     "ok": [
+      "der Fehler lässt sich schnell beheben",
+      "er lässt sich schnell beheben"
+     ],
+     "bad": [
+      "der Fehler lässt sich schnell behoben"
+     ],
+     "spec": "training 13.7 — sein + zu / kann man → sich lassen"
+    },
+    {
+     "q": "Das kann man nicht mehr rückgängig machen.",
+     "pre": "Stimmt, ",
+     "end": ".",
+     "ok": [
+      "das lässt sich nicht mehr rückgängig machen"
+     ],
+     "bad": [
+      "das lässt man nicht mehr rückgängig machen"
+     ],
+     "spec": "training 13.8 — sein + zu / kann man → sich lassen"
+    }
+   ]
+  },
+  {
+   "id": "gap3-u1-A",
+   "type": "type",
+   "title": "Wechselspiel Hochbeet · A: Passiv Präsens",
+   "instr": "Schreibe jeden Schritt als Satz im Passiv Präsens. Beginne mit dem Subjekt.",
+   "source": {
+    "partner": 3,
+    "exercise": "1"
+   },
+   "items": [
+    {
+     "q": "der Standort · von einer Gartenexpertin · prüfen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Standort wird von einer Gartenexpertin geprüft"
+     ],
+     "bad": [
+      "Der Standort ist von einer Gartenexpertin geprüft"
+     ],
+     "spec": "partner3.1 Seite A Notiz 1 — Form A"
+    },
+    {
+     "q": "ein sonniger Platz · auswählen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ein sonniger Platz wird ausgewählt"
+     ],
+     "bad": [
+      "Ein sonniger Platz ist ausgewählt"
+     ],
+     "spec": "partner3.1 Seite B Notiz 2 — Form A"
+    },
+    {
+     "q": "das Holz · liefern",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Holz wird geliefert"
+     ],
+     "bad": [
+      "Das Holz ist geliefert"
+     ],
+     "spec": "partner3.1 Seite A Notiz 3 — Form A"
+    },
+    {
+     "q": "die Bretter (Pl.) · zusägen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Bretter werden zugesägt"
+     ],
+     "bad": [
+      "Die Bretter sind zugesägt"
+     ],
+     "spec": "partner3.1 Seite B Notiz 4 — Form A"
+    },
+    {
+     "q": "die Bretter (Pl.) · zu einem Kasten · zusammenschrauben",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Bretter werden zu einem Kasten zusammengeschraubt"
+     ],
+     "bad": [
+      "Die Bretter sind zu einem Kasten zusammengeschraubt"
+     ],
+     "spec": "partner3.1 Seite A Notiz 5 — Form A"
+    },
+    {
+     "q": "der Kasten · mit Folie · auskleiden",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Kasten wird mit Folie ausgekleidet"
+     ],
+     "bad": [
+      "Der Kasten ist mit Folie ausgekleidet"
+     ],
+     "spec": "partner3.1 Seite B Notiz 6 — Form A"
+    },
+    {
+     "q": "die Erde · einfüllen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Erde wird eingefüllt"
+     ],
+     "bad": [
+      "Die Erde ist eingefüllt"
+     ],
+     "spec": "partner3.1 Seite A Notiz 7 — Form A"
+    },
+    {
+     "q": "die Setzlinge (Pl.) · pflanzen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Setzlinge werden gepflanzt"
+     ],
+     "bad": [
+      "Die Setzlinge sind gepflanzt"
+     ],
+     "spec": "partner3.1 Seite B Notiz 8 — Form A"
+    },
+    {
+     "q": "das Bewässerungssystem · von einem Fachmann · installieren",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Bewässerungssystem wird von einem Fachmann installiert"
+     ],
+     "bad": [
+      "Das Bewässerungssystem ist von einem Fachmann installiert"
+     ],
+     "spec": "partner3.1 Seite A Notiz 9 — Form A"
+    },
+    {
+     "q": "die Ernte · mit den Nachbarn · teilen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Ernte wird mit den Nachbarn geteilt"
+     ],
+     "bad": [
+      "Die Ernte ist mit den Nachbarn geteilt"
+     ],
+     "spec": "partner3.1 Seite B Notiz 10 — Form A"
+    }
+   ],
+   "before": {
+    "type": "note",
+    "title": "Wechselspiel: Ein Hochbeet entsteht",
+    "text": "Ein Paar baut im Hof ein Hochbeet. In der Partnerübung formuliert eine Person die Schritte, die andere kontrolliert. Hier schreibst du alle zehn Schritte beider Rollen selbst – in drei Durchgängen: erst Präsens (A), dann mit *müssen* (B), zuletzt Perfekt (C)."
+   }
+  },
+  {
+   "id": "gap3-u1-B",
+   "type": "type",
+   "title": "Wechselspiel Hochbeet · B: Passiv mit müssen",
+   "instr": "Schreibe jeden Schritt als Satz im Passiv Präsens mit *müssen*. Beginne mit dem Subjekt.",
+   "source": {
+    "partner": 3,
+    "exercise": "1"
+   },
+   "items": [
+    {
+     "q": "der Standort · von einer Gartenexpertin · prüfen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Standort muss von einer Gartenexpertin geprüft werden"
+     ],
+     "bad": [
+      "Der Standort muss von einer Gartenexpertin geprüft"
+     ],
+     "spec": "partner3.1 Seite A Notiz 1 — Form B"
+    },
+    {
+     "q": "ein sonniger Platz · auswählen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ein sonniger Platz muss ausgewählt werden"
+     ],
+     "bad": [
+      "Ein sonniger Platz muss ausgewählt"
+     ],
+     "spec": "partner3.1 Seite B Notiz 2 — Form B"
+    },
+    {
+     "q": "das Holz · liefern",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Holz muss geliefert werden"
+     ],
+     "bad": [
+      "Das Holz muss geliefert"
+     ],
+     "spec": "partner3.1 Seite A Notiz 3 — Form B"
+    },
+    {
+     "q": "die Bretter (Pl.) · zusägen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Bretter müssen zugesägt werden"
+     ],
+     "bad": [
+      "Die Bretter müssen zugesägt"
+     ],
+     "spec": "partner3.1 Seite B Notiz 4 — Form B"
+    },
+    {
+     "q": "die Bretter (Pl.) · zu einem Kasten · zusammenschrauben",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Bretter müssen zu einem Kasten zusammengeschraubt werden"
+     ],
+     "bad": [
+      "Die Bretter müssen zu einem Kasten zusammengeschraubt"
+     ],
+     "spec": "partner3.1 Seite A Notiz 5 — Form B"
+    },
+    {
+     "q": "der Kasten · mit Folie · auskleiden",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Kasten muss mit Folie ausgekleidet werden"
+     ],
+     "bad": [
+      "Der Kasten muss mit Folie ausgekleidet"
+     ],
+     "spec": "partner3.1 Seite B Notiz 6 — Form B"
+    },
+    {
+     "q": "die Erde · einfüllen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Erde muss eingefüllt werden"
+     ],
+     "bad": [
+      "Die Erde muss eingefüllt"
+     ],
+     "spec": "partner3.1 Seite A Notiz 7 — Form B"
+    },
+    {
+     "q": "die Setzlinge (Pl.) · pflanzen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Setzlinge müssen gepflanzt werden"
+     ],
+     "bad": [
+      "Die Setzlinge müssen gepflanzt"
+     ],
+     "spec": "partner3.1 Seite B Notiz 8 — Form B"
+    },
+    {
+     "q": "das Bewässerungssystem · von einem Fachmann · installieren",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Bewässerungssystem muss von einem Fachmann installiert werden"
+     ],
+     "bad": [
+      "Das Bewässerungssystem muss von einem Fachmann installiert"
+     ],
+     "spec": "partner3.1 Seite A Notiz 9 — Form B"
+    },
+    {
+     "q": "die Ernte · mit den Nachbarn · teilen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Ernte muss mit den Nachbarn geteilt werden"
+     ],
+     "bad": [
+      "Die Ernte muss mit den Nachbarn geteilt"
+     ],
+     "spec": "partner3.1 Seite B Notiz 10 — Form B"
+    }
+   ]
+  },
+  {
+   "id": "gap3-u1-C",
+   "type": "type",
+   "title": "Wechselspiel Hochbeet · C: Passiv Perfekt",
+   "instr": "Schreibe jeden Schritt als Satz im Passiv Perfekt. Beginne mit dem Subjekt.",
+   "source": {
+    "partner": 3,
+    "exercise": "1"
+   },
+   "items": [
+    {
+     "q": "der Standort · von einer Gartenexpertin · prüfen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Standort ist von einer Gartenexpertin geprüft worden"
+     ],
+     "bad": [
+      "Der Standort ist von einer Gartenexpertin geprüft geworden"
+     ],
+     "spec": "partner3.1 Seite A Notiz 1 — Form C"
+    },
+    {
+     "q": "ein sonniger Platz · auswählen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ein sonniger Platz ist ausgewählt worden"
+     ],
+     "bad": [
+      "Ein sonniger Platz ist ausgewählt geworden"
+     ],
+     "spec": "partner3.1 Seite B Notiz 2 — Form C"
+    },
+    {
+     "q": "das Holz · liefern",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Holz ist geliefert worden"
+     ],
+     "bad": [
+      "Das Holz ist geliefert geworden"
+     ],
+     "spec": "partner3.1 Seite A Notiz 3 — Form C"
+    },
+    {
+     "q": "die Bretter (Pl.) · zusägen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Bretter sind zugesägt worden"
+     ],
+     "bad": [
+      "Die Bretter sind zugesägt geworden"
+     ],
+     "spec": "partner3.1 Seite B Notiz 4 — Form C"
+    },
+    {
+     "q": "die Bretter (Pl.) · zu einem Kasten · zusammenschrauben",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Bretter sind zu einem Kasten zusammengeschraubt worden"
+     ],
+     "bad": [
+      "Die Bretter sind zu einem Kasten zusammengeschraubt geworden"
+     ],
+     "spec": "partner3.1 Seite A Notiz 5 — Form C"
+    },
+    {
+     "q": "der Kasten · mit Folie · auskleiden",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Der Kasten ist mit Folie ausgekleidet worden"
+     ],
+     "bad": [
+      "Der Kasten ist mit Folie ausgekleidet geworden"
+     ],
+     "spec": "partner3.1 Seite B Notiz 6 — Form C"
+    },
+    {
+     "q": "die Erde · einfüllen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Erde ist eingefüllt worden"
+     ],
+     "bad": [
+      "Die Erde ist eingefüllt geworden"
+     ],
+     "spec": "partner3.1 Seite A Notiz 7 — Form C"
+    },
+    {
+     "q": "die Setzlinge (Pl.) · pflanzen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Setzlinge sind gepflanzt worden"
+     ],
+     "bad": [
+      "Die Setzlinge sind gepflanzt geworden"
+     ],
+     "spec": "partner3.1 Seite B Notiz 8 — Form C"
+    },
+    {
+     "q": "das Bewässerungssystem · von einem Fachmann · installieren",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Das Bewässerungssystem ist von einem Fachmann installiert worden"
+     ],
+     "bad": [
+      "Das Bewässerungssystem ist von einem Fachmann installiert geworden"
+     ],
+     "spec": "partner3.1 Seite A Notiz 9 — Form C"
+    },
+    {
+     "q": "die Ernte · mit den Nachbarn · teilen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Ernte ist mit den Nachbarn geteilt worden"
+     ],
+     "bad": [
+      "Die Ernte ist mit den Nachbarn geteilt geworden"
+     ],
+     "spec": "partner3.1 Seite B Notiz 10 — Form C"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Geht das? Antworten ohne werden",
+  "intro": "Antworte mit *sich lassen*, *sein + zu* oder einem Adjektiv auf -bar, -lich, -abel.",
+  "altLabel": "Lösung",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Kann man das Fenster kippen?"
+     ],
+     [
+      "e",
+      "",
+      "Alternative zum Passiv"
+     ]
+    ],
+    "say": "Ja, das Fenster {v:lässt} sich {t:kippen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Kann man den Sitz verstellen?"
+     ],
+     [
+      "e",
+      "",
+      "Alternative zum Passiv"
+     ]
+    ],
+    "say": "Ja, der Sitz {v:lässt} sich {t:verstellen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Kann man die Jacke waschen?"
+     ],
+     [
+      "e",
+      "",
+      "Alternative zum Passiv"
+     ]
+    ],
+    "say": "Ja, die Jacke ist {e:waschbar}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Kann man den Preis akzeptieren?"
+     ],
+     [
+      "e",
+      "",
+      "Alternative zum Passiv"
+     ]
+    ],
+    "say": "Ja, der Preis ist {e:akzeptabel}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Kann man seine Gründe verstehen?"
+     ],
+     [
+      "e",
+      "",
+      "Alternative zum Passiv"
+     ]
+    ],
+    "say": "Ja, seine Gründe sind {e:verständlich}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Muss man das Formular unterschreiben?"
+     ],
+     [
+      "e",
+      "",
+      "Alternative zum Passiv"
+     ]
+    ],
+    "say": "Ja, das Formular {v:ist} {t:zu unterschreiben}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Konnte man den Akku tauschen?"
+     ],
+     [
+      "e",
+      "",
+      "Alternative zum Passiv"
+     ]
+    ],
+    "say": "Ja, der Akku {v:ließ} sich {t:tauschen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hätte man den Stau vermeiden können?"
+     ],
+     [
+      "e",
+      "",
+      "Alternative zum Passiv"
+     ]
+    ],
+    "say": "Ja, der Stau {v:hätte} sich {t:vermeiden lassen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Kann man das Wasser trinken?"
+     ],
+     [
+      "e",
+      "",
+      "Alternative zum Passiv"
+     ]
+    ],
+    "say": "Ja, das Wasser ist {e:trinkbar}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Darf man den Rasen betreten?"
+     ],
+     [
+      "e",
+      "",
+      "Alternative zum Passiv"
+     ]
+    ],
+    "say": "Nein, der Rasen {v:ist} nicht {t:zu betreten}."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 16,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8",
+   "e9"
+  ]
+ }
+}

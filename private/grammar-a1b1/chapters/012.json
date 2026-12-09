@@ -1,0 +1,1164 @@
+{
+ "n": 12,
+ "level": "A1",
+ "title": "Das Verb auf Position 2",
+ "kicker": "Heute gehen wir ins Kino.",
+ "intro": "Im Aussagesatz und in der W-Frage steht das konjugierte Verb <b>immer auf Position 2</b>. Auf Position 1 steht das Subjekt, ein Fragewort, eine Zeit oder ein anderer Satzteil – dann steht das <b>Subjekt direkt nach dem Verb</b>. Nur in der Ja/Nein-Frage und im Imperativ steht das Verb ganz vorn.",
+ "hero": "{e:Heute} {v:gehen} wir ins Kino.",
+ "lemmas": {
+  "gehen": "gehen",
+  "besuche": "besuchen",
+  "trinkt": "trinken",
+  "kenne": "kennen",
+  "beginnt": "beginnen",
+  "habe": "haben",
+  "koche": "kochen",
+  "kochen": "kochen",
+  "spielt": "spielen",
+  "Spielt": "spielen",
+  "Spiel": "spielen",
+  "Spielen": "spielen",
+  "arbeite": "arbeiten",
+  "fährt": "fahren",
+  "Fährt": "fahren",
+  "bleibt": "bleiben",
+  "trainiert": "trainieren",
+  "Trink": "trinken",
+  "Nehmen": "nehmen",
+  "Möchtest": "mögen",
+  "lernt": "lernen",
+  "frühstücken": "frühstücken",
+  "wohnt": "wohnen"
+ },
+ "understand": [
+  {
+   "type": "slots",
+   "title": "Das Verb ist die Nummer 2",
+   "rows": [
+    [
+     [
+      "Ich",
+      "n",
+      "Position 1"
+     ],
+     [
+      "koche",
+      "v",
+      "Position 2"
+     ],
+     [
+      "heute",
+      "x",
+      ""
+     ],
+     [
+      "Suppe",
+      "x",
+      ""
+     ]
+    ],
+    [
+     [
+      "Meine Schwester und ich",
+      "n",
+      "Position 1"
+     ],
+     [
+      "kochen",
+      "v",
+      "Position 2"
+     ],
+     [
+      "heute",
+      "x",
+      ""
+     ],
+     [
+      "Suppe",
+      "x",
+      ""
+     ]
+    ],
+    [
+     [
+      "Heute",
+      "q",
+      "Position 1"
+     ],
+     [
+      "koche",
+      "v",
+      "Position 2"
+     ],
+     [
+      "ich",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "Suppe",
+      "x",
+      ""
+     ]
+    ]
+   ],
+   "note": "Position 1 ist ein <b>Satzteil</b>, nicht ein einzelnes Wort: „Meine Schwester und ich“ ist zusammen Position 1. Egal wie lang Position 1 ist – danach kommt sofort das Verb."
+  },
+  {
+   "type": "grid",
+   "title": "Verb auf Position 2",
+   "head": [
+    "Satzart",
+    "Position 1",
+    "Position 2",
+    "danach"
+   ],
+   "rows": [
+    [
+     "Aussagesatz",
+     "Mein Bruder",
+     "{v:spielt}",
+     "am Samstag Handball."
+    ],
+    [
+     "Aussagesatz (Inversion)",
+     "Am Samstag",
+     "{v:spielt}",
+     "{n:mein Bruder} Handball."
+    ],
+    [
+     "W-Frage",
+     "Wann",
+     "{v:spielt}",
+     "{n:dein Bruder} Handball?"
+    ],
+    [
+     "W-Frage",
+     "Was",
+     "{v:spielt}",
+     "{n:er} am Samstag?"
+    ]
+   ],
+   "foot": "In der W-Frage steht das <b>Fragewort auf Position 1</b>, das Verb auf Position 2 und das <b>Subjekt auf Position 3</b>."
+  },
+  {
+   "type": "grid",
+   "title": "Verb auf Position 1",
+   "head": [
+    "Satzart",
+    "Position 1",
+    "danach"
+   ],
+   "rows": [
+    [
+     "Ja/Nein-Frage",
+     "{v:Spielt}",
+     "{n:dein Bruder} Handball?"
+    ],
+    [
+     "Ja/Nein-Frage mit Modalverb",
+     "{v:Möchtest}",
+     "{n:du} Handball {t:spielen}?"
+    ],
+    [
+     "Imperativ (Sie)",
+     "{v:Nehmen}",
+     "{n:Sie} doch den Bus!"
+    ],
+    [
+     "Imperativ (du)",
+     "{v:Trink}",
+     "noch ein Glas Wasser!"
+    ]
+   ],
+   "foot": "Bei der Ja/Nein-Frage steht das Subjekt <b>rechts vom Verb</b> (Kapitel 11). Beim Imperativ steht das Verb vorn; bei Sie folgt das Subjekt, bei du gibt es kein Subjekt (Kapitel 9)."
+  },
+  {
+   "type": "cards",
+   "title": "Wo steht das Subjekt?",
+   "min": "13rem",
+   "items": [
+    {
+     "t": "links vom Verb",
+     "k": "n",
+     "s": "Subjekt auf Position 1",
+     "ex": "{n:Wir} {v:frühstücken} um sieben."
+    },
+    {
+     "t": "rechts vom Verb",
+     "k": "ac",
+     "s": "etwas anderes auf Position 1",
+     "ex": "Um sieben {v:frühstücken} {n:wir}."
+    }
+   ],
+   "foot": "Das Subjekt steht also <b>direkt vor</b> oder <b>direkt nach</b> dem Verb. Diesen Wechsel nennt man <b>Inversion</b>. Das Verb selbst bewegt sich nicht."
+  },
+  {
+   "type": "cards",
+   "title": "Was kann auf Position 1 stehen?",
+   "min": "11rem",
+   "items": [
+    {
+     "t": "Subjekt",
+     "k": "n",
+     "ex": "{e:Lina} {v:arbeitet} heute."
+    },
+    {
+     "t": "Zeit",
+     "k": "ac",
+     "ex": "{e:Heute} {v:arbeitet} Lina."
+    },
+    {
+     "t": "Ort",
+     "k": "d",
+     "ex": "{e:In Bremen} {v:wohnt} meine Tante."
+    },
+    {
+     "t": "Objekt",
+     "k": "a",
+     "ex": "{e:Diesen Film} {v:kenne} ich schon."
+    },
+    {
+     "t": "Fragewort",
+     "k": "b",
+     "ex": "{e:Wo} {v:wohnt} deine Tante?"
+    }
+   ]
+  },
+  {
+   "type": "slots",
+   "title": "Zeit und Ort im Satz (A2)",
+   "rows": [
+    [
+     [
+      "Ich",
+      "n",
+      "Position 1"
+     ],
+     [
+      "arbeite",
+      "v",
+      "Position 2"
+     ],
+     [
+      "seit März",
+      "q",
+      "Zeit"
+     ],
+     [
+      "in einem Hotel",
+      "x",
+      "Ort"
+     ]
+    ],
+    [
+     [
+      "Seit März",
+      "q",
+      "Zeit · Position 1"
+     ],
+     [
+      "arbeite",
+      "v",
+      "Position 2"
+     ],
+     [
+      "ich",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "in einem Hotel",
+      "x",
+      "Ort"
+     ]
+    ]
+   ],
+   "note": "Die <b>Zeit</b> (Wann? Wie lange? Wie oft?) steht <b>links</b> im Satz – oft sogar auf Position 1. Der <b>Ort</b> (Wo? Wohin? Woher?) steht meistens <b>rechts</b>, weiter hinten. Also: erst die Zeit, dann der Ort."
+  },
+  {
+   "type": "merk",
+   "text": "Egal was vorne steht – das Verb ist die Nummer 2: {e:Am Freitag} {v:fährt} Jonas nach Graz. Ganz vorn steht es nur in der Ja/Nein-Frage und im Imperativ."
+  },
+  {
+   "type": "note",
+   "title": "Diese Wörter zählen nicht",
+   "text": "{e:und, aber, oder, denn} stehen vor Position 1 – auf „Position 0“: Ich bin müde, aber ich {v:gehe} noch einkaufen."
+  },
+  {
+   "type": "note",
+   "title": "Welcher Satzteil kommt wohin?",
+   "text": "Das konjugierte Verb hat einen festen Platz: Position 2 (oder Position 1 in Ja/Nein-Frage und Imperativ). Ein zweiter Verbteil – Infinitiv, Partizip oder Vorsilbe – steht am Satzende. Mehr dazu in Kapitel 13."
+  }
+ ],
+ "examples": [
+  "{e:Heute} {v:gehen} wir ins Kino.",
+  "{e:Mein Bruder und ich} {v:spielen} Handball.",
+  "{e:Am Wochenende} {v:besuche} ich meine Oma.",
+  "{e:Wann} {v:beginnt} der Kurs?",
+  "{e:In Kampala} {v:ist} es oft warm.",
+  "{e:Jeden Morgen} {v:trinkt} Paul einen Tee.",
+  "Ich {v:wohne} {e:seit zwei Jahren} {e:in Leipzig}.",
+  "{v:Nehmen} Sie doch den Bus!"
+ ],
+ "exercises": [
+  {
+   "id": "u1",
+   "type": "order",
+   "title": "Sätze bauen",
+   "instr": "Bau den Satz. Der großgeschriebene Teil steht am Anfang. Das Verb steht auf Position 2.",
+   "source": {
+    "chapter": 12,
+    "exercise": "1"
+   },
+   "items": [
+    {
+     "tiles": [
+      "Ich",
+      "Kwame",
+      "heiße"
+     ],
+     "end": ".",
+     "ok": [
+      "Ich heiße Kwame"
+     ],
+     "spec": "ex1.1 — subject + heißen + name (capital Ich fixes the start)"
+    },
+    {
+     "tiles": [
+      "Lina",
+      "und",
+      "ihr Bruder",
+      "in Bremen",
+      "wohnen",
+      "jetzt"
+     ],
+     "end": ".",
+     "ok": [
+      "Lina und ihr Bruder wohnen jetzt in Bremen"
+     ],
+     "spec": "ex1.2 — position 1 with several words (X und Y)"
+    },
+    {
+     "tiles": [
+      "Sein Lieblingsessen",
+      "Fufu",
+      "ist"
+     ],
+     "end": ".",
+     "ok": [
+      "Sein Lieblingsessen ist Fufu"
+     ],
+     "spec": "ex1.3 — sein with noun phrase subject"
+    },
+    {
+     "tiles": [
+      "Lina",
+      "in einer Klinik",
+      "als Krankenpflegerin",
+      "arbeitet"
+     ],
+     "end": ".",
+     "ok": [
+      "Lina arbeitet als Krankenpflegerin in einer Klinik",
+      "Lina arbeitet in einer Klinik als Krankenpflegerin"
+     ],
+     "spec": "ex1.4 — job sentence, two orders of the rest"
+    },
+    {
+     "tiles": [
+      "Ihr Bruder",
+      "Informatik",
+      "studiert",
+      "in Hamburg"
+     ],
+     "end": ".",
+     "ok": [
+      "Ihr Bruder studiert Informatik in Hamburg",
+      "Ihr Bruder studiert in Hamburg Informatik"
+     ],
+     "spec": "ex1.5 — possessive subject + verb + rest"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "type",
+   "title": "W-Fragen bauen",
+   "instr": "Schreib die W-Frage. Fragewort auf Position 1, Verb auf Position 2.",
+   "source": {
+    "chapter": 12,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "q": "woher · Amir und Dana · kommen",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Woher kommen Amir und Dana"
+     ],
+     "bad": [
+      "Woher Amir und Dana kommen",
+      "Amir und Dana kommen woher"
+     ],
+     "spec": "ex2.1 — W-word + verb + compound subject"
+    },
+    {
+     "q": "wie alt · sind · sie",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Wie alt sind sie"
+     ],
+     "bad": [
+      "Wie alt sie sind",
+      "Sind sie wie alt"
+     ],
+     "spec": "ex2.2 — two-word question phrase in position 1"
+    },
+    {
+     "q": "wo · arbeitet · Dana · jetzt",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Wo arbeitet Dana jetzt",
+      "Wo arbeitet jetzt Dana"
+     ],
+     "bad": [
+      "Wo Dana arbeitet jetzt",
+      "Wo jetzt arbeitet Dana"
+     ],
+     "spec": "ex2.3 — W-word + verb + subject + adverb"
+    },
+    {
+     "q": "was · am Wochenende · sie · kochen",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Was kochen sie am Wochenende"
+     ],
+     "bad": [
+      "Was sie kochen am Wochenende",
+      "Was am Wochenende kochen sie"
+     ],
+     "spec": "ex2.4 — pronoun subject directly after verb"
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "fill",
+   "title": "Fragewort oder Verb?",
+   "instr": "Steht vorn ein Fragewort oder das Verb? Schau auf die Antwort und ergänze das fehlende Wort.",
+   "source": {
+    "chapter": 12,
+    "exercise": "3"
+   },
+   "items": [
+    "[[Wo]] arbeitet Dana? – In einer Apotheke.",
+    "[[Arbeitet]] Dana in einer Bank? – Nein, in einer Apotheke.",
+    "[[Wie]] alt ist Amir? – 31.",
+    "[[Ist]] Amir 31? – Ja, seit März.",
+    "[[Spricht|Kann]] Dana Türkisch? – Ja, sehr gut.",
+    "[[Was]] ist Amir von Beruf? – Busfahrer."
+   ]
+  },
+  {
+   "id": "u6",
+   "type": "type",
+   "title": "Fragen mit Sie",
+   "instr": "Schreib die Frage mit Sie. Achte auf die Position des Verbs: Ja/Nein-Frage oder W-Frage?",
+   "source": {
+    "chapter": 12,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "Sie · am Wochenende · arbeiten",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Arbeiten Sie am Wochenende"
+     ],
+     "bad": [
+      "Sie arbeiten am Wochenende",
+      "Am Wochenende arbeiten Sie"
+     ],
+     "spec": "ex4.1 — yes/no question"
+    },
+    {
+     "q": "wie oft · Sie · Sport · machen",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Wie oft machen Sie Sport"
+     ],
+     "bad": [
+      "Wie oft Sie machen Sport",
+      "Machen Sie wie oft Sport"
+     ],
+     "spec": "ex4.2 — W-question with 'wie oft'"
+    },
+    {
+     "q": "Sie · abends · meistens · Musik oder Podcasts · hören",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Hören Sie abends meistens Musik oder Podcasts",
+      "Hören Sie meistens abends Musik oder Podcasts"
+     ],
+     "bad": [
+      "Sie hören abends meistens Musik oder Podcasts",
+      "Abends hören Sie meistens Musik oder Podcasts"
+     ],
+     "spec": "ex4.3 — yes/no question with two adverbs (both orders)"
+    },
+    {
+     "q": "was · zum Frühstück · Sie · essen",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Was essen Sie zum Frühstück"
+     ],
+     "bad": [
+      "Was Sie essen zum Frühstück",
+      "Was zum Frühstück essen Sie"
+     ],
+     "spec": "ex4.4 — W-question"
+    },
+    {
+     "q": "Sie · gern · Fahrrad · fahren",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Fahren Sie gern Fahrrad"
+     ],
+     "bad": [
+      "Sie fahren gern Fahrrad",
+      "Fahren Sie Fahrrad gern"
+     ],
+     "spec": "ex4.5 — yes/no question"
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "type": "choice",
+   "title": "Welcher Satz ist richtig?",
+   "instr": "Wähle den Satz mit dem Verb auf Position 2.",
+   "source": {
+    "chapter": 12,
+    "exercise": "5a"
+   },
+   "items": [
+    "((Am Abend lese ich ein Buch.|Am Abend ich lese ein Buch.))",
+    "((Jetzt habe ich Hunger.|Jetzt ich habe Hunger.))",
+    "((In Berlin gibt es viele Museen.|In Berlin es gibt viele Museen.))",
+    "((Leider ist das Café geschlossen.|Leider das Café ist geschlossen.))",
+    "((Meine Eltern wohnen auf dem Land.|Meine Eltern auf dem Land wohnen.))",
+    "((Samstags kauft Tim auf dem Markt ein.|Samstags Tim kauft auf dem Markt ein.))"
+   ]
+  },
+  {
+   "id": "u7",
+   "type": "type",
+   "title": "Fehler in der Wortstellung",
+   "instr": "Das Verb steht falsch. Korrigiere den Satz. Lass Position 1 so, wie sie ist.",
+   "source": {
+    "chapter": 12,
+    "exercise": "5b"
+   },
+   "items": [
+    {
+     "q": "Ich jeden Tag fahre mit dem Bus.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich fahre jeden Tag mit dem Bus"
+     ],
+     "bad": [
+      "Ich jeden Tag fahre mit dem Bus",
+      "Ich fahren jeden Tag mit dem Bus"
+     ],
+     "spec": "ex5.1 — subject first, verb after adverb → move to pos. 2"
+    },
+    {
+     "q": "Im Bus ich lese meistens Nachrichten.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Im Bus lese ich meistens Nachrichten"
+     ],
+     "bad": [
+      "Im Bus ich lese meistens Nachrichten",
+      "Im Bus lese meistens ich Nachrichten"
+     ],
+     "spec": "ex5.2 — place in pos. 1, subject after verb"
+    },
+    {
+     "q": "Meine Kollegen oft trinken grünen Tee.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Meine Kollegen trinken oft grünen Tee"
+     ],
+     "bad": [
+      "Meine Kollegen oft trinken grünen Tee"
+     ],
+     "spec": "ex5.3 — adverb between subject and verb"
+    },
+    {
+     "q": "Um zwölf wir machen Mittagspause.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Um zwölf machen wir Mittagspause"
+     ],
+     "bad": [
+      "Um zwölf wir machen Mittagspause"
+     ],
+     "spec": "ex5.4 — time in pos. 1"
+    },
+    {
+     "q": "Nach der Arbeit ich gehe in den Park.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nach der Arbeit gehe ich in den Park"
+     ],
+     "bad": [
+      "Nach der Arbeit ich gehe in den Park"
+     ],
+     "spec": "ex5.5 — time phrase in pos. 1"
+    },
+    {
+     "q": "Ihr am Freitag spielt Volleyball.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ihr spielt am Freitag Volleyball"
+     ],
+     "bad": [
+      "Ihr am Freitag spielt Volleyball",
+      "Ihr spielen am Freitag Volleyball"
+     ],
+     "spec": "ex5.6 — subject first, verb after time"
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "type": "type",
+   "title": "Imperativ mit Sie",
+   "instr": "Schreib eine Aufforderung mit Sie. Das Verb steht ganz vorn.",
+   "source": {
+    "chapter": 12,
+    "exercise": "6"
+   },
+   "items": [
+    {
+     "q": "Sie · warten",
+     "pre": "",
+     "end": "!",
+     "ok": [
+      "Warten Sie"
+     ],
+     "bad": [
+      "Sie warten",
+      "Wartet Sie"
+     ],
+     "spec": "ex6.1 — Sie-imperative, verb only"
+    },
+    {
+     "q": "Sie · hier · unterschreiben",
+     "pre": "",
+     "end": "!",
+     "ok": [
+      "Unterschreiben Sie hier"
+     ],
+     "bad": [
+      "Sie unterschreiben hier",
+      "Unterschreiben hier Sie"
+     ],
+     "spec": "ex6.2 — verb + Sie + adverb"
+    },
+    {
+     "q": "das Formular · ausfüllen · Sie",
+     "pre": "",
+     "end": "!",
+     "ok": [
+      "Füllen Sie das Formular aus"
+     ],
+     "bad": [
+      "Ausfüllen Sie das Formular",
+      "Füllen Sie aus das Formular"
+     ],
+     "spec": "ex6.3 — verb + Sie + object (separable verb, prefix at the end)"
+    },
+    {
+     "q": "jetzt · Sie · tief · atmen",
+     "pre": "",
+     "end": "!",
+     "ok": [
+      "Atmen Sie jetzt tief"
+     ],
+     "bad": [
+      "Jetzt atmen Sie tief",
+      "Sie atmen jetzt tief"
+     ],
+     "spec": "ex6.4 — verb + Sie + two adverbs"
+    },
+    {
+     "q": "Sie · der Ärztin · Ihre Karte · geben",
+     "pre": "",
+     "end": "!",
+     "ok": [
+      "Geben Sie der Ärztin Ihre Karte"
+     ],
+     "bad": [
+      "Sie geben der Ärztin Ihre Karte",
+      "Geben der Ärztin Sie Ihre Karte"
+     ],
+     "spec": "ex6.5 — verb + Sie + dative + accusative"
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "type",
+   "title": "Zeit und Ort",
+   "instr": "Schreib den Satz. Beginne so, wie es in Klammern steht. Denk daran: erst die Zeit, dann der Ort.",
+   "source": {
+    "chapter": 12,
+    "exercise": "7"
+   },
+   "items": [
+    {
+     "q": "seit Oktober · ich · studiere · in Wien (Beginne mit ich.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich studiere seit Oktober in Wien"
+     ],
+     "bad": [
+      "Ich studiere in Wien seit Oktober",
+      "Ich seit Oktober studiere in Wien"
+     ],
+     "spec": "ex7.1 — subject first, time before place"
+    },
+    {
+     "q": "wohne · im Studentenwohnheim · ich · seit drei Monaten (Beginne mit der Zeit.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Seit drei Monaten wohne ich im Studentenwohnheim"
+     ],
+     "bad": [
+      "Seit drei Monaten ich wohne im Studentenwohnheim"
+     ],
+     "spec": "ex7.2 — time in pos. 1, inversion"
+    },
+    {
+     "q": "ich · jeden Morgen · in die Uni · fahre (Beginne mit ich.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich fahre jeden Morgen in die Uni"
+     ],
+     "bad": [
+      "Ich fahre in die Uni jeden Morgen",
+      "Ich jeden Morgen fahre in die Uni"
+     ],
+     "spec": "ex7.3 — subject first, Wie oft before Wohin"
+    },
+    {
+     "q": "am Dienstag und Donnerstag · ich · arbeite · in einem Café (Beginne mit der Zeit.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Dienstag und Donnerstag arbeite ich in einem Café"
+     ],
+     "bad": [
+      "Am Dienstag und Donnerstag ich arbeite in einem Café"
+     ],
+     "spec": "ex7.4 — long time phrase in pos. 1"
+    },
+    {
+     "q": "esse · in der Mensa · ich · mittags (Beginne mit ich.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich esse mittags in der Mensa"
+     ],
+     "bad": [
+      "Ich esse in der Mensa mittags",
+      "Ich mittags esse in der Mensa"
+     ],
+     "spec": "ex7.5 — subject first, time before place"
+    },
+    {
+     "q": "lerne · ich · in der Bibliothek · am Nachmittag (Beginne mit der Zeit.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Nachmittag lerne ich in der Bibliothek"
+     ],
+     "bad": [
+      "Am Nachmittag ich lerne in der Bibliothek"
+     ],
+     "spec": "ex7.6 — time in pos. 1"
+    },
+    {
+     "q": "ich · zum Schwimmen · gehe · einmal pro Woche (Beginne mit ich.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich gehe einmal pro Woche zum Schwimmen"
+     ],
+     "bad": [
+      "Ich gehe zum Schwimmen einmal pro Woche",
+      "Ich einmal pro Woche gehe zum Schwimmen"
+     ],
+     "spec": "ex7.7 — Wie oft before Wohin"
+    },
+    {
+     "q": "nach Linz · fahre · ich · am Freitagabend (Beginne mit der Zeit.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Freitagabend fahre ich nach Linz"
+     ],
+     "bad": [
+      "Am Freitagabend ich fahre nach Linz"
+     ],
+     "spec": "ex7.8 — time in pos. 1, Wohin at the end"
+    },
+    {
+     "q": "bin · ich · bei meinen Eltern · bis Sonntag (Beginne mit ich.)",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ich bin bis Sonntag bei meinen Eltern"
+     ],
+     "bad": [
+      "Ich bin bei meinen Eltern bis Sonntag",
+      "Ich bis Sonntag bin bei meinen Eltern"
+     ],
+     "spec": "ex7.9 — Wie lange before Wo"
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Nadias Woche",
+   "instr": "Hier ist Nadias Kalender. Erzähl von ihrer Woche: Beginne mit dem Tag (am …). Das Verb kommt sofort danach.",
+   "source": {
+    "chapter": 12,
+    "training": "Position 2 im Satz"
+   },
+   "items": [
+    {
+     "q": "Montag: Sie hat Deutschkurs.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Montag hat sie Deutschkurs"
+     ],
+     "bad": [
+      "Am Montag sie hat Deutschkurs",
+      "Montag sie hat Deutschkurs"
+     ],
+     "spec": "drill 1 — Am + day in pos. 1, haben"
+    },
+    {
+     "q": "Dienstag: Sie geht schwimmen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Dienstag geht sie schwimmen"
+     ],
+     "bad": [
+      "Am Dienstag sie geht schwimmen"
+     ],
+     "spec": "drill 2 — gehen + infinitive"
+    },
+    {
+     "q": "Mittwoch: Sie besucht ihre Oma.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Mittwoch besucht sie ihre Oma"
+     ],
+     "bad": [
+      "Am Mittwoch sie besucht ihre Oma"
+     ],
+     "spec": "drill 3 — regular verb + object"
+    },
+    {
+     "q": "Donnerstag: Sie kocht für Freunde.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Donnerstag kocht sie für Freunde"
+     ],
+     "bad": [
+      "Am Donnerstag sie kocht für Freunde"
+     ],
+     "spec": "drill 4 — regular verb"
+    },
+    {
+     "q": "Freitag: Sie tanzt Salsa.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Freitag tanzt sie Salsa"
+     ],
+     "bad": [
+      "Am Freitag sie tanzt Salsa"
+     ],
+     "spec": "drill 5 — regular verb"
+    },
+    {
+     "q": "Wochenende: Sie fährt zu ihrer Schwester.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Wochenende fährt sie zu ihrer Schwester"
+     ],
+     "bad": [
+      "Am Wochenende sie fährt zu ihrer Schwester"
+     ],
+     "spec": "drill 6 — am Wochenende"
+    },
+    {
+     "q": "Samstag: Sie muss putzen.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Samstag muss sie putzen"
+     ],
+     "bad": [
+      "Am Samstag sie muss putzen",
+      "Am Samstag muss putzen sie"
+     ],
+     "spec": "drill 7 — modal verb in pos. 2, infinitive at the end"
+    },
+    {
+     "q": "Sonntag: Sie will lange frühstücken.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Am Sonntag will sie lange frühstücken"
+     ],
+     "bad": [
+      "Am Sonntag sie will lange frühstücken",
+      "Am Sonntag will sie frühstücken lange"
+     ],
+     "spec": "drill 8 — modal verb + infinitive"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Nadias Woche",
+  "intro": "Beginne mit dem Tag. Das Verb kommt sofort danach – dann das Subjekt.",
+  "altLabel": "Weiter",
+  "items": [
+   {
+    "cue": [
+     [
+      "e",
+      "calendar",
+      "Montag"
+     ],
+     [
+      "n",
+      "user-round",
+      "sie"
+     ],
+     [
+      "x",
+      "book-open",
+      "Deutschkurs haben"
+     ]
+    ],
+    "say": "{e:Am Montag} {v:hat} sie Deutschkurs."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "calendar",
+      "Dienstag"
+     ],
+     [
+      "n",
+      "user-round",
+      "sie"
+     ],
+     [
+      "x",
+      "waves",
+      "schwimmen gehen"
+     ]
+    ],
+    "say": "{e:Am Dienstag} {v:geht} sie schwimmen."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "calendar",
+      "Mittwoch"
+     ],
+     [
+      "n",
+      "user-round",
+      "sie"
+     ],
+     [
+      "x",
+      "heart",
+      "ihre Oma besuchen"
+     ]
+    ],
+    "say": "{e:Am Mittwoch} {v:besucht} sie ihre Oma."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "calendar",
+      "Donnerstag"
+     ],
+     [
+      "n",
+      "user-round",
+      "sie"
+     ],
+     [
+      "x",
+      "chef-hat",
+      "für Freunde kochen"
+     ]
+    ],
+    "say": "{e:Am Donnerstag} {v:kocht} sie für Freunde."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "calendar",
+      "Freitag"
+     ],
+     [
+      "n",
+      "user-round",
+      "sie"
+     ],
+     [
+      "x",
+      "music",
+      "Salsa tanzen"
+     ]
+    ],
+    "say": "{e:Am Freitag} {v:tanzt} sie Salsa."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "calendar",
+      "Wochenende"
+     ],
+     [
+      "n",
+      "user-round",
+      "sie"
+     ],
+     [
+      "x",
+      "train-front",
+      "zu ihrer Schwester fahren"
+     ]
+    ],
+    "say": "{e:Am Wochenende} {v:fährt} sie zu ihrer Schwester."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "calendar",
+      "Samstag"
+     ],
+     [
+      "n",
+      "user-round",
+      "sie"
+     ],
+     [
+      "x",
+      "sparkles",
+      "putzen müssen"
+     ]
+    ],
+    "say": "{e:Am Samstag} {v:muss} sie {t:putzen}."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "calendar",
+      "Sonntag"
+     ],
+     [
+      "n",
+      "user-round",
+      "sie"
+     ],
+     [
+      "x",
+      "coffee",
+      "lange frühstücken wollen"
+     ]
+    ],
+    "say": "{e:Am Sonntag} {v:will} sie lange {t:frühstücken}."
+   },
+   {
+    "cue": [
+     [
+      "e",
+      "sunrise",
+      "Jeden Morgen"
+     ],
+     [
+      "n",
+      "user-round",
+      "sie"
+     ],
+     [
+      "x",
+      "footprints",
+      "joggen"
+     ]
+    ],
+    "say": "{e:Jeden Morgen} {v:joggt} sie."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 12,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8"
+  ]
+ }
+}

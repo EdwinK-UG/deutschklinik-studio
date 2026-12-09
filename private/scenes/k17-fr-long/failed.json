@@ -1,0 +1,28 @@
+[
+ {
+  "clip": "audio/e09.mp3",
+  "part": 3,
+  "line": "e09",
+  "lang": "fr",
+  "text": ". Mais",
+  "want": 0.07,
+  "top_other": [
+   "en",
+   0.2
+  ],
+  "ok": false
+ },
+ {
+  "clip": "audio/e09.mp3",
+  "part": 5,
+  "line": "e09",
+  "lang": "fr",
+  "text": "et",
+  "want": 0.05,
+  "top_other": [
+   "en",
+   0.22
+  ],
+  "ok": false
+ }
+]

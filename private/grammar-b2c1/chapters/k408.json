@@ -1,0 +1,1710 @@
+{
+ "n": 408,
+ "level": "C1",
+ "title": "Bekannt und neu: Informationen im Satz anordnen",
+ "kicker": "Die Torte bringt sie einer Nachbarin.",
+ "intro": "Im deutschen Satz steht Bekanntes eher links und Neues eher rechts. Wer etwas betonen oder einen Text ordnen will, nutzt dazu die Position 1 vor dem Verb.",
+ "hero": "Die alte Torte bringt Selin einer Nachbarin, eine neue backt sie für die Gäste.",
+ "scene": {
+  "kind": "information",
+  "bubble": "Die Torte bringt sie *einer Nachbarin*.",
+  "label": "Bekanntes vorn, Neues am Ende",
+  "alt": "Eine Frau trägt eine Torte zur Nachbarwohnung."
+ },
+ "understand": [
+  {
+   "type": "grid",
+   "title": "Bekanntes links, Neues rechts",
+   "head": [
+    "",
+    "Position 1",
+    "Verb 1",
+    "bekannt",
+    "te-ka-mo-lo",
+    "neu",
+    "Verb 2"
+   ],
+   "rows": [
+    [
+     "ein Objekt, schon bekannt",
+     "Wir",
+     "{v:wollen}",
+     "die Torte / unsere Torte",
+     "heute Abend im Garten",
+     "",
+     "{t:essen}."
+    ],
+    [
+     "ein Objekt, neu",
+     "Wir",
+     "{v:wollen}",
+     "",
+     "heute Abend im Garten",
+     "eine Torte",
+     "{t:essen}."
+    ],
+    [
+     "zwei Objekte: Dativ bekannt, Akkusativ neu",
+     "Die Ärztin",
+     "{v:gibt}",
+     "dem Patienten",
+     "gleich",
+     "ein Rezept.",
+     ""
+    ],
+    [
+     "zwei Objekte: beide bestimmt, Akkusativ im Fokus",
+     "Die Ärztin",
+     "{v:gibt}",
+     "dem Patienten",
+     "gleich",
+     "das Rezept.",
+     ""
+    ],
+    [
+     "zwei Objekte: Akkusativ bekannt, Dativ neu",
+     "Die Ärztin",
+     "{v:gibt}",
+     "das Rezept",
+     "gleich",
+     "einer Kollegin.",
+     ""
+    ]
+   ],
+   "hl": [
+    1,
+    2,
+    4
+   ],
+   "foot": "Die Spalte neu liegt direkt vor dem zweiten Verbteil – dort, wo der Satz seinen Schwerpunkt hat. In Zeile 4 sind beide Objekte bestimmt; das Akkusativobjekt steht trotzdem rechts, weil es hier die wichtige Information ist (das Rezept, nicht die Überweisung)."
+  },
+  {
+   "type": "cards",
+   "title": "Zwei Faustregeln",
+   "items": [
+    {
+     "t": "Neu und wichtig: rechts",
+     "icon": "arrow-right",
+     "p": "Die wichtigste Information eines deutschen Satzes steht meistens weit rechts, kurz vor dem zweiten Verbteil. In der Regel ist das die neue Information. Neues wird mit dem unbestimmten Artikel (ein, eine, kein) oder ohne Artikel eingeführt – mehr zu den Artikeln in Kapitel 48.",
+     "ex": "Gestern {v:hat} mir der Hausmeister {e:einen Ersatzschlüssel} {t:gegeben}."
+    },
+    {
+     "t": "Bekannt: links von te-ka-mo-lo",
+     "icon": "arrow-left",
+     "p": "Was schon erwähnt wurde oder allen klar ist, trägt meist den bestimmten Artikel oder einen Possessivartikel. Es steht im Mittelfeld links von den Angaben zu Zeit, Grund, Art und Ort – zu diesen Angaben siehe Kapitel 4.",
+     "ex": "Ich {v:habe} {e:den Ersatzschlüssel} sofort am Bund {t:befestigt}."
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "title": "Was auf Position 1 steht, gibt die Richtung vor",
+   "head": [
+    "Auf Position 1",
+    "Beispiel",
+    "Wirkung"
+   ],
+   "rows": [
+    [
+     "Zeitangabe",
+     "{e:Am Montag} {v:bin} ich zum Zahnarzt {t:gegangen}.",
+     "sehr häufig; der Text bekommt einen zeitlichen Ablauf (am Montag … danach … am Abend …)"
+    ],
+    [
+     "Ortsangabe",
+     "{e:Im Wartezimmer} {v:habe} ich eine alte Schulfreundin {t:getroffen}.",
+     "der Text wird räumlich gegliedert (im Wartezimmer … draußen … an der Haltestelle …)"
+    ],
+    [
+     "Objekt",
+     "{e:Eine alte Schulfreundin} {v:habe} ich im Wartezimmer {t:getroffen}.",
+     "das Objekt wird stark betont"
+    ],
+    [
+     "Partizip mit Ergänzung",
+     "{e:Lange geredet} {v:haben} wir allerdings nicht.",
+     "starke Betonung, eher selten"
+    ],
+    [
+     "Adjektiv",
+     "{e:Nervös} {v:war} ich danach nicht mehr.",
+     "starke Betonung, eher selten"
+    ],
+    [
+     "Nebensatz",
+     "{e:Weil sie es eilig hatte,} {v:hat} sie mir ihre Nummer {t:gegeben}.",
+     "der Nebensatz zählt als ein Satzglied; das Verb des Hauptsatzes folgt direkt"
+    ],
+    [
+     "Nebensatz + Verweiswort",
+     "{e:Dass sie mich sofort erkannt hat,} das {v:hat} mich {t:gefreut}.",
+     "ein Pronomen (das, dann, so) nimmt den Nebensatz noch einmal auf"
+    ]
+   ],
+   "foot": "Fast jedes Satzglied kann auf Position 1 rücken und wird dadurch hervorgehoben."
+  },
+  {
+   "type": "note",
+   "title": "Vorsicht bei ungewöhnlichen Anfängen",
+   "text": "Ein Partizip, ein Adjektiv oder ein Objekt auf Position 1 wirkt oft sehr markiert und passt nur in einen klaren Zusammenhang, etwa einen Widerspruch oder eine Gegenüberstellung. Wenn du unsicher bist, beginne lieber mit dem Subjekt, einer Zeit- oder einer Ortsangabe."
+  },
+  {
+   "type": "cards",
+   "title": "Das kann nicht auf Position 1",
+   "items": [
+    {
+     "t": "Negation",
+     "icon": "ban",
+     "p": "nicht, gar nicht, überhaupt nicht",
+     "ex": "Falsch: Nicht habe ich ihn gesehen."
+    },
+    {
+     "t": "Reflexivpronomen",
+     "icon": "repeat",
+     "p": "mich, dich, sich, uns, euch",
+     "ex": "Falsch: Sich hat er beeilt."
+    },
+    {
+     "t": "es als Akkusativobjekt",
+     "icon": "circle-slash",
+     "p": "Das unbetonte es im Akkusativ bleibt im Mittelfeld (mehr dazu in Kapitel 77).",
+     "ex": "Falsch: Es habe ich gestern gekauft."
+    },
+    {
+     "t": "Partikeln allein",
+     "icon": "sparkles",
+     "p": "Fokus- und Modalpartikeln ohne Bezugswort, z. B. sogar, besonders, auch, mal, ja, doch.",
+     "ex": "Falsch: Sogar hat er gelacht. Richtig: Sogar der Chef hat gelacht."
+    },
+    {
+     "t": "trennbare Präfixe",
+     "icon": "scissors",
+     "p": "Fast alle abgetrennten Präfixe bleiben am Satzende.",
+     "ex": "Falsch: An rufe ich dich morgen."
+    }
+   ]
+  },
+  {
+   "type": "merk",
+   "text": "Bekannt nach links, neu nach rechts – und auf Position 1, was den Text ordnet oder was betont werden soll.",
+   "scene": {
+    "kind": "focus",
+    "bubble": "*Im Wartezimmer* habe ich eine alte Schulfreundin getroffen.",
+    "label": "Ortsangabe auf Position 1",
+    "alt": "Zwei Frauen erkennen sich im Wartezimmer einer Praxis."
+   }
+  }
+ ],
+ "examples": [
+  "Ich {v:habe} meinem Vermieter gestern {e:eine Nachricht} {t:geschrieben}.",
+  "Ich {v:habe} die Nachricht gestern {e:einer Freundin} {t:gezeigt}.",
+  "{e:Am Abend} {v:sind} wir noch ins Kino {t:gegangen}.",
+  "{e:Den Film} {v:kannte} ich allerdings schon.",
+  "{e:Gelacht} {v:haben} wir trotzdem viel.",
+  "{e:Ob der Zug pünktlich kommt,} {v:weiß} niemand."
+ ],
+ "exercises": [
+  {
+   "id": "ga8-u1",
+   "type": "choice",
+   "title": "Katos Fahrrad: bestimmt oder unbestimmt?",
+   "instr": "Wähle den passenden Artikel. Neues wird mit dem unbestimmten Artikel eingeführt, schon Bekanntes bekommt den bestimmten.",
+   "source": {
+    "chapter": 8,
+    "exercise": "1"
+   },
+   "items": [
+    "Kato hat sich letzten Monat ((ein|das)) Fahrrad gekauft.",
+    "Am Wochenende hat er ((das|ein)) Fahrrad ((einem|dem)) Nachbarn geliehen.",
+    "((Der|Ein)) Nachbar hatte damit leider ((einen|den)) Unfall.",
+    "Jetzt hat ((das|ein)) Fahrrad ((eine|die)) Delle im Rahmen.",
+    "Kato hat ((das|ein)) Fahrrad zur Reparatur gebracht.",
+    "Nach einer Woche hat er ((das|ein)) Fahrrad zurückbekommen – aber mit ((einem|dem)) knallroten Sattel.",
+    "Kato hat ((den|einen)) Sattel noch am selben Abend abmontiert.",
+    "Jetzt sucht er im Internet ((einen|den)) schlichten schwarzen Sattel."
+   ]
+  },
+  {
+   "id": "ga8-u2",
+   "type": "order",
+   "title": "Neues kommt nach rechts",
+   "instr": "Bilde Sätze aus allen Bausteinen. Der großgeschriebene Baustein steht am Anfang. Das Objekt mit unbestimmtem Artikel ist neu.",
+   "source": {
+    "chapter": 8,
+    "exercise": "2"
+   },
+   "items": [
+    {
+     "tiles": [
+      "kaufen",
+      "ein Geschenk",
+      "für Oma",
+      "morgen",
+      "Wir"
+     ],
+     "ok": [
+      "Wir kaufen morgen für Oma ein Geschenk",
+      "Wir kaufen morgen ein Geschenk für Oma"
+     ],
+     "end": ".",
+     "spec": "ex2.1 — neues Akkusativobjekt nach der Zeitangabe"
+    },
+    {
+     "tiles": [
+      "am liebsten",
+      "Ich",
+      "sofort",
+      "ein Nickerchen",
+      "würde",
+      "machen"
+     ],
+     "ok": [
+      "Ich würde am liebsten sofort ein Nickerchen machen"
+     ],
+     "end": ".",
+     "spec": "ex2.2 — neues Objekt direkt vor dem Infinitiv"
+    },
+    {
+     "tiles": [
+      "Kannst",
+      "ein Brot",
+      "du",
+      "vom Bäcker",
+      "holen",
+      "morgen früh"
+     ],
+     "ok": [
+      "Kannst du morgen früh vom Bäcker ein Brot holen",
+      "Kannst du morgen früh ein Brot vom Bäcker holen"
+     ],
+     "end": "?",
+     "spec": "ex2.3 — Frage, neues Objekt rechts von der Zeitangabe"
+    },
+    {
+     "tiles": [
+      "habe",
+      "einer Nachbarin",
+      "Ich",
+      "geholfen",
+      "am Vormittag"
+     ],
+     "ok": [
+      "Ich habe am Vormittag einer Nachbarin geholfen"
+     ],
+     "end": ".",
+     "spec": "ex2.4 — neues Dativobjekt rechts von der Zeitangabe"
+    },
+    {
+     "tiles": [
+      "nächsten Monat",
+      "wird",
+      "Die Schule",
+      "neue Tablets für alle Klassen",
+      "kaufen"
+     ],
+     "ok": [
+      "Die Schule wird nächsten Monat neue Tablets für alle Klassen kaufen"
+     ],
+     "end": ".",
+     "spec": "ex2.5 — Futur, neues Objekt ohne Artikel im Plural vor dem Infinitiv"
+    },
+    {
+     "tiles": [
+      "wegen der Bauarbeiten",
+      "gibt",
+      "heute",
+      "Es",
+      "kein warmes Wasser"
+     ],
+     "ok": [
+      "Es gibt heute wegen der Bauarbeiten kein warmes Wasser",
+      "Es gibt wegen der Bauarbeiten heute kein warmes Wasser"
+     ],
+     "end": ".",
+     "spec": "ex2.6 — es gibt + neues Objekt (kein-) am Satzende"
+    }
+   ]
+  },
+  {
+   "id": "ga8-u3",
+   "type": "order",
+   "title": "Zwei Objekte: bekannt vor neu",
+   "instr": "Bilde Sätze aus allen Bausteinen. Der großgeschriebene Baustein vor dem Verb steht am Anfang. Bekanntes (bestimmter Artikel, Possessivartikel) kommt nach links, Neues (unbestimmter Artikel) nach rechts.",
+   "source": {
+    "chapter": 8,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "tiles": [
+      "letzten Sonntag",
+      "eine Uhr",
+      "Sie",
+      "ihrem Bruder",
+      "hat",
+      "geschenkt"
+     ],
+     "ok": [
+      "Sie hat ihrem Bruder letzten Sonntag eine Uhr geschenkt",
+      "Sie hat letzten Sonntag ihrem Bruder eine Uhr geschenkt"
+     ],
+     "end": ".",
+     "spec": "ex3.1 — bekannter Dativ links, neuer Akkusativ rechts"
+    },
+    {
+     "tiles": [
+      "eine Umarmung",
+      "Er",
+      "der Schwester",
+      "hat",
+      "gegeben"
+     ],
+     "ok": [
+      "Er hat der Schwester eine Umarmung gegeben"
+     ],
+     "end": ".",
+     "spec": "ex3.2 — bestimmter Dativ vor unbestimmtem Akkusativ"
+    },
+    {
+     "tiles": [
+      "zum Abschied",
+      "haben",
+      "geschenkt",
+      "dem Nachbarn",
+      "Wir",
+      "einen Korb Äpfel"
+     ],
+     "ok": [
+      "Wir haben dem Nachbarn zum Abschied einen Korb Äpfel geschenkt",
+      "Wir haben dem Nachbarn einen Korb Äpfel zum Abschied geschenkt",
+      "Wir haben zum Abschied dem Nachbarn einen Korb Äpfel geschenkt"
+     ],
+     "end": ".",
+     "spec": "ex3.3 — Dativ bekannt, Akkusativ neu, Angabe dazwischen oder danach"
+    },
+    {
+     "tiles": [
+      "einem Kollegen",
+      "Der Nachbar",
+      "die Äpfel",
+      "verkauft",
+      "hat"
+     ],
+     "ok": [
+      "Der Nachbar hat die Äpfel einem Kollegen verkauft"
+     ],
+     "end": ".",
+     "spec": "ex3.4 — bekannter Akkusativ vor neuem Dativ"
+    },
+    {
+     "tiles": [
+      "ein neues Lied",
+      "spielte",
+      "Der Straßenmusiker",
+      "den Leuten am Marktplatz",
+      "jeden Samstag"
+     ],
+     "ok": [
+      "Der Straßenmusiker spielte den Leuten am Marktplatz jeden Samstag ein neues Lied",
+      "Der Straßenmusiker spielte jeden Samstag den Leuten am Marktplatz ein neues Lied"
+     ],
+     "end": ".",
+     "spec": "ex3.5 — bekannter Dativ, Zeitangabe, neuer Akkusativ am Ende"
+    },
+    {
+     "tiles": [
+      "vielen Touristen",
+      "Er",
+      "die Lieder",
+      "spielte",
+      "im letzten Sommer"
+     ],
+     "ok": [
+      "Er spielte die Lieder im letzten Sommer vielen Touristen",
+      "Er spielte im letzten Sommer die Lieder vielen Touristen"
+     ],
+     "end": ".",
+     "spec": "ex3.6 — bekannter Akkusativ links, neuer Dativ (Quantor) rechts"
+    }
+   ]
+  },
+  {
+   "id": "ga8-u4",
+   "type": "type",
+   "title": "Wie bitte? Überrascht widersprechen",
+   "instr": "Du bist überrascht und wiederholst den betonten Satzteil. Stelle ihn in deiner Antwort auf Position 1 und verneine.",
+   "source": {
+    "chapter": 8,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "Hast du die Nachbarin heute getroffen?",
+     "pre": "Die Nachbarin? Nein,",
+     "end": ". Ich klingle später bei ihr.",
+     "ok": [
+      "die Nachbarin habe ich heute nicht getroffen",
+      "die Nachbarin habe ich heute noch nicht getroffen",
+      "die Nachbarin habe ich nicht getroffen",
+      "die Nachbarin habe ich noch nicht getroffen"
+     ],
+     "bad": [
+      "ich habe die Nachbarin heute nicht getroffen",
+      "die Nachbarin ich habe heute nicht getroffen"
+     ],
+     "spec": "ex4.1 — Akkusativobjekt auf Position 1, Inversion"
+    },
+    {
+     "q": "Fährt Amara nach Leipzig?",
+     "pre": "Nach Leipzig? Nein,",
+     "end": ". Sie fliegt nach Wien.",
+     "ok": [
+      "nach Leipzig fährt Amara nicht",
+      "nach Leipzig fährt sie nicht"
+     ],
+     "bad": [
+      "Amara fährt nicht nach Leipzig",
+      "nach Leipzig Amara fährt nicht"
+     ],
+     "spec": "ex4.2 — Richtungsangabe auf Position 1"
+    },
+    {
+     "q": "Gehört das Handy dem Trainer?",
+     "pre": "Dem Trainer? Nein,",
+     "end": ". Er hat ein ganz anderes Modell.",
+     "ok": [
+      "dem Trainer gehört das Handy nicht",
+      "dem Trainer gehört es nicht",
+      "dem Trainer gehört das nicht"
+     ],
+     "bad": [
+      "das Handy gehört dem Trainer nicht",
+      "dem Trainer gehört nicht das Handy"
+     ],
+     "spec": "ex4.3 — Dativobjekt auf Position 1"
+    },
+    {
+     "q": "Hast du die Rechnung bezahlt?",
+     "pre": "Bezahlt? Nein,",
+     "end": ". Ich habe sie nur geprüft.",
+     "ok": [
+      "bezahlt habe ich die Rechnung nicht",
+      "bezahlt habe ich die Rechnung noch nicht",
+      "bezahlt habe ich sie nicht",
+      "bezahlt habe ich sie noch nicht"
+     ],
+     "bad": [
+      "ich habe die Rechnung nicht bezahlt",
+      "bezahlt ich habe die Rechnung nicht"
+     ],
+     "spec": "ex4.4 — Partizip auf Position 1"
+    },
+    {
+     "q": "Machst du im Mai Urlaub?",
+     "pre": "Im Mai? Nein,",
+     "end": ". Da haben wir die meisten Aufträge.",
+     "ok": [
+      "im Mai mache ich keinen Urlaub"
+     ],
+     "bad": [
+      "ich mache im Mai keinen Urlaub",
+      "im Mai ich mache keinen Urlaub"
+     ],
+     "spec": "ex4.5 — Zeitangabe auf Position 1, Negation mit kein-"
+    },
+    {
+     "q": "Ist der Film spannend?",
+     "pre": "Spannend? Nein,",
+     "end": ". Ich bin fast eingeschlafen.",
+     "ok": [
+      "spannend ist der Film nicht",
+      "spannend ist er nicht"
+     ],
+     "bad": [
+      "der Film ist nicht spannend",
+      "spannend der Film ist nicht"
+     ],
+     "spec": "ex4 extra — prädikatives Adjektiv auf Position 1"
+    }
+   ]
+  },
+  {
+   "id": "ga8-u5a",
+   "type": "select",
+   "title": "Was darf auf Position 1?",
+   "instr": "Welche Satzglieder dürfen vor dem konjugierten Verb stehen? Wähle alle, die an der ersten Stelle möglich sind.",
+   "source": {
+    "chapter": 8,
+    "exercise": "5a"
+   },
+   "items": [
+    {
+     "q": "Ich habe mich gestern im Kino gelangweilt.",
+     "options": [
+      "mich",
+      "gestern",
+      "im Kino",
+      "gelangweilt"
+     ],
+     "ok": [
+      "gestern",
+      "im Kino",
+      "gelangweilt"
+     ],
+     "spec": "ex5a — Reflexivpronomen nicht möglich; Zeit, Ort, Partizip möglich"
+    },
+    {
+     "q": "Ich kann es dir leider nicht erklären.",
+     "options": [
+      "es",
+      "dir",
+      "leider",
+      "nicht",
+      "erklären"
+     ],
+     "ok": [
+      "dir",
+      "leider",
+      "erklären"
+     ],
+     "spec": "ex5a — es (Akkusativ) und nicht unmöglich; Dativpronomen, Satzadverb, Infinitiv möglich"
+    },
+    {
+     "q": "Wir rufen dich mal nach dem Essen an.",
+     "options": [
+      "dich",
+      "mal",
+      "nach dem Essen",
+      "an"
+     ],
+     "ok": [
+      "dich",
+      "nach dem Essen"
+     ],
+     "spec": "ex5a — Modalpartikel mal und Präfix an unmöglich; betontes dich möglich"
+    },
+    {
+     "q": "Sie hat gestern sogar die Fenster geputzt.",
+     "options": [
+      "gestern",
+      "sogar",
+      "sogar die Fenster",
+      "die Fenster",
+      "geputzt"
+     ],
+     "ok": [
+      "gestern",
+      "sogar die Fenster",
+      "die Fenster",
+      "geputzt"
+     ],
+     "spec": "ex5a — Fokuspartikel nur mit ihrem Bezugswort"
+    },
+    {
+     "q": "Er hat nur mit den Schultern gezuckt.",
+     "options": [
+      "nur",
+      "nur mit den Schultern",
+      "mit den Schultern",
+      "gezuckt"
+     ],
+     "ok": [
+      "nur mit den Schultern",
+      "mit den Schultern",
+      "gezuckt"
+     ],
+     "spec": "ex5a — nur allein unmöglich"
+    },
+    {
+     "q": "Ihr habt euch überhaupt nicht über den Lärm beschwert.",
+     "options": [
+      "euch",
+      "überhaupt nicht",
+      "über den Lärm"
+     ],
+     "ok": [
+      "über den Lärm"
+     ],
+     "spec": "ex5a — Reflexivpronomen und überhaupt nicht unmöglich"
+    },
+    {
+     "q": "Wir sehen uns den Film morgen gemeinsam an.",
+     "options": [
+      "uns",
+      "den Film",
+      "morgen",
+      "gemeinsam",
+      "an"
+     ],
+     "ok": [
+      "den Film",
+      "morgen",
+      "gemeinsam"
+     ],
+     "spec": "ex5a — Reflexivpronomen und trennbares Präfix unmöglich"
+    },
+    {
+     "q": "Ich lese es dir sogar gern vor.",
+     "options": [
+      "es",
+      "dir",
+      "sogar",
+      "gern",
+      "vor"
+     ],
+     "ok": [
+      "dir",
+      "gern"
+     ],
+     "spec": "ex5a — es, alleinstehende Fokuspartikel (sogar) und Präfix vor unmöglich"
+    }
+   ]
+  },
+  {
+   "id": "ga8-u5b",
+   "type": "type",
+   "title": "Den Fokus wechseln",
+   "instr": "Stelle den angegebenen Satzteil auf Position 1. Das Subjekt rückt hinter das konjugierte Verb, alle anderen Satzteile behalten ihre Reihenfolge. Lies den Satz danach laut und betone das erste Satzglied.",
+   "source": {
+    "chapter": 8,
+    "exercise": "5b"
+   },
+   "items": [
+    {
+     "q": "Ich habe mich gestern im Kino gelangweilt. → Position 1: gestern",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Gestern habe ich mich im Kino gelangweilt"
+     ],
+     "bad": [
+      "Gestern ich habe mich im Kino gelangweilt"
+     ],
+     "spec": "ex5b — Zeitangabe vorn"
+    },
+    {
+     "q": "Ich habe mich gestern im Kino gelangweilt. → Position 1: im Kino",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Im Kino habe ich mich gestern gelangweilt"
+     ],
+     "bad": [
+      "Im Kino ich habe mich gestern gelangweilt",
+      "Im Kino habe mich ich gestern gelangweilt"
+     ],
+     "spec": "ex5b — Ortsangabe vorn"
+    },
+    {
+     "q": "Ich habe mich gestern im Kino gelangweilt. → Position 1: gelangweilt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Gelangweilt habe ich mich gestern im Kino"
+     ],
+     "bad": [
+      "Gelangweilt ich habe mich gestern im Kino"
+     ],
+     "spec": "ex5b — Partizip vorn"
+    },
+    {
+     "q": "Ich kann es dir leider nicht erklären. → Position 1: dir",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Dir kann ich es leider nicht erklären"
+     ],
+     "bad": [
+      "Dir ich kann es leider nicht erklären",
+      "Dir kann es ich leider nicht erklären"
+     ],
+     "spec": "ex5b — Dativpronomen vorn"
+    },
+    {
+     "q": "Ich kann es dir leider nicht erklären. → Position 1: leider",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Leider kann ich es dir nicht erklären"
+     ],
+     "bad": [
+      "Leider ich kann es dir nicht erklären"
+     ],
+     "spec": "ex5b — Satzadverb vorn"
+    },
+    {
+     "q": "Ich kann es dir leider nicht erklären. → Position 1: erklären",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Erklären kann ich es dir leider nicht"
+     ],
+     "bad": [
+      "Erklären ich kann es dir leider nicht"
+     ],
+     "spec": "ex5b — Infinitiv vorn"
+    },
+    {
+     "q": "Wir rufen dich mal nach dem Essen an. → Position 1: dich",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Dich rufen wir mal nach dem Essen an"
+     ],
+     "bad": [
+      "Dich wir rufen mal nach dem Essen an"
+     ],
+     "spec": "ex5b — betontes Akkusativpronomen vorn"
+    },
+    {
+     "q": "Wir rufen dich mal nach dem Essen an. → Position 1: nach dem Essen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nach dem Essen rufen wir dich mal an"
+     ],
+     "bad": [
+      "Nach dem Essen wir rufen dich mal an",
+      "Nach dem Essen rufen dich wir mal an"
+     ],
+     "spec": "ex5b — Zeitangabe vorn"
+    },
+    {
+     "q": "Sie hat gestern sogar die Fenster geputzt. → Position 1: gestern",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Gestern hat sie sogar die Fenster geputzt"
+     ],
+     "bad": [
+      "Gestern sie hat sogar die Fenster geputzt"
+     ],
+     "spec": "ex5b — Zeitangabe vorn"
+    },
+    {
+     "q": "Sie hat gestern sogar die Fenster geputzt. → Position 1: sogar die Fenster",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sogar die Fenster hat sie gestern geputzt"
+     ],
+     "bad": [
+      "Sogar hat sie gestern die Fenster geputzt"
+     ],
+     "spec": "ex5b — Fokuspartikel mit Bezugswort vorn"
+    },
+    {
+     "q": "Sie hat gestern sogar die Fenster geputzt. → Position 1: die Fenster",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Die Fenster hat sie gestern sogar geputzt"
+     ],
+     "bad": [
+      "Die Fenster sie hat gestern sogar geputzt"
+     ],
+     "spec": "ex5b — Akkusativobjekt vorn, sogar bleibt im Mittelfeld"
+    },
+    {
+     "q": "Sie hat gestern sogar die Fenster geputzt. → Position 1: geputzt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Geputzt hat sie gestern sogar die Fenster"
+     ],
+     "bad": [
+      "Geputzt sie hat gestern sogar die Fenster"
+     ],
+     "spec": "ex5b — Partizip vorn"
+    },
+    {
+     "q": "Er hat nur mit den Schultern gezuckt. → Position 1: nur mit den Schultern",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Nur mit den Schultern hat er gezuckt"
+     ],
+     "bad": [
+      "Nur hat er mit den Schultern gezuckt"
+     ],
+     "spec": "ex5b — Fokuspartikel + Präpositionalgruppe vorn"
+    },
+    {
+     "q": "Er hat nur mit den Schultern gezuckt. → Position 1: mit den Schultern",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Mit den Schultern hat er nur gezuckt"
+     ],
+     "bad": [
+      "Mit den Schultern er hat nur gezuckt"
+     ],
+     "spec": "ex5b — Präpositionalgruppe vorn"
+    },
+    {
+     "q": "Er hat nur mit den Schultern gezuckt. → Position 1: gezuckt",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Gezuckt hat er nur mit den Schultern"
+     ],
+     "bad": [
+      "Gezuckt er hat nur mit den Schultern"
+     ],
+     "spec": "ex5b — Partizip vorn"
+    },
+    {
+     "q": "Ihr habt euch überhaupt nicht über den Lärm beschwert. → Position 1: über den Lärm",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Über den Lärm habt ihr euch überhaupt nicht beschwert"
+     ],
+     "bad": [
+      "Über den Lärm ihr habt euch überhaupt nicht beschwert",
+      "Über den Lärm habt euch ihr überhaupt nicht beschwert"
+     ],
+     "spec": "ex5b — Präpositionalobjekt vorn"
+    },
+    {
+     "q": "Wir sehen uns den Film morgen gemeinsam an. → Position 1: den Film",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Den Film sehen wir uns morgen gemeinsam an"
+     ],
+     "bad": [
+      "Den Film wir sehen uns morgen gemeinsam an"
+     ],
+     "spec": "ex5b — Akkusativobjekt vorn"
+    },
+    {
+     "q": "Wir sehen uns den Film morgen gemeinsam an. → Position 1: morgen",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Morgen sehen wir uns den Film gemeinsam an"
+     ],
+     "bad": [
+      "Morgen wir sehen uns den Film gemeinsam an"
+     ],
+     "spec": "ex5b — Zeitangabe vorn"
+    },
+    {
+     "q": "Wir sehen uns den Film morgen gemeinsam an. → Position 1: gemeinsam",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Gemeinsam sehen wir uns den Film morgen an"
+     ],
+     "bad": [
+      "Gemeinsam wir sehen uns den Film morgen an"
+     ],
+     "spec": "ex5b — Modalangabe vorn"
+    },
+    {
+     "q": "Ich lese es dir auch gern vor. → Position 1: dir",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Dir lese ich es auch gern vor"
+     ],
+     "bad": [
+      "Dir ich lese es auch gern vor",
+      "Dir lese es ich auch gern vor"
+     ],
+     "spec": "ex5b — Dativpronomen vorn"
+    },
+    {
+     "q": "Ich lese es dir auch gern vor. → Position 1: gern",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Gern lese ich es dir auch vor"
+     ],
+     "bad": [
+      "Gern ich lese es dir auch vor"
+     ],
+     "spec": "ex5b — Modalangabe vorn"
+    }
+   ]
+  },
+  {
+   "id": "ga8-u6",
+   "type": "type",
+   "title": "Der Nebensatz kommt zuerst",
+   "instr": "Stelle den Nebensatz (oder die Infinitivgruppe) auf Position 1. Achte auf das Komma und auf die Stellung des Verbs im Hauptsatz.",
+   "commas": true,
+   "source": {
+    "chapter": 8,
+    "exercise": "6"
+   },
+   "items": [
+    {
+     "q": "Niemand hat mir erzählt, dass der Kurs heute ausfällt.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Dass der Kurs heute ausfällt, hat mir niemand erzählt",
+      "Dass der Kurs heute ausfällt, das hat mir niemand erzählt"
+     ],
+     "bad": [
+      "Dass der Kurs heute ausfällt, niemand hat mir erzählt",
+      "Dass der Kurs heute ausfällt hat mir niemand erzählt"
+     ],
+     "spec": "ex6.1 — dass-Satz im Vorfeld, optional mit Verweispronomen das"
+    },
+    {
+     "q": "Ich rufe dich an, sobald ich am Bahnhof bin.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Sobald ich am Bahnhof bin, rufe ich dich an"
+     ],
+     "bad": [
+      "Sobald ich am Bahnhof bin, ich rufe dich an",
+      "Sobald ich bin am Bahnhof, rufe ich dich an"
+     ],
+     "spec": "ex6.2 — Temporalsatz im Vorfeld, Inversion"
+    },
+    {
+     "q": "Er geht jeden Morgen joggen, um wach zu werden.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Um wach zu werden, geht er jeden Morgen joggen"
+     ],
+     "bad": [
+      "Um wach zu werden, er geht jeden Morgen joggen"
+     ],
+     "spec": "ex6.3 — Infinitivgruppe mit um … zu im Vorfeld"
+    },
+    {
+     "q": "Wir wissen noch nicht, ob das Wetter hält.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Ob das Wetter hält, wissen wir noch nicht",
+      "Ob das Wetter hält, das wissen wir noch nicht"
+     ],
+     "bad": [
+      "Ob das Wetter hält, wir wissen noch nicht"
+     ],
+     "spec": "ex6.4 — indirekte Frage im Vorfeld, optional mit das"
+    },
+    {
+     "q": "Wir feiern im Garten, wenn die Prüfungen vorbei sind.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Wenn die Prüfungen vorbei sind, feiern wir im Garten",
+      "Wenn die Prüfungen vorbei sind, dann feiern wir im Garten"
+     ],
+     "bad": [
+      "Wenn die Prüfungen vorbei sind, wir feiern im Garten",
+      "Wenn die Prüfungen sind vorbei, feiern wir im Garten"
+     ],
+     "spec": "ex6.5 — Konditionalsatz im Vorfeld, optional mit dann"
+    },
+    {
+     "q": "Sie hat mir geholfen, obwohl sie selbst viel zu tun hatte.",
+     "pre": "",
+     "end": ".",
+     "ok": [
+      "Obwohl sie selbst viel zu tun hatte, hat sie mir geholfen"
+     ],
+     "bad": [
+      "Obwohl sie selbst viel zu tun hatte, sie hat mir geholfen"
+     ],
+     "spec": "ex6 extra — Konzessivsatz im Vorfeld"
+    }
+   ]
+  },
+  {
+   "id": "gap1-u1",
+   "type": "type",
+   "title": "Zu zweit: Eine Rede zur Gartenöffnung",
+   "instr": "Die Rede ist in zwei Rollen aufgeteilt (A und B). Bilde aus den Bausteinen den Rest des Satzes. Der Satzanfang steht schon vor dem Feld. Verwende alle Bausteine und setze die Kommas.",
+   "commas": true,
+   "source": {
+    "partner": 1,
+    "exercise": "1"
+   },
+   "before": {
+    "type": "note",
+    "title": "Die Situation",
+    "text": "Die Wohnungsgenossenschaft hat im Hinterhof einen Gemeinschaftsgarten angelegt. Die Vorsitzende hält zur Eröffnung eine kurze Rede. Zwei Personen bereiten sie gemeinsam vor: A übernimmt die Sätze 1, 3, 5 … und B die Sätze 2, 4, 6 …"
+   },
+   "items": [
+    {
+     "q": "pflegt · einen Garten · auch die Nachbarschaft · pflegt",
+     "pre": "A: Wer",
+     "end": ".",
+     "ok": [
+      "einen Garten pflegt, pflegt auch die Nachbarschaft"
+     ],
+     "bad": [
+      "pflegt einen Garten, pflegt auch die Nachbarschaft",
+      "einen Garten pflegt pflegt auch die Nachbarschaft"
+     ],
+     "spec": "P1 ex1 A — Relativsatz mit wer im Vorfeld, Verb am Ende, danach Hauptsatzverb"
+    },
+    {
+     "q": "von ihrer Großmutter · hat · gelernt · unsere Gärtnerin Wanjiru",
+     "pre": "B: Diesen Satz",
+     "end": ".",
+     "ok": [
+      "hat unsere Gärtnerin Wanjiru von ihrer Großmutter gelernt"
+     ],
+     "bad": [
+      "unsere Gärtnerin Wanjiru hat von ihrer Großmutter gelernt"
+     ],
+     "spec": "P1 ex1 B — Objekt im Vorfeld, Verb an Position 2, Subjekt direkt danach"
+    },
+    {
+     "q": "bin · ich · sehr froh · einweihen zu können · heute · unseren Gemeinschaftsgarten",
+     "pre": "A: Darum",
+     "end": ".",
+     "ok": [
+      "bin ich sehr froh, heute unseren Gemeinschaftsgarten einweihen zu können",
+      "bin ich sehr froh, unseren Gemeinschaftsgarten heute einweihen zu können",
+      "bin ich heute sehr froh, unseren Gemeinschaftsgarten einweihen zu können",
+      "bin ich sehr froh heute unseren Gemeinschaftsgarten einweihen zu können",
+      "bin ich sehr froh unseren Gemeinschaftsgarten heute einweihen zu können",
+      "bin ich heute sehr froh unseren Gemeinschaftsgarten einweihen zu können"
+     ],
+     "bad": [
+      "ich bin sehr froh, heute unseren Gemeinschaftsgarten einweihen zu können",
+      "bin ich sehr froh, heute einweihen zu können unseren Gemeinschaftsgarten"
+     ],
+     "spec": "P1 ex1 A — Inversion nach darum, Infinitivgruppe mit Komma, zu-Infinitiv am Ende"
+    },
+    {
+     "q": "können · hier · alle Mieterinnen und Mieter · ihr eigenes Gemüse · anbauen",
+     "pre": "B: Ab heute",
+     "end": ".",
+     "ok": [
+      "können alle Mieterinnen und Mieter hier ihr eigenes Gemüse anbauen",
+      "können hier alle Mieterinnen und Mieter ihr eigenes Gemüse anbauen"
+     ],
+     "bad": [
+      "können alle Mieterinnen und Mieter hier anbauen ihr eigenes Gemüse",
+      "alle Mieterinnen und Mieter können hier ihr eigenes Gemüse anbauen"
+     ],
+     "spec": "P1 ex1 B — Zeitangabe im Vorfeld, Modalverb Position 2, Infinitiv am Ende"
+    },
+    {
+     "q": "dass · zusammenbringt · der Garten · Alt und Jung",
+     "pre": "A: Und ich hoffe,",
+     "end": ".",
+     "ok": [
+      "dass der Garten Alt und Jung zusammenbringt"
+     ],
+     "bad": [
+      "dass der Garten zusammenbringt Alt und Jung",
+      "dass zusammenbringt der Garten Alt und Jung"
+     ],
+     "spec": "P1 ex1 A — dass-Satz mit trennbarem Verb am Ende"
+    },
+    {
+     "q": "wir · haben · nicht nur die Beete · sondern auch einen kleinen Teich · angelegt",
+     "pre": "B: Aber",
+     "end": ".",
+     "ok": [
+      "wir haben nicht nur die Beete, sondern auch einen kleinen Teich angelegt",
+      "wir haben nicht nur die Beete angelegt, sondern auch einen kleinen Teich"
+     ],
+     "bad": [
+      "haben wir nicht nur die Beete, sondern auch einen kleinen Teich angelegt",
+      "wir haben angelegt nicht nur die Beete, sondern auch einen kleinen Teich",
+      "wir haben nicht nur die Beete sondern auch einen kleinen Teich angelegt"
+     ],
+     "spec": "P1 ex1 B — aber steht auf Position 0 (keine Inversion), nicht nur … sondern auch, Partizip am Ende"
+    },
+    {
+     "q": "haben · selbst · mitgeholfen · beim Bau des Gartenhauses",
+     "pre": "A: Viele von Ihnen",
+     "end": ".",
+     "ok": [
+      "haben beim Bau des Gartenhauses selbst mitgeholfen",
+      "haben selbst beim Bau des Gartenhauses mitgeholfen"
+     ],
+     "bad": [
+      "haben mitgeholfen beim Bau des Gartenhauses selbst",
+      "selbst haben beim Bau des Gartenhauses mitgeholfen"
+     ],
+     "spec": "P1 ex1 A — Perfekt, Partizip am Ende, Angaben im Mittelfeld"
+    },
+    {
+     "q": "Sie · haben · sich · einstimmig · einen Kräutergarten · gewünscht",
+     "pre": "B: Bei der Versammlung",
+     "end": ".",
+     "ok": [
+      "haben Sie sich einstimmig einen Kräutergarten gewünscht"
+     ],
+     "bad": [
+      "Sie haben sich einstimmig einen Kräutergarten gewünscht",
+      "haben sich Sie einstimmig einen Kräutergarten gewünscht"
+     ],
+     "spec": "P1 ex1 B — Inversion, Reflexivpronomen direkt nach dem Subjektpronomen"
+    },
+    {
+     "q": "ist · gut für die Bienen · und · macht · wenig Arbeit",
+     "pre": "A: Ein Kräutergarten",
+     "end": ".",
+     "ok": [
+      "ist gut für die Bienen und macht wenig Arbeit",
+      "macht wenig Arbeit und ist gut für die Bienen"
+     ],
+     "bad": [
+      "ist gut für die Bienen und wenig Arbeit macht"
+     ],
+     "spec": "P1 ex1 A — zwei Hauptsätze mit und, gemeinsames Subjekt"
+    },
+    {
+     "q": "alte Gemüsesorten · pflanzt · aus der Region · am liebsten",
+     "pre": "B: Unsere Gärtnerin",
+     "end": ".",
+     "ok": [
+      "pflanzt am liebsten alte Gemüsesorten aus der Region"
+     ],
+     "bad": [
+      "am liebsten pflanzt alte Gemüsesorten aus der Region",
+      "pflanzt alte Gemüsesorten am liebsten aus der Region"
+     ],
+     "spec": "P1 ex1 B — Verb Position 2, Modalangabe vor dem Objekt, Attribut beim Nomen"
+    },
+    {
+     "q": "hat · von einem Hof in der Nähe · sie · bekommen",
+     "pre": "A: Die Samen",
+     "end": ".",
+     "ok": [
+      "hat sie von einem Hof in der Nähe bekommen"
+     ],
+     "bad": [
+      "sie hat von einem Hof in der Nähe bekommen",
+      "hat von einem Hof in der Nähe sie bekommen"
+     ],
+     "spec": "P1 ex1 A — Objekt im Vorfeld, Pronomen-Subjekt direkt nach dem Verb"
+    },
+    {
+     "q": "die Tomaten · im August · reif sind · wir · feiern · ein Erntefest",
+     "pre": "B: Wenn",
+     "end": ".",
+     "ok": [
+      "die Tomaten im August reif sind, feiern wir ein Erntefest",
+      "im August die Tomaten reif sind, feiern wir ein Erntefest"
+     ],
+     "bad": [
+      "die Tomaten im August reif sind, wir feiern ein Erntefest",
+      "die Tomaten sind im August reif, feiern wir ein Erntefest"
+     ],
+     "spec": "P1 ex1 B — Nebensatz im Vorfeld, danach Verb-Subjekt"
+    },
+    {
+     "q": "sind · herzlich · eingeladen · alle Nachbarinnen und Nachbarn",
+     "pre": "A: Dazu",
+     "end": ".",
+     "ok": [
+      "sind alle Nachbarinnen und Nachbarn herzlich eingeladen"
+     ],
+     "bad": [
+      "alle Nachbarinnen und Nachbarn sind herzlich eingeladen",
+      "sind herzlich eingeladen alle Nachbarinnen und Nachbarn"
+     ],
+     "spec": "P1 ex1 A — Zustandspassiv, Partizip am Ende"
+    },
+    {
+     "q": "wurde · von der Stadt · gefördert · mit einem kleinen Zuschuss",
+     "pre": "B: Der Garten",
+     "end": ".",
+     "ok": [
+      "wurde von der Stadt mit einem kleinen Zuschuss gefördert",
+      "wurde mit einem kleinen Zuschuss von der Stadt gefördert"
+     ],
+     "bad": [
+      "wurde gefördert von der Stadt mit einem kleinen Zuschuss",
+      "von der Stadt wurde mit einem kleinen Zuschuss gefördert"
+     ],
+     "spec": "P1 ex1 B — Vorgangspassiv mit von, Partizip am Ende"
+    },
+    {
+     "q": "lade · ich · Sie · ein · zu einem Rundgang durch die Beete",
+     "pre": "A: Jetzt",
+     "end": ".",
+     "ok": [
+      "lade ich Sie zu einem Rundgang durch die Beete ein"
+     ],
+     "bad": [
+      "lade ich Sie ein zu einem Rundgang durch die Beete",
+      "ich lade Sie zu einem Rundgang durch die Beete ein"
+     ],
+     "spec": "P1 ex1 A — trennbares Verb, Präfix am Ende, Präpositionalobjekt davor"
+    },
+    {
+     "q": "viel Freude · ich · wünsche · Ihnen · beim Gärtnern",
+     "pre": "B: Und nun",
+     "end": ".",
+     "ok": [
+      "wünsche ich Ihnen viel Freude beim Gärtnern",
+      "wünsche ich Ihnen beim Gärtnern viel Freude"
+     ],
+     "bad": [
+      "ich wünsche Ihnen viel Freude beim Gärtnern",
+      "wünsche Ihnen ich viel Freude beim Gärtnern"
+     ],
+     "spec": "P1 ex1 B — Inversion, Dativpronomen vor dem Akkusativobjekt"
+    }
+   ]
+  },
+  {
+   "id": "gap1-u3",
+   "type": "type",
+   "title": "Zu zweit: Garten und Fotos verneinen",
+   "instr": "Die 24 Sätze gehören abwechselnd zu Rolle A und Rolle B; die Rolle steht vor dem Feld. Verneine jeden Satz als Ganzes mit nicht und schreibe nur den Satz (ohne A: oder B:). Ändere sonst nichts: Wörter, Reihenfolge und Frageform bleiben.",
+   "source": {
+    "partner": 1,
+    "exercise": "3"
+   },
+   "items": [
+    {
+     "q": "Ich gieße.",
+     "pre": "A:",
+     "end": ".",
+     "ok": [
+      "Ich gieße nicht"
+     ],
+     "bad": [
+      "Nicht ich gieße"
+     ],
+     "spec": "P1 ex3.1 (A) — Satznegation: ohne Ergänzung: nicht am Ende"
+    },
+    {
+     "q": "Ich gieße heute.",
+     "pre": "B:",
+     "end": ".",
+     "ok": [
+      "Ich gieße heute nicht"
+     ],
+     "bad": [
+      "Ich gieße nicht heute"
+     ],
+     "spec": "P1 ex3.2 (B) — Satznegation: nach der Zeitangabe am Ende"
+    },
+    {
+     "q": "Ich gieße heute für meine Nachbarin.",
+     "pre": "A:",
+     "end": ".",
+     "ok": [
+      "Ich gieße heute nicht für meine Nachbarin",
+      "Ich gieße heute für meine Nachbarin nicht"
+     ],
+     "bad": [
+      "Ich gieße nicht heute für meine Nachbarin"
+     ],
+     "spec": "P1 ex3.3 (A) — Satznegation: nach temporal, vor der freien Präpositionalangabe (beide Stellungen möglich)"
+    },
+    {
+     "q": "Ich gieße heute im Hof.",
+     "pre": "B:",
+     "end": ".",
+     "ok": [
+      "Ich gieße heute nicht im Hof"
+     ],
+     "bad": [
+      "Ich gieße heute im Hof nicht"
+     ],
+     "spec": "P1 ex3.4 (B) — Satznegation: vor der Lokalangabe"
+    },
+    {
+     "q": "Ich habe auch gestern gegossen.",
+     "pre": "A:",
+     "end": ".",
+     "ok": [
+      "Ich habe auch gestern nicht gegossen"
+     ],
+     "bad": [
+      "Ich habe nicht auch gestern gegossen",
+      "Ich habe auch gestern gegossen nicht"
+     ],
+     "spec": "P1 ex3.5 (A) — Satznegation: vor dem Partizip"
+    },
+    {
+     "q": "Ich räume jetzt auf.",
+     "pre": "B:",
+     "end": ".",
+     "ok": [
+      "Ich räume jetzt nicht auf"
+     ],
+     "bad": [
+      "Ich räume nicht jetzt auf",
+      "Ich räume jetzt auf nicht"
+     ],
+     "spec": "P1 ex3.6 (B) — Satznegation: vor dem trennbaren Präfix"
+    },
+    {
+     "q": "Ich gieße gern.",
+     "pre": "A:",
+     "end": ".",
+     "ok": [
+      "Ich gieße nicht gern"
+     ],
+     "bad": [
+      "Ich gieße gern nicht"
+     ],
+     "spec": "P1 ex3.7 (A) — Satznegation: vor der Modalangabe gern"
+    },
+    {
+     "q": "Ich gieße den Kaktus.",
+     "pre": "B:",
+     "end": ".",
+     "ok": [
+      "Ich gieße den Kaktus nicht"
+     ],
+     "bad": [
+      "Ich gieße nicht den Kaktus"
+     ],
+     "spec": "P1 ex3.8 (B) — Satznegation: nach dem bestimmten Akkusativobjekt am Ende"
+    },
+    {
+     "q": "Ich schenke meiner Nachbarin den Kaktus.",
+     "pre": "A:",
+     "end": ".",
+     "ok": [
+      "Ich schenke meiner Nachbarin den Kaktus nicht"
+     ],
+     "bad": [
+      "Ich schenke meiner Nachbarin nicht den Kaktus"
+     ],
+     "spec": "P1 ex3.9 (A) — Satznegation: nach Dativ- und bestimmtem Akkusativobjekt"
+    },
+    {
+     "q": "Ich freue mich auf die Ernte.",
+     "pre": "B:",
+     "end": ".",
+     "ok": [
+      "Ich freue mich nicht auf die Ernte"
+     ],
+     "bad": [
+      "Ich freue mich auf die Ernte nicht"
+     ],
+     "spec": "P1 ex3.10 (B) — Satznegation: vor dem Präpositionalobjekt (Verbgefährte)"
+    },
+    {
+     "q": "Ich gieße heute trotz des Regens.",
+     "pre": "A:",
+     "end": ".",
+     "ok": [
+      "Ich gieße heute trotz des Regens nicht"
+     ],
+     "bad": [
+      "Ich gieße heute nicht trotz des Regens"
+     ],
+     "spec": "P1 ex3.11 (A) — Satznegation: nach der kausalen (konzessiven) Angabe am Ende"
+    },
+    {
+     "q": "Ich habe den Gärtner angerufen.",
+     "pre": "B:",
+     "end": ".",
+     "ok": [
+      "Ich habe den Gärtner nicht angerufen"
+     ],
+     "bad": [
+      "Ich habe nicht den Gärtner angerufen"
+     ],
+     "spec": "P1 ex3.12 (B) — Satznegation: nach dem bestimmten Akkusativobjekt, vor dem Partizip"
+    },
+    {
+     "q": "Mein Nachbar will Rasen mähen.",
+     "pre": "A:",
+     "end": ".",
+     "ok": [
+      "Mein Nachbar will nicht Rasen mähen"
+     ],
+     "bad": [
+      "Mein Nachbar will Rasen nicht mähen"
+     ],
+     "spec": "P1 ex3.13 (A) — Satznegation: vor der Verb-Nomen-Kombination"
+    },
+    {
+     "q": "Ich habe ihr das erzählt.",
+     "pre": "B:",
+     "end": ".",
+     "ok": [
+      "Ich habe ihr das nicht erzählt"
+     ],
+     "bad": [
+      "Ich habe nicht ihr das erzählt",
+      "Ich habe ihr nicht das erzählt"
+     ],
+     "spec": "P1 ex3.14 (B) — Satznegation: nach den Pronomen"
+    },
+    {
+     "q": "Ich kann auch gut fotografieren.",
+     "pre": "A:",
+     "end": ".",
+     "ok": [
+      "Ich kann auch nicht gut fotografieren"
+     ],
+     "bad": [
+      "Ich kann auch gut nicht fotografieren",
+      "Ich kann nicht auch gut fotografieren"
+     ],
+     "spec": "P1 ex3.15 (A) — Satznegation: nach auch, vor der Modalangabe gut"
+    },
+    {
+     "q": "Ich freue mich auf die Ausstellung am Samstag.",
+     "pre": "B:",
+     "end": ".",
+     "ok": [
+      "Ich freue mich nicht auf die Ausstellung am Samstag"
+     ],
+     "bad": [
+      "Ich freue mich auf die Ausstellung am Samstag nicht"
+     ],
+     "spec": "P1 ex3.16 (B) — Satznegation: vor dem Präpositionalobjekt mit Attribut"
+    },
+    {
+     "q": "Unsere Fotografin kann morgen kommen.",
+     "pre": "A:",
+     "end": ".",
+     "ok": [
+      "Unsere Fotografin kann morgen nicht kommen"
+     ],
+     "bad": [
+      "Unsere Fotografin kann nicht morgen kommen"
+     ],
+     "spec": "P1 ex3.17 (A) — Satznegation: nach temporal, vor dem Infinitiv"
+    },
+    {
+     "q": "Ich habe dem Verein wegen der Ferien Bescheid gegeben.",
+     "pre": "B:",
+     "end": ".",
+     "ok": [
+      "Ich habe dem Verein wegen der Ferien nicht Bescheid gegeben"
+     ],
+     "bad": [
+      "Ich habe dem Verein nicht wegen der Ferien Bescheid gegeben",
+      "Ich habe dem Verein wegen der Ferien Bescheid nicht gegeben"
+     ],
+     "spec": "P1 ex3.18 (B) — Satznegation: nach kausal, vor dem Funktionsverbgefüge"
+    },
+    {
+     "q": "Interessieren Sie sich für Landschaftsfotografie?",
+     "pre": "A:",
+     "end": "?",
+     "ok": [
+      "Interessieren Sie sich nicht für Landschaftsfotografie"
+     ],
+     "bad": [
+      "Interessieren Sie sich für Landschaftsfotografie nicht",
+      "Interessieren Sie nicht sich für Landschaftsfotografie"
+     ],
+     "spec": "P1 ex3.19 (A) — Satznegation: Frage: nach dem Reflexivpronomen, vor dem Präpositionalobjekt"
+    },
+    {
+     "q": "Kennen Sie diesen Fotografen?",
+     "pre": "B:",
+     "end": "?",
+     "ok": [
+      "Kennen Sie diesen Fotografen nicht"
+     ],
+     "bad": [
+      "Kennen Sie nicht diesen Fotografen"
+     ],
+     "spec": "P1 ex3.20 (B) — Satznegation: Frage: nach dem bestimmten Akkusativobjekt am Ende"
+    },
+    {
+     "q": "Ich erinnere mich an seine Ausstellung vor fünf Jahren.",
+     "pre": "A:",
+     "end": ".",
+     "ok": [
+      "Ich erinnere mich nicht an seine Ausstellung vor fünf Jahren"
+     ],
+     "bad": [
+      "Ich erinnere mich an seine Ausstellung vor fünf Jahren nicht"
+     ],
+     "spec": "P1 ex3.21 (A) — Satznegation: vor dem Präpositionalobjekt (Verbgefährte)"
+    },
+    {
+     "q": "Ich kann Ihnen den Bildband leihen.",
+     "pre": "B:",
+     "end": ".",
+     "ok": [
+      "Ich kann Ihnen den Bildband nicht leihen"
+     ],
+     "bad": [
+      "Ich kann Ihnen nicht den Bildband leihen",
+      "Ich kann nicht Ihnen den Bildband leihen"
+     ],
+     "spec": "P1 ex3.22 (B) — Satznegation: nach Pronomen und bestimmtem Akkusativobjekt, vor dem Infinitiv"
+    },
+    {
+     "q": "Ich habe meinem Bruder den Bildband geschenkt.",
+     "pre": "A:",
+     "end": ".",
+     "ok": [
+      "Ich habe meinem Bruder den Bildband nicht geschenkt"
+     ],
+     "bad": [
+      "Ich habe meinem Bruder nicht den Bildband geschenkt"
+     ],
+     "spec": "P1 ex3.23 (A) — Satznegation: nach Dativ und bestimmtem Akkusativ, vor dem Partizip"
+    },
+    {
+     "q": "Ich gehe gern in Fotoausstellungen.",
+     "pre": "B:",
+     "end": ".",
+     "ok": [
+      "Ich gehe nicht gern in Fotoausstellungen",
+      "Ich gehe nicht gerne in Fotoausstellungen"
+     ],
+     "bad": [
+      "Ich gehe gern nicht in Fotoausstellungen"
+     ],
+     "spec": "P1 ex3.24 (B) — Satznegation: vor der Modalangabe gern (und damit vor der Richtungsangabe)"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Laut üben: Wie bitte?",
+  "intro": "Jemand fragt dich etwas. Du bist überrascht, wiederholst den betonten Teil und stellst ihn in deiner Antwort nach vorn.",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hast du den Schlüssel gefunden?"
+     ],
+     [
+      "e",
+      "arrow-left",
+      "den Schlüssel → vorn"
+     ]
+    ],
+    "say": "Den Schlüssel? Nein, {e:den Schlüssel} {v:habe} ich nicht {t:gefunden}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Fliegt Jonas nach Lissabon?"
+     ],
+     [
+      "e",
+      "arrow-left",
+      "nach Lissabon → vorn"
+     ]
+    ],
+    "say": "Nach Lissabon? Nein, {e:nach Lissabon} {v:fliegt} er nicht."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Gehört der Hund der Nachbarin?"
+     ],
+     [
+      "e",
+      "arrow-left",
+      "der Nachbarin → vorn"
+     ]
+    ],
+    "say": "Der Nachbarin? Nein, {e:der Nachbarin} {v:gehört} der Hund nicht."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hast du den Brief schon abgeschickt?"
+     ],
+     [
+      "e",
+      "arrow-left",
+      "abgeschickt → vorn"
+     ]
+    ],
+    "say": "Abgeschickt? Nein, {e:abgeschickt} {v:habe} ich ihn noch nicht."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hast du am Freitag Zeit?"
+     ],
+     [
+      "e",
+      "arrow-left",
+      "am Freitag → vorn"
+     ]
+    ],
+    "say": "Am Freitag? Nein, {e:am Freitag} {v:habe} ich keine Zeit."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Ist die Suppe scharf?"
+     ],
+     [
+      "e",
+      "arrow-left",
+      "scharf → vorn"
+     ]
+    ],
+    "say": "Scharf? Nein, {e:scharf} {v:ist} die Suppe nicht."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Hast du mit Selin gesprochen?"
+     ],
+     [
+      "e",
+      "arrow-left",
+      "mit Selin → vorn"
+     ]
+    ],
+    "say": "Mit Selin? Nein, {e:mit Selin} {v:habe} ich noch nicht {t:gesprochen}."
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "message-circle",
+      "Kommt deine Schwester zum Essen?"
+     ],
+     [
+      "e",
+      "arrow-left",
+      "deine Schwester → vorn"
+     ]
+    ],
+    "say": "Meine Schwester? Nein, {e:meine Schwester} {v:kommt} nicht."
+   }
+  ]
+ },
+ "source": {
+  "chapter": 8,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8",
+   "e9"
+  ]
+ }
+}

@@ -1,0 +1,1002 @@
+[
+ {
+  "file": "001-0-e01.jpg",
+  "line": "e01",
+  "scene": 0,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   422.375
+  ]
+ },
+ {
+  "file": "002-0-l01.jpg",
+  "line": "l01",
+  "scene": 0,
+  "board": null,
+  "bubble": {
+   "x": 8,
+   "y": 95.69999694824219,
+   "w": 150,
+   "h": 91,
+   "cover": [],
+   "off": false
+  },
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   369.375
+  ]
+ },
+ {
+  "file": "003-0-h01.jpg",
+  "line": "h01",
+  "scene": 0,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   385.21875
+  ]
+ },
+ {
+  "file": "004-0-e02.jpg",
+  "line": "e02",
+  "scene": 0,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 216.6875,
+   "cover": [
+    {
+     "who": "huber",
+     "face": 0.71,
+     "body": 0.24
+    },
+    {
+     "who": "lena",
+     "face": 0.99,
+     "body": 0.33
+    }
+   ],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "005-0-e03.jpg",
+  "line": "e03",
+  "scene": 0,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 235.625,
+   "cover": [
+    {
+     "who": "huber",
+     "face": 1,
+     "body": 0.41
+    },
+    {
+     "who": "lena",
+     "face": 1,
+     "body": 0.48
+    }
+   ],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "006-0-e04.jpg",
+  "line": "e04",
+  "scene": 0,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 291.671875,
+   "h": 74,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "007-1-e05.jpg",
+  "line": "e05",
+  "scene": 1,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 98,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "008-1-e06.jpg",
+  "line": "e06",
+  "scene": 1,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 251.921875,
+   "h": 64,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "009-1-e07.jpg",
+  "line": "e07",
+  "scene": 1,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 283.421875,
+   "h": 113.953125,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   422.375
+  ]
+ },
+ {
+  "file": "010-1-h02.jpg",
+  "line": "h02",
+  "scene": 1,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   385.21875
+  ]
+ },
+ {
+  "file": "011-1-e08.jpg",
+  "line": "e08",
+  "scene": 1,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 219.890625,
+   "h": 64,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "012-1-l02.jpg",
+  "line": "l02",
+  "scene": 1,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   385.21875
+  ]
+ },
+ {
+  "file": "013-1-e09.jpg",
+  "line": "e09",
+  "scene": 1,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 170.015625,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "014-1-e10.jpg",
+  "line": "e10",
+  "scene": 1,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 161.65625,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "015-1-e11.jpg",
+  "line": "e11",
+  "scene": 1,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 161.625,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "016-1-h03.jpg",
+  "line": "h03",
+  "scene": 1,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   385.21875
+  ]
+ },
+ {
+  "file": "017-1-e12.jpg",
+  "line": "e12",
+  "scene": 1,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 288.25,
+   "h": 196.0625,
+   "cover": [
+    {
+     "who": "huber",
+     "face": 0.56,
+     "body": 0.19
+    },
+    {
+     "who": "lena",
+     "face": 0.87,
+     "body": 0.29
+    }
+   ],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   383.75
+  ]
+ },
+ {
+  "file": "018-2-e13.jpg",
+  "line": "e13",
+  "scene": 2,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 287.75,
+   "h": 204.265625,
+   "cover": [
+    {
+     "who": "huber",
+     "face": 0.37,
+     "body": 0.12
+    }
+   ],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "019-2-e14.jpg",
+  "line": "e14",
+  "scene": 2,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 80,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   422.375
+  ]
+ },
+ {
+  "file": "020-2-e15.jpg",
+  "line": "e15",
+  "scene": 2,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 136.953125,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "021-2-h04.jpg",
+  "line": "h04",
+  "scene": 2,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   369.375
+  ]
+ },
+ {
+  "file": "022-2-e16.jpg",
+  "line": "e16",
+  "scene": 2,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 151,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   422.375
+  ]
+ },
+ {
+  "file": "023-2-l03.jpg",
+  "line": "l03",
+  "scene": 2,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   369.375
+  ]
+ },
+ {
+  "file": "024-2-e17.jpg",
+  "line": "e17",
+  "scene": 2,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 282.671875,
+   "h": 115.15625,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   422.375
+  ]
+ },
+ {
+  "file": "025-2-l04.jpg",
+  "line": "l04",
+  "scene": 2,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   385.21875
+  ]
+ },
+ {
+  "file": "026-2-e18.jpg",
+  "line": "e18",
+  "scene": 2,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 129,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "027-2-e19.jpg",
+  "line": "e19",
+  "scene": 2,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 147,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "028-3-l05.jpg",
+  "line": "l05",
+  "scene": 3,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   369.375
+  ]
+ },
+ {
+  "file": "029-3-e20.jpg",
+  "line": "e20",
+  "scene": 3,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 286.171875,
+   "h": 145.5625,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "030-4-l06.jpg",
+  "line": "l06",
+  "scene": 4,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   369.375
+  ]
+ },
+ {
+  "file": "031-4-e21.jpg",
+  "line": "e21",
+  "scene": 4,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 285.28125,
+   "h": 199.21875,
+   "cover": [
+    {
+     "who": "lena",
+     "face": 0.22,
+     "body": 0.07
+    }
+   ],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   422.375
+  ]
+ },
+ {
+  "file": "032-5-h05.jpg",
+  "line": "h05",
+  "scene": 5,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   385.21875
+  ]
+ },
+ {
+  "file": "033-5-l07.jpg",
+  "line": "l07",
+  "scene": 5,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   369.375
+  ]
+ },
+ {
+  "file": "034-5-e22.jpg",
+  "line": "e22",
+  "scene": 5,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 110,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "035-5-e23.jpg",
+  "line": "e23",
+  "scene": 5,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 110,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   422.375
+  ]
+ },
+ {
+  "file": "036-5-e23b.jpg",
+  "line": "e23b",
+  "scene": 5,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 110,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "037-5-e24.jpg",
+  "line": "e24",
+  "scene": 5,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 197.5625,
+   "cover": [
+    {
+     "who": "lena",
+     "face": 0.18,
+     "body": 0.06
+    }
+   ],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   422.375
+  ]
+ },
+ {
+  "file": "038-6-l08.jpg",
+  "line": "l08",
+  "scene": 6,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   385.21875
+  ]
+ },
+ {
+  "file": "039-6-h06.jpg",
+  "line": "h06",
+  "scene": 6,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   385.21875
+  ]
+ },
+ {
+  "file": "040-6-e25.jpg",
+  "line": "e25",
+  "scene": 6,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 147,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "041-7-l09.jpg",
+  "line": "l09",
+  "scene": 7,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   404.53125
+  ]
+ },
+ {
+  "file": "042-7-e26.jpg",
+  "line": "e26",
+  "scene": 7,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 80,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   383.75
+  ]
+ },
+ {
+  "file": "043-7-l10.jpg",
+  "line": "l10",
+  "scene": 7,
+  "board": null,
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   404.53125
+  ]
+ },
+ {
+  "file": "044-7-e27.jpg",
+  "line": "e27",
+  "scene": 7,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 80,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   383.75
+  ]
+ },
+ {
+  "file": "045-7-e28.jpg",
+  "line": "e28",
+  "scene": 7,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 80,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "046-8-e29.jpg",
+  "line": "e29",
+  "scene": 8,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 110,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "047-9-e30.jpg",
+  "line": "e30",
+  "scene": 9,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 202,
+   "cover": [
+    {
+     "who": "huber",
+     "face": 1,
+     "body": 0.38
+    },
+    {
+     "who": "lena",
+     "face": 1,
+     "body": 0.46
+    }
+   ],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   403.0625
+  ]
+ },
+ {
+  "file": "048-10-e31.jpg",
+  "line": "e31",
+  "scene": 10,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 294.390625,
+   "h": 134.953125,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   422.375
+  ]
+ },
+ {
+  "file": "049-11-e32.jpg",
+  "line": "e32",
+  "scene": 11,
+  "board": {
+   "x": 8,
+   "y": 52,
+   "w": 230.171875,
+   "h": 64,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   422.375
+  ]
+ },
+ {
+  "file": "050-11-e33.jpg",
+  "line": "e33",
+  "scene": 11,
+  "board": {
+   "x": 8,
+   "y": 8,
+   "w": 138.453125,
+   "h": 64,
+   "cover": [],
+   "off": false
+  },
+  "bubble": null,
+  "waiting": 0,
+  "edge": [],
+  "outside": [],
+  "stage": [
+   320,
+   422.375
+  ]
+ }
+]

@@ -1,0 +1,823 @@
+{
+ "n": 74,
+ "level": "B1",
+ "title": "Infinitiv ohne zu: Modalverben, lassen, gehen, sehen, hören, bleiben",
+ "kicker": "Wir gehen heute Abend tanzen.",
+ "intro": "In den meisten Fällen braucht ein zweiter Infinitiv zu. Aber nach den <b>Modalverben</b> und nach <b>lassen, gehen, sehen, hören</b> und <b>bleiben</b> steht der Infinitiv <b>ohne zu</b>: Ich {v:höre} das Baby {t:weinen}. Nach <b>lernen</b> geht beides.",
+ "hero": "Ich {v:höre} die Vögel {t:singen}.",
+ "lemmas": {
+  "höre": "hören",
+  "singen": "singen",
+  "sehe": "sehen",
+  "lasse": "lassen",
+  "bleibt": "bleiben",
+  "gehen": "gehen"
+ },
+ "understand": [
+  {
+   "type": "cards",
+   "title": "Nach diesen Verben: kein zu",
+   "min": "13rem",
+   "items": [
+    {
+     "t": "Modalverben",
+     "k": "ac",
+     "icon": "key-round",
+     "ws": [
+      "können",
+      "müssen",
+      "dürfen",
+      "sollen",
+      "wollen",
+      "möchten"
+     ],
+     "ex": "Ich {v:möchte} heute früh {t:schlafen}. · Hier {v:darf} man nicht {t:parken}."
+    },
+    {
+     "t": "lassen",
+     "k": "n",
+     "icon": "hand",
+     "p": "1. erlauben: Lass mich bitte {t:ausschlafen}! 2. nicht mitnehmen, nicht bewegen:",
+     "ex": "Ich {v:lasse} den Schirm zu Hause {t:liegen}."
+    },
+    {
+     "t": "gehen",
+     "k": "ok",
+     "icon": "footprints",
+     "p": "Man geht irgendwohin, um etwas zu tun.",
+     "ex": "Wir {v:gehen} am Samstag {t:schwimmen}. · Gehst du mit {t:einkaufen}?"
+    },
+    {
+     "t": "sehen, hören",
+     "k": "d",
+     "icon": "eye",
+     "p": "Man nimmt eine Handlung wahr. Die Person ist Akkusativ.",
+     "ex": "Ich {v:sehe} {a:den Bus} {t:kommen}. · {v:Hörst} du {a:das Baby} {t:weinen}?"
+    },
+    {
+     "t": "bleiben",
+     "k": "b",
+     "icon": "armchair",
+     "p": "Oft mit sitzen, stehen, liegen.",
+     "ex": "{v:Bleib} bitte {t:sitzen}! · Das Auto {v:bleibt} {t:stehen}."
+    },
+    {
+     "t": "lernen: beides geht",
+     "k": "f",
+     "icon": "graduation-cap",
+     "p": "Nach lernen ist zu möglich, aber nicht nötig.",
+     "ex": "Lukas {v:lernt} {t:schwimmen}. = Lukas lernt, {t:zu schwimmen}."
+    }
+   ],
+   "foot": "Alle anderen Verben und Ausdrücke brauchen meistens zu (Kapitel 73). Auch nach werden (Futur) steht kein zu: Ich {v:werde} dich {t:anrufen}."
+  },
+  {
+   "type": "slots",
+   "title": "So ist der Satz gebaut",
+   "rows": [
+    [
+     [
+      "Ich",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "sehe",
+      "v",
+      "sehen"
+     ],
+     [
+      "die Kinder",
+      "a",
+      "Akkusativ"
+     ],
+     [
+      "im Hof",
+      "x",
+      ""
+     ],
+     [
+      "spielen",
+      "vt",
+      "Infinitiv am Ende"
+     ]
+    ],
+    [
+     [
+      "Wir",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "gehen",
+      "v",
+      "gehen"
+     ],
+     [
+      "heute Abend",
+      "x",
+      ""
+     ],
+     [
+      "tanzen",
+      "vt",
+      "Infinitiv am Ende"
+     ]
+    ],
+    [
+     [
+      "Sie",
+      "n",
+      "Subjekt"
+     ],
+     [
+      "lässt",
+      "v",
+      "lassen"
+     ],
+     [
+      "ihren Sohn",
+      "a",
+      "Akkusativ"
+     ],
+     [
+      "lange",
+      "x",
+      ""
+     ],
+     [
+      "fernsehen",
+      "vt",
+      "Infinitiv am Ende"
+     ]
+    ]
+   ],
+   "note": "Das Verb in Position 2 wird konjugiert, der zweite Infinitiv steht am Ende – ohne zu und ohne Komma. Nach sehen, hören und lassen steht die Person oder Sache, die etwas tut, im Akkusativ."
+  },
+  {
+   "type": "grid",
+   "title": "Gleiche Idee – mit oder ohne zu",
+   "head": [
+    "",
+    "ohne zu",
+    "mit zu"
+   ],
+   "rows": [
+    [
+     "nicht dürfen / verboten",
+     "Man darf hier nicht {t:rauchen}.",
+     "Es ist verboten, hier {t:zu rauchen}."
+    ],
+    [
+     "wollen / Lust haben",
+     "Ich will heute {t:kochen}.",
+     "Ich habe Lust, heute {t:zu kochen}."
+    ],
+    [
+     "lassen / erlauben",
+     "Sie lässt ihren Sohn {t:fernsehen}.",
+     "Sie erlaubt ihrem Sohn, {t:fernzusehen}."
+    ],
+    [
+     "gehen / vorhaben",
+     "Wir gehen {t:schwimmen}.",
+     "Wir haben vor, schwimmen {t:zu gehen}."
+    ],
+    [
+     "hören / lieben",
+     "Ich höre sie {t:singen}.",
+     "Ich liebe es, sie singen {t:zu hören}."
+    ]
+   ],
+   "foot": "Steht gehen, hören oder lassen selbst in einer Gruppe mit zu, kommt zu vor dieses letzte Verb: schwimmen <b>zu</b> gehen, singen <b>zu</b> hören."
+  },
+  {
+   "type": "note",
+   "title": "Perfekt mit lassen, sehen, hören",
+   "text": "Mit einem zweiten Infinitiv steht bei lassen im Perfekt meist der Infinitiv statt des Partizips: Ich habe den Schirm im Bus liegen {e:lassen}. (liegen gelassen ist auch korrekt.) Bei sehen und hören gehen beide Formen: Ich habe ihn kommen {e:sehen} / kommen {e:gesehen}."
+  },
+  {
+   "type": "note",
+   "title": "Komma",
+   "text": "Vor einem Infinitiv ohne zu steht nie ein Komma: Ich möchte heute {t:schlafen}. Vor dem Infinitiv mit zu steht meistens eines: Es ist schön, lange {t:zu schlafen}."
+  },
+  {
+   "type": "merk",
+   "text": "Kein zu nach können, müssen & Co. · lassen · gehen · bleiben · sehen · hören. Nach lernen: mit oder ohne zu."
+  }
+ ],
+ "examples": [
+  "Ich {v:sehe} die Kinder im Garten {t:spielen}.",
+  "{v:Hörst} du den Hund {t:bellen}?",
+  "Er {v:lässt} mich nie {t:ausreden}.",
+  "Wir {v:gehen} heute Abend {t:essen}.",
+  "{v:Bleiben} Sie bitte {t:sitzen}.",
+  "Meine Tochter {v:lernt} gerade {t:lesen}.",
+  "Ich habe mein Handy zu Hause {t:liegen lassen}."
+ ],
+ "exercises": [
+  {
+   "id": "u4",
+   "type": "fill",
+   "title": "Was machen die Leute?",
+   "instr": "Ergänze die zwei Verben. Benutze: wandern gehen · landen sehen · bellen hören · sitzen bleiben · stehen lassen · einkaufen gehen · tanzen gehen · schwimmen lernen · stehen bleiben.",
+   "source": {
+    "chapter": 74,
+    "exercise": "1"
+   },
+   "items": [
+    "(mit Rucksack in den Bergen) Herr Weber [[geht]] [[wandern]].",
+    "(am Flughafen, alle schauen nach oben) Die Kinder [[sehen]] das Flugzeug [[landen]].",
+    "(im Garten, hinter dem Zaun ist es laut) Frau Diallo [[hört]] den Hund [[bellen]].",
+    "(alle steigen aus, nur er nicht) Jonas [[bleibt]] im Zug [[sitzen]].",
+    "(sie nimmt heute das Fahrrad) Wanjiru [[lässt]] das Auto in der Garage [[stehen]].",
+    "(mit Einkaufstaschen im Supermarkt) Die Freundinnen [[gehen]] [[einkaufen]].",
+    "(Musik, Disco, Samstagabend) Das Paar [[geht]] [[tanzen]].",
+    "(im Pool mit der Trainerin) Das Mädchen [[lernt]] [[schwimmen]].",
+    "(der Bus kommt nicht) Die Leute [[bleiben]] an der Haltestelle [[stehen]]."
+   ]
+  },
+  {
+   "id": "u1",
+   "type": "choice",
+   "title": "zu oder nicht?",
+   "instr": "Braucht der Infinitiv zu? Wähle zu oder – (kein zu).",
+   "source": {
+    "chapter": 74,
+    "exercise": "2"
+   },
+   "items": [
+    "Im Museum ist es verboten, Fotos ((zu|–)) machen. – Im Museum darf man keine Fotos ((–|zu)) machen.",
+    "Ich will heute nicht ((–|zu)) arbeiten. – Ich habe keine Lust, heute ((zu|–)) arbeiten.",
+    "Die Mutter erlaubt ihrem Sohn, mit dem Auto ((zu|–)) fahren. – Die Mutter lässt ihren Sohn mit dem Auto ((–|zu)) fahren.",
+    "Wir gehen am Samstag ((–|zu)) wandern. – Wir planen, am Samstag wandern ((zu|–)) gehen.",
+    "Es ist schön, die Kinder wieder ((zu|–)) sehen. – Ich sehe die Kinder im Hof ((–|zu)) spielen.",
+    "Ich höre die Vögel ((–|zu)) singen. – Ich liebe es, die Vögel singen ((zu|–)) hören.",
+    "Mein Opa bleibt nach dem Essen gern ((–|zu)) sitzen. – Mein Opa hat keine Lust, nach dem Essen spazieren ((zu|–)) gehen."
+   ]
+  },
+  {
+   "id": "u3",
+   "type": "fill",
+   "title": "Das Verb liegen",
+   "instr": "Ergänze liegen oder zu liegen.",
+   "source": {
+    "chapter": 74,
+    "exercise": "3"
+   },
+   "items": [
+    "Du bist krank. Bleib heute im Bett [[liegen]]!",
+    "Ich lasse die Zeitung für dich auf dem Tisch [[liegen]].",
+    "Im Urlaub ist es viel schöner, in der Sonne [[zu liegen]], als im Büro zu sitzen.",
+    "Der Arzt hat mir empfohlen, nach der Operation viel [[zu liegen]].",
+    "Musst du noch [[liegen]], oder darfst du schon aufstehen?",
+    "Mit meinem Rücken kann ich nicht lange [[liegen]].",
+    "Im Zelt ist kein Platz mehr. Ich habe keine Möglichkeit, bequem [[zu liegen]].",
+    "Jeden Morgen sehe ich den alten Hund auf der Wiese [[liegen]].",
+    "Ich freue mich darauf, im Urlaub am Pool [[zu liegen]].",
+    "Hast du Lust, mit mir in der Hängematte [[zu liegen]]?"
+   ]
+  },
+  {
+   "id": "u2",
+   "type": "type",
+   "title": "Sag es mit zwei Verben",
+   "instr": "Schreib den Satz anders. Benutze die zwei Verben in Klammern und alle Informationen aus dem Satz.",
+   "source": {
+    "chapter": 74,
+    "exercise": "4"
+   },
+   "items": [
+    {
+     "q": "Kato kommt spät nach Hause. Ich höre das. (hören + kommen)",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "höre Kato spät nach Hause kommen"
+     ],
+     "bad": [
+      "höre Kato spät nach Hause zu kommen",
+      "höre Kato spät nach Hause kommt"
+     ],
+     "spec": "ex4.1 — hören + inf."
+    },
+    {
+     "q": "Heute fahre ich nicht mit dem Auto. (lassen + stehen)",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "lasse das Auto heute stehen",
+      "lasse heute das Auto stehen"
+     ],
+     "bad": [
+      "lasse das Auto heute zu stehen",
+      "lasse das Auto heute steht"
+     ],
+     "spec": "ex4.2 — lassen = nicht benutzen"
+    },
+    {
+     "q": "Wir schwimmen heute im See. (gehen + schwimmen)",
+     "pre": "Wir",
+     "end": ".",
+     "ok": [
+      "gehen heute im See schwimmen"
+     ],
+     "bad": [
+      "gehen heute im See zu schwimmen",
+      "gehen heute im See schwimmen gehen"
+     ],
+     "spec": "ex4.3 — gehen + inf."
+    },
+    {
+     "q": "Kinder spielen im Park Fußball. Ich sehe das. (sehen + spielen)",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "sehe Kinder im Park Fußball spielen",
+      "sehe im Park Kinder Fußball spielen",
+      "sehe die Kinder im Park Fußball spielen"
+     ],
+     "bad": [
+      "sehe Kinder im Park Fußball zu spielen",
+      "sehe Kinder im Park Fußball spielen zu"
+     ],
+     "spec": "ex4.4 — sehen + inf."
+    },
+    {
+     "q": "Lena geht heute Abend in die Disco. (gehen + tanzen)",
+     "pre": "Lena",
+     "end": ".",
+     "ok": [
+      "geht heute Abend tanzen",
+      "geht heute Abend in die Disco tanzen"
+     ],
+     "bad": [
+      "geht heute Abend zu tanzen",
+      "geht heute Abend tanzt"
+     ],
+     "spec": "ex4.5 — gehen + inf."
+    },
+    {
+     "q": "Ich habe meinen Schirm im Bus vergessen. (lassen + liegen)",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "habe meinen Schirm im Bus liegen lassen",
+      "habe meinen Schirm im Bus liegen gelassen",
+      "habe meinen Schirm im Bus liegenlassen",
+      "habe meinen Schirm im Bus liegengelassen"
+     ],
+     "bad": [
+      "habe meinen Schirm im Bus zu liegen lassen",
+      "habe meinen Schirm im Bus gelassen liegen"
+     ],
+     "spec": "ex4.6 — perfect: liegen lassen"
+    },
+    {
+     "q": "Mein Sohn spielt Gitarre. Ich höre das. (hören + spielen)",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "höre meinen Sohn Gitarre spielen"
+     ],
+     "bad": [
+      "höre mein Sohn Gitarre spielen",
+      "höre meinen Sohn Gitarre zu spielen"
+     ],
+     "spec": "ex4.7 — accusative after hören"
+    },
+    {
+     "q": "Ich stehe im Zug nicht auf, ich sitze weiter. (bleiben + sitzen)",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "bleibe im Zug sitzen"
+     ],
+     "bad": [
+      "bleibe im Zug zu sitzen",
+      "bleibe im Zug sitze"
+     ],
+     "spec": "ex4.8 — bleiben + inf."
+    },
+    {
+     "q": "Da drüben läuft meine Nachbarin. Ich sehe sie. (sehen + laufen)",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "sehe meine Nachbarin da drüben laufen",
+      "sehe da drüben meine Nachbarin laufen"
+     ],
+     "bad": [
+      "sehe meine Nachbarin da drüben zu laufen",
+      "sehe meine Nachbarin da drüben läuft"
+     ],
+     "spec": "ex4.9 — sehen + inf."
+    },
+    {
+     "q": "Mein Bruder darf mein Auto fahren. Ich erlaube es. (lassen + fahren)",
+     "pre": "Ich",
+     "end": ".",
+     "ok": [
+      "lasse meinen Bruder mein Auto fahren"
+     ],
+     "bad": [
+      "lasse mein Bruder mein Auto fahren",
+      "lasse meinen Bruder mein Auto zu fahren"
+     ],
+     "spec": "extra — lassen = erlauben"
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "type": "type",
+   "commas": true,
+   "title": "Mit oder ohne zu – und das Komma",
+   "instr": "Ergänze den Satz mit oder ohne zu. Beim Infinitiv mit zu schreibst du zuerst das Komma: , viel Obst zu essen.",
+   "source": {
+    "chapter": 74,
+    "exercise": "5"
+   },
+   "items": [
+    {
+     "q": "(joggen gehen)",
+     "pre": "Ich will morgen früh",
+     "end": ".",
+     "ok": [
+      "joggen gehen"
+     ],
+     "bad": [
+      "joggen zu gehen",
+      ", joggen zu gehen"
+     ],
+     "spec": "ex5 — modal: no zu"
+    },
+    {
+     "q": "(viel Obst essen)",
+     "pre": "Es ist gesund",
+     "end": ".",
+     "ok": [
+      ", viel Obst zu essen"
+     ],
+     "bad": [
+      "viel Obst zu essen",
+      ", viel Obst essen"
+     ],
+     "spec": "ex5 — es ist + adj: zu + comma"
+    },
+    {
+     "q": "(mein Zimmer aufräumen)",
+     "pre": "Ich versuche gerade",
+     "end": ".",
+     "ok": [
+      ", mein Zimmer aufzuräumen"
+     ],
+     "bad": [
+      "mein Zimmer aufzuräumen",
+      ", mein Zimmer zu aufräumen"
+     ],
+     "spec": "ex5 — versuchen, separable"
+    },
+    {
+     "q": "(den Rasen mähen)",
+     "pre": "Wir haben heute keine Zeit",
+     "end": ".",
+     "ok": [
+      ", den Rasen zu mähen"
+     ],
+     "bad": [
+      "den Rasen mähen",
+      ", den Rasen mähen"
+     ],
+     "spec": "ex5 — noun: zu + comma"
+    },
+    {
+     "q": "(kommen)",
+     "pre": "Ich höre den Zug",
+     "end": ".",
+     "ok": [
+      "kommen"
+     ],
+     "bad": [
+      "zu kommen",
+      ", zu kommen"
+     ],
+     "spec": "ex5 — hören: no zu"
+    },
+    {
+     "q": "(immer bis Mittag im Bett liegen)",
+     "pre": "Mein Sohn bleibt",
+     "end": ".",
+     "ok": [
+      "immer bis Mittag im Bett liegen"
+     ],
+     "bad": [
+      ", immer bis Mittag im Bett zu liegen",
+      "immer bis Mittag im Bett zu liegen"
+     ],
+     "spec": "ex5 — bleiben: no zu"
+    },
+    {
+     "q": "(nicht so laut Musik hören)",
+     "pre": "Du sollst",
+     "end": ".",
+     "ok": [
+      "nicht so laut Musik hören"
+     ],
+     "bad": [
+      "nicht so laut Musik zu hören",
+      ", nicht so laut Musik zu hören"
+     ],
+     "spec": "ex5 — sollen: no zu"
+    },
+    {
+     "q": "(bald eine Wohnung finden können)",
+     "pre": "Ich hoffe sehr",
+     "end": ".",
+     "ok": [
+      ", bald eine Wohnung finden zu können"
+     ],
+     "bad": [
+      ", bald eine Wohnung zu finden können",
+      "bald eine Wohnung finden zu können"
+     ],
+     "spec": "ex5 — hoffen + modal: finden zu können"
+    },
+    {
+     "q": "(mir beim Umzug helfen)",
+     "pre": "Kannst du",
+     "end": "?",
+     "ok": [
+      "mir beim Umzug helfen"
+     ],
+     "bad": [
+      "mir beim Umzug zu helfen",
+      ", mir beim Umzug zu helfen"
+     ],
+     "spec": "ex5 — können: no zu"
+    },
+    {
+     "q": "(im Dunkeln allein nach Hause gehen)",
+     "pre": "Sie hat Angst",
+     "end": ".",
+     "ok": [
+      ", im Dunkeln allein nach Hause zu gehen"
+     ],
+     "bad": [
+      "im Dunkeln allein nach Hause zu gehen",
+      ", im Dunkeln allein nach Hause gehen"
+     ],
+     "spec": "ex5 — Angst haben"
+    },
+    {
+     "q": "(am Wochenende bei ihrer Freundin übernachten)",
+     "pre": "Ich lasse meine Tochter",
+     "end": ".",
+     "ok": [
+      "am Wochenende bei ihrer Freundin übernachten"
+     ],
+     "bad": [
+      "am Wochenende bei ihrer Freundin zu übernachten",
+      ", am Wochenende bei ihrer Freundin zu übernachten"
+     ],
+     "spec": "ex5 — lassen: no zu"
+    },
+    {
+     "q": "(laufen)",
+     "pre": "Das Baby lernt gerade",
+     "end": ".",
+     "ok": [
+      "laufen",
+      "zu laufen",
+      ", zu laufen"
+     ],
+     "bad": [
+      "laufen zu",
+      ", laufen"
+     ],
+     "spec": "extra — lernen: with or without zu"
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "type": "type",
+   "title": "Sprechtraining: Warum denn nicht?",
+   "instr": "Jemand sagt dir etwas. Frag mit warum nach. Achte darauf: mit oder ohne zu?",
+   "source": {
+    "chapter": 74,
+    "training": "Infinitiv ohne zu"
+   },
+   "items": [
+    {
+     "q": "Grillen? Das ist hier nicht gestattet!",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Warum ist es nicht gestattet, hier zu grillen",
+      "Warum ist es hier nicht gestattet zu grillen"
+     ],
+     "bad": [
+      "Warum ist es nicht gestattet, hier grillen",
+      "Warum ist es nicht gestattet, zu grillen hier"
+     ],
+     "spec": "training 1 — zu-infinitive"
+    },
+    {
+     "q": "Grillen? Das kann ich heute nicht.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Warum kannst du heute nicht grillen"
+     ],
+     "bad": [
+      "Warum kannst du heute nicht zu grillen",
+      "Warum kannst du heute grillen nicht"
+     ],
+     "spec": "training 2 — modal: no zu"
+    },
+    {
+     "q": "Parken? Das ist hier untersagt!",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Warum ist es untersagt, hier zu parken",
+      "Warum ist es hier untersagt zu parken"
+     ],
+     "bad": [
+      "Warum ist es untersagt, hier parken"
+     ],
+     "spec": "training 3 — zu-infinitive"
+    },
+    {
+     "q": "Parken? Das darf man hier nicht.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Warum darf man hier nicht parken"
+     ],
+     "bad": [
+      "Warum darf man hier nicht zu parken",
+      "Warum darf man nicht parken hier"
+     ],
+     "spec": "training 4 — dürfen"
+    },
+    {
+     "q": "Aufräumen? Dazu habe ich keine Lust!",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Warum hast du keine Lust aufzuräumen",
+      "Warum hast du keine Lust, aufzuräumen"
+     ],
+     "bad": [
+      "Warum hast du keine Lust zu aufräumen",
+      "Warum hast du keine Lust aufräumen"
+     ],
+     "spec": "training 5 — Lust haben + separable"
+    },
+    {
+     "q": "Aufräumen? Das möchte ich heute nicht.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Warum möchtest du heute nicht aufräumen"
+     ],
+     "bad": [
+      "Warum möchtest du heute nicht aufzuräumen",
+      "Warum möchtest du heute nicht zu aufräumen"
+     ],
+     "spec": "training 6 — möchten"
+    },
+    {
+     "q": "Ein Auto mieten? Das ist zu teuer!",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Warum ist es zu teuer, ein Auto zu mieten"
+     ],
+     "bad": [
+      "Warum ist es zu teuer, ein Auto mieten",
+      "Warum ist es zu teuer, zu ein Auto mieten"
+     ],
+     "spec": "training 7 — es ist + adj."
+    },
+    {
+     "q": "Ein Auto mieten? Das will ich nicht.",
+     "pre": "",
+     "end": "?",
+     "ok": [
+      "Warum willst du kein Auto mieten",
+      "Warum willst du nicht ein Auto mieten"
+     ],
+     "bad": [
+      "Warum willst du kein Auto zu mieten",
+      "Warum willst du kein Auto mietest"
+     ],
+     "spec": "training 8 — wollen"
+    }
+   ]
+  }
+ ],
+ "speak": {
+  "title": "Warum denn nicht?",
+  "intro": "Frag laut nach – mit zu oder ohne zu.",
+  "altLabel": "Weiter",
+  "items": [
+   {
+    "cue": [
+     [
+      "x",
+      "camera",
+      "Fotografieren? Das ist im Museum verboten!"
+     ]
+    ],
+    "say": "Warum ist es verboten, im Museum {t:zu fotografieren}?"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "camera",
+      "Fotografieren? Das will ich nicht."
+     ]
+    ],
+    "say": "Warum willst du nicht {t:fotografieren}?"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "tent",
+      "Zelten? Das ist am Strand nicht erlaubt!"
+     ]
+    ],
+    "say": "Warum ist es nicht erlaubt, am Strand {t:zu zelten}?"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "tent",
+      "Zelten? Das darf man am Strand nicht."
+     ]
+    ],
+    "say": "Warum darf man am Strand nicht {t:zelten}?"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "utensils",
+      "Kochen? Dazu habe ich keine Zeit!"
+     ]
+    ],
+    "say": "Warum hast du keine Zeit {t:zu kochen}?"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "utensils",
+      "Kochen? Das kann ich nicht."
+     ]
+    ],
+    "say": "Warum kannst du nicht {t:kochen}?"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "dog",
+      "Den Hund mitnehmen? Das ist im Laden verboten!"
+     ]
+    ],
+    "say": "Warum ist es verboten, den Hund in den Laden {t:mitzunehmen}?"
+   },
+   {
+    "cue": [
+     [
+      "x",
+      "dog",
+      "Den Hund mitnehmen? Das soll ich nicht."
+     ]
+    ],
+    "say": "Warum sollst du den Hund nicht {t:mitnehmen}?"
+   }
+  ]
+ },
+ "source": {
+  "chapter": 74,
+  "concepts": [
+   "e1",
+   "e2",
+   "e3",
+   "e4",
+   "e5",
+   "e6",
+   "e7",
+   "e8",
+   "e9"
+  ]
+ }
+}

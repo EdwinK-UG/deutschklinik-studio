@@ -1,0 +1,233 @@
+[
+ {
+  "line": "e01",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Bonjour et bienvenue. Le sujet d'aujourd'hui, tu vas t'en servir tous les jours en allemand : les verbes de modalité. De petits mots comme ich kann, ich muss und ich will."
+ },
+ {
+  "line": "e02",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "D'abord, une bonne nouvelle, tu les utilises déjà en français. Pouvoir, devoir, vouloir. Voici Liv. Écoute ce qu'elle dit d'elle-même"
+ },
+ {
+  "line": "e03",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "En français, \"peux\" et \"danser\" restent côte à côte. Je peux danser toute la nuit. En allemand, ils se séparent. Ich kann reste devant et la danse, gut tanzen, part tout au bout de la phrase."
+ },
+ {
+  "line": "e04",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Garde bien cette image en tête. C'est la grande règle du jour et on y revient dans une minute"
+ },
+ {
+  "line": "e05",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Mais d'abord, que veulent dire ces verbes ? Ich kann, c'est je peux, je suis capable. Ich muss, je dois. Ich darf, j'ai le droit. Ich will, je veux ou j'ai l'intention de. Ich soll, quelqu'un d'autre veut que je le fasse. Et ich möchte, je voudrais, j'aimerais bien. C'est la forme polie."
+ },
+ {
+  "line": "e06",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Tu vas les entendre partout. Au café : \"Ich möchte einen Kaffee\". Sur un panneau : \"Hier darf man nicht parken\". Et en cours d'allemand, tu peux demander : \"Kann ich das Fenster aufmachen ?\""
+ },
+ {
+  "line": "e07",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Voyons maintenant la grande règle en action dans l'atelier de Maître Anton"
+ },
+ {
+  "line": "e08",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Voici Maître Anton. Il fabrique des meubles et aujourd'hui, il fabrique aussi des phrases"
+ },
+ {
+  "line": "e09",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Une phrase allemande normale. Le verbe ich koche est en position deux"
+ },
+ {
+  "line": "e10",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Maintenant, Liv veut dire que c'est son programme du jour, alors elle ajoute : Ich will"
+ },
+ {
+  "line": "e11",
+  "german": 0.5,
+  "own": 1,
+  "ok": false,
+  "heard": "Voilà ce qui s'est passé. Le verbe de modalité, ich will, prend la position deux. Le verbe principal saute tout à la fin et reprend sa forme du dictionnaire, l'infinitif, Zupfkorn."
+ },
+ {
+  "line": "e12",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Les deux verbes tiennent la phrase comme une pince avec tout le reste serré entre les deux. En allemand, on appelle ça die Satzklammer. C'est exactement ce qui s'est passé avec ich kann richtig gut tanzen."
+ },
+ {
+  "line": "e13",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Et ça marche pareil avec tous les verbes de modalité. Ich kann heute Suppe kochen. Ich muss heute Suppe kochen. Ich möchte heute Suppe kochen."
+ },
+ {
+  "line": "t01",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Voici une petite astuce pour chaque phrase : compte les verbes. Si l'un d'eux est un verbe de modalité, il prend la position deux et l'autre verbe part tout au bout de la phrase"
+ },
+ {
+  "line": "e14",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Passons aux formes. Quatre verbes de modalité changent de voyelle quand tu parles de toi, de la personne à qui tu parles ou d'une autre personne : können, müssen, dürfen und wollen."
+ },
+ {
+  "line": "e15",
+  "german": 1,
+  "own": 0.63,
+  "ok": false,
+  "heard": "I see. Wir können devenir ich kann, et aussi wir müssen devenir ich muss. Même chose avec ich darf und ich will"
+ },
+ {
+  "line": "e16",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Tu as remarqué ? Wir können. Au pluriel, la voyelle d'origine revient : wir können, ihr könnt, sie können"
+ },
+ {
+  "line": "e17",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Et deux d'entre eux ne changent jamais de voyelle. Bonne nouvelle pour toi : ich soll, wir sollen et aussi ich möchte, wir möchten"
+ },
+ {
+  "line": "t02",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Une astuce pour les retenir : ich kann, ich muss, ich darf, ich will. Quatre petits mots, chacun avec sa nouvelle voyelle. Dis-les trois fois à voix haute et ils resteront."
+ },
+ {
+  "line": "e18",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Voilà quelque chose de familier pour toi. Quand tu parles de toi ou d'une autre personne, il n'y a aucune terminaison : ich kann, er kann. Un peu comme en français à l'oral : je peux, il peut, ça se prononce presque pareil"
+ },
+ {
+  "line": "e19",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Les seules terminaisons arrivent avec tu, du kannst et avec vous, ihr könnt"
+ },
+ {
+  "line": "e20",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Voici tout le tableau d'un coup d'œil. Prends un moment pour le regarder"
+ },
+ {
+  "line": "t03",
+  "german": 0.5,
+  "own": 1,
+  "ok": false,
+  "heard": "Une erreur typique : er kann ou ich kann. Ces formes n'existent pas. Quand tu parles de toi ou d'une autre personne, le verbe de modalité reste court, sans terminaison."
+ },
+ {
+  "line": "e21",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Tu verras ça sur les panneaux partout en Allemagne. Man darf, man muss. Ça veut dire les gens en général exactement comme notre on. On ne fume pas ici. Et il prend la même forme que il ou elle"
+ },
+ {
+  "line": "e21b",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Tu verras des panneaux comme ça partout. Hier darf man nicht parken. Hier darf man nicht telefonieren. Et après le travail, man muss aufräumen"
+ },
+ {
+  "line": "e22",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Pour poser une question à laquelle on répond par oui ou non, le verbe de modalité saute tout devant et l'infinitif attend toujours à la fin. Soll ich das Fenster aufmachen ? En français soutenu, on inverse aussi. Dois-je ouvrir la fenêtre ?"
+ },
+ {
+  "line": "e23",
+  "german": 0.75,
+  "own": 1,
+  "ok": true,
+  "heard": "Avec un mot interrogatif comme wann, wo ou damals, le mot interrogatif vient en premier et le verbe de modalité revient en position deux : Wann können wir essen ?"
+ },
+ {
+  "line": "m01",
+  "german": 1,
+  "own": 0.97,
+  "ok": true,
+  "heard": "Eum, presque. Ça, c'est l'ordre du français. Je veux rentrer à la maison. Mais en allemand, le deuxième verbe ne reste pas à côté du verbe de modalité. Où va-t-il ?"
+ },
+ {
+  "line": "m02",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Alors retiens : le verbe de modalité est en position deux et l'infinitif attend tout au bout. Tout le reste se met au milieu. Nach Hause, heute Abend, morgen früh."
+ },
+ {
+  "line": "b01",
+  "german": 1,
+  "own": 0.98,
+  "ok": true,
+  "heard": "Et voici une astuce bonus : deux faux amis. Du musst nicht putzen, ce n'est pas « tu ne dois pas nettoyer ». Ça veut dire : tu n'es pas obligé, ce n'est pas nécessaire. Quand c'est interdit, l'allemand, die darf nicht. Hier darf man nicht rauchen. Et ich will veut toujours dire je veux, jamais je vais, comme le will anglais"
+ },
+ {
+  "line": "e24",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Résumons en quatre points. Un : le verbe de modalité en position deux, l'infinitif à la fin. Deux : quand tu parles de toi ou d'une autre personne, souvent une nouvelle voyelle et jamais de terminaison. Trois : dans une question fermée, le verbe de modalité vient en premier. Et quatre : muss nicht, ce n'est pas nécessaire ; darf nicht, c'est interdit."
+ },
+ {
+  "line": "e25",
+  "german": 1,
+  "own": 1,
+  "ok": true,
+  "heard": "Maintenant, pense à ta journée. Qu'est-ce que tu veux faire aujourd'hui ? Qu'est-ce que tu dois faire ? Dis-le à voix haute avec la pince : « Ich will heute... » et ton projet tout au bout."
+ },
+ {
+  "line": "f01",
+  "german": 1,
+  "own": 0.98,
+  "ok": true,
+  "heard": "À toi maintenant. Appuie sur Jouer et construis la pince toi-même. Plus bas dans le chapitre, dans S'entraîner, tu trouveras d'autres exercices. Et Recommencer te donne toujours de nouvelles phrases. Et dans le dictionnaire, tu peux apprendre chaque verbe de modalité avec Study A Card"
+ }
+]
