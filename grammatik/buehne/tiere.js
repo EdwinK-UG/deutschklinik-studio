@@ -218,24 +218,62 @@ export function createFx(B) {
 export const THINGS = {
   // k125 · the detective's cup, its fragments, and the visual grammar clues.
   detektivtasse(c) {
-    c.strokeStyle = '#3b6d9a'; c.lineWidth = 0.028;
-    c.beginPath(); c.ellipse(0.107, -0.102, 0.055, 0.044, 0, 0, TAU); c.stroke();
-    c.fillStyle = '#4e85b7'; c.beginPath(); c.roundRect(-0.108, -0.178, 0.217, 0.178, [0.013, 0.013, 0.045, 0.045]); c.fill();
-    c.fillStyle = '#38678a'; c.beginPath(); c.ellipse(0, -0.174, 0.108, 0.026, 0, 0, TAU); c.fill();
-    c.fillStyle = '#fcf3dd';
-    for (const [x, y] of [[-0.064, -0.13], [0.027, -0.122], [0.074, -0.061], [-0.033, -0.052]]) {
-      c.beginPath(); c.arc(x, y, 0.012, 0, TAU); c.fill();
+    // The same navy glaze, pale ceramic rim and white dots identify every view of Lena's mug.
+    c.lineCap = 'round';
+    c.beginPath(); c.ellipse(0.141, -0.123, 0.058, 0.057, -0.20, -1.8, 1.96);
+    c.strokeStyle = '#1a4465'; c.lineWidth = 0.039; c.stroke();
+    c.strokeStyle = '#689aba'; c.lineWidth = 0.013; c.stroke();
+    const glaze = c.createLinearGradient(-0.13, 0, 0.15, 0);
+    glaze.addColorStop(0, '#1c4a71'); glaze.addColorStop(0.48, '#508eb9'); glaze.addColorStop(1, '#245679');
+    c.fillStyle = glaze; c.beginPath();
+    c.moveTo(-0.14, -0.224); c.lineTo(-0.117, -0.042);
+    c.bezierCurveTo(-0.105, 0.011, 0.098, 0.017, 0.113, -0.042);
+    c.lineTo(0.14, -0.224); c.closePath(); c.fill();
+    c.fillStyle = '#163951'; c.beginPath(); c.ellipse(0, -0.224, 0.14, 0.042, 0, 0, TAU); c.fill();
+    c.strokeStyle = '#eff3e9'; c.lineWidth = 0.012; c.stroke();
+    c.fillStyle = '#c6dce9'; c.beginPath(); c.ellipse(-0.019, -0.213, 0.073, 0.016, 0, 0, TAU); c.fill();
+    c.fillStyle = '#fff8e5';
+    for (const [x, y] of [[-0.09, -0.164], [-0.033, -0.151], [0.027, -0.159], [0.088, -0.169], [-0.064, -0.089], [-0.005, -0.079], [0.054, -0.089]]) {
+      c.beginPath(); c.ellipse(x, y, 0.010, 0.013, 0, 0, TAU); c.fill();
     }
   },
   tassenscherben(c) {
-    for (const [x, y, angle] of [[-0.15, -0.01, -0.24], [0.01, -0.012, 0.14], [0.14, -0.025, -0.54]]) {
-      c.save(); c.translate(x, y); c.rotate(angle);
-      c.fillStyle = '#4e85b7';
-      c.beginPath(); c.moveTo(-0.066, 0.018); c.lineTo(-0.046, -0.105); c.lineTo(0.045, -0.066);
-      c.lineTo(0.060, 0.020); c.closePath(); c.fill();
-      c.fillStyle = '#fcf3dd'; c.beginPath(); c.arc(-0.013, -0.042, 0.012, 0, TAU); c.fill();
+    // Leave the handle attached to the largest piece. The open top and jagged rim reveal the inside.
+    c.fillStyle = 'rgba(73,50,33,.20)'; c.beginPath(); c.ellipse(-0.035, 0.012, 0.23, 0.038, 0, 0, TAU); c.fill();
+    c.save(); c.translate(-0.099, -0.025); c.rotate(0.44);
+    c.save(); c.beginPath();
+    c.moveTo(0.025, -0.33); c.lineTo(0.022, -0.231); c.lineTo(-0.019, -0.203);
+    c.lineTo(-0.052, -0.14); c.lineTo(-0.073, -0.177); c.lineTo(-0.151, -0.136);
+    c.lineTo(-0.24, -0.13); c.lineTo(-0.24, 0.06); c.lineTo(0.26, 0.06);
+    c.lineTo(0.26, -0.33); c.closePath(); c.clip();
+    THINGS.detektivtasse(c);
+    c.restore();
+    c.strokeStyle = '#eef2e5'; c.lineWidth = 0.012; c.beginPath();
+    c.moveTo(0.023, -0.263); c.lineTo(0.022, -0.231); c.lineTo(-0.019, -0.203);
+    c.lineTo(-0.052, -0.14); c.lineTo(-0.073, -0.177); c.lineTo(-0.127, -0.147); c.stroke();
+    c.restore();
+    const fragments = [
+      [0.139, 0.004, -0.25, [[-0.066, -0.02], [-0.051, -0.088], [-0.007, -0.076], [0.024, -0.111], [0.072, -0.029]]],
+      [0.245, -0.004, 0.36, [[-0.05, -0.018], [-0.021, -0.065], [0.033, -0.077], [0.021, -0.025]]],
+      [-0.24, -0.015, -0.12, [[-0.065, 0.005], [-0.031, -0.043], [0.037, -0.055], [0.025, -0.006]]],
+    ];
+    for (const [x, y, angle, points] of fragments) {
+      c.save(); c.translate(x, y); c.rotate(angle); c.beginPath();
+      points.forEach(([px, py], i) => i ? c.lineTo(px, py) : c.moveTo(px, py)); c.closePath();
+      c.fillStyle = '#3c79a3'; c.fill(); c.strokeStyle = '#e3e7df'; c.lineWidth = 0.008; c.stroke();
+      c.fillStyle = '#fff8e5'; c.beginPath(); c.ellipse(-0.012, -0.036, 0.011, 0.008, 0, 0, TAU); c.fill();
       c.restore();
     }
+  },
+  tassenfoto(c) {
+    c.fillStyle = 'rgba(72,47,28,.22)'; c.fillRect(-0.30, -0.396, 0.62, 0.41);
+    c.fillStyle = '#fff1ce'; c.fillRect(-0.31, -0.41, 0.62, 0.41);
+    c.fillStyle = '#c8a882'; c.fillRect(-0.281, -0.378, 0.562, 0.305);
+    c.strokeStyle = '#b89370'; c.lineWidth = 0.008; c.beginPath();
+    c.moveTo(-0.281, -0.16); c.lineTo(0.281, -0.16); c.stroke();
+    c.save(); c.translate(0, -0.12); c.scale(0.82, 0.82); THINGS.tassenscherben(c); c.restore();
+    c.fillStyle = '#932f2d'; c.beginPath(); c.arc(0, -0.416, 0.024, 0, TAU); c.fill();
+    c.fillStyle = '#f1a085'; c.beginPath(); c.arc(-0.006, -0.425, 0.007, 0, TAU); c.fill();
   },
   akkusativpaket(c) {
     c.strokeStyle = '#5e3e2b'; c.lineWidth = 0.029;
@@ -253,20 +291,39 @@ export const THINGS = {
     c.lineTo(-0.083, -0.136); c.closePath(); c.fill();
   },
   mimikatz(c) {
-    c.fillStyle = '#c78252'; c.beginPath(); c.ellipse(-0.053, -0.155, 0.21, 0.124, -0.06, 0, TAU); c.fill();
-    c.strokeStyle = '#a76344'; c.lineWidth = 0.044; c.lineCap = 'round';
-    c.beginPath(); c.moveTo(-0.213, -0.151); c.quadraticCurveTo(-0.354, -0.18, -0.32, -0.317); c.stroke();
-    for (const x of [-0.19, 0.073]) {
-      c.fillStyle = '#c78252'; c.beginPath(); c.roundRect(x, -0.14, 0.053, 0.147, 0.024); c.fill();
+    const fur = c.createLinearGradient(0, -0.28, 0, 0);
+    fur.addColorStop(0, '#b96d3f'); fur.addColorStop(1, '#df9b63');
+    c.lineCap = 'round';
+    c.strokeStyle = '#995935'; c.lineWidth = 0.045;
+    c.beginPath(); c.moveTo(-0.205, -0.158); c.bezierCurveTo(-0.365, -0.12, -0.387, -0.261, -0.320, -0.28); c.stroke();
+    for (const x of [-0.151, 0.117]) {
+      c.fillStyle = '#aa6843'; c.beginPath(); c.roundRect(x, -0.14, 0.045, 0.132, 0.018); c.fill();
     }
-    c.fillStyle = '#c78252'; c.beginPath();
-    c.moveTo(0.077, -0.235); c.lineTo(0.063, -0.393); c.lineTo(0.155, -0.322);
-    c.lineTo(0.196, -0.322); c.lineTo(0.265, -0.382); c.lineTo(0.266, -0.261);
-    c.quadraticCurveTo(0.305, -0.151, 0.197, -0.151); c.quadraticCurveTo(0.08, -0.158, 0.077, -0.235); c.fill();
-    c.fillStyle = '#f6dfbe'; c.beginPath(); c.ellipse(0.217, -0.187, 0.055, 0.032, 0, 0, TAU); c.fill();
-    c.fillStyle = '#314345'; c.beginPath(); c.arc(0.219, -0.250, 0.011, 0, TAU); c.fill();
-    c.strokeStyle = '#9f6242'; c.lineWidth = 0.017;
-    for (const x of [-0.17, -0.10, -0.03]) { c.beginPath(); c.moveTo(x, -0.257); c.lineTo(x + 0.018, -0.204); c.stroke(); }
+    c.fillStyle = fur; c.beginPath(); c.ellipse(-0.045, -0.156, 0.218, 0.113, -0.085, 0, TAU); c.fill();
+    c.beginPath(); c.moveTo(-0.205, -0.182); c.bezierCurveTo(-0.243, -0.092, -0.185, -0.081, -0.190, -0.029);
+    c.quadraticCurveTo(-0.155, -0.011, -0.114, -0.03); c.lineTo(-0.129, -0.109);
+    c.quadraticCurveTo(-0.115, -0.183, -0.163, -0.198); c.fill();
+    c.beginPath(); c.roundRect(0.080, -0.170, 0.053, 0.145, 0.019); c.fill();
+    c.fillStyle = '#f5d4a9';
+    for (const x of [-0.152, 0.119]) {
+      c.beginPath(); c.ellipse(x, -0.015, 0.040, 0.015, 0, 0, TAU); c.fill();
+    }
+    c.fillStyle = fur; c.beginPath();
+    c.moveTo(0.078, -0.234); c.lineTo(0.063, -0.389); c.lineTo(0.145, -0.320);
+    c.quadraticCurveTo(0.172, -0.337, 0.203, -0.323); c.lineTo(0.267, -0.385); c.lineTo(0.263, -0.258);
+    c.quadraticCurveTo(0.326, -0.174, 0.209, -0.149); c.quadraticCurveTo(0.097, -0.152, 0.078, -0.234); c.fill();
+    c.fillStyle = '#d7917c'; c.beginPath(); c.moveTo(0.082, -0.359); c.lineTo(0.096, -0.295); c.lineTo(0.131, -0.318); c.fill();
+    c.fillStyle = '#f8e1bd'; c.beginPath(); c.ellipse(0.239, -0.190, 0.065, 0.036, 0, 0, TAU); c.fill();
+    c.fillStyle = '#392e2a'; c.beginPath(); c.ellipse(0.228, -0.259, 0.015, 0.019, 0, 0, TAU); c.ellipse(0.291, -0.209, 0.012, 0.008, 0, 0, TAU); c.fill();
+    c.fillStyle = '#fcf7e8'; c.beginPath(); c.arc(0.232, -0.265, 0.005, 0, TAU); c.fill();
+    c.strokeStyle = '#9e5132'; c.lineWidth = 0.015;
+    for (const x of [-0.177, -0.107, -0.036]) {
+      c.beginPath(); c.moveTo(x, -0.243); c.quadraticCurveTo(x + 0.021, -0.224, x + 0.027, -0.195); c.stroke();
+    }
+    c.strokeStyle = '#654a3a'; c.lineWidth = 0.005;
+    for (const dy of [-0.012, 0, 0.012]) {
+      c.beginPath(); c.moveTo(0.251, -0.187 + dy / 2); c.lineTo(0.317, -0.185 + dy * 1.7); c.stroke();
+    }
   },
   mimischwanz(c) {
     c.strokeStyle = '#a76344'; c.lineWidth = 0.044; c.lineCap = 'round';

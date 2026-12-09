@@ -16,26 +16,32 @@ const picture = (name, x = 0, y = 0.55, s = 0.77, extra = {}) => ({ pic: name, x
 const word = (text, x, y = 0.63, extra = {}) => ({ word: text, x, y, s: 0.8, look: 'paper', ...extra });
 const actors = ['lena', 'opa'];
 const positions = { lena: place(-1.30), opa: place(1.30, 0.94, true) };
-const floorCup = item('tassenscherben', -0.18, 0.02, 0.52, 1.35);
-const tableCup = item('detektivtasse', -0.19, SPOTS.tabletop, SPOTS.tableDepth, 1.24);
-const catSill = item('mimikatz', SPOTS.window, SPOTS.windowSill + 0.21, -0.55, 0.74);
-const catTable = item('mimikatz', -0.76, SPOTS.tabletop, SPOTS.tableDepth, 0.85);
-const catFloor = item('mimikatz', 0.15, 0, 0.66, 0.92, { flip: true });
+const floorCup = item('tassenscherben', -0.16, 0, 0.79, 1.52);
+const tableCup = item('detektivtasse', 0.22, SPOTS.tabletop, SPOTS.tableDepth, 1.26);
+const catSill = item('mimikatz', SPOTS.window - 0.11, SPOTS.windowSill + 0.012, 0, 0.87);
+const catTable = item('mimikatz', -0.74, SPOTS.tabletop, SPOTS.tableDepth, catSill.s);
+const catJump = move({ mimi: { x: catTable.x, y: catTable.y, d: catTable.d, arc: 0.20, dur: 0.68 } });
+const catFloor = item('mimikatz', 0.58, 0, 0.66, 0.92, { flip: true });
 const coffee = item('tasse', -0.12, SPOTS.tabletop, SPOTS.tableDepth, 1.03);
-const lens = { thing: 'lupe', on: 'lena', x: 0.17, y: 0.82, d: 0.01, s: 0.37, rot: 0.42 };
+const lens = { thing: 'lupe', on: 'lena', x: -0.33, y: 0.67, d: 0.01, s: 0.37, rot: -1.38 };
 const sideClue = item('mimifoto', 1.78, 1.5, -0.77, 1.04);
-const evidenceCup = item('tassenscherben', 0.29, 1.68, -0.78, 0.65, { rot: 0.11 });
+const evidenceCup = item('tassenfoto', 0.35, 1.46, -0.10, 0.92, { rot: 0.05 });
 const openCase = (clues = 0, props = {}) => [
   { place: positions }, { sit: { lena: false, opa: false } }, { calm: actors }, cut(),
   set({ ...STATE, clues }), prop({ cup: floorCup, mimi: catSill, ...props }),
 ];
 const hand = item('habenhand', 0.43, 1.40, 0.02, 1.35, { alpha: 0 });
 const bag = item('akkusativpaket', 0.43, 0.68, 0.02, 1.38);
-const showObject = (label = '{a:die Tasse}') => [
-  prop({ parcel: bag, hand, object: word(label, 0.43, 0.52), auxLabel: word('{v:haben}', 0.43, 1.39, { alpha: 0 }) }),
-  move({ hand: { y: 1.08, alpha: 1, dur: 0.62 }, auxLabel: { y: 1.42, alpha: 1, dur: 0.62 } }), sound('click'),
+const showObject = (label = '{a:die Tasse}', drop = 0) => [
+  prop({ parcel: { ...bag, y: bag.y - drop }, hand: { ...hand, y: hand.y - drop },
+    object: word(label, 0.43, 0.52 - drop), auxLabel: word('{v:haben}', 0.43, 1.39 - drop, { alpha: 0 }) }),
+  move({ hand: { y: 1.08 - drop, alpha: 1, dur: 0.62 }, auxLabel: { y: 1.42 - drop, alpha: 1, dur: 0.62 } }), sound('click'),
 ];
 const liftedObject = () => move({ hand: { y: 1.39, dur: 0.8 }, parcel: { y: 0.98, dur: 0.8 }, object: { y: 0.82, dur: 0.8 } });
+const fallFromTable = (id = 'whole') => move({
+  [id]: { x: floorCup.x, y: floorCup.y, d: floorCup.d, rot: -1.32, dur: 0.46 },
+});
+const breakOnFloor = [prop({ whole: null, cup: floorCup }), sound('plopp')];
 
 function practiceFilm(items) {
   const start = [...openCase(0, { mimi: catFloor, lens }), say('i01')];
@@ -77,8 +83,9 @@ function practiceFilm(items) {
       miss: { '*': { who: 'lena', say: [] } }, afterMiss: 1.3,
       end: [
         prop(clearNotes), set({ clues: 1 }), sound('right'),
-        prop({ photo: sideClue, mimi: catFloor, hat: item('detektivhut', -0.06, 0.37, 0.67, 0.56),
-          present: { thing: 'detektivtasse', on: 'opa', x: 0.20, y: 0.87, d: 0.02, s: 1.21 }, cup: null }), { trig: { lena: 'cheer' } }, say('fin'),
+        prop({ photo: sideClue, mimi: catFloor, hat: item('detektivhut', catFloor.x - 0.185, 0.333, catFloor.d + 0.01, 0.44),
+          present: { thing: 'detektivtasse', on: 'opa', x: -0.09, y: 0.65, d: 0.02, s: 1.21 },
+          cup: null, lens: null }), { trig: { lena: 'cheer' } }, say('fin'),
       ],
     },
   };
@@ -113,34 +120,38 @@ export function film(acts, practice, en) {
       [...openCase(0.2, { lens, proof: evidenceCup }),
         prop({ question: word('sein oder haben?', 0, 0.59) }), say('e08')],
       [prop({ question: null }),
-        when([t('Bewegung', 'movement'), set({ night: { to: 1, dur: 0.65 }, clock: { to: 0.48, dur: 1.1 } })],
-          [t('verlässt', 'leaves'), move({ mimi: { x: catTable.x, y: catTable.y, d: catTable.d, arc: 0.63, dur: 0.94 } }), sound('tick')]),
+        when([t('Bewegung', 'movement'), set({ night: { to: 1, dur: 0.65 }, clock: { to: 0.48, dur: 1.1 } }),
+          prop({ cup: null, whole: tableCup })],
+          [t('verlässt', 'leaves'), catJump, sound('tick')]),
         say('e09')],
-      [prop({ clip: picture('gaehnen', -0.30, 0.60, 0.66), whole: tableCup, cup: null }),
-        when([t('im Schlaf', 'then asleep'), change('clip', 'nickerchen')],
-          ['zerbrochen', move({ whole: { x: floorCup.x, y: floorCup.y, d: floorCup.d, rot: 1.18, dur: 0.55 } })],
-          [t('dann kaputt', 'then broken'), prop({ whole: null, cup: floorCup }), sound('plopp')]), say('e10')],
+      [prop({ clip: picture('opawach', -0.30, 0.60, 0.85), whole: tableCup, cup: null }),
+        when([t('im Schlaf', 'then asleep'), change('clip', 'opaschlaeft')],
+          [t('erst ganz', 'first whole'), prop({ clip: null }), fallFromTable()],
+          [t('dann kaputt', 'then broken'), ...breakOnFloor]), say('e10')],
       [prop({ clip: null, event: word('✦', 0.13, 0.77, { alpha: 0, glow: 0.8 }) }),
         when(['passiert', move({ event: { alpha: 1, y: 0.93, dur: 0.38 } }), sound('pop')]), say('e11')],
       [prop({ event: null }), set({ night: 0, clock: 1 }), say('o02')],
-      [prop({ clip: picture('sofa', -0.29, 0.59, 0.66) }), say('e12')],
+      [prop({ clip: picture('opaschlaeft', -0.29, 0.59, 0.76) }), say('e12')],
       [prop({ clip: null }),
         when([t('Akkusativobjekt', 'Akkusativ object'), ...showObject()],
           ['Wer hat', liftedObject()],
-          ['geschlafen', prop({ hand: null, auxLabel: null, object: null, parcel: null, clip: picture('nickerchen', 0.16, 0.59, 0.65) })]),
+          ['geschlafen', prop({ hand: null, auxLabel: null, object: null, parcel: null, clip: picture('opaschlaeft', 0.16, 0.59, 0.76) })]),
         say('e13')],
-      [prop({ clip: null, mimi: item('mimischwanz', -1.77, 0.04, 0.26, 1.05) }),
+      [prop({ clip: null, lens: null, mimi: item('mimischwanz', -1.77, 0.72, 0, 0.94) }),
+        { place: { lena: place(-1.30, 0.94, true) } },
         { trig: { lena: 'point' } }, say('l03')],
       [prop({ clip: picture('vorhang', 0.08, 0.54, 0.69) }), say('e14')],
     ],
     [
-      [...openCase(0.3, { cup: null, whole: tableCup, mimi: catSill, lens }),
-        when([t('Die Tasse ist', 'Die Tasse ist'), move({ whole: { x: -0.13, y: 0.04, d: 0.48, rot: 1.32, dur: 0.48 } })],
-          [t('Wechsel', 'change'), prop({ whole: null, cup: floorCup }), sound('plopp')],
-          ['Wer hat', prop({ whole: tableCup, cup: null }), move({ mimi: { x: -0.58, y: SPOTS.tabletop, arc: 0.45, dur: 0.6 } })],
-          [t('Jetzt ist', 'Now the cup'), prop({ whole: null, cup: floorCup }), ...showObject()],
+      [...openCase(0.3, { cup: null, whole: tableCup, mimi: catTable, lens }),
+        when(['Die Tasse ist', fallFromTable()],
+          [t('Wechsel', 'change'), ...breakOnFloor],
+          ['Wer hat', prop({ whole: tableCup, cup: null }), move({ mimi: { x: tableCup.x - 0.23, dur: 0.48 } })],
+          ['zerbrochen?', fallFromTable()],
+          [t('Jetzt ist', 'Now the cup'), ...breakOnFloor, ...showObject('{a:die Tasse}', 0.39)],
           ['schmelzen', prop({ parcel: null, hand: null, auxLabel: null, object: null,
-            butter: item('butterstueck', 0.14, 0.70, 0.1, 1.30), melted: item('butterpfuetze', 0.14, 0.70, 0.11, 1.30, { alpha: 0 }) }),
+            butter: item('butterstueck', -0.24, SPOTS.tabletop, SPOTS.tableDepth, 1.03),
+            melted: item('butterpfuetze', -0.24, SPOTS.tabletop, SPOTS.tableDepth, 1.03, { alpha: 0 }) }),
             move({ butter: { alpha: 0, dur: 0.75 }, melted: { alpha: 1, dur: 0.75 } })],
           ['fliegen', prop({ butter: null, melted: null, plane: item('detektivflugzeug', -0.56, 0.63, 0, 1.03) }),
             move({ plane: { x: 0.62, y: 1.04, arc: 0.11, dur: 0.60 } })],

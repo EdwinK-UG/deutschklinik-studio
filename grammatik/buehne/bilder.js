@@ -125,7 +125,29 @@ function cat(c, x, y, s) {
   c.strokeStyle = '#e8873a'; c.lineWidth = 2.5; c.beginPath(); c.moveTo(-8, -2); c.quadraticCurveTo(-16, -10, -12, -16); c.stroke(); circle(c, 10, -7, 1, C.ink); c.restore();
 }
 
+function opaOnSofa(c, asleep) {
+  c.fillStyle = '#b8cec3'; c.fillRect(0, 0, 160, 100);
+  c.fillStyle = '#d8b593'; c.fillRect(0, 76, 160, 24);
+  c.fillStyle = '#674e44'; c.fillRect(34, 80, 7, 9); c.fillRect(119, 80, 7, 9);
+  c.fillStyle = '#876b63'; rr(c, 25, 41, 110, 32, 8); c.fill();
+  c.fillStyle = '#a58476'; rr(c, 25, 63, 110, 22, 7); c.fill();
+  c.fillStyle = '#e5bd81'; rr(c, 36, 57, 30, 15, 5); c.fill();
+  c.fillStyle = '#56634b'; rr(c, asleep ? 60 : 70, asleep ? 53 : 39, asleep ? 68 : 29, asleep ? 18 : 30, 8); c.fill();
+  const x = asleep ? 54 : 84, y = asleep ? 54 : 29;
+  circle(c, x - 3, y - 3, 12, '#e9e3d4');
+  circle(c, x, y, 10, '#dcac87');
+  c.fillStyle = '#eee6d6'; rr(c, x - 6, y + 3, 14, 9, 4); c.fill();
+  c.strokeStyle = '#544037'; c.lineWidth = 1.5; c.lineCap = 'round'; c.beginPath();
+  if (asleep) { c.moveTo(x + 1, y); c.quadraticCurveTo(x + 4, y + 3, x + 7, y); }
+  else { c.moveTo(x + 4, y - 1); c.lineTo(x + 4, y + 0.8); }
+  c.stroke();
+  c.fillStyle = '#947569'; rr(c, 24, 57, 12, 26, 4); c.fill(); rr(c, 127, 57, 11, 26, 4); c.fill();
+}
+
 export const BILDER = {
+  // k125 · same sofa and person on either side of the change of state.
+  opawach(c) { opaOnSofa(c, false); },
+  opaschlaeft(c) { opaOnSofa(c, true); },
   // k87 · Sturm am Bahnhof: a taxi at night, without lettering.
   taxi(c) { c.fillStyle='#263c50';c.fillRect(0,0,160,100);c.fillStyle='#43545a';c.fillRect(0,75,160,25);c.fillStyle='#d7b34b';c.beginPath();c.moveTo(22,68);c.lineTo(35,46);c.lineTo(101,46);c.lineTo(123,65);c.lineTo(137,69);c.lineTo(137,82);c.lineTo(20,82);c.closePath();c.fill();c.fillStyle='#86aab2';c.beginPath();c.moveTo(42,50);c.lineTo(70,50);c.lineTo(70,64);c.lineTo(33,64);c.fill();c.beginPath();c.moveTo(76,50);c.lineTo(99,50);c.lineTo(114,64);c.lineTo(76,64);c.fill();c.fillStyle='#f1d97a';c.fillRect(66,39,19,7);circle(c,39,82,10,'#30373b');circle(c,116,82,10,'#30373b');circle(c,39,82,4,'#a7b1ad');circle(c,116,82,4,'#a7b1ad');circle(c,132,72,5,'#fff1a1');c.fillStyle='rgba(255,235,155,.25)';c.beginPath();c.moveTo(137,69);c.lineTo(160,58);c.lineTo(160,90);c.lineTo(137,77);c.fill(); },
   // a key that is looked for: it wobbles under a magnifying glass (ich suche den Schlüssel)

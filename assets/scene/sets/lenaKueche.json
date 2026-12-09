@@ -22,7 +22,7 @@
  },
  "spots": {
   "window": -1.44,
-  "windowSill": 1.43,
+  "windowSill": 1.49,
   "table": -0.48,
   "tabletop": 0.91,
   "tableDepth": -0.56,
@@ -45,9 +45,9 @@
    "type": "image",
    "parallax": 1,
    "file": "sets/lenaKueche/dayWindow.webp",
-   "x": 2692,
+   "x": 2661,
    "y": 515,
-   "w": 536,
+   "w": 598,
    "h": 504
   },
   "nightWindow": {
@@ -70,7 +70,7 @@
    "y": 500,
    "frame": [
     294,
-    622
+    803
    ],
    "frames": 16,
    "cols": 16,

@@ -1155,23 +1155,23 @@
   "detektivtasse": {
    "file": "tiere/thing-detektivtasse.webp",
    "size": [
-    116,
-    83
+    148,
+    111
    ],
    "centre": [
-    45,
-    81
+    60,
+    109
    ]
   },
   "tassenscherben": {
    "file": "tiere/thing-tassenscherben.webp",
    "size": [
-    169,
-    62
+    248,
+    127
    ],
    "centre": [
-    88,
-    50
+    124,
+    105
    ]
   },
   "akkusativpaket": {
@@ -1199,12 +1199,12 @@
   "mimikatz": {
    "file": "tiere/thing-mimikatz.webp",
    "size": [
-    250,
-    161
+    278,
+    157
    ],
    "centre": [
-    139,
-    156
+    150,
+    155
    ]
   },
   "mimischwanz": {
@@ -1221,11 +1221,11 @@
   "mimifoto": {
    "file": "tiere/thing-mimifoto.webp",
    "size": [
-    118,
+    123,
     129
    ],
    "centre": [
-    61,
+    66,
     127
    ]
   },
@@ -1304,6 +1304,17 @@
    "centre": [
     75,
     42
+   ]
+  },
+  "tassenfoto": {
+   "file": "tiere/thing-tassenfoto.webp",
+   "size": [
+    252,
+    183
+   ],
+   "centre": [
+    124,
+    175
    ]
   }
  },

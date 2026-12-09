@@ -473,6 +473,10 @@ Run each for both versions (`k9N-long` and `k9N-en-long`). Write the numbers int
    something is small. Look for: a missing or half-hidden person, a thing floating in the air or in a face, a word cut off
    or covered, a board over a speaking face, empty set edges, anything above 2.6 m cut off on desktop, wrong grammar on a
    prop. Fix, rebuild, capture again.
+   Check whether a learner can identify the objects that carry the story at 320 px with the sound off. For a change of
+   state, keep identifying details across the two views and make the states visually distinct. A broken mug can retain its
+   handle and glaze pattern, with a jagged rim and fragments on the floor. Check paws, feet and held objects at their
+   points of contact. For a jump or fall, check the preparation, the movement and the landing in order.
 7. **Practice** with `practice-qa.cjs 390x844 <folder> 3`: all ten items right and wrong in both languages, reactions
    played, answers locked until the reaction ends, every wrong answer shows a reason, no bracket where there is no second
    verb part, **no console errors**. Look at the practice pictures: before each answer only `?` slots and what the task

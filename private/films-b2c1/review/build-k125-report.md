@@ -18,3 +18,11 @@ Private previews
 
 - [Deutsch](https://film-125.deutschklinik-studio.pages.dev/grammatik/vergangenheitszeiten/?local)
 - [English](https://film-125.deutschklinik-studio.pages.dev/grammatik/vergangenheitszeiten/?local&lang=en)
+
+## Illustration revision
+
+The opening now uses a blue polka-dot mug with a recognizable handle and rim. The broken version keeps the handle and glaze, exposes the chipped ceramic, and casts a shadow on the floor. The evidence board holds a pinned photograph of that same object. The intact mug uses the same design during the night replay and at the end of Mitspielen.
+
+Mimi’s paws start on the sill and land on the top of the table. The replay starts with the intact mug on the table, then changes to the broken mug after the fall. The curtain reaches the back of the floor and Mimi’s tail emerges at its edge. The butter now melts on the tabletop, and Lena’s magnifier sits by her visible hand.
+
+The awake and asleep illustrations now show Opa on the same kitchen sofa. The revised frames were checked in German and English at all four viewport sizes, including the changes of state and prop contact points. The film dialogue, recordings and Rive character files are unchanged. The new scene format checks pass, and the repository-wide check still flags `garten` in `k86-en-long`.

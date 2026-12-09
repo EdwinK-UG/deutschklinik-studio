@@ -1,6 +1,6 @@
 /* k125 · Lena's kitchen. Origins are in metres, with the ground line at y = 0. */
 export const SPOTS = {
-  window: -1.44, windowSill: 1.43, table: -0.48, tabletop: 0.91, tableDepth: -0.56,
+  window: -1.44, windowSill: 1.49, table: -0.48, tabletop: 0.91, tableDepth: -0.56,
   sofa: 2.72, sofaDepth: -0.44, board: 0.77,
 };
 export const WORLD = [-9, 9];
@@ -73,22 +73,24 @@ export function createLenaKueche(bg, fg) {
   function dayWindow(c) {
     box(c, SPOTS.window - 0.66, 2.68, 1.32, 1.28, '#f7efe0', 0.045);
     windowGlass(c);
-    box(c, SPOTS.window - 0.68, 1.48, 1.36, 0.05, '#fbefdb', 0.02);
     // An angled open casement.
     c.fillStyle = '#e9eee6'; c.strokeStyle = '#fcf5e4'; c.lineWidth = m(0.045);
     c.beginPath(); c.moveTo(X(-1.43), Y(2.58)); c.lineTo(X(-1.12), Y(2.43));
     c.lineTo(X(-1.12), Y(1.56)); c.lineTo(X(-1.43), Y(1.48)); c.closePath(); c.stroke();
+    const sill = SPOTS.windowSill;
+    box(c, SPOTS.window - 0.75, sill + 0.025, 1.50, 0.10, '#ae9880', 0.022);
+    box(c, SPOTS.window - 0.76, sill + 0.035, 1.52, 0.049, '#fff4dc', 0.018);
   }
   function nightWindow(c) { windowGlass(c, true); }
   function curtain(c, t) {
     const flutter = 0.15 + 0.10 * Math.sin(t * Math.PI);
     c.fillStyle = 'rgba(251,248,238,.88)'; c.beginPath();
     c.moveTo(X(-2.14), Y(2.72)); c.lineTo(X(-1.78), Y(2.72));
-    c.bezierCurveTo(X(-1.91), Y(2.27), X(-1.70 + flutter), Y(1.56), X(-1.95 + flutter), Y(1.18));
-    c.quadraticCurveTo(X(-2.12), Y(1.08), X(-2.37), Y(1.21));
-    c.bezierCurveTo(X(-2.13), Y(1.58), X(-2.20), Y(2.25), X(-2.14), Y(2.72)); c.fill();
+    c.bezierCurveTo(X(-1.91), Y(2.27), X(-1.70 + flutter), Y(1.20), X(-1.95 + flutter), Y(0.72));
+    c.quadraticCurveTo(X(-2.12), Y(0.63), X(-2.37), Y(0.72));
+    c.bezierCurveTo(X(-2.13), Y(1.18), X(-2.20), Y(2.25), X(-2.14), Y(2.72)); c.fill();
     c.strokeStyle = 'rgba(151,138,114,.24)'; c.lineWidth = m(0.016);
-    c.beginPath(); c.moveTo(X(-2.02), Y(2.68)); c.quadraticCurveTo(X(-2.13 + flutter), Y(1.65), X(-2.26), Y(1.23)); c.stroke();
+    c.beginPath(); c.moveTo(X(-2.02), Y(2.68)); c.quadraticCurveTo(X(-2.13 + flutter), Y(1.65), X(-2.26), Y(0.73)); c.stroke();
   }
   function furniture(c) {
     const board = SPOTS.board;
@@ -102,11 +104,23 @@ export function createLenaKueche(bg, fg) {
     }
     box(c, board - 0.91, 2.214, 1.82, 0.018, '#795b44', 0.008);
     for (const x of [board - 0.89, board, board + 0.89]) box(c, x - 0.025, 2.226, .05, .035, '#775441', .02);
-    const tableY = SPOTS.tabletop + (V.gy - Yd(SPOTS.tableDepth)) / V.cam.z;
+    const surface = foot(SPOTS.table, SPOTS.tableDepth);
+    const tableY = (V.gy - surface.y) / V.cam.z + SPOTS.tabletop * surface.k;
     const table = SPOTS.table;
-    for (const x of [table - 0.67, table + 0.56]) box(c, x, tableY - 0.09, 0.09, 0.78, '#785239', 0.012);
-    box(c, table - 0.79, tableY - 0.06, 1.58, 0.11, '#8e6448', 0.03);
-    box(c, table - 0.82, tableY, 1.64, 0.072, '#b98b5b', 0.023);
+    for (const x of [table - 0.52, table + 0.64]) box(c, x, tableY - 0.02, 0.068, 0.69, '#876144', 0.012);
+    for (const x of [table - 0.69, table + 0.53]) {
+      box(c, x, tableY - 0.09, 0.09, 0.78, '#785239', 0.012);
+      box(c, x + 0.015, tableY - 0.10, 0.022, 0.72, '#996c48', 0.006);
+    }
+    box(c, table - 0.82, tableY - 0.045, 1.64, 0.109, '#8e6448', 0.022);
+    c.fillStyle = '#c49869'; c.beginPath();
+    c.moveTo(X(table - 0.69), Y(tableY + 0.10)); c.lineTo(X(table + 0.87), Y(tableY + 0.10));
+    c.lineTo(X(table + 0.81), Y(tableY - 0.049)); c.lineTo(X(table - 0.82), Y(tableY - 0.049)); c.closePath(); c.fill();
+    c.strokeStyle = '#ab7c52'; c.lineWidth = m(0.007);
+    for (const dy of [0.021, 0.064]) {
+      c.beginPath(); c.moveTo(X(table - 0.67), Y(tableY + dy));
+      c.bezierCurveTo(X(table - 0.11), Y(tableY + dy - 0.013), X(table + 0.3), Y(tableY + dy + 0.024), X(table + 0.79), Y(tableY + dy)); c.stroke();
+    }
     // The foreground chair shares Opa's depth when he sits to tell his story.
     const chairX = 1.30, chairY = (V.gy - Yd(0.94)) / V.cam.z;
     box(c, chairX - 0.26, chairY + 0.94, 0.48, 0.29, '#947154', 0.045);

@@ -1218,6 +1218,20 @@
    "fps": 8,
    "stillFrame": 12,
    "defaultLoop": true
+  },
+  "opawach": {
+   "file": "bilder/opawach.webp",
+   "frames": 1,
+   "cols": 1,
+   "rows": 1,
+   "still": true
+  },
+  "opaschlaeft": {
+   "file": "bilder/opaschlaeft.webp",
+   "frames": 1,
+   "cols": 1,
+   "rows": 1,
+   "still": true
   }
  },
  "icons": {
