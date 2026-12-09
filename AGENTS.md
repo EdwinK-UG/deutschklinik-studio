@@ -32,7 +32,18 @@ view-model booleans `walking`, `running`, `sitting`, `facingLeft`, `talking`, th
 Do not change, rename or re-export the `.riv` files. A new approach to animation uses them as they are, or makes new
 files with new names next to them.
 
-## Watching a film
+## Showing the owner a film: private preview links
+
+Every branch pushed to this repository is published by Cloudflare Pages behind a Cloudflare login that only the owner
+can pass (build: `private/pages-build.sh`). Use **short, lowercase branch names** such as `idea-1` (Cloudflare turns the
+branch name into the address). When your work is pushed, give the owner the film links, in this form:
+
+`https://<branch>.deutschklinik-studio.pages.dev/grammatik/<page>/?local` (German) and `…/?local&lang=en` (English)
+
+The preview shows only what is committed in the branch: commit the film's `lines.json` and `audio/` (in
+`private/scenes/<film>/`) together with your code. A new film needs its page folder under `grammatik/`.
+
+## Watching a film yourself
 
 Serve the repository (`python3 -m http.server 8798` from the root) and open
 `http://127.0.0.1:8798/grammatik/<page>/index.html?local` (German) or `…?local&lang=en`. `?local` plays the private

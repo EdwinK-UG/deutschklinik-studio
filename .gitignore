@@ -8,3 +8,4 @@ config.local.json
 
 # studio: the link to private/ made by private/codex-setup.sh
 /.local
+/_site
