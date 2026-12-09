@@ -505,6 +505,38 @@ async function bakeBahnhof() {
   return man;
 }
 
+// k125 · Lena's kitchen and investigation wall.
+async function bakeLenaKueche() {
+  const path = '/grammatik/buehne/sets/lena-kueche.js';
+  const { createLenaKueche, WORLD, SPOTS, STATE } = await importPatched(path,
+    ['room', 'dayWindow', 'nightWindow', 'curtain', 'floor', 'furniture', 'clock', 'evidence', 'brokenThread']);
+  const { K, V, camX, W, layer } = await setBase(createLenaKueche, WORLD);
+  const dir = 'sets/lenaKueche/';
+  const items = {};
+  const saveLayer = async (name, draw, extra = {}) => {
+    items[name] = { type: 'image', parallax: 1, ...extra, ...await cropSave(dir + name + '.webp', layer([draw])) };
+  };
+  await saveLayer('room', K.room, { extend: 'up' });
+  await saveLayer('dayWindow', K.dayWindow);
+  await saveLayer('nightWindow', K.nightWindow, { fade: 'night' });
+  items.curtain = { type: 'loop', parallax: 1, loop: 2, fps: 8,
+    ...await cropSheet(dir + 'curtain.webp', 16, (i) => layer([K.curtain], i / 8)) };
+  await saveLayer('floor', K.floor, { extend: 'down' });
+  await saveLayer('furniture', K.furniture);
+  await saveLayer('brokenThread', K.brokenThread, { fade: 'thread' });
+  const values = Array.from({ length: 11 }, (_, i) => i / 10);
+  for (const [name, state] of [['evidence', 'clues'], ['clock', 'clock']]) {
+    const still = (i) => { V[state] = values[i]; return layer([K[name]]); };
+    items[name] = { type: 'states', parallax: 1, state, values, ...await cropSheet(dir + name + '.webp', values.length, still) };
+  }
+  const man = { name: 'lenaKueche', version: 1, pxPerMetre: r4(ZB), refHeight: REF_H, top: TOP_M, scale: DPR, width: W,
+    height: H_IMG, groundY: GY_IMG, camX, world: WORLD, depth: depthSpec, spots: SPOTS, items,
+    back: ['room', 'dayWindow', 'nightWindow', 'curtain', 'floor', 'furniture', 'brokenThread', 'evidence', 'clock'],
+    front: [], state: STATE };
+  await saveJson('sets/lenaKueche.json', man);
+  return man;
+}
+
 /* ============ 4. the check: live drawing vs the baked files through the reference player ============ */
 const pairs = [];   // { section, label, live, baked, d }
 function pair(section, label, live, baked) { const dd = diff(live, baked); pairs.push({ section, label, live, baked, d: dd }); report.checks[`${section}/${label}`] = dd; }
@@ -604,8 +636,8 @@ async function contactSheet() {
     const getJson = async (rel) => (await fetch('/' + OUT + rel, { cache: 'no-store' })).json();
     if (ONLY.has('bilder')) { log('pictures…'); await bakeBilder(); }
     if (ONLY.has('tiere')) { log('animals…'); await bakeTiere(); }
-    if (ONLY.has('sets') && SET) { log('set ' + SET + '…'); await ({ werkstatt: bakeWerkstatt, see: bakeSee, wohnung: bakeWohnung, redaktion: bakeRedaktion, /* k87 */ bahnhof: bakeBahnhof }[SET])(); }
-    else if (ONLY.has('sets')) { log('sets…'); await bakeWerkstatt(); const { man } = await bakeDorf(); await saveJson('sets/dorf.json', man); await bakeSee(); await bakeWohnung(); await bakeRedaktion(); /* k87 */ await bakeBahnhof(); }
+    if (ONLY.has('sets') && SET) { log('set ' + SET + '…'); await ({ werkstatt: bakeWerkstatt, see: bakeSee, wohnung: bakeWohnung, redaktion: bakeRedaktion, /* k87 */ bahnhof: bakeBahnhof, /* k125 */ lenaKueche: bakeLenaKueche }[SET])(); }
+    else if (ONLY.has('sets')) { log('sets…'); await bakeWerkstatt(); const { man } = await bakeDorf(); await saveJson('sets/dorf.json', man); await bakeSee(); await bakeWohnung(); await bakeRedaktion(); /* k87 */ await bakeBahnhof(); /* k125 */ await bakeLenaKueche(); }
     if (ONLY.has('check')) {
       log('check…');
       await checkBilder(await getJson('bilder.json'));
@@ -633,6 +665,10 @@ async function contactSheet() {
       const bh = await getJson('sets/bahnhof.json');
       for (const [label, view, st] of [['storm and taxi', { camX: 1.5, t: 0.5 }, { door: 0, storm: 1, morning: 0, taxi: 1, train: 0 }], ['morning and train', { camX: 1.5, t: 1 }, { door: 0, storm: 0, morning: 1, taxi: 0, train: 1 }], ['door .6', { camX: -4.7, t: 1 }, { door: 0.6, storm: 1, morning: 0, taxi: 0, train: 0 }]])
         await checkSet(bh, liveBahnhof, label, view, st, seeAt(st));
+      const kitchen = await getJson('sets/lenaKueche.json');
+      const { createLenaKueche } = await import('/grammatik/buehne/sets/lena-kueche.js');
+      const replay = { night: 1, clues: 0.4, clock: 0.5, thread: 1 };
+      await checkSet(kitchen, createLenaKueche, 'k125 kitchen replay and clue wall', { camX: 0, t: 0.5 }, replay, seeAt(replay));
       await contactSheet();
     }
     await save('.local/scene-assets-report.json', JSON.stringify(report, null, 1));

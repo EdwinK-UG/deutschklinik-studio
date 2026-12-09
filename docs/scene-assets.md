@@ -185,3 +185,9 @@ Item types:
 - **The lake's sun path** glitters at the sun's parallax (0.04) in the live drawing and at the water's (1.0) when baked.
 - **Close-ups** up to 4.6× upscale the 2× images, so they are softer than the live vector drawing.
 - **Text in the images** ("Bäckerei", "?", "P", "★") is frozen in this Mac's fonts. The site draws it in whatever font the device has.
+
+### Lena's kitchen (k125)
+
+`sets/lenaKueche.json` covers world x −9 … 9 m. The wall, floor, furniture and daylight window are still layers. A loop sways the curtain, a night layer fades with the `night` state, and eleven frames show the number of pinned `clues` and the position of the `clock` marker. `thread` fades in the snapped red thread after a wrong answer. The manifest carries the window, table, sofa and investigation board positions so props stay on those surfaces.
+
+The k125 things in `tiere.json` include the blue cup and fragments, Mimi and her portrait, the handled parcel and hand, the clue cards and red thread, and the detective hat.

@@ -1,0 +1,183 @@
+{
+ "name": "lenaKueche",
+ "version": 1,
+ "pxPerMetre": 391.5636,
+ "refHeight": 673,
+ "top": 4,
+ "scale": 2,
+ "width": 7048,
+ "height": 1835,
+ "groundY": 1566,
+ "camX": 0,
+ "world": [
+  -9,
+  9
+ ],
+ "depth": {
+  "front": 0.55,
+  "back": 1.05,
+  "backDepth": 2.6,
+  "kBack": 0.06,
+  "note": "feet at depth d: y = ground + d·front·z (d ≥ 0) or ground + back·z·max(-1, d / backDepth) (d < 0); size factor k = 1 + kBack·d for d < 0"
+ },
+ "spots": {
+  "window": -1.44,
+  "windowSill": 1.43,
+  "table": -0.48,
+  "tabletop": 0.91,
+  "tableDepth": -0.56,
+  "sofa": 2.72,
+  "sofaDepth": -0.44,
+  "board": 0.77
+ },
+ "items": {
+  "room": {
+   "type": "image",
+   "parallax": 1,
+   "extend": "up",
+   "file": "sets/lenaKueche/room.webp",
+   "x": 0,
+   "y": 0,
+   "w": 7048,
+   "h": 1325
+  },
+  "dayWindow": {
+   "type": "image",
+   "parallax": 1,
+   "file": "sets/lenaKueche/dayWindow.webp",
+   "x": 2692,
+   "y": 515,
+   "w": 536,
+   "h": 504
+  },
+  "nightWindow": {
+   "type": "image",
+   "parallax": 1,
+   "fade": "night",
+   "file": "sets/lenaKueche/nightWindow.webp",
+   "x": 2732,
+   "y": 547,
+   "w": 457,
+   "h": 453
+  },
+  "curtain": {
+   "type": "loop",
+   "parallax": 1,
+   "loop": 2,
+   "fps": 8,
+   "file": "sets/lenaKueche/curtain.webp",
+   "x": 2595,
+   "y": 500,
+   "frame": [
+    294,
+    622
+   ],
+   "frames": 16,
+   "cols": 16,
+   "rows": 1
+  },
+  "floor": {
+   "type": "image",
+   "parallax": 1,
+   "extend": "down",
+   "file": "sets/lenaKueche/floor.webp",
+   "x": 0,
+   "y": 1297,
+   "w": 7048,
+   "h": 538
+  },
+  "furniture": {
+   "type": "image",
+   "parallax": 1,
+   "file": "sets/lenaKueche/furniture.webp",
+   "x": 2262,
+   "y": 578,
+   "w": 2681,
+   "h": 1192
+  },
+  "brokenThread": {
+   "type": "image",
+   "parallax": 1,
+   "fade": "thread",
+   "file": "sets/lenaKueche/brokenThread.webp",
+   "x": 3713,
+   "y": 758,
+   "w": 472,
+   "h": 109
+  },
+  "evidence": {
+   "type": "states",
+   "parallax": 1,
+   "state": "clues",
+   "values": [
+    0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1
+   ],
+   "file": "sets/lenaKueche/evidence.webp",
+   "x": 3425,
+   "y": 709,
+   "frame": [
+    692,
+    248
+   ],
+   "frames": 11,
+   "cols": 11,
+   "rows": 1
+  },
+  "clock": {
+   "type": "states",
+   "parallax": 1,
+   "state": "clock",
+   "values": [
+    0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1
+   ],
+   "file": "sets/lenaKueche/clock.webp",
+   "x": 3461,
+   "y": 687,
+   "frame": [
+    729,
+    31
+   ],
+   "frames": 11,
+   "cols": 11,
+   "rows": 1
+  }
+ },
+ "back": [
+  "room",
+  "dayWindow",
+  "nightWindow",
+  "curtain",
+  "floor",
+  "furniture",
+  "brokenThread",
+  "evidence",
+  "clock"
+ ],
+ "front": [],
+ "state": {
+  "night": 0,
+  "clues": 0,
+  "clock": 1,
+  "thread": 0
+ }
+}

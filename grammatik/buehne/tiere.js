@@ -216,6 +216,109 @@ export function createFx(B) {
 
 /* Things: the backpack's camping kit (about 0.3 m, centred on (0, 0)), and the films' props (below). */
 export const THINGS = {
+  // k125 · the detective's cup, its fragments, and the visual grammar clues.
+  detektivtasse(c) {
+    c.strokeStyle = '#3b6d9a'; c.lineWidth = 0.028;
+    c.beginPath(); c.ellipse(0.107, -0.102, 0.055, 0.044, 0, 0, TAU); c.stroke();
+    c.fillStyle = '#4e85b7'; c.beginPath(); c.roundRect(-0.108, -0.178, 0.217, 0.178, [0.013, 0.013, 0.045, 0.045]); c.fill();
+    c.fillStyle = '#38678a'; c.beginPath(); c.ellipse(0, -0.174, 0.108, 0.026, 0, 0, TAU); c.fill();
+    c.fillStyle = '#fcf3dd';
+    for (const [x, y] of [[-0.064, -0.13], [0.027, -0.122], [0.074, -0.061], [-0.033, -0.052]]) {
+      c.beginPath(); c.arc(x, y, 0.012, 0, TAU); c.fill();
+    }
+  },
+  tassenscherben(c) {
+    for (const [x, y, angle] of [[-0.15, -0.01, -0.24], [0.01, -0.012, 0.14], [0.14, -0.025, -0.54]]) {
+      c.save(); c.translate(x, y); c.rotate(angle);
+      c.fillStyle = '#4e85b7';
+      c.beginPath(); c.moveTo(-0.066, 0.018); c.lineTo(-0.046, -0.105); c.lineTo(0.045, -0.066);
+      c.lineTo(0.060, 0.020); c.closePath(); c.fill();
+      c.fillStyle = '#fcf3dd'; c.beginPath(); c.arc(-0.013, -0.042, 0.012, 0, TAU); c.fill();
+      c.restore();
+    }
+  },
+  akkusativpaket(c) {
+    c.strokeStyle = '#5e3e2b'; c.lineWidth = 0.029;
+    c.beginPath(); c.roundRect(-0.081, -0.30, 0.162, 0.13, 0.042); c.stroke();
+    c.fillStyle = '#d19a5d'; c.beginPath(); c.roundRect(-0.20, -0.20, 0.40, 0.20, 0.028); c.fill();
+    c.fillStyle = '#eaca8c'; c.fillRect(-0.042, -0.20, 0.084, 0.20);
+    c.fillStyle = '#fff5db'; c.fillRect(0.061, -0.115, 0.083, 0.051);
+  },
+  habenhand(c) {
+    c.fillStyle = '#3b6961'; c.beginPath(); c.roundRect(-0.066, -0.41, 0.14, 0.27, 0.025); c.fill();
+    c.fillStyle = '#eab894'; c.beginPath();
+    c.moveTo(-0.074, -0.20); c.lineTo(0.068, -0.20); c.quadraticCurveTo(0.101, -0.17, 0.093, -0.112);
+    c.lineTo(0.077, -0.04); c.quadraticCurveTo(0.068, -0.01, 0.044, -0.034); c.lineTo(0.056, -0.092);
+    c.lineTo(0.011, -0.105); c.lineTo(-0.013, -0.041); c.quadraticCurveTo(-0.031, -0.011, -0.052, -0.047);
+    c.lineTo(-0.083, -0.136); c.closePath(); c.fill();
+  },
+  mimikatz(c) {
+    c.fillStyle = '#c78252'; c.beginPath(); c.ellipse(-0.053, -0.155, 0.21, 0.124, -0.06, 0, TAU); c.fill();
+    c.strokeStyle = '#a76344'; c.lineWidth = 0.044; c.lineCap = 'round';
+    c.beginPath(); c.moveTo(-0.213, -0.151); c.quadraticCurveTo(-0.354, -0.18, -0.32, -0.317); c.stroke();
+    for (const x of [-0.19, 0.073]) {
+      c.fillStyle = '#c78252'; c.beginPath(); c.roundRect(x, -0.14, 0.053, 0.147, 0.024); c.fill();
+    }
+    c.fillStyle = '#c78252'; c.beginPath();
+    c.moveTo(0.077, -0.235); c.lineTo(0.063, -0.393); c.lineTo(0.155, -0.322);
+    c.lineTo(0.196, -0.322); c.lineTo(0.265, -0.382); c.lineTo(0.266, -0.261);
+    c.quadraticCurveTo(0.305, -0.151, 0.197, -0.151); c.quadraticCurveTo(0.08, -0.158, 0.077, -0.235); c.fill();
+    c.fillStyle = '#f6dfbe'; c.beginPath(); c.ellipse(0.217, -0.187, 0.055, 0.032, 0, 0, TAU); c.fill();
+    c.fillStyle = '#314345'; c.beginPath(); c.arc(0.219, -0.250, 0.011, 0, TAU); c.fill();
+    c.strokeStyle = '#9f6242'; c.lineWidth = 0.017;
+    for (const x of [-0.17, -0.10, -0.03]) { c.beginPath(); c.moveTo(x, -0.257); c.lineTo(x + 0.018, -0.204); c.stroke(); }
+  },
+  mimischwanz(c) {
+    c.strokeStyle = '#a76344'; c.lineWidth = 0.044; c.lineCap = 'round';
+    c.beginPath(); c.moveTo(-0.15, -0.026); c.quadraticCurveTo(0.12, 0.009, 0.20, -0.078); c.stroke();
+  },
+  mimifoto(c) {
+    c.fillStyle = '#f9ecce'; c.fillRect(-0.14, -0.30, 0.28, 0.30);
+    c.fillStyle = '#a5c4bb'; c.fillRect(-0.114, -0.275, 0.228, 0.209);
+    c.save(); c.translate(-0.015, -0.077); c.scale(0.39, 0.39); THINGS.mimikatz(c); c.restore();
+    c.fillStyle = '#9c4038'; c.beginPath(); c.arc(0, -0.30, 0.018, 0, TAU); c.fill();
+  },
+  hinweiskarte(c) {
+    c.fillStyle = '#fff1cb'; c.beginPath(); c.roundRect(-0.125, -0.236, 0.25, 0.236, 0.02); c.fill();
+    c.fillStyle = '#846452'; c.fillRect(-0.07, -0.146, 0.14, 0.015); c.fillRect(-0.07, -0.10, 0.10, 0.015);
+    c.fillStyle = '#a94841'; c.beginPath(); c.arc(0, -0.235, 0.022, 0, TAU); c.fill();
+  },
+  indizfaden(c) {
+    c.strokeStyle = '#ab463f'; c.lineWidth = 0.02;
+    c.beginPath(); c.moveTo(-0.19, 0.13); c.lineTo(0.04, -0.20); c.stroke();
+  },
+  butterstueck(c) {
+    c.fillStyle = '#ead19c'; c.beginPath(); c.ellipse(0, -0.008, 0.25, 0.053, 0, 0, TAU); c.fill();
+    c.fillStyle = '#f3c963'; c.beginPath(); c.roundRect(-0.15, -0.13, 0.30, 0.12, 0.018); c.fill();
+    c.fillStyle = '#ffe495'; c.beginPath(); c.roundRect(-0.15, -0.144, 0.30, 0.047, 0.018); c.fill();
+  },
+  butterpfuetze(c) {
+    c.fillStyle = '#ead19c'; c.beginPath(); c.ellipse(0, -0.008, 0.25, 0.053, 0, 0, TAU); c.fill();
+    c.fillStyle = '#ecae48'; c.beginPath(); c.ellipse(0.02, -0.022, 0.16, 0.033, 0, 0, TAU); c.fill();
+    c.fillStyle = '#ffe19a'; c.beginPath(); c.ellipse(-0.04, -0.033, 0.071, 0.013, 0, 0, TAU); c.fill();
+  },
+  detektivflugzeug(c) {
+    c.fillStyle = '#6c8494'; c.beginPath(); c.moveTo(-0.19, -0.08); c.lineTo(-0.30, -0.23);
+    c.lineTo(-0.25, -0.25); c.lineTo(-0.10, -0.095); c.closePath(); c.fill();
+    c.fillStyle = '#edf0de'; c.beginPath(); c.roundRect(-0.28, -0.13, 0.63, 0.11, 0.053); c.fill();
+    c.fillStyle = '#7795a8'; c.beginPath(); c.moveTo(-0.03, -0.066); c.lineTo(0.18, -0.068);
+    c.lineTo(-0.036, 0.04); c.lineTo(-0.12, 0.034); c.closePath(); c.fill();
+    for (const x of [-0.12, -0.05, 0.02, 0.09, 0.16, 0.23]) {
+      c.fillStyle = '#2e5e79'; c.beginPath(); c.arc(x, -0.098, 0.012, 0, TAU); c.fill();
+    }
+  },
+  alpenblick(c) {
+    c.fillStyle = '#c6e4e0'; c.beginPath(); c.roundRect(-0.53, -0.55, 1.06, 0.52, 0.04); c.fill();
+    c.fillStyle = '#5f8798'; c.beginPath(); c.moveTo(-0.51, -0.10); c.lineTo(-0.19, -0.49);
+    c.lineTo(-0.01, -0.28); c.lineTo(0.20, -0.44); c.lineTo(0.52, -0.10); c.closePath(); c.fill();
+    c.fillStyle = '#f4f2e5'; c.beginPath(); c.moveTo(-0.31, -0.344); c.lineTo(-0.19, -0.49);
+    c.lineTo(-0.067, -0.35); c.lineTo(-0.197, -0.375); c.lineTo(-0.251, -0.344); c.closePath(); c.fill();
+    c.fillStyle = '#6f9066'; c.beginPath(); c.ellipse(0, -0.085, 0.49, 0.056, 0, 0, TAU); c.fill();
+  },
+  detektivhut(c) {
+    c.fillStyle = '#a97653'; c.beginPath(); c.roundRect(-0.13, -0.101, 0.26, 0.11, 0.038); c.fill();
+    c.fillStyle = '#614733'; c.beginPath(); c.ellipse(0, -0.013, 0.185, 0.024, 0, 0, TAU); c.fill();
+  },
   // k87 · Sturm am Bahnhof: weiche
   weiche(c) { c.strokeStyle='#73817e';c.lineWidth=.035;c.beginPath();c.moveTo(-.26,-.04);c.lineTo(.26,-.04);c.moveTo(-.25,-.12);c.lineTo(.25,-.12);c.moveTo(-.08,-.12);c.lineTo(.25,-.28);c.stroke();c.strokeStyle='#394745';c.lineWidth=.025;c.beginPath();c.moveTo(0,-.1);c.lineTo(.07,-.38);c.stroke();c.fillStyle='#d4553d';c.beginPath();c.arc(.07,-.38,.04,0,TAU);c.fill(); },
   // k87 · Sturm am Bahnhof: kupplung

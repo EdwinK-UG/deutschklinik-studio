@@ -30,7 +30,7 @@ import { picture as bakedPic, icon as bakedIcon } from './baked.js';   // the ba
 import { play } from './sfx.js';
 import { bestSpot, margin, reach, fitScale } from './platz.js?v=9';
 
-export function createTafel(B, { cases = false, bubble = null } = {}) {
+export function createTafel(B, { cases = false, bubble = null, cornerWidth, fixedLayout = false } = {}) {
   const el = document.createElement('div'); el.className = 'tafel'; el.setAttribute('aria-live', 'polite'); $('stage').append(el);
   let steps = [], pics = [], open = null, spot = null, spotT = 0, pos = null, early = false;
   let fk = 1, out = null, outT = 0, outWH = '';                // the fit: its scale, and how far its contents reach out of it
@@ -41,7 +41,7 @@ export function createTafel(B, { cases = false, bubble = null } = {}) {
 
   function hide() { open = null; steps = []; pics = []; spot = null; pos = null; early = false; fk = 1; out = null; el.style.transform = ''; el.classList.remove('on'); el.replaceChildren(); }
   function show(id, board) {
-    hide(); open = id; if (bubble) bubble.hide();
+    hide(); open = id; el.dataset.line = id; if (bubble) bubble.hide();
     const text = plain((B.S.lines.lines[id] || {}).text || ''), len = Math.max(1, text.length);
     let from = 0;
     // a word's time: searched after the previous step's word; a word said only earlier counts at its first place
@@ -194,10 +194,17 @@ export function createTafel(B, { cases = false, bubble = null } = {}) {
     if (el.classList.contains('on') && (!out || now - outT > 250 || outWH !== `${w}x${h}x${W}x${H}`)) { out = reach(el, fk); outT = now; outWH = `${w}x${h}x${W}x${H}`; }
     const o = out || { l: 0, t: 0, r: 0, b: 0 }; fk = fitScale(w, h, W, H, o, m);
     const ow = (w + o.l + o.r) * fk, oh = (h + o.t + o.b) * fk;
-    const cands = [{ x: m, y: m }, { x: (W - ow) / 2, y: m }, { x: W - ow - m, y: m }];
-    if (!spot || t - spotT > 0.5) { spot = bestSpot(cands, { w: ow, h: oh, W, H, m, busy: B.occupied(), prev: spot }); spotT = t; }
-    const tgt = bestSpot([cands[spot.i]], { w: ow, h: oh, W, H, m, busy: [] });
-    if (!pos) pos = { x: tgt.x, y: tgt.y }; else { pos.x += (tgt.x - pos.x) * 0.15; pos.y += (tgt.y - pos.y) * 0.15; }
+    const compact = fixedLayout && W <= 520;
+    const sideways = fixedLayout && W >= 620 && matchMedia('(max-height: 460px)').matches;
+    const cands = compact || sideways
+      ? [{ x: m, y: compact ? 54 : m }]
+      : [{ x: m, y: m }, { x: (W - ow) / 2, y: m }, { x: W - ow - m, y: m }];
+    if (!spot || fixedLayout || t - spotT > 0.5) {
+      spot = bestSpot(cands, { w: ow, h: oh, W, H, m, cornerWidth, busy: B.occupied(), prev: spot }); spotT = t;
+    }
+    const tgt = bestSpot([cands[spot.i]], { w: ow, h: oh, W, H, m, cornerWidth, busy: [] });
+    if (!pos || fixedLayout) pos = { x: tgt.x, y: tgt.y };
+    else { pos.x += (tgt.x - pos.x) * 0.15; pos.y += (tgt.y - pos.y) * 0.15; }
     el.style.transform = `translate(${(pos.x + o.l * fk).toFixed(1)}px, ${(pos.y + o.t * fk).toFixed(1)}px)` + (fk < 0.999 ? ` scale(${fk.toFixed(3)})` : ''); el.style.visibility = '';
     // the steps follow the board's own line: the board opens before that line has started, and until then
     // progress() still describes the previous line (whose reused audio player had looked "done")

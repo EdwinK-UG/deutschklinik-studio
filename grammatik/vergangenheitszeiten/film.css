@@ -1,0 +1,47 @@
+/* The evidence and the cast occupy the lower part of the kitchen frame. */
+.tafel .tf-rows td:first-child { text-align: left; }
+.tafel .tf-chips { gap: 4px; }
+.tafel .tf-chip { padding: 2px 7px; }
+.tafel .cs.v, #cap .cs.v, .sb-w.r-v { background: #8a302b; color: #fff8ef; }
+.sb-w.r-v { border-color: #8a302b; }
+.tafel[data-line="e15"] .tf-rows { font-size: clamp(14px, 2vw, 18px); }
+.tafel[data-line="e18"] .tf-rows { font-size: clamp(13px, 2.2vw, 17px); }
+.tafel[data-line="e18"] .tf-chip { font-size: clamp(13px, 2.1vw, 16px); }
+
+@media (max-width: 520px), (max-height: 460px) {
+  .tafel .tf-chip, .tafel .tf-rows { font-size: 14px; }
+  .tafel .tf-rows td { padding: 1px 4px; }
+  .tafel .tf-title { font-size: 16px; }
+  .tafel .tf-mw { font-size: 14px; }
+}
+
+@media (max-width: 380px) {
+  .tafel[data-line="e03"] .tf-cards { flex-wrap: nowrap; gap: 4px; }
+  .tafel[data-line="e03"] .tf-card { width: 84px; }
+  .tafel[data-line="e03"] .tf-card canvas { max-width: 64px; max-height: 42px; }
+  .tafel[data-line="e07"] .sb-rail { padding-top: 19px; }
+  .tafel[data-line="e07"] .sb-row { padding-bottom: 26px; }
+  .tafel:is([data-line="e15"], [data-line="e18"], [data-line="e24"]) :is(.tf-rows, .tf-chip) {
+    font-size: 13px;
+    line-height: 1.16;
+  }
+  .tafel:is([data-line="e15"], [data-line="e18"], [data-line="e24"]) .tf-rows td { padding: 0 3px; }
+  .tafel[data-line="e15"] .tf-title { line-height: 1.15; }
+  .tafel[data-line="e18"] .tf-rows td { padding-inline: 1px; }
+  .tafel[data-line="e18"] .tf-rows tr:first-child { letter-spacing: -.015em; }
+  .tafel[data-line="e18"] .tf-rows .cs { padding-inline: .1em; }
+  .tafel[data-line="e18"] .tf-chips { gap: 2px; }
+  .tafel[data-line="e18"] .tf-chip { padding: 0 4px; }
+}
+
+/* On a sideways phone, the kitchen stays in the middle and the teaching board sits to its left. */
+@media (min-width: 620px) and (max-height: 460px) {
+  .tafel.on { width: min(30%, 268px); max-width: min(30%, 268px); padding: 4px 6px; gap: 3px; }
+  .tafel .tf-chip, .tafel .tf-rows, .tafel .tf-mw { font-size: 13px; }
+  .tafel .tf-rows td { padding: 0 3px; }
+  .tafel .sb-w { font-size: 13px; min-width: min-content; }
+  .tafel .sb-lab, .tafel .sb-seat { font-size: 10px; }
+  .tafel .tf-card { width: 66px; font-size: 12px; }
+  .tafel[data-line="e18"] .tf-chip { font-size: 12px; }
+  .tafel .tf-card canvas { max-width: 66px; max-height: 42px; }
+}

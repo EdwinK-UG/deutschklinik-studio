@@ -29,12 +29,12 @@ export function fitScale(w, h, W, H, out = { l: 0, t: 0, r: 0, b: 0 }, m = margi
 }
 // cands: [{ x, y, …}] (top-left corners); w, h: the box's size; W, H: the picture; speaker: the key of whoever speaks;
 // m: the margin kept at every edge
-export function bestSpot(cands, { w, h, W, H, busy, speaker, prev, m = margin(W) }) {
+export function bestSpot(cands, { w, h, W, H, busy, speaker, prev, m = margin(W), cornerWidth = 96 }) {
   let best = null;
   const fit = (v, lo, hi) => (hi < lo ? (lo + hi) / 2 : Math.max(lo, Math.min(hi, v)));    // too big: centred
   cands.forEach((c, i) => {
     let x = fit(c.x, m, W - w - m), y = fit(c.y, m, H - h - m);
-    if (y < 52 && x + w > W - 96) { if (W - 96 - w >= m) x = W - 96 - w; else y = fit(52, m, H - h - m); }   // the corner buttons
+    if (y < 52 && x + w > W - cornerWidth) { if (W - cornerWidth - w >= m) x = W - cornerWidth - w; else y = fit(52, m, H - h - m); }   // the corner buttons
     const box = { x, y, w, h };
     let score = busy.reduce((s, q) => s + overlap(box, q) * (q.who && q.who === speaker ? 2 : 1), 0) + i * 30 + (c.cost || 0);
     if (prev && prev.i === i) score *= 0.75;                       // stay where it is unless clearly better

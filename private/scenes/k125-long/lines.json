@@ -1,0 +1,4714 @@
+{
+ "chapter": 125,
+ "level": "B2",
+ "lang": "de",
+ "title": "Perfekt, Plusquamperfekt und Präteritum bilden",
+ "start": {
+  "title": "Der Fall der zerbrochenen Tasse",
+  "text": "Ermittle mit Lena und Opa Sepp und bilde die drei Vergangenheitszeiten."
+ },
+ "lines": {
+  "e01": {
+   "who": "elisa",
+   "text": "Sonntagmorgen bei Lena. Opa Sepp hat bei ihr auf dem Sofa übernachtet. Und in der Küche liegt eine Überraschung.",
+   "audio": "audio/e01.mp3",
+   "hash": "174bd91f0ba6d393"
+  },
+  "l01": {
+   "who": "lena",
+   "text": "Oh nein! Meine Lieblingstasse {v:ist} {t:zerbrochen}! Wer {v:hat} sie vom Tisch {t:gestoßen}?",
+   "audio": "audio/l01.mp3",
+   "hash": "bff5e6236b2fd140"
+  },
+  "o01": {
+   "who": "opa",
+   "text": "Ich nicht. Ich {v:habe} die ganze Nacht {t:geschlafen}.",
+   "audio": "audio/o01.mp3",
+   "hash": "4e84dcfadcb4556c"
+  },
+  "l02": {
+   "who": "lena",
+   "text": "Dann {v:ermittle} ich jetzt.",
+   "audio": "audio/l02.mp3",
+   "hash": "f1326b81cee6b927"
+  },
+  "e02": {
+   "who": "elisa",
+   "text": "Darum geht es heute: Für Vergangenes hat das Deutsche drei Formen. Das Perfekt und das Plusquamperfekt mit einem Hilfsverb, und das Präteritum als einfache Form. Du lernst, wie du sie bildest, und wann du sein oder haben brauchst.",
+   "audio": "audio/e02.mp3",
+   "hash": "b27320d1a8b4407a"
+  },
+  "e03": {
+   "who": "elisa",
+   "text": "Das brauchst du jeden Tag. Im Gespräch: Ich habe dir eine Mail geschickt. In der Zeitung: Der Zug kam zu spät. Und in jeder Geschichte: Es war einmal …",
+   "audio": "audio/e03.mp3",
+   "hash": "b941231f0666d515"
+  },
+  "e04": {
+   "who": "elisa",
+   "text": "Eine Frage zum Nachdenken: Lena sagt, die Tasse ist zerbrochen. Und gleich danach: Wer hat sie gestoßen? Warum einmal ist und einmal hat?",
+   "audio": "audio/e04.mp3",
+   "hash": "2fd2e80d99e40593"
+  },
+  "e05": {
+   "who": "elisa",
+   "text": "Fangen wir mit den zwei Formen mit Hilfsverb an. Das Perfekt bildest du mit sein oder haben im Präsens und dem Partizip II: Opa hat geschlafen. Für das Plusquamperfekt nimmst du sein oder haben im Präteritum: Opa hatte geschlafen.",
+   "audio": "audio/e05.mp3",
+   "hash": "34cd04c3fc87e995"
+  },
+  "e06": {
+   "who": "elisa",
+   "text": "Das Hilfsverb ändert sich mit der Person: ich bin, du bist, wir waren. Das Partizip bleibt immer gleich. Und ein Verb, das im Perfekt sein nimmt, nimmt es auch im Plusquamperfekt: ist gelandet, war gelandet.",
+   "audio": "audio/e06.mp3",
+   "hash": "e1e5e53fe1dcb69d"
+  },
+  "e07": {
+   "who": "elisa",
+   "text": "Im Hauptsatz bilden die zwei Teile eine Klammer. Das Hilfsverb steht auf Position 2, das Partizip ganz am Ende. Alles andere steht dazwischen. Und steht etwas anderes vorn, zum Beispiel gestern, rückt das Subjekt hinter das Hilfsverb.",
+   "audio": "audio/e07.mp3",
+   "hash": "b7b7de6816a8e936"
+  },
+  "e08": {
+   "who": "elisa",
+   "text": "Jetzt die wichtigste Frage: sein oder haben? Zuerst eine Grundbedingung. Sein gibt es nur bei Verben ohne Akkusativobjekt. Und dann muss noch eine von drei Bedeutungen passen.",
+   "audio": "audio/e08.mp3",
+   "hash": "f5a1874618f8c24e"
+  },
+  "e09": {
+   "who": "elisa",
+   "text": "Die erste Bedeutung: Bewegung von einem Ort zum anderen. Jemand oder etwas verlässt einen Ort und kommt woanders an. Mimi ist auf den Tisch gesprungen.",
+   "audio": "audio/e09.mp3",
+   "hash": "fed4fafaa2ded13f"
+  },
+  "e10": {
+   "who": "elisa",
+   "text": "Die zweite: Der Zustand ändert sich. Am Ende ist die Lage anders als am Anfang. Opa ist eingeschlafen: erst wach, dann im Schlaf. Die Tasse ist zerbrochen: erst ganz, dann kaputt.",
+   "audio": "audio/e10.mp3",
+   "hash": "4734d72d83902c31"
+  },
+  "e11": {
+   "who": "elisa",
+   "text": "Die dritte: ein Ereignis. Was ist passiert? Was ist geschehen? Auch diese Verben nehmen sein.",
+   "audio": "audio/e11.mp3",
+   "hash": "cef49998122d4a12"
+  },
+  "o02": {
+   "who": "opa",
+   "text": "Na ja. Ich {v:bin} jedenfalls die ganze Nacht auf dem Sofa {t:geblieben}. Es {v:ist} eine ruhige Nacht {t:gewesen}.",
+   "audio": "audio/o02.mp3",
+   "hash": "c48519a40ea4bb3c"
+  },
+  "e12": {
+   "who": "elisa",
+   "text": "Und zwei Verben merkst du dir extra: sein und bleiben. Da ändert sich nichts, und trotzdem heißt es: ist gewesen, ist geblieben.",
+   "audio": "audio/e12.mp3",
+   "hash": "e067052d61470807"
+  },
+  "e13": {
+   "who": "elisa",
+   "text": "Und haben? Das ist der Normalfall. Die meisten Verben nehmen haben. Vor allem alle Verben mit Akkusativobjekt: Wer hat die Tasse gestoßen? Aber auch viele Verben ohne Bewegung und ohne Wechsel: Opa hat geschlafen.",
+   "audio": "audio/e13.mp3",
+   "hash": "09492e32bed20982"
+  },
+  "l03": {
+   "who": "lena",
+   "text": "Aha! Mimi {v:hat} {e:sich} hinter dem Vorhang {t:versteckt}.",
+   "audio": "audio/l03.mp3",
+   "hash": "a58d233cb27b84d2"
+  },
+  "e14": {
+   "who": "elisa",
+   "text": "Steht ein Reflexivpronomen wie sich dabei, ist das Hilfsverb immer haben. Auch wenn es um Bewegung geht: Ich bin nach Leipzig gezogen. Aber: Ich habe mich im Bahnhof verlaufen.",
+   "audio": "audio/e14.mp3",
+   "hash": "3fe7977569cfc50d"
+  },
+  "e15": {
+   "who": "elisa",
+   "text": "Und jetzt die Antwort auf unsere Frage. Manche Verben gibt es mit und ohne Akkusativobjekt. Die Tasse ist zerbrochen: Da ist kein Objekt, nur ein Wechsel. Wer hat die Tasse zerbrochen? Jetzt ist die Tasse das Objekt, also haben. Genauso bei schmelzen, fliegen und ziehen. Der Satz entscheidet, nicht der Infinitiv.",
+   "audio": "audio/e15.mp3",
+   "hash": "e3fc9693263fe3dd"
+  },
+  "o03": {
+   "who": "opa",
+   "text": "Und ich {v:bin} gestern noch Rad {t:gefahren}. Danach {v:habe} ich {a:das Rad} in den Keller {t:gefahren}.",
+   "audio": "audio/o03.mp3",
+   "hash": "74f2a18f09efa779"
+  },
+  "e16": {
+   "who": "elisa",
+   "text": "Vorsicht bei Rad fahren, Ski laufen oder Schlittschuh laufen. Das Nomen sieht aus wie ein Akkusativ, aber es ist kein Objekt. Es gehört fest zum Verb. Darum: Ich bin Rad gefahren. Aber: Ich habe das Rad in den Keller gefahren.",
+   "audio": "audio/e16.mp3",
+   "hash": "70bcda3c5917d11e"
+  },
+  "o04": {
+   "who": "opa",
+   "text": "Als Kind {v:hatte} ich auch eine Lieblingstasse. Meine Oma {v:brachte} mir jeden Morgen Kakao. Einmal {v:flog} die Tasse vom Regal. Ich {v:wartete} auf ein Donnerwetter. Aber Oma {v:lachte} nur.",
+   "audio": "audio/o04.mp3",
+   "hash": "546474b431fd8498"
+  },
+  "e17": {
+   "who": "elisa",
+   "text": "Opa erzählt im Präteritum. Das ist die einfache Form, ohne Hilfsverb. Es gibt drei Arten, sie zu bilden.",
+   "audio": "audio/e17.mp3",
+   "hash": "cc0b504e78ddb0ed"
+  },
+  "e18": {
+   "who": "elisa",
+   "text": "Regelmäßige Verben bekommen ein t und eine Endung: fragte, lachte. Endet der Stamm auf t oder d, kommt noch ein e dazu: wartete, redete. Unregelmäßige Verben ändern ihren Vokal: fliegen, flog. Bei ich und bei er, sie, es haben sie keine Endung: ich flog, sie flog.",
+   "audio": "audio/e18.mp3",
+   "hash": "6aaad69de3aba8d2"
+  },
+  "e19": {
+   "who": "elisa",
+   "text": "Und dann gibt es eine kleine gemischte Gruppe. Sie ändert den Vokal wie ein unregelmäßiges Verb, hängt aber te an wie ein regelmäßiges: bringen, brachte. Denken, dachte. Kennen, kannte. Wissen, wusste.",
+   "audio": "audio/e19.mp3",
+   "hash": "b8a9912cc5e4ac12"
+  },
+  "e20": {
+   "who": "elisa",
+   "text": "Zwei kleine Stolpersteine. Manche Verben ändern nicht nur den Vokal, sondern auch Konsonanten: ziehen, zog, gezogen. Sitzen, saß, gesessen. Und endet der Stamm auf s oder ß, hast du bei du zwei Möglichkeiten: du aßest oder du aßt.",
+   "audio": "audio/e20.mp3",
+   "hash": "04131d20856dbd1a"
+  },
+  "l04": {
+   "who": "lena",
+   "text": "Ich {v:habe} den Fall {t:gelöst}! Mimi {e:ist} die Tasse vom Tisch {t:gestoßen}!",
+   "audio": "audio/l04.mp3",
+   "hash": "fb92018a2d0c5fb8"
+  },
+  "e21": {
+   "who": "elisa",
+   "text": "Gut ermittelt, Lena, aber falsches Hilfsverb. Die Tasse ist ein Akkusativobjekt. Und dann ist es immer haben: Mimi hat die Tasse vom Tisch gestoßen.",
+   "audio": "audio/e21.mp3",
+   "hash": "bfaccaf880d2bba7"
+  },
+  "o05": {
+   "who": "opa",
+   "text": "Und ich {e:bin} {e:mich} auf dem Weg zur Toilette fast {t:verlaufen}.",
+   "audio": "audio/o05.mp3",
+   "hash": "b9e786000ac0e22d"
+  },
+  "e22": {
+   "who": "elisa",
+   "text": "Und Opa? Mit sich ist es immer haben: Ich habe mich verlaufen. Noch zwei Klassiker: Er hat aufgewacht? Nein, aufwachen ist ein Wechsel, also: Er ist aufgewacht. Und bei den Formen: nicht fliegte, sondern flog. Nicht gebringt, sondern gebracht.",
+   "audio": "audio/e22.mp3",
+   "hash": "e79f746e2b0d282b"
+  },
+  "e23": {
+   "who": "elisa",
+   "text": "Zum Merken: Hat der Satz ein Objekt zum Anfassen, einen Akkusativ, dann greift die Hand zu: haben. Ohne Objekt fragst du: Weg, Wechsel oder Ereignis? Dann sein. Und sein und bleiben nehmen immer sein.",
+   "audio": "audio/e23.mp3",
+   "hash": "640a65473aa0aa54"
+  },
+  "e24": {
+   "who": "elisa",
+   "text": "Fassen wir zusammen. Erstens: Perfekt ist sein oder haben im Präsens plus Partizip II. Im Plusquamperfekt steht das Hilfsverb im Präteritum. Zweitens: Sein nimmst du nur ohne Akkusativobjekt, bei Bewegung, Wechsel oder einem Ereignis, und bei sein und bleiben. Drittens: Sonst nimmst du haben, und immer bei einem Akkusativobjekt oder einem Reflexivpronomen wie sich. Und viertens: Das Präteritum ist regelmäßig, unregelmäßig oder gemischt: fragte, flog, brachte.",
+   "audio": "audio/e24.mp3",
+   "hash": "e337fbeb1c3be8fc"
+  },
+  "e25": {
+   "who": "elisa",
+   "text": "Ein Bonus-Tipp, wenn du nach Süden reist. Bei sitzen, stehen und liegen sagt man in Süddeutschland, in Österreich und in der Schweiz auch: ist gesessen, ist gestanden, ist gelegen. Im Norden und in der Mitte Deutschlands heißt es hat gesessen. In den Übungen nimmst du die Form mit haben.",
+   "audio": "audio/e25.mp3",
+   "hash": "f1b53981a01ee9bd"
+  },
+  "o06": {
+   "who": "opa",
+   "text": "Ja, mein Freund Toni {v:ist} gestern den ganzen Tag im Garten {t:gesessen}.",
+   "audio": "audio/o06.mp3",
+   "hash": "7d766331ce09688c"
+  },
+  "e26": {
+   "who": "elisa",
+   "text": "Bei Üben baust du viele Formen selbst. In einer kurzen Geschichte entscheidest du: ist oder hat? Und in einer anderen erzählst du alles im Präteritum. Unter Sprechen erzählst du laut, was gestern passiert ist: Gestern bin ich um sechs aufgewacht.",
+   "audio": "audio/e26.mp3",
+   "hash": "504e2560bdc4e4d3"
+  },
+  "e27": {
+   "who": "elisa",
+   "text": "Aber zuerst tippst du auf Mitspielen. Lena hat einen neuen Fall, und diesmal ermittelst du.",
+   "audio": "audio/e27.mp3",
+   "hash": "c672cfa85a757e43"
+  },
+  "r01": {
+   "who": "lena",
+   "text": "Hier gibt es kein Objekt. Die Tasse war ganz, jetzt ist sie kaputt. Das ist ein Wechsel, also sein.",
+   "audio": "audio/r01.mp3",
+   "hash": "8555fc35115b8600"
+  },
+  "r02": {
+   "who": "elisa",
+   "text": "Die Tasse ist hier ein Akkusativobjekt. Dann ist das Hilfsverb immer haben.",
+   "audio": "audio/r02.mp3",
+   "hash": "c1c8afcd1368fed7"
+  },
+  "r03": {
+   "who": "opa",
+   "text": "Wach, dann schlafend: Das ist ein Wechsel. Also ist, und eingeschlafen ganz am Ende.",
+   "audio": "audio/r03.mp3",
+   "hash": "6ab5e04e8c521e68"
+  },
+  "r04": {
+   "who": "lena",
+   "text": "Mit sich ist es immer haben. Mimi hat sich versteckt.",
+   "audio": "audio/r04.mp3",
+   "hash": "639730732650f7a7"
+  },
+  "r05": {
+   "who": "opa",
+   "text": "Rad ist hier kein Objekt. Das gehört zu fahren. Und ich bin ja gefahren, von einem Ort zum anderen. Also: Ich bin Rad gefahren.",
+   "audio": "audio/r05.mp3",
+   "hash": "1e74d352203d23f6"
+  },
+  "r06": {
+   "who": "elisa",
+   "text": "Springen ist Bewegung, also sein. Im Plusquamperfekt steht sein im Präteritum: war gesprungen.",
+   "audio": "audio/r06.mp3",
+   "hash": "ad89e03a68b34e7f"
+  },
+  "r07": {
+   "who": "opa",
+   "text": "Bringen ist gemischt: neuer Vokal und te. Also brachte, nicht brang und nicht bringte.",
+   "audio": "audio/r07.mp3",
+   "hash": "cc97289d81f9640e"
+  },
+  "r08": {
+   "who": "elisa",
+   "text": "Fliegen ist unregelmäßig: neuer Vokal, und bei er, sie, es keine Endung. Also flog.",
+   "audio": "audio/r08.mp3",
+   "hash": "23f48e65c70162a5"
+  },
+  "r09": {
+   "who": "lena",
+   "text": "Der Vorhang ist ein Akkusativobjekt. Darum hat, auch wenn sich etwas bewegt.",
+   "audio": "audio/r09.mp3",
+   "hash": "5da68dea77412422"
+  },
+  "r10": {
+   "who": "elisa",
+   "text": "Zwei Teile, zwei Hilfsverben. Springen ist Bewegung: ist gesprungen. Die Tasse ist ein Objekt: hat umgestoßen.",
+   "audio": "audio/r10.mp3",
+   "hash": "5becb747a92b9e5a"
+  },
+  "i01": {
+   "who": "lena",
+   "text": "Hilfst du mir mit dem Protokoll? Für jede richtige Antwort kommt ein Hinweis an die Wand.",
+   "audio": "audio/i01.mp3",
+   "hash": "9ca453932397a236"
+  },
+  "ok1": {
+   "who": "lena",
+   "text": "Das passt genau.",
+   "audio": "audio/ok1.mp3",
+   "hash": "9e1b86addc7ae234"
+  },
+  "ok2": {
+   "who": "opa",
+   "text": "Gut kombiniert.",
+   "audio": "audio/ok2.mp3",
+   "hash": "c57f6170a4e3557c"
+  },
+  "ok3": {
+   "who": "lena",
+   "text": "Ein guter Hinweis.",
+   "audio": "audio/ok3.mp3",
+   "hash": "55cbab54770e8e83"
+  },
+  "fin": {
+   "who": "lena",
+   "text": "Der Fall ist gelöst. Danke fürs Mitspielen.",
+   "audio": "audio/fin.mp3",
+   "hash": "7e0f032e896ad40a"
+  }
+ },
+ "boards": {
+  "e01": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Sonntagmorgen bei Lena"
+      }
+     ]
+    }
+   ]
+  },
+  "e02": {
+   "title": "Drei Formen der Vergangenheit",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Perfekt",
+        "{v:ist} {t:zerbrochen}"
+       ],
+       "at": "Perfekt"
+      },
+      {
+       "c": [
+        "Plusquamperfekt",
+        "{v:war} {t:zerbrochen}"
+       ],
+       "at": "Plusquamperfekt"
+      },
+      {
+       "c": [
+        "Präteritum",
+        "{v:zerbrach}"
+       ],
+       "at": "Präteritum"
+      }
+     ]
+    }
+   ]
+  },
+  "e03": {
+   "items": [
+    {
+     "cards": [
+      {
+       "pic": "email",
+       "t": "Ich {v:habe} dir eine Mail {t:geschickt}.",
+       "at": "Gespräch"
+      },
+      {
+       "pic": "zeitung",
+       "t": "Der Zug {v:kam} zu spät.",
+       "at": "Zeitung"
+      },
+      {
+       "pic": "fachbuch",
+       "t": "Es {v:war} einmal …",
+       "at": "Geschichte"
+      }
+     ]
+    }
+   ]
+  },
+  "e04": {
+   "title": "Einmal ist, einmal hat?",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Die Tasse {v:ist} {t:zerbrochen}."
+       ]
+      },
+      {
+       "c": [
+        "Wer {v:hat} sie {t:gestoßen}?"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "e05": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Perfekt",
+        "Präsens + Partizip II",
+        "{v:ist} {t:gesprungen} · {v:hat} {t:geschlafen}"
+       ],
+       "at": "Präsens"
+      },
+      {
+       "c": [
+        "Plusquamperfekt",
+        "Präteritum + Partizip II",
+        "{v:war} {t:gesprungen} · {v:hatte} {t:geschlafen}"
+       ],
+       "at": "Präteritum"
+      }
+     ]
+    }
+   ]
+  },
+  "e06": {
+   "title": "Das Partizip bleibt gleich",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "{v:ist} {t:gelandet}",
+       "to": "{v:war} {t:gelandet}",
+       "toAt": "Plusquamperfekt",
+       "fx": "flip"
+      },
+      {
+       "t": "{v:hat} {t:geschlafen}",
+       "to": "{v:hatte} {t:geschlafen}",
+       "toAt": "Plusquamperfekt",
+       "fx": "flip"
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "ich {v:bin} · du {v:bist} · wir {v:waren}",
+       "at": "ich bin"
+      }
+     ]
+    }
+   ]
+  },
+  "e07": {
+   "title": "Satzklammer",
+   "items": [
+    {
+     "strip": "opa",
+     "steps": [
+      {
+       "at": "Position 2",
+       "mark": "aux",
+       "label": "Position 2"
+      },
+      {
+       "at": "ganz am Ende",
+       "mark": "part",
+       "label": "Ende",
+       "clamp": true
+      }
+     ]
+    },
+    {
+     "strip": "gestern",
+     "steps": [
+      {
+       "at": "rückt",
+       "mark": "sub",
+       "label": "Subjekt",
+       "clamp": true
+      }
+     ]
+    }
+   ]
+  },
+  "e08": {
+   "title": "sein oder haben?",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "sein nur ohne Akkusativobjekt"
+       ],
+       "at": "Grundbedingung"
+      },
+      {
+       "c": [
+        "Dazu passt eine von drei Bedeutungen"
+       ],
+       "at": "drei Bedeutungen"
+      }
+     ]
+    }
+   ]
+  },
+  "e09": {
+   "title": "1 · Bewegung",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Mimi {v:ist} auf den Tisch {t:gesprungen}."
+       ]
+      },
+      {
+       "c": [
+        "gehen · kommen · fliegen · fallen · springen · reisen"
+       ],
+       "at": "Bewegung"
+      }
+     ]
+    }
+   ]
+  },
+  "e10": {
+   "title": "2 · Wechsel des Zustands",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Opa {v:ist} {t:eingeschlafen}."
+       ],
+       "at": "eingeschlafen"
+      },
+      {
+       "c": [
+        "Die Tasse {v:ist} {t:zerbrochen}."
+       ],
+       "at": "zerbrochen"
+      },
+      {
+       "c": [
+        "einschlafen · aufwachen · wachsen · werden · sterben"
+       ],
+       "at": "Zustand"
+      }
+     ]
+    }
+   ]
+  },
+  "e11": {
+   "title": "3 · Etwas geschieht",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Was {v:ist} {t:passiert}?"
+       ],
+       "at": "passiert"
+      },
+      {
+       "c": [
+        "passieren · geschehen · gelingen · misslingen · scheitern"
+       ],
+       "at": "Ereignis"
+      }
+     ]
+    }
+   ]
+  },
+  "e12": {
+   "title": "sein und bleiben",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Kein Wechsel, trotzdem sein"
+       ]
+      },
+      {
+       "c": [
+        "{v:ist} {t:gewesen} · {v:ist} {t:geblieben}"
+       ],
+       "at": "trotzdem"
+      }
+     ]
+    }
+   ]
+  },
+  "e13": {
+   "title": "haben ist der Normalfall",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Akkusativobjekt",
+        "Wer {v:hat} {a:die Tasse} {t:gestoßen}?"
+       ],
+       "at": "Akkusativobjekt"
+      },
+      {
+       "c": [
+        "Ohne Bewegung oder Wechsel",
+        "Opa {v:hat} {t:geschlafen}."
+       ],
+       "at": "ohne Bewegung"
+      }
+     ]
+    }
+   ]
+  },
+  "e14": {
+   "title": "reflexiv → haben",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Mimi {v:hat} {e:sich} {t:versteckt}."
+       ],
+       "at": "sich"
+      },
+      {
+       "c": [
+        "Ich {v:bin} nach Leipzig {t:gezogen}."
+       ],
+       "at": "Bewegung"
+      },
+      {
+       "c": [
+        "Ich {v:habe} {e:mich} {t:verlaufen}."
+       ],
+       "at": "Aber:"
+      }
+     ]
+    }
+   ]
+  },
+  "e15": {
+   "title": "Ohne Objekt · mit Objekt",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Die Tasse {v:ist} {t:zerbrochen}.",
+        "Mimi {v:hat} {a:die Tasse} {t:zerbrochen}."
+       ],
+       "at": "Antwort"
+      },
+      {
+       "c": [
+        "Die Butter {v:ist} {t:geschmolzen}.",
+        "Die Sonne {v:hat} {a:die Butter} {t:geschmolzen}."
+       ],
+       "at": "schmelzen"
+      },
+      {
+       "c": [
+        "Opa {v:ist} nach Rom {t:geflogen}.",
+        "Die Pilotin {v:hat} {a:den Airbus} {t:geflogen}."
+       ],
+       "at": "fliegen"
+      },
+      {
+       "c": [
+        "Lena {v:ist} hierher {t:gezogen}.",
+        "Der Wind {v:hat} {a:den Vorhang} zur Seite {t:gezogen}."
+       ],
+       "at": "ziehen"
+      }
+     ]
+    }
+   ]
+  },
+  "e16": {
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Kein Objekt → sein",
+        "Rad fahren · Ski laufen · Schlittschuh laufen"
+       ],
+       "at": "Rad fahren"
+      },
+      {
+       "c": [
+        "sein",
+        "Ich {v:bin} Rad {t:gefahren}."
+       ],
+       "at": "Ich bin Rad"
+      },
+      {
+       "c": [
+        "Objekt → haben",
+        "Ich {v:habe} {a:das Rad} in den Keller {t:gefahren}."
+       ],
+       "at": "Aber:"
+      }
+     ]
+    }
+   ]
+  },
+  "e17": {
+   "title": "Präteritum",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Einfache Form ohne Hilfsverb"
+      }
+     ]
+    }
+   ]
+  },
+  "e18": {
+   "title": "Präteritum",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "",
+        "Regelmäßig",
+        "Unregelmäßig",
+        "Gemischt"
+       ]
+      },
+      {
+       "c": [
+        "ich",
+        "frag{e:te}",
+        "flog",
+        "brach{e:te}"
+       ]
+      },
+      {
+       "c": [
+        "du",
+        "frag{e:test}",
+        "flog{e:st}",
+        "brach{e:test}"
+       ]
+      },
+      {
+       "c": [
+        "er/sie/es",
+        "frag{e:te}",
+        "flog",
+        "brach{e:te}"
+       ]
+      },
+      {
+       "c": [
+        "wir",
+        "frag{e:ten}",
+        "flog{e:en}",
+        "brach{e:ten}"
+       ]
+      },
+      {
+       "c": [
+        "ihr",
+        "frag{e:tet}",
+        "flog{e:t}",
+        "brach{e:tet}"
+       ]
+      },
+      {
+       "c": [
+        "sie/Sie",
+        "frag{e:ten}",
+        "flog{e:en}",
+        "brach{e:ten}"
+       ]
+      }
+     ]
+    },
+    {
+     "chips": [
+      {
+       "t": "Stamm auf t/d: wartete, redete",
+       "at": "wartete"
+      },
+      {
+       "t": "ich flog · er flog: ohne Endung",
+       "at": "keine Endung"
+      }
+     ]
+    }
+   ]
+  },
+  "e19": {
+   "title": "Gemischt: neuer Stamm + te",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "bringen → brachte · denken → dachte"
+       ]
+      },
+      {
+       "c": [
+        "kennen → kannte · wissen → wusste"
+       ]
+      },
+      {
+       "c": [
+        "brennen → brannte · rennen → rannte · nennen → nannte"
+       ]
+      },
+      {
+       "c": [
+        "senden → sandte / sendete · wenden → wandte / wendete"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "e20": {
+   "title": "Zwei Stolpersteine",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "ziehen – zog – gezogen · sitzen – saß – gesessen · gehen – ging – gegangen"
+       ],
+       "at": "Konsonanten"
+      },
+      {
+       "c": [
+        "du {e:aßest} / du {e:aßt}"
+       ],
+       "at": "bei du"
+      }
+     ]
+    }
+   ]
+  },
+  "e21": {
+   "title": "Akkusativobjekt → haben",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ Mimi {e:ist} die Tasse gestoßen.",
+       "to": "✓ Mimi {v:hat} {a:die Tasse} {t:gestoßen}.",
+       "toAt": "Akkusativobjekt",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e22": {
+   "title": "Typische Fehler",
+   "items": [
+    {
+     "morph": [
+      {
+       "t": "✗ ich bin mich verlaufen",
+       "to": "✓ ich {v:habe} {e:mich} {t:verlaufen}",
+       "toAt": "Mit sich",
+       "fx": "flip"
+      },
+      {
+       "t": "✗ er hat aufgewacht",
+       "to": "✓ er {v:ist} {t:aufgewacht}",
+       "toAt": "Wechsel",
+       "fx": "flip"
+      },
+      {
+       "t": "✗ fliegte · gebringt",
+       "to": "✓ flog · gebracht",
+       "toAt": "Formen",
+       "fx": "flip"
+      }
+     ]
+    }
+   ]
+  },
+  "e23": {
+   "title": "Eselsbrücke",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Akkusativobjekt zum Anfassen → haben"
+       ],
+       "at": "Anfassen"
+      },
+      {
+       "c": [
+        "Ohne Objekt: Weg · Wechsel · Ereignis → sein"
+       ],
+       "at": "Weg"
+      },
+      {
+       "c": [
+        "+ sein und bleiben"
+       ],
+       "at": "bleiben"
+      }
+     ]
+    }
+   ]
+  },
+  "e24": {
+   "title": "Zusammenfassung",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "1",
+        "Perfekt: {v:ist}/{v:hat} · Plusquamperfekt: {v:war}/{v:hatte} · jeweils + Partizip II"
+       ],
+       "at": "Erstens"
+      },
+      {
+       "c": [
+        "2",
+        "sein: ohne Objekt · Weg, Wechsel, Ereignis · sein, bleiben"
+       ],
+       "at": "Zweitens"
+      },
+      {
+       "c": [
+        "3",
+        "haben: Akkusativobjekt · reflexiv · Normalfall"
+       ],
+       "at": "Drittens"
+      },
+      {
+       "c": [
+        "4",
+        "Präteritum: {v:fragte} · {v:flog} · {v:brachte}"
+       ],
+       "at": "viertens"
+      }
+     ]
+    }
+   ]
+  },
+  "e25": {
+   "title": "Bonus-Tipp",
+   "items": [
+    {
+     "rows": [
+      {
+       "c": [
+        "Süden, Österreich, Schweiz",
+        "{v:ist} {t:gesessen} · {v:ist} {t:gestanden} · {v:ist} {t:gelegen}"
+       ],
+       "at": "Süden"
+      },
+      {
+       "c": [
+        "Norden und Mitte",
+        "{v:hat} {t:gesessen}"
+       ],
+       "at": "Norden"
+      }
+     ]
+    }
+   ]
+  },
+  "e26": {
+   "title": "So übst du weiter",
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "Üben",
+       "at": "Üben"
+      },
+      {
+       "t": "Sprechen",
+       "at": "Sprechen"
+      }
+     ]
+    }
+   ]
+  },
+  "e27": {
+   "items": [
+    {
+     "chips": [
+      {
+       "t": "▶ Mitspielen",
+       "at": "Mitspielen"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "strips": {
+  "opa": [
+   [
+    "Opa",
+    "n",
+    "sub"
+   ],
+   [
+    "ist",
+    "v",
+    "aux"
+   ],
+   [
+    "gestern schon um zehn",
+    "x",
+    "mid"
+   ],
+   [
+    "eingeschlafen.",
+    "t",
+    "part"
+   ]
+  ],
+  "gestern": [
+   [
+    "Gestern",
+    "x",
+    "time"
+   ],
+   [
+    "ist",
+    "v",
+    "aux"
+   ],
+   [
+    "Opa schon um zehn",
+    "n",
+    "sub"
+   ],
+   [
+    "eingeschlafen.",
+    "t",
+    "part"
+   ]
+  ]
+ },
+ "acts": [
+  {
+   "name": "Der Fall der zerbrochenen Tasse",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.3,
+        "d": 0.94,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": 1.3,
+        "d": 0.94,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "lena",
+       "opa"
+      ]
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "night": 0,
+       "clues": 0,
+       "clock": 1,
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "cup": {
+        "thing": "tassenscherben",
+        "x": -0.18,
+        "y": 0.02,
+        "d": 0.52,
+        "s": 1.35
+       },
+       "mimi": {
+        "thing": "mimikatz",
+        "x": -1.44,
+        "y": 1.64,
+        "d": -0.55,
+        "s": 0.74
+       }
+      }
+     },
+     {
+      "place": {
+       "lena": {
+        "x": -1.3,
+        "d": 0.94,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": 1.72,
+        "d": 0.94,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Opa Sepp",
+        {
+         "walk": {
+          "opa": 1.3
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e01"
+     }
+    ],
+    [
+     {
+      "face": {
+       "lena": "surprised"
+      }
+     },
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "say": "l01"
+     }
+    ],
+    [
+     {
+      "say": "o01"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "lens": {
+        "thing": "lupe",
+        "on": "lena",
+        "x": 0.17,
+        "y": 0.82,
+        "d": 0.01,
+        "s": 0.37,
+        "rot": 0.42
+       }
+      }
+     },
+     {
+      "calm": [
+       "lena"
+      ]
+     },
+     {
+      "say": "l02"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "proof": {
+        "thing": "tassenscherben",
+        "x": 0.29,
+        "y": 1.68,
+        "d": -0.78,
+        "s": 0.65,
+        "rot": 0.11
+       }
+      }
+     },
+     {
+      "set": {
+       "clues": 0.1
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "say": "e02"
+     }
+    ],
+    [
+     {
+      "say": "e03"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "question": {
+        "word": "?",
+        "x": 0.18,
+        "y": 0.81,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0.7
+       }
+      }
+     },
+     {
+      "say": "e04"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Perfekt und Plusquamperfekt",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.3,
+        "d": 0.94,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": 1.3,
+        "d": 0.94,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "lena",
+       "opa"
+      ]
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "night": 0,
+       "clues": 0.1,
+       "clock": 1,
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "cup": {
+        "thing": "tassenscherben",
+        "x": -0.18,
+        "y": 0.02,
+        "d": 0.52,
+        "s": 1.35
+       },
+       "mimi": {
+        "thing": "mimikatz",
+        "x": -1.44,
+        "y": 1.64,
+        "d": -0.55,
+        "s": 0.74
+       },
+       "lens": {
+        "thing": "lupe",
+        "on": "lena",
+        "x": 0.17,
+        "y": 0.82,
+        "d": 0.01,
+        "s": 0.37,
+        "rot": 0.42
+       },
+       "proof": {
+        "thing": "tassenscherben",
+        "x": 0.29,
+        "y": 1.68,
+        "d": -0.78,
+        "s": 0.65,
+        "rot": 0.11
+       }
+      }
+     },
+     {
+      "prop": {
+       "auxiliary": {
+        "word": "{v:hat}",
+        "x": -0.62,
+        "y": 0.63,
+        "s": 0.8,
+        "look": "paper"
+       },
+       "participle": {
+        "word": "{t:geschlafen}",
+        "x": 0.57,
+        "y": 0.63,
+        "s": 0.8,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Plusquamperfekt",
+        {
+         "morph": {
+          "auxiliary": {
+           "to": "{v:hatte}",
+           "fx": "flip"
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e05"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "auxiliary": {
+        "word": "{v:bin}"
+       },
+       "participle": {
+        "word": "{t:gelandet}"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "du bist",
+        {
+         "morph": {
+          "auxiliary": {
+           "to": "{v:bist}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "wir waren",
+        {
+         "morph": {
+          "auxiliary": {
+           "to": "{v:waren}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "Plusquamperfekt",
+        {
+         "prop": {
+          "auxiliary": {
+           "word": "{v:ist}"
+          }
+         }
+        }
+       ],
+       [
+        "Plusquamperfekt",
+        {
+         "morph": {
+          "auxiliary": {
+           "to": "{v:war}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "Plusquamperfekt",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e06"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "auxiliary": null,
+       "participle": null,
+       "front": {
+        "word": "Opa",
+        "x": -0.99,
+        "y": 0.3,
+        "s": 0.8,
+        "look": "paper"
+       },
+       "verb": {
+        "word": "{v:ist}",
+        "x": -0.4,
+        "y": 0.3,
+        "s": 0.8,
+        "look": "paper"
+       },
+       "middle": {
+        "word": "gestern",
+        "x": 0.18,
+        "y": 0.3,
+        "s": 0.8,
+        "look": "paper"
+       },
+       "end": {
+        "word": "{t:eingeschlafen}",
+        "x": 0.94,
+        "y": 0.3,
+        "s": 0.8,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "gestern",
+        {
+         "move": {
+          "front": {
+           "x": 0.18,
+           "arc": 0.18,
+           "dur": 0.65
+          },
+          "middle": {
+           "x": -0.99,
+           "dur": 0.65
+          }
+         }
+        }
+       ],
+       [
+        "gestern",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e07"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "sein oder haben?",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.3,
+        "d": 0.94,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": 1.3,
+        "d": 0.94,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "lena",
+       "opa"
+      ]
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "night": 0,
+       "clues": 0.2,
+       "clock": 1,
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "cup": {
+        "thing": "tassenscherben",
+        "x": -0.18,
+        "y": 0.02,
+        "d": 0.52,
+        "s": 1.35
+       },
+       "mimi": {
+        "thing": "mimikatz",
+        "x": -1.44,
+        "y": 1.64,
+        "d": -0.55,
+        "s": 0.74
+       },
+       "lens": {
+        "thing": "lupe",
+        "on": "lena",
+        "x": 0.17,
+        "y": 0.82,
+        "d": 0.01,
+        "s": 0.37,
+        "rot": 0.42
+       },
+       "proof": {
+        "thing": "tassenscherben",
+        "x": 0.29,
+        "y": 1.68,
+        "d": -0.78,
+        "s": 0.65,
+        "rot": 0.11
+       }
+      }
+     },
+     {
+      "prop": {
+       "question": {
+        "word": "sein oder haben?",
+        "x": 0,
+        "y": 0.59,
+        "s": 0.8,
+        "look": "paper"
+       }
+      }
+     },
+     {
+      "say": "e08"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "question": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "Bewegung",
+        {
+         "set": {
+          "night": {
+           "to": 1,
+           "dur": 0.65
+          },
+          "clock": {
+           "to": 0.48,
+           "dur": 1.1
+          }
+         }
+        }
+       ],
+       [
+        "verlässt",
+        {
+         "move": {
+          "mimi": {
+           "x": -0.76,
+           "y": 0.91,
+           "d": -0.56,
+           "arc": 0.63,
+           "dur": 0.94
+          }
+         }
+        }
+       ],
+       [
+        "verlässt",
+        {
+         "sfx": "tick"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e09"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "clip": {
+        "pic": "gaehnen",
+        "x": -0.3,
+        "y": 0.6,
+        "s": 0.66
+       },
+       "whole": {
+        "thing": "detektivtasse",
+        "x": -0.19,
+        "y": 0.91,
+        "d": -0.56,
+        "s": 1.24
+       },
+       "cup": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "im Schlaf",
+        {
+         "morph": {
+          "clip": {
+           "to": "nickerchen",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "zerbrochen",
+        {
+         "move": {
+          "whole": {
+           "x": -0.18,
+           "y": 0.02,
+           "d": 0.52,
+           "rot": 1.18,
+           "dur": 0.55
+          }
+         }
+        }
+       ],
+       [
+        "dann kaputt",
+        {
+         "prop": {
+          "whole": null,
+          "cup": {
+           "thing": "tassenscherben",
+           "x": -0.18,
+           "y": 0.02,
+           "d": 0.52,
+           "s": 1.35
+          }
+         }
+        }
+       ],
+       [
+        "dann kaputt",
+        {
+         "sfx": "plopp"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e10"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "clip": null,
+       "event": {
+        "word": "✦",
+        "x": 0.13,
+        "y": 0.77,
+        "s": 0.8,
+        "look": "paper",
+        "alpha": 0,
+        "glow": 0.8
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "passiert",
+        {
+         "move": {
+          "event": {
+           "alpha": 1,
+           "y": 0.93,
+           "dur": 0.38
+          }
+         }
+        }
+       ],
+       [
+        "passiert",
+        {
+         "sfx": "pop"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e11"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "event": null
+      }
+     },
+     {
+      "set": {
+       "night": 0,
+       "clock": 1
+      }
+     },
+     {
+      "say": "o02"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "clip": {
+        "pic": "sofa",
+        "x": -0.29,
+        "y": 0.59,
+        "s": 0.66
+       }
+      }
+     },
+     {
+      "say": "e12"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "clip": null
+      }
+     },
+     {
+      "cues": [
+       [
+        "Akkusativobjekt",
+        {
+         "prop": {
+          "parcel": {
+           "thing": "akkusativpaket",
+           "x": 0.43,
+           "y": 0.68,
+           "d": 0.02,
+           "s": 1.38
+          },
+          "hand": {
+           "thing": "habenhand",
+           "x": 0.43,
+           "y": 1.4,
+           "d": 0.02,
+           "s": 1.35,
+           "alpha": 0
+          },
+          "object": {
+           "word": "{a:die Tasse}",
+           "x": 0.43,
+           "y": 0.52,
+           "s": 0.8,
+           "look": "paper"
+          },
+          "auxLabel": {
+           "word": "{v:haben}",
+           "x": 0.43,
+           "y": 1.39,
+           "s": 0.8,
+           "look": "paper",
+           "alpha": 0
+          }
+         }
+        }
+       ],
+       [
+        "Akkusativobjekt",
+        {
+         "move": {
+          "hand": {
+           "y": 1.08,
+           "alpha": 1,
+           "dur": 0.62
+          },
+          "auxLabel": {
+           "y": 1.42,
+           "alpha": 1,
+           "dur": 0.62
+          }
+         }
+        }
+       ],
+       [
+        "Akkusativobjekt",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "Wer hat",
+        {
+         "move": {
+          "hand": {
+           "y": 1.39,
+           "dur": 0.8
+          },
+          "parcel": {
+           "y": 0.98,
+           "dur": 0.8
+          },
+          "object": {
+           "y": 0.82,
+           "dur": 0.8
+          }
+         }
+        }
+       ],
+       [
+        "geschlafen",
+        {
+         "prop": {
+          "hand": null,
+          "auxLabel": null,
+          "object": null,
+          "parcel": null,
+          "clip": {
+           "pic": "nickerchen",
+           "x": 0.16,
+           "y": 0.59,
+           "s": 0.65
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e13"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "clip": null,
+       "mimi": {
+        "thing": "mimischwanz",
+        "x": -1.77,
+        "y": 0.04,
+        "d": 0.26,
+        "s": 1.05
+       }
+      }
+     },
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "say": "l03"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "clip": {
+        "pic": "vorhang",
+        "x": 0.08,
+        "y": 0.54,
+        "s": 0.69
+       }
+      }
+     },
+     {
+      "say": "e14"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Ein Verb, zwei Hilfsverben",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.3,
+        "d": 0.94,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": 1.3,
+        "d": 0.94,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "lena",
+       "opa"
+      ]
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "night": 0,
+       "clues": 0.3,
+       "clock": 1,
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "cup": null,
+       "mimi": {
+        "thing": "mimikatz",
+        "x": -1.44,
+        "y": 1.64,
+        "d": -0.55,
+        "s": 0.74
+       },
+       "whole": {
+        "thing": "detektivtasse",
+        "x": -0.19,
+        "y": 0.91,
+        "d": -0.56,
+        "s": 1.24
+       },
+       "lens": {
+        "thing": "lupe",
+        "on": "lena",
+        "x": 0.17,
+        "y": 0.82,
+        "d": 0.01,
+        "s": 0.37,
+        "rot": 0.42
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Die Tasse ist",
+        {
+         "move": {
+          "whole": {
+           "x": -0.13,
+           "y": 0.04,
+           "d": 0.48,
+           "rot": 1.32,
+           "dur": 0.48
+          }
+         }
+        }
+       ],
+       [
+        "Wechsel",
+        {
+         "prop": {
+          "whole": null,
+          "cup": {
+           "thing": "tassenscherben",
+           "x": -0.18,
+           "y": 0.02,
+           "d": 0.52,
+           "s": 1.35
+          }
+         }
+        }
+       ],
+       [
+        "Wechsel",
+        {
+         "sfx": "plopp"
+        }
+       ],
+       [
+        "Wer hat",
+        {
+         "prop": {
+          "whole": {
+           "thing": "detektivtasse",
+           "x": -0.19,
+           "y": 0.91,
+           "d": -0.56,
+           "s": 1.24
+          },
+          "cup": null
+         }
+        }
+       ],
+       [
+        "Wer hat",
+        {
+         "move": {
+          "mimi": {
+           "x": -0.58,
+           "y": 0.91,
+           "arc": 0.45,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "Jetzt ist",
+        {
+         "prop": {
+          "whole": null,
+          "cup": {
+           "thing": "tassenscherben",
+           "x": -0.18,
+           "y": 0.02,
+           "d": 0.52,
+           "s": 1.35
+          }
+         }
+        }
+       ],
+       [
+        "Jetzt ist",
+        {
+         "prop": {
+          "parcel": {
+           "thing": "akkusativpaket",
+           "x": 0.43,
+           "y": 0.68,
+           "d": 0.02,
+           "s": 1.38
+          },
+          "hand": {
+           "thing": "habenhand",
+           "x": 0.43,
+           "y": 1.4,
+           "d": 0.02,
+           "s": 1.35,
+           "alpha": 0
+          },
+          "object": {
+           "word": "{a:die Tasse}",
+           "x": 0.43,
+           "y": 0.52,
+           "s": 0.8,
+           "look": "paper"
+          },
+          "auxLabel": {
+           "word": "{v:haben}",
+           "x": 0.43,
+           "y": 1.39,
+           "s": 0.8,
+           "look": "paper",
+           "alpha": 0
+          }
+         }
+        }
+       ],
+       [
+        "Jetzt ist",
+        {
+         "move": {
+          "hand": {
+           "y": 1.08,
+           "alpha": 1,
+           "dur": 0.62
+          },
+          "auxLabel": {
+           "y": 1.42,
+           "alpha": 1,
+           "dur": 0.62
+          }
+         }
+        }
+       ],
+       [
+        "Jetzt ist",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "schmelzen",
+        {
+         "prop": {
+          "parcel": null,
+          "hand": null,
+          "auxLabel": null,
+          "object": null,
+          "butter": {
+           "thing": "butterstueck",
+           "x": 0.14,
+           "y": 0.7,
+           "d": 0.1,
+           "s": 1.3
+          },
+          "melted": {
+           "thing": "butterpfuetze",
+           "x": 0.14,
+           "y": 0.7,
+           "d": 0.11,
+           "s": 1.3,
+           "alpha": 0
+          }
+         }
+        }
+       ],
+       [
+        "schmelzen",
+        {
+         "move": {
+          "butter": {
+           "alpha": 0,
+           "dur": 0.75
+          },
+          "melted": {
+           "alpha": 1,
+           "dur": 0.75
+          }
+         }
+        }
+       ],
+       [
+        "fliegen",
+        {
+         "prop": {
+          "butter": null,
+          "melted": null,
+          "plane": {
+           "thing": "detektivflugzeug",
+           "x": -0.56,
+           "y": 0.63,
+           "d": 0,
+           "s": 1.03
+          }
+         }
+        }
+       ],
+       [
+        "fliegen",
+        {
+         "move": {
+          "plane": {
+           "x": 0.62,
+           "y": 1.04,
+           "arc": 0.11,
+           "dur": 0.6
+          }
+         }
+        }
+       ],
+       [
+        "ziehen",
+        {
+         "prop": {
+          "plane": null,
+          "clip": {
+           "pic": "vorhang",
+           "x": 0.27,
+           "y": 0.58,
+           "s": 0.64
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e15"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "clip": null,
+       "bike": {
+        "thing": "fahrrad",
+        "x": 0.06,
+        "y": 0,
+        "d": 0.22,
+        "s": 0.63
+       }
+      }
+     },
+     {
+      "say": "o03"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "fest zum Verb",
+        {
+         "prop": {
+          "form": {
+           "word": "Rad fahren",
+           "x": 0.18,
+           "y": 0.78,
+           "s": 0.8,
+           "look": "paper"
+          },
+          "handle": {
+           "thing": "habenhand",
+           "x": 0.4,
+           "y": 1.4,
+           "d": 0.02,
+           "s": 1.35,
+           "alpha": 0
+          }
+         }
+        }
+       ],
+       [
+        "fest zum Verb",
+        {
+         "move": {
+          "handle": {
+           "alpha": 1,
+           "y": 1.06,
+           "dur": 0.55
+          }
+         }
+        }
+       ],
+       [
+        "Keller",
+        {
+         "prop": {
+          "form": null,
+          "handle": null,
+          "bike": null
+         }
+        }
+       ],
+       [
+        "Keller",
+        {
+         "prop": {
+          "parcel": {
+           "thing": "akkusativpaket",
+           "x": 0.43,
+           "y": 0.68,
+           "d": 0.02,
+           "s": 1.38
+          },
+          "hand": {
+           "thing": "habenhand",
+           "x": 0.43,
+           "y": 1.4,
+           "d": 0.02,
+           "s": 1.35,
+           "alpha": 0
+          },
+          "object": {
+           "word": "{a:das Rad}",
+           "x": 0.43,
+           "y": 0.52,
+           "s": 0.8,
+           "look": "paper"
+          },
+          "auxLabel": {
+           "word": "{v:haben}",
+           "x": 0.43,
+           "y": 1.39,
+           "s": 0.8,
+           "look": "paper",
+           "alpha": 0
+          }
+         }
+        }
+       ],
+       [
+        "Keller",
+        {
+         "move": {
+          "hand": {
+           "y": 1.08,
+           "alpha": 1,
+           "dur": 0.62
+          },
+          "auxLabel": {
+           "y": 1.42,
+           "alpha": 1,
+           "dur": 0.62
+          }
+         }
+        }
+       ],
+       [
+        "Keller",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e16"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Das Präteritum",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.3,
+        "d": 0.94,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": 1.3,
+        "d": 0.94,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "lena",
+       "opa"
+      ]
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "night": 0,
+       "clues": 0.4,
+       "clock": 1,
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "cup": null,
+       "mimi": {
+        "thing": "mimikatz",
+        "x": 0.15,
+        "y": 0,
+        "d": 0.66,
+        "s": 0.92,
+        "flip": true
+       },
+       "tableCoffee": {
+        "thing": "tasse",
+        "x": -0.12,
+        "y": 0.91,
+        "d": -0.56,
+        "s": 1.03
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true
+      }
+     },
+     {
+      "tint": {
+       "tone": "sepia",
+       "to": 0.25,
+       "dur": 0.6
+      }
+     },
+     {
+      "prop": {
+       "memory": {
+        "pic": "frueher",
+        "x": 0.02,
+        "y": 0.71,
+        "s": 0.77
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Kakao",
+        {
+         "prop": {
+          "memory": {
+           "pic": "kaffee",
+           "x": 0.02,
+           "y": 0.71,
+           "s": 0.77
+          }
+         }
+        }
+       ],
+       [
+        "flog",
+        {
+         "prop": {
+          "memory": null,
+          "flashcup": {
+           "thing": "detektivtasse",
+           "x": -0.19,
+           "y": 0.91,
+           "d": -0.56,
+           "s": 1.24
+          }
+         }
+        }
+       ],
+       [
+        "flog",
+        {
+         "move": {
+          "flashcup": {
+           "x": 0.46,
+           "y": 0.07,
+           "rot": 1.24,
+           "dur": 0.62
+          }
+         }
+        }
+       ],
+       [
+        "flog",
+        {
+         "sfx": "plopp"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "o04"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "flashcup": null,
+       "memory": {
+        "pic": "frueher",
+        "x": 0.02,
+        "y": 0.6,
+        "s": 0.68
+       }
+      }
+     },
+     {
+      "say": "e17"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "memory": null
+      }
+     },
+     {
+      "tint": {
+       "tone": null,
+       "to": 0,
+       "dur": 0.5
+      }
+     },
+     {
+      "say": "e18"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "form": {
+        "word": "bringen",
+        "x": 0.06,
+        "y": 0.58,
+        "s": 0.8,
+        "look": "paper",
+        "glow": 0.4
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "ändert den Vokal",
+        {
+         "morph": {
+          "form": {
+           "to": "brach",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "hängt aber te an",
+        {
+         "morph": {
+          "form": {
+           "to": "brach{e:te}",
+           "fx": "flip"
+          }
+         }
+        }
+       ],
+       [
+        "hängt aber te an",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e19"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "form": null,
+       "stone": {
+        "pic": "park",
+        "x": 0.06,
+        "y": 0.6,
+        "s": 0.66
+       }
+      }
+     },
+     {
+      "say": "e20"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Tipps & typische Fehler",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.3,
+        "d": 0.94,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": 1.3,
+        "d": 0.94,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "lena",
+       "opa"
+      ]
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "night": 0,
+       "clues": 0.6,
+       "clock": 1,
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "cup": {
+        "thing": "tassenscherben",
+        "x": -0.18,
+        "y": 0.02,
+        "d": 0.52,
+        "s": 1.35
+       },
+       "mimi": {
+        "thing": "mimikatz",
+        "x": 0.15,
+        "y": 0,
+        "d": 0.66,
+        "s": 0.92,
+        "flip": true
+       },
+       "lens": {
+        "thing": "lupe",
+        "on": "lena",
+        "x": 0.17,
+        "y": 0.82,
+        "d": 0.01,
+        "s": 0.37,
+        "rot": 0.42
+       }
+      }
+     },
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "say": "l04"
+     }
+    ],
+    [
+     {
+      "cues": [
+       [
+        "Akkusativobjekt",
+        {
+         "prop": {
+          "parcel": {
+           "thing": "akkusativpaket",
+           "x": 0.43,
+           "y": 0.68,
+           "d": 0.02,
+           "s": 1.38
+          },
+          "hand": {
+           "thing": "habenhand",
+           "x": 0.43,
+           "y": 1.4,
+           "d": 0.02,
+           "s": 1.35,
+           "alpha": 0
+          },
+          "object": {
+           "word": "{a:die Tasse}",
+           "x": 0.43,
+           "y": 0.52,
+           "s": 0.8,
+           "look": "paper"
+          },
+          "auxLabel": {
+           "word": "{v:haben}",
+           "x": 0.43,
+           "y": 1.39,
+           "s": 0.8,
+           "look": "paper",
+           "alpha": 0
+          }
+         }
+        }
+       ],
+       [
+        "Akkusativobjekt",
+        {
+         "move": {
+          "hand": {
+           "y": 1.08,
+           "alpha": 1,
+           "dur": 0.62
+          },
+          "auxLabel": {
+           "y": 1.42,
+           "alpha": 1,
+           "dur": 0.62
+          }
+         }
+        }
+       ],
+       [
+        "Akkusativobjekt",
+        {
+         "sfx": "click"
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e21"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "hand": null,
+       "parcel": null,
+       "object": null,
+       "auxLabel": null
+      }
+     },
+     {
+      "face": {
+       "opa": "surprised"
+      }
+     },
+     {
+      "say": "o05"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "clip": {
+        "pic": "aufstehen",
+        "x": 0.04,
+        "y": 0.56,
+        "s": 0.65
+       }
+      }
+     },
+     {
+      "calm": [
+       "opa"
+      ]
+     },
+     {
+      "say": "e22"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Eselsbrücke",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.3,
+        "d": 0.94,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": 1.3,
+        "d": 0.94,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "lena",
+       "opa"
+      ]
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "night": 0,
+       "clues": 0.7,
+       "clock": 1,
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "cup": {
+        "thing": "tassenscherben",
+        "x": -0.18,
+        "y": 0.02,
+        "d": 0.52,
+        "s": 1.35
+       },
+       "mimi": {
+        "thing": "mimikatz",
+        "x": 0.15,
+        "y": 0,
+        "d": 0.66,
+        "s": 0.92,
+        "flip": true
+       }
+      }
+     },
+     {
+      "cues": [
+       [
+        "Anfassen",
+        {
+         "prop": {
+          "parcel": {
+           "thing": "akkusativpaket",
+           "x": 0.43,
+           "y": 0.68,
+           "d": 0.02,
+           "s": 1.38
+          },
+          "hand": {
+           "thing": "habenhand",
+           "x": 0.43,
+           "y": 1.4,
+           "d": 0.02,
+           "s": 1.35,
+           "alpha": 0
+          },
+          "object": {
+           "word": "{a:die Tasse}",
+           "x": 0.43,
+           "y": 0.52,
+           "s": 0.8,
+           "look": "paper"
+          },
+          "auxLabel": {
+           "word": "{v:haben}",
+           "x": 0.43,
+           "y": 1.39,
+           "s": 0.8,
+           "look": "paper",
+           "alpha": 0
+          }
+         }
+        }
+       ],
+       [
+        "Anfassen",
+        {
+         "move": {
+          "hand": {
+           "y": 1.08,
+           "alpha": 1,
+           "dur": 0.62
+          },
+          "auxLabel": {
+           "y": 1.42,
+           "alpha": 1,
+           "dur": 0.62
+          }
+         }
+        }
+       ],
+       [
+        "Anfassen",
+        {
+         "sfx": "click"
+        }
+       ],
+       [
+        "greift die Hand",
+        {
+         "move": {
+          "hand": {
+           "y": 1.39,
+           "dur": 0.8
+          },
+          "parcel": {
+           "y": 0.98,
+           "dur": 0.8
+          },
+          "object": {
+           "y": 0.82,
+           "dur": 0.8
+          }
+         }
+        }
+       ],
+       [
+        "Weg",
+        {
+         "prop": {
+          "hand": null,
+          "parcel": null,
+          "auxLabel": null,
+          "object": null,
+          "way": {
+           "word": "→",
+           "x": -0.64,
+           "y": 0.73,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0.7
+          },
+          "shift": {
+           "word": "↻",
+           "x": 0,
+           "y": 0.73,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0.7
+          },
+          "event": {
+           "word": "✦",
+           "x": 0.64,
+           "y": 0.73,
+           "s": 0.8,
+           "look": "paper",
+           "glow": 0.7
+          }
+         }
+        }
+       ]
+      ]
+     },
+     {
+      "say": "e23"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Zusammenfassung",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.3,
+        "d": 0.94,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": 1.3,
+        "d": 0.94,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "lena",
+       "opa"
+      ]
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "night": 0,
+       "clues": 0.9,
+       "clock": 1,
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "cup": {
+        "thing": "tassenscherben",
+        "x": -0.18,
+        "y": 0.02,
+        "d": 0.52,
+        "s": 1.35
+       },
+       "mimi": {
+        "thing": "mimikatz",
+        "x": 1.29,
+        "y": 0.54,
+        "d": 0.97,
+        "s": 0.68,
+        "flip": true
+       },
+       "lens": {
+        "thing": "lupe",
+        "on": "lena",
+        "x": 0.17,
+        "y": 0.82,
+        "d": 0.01,
+        "s": 0.37,
+        "rot": 0.42
+       },
+       "photo": {
+        "thing": "mimifoto",
+        "x": 1.78,
+        "y": 1.5,
+        "d": -0.77,
+        "s": 1.04
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true
+      }
+     },
+     {
+      "trig": {
+       "lena": "point"
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "say": "e24"
+     }
+    ]
+   ]
+  },
+  {
+   "name": "Bonus-Tipp",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.3,
+        "d": 0.94,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": 1.3,
+        "d": 0.94,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "lena",
+       "opa"
+      ]
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "night": 0,
+       "clues": 0.9,
+       "clock": 1,
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "cup": {
+        "thing": "tassenscherben",
+        "x": -0.18,
+        "y": 0.02,
+        "d": 0.52,
+        "s": 1.35
+       },
+       "mimi": {
+        "thing": "mimikatz",
+        "x": 0.15,
+        "y": 0,
+        "d": 0.66,
+        "s": 0.92,
+        "flip": true
+       },
+       "photo": {
+        "thing": "mimifoto",
+        "x": 1.78,
+        "y": 1.5,
+        "d": -0.77,
+        "s": 1.04
+       }
+      }
+     },
+     {
+      "prop": {
+       "alpine": {
+        "thing": "alpenblick",
+        "x": -0.08,
+        "y": 0.36,
+        "d": 0.27,
+        "s": 1.03
+       }
+      }
+     },
+     {
+      "say": "e25"
+     }
+    ],
+    [
+     {
+      "prop": {
+       "phone": {
+        "thing": "handy",
+        "on": "opa",
+        "x": 0.17,
+        "y": 0.82,
+        "d": 0.01,
+        "s": 0.82
+       }
+      }
+     },
+     {
+      "say": "o06"
+     },
+     {
+      "prop": {
+       "phone": null
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "name": "So übst du weiter",
+   "cast": [
+    "lena",
+    "opa"
+   ],
+   "beats": [
+    [
+     {
+      "place": {
+       "lena": {
+        "x": -1.3,
+        "d": 0.94,
+        "left": false,
+        "show": true
+       },
+       "opa": {
+        "x": 1.3,
+        "d": 0.94,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "lena": false,
+       "opa": false
+      }
+     },
+     {
+      "calm": [
+       "lena",
+       "opa"
+      ]
+     },
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "night": 0,
+       "clues": 0.9,
+       "clock": 1,
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "cup": {
+        "thing": "tassenscherben",
+        "x": -0.18,
+        "y": 0.02,
+        "d": 0.52,
+        "s": 1.35
+       },
+       "mimi": {
+        "thing": "mimikatz",
+        "x": 0.15,
+        "y": 0,
+        "d": 0.66,
+        "s": 0.92,
+        "flip": true
+       },
+       "lens": {
+        "thing": "lupe",
+        "on": "lena",
+        "x": 0.17,
+        "y": 0.82,
+        "d": 0.01,
+        "s": 0.37,
+        "rot": 0.42
+       },
+       "photo": {
+        "thing": "mimifoto",
+        "x": 1.78,
+        "y": 1.5,
+        "d": -0.77,
+        "s": 1.04
+       }
+      }
+     },
+     {
+      "say": "e26"
+     }
+    ],
+    [
+     {
+      "set": {
+       "clues": 0,
+       "clock": 0
+      }
+     },
+     {
+      "prop": {
+       "photo": null,
+       "cup": null
+      }
+     },
+     {
+      "trig": {
+       "lena": "wave"
+      }
+     },
+     {
+      "say": "e27"
+     }
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "src": "p01",
+   "kind": "choice",
+   "part": "choice",
+   "q": "Ganz von allein: „Die Tasse ___ zerbrochen.“",
+   "options": [
+    "ist",
+    "hat"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Hier gibt es kein Objekt. Die Tasse war ganz, jetzt ist sie kaputt. Das ist ein Wechsel, also sein.",
+    "1": "Hier gibt es kein Objekt. Die Tasse war ganz, jetzt ist sie kaputt. Das ist ein Wechsel, also sein."
+   },
+   "react": [
+    "r01"
+   ],
+   "stage": {
+    "start": [
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "bicycle": null,
+       "rider": null,
+       "hands": null,
+       "evidence": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "p01thread": {
+        "thing": "indizfaden",
+        "x": -0.1,
+        "y": 1.9499999999999997,
+        "d": -0.53,
+        "s": 0.9,
+        "rot": -0.12
+       },
+       "p01": {
+        "thing": "hinweiskarte",
+        "x": -0.1,
+        "y": 1.9899999999999998,
+        "d": -0.51,
+        "s": 0.88
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "set": {
+        "thread": 1
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "wait": 0.4
+      },
+      {
+       "set": {
+        "thread": 0
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p02",
+   "kind": "choice",
+   "part": "choice",
+   "q": "„Wer ___ die Tasse vom Tisch gestoßen?“",
+   "options": [
+    "hat",
+    "ist"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Die Tasse ist hier ein Akkusativobjekt. Dann ist das Hilfsverb immer haben.",
+    "1": "Die Tasse ist hier ein Akkusativobjekt. Dann ist das Hilfsverb immer haben."
+   },
+   "react": [
+    "r02"
+   ],
+   "stage": {
+    "start": [
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "bicycle": null,
+       "rider": null,
+       "hands": null,
+       "evidence": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "p02thread": {
+        "thing": "indizfaden",
+        "x": 0.30000000000000004,
+        "y": 1.9499999999999997,
+        "d": -0.53,
+        "s": 0.9,
+        "rot": 0.1
+       },
+       "p02": {
+        "thing": "hinweiskarte",
+        "x": 0.30000000000000004,
+        "y": 1.9899999999999998,
+        "d": -0.51,
+        "s": 0.88
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "set": {
+        "thread": 1
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "wait": 0.4
+      },
+      {
+       "set": {
+        "thread": 0
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p03",
+   "kind": "type",
+   "part": "type",
+   "q": "Opa, einschlafen, um zehn Uhr – im Perfekt.",
+   "ok": [
+    "Opa ist um zehn Uhr eingeschlafen",
+    "Um zehn Uhr ist Opa eingeschlafen",
+    "Opa ist um zehn eingeschlafen",
+    "Um zehn ist Opa eingeschlafen"
+   ],
+   "end": ".",
+   "bad": {
+    "Opa hat um zehn Uhr eingeschlafen": "Wach, dann schlafend: Das ist ein Wechsel. Also ist, und eingeschlafen ganz am Ende."
+   },
+   "why": {
+    "type": "Wach, dann schlafend: Das ist ein Wechsel. Also ist, und eingeschlafen ganz am Ende."
+   },
+   "hint": "Wach, dann schlafend: Das ist ein Wechsel. Also ist, und eingeschlafen ganz am Ende.",
+   "react": [
+    "r03"
+   ],
+   "stage": {
+    "start": [
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "bicycle": null,
+       "rider": null,
+       "hands": null,
+       "evidence": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "p03thread": {
+        "thing": "indizfaden",
+        "x": 0.7000000000000001,
+        "y": 1.9499999999999997,
+        "d": -0.53,
+        "s": 0.9,
+        "rot": -0.12
+       },
+       "p03": {
+        "thing": "hinweiskarte",
+        "x": 0.7000000000000001,
+        "y": 1.9899999999999998,
+        "d": -0.51,
+        "s": 0.88
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "set": {
+        "thread": 1
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "wait": 0.4
+      },
+      {
+       "set": {
+        "thread": 0
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p04",
+   "kind": "choice",
+   "part": "choice",
+   "q": "„Mimi ___ hinter dem Vorhang versteckt.“",
+   "options": [
+    "hat sich",
+    "ist sich"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Mit sich ist es immer haben. Mimi hat sich versteckt.",
+    "1": "Mit sich ist es immer haben. Mimi hat sich versteckt."
+   },
+   "react": [
+    "r04"
+   ],
+   "stage": {
+    "start": [
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "bicycle": null,
+       "rider": null,
+       "hands": null,
+       "evidence": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "p04thread": {
+        "thing": "indizfaden",
+        "x": 1.1,
+        "y": 1.9499999999999997,
+        "d": -0.53,
+        "s": 0.9,
+        "rot": 0.1
+       },
+       "p04": {
+        "thing": "hinweiskarte",
+        "x": 1.1,
+        "y": 1.9899999999999998,
+        "d": -0.51,
+        "s": 0.88
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "set": {
+        "thread": 1
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "wait": 0.4
+      },
+      {
+       "set": {
+        "thread": 0
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p05",
+   "kind": "choice",
+   "part": "act",
+   "q": "„Gestern ___ Opa Rad gefahren.“",
+   "options": [
+    "ist",
+    "hat"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Rad ist hier kein Objekt. Das gehört zu fahren. Und ich bin ja gefahren, von einem Ort zum anderen. Also: Ich bin Rad gefahren.",
+    "1": "Rad ist hier kein Objekt. Das gehört zu fahren. Und ich bin ja gefahren, von einem Ort zum anderen. Also: Ich bin Rad gefahren."
+   },
+   "react": [
+    "r05"
+   ],
+   "stage": {
+    "start": [
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "bicycle": null,
+       "rider": null,
+       "hands": null,
+       "evidence": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "bicycle": {
+        "thing": "fahrrad",
+        "x": -0.53,
+        "y": 0,
+        "d": 1.02,
+        "s": 0.89
+       }
+      }
+     },
+     {
+      "place": {
+       "opa": {
+        "x": -0.6,
+        "d": 1.02,
+        "left": false,
+        "show": true
+       }
+      }
+     },
+     {
+      "sit": {
+       "opa": true
+      }
+     },
+     {
+      "wait": 0.5
+     },
+     {
+      "ride": {
+       "opa": "bicycle"
+      }
+     },
+     {
+      "move": {
+       "bicycle": {
+        "x": 0.76,
+        "dur": 1.3
+       }
+      }
+     },
+     {
+      "sfx": "tick"
+     },
+     {
+      "wait": 1.35
+     },
+     {
+      "ride": {
+       "opa": null
+      }
+     },
+     {
+      "sit": {
+       "opa": false
+      }
+     },
+     {
+      "wait": 0.58
+     },
+     {
+      "prop": {
+       "bicycle": null
+      }
+     },
+     {
+      "place": {
+       "opa": {
+        "x": 1.3,
+        "d": 0.94,
+        "left": true,
+        "show": true
+       }
+      }
+     },
+     {
+      "prop": {
+       "p05thread": {
+        "thing": "indizfaden",
+        "x": 1.5,
+        "y": 1.9499999999999997,
+        "d": -0.53,
+        "s": 0.9,
+        "rot": -0.12
+       },
+       "p05": {
+        "thing": "hinweiskarte",
+        "x": 1.5,
+        "y": 1.9899999999999998,
+        "d": -0.51,
+        "s": 0.88
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "set": {
+        "thread": 1
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "prop": {
+        "bicycle": {
+         "thing": "fahrrad",
+         "x": -0.19,
+         "y": 0,
+         "d": 0.32,
+         "s": 0.64
+        },
+        "hands": {
+         "thing": "habenhand",
+         "x": -0.19,
+         "y": 1.14,
+         "d": 0.31,
+         "s": 1.3
+        }
+       }
+      },
+      {
+       "move": {
+        "hands": {
+         "y": 0.74,
+         "dur": 0.4
+        }
+       }
+      },
+      {
+       "wait": 0.42
+      },
+      {
+       "move": {
+        "bicycle": {
+         "x": 1.48,
+         "y": 0.46,
+         "alpha": 0,
+         "dur": 0.9
+        },
+        "hands": {
+         "x": 1.48,
+         "y": 1.2,
+         "alpha": 0,
+         "dur": 0.9
+        }
+       }
+      },
+      {
+       "face": {
+        "opa": "surprised"
+       }
+      },
+      {
+       "wait": 0.95
+      },
+      {
+       "prop": {
+        "bicycle": null,
+        "hands": null
+       }
+      },
+      {
+       "calm": [
+        "opa"
+       ]
+      },
+      {
+       "set": {
+        "thread": 0
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p06",
+   "kind": "choice",
+   "part": "choice",
+   "q": "Im Plusquamperfekt: „Als Lena aufstand, ___ Mimi schon auf den Tisch gesprungen.“",
+   "options": [
+    "war",
+    "hatte"
+   ],
+   "right": 0,
+   "why": {
+    "0": "Springen ist Bewegung, also sein. Im Plusquamperfekt steht sein im Präteritum: war gesprungen.",
+    "1": "Springen ist Bewegung, also sein. Im Plusquamperfekt steht sein im Präteritum: war gesprungen."
+   },
+   "react": [
+    "r06"
+   ],
+   "stage": {
+    "start": [
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "bicycle": null,
+       "rider": null,
+       "hands": null,
+       "evidence": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "p06thread": {
+        "thing": "indizfaden",
+        "x": -0.1,
+        "y": 1.5899999999999999,
+        "d": -0.53,
+        "s": 0.9,
+        "rot": 0.1
+       },
+       "p06": {
+        "thing": "hinweiskarte",
+        "x": -0.1,
+        "y": 1.63,
+        "d": -0.51,
+        "s": 0.88
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "set": {
+        "thread": 1
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "wait": 0.4
+      },
+      {
+       "set": {
+        "thread": 0
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p07",
+   "kind": "type",
+   "part": "type",
+   "q": "Opa erzählt im Präteritum: „Meine Oma ___ mir jeden Morgen Kakao.“ (bringen)",
+   "ok": [
+    "brachte"
+   ],
+   "end": "",
+   "bad": {
+    "brang": "Bringen ist gemischt: neuer Vokal und te. Also brachte, nicht brang und nicht bringte.",
+    "bringte": "Bringen ist gemischt: neuer Vokal und te. Also brachte, nicht brang und nicht bringte."
+   },
+   "why": {
+    "type": "Bringen ist gemischt: neuer Vokal und te. Also brachte, nicht brang und nicht bringte."
+   },
+   "hint": "Bringen ist gemischt: neuer Vokal und te. Also brachte, nicht brang und nicht bringte.",
+   "react": [
+    "r07"
+   ],
+   "stage": {
+    "start": [
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "bicycle": null,
+       "rider": null,
+       "hands": null,
+       "evidence": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "p07thread": {
+        "thing": "indizfaden",
+        "x": 0.30000000000000004,
+        "y": 1.5899999999999999,
+        "d": -0.53,
+        "s": 0.9,
+        "rot": -0.12
+       },
+       "p07": {
+        "thing": "hinweiskarte",
+        "x": 0.30000000000000004,
+        "y": 1.63,
+        "d": -0.51,
+        "s": 0.88
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "set": {
+        "thread": 1
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "wait": 0.4
+      },
+      {
+       "set": {
+        "thread": 0
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p08",
+   "kind": "type",
+   "part": "type",
+   "q": "Im Präteritum: „Einmal ___ die Tasse vom Regal.“ (fliegen)",
+   "ok": [
+    "flog"
+   ],
+   "end": "",
+   "bad": {
+    "fliegte": "Fliegen ist unregelmäßig: neuer Vokal, und bei er, sie, es keine Endung. Also flog."
+   },
+   "why": {
+    "type": "Fliegen ist unregelmäßig: neuer Vokal, und bei er, sie, es keine Endung. Also flog."
+   },
+   "hint": "Fliegen ist unregelmäßig: neuer Vokal, und bei er, sie, es keine Endung. Also flog.",
+   "react": [
+    "r08"
+   ],
+   "stage": {
+    "start": [
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "bicycle": null,
+       "rider": null,
+       "hands": null,
+       "evidence": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "p08thread": {
+        "thing": "indizfaden",
+        "x": 0.7000000000000001,
+        "y": 1.5899999999999999,
+        "d": -0.53,
+        "s": 0.9,
+        "rot": 0.1
+       },
+       "p08": {
+        "thing": "hinweiskarte",
+        "x": 0.7000000000000001,
+        "y": 1.63,
+        "d": -0.51,
+        "s": 0.88
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "set": {
+        "thread": 1
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "wait": 0.4
+      },
+      {
+       "set": {
+        "thread": 0
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p09",
+   "kind": "type",
+   "part": "type",
+   "q": "Setz den Satz ins Perfekt: „Der Wind zieht den Vorhang zur Seite.“",
+   "ok": [
+    "Der Wind hat den Vorhang zur Seite gezogen",
+    "Den Vorhang hat der Wind zur Seite gezogen",
+    "Zur Seite hat der Wind den Vorhang gezogen"
+   ],
+   "end": ".",
+   "bad": {
+    "Der Wind ist den Vorhang zur Seite gezogen": "Der Vorhang ist ein Akkusativobjekt. Darum hat, auch wenn sich etwas bewegt."
+   },
+   "why": {
+    "type": "Der Vorhang ist ein Akkusativobjekt. Darum hat, auch wenn sich etwas bewegt."
+   },
+   "hint": "Der Vorhang ist ein Akkusativobjekt. Darum hat, auch wenn sich etwas bewegt.",
+   "react": [
+    "r09"
+   ],
+   "stage": {
+    "start": [
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "bicycle": null,
+       "rider": null,
+       "hands": null,
+       "evidence": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "p09thread": {
+        "thing": "indizfaden",
+        "x": 1.1,
+        "y": 1.5899999999999999,
+        "d": -0.53,
+        "s": 0.9,
+        "rot": -0.12
+       },
+       "p09": {
+        "thing": "hinweiskarte",
+        "x": 1.1,
+        "y": 1.63,
+        "d": -0.51,
+        "s": 0.88
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "set": {
+        "thread": 1
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "wait": 0.4
+      },
+      {
+       "set": {
+        "thread": 0
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "src": "p10",
+   "kind": "order",
+   "part": "order",
+   "cue": "Das Ergebnis der Ermittlung: Bau den Satz.",
+   "tiles": [
+    "Mimi",
+    "ist",
+    "auf den Tisch",
+    "gesprungen",
+    "und",
+    "hat",
+    "die Tasse",
+    "umgestoßen"
+   ],
+   "roles": [
+    "x",
+    "x",
+    "x",
+    "x",
+    "x",
+    "x",
+    "x",
+    "x"
+   ],
+   "first": 0,
+   "ok": [
+    "Mimi ist auf den Tisch gesprungen und hat die Tasse umgestoßen"
+   ],
+   "end": ".",
+   "why": {
+    "first": "Zwei Teile, zwei Hilfsverben. Springen ist Bewegung: ist gesprungen. Die Tasse ist ein Objekt: hat umgestoßen.",
+    "mid": "Zwei Teile, zwei Hilfsverben. Springen ist Bewegung: ist gesprungen. Die Tasse ist ein Objekt: hat umgestoßen.",
+    "t_end": "Zwei Teile, zwei Hilfsverben. Springen ist Bewegung: ist gesprungen. Die Tasse ist ein Objekt: hat umgestoßen.",
+    "v_1": "Zwei Teile, zwei Hilfsverben. Springen ist Bewegung: ist gesprungen. Die Tasse ist ein Objekt: hat umgestoßen.",
+    "v_2": "Zwei Teile, zwei Hilfsverben. Springen ist Bewegung: ist gesprungen. Die Tasse ist ein Objekt: hat umgestoßen."
+   },
+   "react": [
+    "r10"
+   ],
+   "stage": {
+    "start": [
+     {
+      "cam": [
+       0,
+       1,
+       0.01
+      ]
+     },
+     {
+      "set": {
+       "thread": 0
+      }
+     },
+     {
+      "prop": {
+       "bicycle": null,
+       "rider": null,
+       "hands": null,
+       "evidence": null
+      }
+     }
+    ],
+    "right": [
+     {
+      "prop": {
+       "p10thread": {
+        "thing": "indizfaden",
+        "x": 1.5,
+        "y": 1.5899999999999999,
+        "d": -0.53,
+        "s": 0.9,
+        "rot": 0.1
+       },
+       "p10": {
+        "thing": "hinweiskarte",
+        "x": 1.5,
+        "y": 1.63,
+        "d": -0.51,
+        "s": 0.88
+       }
+      }
+     },
+     {
+      "sfx": "click"
+     },
+     {
+      "wait": 0.55
+     }
+    ],
+    "miss": {
+     "*": [
+      {
+       "set": {
+        "thread": 1
+       }
+      },
+      {
+       "sfx": "slip"
+      },
+      {
+       "wait": 0.4
+      },
+      {
+       "set": {
+        "thread": 0
+       }
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "parts": {
+  "choice": "Wähle die passende Form.",
+  "act": "Wähle die Form und schau, was passiert.",
+  "order": "Ordne die Satzteile.",
+  "type": "Schreib deine Antwort."
+ },
+ "why": {
+  "first": "Schau, welcher Teil vorne steht.",
+  "mid": "Schau noch einmal auf die Wortstellung.",
+  "form": "Schau auf die Verbformen.",
+  "type": "Vergleiche deinen Satz mit der Aufgabe.",
+  "t_end": "Das Partizip kommt ans Ende.",
+  "v_1": "Schau auf das Hilfsverb.",
+  "v_2": "Das Hilfsverb steht auf Position zwei.",
+  "caps": "Fast. Schau auf die Groß- und Kleinschreibung."
+ },
+ "format": 1,
+ "set": "lenaKueche",
+ "cast": [
+  "lena",
+  "opa"
+ ],
+ "animals": {},
+ "cases": false,
+ "setStart": {
+  "night": 0,
+  "clues": 0,
+  "clock": 1,
+  "thread": 0
+ },
+ "camStart": 0,
+ "filmStart": [
+  {
+   "place": {
+    "lena": {
+     "x": -1.3,
+     "d": 0.94,
+     "left": false,
+     "show": true
+    },
+    "opa": {
+     "x": 1.3,
+     "d": 0.94,
+     "left": true,
+     "show": true
+    }
+   }
+  },
+  {
+   "sit": {
+    "lena": false,
+    "opa": false
+   }
+  },
+  {
+   "calm": [
+    "lena",
+    "opa"
+   ]
+  },
+  {
+   "cam": [
+    0,
+    1,
+    0.01
+   ]
+  },
+  {
+   "set": {
+    "night": 0,
+    "clues": 0,
+    "clock": 1,
+    "thread": 0
+   }
+  },
+  {
+   "prop": {
+    "cup": {
+     "thing": "tassenscherben",
+     "x": -0.18,
+     "y": 0.02,
+     "d": 0.52,
+     "s": 1.35
+    },
+    "mimi": {
+     "thing": "mimikatz",
+     "x": -1.44,
+     "y": 1.64,
+     "d": -0.55,
+     "s": 0.74
+    }
+   }
+  }
+ ],
+ "practiceStage": {
+  "cast": [
+   "lena",
+   "opa"
+  ],
+  "start": [
+   {
+    "place": {
+     "lena": {
+      "x": -1.3,
+      "d": 0.94,
+      "left": false,
+      "show": true
+     },
+     "opa": {
+      "x": 1.3,
+      "d": 0.94,
+      "left": true,
+      "show": true
+     }
+    }
+   },
+   {
+    "sit": {
+     "lena": false,
+     "opa": false
+    }
+   },
+   {
+    "calm": [
+     "lena",
+     "opa"
+    ]
+   },
+   {
+    "cam": [
+     0,
+     1,
+     0.01
+    ]
+   },
+   {
+    "set": {
+     "night": 0,
+     "clues": 0,
+     "clock": 1,
+     "thread": 0
+    }
+   },
+   {
+    "prop": {
+     "cup": {
+      "thing": "tassenscherben",
+      "x": -0.18,
+      "y": 0.02,
+      "d": 0.52,
+      "s": 1.35
+     },
+     "mimi": {
+      "thing": "mimikatz",
+      "x": 0.15,
+      "y": 0,
+      "d": 0.66,
+      "s": 0.92,
+      "flip": true
+     },
+     "lens": {
+      "thing": "lupe",
+      "on": "lena",
+      "x": 0.17,
+      "y": 0.82,
+      "d": 0.01,
+      "s": 0.37,
+      "rot": 0.42
+     }
+    }
+   },
+   {
+    "say": "i01"
+   }
+  ],
+  "ask": {
+   "who": "lena"
+  },
+  "right": {
+   "*": {
+    "laugh": [],
+    "say": [
+     "ok1",
+     "ok2",
+     "ok3"
+    ],
+    "hold": 0.5
+   }
+  },
+  "miss": {
+   "*": {
+    "who": "lena",
+    "say": []
+   }
+  },
+  "afterMiss": 1.3,
+  "end": [
+   {
+    "prop": {
+     "p01": null,
+     "p01thread": null,
+     "p02": null,
+     "p02thread": null,
+     "p03": null,
+     "p03thread": null,
+     "p04": null,
+     "p04thread": null,
+     "p05": null,
+     "p05thread": null,
+     "p06": null,
+     "p06thread": null,
+     "p07": null,
+     "p07thread": null,
+     "p08": null,
+     "p08thread": null,
+     "p09": null,
+     "p09thread": null,
+     "p10": null,
+     "p10thread": null
+    }
+   },
+   {
+    "set": {
+     "clues": 1
+    }
+   },
+   {
+    "sfx": "right"
+   },
+   {
+    "prop": {
+     "photo": {
+      "thing": "mimifoto",
+      "x": 1.78,
+      "y": 1.5,
+      "d": -0.77,
+      "s": 1.04
+     },
+     "mimi": {
+      "thing": "mimikatz",
+      "x": 0.15,
+      "y": 0,
+      "d": 0.66,
+      "s": 0.92,
+      "flip": true
+     },
+     "hat": {
+      "thing": "detektivhut",
+      "x": -0.06,
+      "y": 0.37,
+      "d": 0.67,
+      "s": 0.56
+     },
+     "present": {
+      "thing": "detektivtasse",
+      "on": "opa",
+      "x": 0.2,
+      "y": 0.87,
+      "d": 0.02,
+      "s": 1.21
+     },
+     "cup": null
+    }
+   },
+   {
+    "trig": {
+     "lena": "cheer"
+    }
+   },
+   {
+    "say": "fin"
+   }
+  ]
+ }
+}

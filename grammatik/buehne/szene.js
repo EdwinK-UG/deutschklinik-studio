@@ -24,10 +24,11 @@ import { createWohnung } from './sets/wohnung.js?v=8';
 import { createRedaktion } from './sets/redaktion.js?v=8';
 // k87: station set
 import { createBahnhof } from './sets/bahnhof.js?v=8';
+import { createLenaKueche } from './sets/lena-kueche.js'; // k125
 import { bakeable, M as manifest } from './baked.js?v=8';
 import { createRequisiten } from './requisiten.js?v=9';
 
-const SETS = { werkstatt: createWerkstatt, dorf: createVillage, see: createSee, wohnung: createWohnung, redaktion: createRedaktion, /* k87 */ bahnhof: createBahnhof };
+const SETS = { werkstatt: createWerkstatt, dorf: createVillage, see: createSee, wohnung: createWohnung, redaktion: createRedaktion, /* k87 */ bahnhof: createBahnhof, /* k125 */ lenaKueche: createLenaKueche };
 
 /* A film may play in more than one place (since k439: an act's `set`). The stage holds one set object; this one stands
    in for whichever set is in use, so every module that reads B.set.V or calls B.set.foot follows the switch. All the
@@ -56,7 +57,7 @@ function ensure(id, tag, before) {          // the layers every scene may need, 
   return el;
 }
 
-export function playScene({ base, set: setName, sets: more = [], cast, cases = false, feedback, langs = LANGS, hook }) {
+export function playScene({ base, set: setName, sets: more = [], cast, cases = false, feedback, langs = LANGS, hook, boardLayout }) {
   ensure('fxb', 'canvas', 'people'); ensure('fx', 'canvas', 'fg');
   for (const id of ['cards', 'wheel', 'lamps', 'merk']) ensure(id, 'div');
   // the set: its baked images (assets/scene/sets/, as the apps draw them), its own Canvas drawing until they load;
@@ -71,7 +72,7 @@ export function playScene({ base, set: setName, sets: more = [], cast, cases = f
   const strip = createStrip($('strip'), { cases });
   const PR = createPractice(B, strip, { miss });
   const bubble = createBlase(B, { cases });
-  const tafel = createTafel(B, { cases, bubble });          // the narrator's explanations, drawn in the picture
+  const tafel = createTafel(B, { cases, bubble, ...boardLayout });          // the narrator's explanations, drawn in the picture
   createLicht(B);                                            // a soft spotlight on whoever speaks
   const props = createRequisiten(B);                        // props, the tape, dimming, ghosts (steps prop, move, morph, tape, dim, ghost)
   const ani = {};

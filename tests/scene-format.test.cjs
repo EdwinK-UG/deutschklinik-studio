@@ -11,7 +11,7 @@ const STEPS = new Set(['say', 'line', 'bubble', 'place', 'walk', 'run', 'turn', 
   'prop', 'move', 'morph', 'tape', 'dim', 'ghost', 'pop', 'ride', 'rain', 'tint', 'sit', 'sure']);
 const TOP = new Set(['format', 'set', 'sets', 'cast', 'animals', 'cases', 'setStart', 'filmStart', 'camStart', 'acts', 'practiceStage', 'practice',
   'lines', 'strips', 'boards', 'cards', 'signs', 'wheels', 'lamps', 'names', 'why', 'parts', 'start', 'chapter', 'level', 'title', 'lang', 'glosses']);
-const PARTS = { /* k87 */ bahnhof: new Set(['door', 'storm', 'morning', 'taxi', 'train']), werkstatt: new Set(['win', 'sign', 'signPic', 'signGlow', 'sweep']), dorf: new Set(['lambHop']), see: new Set(['sun', 'clock', 'door', 'bridge']), wohnung: new Set(['win', 'wet', 'eve', 'done', 'door']), redaktion: new Set(['clock', 'page', 'press', 'door']) };
+const PARTS = { /* k125 */ lenaKueche: new Set(['night', 'clues', 'clock', 'thread']), /* k87 */ bahnhof: new Set(['door', 'storm', 'morning', 'taxi', 'train']), werkstatt: new Set(['win', 'sign', 'signPic', 'signGlow', 'sweep']), dorf: new Set(['lambHop']), see: new Set(['sun', 'clock', 'door', 'bridge']), wohnung: new Set(['win', 'wet', 'eve', 'done', 'door']), redaktion: new Set(['clock', 'page', 'press', 'door']) };
 const FACES = new Set(['happy', 'smile', 'laugh', 'surprised', 'sad']), GESTURES = new Set(['wave', 'point', 'cheer', 'think', 'pull', 'clap']);
 const SFX = new Set(['pop', 'roll', 'bark', 'click', 'tick', 'slip', 'right', 'wrong', 'plopp', 'splash', 'creak']), CASES = new Set(['n', 'a', 'd', 'g']);
 const src = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
@@ -152,8 +152,8 @@ test('every scene file is format v1, in the closed vocabulary, and names only th
 
 test('each pilot page names the set and cast of its scene files', (t) => {
   if (!scenes().length) { t.skip('no private scene files on this machine'); return; }
-  for (const [page, base] of [/* k87 */ ['grammatik/konnektoren/main.js', 'k87'], ['grammatik/klammer/main.js', 'k05'], ['grammatik/jagd/main.js', 'k17'], ['grammatik/passiv/main.js', 'k99'], ['grammatik/konjunktiv/main.js', 'k97'], ['grammatik/futur2/main.js', 'k439'], ['grammatik/nominalstil/main.js', 'k482'], ['grammatik/angaben/main.js', 'k89'], ['grammatik/begleiter/main.js', 'k90'], ['grammatik/negation/main.js', 'k91']]) {
-    const m = /playScene\(\{ base: '(\w+)', set: '(\w+)', cast: \[([^\]]*)\]/.exec(src(page)); assert.ok(m, page);
+  for (const [page, base] of [/* k125 */ ['grammatik/vergangenheitszeiten/main.js', 'k125'], /* k87 */ ['grammatik/konnektoren/main.js', 'k87'], ['grammatik/klammer/main.js', 'k05'], ['grammatik/jagd/main.js', 'k17'], ['grammatik/passiv/main.js', 'k99'], ['grammatik/konjunktiv/main.js', 'k97'], ['grammatik/futur2/main.js', 'k439'], ['grammatik/nominalstil/main.js', 'k482'], ['grammatik/angaben/main.js', 'k89'], ['grammatik/begleiter/main.js', 'k90'], ['grammatik/negation/main.js', 'k91']]) {
+    const m = /playScene\(\{\s*base: '(\w+)', set: '(\w+)', cast: \[([^\]]*)\]/.exec(src(page)); assert.ok(m, page);
     const cast = [...m[3].matchAll(/'(\w+)'/g)].map((x) => x[1]);
     for (const s of scenes().filter((x) => x.startsWith(base))) {
       const d = read(s); assert.equal(m[1], base); assert.equal(m[2], d.set, `${s}: set`); assert.deepEqual(cast, d.cast, `${s}: cast`);
@@ -186,6 +186,8 @@ test('the web player, the compiler and this test know the same steps, sounds and
   const rm = path.join(ROOT, 'assets', 'scene', 'sets', 'redaktion.json');
   if (fs.existsSync(rm)) assert.deepEqual(new Set(Object.keys(JSON.parse(fs.readFileSync(rm, 'utf8')).state)), PARTS.redaktion);
   // k87 · the station's baked states equal its declared parts
+  const km = path.join(ROOT, 'assets', 'scene', 'sets', 'lenaKueche.json');
+  if (fs.existsSync(km)) assert.deepEqual(new Set(Object.keys(JSON.parse(fs.readFileSync(km, 'utf8')).state)), PARTS.lenaKueche);
   const bm = path.join(ROOT, 'assets', 'scene', 'sets', 'bahnhof.json');
   if (fs.existsSync(bm)) assert.deepEqual(new Set(Object.keys(JSON.parse(fs.readFileSync(bm, 'utf8')).state)), PARTS.bahnhof);
   // every set the web player can draw is a set this test knows

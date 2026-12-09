@@ -5,7 +5,7 @@
    any {x:…} mark) go inside <lang xml:lang='de-DE'>; with :tagged the explaining language's runs go inside
    <lang xml:lang='en-US' | 'fr-FR'> too (multilingual voices: a lighter accent). Without it a German-only voice reads
    them as a German would, which is the point for Katja.
-   The key is read from .env.azure (AZURE_SPEECH_KEY, AZURE_SPEECH_REGION) and never printed. */
+   The key comes from the workspace's HTTP secret or the local .env.azure, and is never printed. */
 "use strict";
 const fs = require("fs"), path = require("path");
 
@@ -13,8 +13,15 @@ const LOCALE = { en: "en-US", fr: "fr-FR", sw: "sw-KE", de: "de-DE" };
 let env = null;
 function key() {
   if (env) return env;
+  const binding = process.env.AZ_SPEECH_KEY || process.env.DK_TTS_KEY || process.env.AZURE_SPEECH_KEY;
+  const region = process.env.DK_TTS_REGION || process.env.AZURE_SPEECH_REGION;
+  if (binding && region) {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/i.test(region)) throw new Error("Invalid Azure Speech region");
+    env = { AZURE_SPEECH_KEY: binding, AZURE_SPEECH_REGION: region };
+    return env;
+  }
   const f = path.join(__dirname, "..", ".env.azure");
-  if (!fs.existsSync(f)) throw new Error("no .env.azure (AZURE_SPEECH_KEY, AZURE_SPEECH_REGION)");
+  if (!fs.existsSync(f)) throw new Error("Configure the Azure voice binding and region, or use the local .env.azure");
   env = Object.fromEntries(fs.readFileSync(f, "utf8").split(/\n/).filter((l) => /=/.test(l)).map((l) => [l.split("=")[0].trim(), l.slice(l.indexOf("=") + 1).trim().replace(/^["']|["']$/g, "")]));
   if (!env.AZURE_SPEECH_KEY || !env.AZURE_SPEECH_REGION) throw new Error(".env.azure needs AZURE_SPEECH_KEY and AZURE_SPEECH_REGION");
   return env;

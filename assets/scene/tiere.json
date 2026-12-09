@@ -1151,6 +1151,160 @@
     59,
     123
    ]
+  },
+  "detektivtasse": {
+   "file": "tiere/thing-detektivtasse.webp",
+   "size": [
+    116,
+    83
+   ],
+   "centre": [
+    45,
+    81
+   ]
+  },
+  "tassenscherben": {
+   "file": "tiere/thing-tassenscherben.webp",
+   "size": [
+    169,
+    62
+   ],
+   "centre": [
+    88,
+    50
+   ]
+  },
+  "akkusativpaket": {
+   "file": "tiere/thing-akkusativpaket.webp",
+   "size": [
+    162,
+    128
+   ],
+   "centre": [
+    81,
+    126
+   ]
+  },
+  "habenhand": {
+   "file": "tiere/thing-habenhand.webp",
+   "size": [
+    74,
+    156
+   ],
+   "centre": [
+    35,
+    163
+   ]
+  },
+  "mimikatz": {
+   "file": "tiere/thing-mimikatz.webp",
+   "size": [
+    250,
+    161
+   ],
+   "centre": [
+    139,
+    156
+   ]
+  },
+  "mimischwanz": {
+   "file": "tiere/thing-mimischwanz.webp",
+   "size": [
+    159,
+    47
+   ],
+   "centre": [
+    70,
+    42
+   ]
+  },
+  "mimifoto": {
+   "file": "tiere/thing-mimifoto.webp",
+   "size": [
+    118,
+    129
+   ],
+   "centre": [
+    61,
+    127
+   ]
+  },
+  "hinweiskarte": {
+   "file": "tiere/thing-hinweiskarte.webp",
+   "size": [
+    102,
+    105
+   ],
+   "centre": [
+    51,
+    103
+   ]
+  },
+  "indizfaden": {
+   "file": "tiere/thing-indizfaden.webp",
+   "size": [
+    101,
+    139
+   ],
+   "centre": [
+    80,
+    83
+   ]
+  },
+  "butterstueck": {
+   "file": "tiere/thing-butterstueck.webp",
+   "size": [
+    200,
+    79
+   ],
+   "centre": [
+    100,
+    59
+   ]
+  },
+  "butterpfuetze": {
+   "file": "tiere/thing-butterpfuetze.webp",
+   "size": [
+    200,
+    46
+   ],
+   "centre": [
+    100,
+    26
+   ]
+  },
+  "detektivflugzeug": {
+   "file": "tiere/thing-detektivflugzeug.webp",
+   "size": [
+    260,
+    118
+   ],
+   "centre": [
+    120,
+    100
+   ]
+  },
+  "alpenblick": {
+   "file": "tiere/thing-alpenblick.webp",
+   "size": [
+    420,
+    209
+   ],
+   "centre": [
+    210,
+    218
+   ]
+  },
+  "detektivhut": {
+   "file": "tiere/thing-detektivhut.webp",
+   "size": [
+    150,
+    49
+   ],
+   "centre": [
+    75,
+    42
+   ]
   }
  },
  "rings": {
