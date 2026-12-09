@@ -113,7 +113,7 @@ text `#fffcf6`). Films use it on boards and props; the lines keep `{v:…}`.
 
 | Step | Value | Effect |
 |---|---|---|
-| `place` | `{ who: { "x", "d", "left", "show" } }` | At once. `x` in metres, `d` depth (negative is further back), `left` faces left, `show` visible. An omitted field keeps its value. |
+| `place` | `{ who: { "x", "d", "left", "show", "view" } }` | At once. `x` in metres, `d` depth (negative is further back), `left` faces left, `show` visible. An omitted field keeps its value. A web film can opt into alternate Rive drawings for a character. `view` selects `front`, `back`, or the default `3q`. A new act starts in `3q`. |
 | `walk`, `run` | `{ who: x }` | Walk or run there, turning that way. People walk at 1.0 m/s (children 0.95) and run at 2.2. |
 | `turn` | `{ who: left }` | Face left (`true`) or right. |
 | `face` | `{ who: "happy" \| "smile" \| "laugh" \| "surprised" \| "sad" }` | People: the Rive `face` enum. |

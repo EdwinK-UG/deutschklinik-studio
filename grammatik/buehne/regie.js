@@ -9,7 +9,7 @@
      say: 'e01' | { id, frame }                 a line; the narrator's board opens by itself (tafel.js)
      line: { id, pic, icon, strip, kind, who, clamp, frame }   an example sentence with its bubble (blase.js)
      bubble: { who, kind, pic, icon, strip, clamp } | false     a bubble without a line, or close it
-     place: { who: { x, d, left, show } }       put someone somewhere at once (an omitted field keeps its value)
+     place: { who: { x, d, left, show, view } } put someone somewhere at once (an omitted field keeps its value)
      walk: { who: x }   run: { who: x }         walk or run there (people and animals)
      turn: { who: left }   face: { who: 'laugh' }   calm: [who]   trig: { who: 'wave' }   (people: Rive gestures)
      cam: [x, k, seconds]                       move the camera (k stays 1: no zooming)
@@ -71,7 +71,10 @@ export function createDirector(ctx) {
         for (const [w, p] of Object.entries(v)) {
           const a = who(w); if (!a) continue;
           if (isAnimal(w)) ctx.fx.place(a, p.x ?? a.x, { d: p.d ?? a.d, left: p.left ?? a.left, show: p.show ?? true });
-          else B.place(a, p.x ?? a.x, { d: p.d ?? a.d, left: p.left ?? a.left, show: p.show ?? true });
+          else {
+            if (p.view) await B.setView(a, p.view);
+            B.place(a, p.x ?? a.x, { d: p.d ?? a.d, left: p.left ?? a.left, show: p.show ?? true });
+          }
         }
         return;
       case 'walk': case 'run':

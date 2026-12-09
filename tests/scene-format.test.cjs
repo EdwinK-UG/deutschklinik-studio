@@ -39,7 +39,7 @@ function checkSteps(steps, d, where, problems, setName = d.set) {
     if (k === 'line') { ids(v); if (v.strip) need(d.strips[v.strip], 'no strip ' + v.strip); if (v.pic) need(BILDER.has(v.pic), 'no picture ' + v.pic); if (v.icon) need(ICONS.has(v.icon), 'no icon ' + v.icon); }
     if (k === 'bubble' && v && v !== 'pop') { if (v.strip) need(d.strips[v.strip], 'no strip ' + v.strip); if (v.pic) need(BILDER.has(v.pic), 'no picture ' + v.pic); }
     if (['place', 'walk', 'run', 'turn', 'ring', 'mood'].includes(k)) for (const w of Object.keys(v)) need(who.has(w), `${k}: ${w} is neither cast nor animal`);
-    if (k === 'place') for (const p of Object.values(v)) need(typeof p.x === 'number' && Object.keys(p).every((f) => ['x', 'd', 'left', 'show'].includes(f)), 'place needs a number x and only d/left/show');
+    if (k === 'place') for (const p of Object.values(v)) need(typeof p.x === 'number' && Object.keys(p).every((f) => ['x', 'd', 'left', 'show', 'view'].includes(f)) && (!('view' in p) || ['3q', 'front', 'back'].includes(p.view)), 'place needs a number x and accepts d/left/show and a Rive view');
     if (k === 'walk' || k === 'run') for (const x of Object.values(v)) need(typeof x === 'number', k + ' needs a number');
     if (k === 'face') for (const f of Object.values(v)) need(FACES.has(f), 'unknown face ' + f);
     if (k === 'trig') for (const g of Object.values(v)) need(GESTURES.has(g), 'unknown gesture ' + g);

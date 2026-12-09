@@ -134,7 +134,7 @@ export function actButtons(root, scenes, { label, jump, reduced = false }) {
    priv: the private folder for ?local (e.g. '../../.local/scenes/k05/'), tag: the cue tag when embedded ('k05')
    keys: the figures this chapter uses, in loading order (the first is waited for before the start buttons)
    onCast(keys): put the figures that always live in the set in their places (called at every scene start) */
-export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75, minW = 3.6 }) {
+export function createStage({ set, priv, tag, keys, views = {}, onCast = () => {}, z0 = 2.75, minW = 3.6 }) {
   const S = { t: 0, paused: false, gen: 0, scene: -1, mode: 'idle', cam: { x: 0, k: 1, ty: 0 }, base: { x: 0, k: 1, ty: 0 }, close: false,
     waits: [], tweens: [], muted: false, lines: null, audio: new Map(), Z0: 100, scenes: [], hooks: [] };
   const A = {};
@@ -143,15 +143,51 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
   // (figuren.js: every download is tried again; while one the film waits for keeps failing, a box says so)
   const figuren = createFiguren({ box: $('stage'), text: { msg: T('noFig'), again: T('again'), loading: T('loading') } });
   function makeActor(key) {
-    const C = CAST[key], cv = document.createElement('canvas'); cv.width = 300; cv.height = 400; $('people').appendChild(cv);
-    const a = { key, C, cv, x: -20, d: 0, left: false, show: false, tx: null, speed: 1, run: false, r: null, vm: null, clean: false, checked: 0, sit: false, cssH: 0 };
-    a.ready = figuren.add(key, RIV_DIR + C.id + '.riv', (lib, buffer) => makeRive(lib, { buffer, canvas: cv, artboard: C.id.toUpperCase() + ' 3q' },
-      (r) => { a.r = r; a.vm = r.viewModelInstance; setB(a, 'sitting', a.sit); setB(a, 'facingLeft', a.left); })).then(() => a);
+    const C = CAST[key], drawings = {};
+    const a = { key, C, drawings, view: '3q', x: -20, d: 0, left: false, show: false, tx: null, speed: 1, run: false, sit: false,
+      get cv() { return drawings[this.view].cv; },
+      get r() { return drawings[this.view].r; },
+      get vm() { return drawings[this.view].vm; },
+      get clean() { return drawings[this.view].clean; },
+    };
+    for (const [view, scale] of Object.entries({ '3q': 1, ...views[key] })) {
+      const cv = document.createElement('canvas'); cv.width = 300; cv.height = 400; $('people').appendChild(cv);
+      if (views[key]) cv.style.transition = 'none'; // a cut swaps drawings in a single frame
+      const suffix = view === '3q' ? '' : '-' + view;
+      const job = key + suffix;
+      const drawing = drawings[view] = { cv, job, scale, r: null, vm: null, clean: false, checked: 0, cssH: 0 };
+      const ready = figuren.add(job, RIV_DIR + C.id + suffix + '.riv', (lib, buffer) =>
+        makeRive(lib, { buffer, canvas: cv, artboard: C.id.toUpperCase() + ' ' + view }, (r) => {
+          drawing.r = r; drawing.vm = r.viewModelInstance;
+          setB(a, 'sitting', a.sit); setB(a, 'facingLeft', a.left);
+        }));
+      if (view === '3q') a.ready = ready.then(() => a);
+    }
     A[key] = a; return a;
   }
-  const setB = (a, k, v) => { const p = a && a.vm && a.vm.boolean(k); if (p && p.value !== v) p.value = v; };
-  const trig = (a, k) => { const p = a && a.vm && a.vm.trigger(k); if (p) p.trigger(); };
-  const face = (a, f) => { const p = a && a.vm && a.vm.enum('face'); if (p) p.value = f; };
+  const setB = (a, k, v) => {
+    if (!a) return;
+    for (const drawing of Object.values(a.drawings)) {
+      const p = drawing.vm?.boolean(k);
+      if (p && p.value !== v) p.value = v;
+    }
+  };
+  const trig = (a, k) => { const p = a?.drawings[a.view].vm?.trigger(k); if (p) p.trigger(); };
+  const face = (a, f) => {
+    if (!a) return;
+    for (const drawing of Object.values(a.drawings)) {
+      const p = drawing.vm?.enum('face');
+      if (p) p.value = f;
+    }
+  };
+  async function setView(a, view) {
+    if (!a.drawings[view] || a.view === view) return;
+    const gen = S.gen;
+    // Get every alternate drawing ready at the first cut so a later cut can hit its narration cue.
+    const drawings = Object.values(a.drawings);
+    if (drawings.some((drawing) => !drawing.clean)) await needDrawings(drawings, () => live(gen));
+    live(gen); a.view = view;
+  }
   // The free Rive plan draws its logo screen (opaque, edge to edge) for the first moments of every file; a figure's own
   // artboard leaves the corners empty. So a figure is shown only once its canvas corner is transparent.
   const probe = document.createElement('canvas').getContext('2d', { willReadFrequently: true }); probe.canvas.width = probe.canvas.height = 2;
@@ -161,7 +197,15 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
     return corner[3] === 0 && corner[15] === 0 && body[3] > 0;
   }
   // waits until these figures are there and drawn (they never start a scene missing); a jump elsewhere stops the wait
-  async function need(...ks) { const gen = S.gen, check = () => live(gen); await figuren.wait(ks, check); while (ks.some((k) => !A[k].clean)) { await new Promise((r) => setTimeout(r, 80)); check(); } check(); }
+  async function needDrawings(drawings, check) {
+    await figuren.wait(drawings.map((drawing) => drawing.job), check);
+    while (drawings.some((drawing) => !drawing.clean)) { await new Promise((r) => setTimeout(r, 80)); check(); }
+    check();
+  }
+  function need(...ks) {
+    const gen = S.gen;
+    return needDrawings(ks.map((k) => A[k].drawings[A[k].view]), () => live(gen));
+  }
 
   async function loadLines() {
     if (LOCAL) { const r = await fetch(priv + 'lines.json', { cache: 'no-store' }); if (!r.ok) throw Error('no lines'); return r.json(); }
@@ -210,7 +254,7 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
     return until(() => a.tx === null);
   }
   function cast(...show) {           // who is in a scene: the named figures may be shown, everyone else is hidden
-    for (const a of Object.values(A)) { a.tx = null; setB(a, 'walking', false); setB(a, 'running', false); if (!show.includes(a.key)) a.show = false; }
+    for (const a of Object.values(A)) { a.view = '3q'; a.tx = null; setB(a, 'walking', false); setB(a, 'running', false); if (!show.includes(a.key)) a.show = false; }
     onCast(show);
   }
   const turn = (a, left) => { a.left = left; setB(a, 'facingLeft', left); };
@@ -227,14 +271,23 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
     const dpr = Math.min(2, devicePixelRatio || 1), now = performance.now();
     const list = Object.values(A).sort((p, q) => p.d - q.d);
     list.forEach((a, i) => {
-      if (a.r && !a.clean && now - a.checked > 150) { a.checked = now; a.clean = isClean(a); }
-      const vis = a.show && a.r && a.clean; a.cv.classList.toggle('on', vis); if (!a.r) return;
-      const f = set.foot(a.x, a.d), h = a.C.m * set.V.cam.z * f.k, w = h * 0.75;
-      a.cv.style.width = w + 'px'; a.cv.style.height = h + 'px';
-      // Rive stops drawing a canvas outside the window: until its logo screen is over, a figure waits inside the picture
-      const sx = a.clean ? f.x - w / 2 : 0, sy = a.clean ? f.y - h * a.C.g / 2048 : 0;
-      a.cv.style.transform = `translate(${sx.toFixed(1)}px, ${sy.toFixed(1)}px)`; a.cv.style.zIndex = 10 + i;
-      if (Math.abs(h - a.cssH) > a.cssH * 0.08 + 1) { a.cssH = h; a.r.resizeDrawingSurfaceToCanvas(Math.min(dpr, 2048 / h)); }
+      const f = set.foot(a.x, a.d);
+      for (const [view, drawing] of Object.entries(a.drawings)) {
+        const { cv, r } = drawing;
+        if (r && !drawing.clean && now - drawing.checked > 150) {
+          drawing.checked = now; drawing.clean = isClean(drawing);
+        }
+        cv.classList.toggle('on', !!(view === a.view && a.show && drawing.clean));
+        if (!r) continue;
+        const h = a.C.m * set.V.cam.z * f.k * drawing.scale, w = h * 0.75;
+        cv.style.width = w + 'px'; cv.style.height = h + 'px';
+        // Keep a loading Rive canvas inside the window until its logo screen is over.
+        const sx = drawing.clean ? f.x - w / 2 : 0, sy = drawing.clean ? f.y - h * a.C.g / 2048 : 0;
+        cv.style.transform = `translate(${sx.toFixed(1)}px, ${sy.toFixed(1)}px)`; cv.style.zIndex = 10 + i;
+        if (Math.abs(h - drawing.cssH) > drawing.cssH * 0.08 + 1) {
+          drawing.cssH = h; r.resizeDrawingSurfaceToCanvas(Math.min(dpr, 2048 / h));
+        }
+      }
     });
   }
   // what is on screen that explanations should not cover: every shown figure (and whatever chapters add, e.g. animals)
@@ -244,7 +297,7 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
     for (const f of occupiers) out.push(...f());
     return out;
   }
-  function bodyRect(a) { const f = set.foot(a.x, a.d), h = a.C.m * set.V.cam.z * f.k * 0.86; return { x: f.x - h * 0.2, y: f.y - h, w: h * 0.4, h }; }
+  function bodyRect(a) { const f = set.foot(a.x, a.d), h = a.C.m * set.V.cam.z * f.k * a.drawings[a.view].scale * 0.86; return { x: f.x - h * 0.2, y: f.y - h, w: h * 0.4, h }; }
 
   /* ---------- camera ---------- */
   function fitStage() {
@@ -353,7 +406,7 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
   function setPaused(p) {
     S.paused = p; $('play').textContent = p ? '▶' : '❚❚'; $('play').setAttribute('aria-label', T(p ? 'resume' : 'pause'));
     for (const au of playing) p ? au.pause() : au.play().catch(() => {});
-    for (const a of Object.values(A)) if (a.r) p ? a.r.pause() : a.r.play();
+    for (const a of Object.values(A)) for (const { r } of Object.values(a.drawings)) if (r) p ? r.pause() : r.play();
   }
 
   /* ---------- the frame ---------- */
@@ -470,7 +523,7 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
     })();
   }
 
-  const B = { S, A, set, CAST, $, need, place, walkTo, cast, turn, faceTo, sit, trig, face, setB, cam, closeUp, wide, say, caption, text, data,
+  const B = { S, A, set, CAST, $, need, place, setView, walkTo, cast, turn, faceTo, sit, trig, face, setB, cam, closeUp, wide, say, caption, text, data,
     wait, until, tween, abortAll, Abort, live, watch, setPaused, stopAudio, bodyRect, occupied, occupiers, start, onFrame, seen, tag, resetHooks, sayHooks, progress, isClean, players: PLAYERS };
   if (qs.has('debug')) window.__stage = B;            // for checking the figures from the console
   return B;

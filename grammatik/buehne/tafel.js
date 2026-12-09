@@ -41,7 +41,7 @@ export function createTafel(B, { cases = false, bubble = null } = {}) {
 
   function hide() { open = null; steps = []; pics = []; spot = null; pos = null; early = false; fk = 1; out = null; el.style.transform = ''; el.classList.remove('on'); el.replaceChildren(); }
   function show(id, board) {
-    hide(); open = id; if (bubble) bubble.hide();
+    hide(); open = id; el.dataset.line = id; if (bubble) bubble.hide();
     const text = plain((B.S.lines.lines[id] || {}).text || ''), len = Math.max(1, text.length);
     let from = 0;
     // a word's time: searched after the previous step's word; a word said only earlier counts at its first place

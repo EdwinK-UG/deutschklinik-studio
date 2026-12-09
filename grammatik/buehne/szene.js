@@ -56,7 +56,7 @@ function ensure(id, tag, before) {          // the layers every scene may need, 
   return el;
 }
 
-export function playScene({ base, set: setName, sets: more = [], cast, cases = false, feedback, langs = LANGS, hook }) {
+export function playScene({ base, set: setName, sets: more = [], cast, cases = false, feedback, langs = LANGS, hook, views }) {
   ensure('fxb', 'canvas', 'people'); ensure('fx', 'canvas', 'fg');
   for (const id of ['cards', 'wheel', 'lamps', 'merk']) ensure(id, 'div');
   // the set: its baked images (assets/scene/sets/, as the apps draw them), its own Canvas drawing until they load;
@@ -64,7 +64,7 @@ export function playScene({ base, set: setName, sets: more = [], cast, cases = f
   const made = {}, make = (n) => made[n] || (made[n] = bakeable(SETS[n]($('bg'), $('fg')), n, $('bg'), $('fg')));
   const set = multiSet(make, setName); for (const n of more) make(n);
   const TAG = base + (LANG === 'de' ? '' : '-' + LANG) + '-long';
-  const B = createStage({ set, priv: `../../.local/scenes/${TAG}/`, tag: TAG, keys: cast, minW: 4.3 });
+  const B = createStage({ set, priv: `../../.local/scenes/${TAG}/`, tag: TAG, keys: cast, views, minW: 4.3 });
   const { A, S, place, trig, face, say, wait, need } = B;
   S.zoom = false;                                          // the camera stays steady: no zooming in and out on speakers
   const fx = createFx(B);
