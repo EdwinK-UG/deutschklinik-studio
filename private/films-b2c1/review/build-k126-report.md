@@ -1,0 +1,22 @@
+# Chapter 37 film build · Opas Fotoschachtel
+
+The German and English players share ten acts and ten Mitspielen rounds. Frau Adler interviews Opa Sepp under the village tree. Individual photographs grow from his box and open onto an attic, bakery, football ground, dance floor or television. The football substitution illustrates the replacement infinitive. Moving word tiles show why the auxiliary is *haben* and where it goes in a subordinate clause. The dot animation applies to *gedurft*, *gekonnt* and *gemusst*. The recap now gives *gehört* its own example and emphasizes the retained *ö* in both languages.
+
+The standalone page is `grammatik/modalverben-perfekt/`. Both generated `lines.json` files, the original Canvas drawings, the baked pictures and props, and the Azure recordings are checked into the private branch. The staging uses the original Opa and Adler figures and the existing village set.
+
+## Changes to presentation
+
+- The opening memories show the ringing clock at three and the still clock at nine. Later pictures show the baker working beside an oven, Sepp keeping goal in 1968, the dancers and their band at ten, the departure and the dusty hat on the same hook. The TV, band and hat are shown in turn during the three participle examples.
+- The replacement infinitive appears both as a timed board change and as word tiles moving over a top-down football diagram. The auxiliary example uses a moving *bin* tile and a lit *wollen* tile.
+- On narrow screens the Präteritum model appears as a compact sentence above the Perfekt strip. The grids and recap keep the inflected examples but use shorter headings and captions. In the recap, the list of three modal participles is represented by *gemusst*. All six appear in the preceding standalone-modal section. The hat and recap photos regain their color. Practice begins with gray photos and ends with four animated color photos on a garland.
+- A few boards use an earlier literal cue to allow reading time. The introduction title appears with e02 and the situations appear with e03. The invitation chip appears with e25, where it is actually spoken. In the actual subordinate-clause board, the examples are sentence rows so the ending receives no main-clause position number.
+- The five additional practice lines are i01 (Opa invites the learner), ok1–ok3 (“Genau so.”, “Das passt.”, “Gut getroffen.”) and fin (Adler thanks the learner). They have English glosses.
+
+## Checks
+
+- Script audit. German 53 reviewed lines and English 59 reviewed lines, with five extra practice lines in each language. The audit found zero missing, added or changed reviewed lines after the approved e22 update. Every act name, spoken sequence and cue word matches. Blocking matches across languages.
+- Scene checks. All four focused scene-format tests pass. The word-placement check reports zero collisions, edge crossings or practice-restoration failures. A scratch copy with an overlapping word pair and a second camera exposed both defects. The original data compared byte-for-byte after restoration.
+- Repository tests. Root tests passed 225 with one skip and one failure from pre-existing k86 English data using the unregistered `garten` set. The worker passed 43 tests.
+- Artwork. The live-versus-baked sheet was reviewed visually. It includes all 22 Chapter 37 photographs. The visible WebP difference for each picture was below 0.1% in the comparison.
+- Recordings. All 58 German and all 64 English MP3s decoded successfully. Raw film dialogue totals about 7:23 in German and 7:52 in English. Character dialogue with identical text reuses byte-identical German recordings. The English r07 reaction required its own short German-voice recording because its edit had no sufficiently clear sentence pause in the longer recording. Useful review points are German e05, d06 and o08, and English e07, e15 and e22.
+- Mitspielen. Chromium exercised every round with a correct and an incorrect answer in both languages at 390 × 844. All wrong paths gave a reaction and held input until it finished. The second wrong choice in each three-option round also played its reaction. The subordinate clause used six empty slots and no main-clause bracket. The alternate p06 word order was accepted. Both runs reached the garland and reported zero console errors. The typed answers show general retry instructions alongside the item-specific spoken and captioned explanations.

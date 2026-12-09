@@ -10,313 +10,419 @@
  "lines": {
   "e01": {
    "who": "narrator",
-   "text": "An afternoon on the village meadow. Frau Adler is writing a little series for the village paper: what was life like back then? Today, Opa Sepp is telling his story."
+   "text": "An afternoon on the village meadow. Frau Adler is writing a little series for the village paper: what was life like back then? Today, Opa Sepp is telling his story.",
+   "audio": "audio/e01.mp3",
+   "hash": "cf038ea7adeb6821"
   },
   "d01": {
    "who": "adler",
    "text": "Sepp, du warst doch Bäcker. Wie hat das angefangen?",
-   "gloss": "Sepp, you were a baker, weren't you? How did that start?"
+   "gloss": "Sepp, you were a baker, weren't you? How did that start?",
+   "audio": "audio/d01.mp3",
+   "hash": "f366a83b7759ee1c"
   },
   "o01": {
    "who": "opa",
    "text": "Mit fünfzehn, als Lehrling. Da {v:habe} ich jeden Morgen um drei {t:aufstehen müssen}.",
-   "gloss": "At fifteen, as an apprentice. I had to get up at three every morning."
+   "gloss": "At fifteen, as an apprentice. I had to get up at three every morning.",
+   "audio": "audio/o01.mp3",
+   "hash": "f7a4564964d019de"
   },
   "d02": {
    "who": "adler",
    "text": "Jeden Morgen? Auch am Sonntag?",
-   "gloss": "Every morning? Sunday too?"
+   "gloss": "Every morning? Sunday too?",
+   "audio": "audio/d02.mp3",
+   "hash": "2e1018871424357f"
   },
   "o02": {
    "who": "opa",
    "text": "Nein, am Sonntag {v:habe} ich nicht {t:gemusst}. Da {v:habe} ich {t:ausschlafen dürfen}.",
-   "gloss": "No, on Sundays I didn't have to. I was allowed to sleep in."
+   "gloss": "No, on Sundays I didn't have to. I was allowed to sleep in.",
+   "audio": "audio/o02.mp3",
+   "hash": "43517c9fe482c309"
   },
   "e02": {
    "who": "narrator",
-   "text": "Opa is talking about the past, and he's using modal verbs in the Perfekt, like {de:müssen und dürfen}: had to, was allowed to. That's exactly what today is about."
+   "text": "Opa is talking about the past, and he's using modal verbs in the Perfekt, like {de:müssen und dürfen}: had to, was allowed to. That's exactly what today is about.",
+   "audio": "audio/e02.mp3",
+   "hash": "20fe70e27fc6b26a"
   },
   "e03": {
    "who": "narrator",
-   "text": "You'll hear this form when people talk about their childhood or their first job. Or at the office: {de:Ich habe gestern länger arbeiten müssen.} I had to work late yesterday. And in the south, in Bavaria or Austria, you'll hear it especially often."
+   "text": "You'll hear this form when people talk about their childhood or their first job. Or at the office: {de:Ich habe gestern länger arbeiten müssen.} I had to work late yesterday. And in the south, in Bavaria or Austria, you'll hear it especially often.",
+   "audio": "audio/e03.mp3",
+   "hash": "65267a0ab5705942"
   },
   "e04": {
    "who": "narrator",
-   "text": "Here's a question to think about. Once, Opa says {de:ich habe aufstehen müssen.} And once he says {de:ich habe nicht gemusst.} So why {de:aufstehen müssen} one time, and {de:nicht gemusst} the other?"
+   "text": "Here's a question to think about. Once, Opa says {de:ich habe aufstehen müssen.} And once he says {de:ich habe nicht gemusst.} So why {de:aufstehen müssen} one time, and {de:nicht gemusst} the other?",
+   "audio": "audio/e04.mp3",
+   "hash": "f882c0a15ce3143c"
   },
   "e05": {
    "who": "narrator",
-   "text": "Let's look at Opa's first sentence more closely. In the Präteritum, it's {de:Ich musste um drei aufstehen}, like English I had to get up. In the Perfekt, haben goes in position two. And at the end, there are two verbs, both in the infinitive: {de:aufstehen müssen.}"
+   "text": "Let's look at Opa's first sentence more closely. In the Präteritum, it's {de:Ich musste um drei aufstehen}, like English I had to get up. In the Perfekt, haben goes in position two. And at the end, there are two verbs, both in the infinitive: {de:aufstehen müssen.}",
+   "audio": "audio/e05.mp3",
+   "hash": "4613d104ec282135"
   },
   "e06": {
    "who": "narrator",
-   "text": "That's the pattern. First comes the verb the sentence is really about, aufstehen, to get up. That's called the main verb, {de:das Vollverb.} At the very end comes the modal verb, also in the infinitive."
+   "text": "That's the pattern. First comes the verb the sentence is really about, aufstehen, to get up. That's called the main verb, {de:das Vollverb.} At the very end comes the modal verb, also in the infinitive.",
+   "audio": "audio/e06.mp3",
+   "hash": "140be77e3f38b20a"
   },
   "e07": {
    "who": "narrator",
-   "text": "The participle isn't allowed to play here. Like in football, it gets substituted, and the infinitive comes on: {de:müssen statt gemusst.} That's why this form is called {de:der Ersatzinfinitiv}, the replacement infinitive."
+   "text": "The participle isn't allowed to play here. Like in football, it gets substituted, and the infinitive comes on: {de:müssen statt gemusst.} That's why this form is called {de:der Ersatzinfinitiv}, the replacement infinitive.",
+   "audio": "audio/e07.mp3",
+   "hash": "0091b46826e296ff"
   },
   "o03": {
    "who": "opa",
    "text": "Das ist unsere Mannschaft. Ich {v:habe} immer im Sturm {t:spielen wollen}. Aber ich {v:habe} im Tor {t:stehen müssen}.",
-   "gloss": "That's our team. I always wanted to play up front. But I had to stand in goal."
+   "gloss": "That's our team. I always wanted to play up front. But I had to stand in goal.",
+   "audio": "audio/o03.mp3",
+   "hash": "b678466594ae0bbd"
   },
   "d03": {
    "who": "adler",
    "text": "Und? {v:Hast} du gut {t:halten können}?",
-   "gloss": "And? Were you any good at saving?"
+   "gloss": "And? Were you any good at saving?",
+   "audio": "audio/d03.mp3",
+   "hash": "734a92009ce53118"
   },
   "o04": {
    "who": "opa",
    "text": "Na ja. Einmal {v:habe} ich sogar im Endspiel {t:mitspielen dürfen}.",
-   "gloss": "Well. Once I was even allowed to play in the final."
+   "gloss": "Well. Once I was even allowed to play in the final.",
+   "audio": "audio/o04.mp3",
+   "hash": "6d2f6d504d36a28f"
   },
   "e08": {
    "who": "narrator",
-   "text": "It works like that with all the modal verbs: {de:spielen wollen, halten können, mitspielen dürfen.} And with sollen: on Saturdays, Opa was supposed to help out in the shop as well: {de:Er hat im Laden aushelfen sollen.}"
+   "text": "It works like that with all the modal verbs: {de:spielen wollen, halten können, mitspielen dürfen.} And with sollen: on Saturdays, Opa was supposed to help out in the shop as well: {de:Er hat im Laden aushelfen sollen.}",
+   "audio": "audio/e08.mp3",
+   "hash": "f9ba1eec02658947"
   },
   "e09": {
    "who": "narrator",
-   "text": "Whichever modal verb you take: haben goes in position two, and two infinitives go at the end. And the modal verb always gets the very last place. English has nothing like this. It just says had to, wanted to, was allowed to."
+   "text": "Whichever modal verb you take: haben goes in position two, and two infinitives go at the end. And the modal verb always gets the very last place. English has nothing like this. It just says had to, wanted to, was allowed to.",
+   "audio": "audio/e09.mp3",
+   "hash": "8435e518a3d04d64"
   },
   "o05": {
    "who": "opa",
    "text": "Und das war die Kirchweih. Ich {v:habe} noch lange {t:bleiben wollen}. Aber um zehn {v:habe} ich nach Hause {t:gehen müssen}.",
-   "gloss": "And that was the village fair. I wanted to stay for ages. But at ten, I had to go home."
+   "gloss": "And that was the village fair. I wanted to stay for ages. But at ten, I had to go home.",
+   "audio": "audio/o05.mp3",
+   "hash": "f2371b2784f20b0e"
   },
   "e10": {
    "who": "narrator",
-   "text": "Did you hear the helper verb? Bleiben and gehen normally form the Perfekt with sein: {de:Ich bin geblieben, ich bin gegangen.} But with a modal verb, it's always haben: {de:Ich habe bleiben wollen.}"
+   "text": "Did you hear the helper verb? Bleiben and gehen normally form the Perfekt with sein: {de:Ich bin geblieben, ich bin gegangen.} But with a modal verb, it's always haben: {de:Ich habe bleiben wollen.}",
+   "audio": "audio/e10.mp3",
+   "hash": "756c2a7f696eba1e"
   },
   "e11": {
    "who": "narrator",
-   "text": "Why? Because the modal verb stands at the end, and modal verbs always form the Perfekt with haben. The main verb has no say here, even if it normally takes sein."
+   "text": "Why? Because the modal verb stands at the end, and modal verbs always form the Perfekt with haben. The main verb has no say here, even if it normally takes sein.",
+   "audio": "audio/e11.mp3",
+   "hash": "0e01041c8c834260"
   },
   "d04": {
    "who": "adler",
    "text": "Und was {v:möchtest} du heute noch, Sepp?",
-   "gloss": "And what would you still like today, Sepp?"
+   "gloss": "And what would you still like today, Sepp?",
+   "audio": "audio/d04.mp3",
+   "hash": "af589b114e245b91"
   },
   "o06": {
    "who": "opa",
    "text": "Heute? Ein Stück Kuchen. Damals {v:wollte} ich die ganze Welt sehen.",
-   "gloss": "Today? A piece of cake. Back then, I wanted to see the whole world."
+   "gloss": "Today? A piece of cake. Back then, I wanted to see the whole world.",
+   "audio": "audio/o06.mp3",
+   "hash": "e792ef944949cd38"
   },
   "e12": {
    "who": "narrator",
-   "text": "The form {de:ich möchte}, I'd like, has no past of its own. For a wish from the past, you use wollen: {de:Damals wollte ich die Welt sehen.} Or in the Perfekt: {de:Damals habe ich die Welt sehen wollen.}"
+   "text": "The form {de:ich möchte}, I'd like, has no past of its own. For a wish from the past, you use wollen: {de:Damals wollte ich die Welt sehen.} Or in the Perfekt: {de:Damals habe ich die Welt sehen wollen.}",
+   "audio": "audio/e12.mp3",
+   "hash": "d7626b69c218f513"
   },
   "e13": {
    "who": "narrator",
-   "text": "Now for our question from the start. Opa says: {de:Am Sonntag habe ich nicht gemusst.} Here, there's no second verb. Then the modal verb behaves like a main verb, and it gets a normal participle."
+   "text": "Now for our question from the start. Opa says: {de:Am Sonntag habe ich nicht gemusst.} Here, there's no second verb. Then the modal verb behaves like a main verb, and it gets a normal participle.",
+   "audio": "audio/e13.mp3",
+   "hash": "2a6698e7f1b862ad"
   },
   "d05": {
    "who": "adler",
    "text": "Hast du damals auch tanzen gelernt?",
-   "gloss": "Did you learn to dance back then too?"
+   "gloss": "Did you learn to dance back then too?",
+   "audio": "audio/d05.mp3",
+   "hash": "a19ffba5af99f3db"
   },
   "o07": {
    "who": "opa",
    "text": "Tanzen? Das {v:habe} ich nie richtig {t:gekonnt}. Aber die Anni {v:habe} ich sehr {t:gemocht}.",
-   "gloss": "Dancing? I was never really any good at it. But I liked Anni a lot."
+   "gloss": "Dancing? I was never really any good at it. But I liked Anni a lot.",
+   "audio": "audio/o07.mp3",
+   "hash": "959e5be4aef79b04"
   },
   "e14": {
    "who": "narrator",
-   "text": "The participle goes like this: ge, then the stem, then t. And without an umlaut: {de:gekonnt, gemusst, gedurft.} Often there's {de:das oder es}, or a noun, in the sentence: {de:Das habe ich nie gewollt.}"
+   "text": "The participle goes like this: ge, then the stem, then t. And without an umlaut: {de:gekonnt, gemusst, gedurft.} Often there's {de:das oder es}, or a noun, in the sentence: {de:Das habe ich nie gewollt.}",
+   "audio": "audio/e14.mp3",
+   "hash": "1b81aa2b82c8239d"
   },
   "o08": {
    "who": "opa",
    "text": "Und meinen Hut {v:habe} ich an dem Abend im Gasthaus {t:gelassen}. Der hängt da heute noch.",
-   "gloss": "And that evening, I left my hat at the inn. It's still hanging there today."
+   "gloss": "And that evening, I left my hat at the inn. It's still hanging there today.",
+   "audio": "audio/o08.mp3",
+   "hash": "69293ad3f64907eb"
   },
   "e15": {
    "who": "narrator",
-   "text": "{de:Sehen, hören und lassen} do the same when they stand alone: {de:gesehen, gehört, gelassen.} With a second verb, they behave like the modal verbs. That comes later, at C1 level."
+   "text": "{de:Sehen, hören und lassen} do the same when they stand alone: {de:gesehen, gehört, gelassen.} With a second verb, they behave like the modal verbs. That comes later, at C1 level.",
+   "audio": "audio/e15.mp3",
+   "hash": "13c175af6daa11b6"
   },
   "d06": {
    "who": "adler",
    "text": "Als Lehrling {v:musste} Sepp jeden Morgen um drei {t:aufstehen}. Nur am Sonntag {v:durfte} er {t:ausschlafen}.",
-   "gloss": "As an apprentice, Sepp had to get up at three every morning. Only on Sundays was he allowed to sleep in."
+   "gloss": "As an apprentice, Sepp had to get up at three every morning. Only on Sundays was he allowed to sleep in.",
+   "audio": "audio/d06.mp3",
+   "hash": "dd1f929dba897846"
   },
   "e16": {
    "who": "narrator",
-   "text": "Frau Adler writes it differently from the way Opa told it. She uses the Präteritum. With modal verbs, that's the usual form, in writing and in conversation too. {de:Ich musste lange warten} sounds more natural than {de:Ich habe lange warten müssen.} Good news for English speakers: it's just like I had to wait."
+   "text": "Frau Adler writes it differently from the way Opa told it. She uses the Präteritum. With modal verbs, that's the usual form, in writing and in conversation too. {de:Ich musste lange warten} sounds more natural than {de:Ich habe lange warten müssen.} Good news for English speakers: it's just like I had to wait.",
+   "audio": "audio/e16.mp3",
+   "hash": "c33d1897aeac0a98"
   },
   "o09": {
    "who": "opa",
    "text": "Bei uns sagt man das aber so!",
-   "gloss": "But that's how we say it round here!"
+   "gloss": "But that's how we say it round here!",
+   "audio": "audio/o09.mp3",
+   "hash": "6dfabd500610a5e1"
   },
   "e17": {
    "who": "narrator",
-   "text": "True, Opa's Perfekt is correct too. In the south, it's completely normal. It would just sound a bit heavy in a written text."
+   "text": "True, Opa's Perfekt is correct too. In the south, it's completely normal. It would just sound a bit heavy in a written text.",
+   "audio": "audio/e17.mp3",
+   "hash": "8b0dd06cad3aaf5c"
   },
   "e18": {
    "who": "narrator",
-   "text": "In a subordinate clause, the Perfekt gets complicated. Haben doesn't go at the end, but before the two infinitives: {de:weil ich habe aufstehen müssen.} In the Präteritum, it's simpler: {de:weil ich aufstehen musste.} The modal verb just goes at the end, as usual."
+   "text": "In a subordinate clause, the Perfekt gets complicated. Haben doesn't go at the end, but before the two infinitives: {de:weil ich habe aufstehen müssen.} In the Präteritum, it's simpler: {de:weil ich aufstehen musste.} The modal verb just goes at the end, as usual.",
+   "audio": "audio/e18.mp3",
+   "hash": "359503e747a6a623"
   },
   "d07": {
    "who": "adler",
    "text": "Also: Du bist noch bleiben wollen, aber du hast nach Hause gehen gemusst.",
-   "gloss": "So: you wanted to stay, but you had to go home."
+   "gloss": "So: you wanted to stay, but you had to go home.",
+   "audio": "audio/d07.mp3",
+   "hash": "f12f74ccbd09c2ba"
   },
   "o10": {
    "who": "opa",
    "text": "Fast. Ich {v:habe} {t:bleiben wollen}, und ich {v:habe} {t:gehen müssen}.",
-   "gloss": "Almost. I wanted to stay, and I had to go."
+   "gloss": "Almost. I wanted to stay, and I had to go.",
+   "audio": "audio/o10.mp3",
+   "hash": "9ce0824c65252b7d"
   },
   "e19": {
    "who": "narrator",
-   "text": "Two classics in one sentence. With a modal verb, you always take haben. And with a second verb, it's not {de:gehen gemusst}, but {de:gehen müssen.} And the other way round: with no second verb, you need the participle. So: {de:Das habe ich nicht gekonnt.} Not {de:Das habe ich nicht können.}"
+   "text": "Two classics in one sentence. With a modal verb, you always take haben. And with a second verb, it's not {de:gehen gemusst}, but {de:gehen müssen.} And the other way round: with no second verb, you need the participle. So: {de:Das habe ich nicht gekonnt.} Not {de:Das habe ich nicht können.}",
+   "audio": "audio/e19.mp3",
+   "hash": "e04048a083f19409"
   },
   "e20": {
    "who": "narrator",
-   "text": "Two more mistakes come up a lot. Some people say {de:Er hat Brezeln geformt können.} But both verbs at the end are infinitives: {de:Er hat Brezeln formen können.} And in a subordinate clause in the Präteritum, the modal verb goes at the end: {de:weil er aufstehen musste.}"
+   "text": "Two more mistakes come up a lot. Some people say {de:Er hat Brezeln geformt können.} But both verbs at the end are infinitives: {de:Er hat Brezeln formen können.} And in a subordinate clause in the Präteritum, the modal verb goes at the end: {de:weil er aufstehen musste.}",
+   "audio": "audio/e20.mp3",
+   "hash": "c0e76ab4a08f5893"
   },
   "e21": {
    "who": "narrator",
-   "text": "Here's a little rhyme: {de:Zweites Verb dabei, dann hat das ge frei.} If there's a second verb, the ge gets the day off. When the modal verb stands on its own, the ge plays again: {de:gekonnt, gemusst, gedurft.}"
+   "text": "Here's a little rhyme: {de:Zweites Verb dabei, dann hat das ge frei.} If there's a second verb, the ge gets the day off. When the modal verb stands on its own, the ge plays again: {de:gekonnt, gemusst, gedurft.}",
+   "audio": "audio/e21.mp3",
+   "hash": "123dafddc581f954"
   },
   "e22": {
    "who": "narrator",
-   "text": "Let's sum up. One: with a second verb, there are two infinitives at the end: {de:Ich habe warten müssen.} Two: the helper verb is always haben, and for {de:ich möchte}, you use wollen. Three: with no second verb, modal verbs take a normal participle without an umlaut. {de:Sehen, hören und lassen} also take their regular participles. In {de:ich habe gehört}, gehört keeps its ö. And four: in everyday life, people usually just say {de:Ich musste warten.}"
+   "text": "Let's sum up. One: with a second verb, there are two infinitives at the end: {de:Ich habe warten müssen.} Two: the helper verb is always haben, and for {de:ich möchte}, you use wollen. Three: with no second verb, modal verbs take a normal participle without an umlaut. {de:Sehen, hören und lassen} also take their regular participles. In {de:ich habe gehört}, gehört keeps its ö. And four: in everyday life, people usually just say {de:Ich musste warten.}",
+   "audio": "audio/e22.mp3",
+   "hash": "8365faf120ab598e"
   },
   "o11": {
    "who": "opa",
    "text": "Elfmeter! Für nichts! Was {v:hat} das denn {t:gesollt}?",
-   "gloss": "A penalty! For nothing! What was that all about?"
+   "gloss": "A penalty! For nothing! What was that all about?",
+   "audio": "audio/o11.mp3",
+   "hash": "a275d45b4f1e86d0"
   },
   "e23": {
    "who": "narrator",
-   "text": "A bonus tip. {de:Was soll das?} is what you say when you find something pointless and you're annoyed. Something like: what's that supposed to mean? About something in the past, it's {de:Was hat das denn gesollt?} No second verb, so it's the participle. And Opa is still annoyed about it, after almost sixty years."
+   "text": "A bonus tip. {de:Was soll das?} is what you say when you find something pointless and you're annoyed. Something like: what's that supposed to mean? About something in the past, it's {de:Was hat das denn gesollt?} No second verb, so it's the participle. And Opa is still annoyed about it, after almost sixty years.",
+   "audio": "audio/e23.mp3",
+   "hash": "e398d4d4e9f90cf6"
   },
   "e24": {
    "who": "narrator",
-   "text": "Under {de:Üben}, the practice part, there are exercises where you put sentences into the Perfekt and decide: two infinitives, or a participle? {de:Neu}, that's new, clears an exercise so you can try it again. And under {de:Sprechen}, the speaking part, you say out loud: {de:Ich habe lange auf den Bus warten müssen.}"
+   "text": "Under {de:Üben}, the practice part, there are exercises where you put sentences into the Perfekt and decide: two infinitives, or a participle? {de:Neu}, that's new, clears an exercise so you can try it again. And under {de:Sprechen}, the speaking part, you say out loud: {de:Ich habe lange auf den Bus warten müssen.}",
+   "audio": "audio/e24.mp3",
+   "hash": "812623e3e7bc3b9d"
   },
   "e25": {
    "who": "narrator",
-   "text": "But first, tap Play along. There are still a few photos in Opa's box. Your sentences will bring them to life."
+   "text": "But first, tap Play along. There are still a few photos in Opa's box. Your sentences will bring them to life.",
+   "audio": "audio/e25.mp3",
+   "hash": "19c932595b0e9730"
   },
   "r01": {
    "who": "opa",
    "text": "Da steht noch ein zweites Verb, formen.",
-   "gloss": "There's a second verb there, formen."
+   "gloss": "There's a second verb there, formen.",
+   "audio": "audio/r01.mp3",
+   "hash": "e9aeab0cef23c44f"
   },
   "r01b": {
    "who": "narrator",
-   "text": "Then the participle gets substituted: {de:formen müssen.}"
+   "text": "Then the participle gets substituted: {de:formen müssen.}",
+   "audio": "audio/r01b.mp3",
+   "hash": "e6e3b629513594fd"
   },
   "r02": {
    "who": "adler",
    "text": "Hier steht kein zweites Verb, nur das.",
-   "gloss": "There's no second verb here, just das."
+   "gloss": "There's no second verb here, just das.",
+   "audio": "audio/r02.mp3",
+   "hash": "b3dde07b1ff0cde9"
   },
   "r02b": {
    "who": "narrator",
-   "text": "Then it's a normal participle, without an umlaut: {de:nie gekonnt.}"
+   "text": "Then it's a normal participle, without an umlaut: {de:nie gekonnt.}",
+   "audio": "audio/r02b.mp3",
+   "hash": "f31b7d52e00a0338"
   },
   "r03": {
    "who": "narrator",
-   "text": "Habe goes in position two. At the end, first the main verb, and last of all the modal verb: {de:schlafen dürfen.}"
+   "text": "Habe goes in position two. At the end, first the main verb, and last of all the modal verb: {de:schlafen dürfen.}",
+   "audio": "audio/r03.mp3",
+   "hash": "2f098cfb6cd37f1d"
   },
   "r04": {
    "who": "opa",
    "text": "Hier steht das Modalverb am Ende.",
-   "gloss": "The modal verb is at the end here."
+   "gloss": "The modal verb is at the end here.",
+   "audio": "audio/r04.mp3",
+   "hash": "a03697cef0c645bf"
   },
   "r04b": {
    "who": "narrator",
-   "text": "Bleiben normally takes sein, but with a modal verb it's always haben: {de:Ich habe bleiben wollen.}"
+   "text": "Bleiben normally takes sein, but with a modal verb it's always haben: {de:Ich habe bleiben wollen.}",
+   "audio": "audio/r04b.mp3",
+   "hash": "6e4c795786c02fdd"
   },
   "r05": {
    "who": "narrator",
-   "text": "{de:Ich möchte} has no past, so you use wollen: {de:ich wollte.} And {de:ich mochte} is something else. It means I liked."
+   "text": "{de:Ich möchte} has no past, so you use wollen: {de:ich wollte.} And {de:ich mochte} is something else. It means I liked.",
+   "audio": "audio/r05.mp3",
+   "hash": "7d57668c203ca070"
   },
   "r06": {
    "who": "opa",
    "text": "Es gibt ein zweites Verb, verraten.",
-   "gloss": "There's a second verb, verraten."
+   "gloss": "There's a second verb, verraten.",
+   "audio": "audio/r06.mp3",
+   "hash": "c34470ad8d3c086e"
   },
   "r06b": {
    "who": "narrator",
-   "text": "So it's hat in position two, and two infinitives at the end: {de:verraten wollen.}"
+   "text": "So it's hat in position two, and two infinitives at the end: {de:verraten wollen.}",
+   "audio": "audio/r06b.mp3",
+   "hash": "8cbc4c61a427a170"
   },
   "r07": {
    "who": "adler",
    "text": "Hier gibt es kein zweites Verb.",
-   "gloss": "There's no second verb here."
+   "gloss": "There's no second verb here.",
+   "audio": "audio/r07.mp3",
+   "hash": "a5b1e4a4ec5c96e3"
   },
   "r07b": {
    "who": "narrator",
-   "text": "The verb stands alone, so it takes the normal participle: {de:sofort gemocht.}"
+   "text": "The verb stands alone, so it takes the normal participle: {de:sofort gemocht.}",
+   "audio": "audio/r07b.mp3",
+   "hash": "bb50df27d97a330c"
   },
   "r08": {
    "who": "narrator",
-   "text": "Here, sehen stands alone, with no second verb. So it gets its normal participle: {de:im Fernsehen gesehen.}"
+   "text": "Here, sehen stands alone, with no second verb. So it gets its normal participle: {de:im Fernsehen gesehen.}",
+   "audio": "audio/r08.mp3",
+   "hash": "b3a84ceebf0f99f9"
   },
   "r09": {
    "who": "narrator",
-   "text": "In a subordinate clause, the conjugated verb goes at the end. So first the infinitive, then the modal verb: {de:aufstehen musste.}"
+   "text": "In a subordinate clause, the conjugated verb goes at the end. So first the infinitive, then the modal verb: {de:aufstehen musste.}",
+   "audio": "audio/r09.mp3",
+   "hash": "7f82c188eae47f4b"
   },
   "r10": {
    "who": "adler",
    "text": "Richtig ist beides.",
-   "gloss": "Both are correct."
+   "gloss": "Both are correct.",
+   "audio": "audio/r10.mp3",
+   "hash": "a49c760157bc7a93"
   },
   "r10b": {
    "who": "narrator",
-   "text": "But with modal verbs, people usually take the Präteritum, especially in writing: {de:er durfte.}"
+   "text": "But with modal verbs, people usually take the Präteritum, especially in writing: {de:er durfte.}",
+   "audio": "audio/r10b.mp3",
+   "hash": "5af593d2c19b95b8"
   },
   "i01": {
    "who": "opa",
    "text": "Ein paar Fotos fehlen noch. Ziehst du eins aus der Schachtel?",
-   "gloss": "There are a few photos left. Will you pull one out of the box?"
+   "gloss": "There are a few photos left. Will you pull one out of the box?",
+   "audio": "audio/i01.mp3",
+   "hash": "835d4689fd720fb7"
   },
   "ok1": {
    "who": "opa",
    "text": "Genau so.",
-   "gloss": "Just like that."
+   "gloss": "Just like that.",
+   "audio": "audio/ok1.mp3",
+   "hash": "287b7f4c5ce4d42f"
   },
   "ok2": {
    "who": "adler",
    "text": "Das passt.",
-   "gloss": "That fits."
+   "gloss": "That fits.",
+   "audio": "audio/ok2.mp3",
+   "hash": "df50327c713f8034"
   },
   "ok3": {
    "who": "opa",
    "text": "Gut getroffen.",
-   "gloss": "You got it."
+   "gloss": "You got it.",
+   "audio": "audio/ok3.mp3",
+   "hash": "710f007af3338778"
   },
   "fin": {
    "who": "adler",
    "text": "Jetzt leuchten alle Fotos. Danke fürs Mitspielen.",
-   "gloss": "All the photos are glowing now. Thanks for playing along."
+   "gloss": "All the photos are glowing now. Thanks for playing along.",
+   "audio": "audio/fin.mp3",
+   "hash": "ba4effce8da76038"
   }
  },
  "strips": {
-  "simple": [
-   [
-    "Ich",
-    "n",
-    "subject"
-   ],
-   [
-    "{v:musste}",
-    "v",
-    "verb"
-   ],
-   [
-    "um drei",
-    "x",
-    "when"
-   ],
-   [
-    "{t:aufstehen}.",
-    "t",
-    "end"
-   ]
-  ],
   "perfect": [
    [
     "Ich",
@@ -423,12 +529,17 @@
   "e05": {
    "items": [
     {
-     "strip": "simple",
-     "at": "Präteritum"
+     "rows": [
+      {
+       "c": [
+        "Ich {v:musste} um drei {t:aufstehen}."
+       ],
+       "at": "Präteritum"
+      }
+     ]
     },
     {
      "strip": "perfect",
-     "at": "Perfekt",
      "steps": [
       {
        "at": "position two",
@@ -446,14 +557,15 @@
    ]
   },
   "e06": {
-   "title": "Bauplan · the pattern",
+   "title": "The pattern",
    "items": [
     {
      "rows": [
       {
        "c": [
         "{v:haben} … {t:aufstehen} {e:müssen}"
-       ]
+       ],
+       "cls": "modal-tense-row"
       },
       {
        "c": [
@@ -465,7 +577,7 @@
       {
        "c": [
         "{e:müssen}",
-        "modal verb at the end"
+        "modal verb last"
        ],
        "at": "very end"
       }
@@ -510,28 +622,32 @@
         "wollte spielen",
         "{v:habe} {t:spielen} {e:wollen}"
        ],
-       "at": "spielen wollen"
+       "at": "spielen wollen",
+       "cls": "modal-tense-row"
       },
       {
        "c": [
         "konnte halten",
         "{v:hast} {t:halten} {e:können}"
        ],
-       "at": "halten können"
+       "at": "halten können",
+       "cls": "modal-tense-row"
       },
       {
        "c": [
         "durfte mitspielen",
         "{v:habe} {t:mitspielen} {e:dürfen}"
        ],
-       "at": "mitspielen dürfen"
+       "at": "mitspielen dürfen",
+       "cls": "modal-tense-row"
       },
       {
        "c": [
         "sollte aushelfen",
         "{v:hat} {t:aushelfen} {e:sollen}"
        ],
-       "at": "sollen"
+       "at": "sollen",
+       "cls": "modal-tense-row"
       }
      ]
     }
@@ -645,41 +761,23 @@
   "e14": {
    "items": [
     {
-     "chips": [
+     "rows": [
       {
-       "t": "ge + Stamm + t",
+       "c": [
+        "ge + Stamm + t"
+       ],
        "at": "participle"
-      }
-     ]
-    },
-    {
-     "chips": [
+      },
       {
-       "t": "{t:gekonnt}",
+       "c": [
+        "{t:gekonnt} · {t:gemusst} · {t:gedurft}"
+       ],
        "at": "gekonnt"
       },
       {
-       "t": "{t:gemusst}",
-       "at": "gemusst"
-      },
-      {
-       "t": "{t:gedurft}",
-       "at": "gedurft"
-      }
-     ]
-    },
-    {
-     "chips": [
-      {
-       "t": "{t:gewollt}",
-       "at": "gedurft"
-      },
-      {
-       "t": "{t:gesollt}",
-       "at": "gedurft"
-      },
-      {
-       "t": "{t:gemocht}",
+       "c": [
+        "{t:gewollt} · {t:gesollt} · {t:gemocht}"
+       ],
        "at": "gedurft"
       }
      ]
@@ -862,42 +960,48 @@
         "1",
         "{v:haben} … {t:warten} {e:müssen}"
        ],
-       "at": "One"
+       "at": "One",
+       "cls": "modal-tense-row"
       },
       {
        "c": [
         "2",
         "always haben · möchte → wollen"
        ],
-       "at": "Two"
+       "at": "Two",
+       "cls": "modal-tense-row"
       },
       {
        "c": [
         "3",
-        "Modal alone, no umlaut: {t:gekonnt} · {t:gemusst} · {t:gedurft}"
+        "Modal alone: no umlaut · {t:gemusst}"
        ],
-       "at": "Three"
+       "at": "Three",
+       "cls": "modal-tense-row"
       },
       {
        "c": [
         "",
         "{t:gesehen} · geh{e:ö}rt · {t:gelassen}"
        ],
-       "at": "Sehen, hören"
+       "at": "Sehen, hören",
+       "cls": "modal-tense-row"
       },
       {
        "c": [
         "",
-        "Keeps its {e:ö}."
+        "gehört keeps its {e:ö}"
        ],
-       "at": "gehört keeps"
+       "at": "gehört keeps",
+       "cls": "modal-tense-row"
       },
       {
        "c": [
         "4",
-        "usually Präteritum: Ich {v:musste} {t:warten}."
+        "Präteritum: Ich {v:musste} {t:warten}."
        ],
-       "at": "four"
+       "at": "four",
+       "cls": "modal-tense-row"
       }
      ]
     }
@@ -2662,9 +2766,9 @@
         "pic": "fotowerktag",
         "tone": "sepia",
         "x": -1.02,
-        "y": 1.48,
+        "y": 1.04,
         "d": 0.16,
-        "s": 1.45
+        "s": 1.26
        }
       }
      },
@@ -2851,6 +2955,15 @@
       }
      },
      {
+      "move": {
+       "memory": {
+        "y": 1.04,
+        "s": 1.26,
+        "dur": 0.45
+       }
+      }
+     },
+     {
       "cues": [
        [
         "on Saturdays",
@@ -2970,6 +3083,15 @@
      }
     ],
     [
+     {
+      "move": {
+       "memory": {
+        "y": 1.04,
+        "s": 1.26,
+        "dur": 0.45
+       }
+      }
+     },
      {
       "say": "e10"
      }
@@ -3127,15 +3249,41 @@
     [
      {
       "prop": {
-       "memory": {
-        "pic": "fotoreise",
-        "tone": "sepia",
-        "x": -1.02,
-        "y": 1.48,
-        "d": 0.16,
-        "s": 1.45
+       "cake": {
+        "thing": "kuchen",
+        "x": -1.03,
+        "y": 0.86,
+        "d": 0.2,
+        "s": 1.3
        }
       }
+     },
+     {
+      "cues": [
+       [
+        "Damals",
+        {
+         "prop": {
+          "cake": null
+         }
+        }
+       ],
+       [
+        "Damals",
+        {
+         "prop": {
+          "memory": {
+           "pic": "fotoreise",
+           "tone": "sepia",
+           "x": -1.02,
+           "y": 1.48,
+           "d": 0.16,
+           "s": 1.45
+          }
+         }
+        }
+       ]
+      ]
      },
      {
       "say": "o06"

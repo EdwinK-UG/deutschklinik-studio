@@ -51,7 +51,7 @@ const [PW,PH]=(process.argv[2]||'390x844').split('x').map(Number),SHOTS=process.
       }
       report[lang].wrong.push({src:p.src,locked:true,reactions:seen});
      }
-     
+
      await answer(p,true);await until(`window.__szene.PR.P.asked>${i}`);if(!wrongPass&&p.src==='p09'&&await ev("!!document.querySelector('#strip .sb-clamp.on')"))throw Error(p.src+' shows a bracket');if(!wrongPass){await sleep(900/ +SPEED);await snap(p.src+'-2filled');}
      if(!wrongPass){await until("window.__seen.slice("+seenAt+").some(id=>['ok1','ok2','ok3'].includes(id))");await snap(p.src+'-3right');report[lang].right.push({src:p.src,reaction:true});}
     }
