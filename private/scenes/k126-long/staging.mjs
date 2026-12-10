@@ -12,7 +12,18 @@ const prop = (value) => ({ prop: value });
 const move = (value) => ({ move: value });
 const wait = (seconds) => ({ wait: seconds });
 const sound = (sfx) => ({ sfx });
-const cue = (...groups) => ({ cues: groups.flatMap(([word, ...steps]) => steps.flat().map((step) => [word, step])) });
+function cue(...groups) {
+  return { cues: groups.map(([word, ...steps]) => {
+    // The narration word starts the group. Relative offsets sequence its moves without holding up the voice.
+    let offset = 0;
+    const sequence = [];
+    for (const step of steps.flat()) {
+      if (step.wait != null) offset += step.wait;
+      else sequence.push([offset, step]);
+    }
+    return [word, sequence.length === 1 && sequence[0][0] === 0 ? sequence[0][1] : { cues: sequence }];
+  }) };
+}
 const photo = (pic, tone = 'sepia', over = {}) => ({ pic, tone, ...PHOTO, s: 1.45, ...over });
 const tile = (word, x, y, over = {}) => ({ word, x, y, d: 0.22, s: 0.88, look: 'wood', rot: 0, ...over });
 const matt = (thing, on, x, y, s) => ({ thing, on, x, y, s, d: 0.03 });
@@ -54,11 +65,11 @@ function substituteModal() {
 function dropDots() {
   return [
     prop({ modalOne: tile('gekonnt', -1.72, 1.48), modalTwo: tile('gemusst', -0.65, 1.48),
-      modalThree: tile('gedurft', -1.15, 0.98), seeds: { thing: 'umlautpunkte', x: -1.15, y: 1.17, d: 0.25 } }),
+      modalThree: tile('gedurft', -1.15, 0.98), seeds: { thing: 'umlautpunkte', x: -1.15, y: 1.17, d: 0.25, s: 1.65 } }),
     move({ seeds: { x: -0.36, y: 0.36, rot: 4.8, alpha: 0.4, dur: 0.9, arc: 0.26 } }),
     wait(0.95), clear('seeds'),
-    prop({ seeds: { thing: 'umlautpunkte', x: -1.70, y: 1.67, d: 0.25 },
-      moreSeeds: { thing: 'umlautpunkte', x: -0.67, y: 1.67, d: 0.25 } }),
+    prop({ seeds: { thing: 'umlautpunkte', x: -1.70, y: 1.67, d: 0.25, s: 1.65 },
+      moreSeeds: { thing: 'umlautpunkte', x: -0.67, y: 1.67, d: 0.25, s: 1.65 } }),
     move({ seeds: { x: -1.81, y: 0.62, rot: -4.4, alpha: 0.6, dur: 0.88, arc: 0.25 },
       moreSeeds: { x: -0.29, y: 0.45, rot: 5, alpha: 0.4, dur: 0.98, arc: 0.31 } }),
     wait(1), clear('seeds', 'moreSeeds'), sound('tick'),

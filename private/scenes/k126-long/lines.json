@@ -2752,60 +2752,61 @@
        [
         "ausgewechselt",
         {
-         "move": {
-          "outgoing": {
-           "x": -1.95,
-           "y": 0.95,
-           "alpha": 0,
-           "rot": -0.22,
-           "dur": 0.65,
-           "arc": 0.13
-          }
-         }
-        }
-       ],
-       [
-        "ausgewechselt",
-        {
-         "wait": 0.67
-        }
-       ],
-       [
-        "ausgewechselt",
-        {
-         "prop": {
-          "incoming": {
-           "word": "{e:müssen}",
-           "x": -0.48,
-           "y": 0.98,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0,
-           "glow": 1,
-           "alpha": 0
-          }
-         }
-        }
-       ],
-       [
-        "ausgewechselt",
-        {
-         "move": {
-          "incoming": {
-           "x": -0.85,
-           "y": 1.38,
-           "alpha": 1,
-           "dur": 0.64,
-           "arc": 0.18
-          }
-         }
-        }
-       ],
-       [
-        "ausgewechselt",
-        {
-         "sfx": "click"
+         "cues": [
+          [
+           0,
+           {
+            "move": {
+             "outgoing": {
+              "x": -1.95,
+              "y": 0.95,
+              "alpha": 0,
+              "rot": -0.22,
+              "dur": 0.65,
+              "arc": 0.13
+             }
+            }
+           }
+          ],
+          [
+           0.67,
+           {
+            "prop": {
+             "incoming": {
+              "word": "{e:müssen}",
+              "x": -0.48,
+              "y": 0.98,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0,
+              "glow": 1,
+              "alpha": 0
+             }
+            }
+           }
+          ],
+          [
+           0.67,
+           {
+            "move": {
+             "incoming": {
+              "x": -0.85,
+              "y": 1.38,
+              "alpha": 1,
+              "dur": 0.64,
+              "arc": 0.18
+             }
+            }
+           }
+          ],
+          [
+           0.67,
+           {
+            "sfx": "click"
+           }
+          ]
+         ]
         }
        ]
       ]
@@ -3050,125 +3051,120 @@
        [
         "immer mit haben",
         {
-         "prop": {
-          "helper": {
-           "word": "{e:bin}",
-           "x": -2.64,
-           "y": 1.78,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0
-          },
-          "modal": {
-           "word": "{e:wollen}",
-           "x": -0.69,
-           "y": 1.78,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0,
-           "glow": 1
-          },
-          "main": {
-           "word": "bleiben",
-           "x": -1.68,
-           "y": 1.78,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0
-          }
-         }
-        }
-       ],
-       [
-        "immer mit haben",
-        {
-         "move": {
-          "helper": {
-           "y": 2.07,
-           "dur": 0.46,
-           "arc": 0.1
-          },
-          "modal": {
-           "rot": -0.13,
-           "dur": 0.46
-          }
-         }
-        }
-       ],
-       [
-        "immer mit haben",
-        {
-         "wait": 0.49
-        }
-       ],
-       [
-        "immer mit haben",
-        {
-         "sfx": "slip"
-        }
-       ],
-       [
-        "immer mit haben",
-        {
-         "move": {
-          "helper": {
-           "x": -2.29,
-           "y": 1.42,
-           "rot": 0.5,
-           "alpha": 0,
-           "dur": 0.48
-          },
-          "modal": {
-           "rot": 0,
-           "dur": 0.46
-          }
-         }
-        }
-       ],
-       [
-        "immer mit haben",
-        {
-         "wait": 0.51
-        }
-       ],
-       [
-        "immer mit haben",
-        {
-         "prop": {
-          "helper": {
-           "word": "{v:habe}",
-           "x": -2.25,
-           "y": 1.4,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0,
-           "alpha": 0
-          }
-         }
-        }
-       ],
-       [
-        "immer mit haben",
-        {
-         "move": {
-          "helper": {
-           "x": -2.64,
-           "y": 1.78,
-           "alpha": 1,
-           "dur": 0.48,
-           "arc": 0.12
-          }
-         }
-        }
-       ],
-       [
-        "immer mit haben",
-        {
-         "sfx": "click"
+         "cues": [
+          [
+           0,
+           {
+            "prop": {
+             "helper": {
+              "word": "{e:bin}",
+              "x": -2.64,
+              "y": 1.78,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0
+             },
+             "modal": {
+              "word": "{e:wollen}",
+              "x": -0.69,
+              "y": 1.78,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0,
+              "glow": 1
+             },
+             "main": {
+              "word": "bleiben",
+              "x": -1.68,
+              "y": 1.78,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0
+             }
+            }
+           }
+          ],
+          [
+           0,
+           {
+            "move": {
+             "helper": {
+              "y": 2.07,
+              "dur": 0.46,
+              "arc": 0.1
+             },
+             "modal": {
+              "rot": -0.13,
+              "dur": 0.46
+             }
+            }
+           }
+          ],
+          [
+           0.49,
+           {
+            "sfx": "slip"
+           }
+          ],
+          [
+           0.49,
+           {
+            "move": {
+             "helper": {
+              "x": -2.29,
+              "y": 1.42,
+              "rot": 0.5,
+              "alpha": 0,
+              "dur": 0.48
+             },
+             "modal": {
+              "rot": 0,
+              "dur": 0.46
+             }
+            }
+           }
+          ],
+          [
+           1,
+           {
+            "prop": {
+             "helper": {
+              "word": "{v:habe}",
+              "x": -2.25,
+              "y": 1.4,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0,
+              "alpha": 0
+             }
+            }
+           }
+          ],
+          [
+           1,
+           {
+            "move": {
+             "helper": {
+              "x": -2.64,
+              "y": 1.78,
+              "alpha": 1,
+              "dur": 0.48,
+              "arc": 0.12
+             }
+            }
+           }
+          ],
+          [
+           1,
+           {
+            "sfx": "click"
+           }
+          ]
+         ]
         }
        ]
       ]
@@ -3211,24 +3207,31 @@
        [
         "Damals",
         {
-         "prop": {
-          "cake": null
-         }
-        }
-       ],
-       [
-        "Damals",
-        {
-         "prop": {
-          "memory": {
-           "pic": "fotoreise",
-           "tone": "sepia",
-           "x": -1.02,
-           "y": 1.48,
-           "d": 0.16,
-           "s": 1.45
-          }
-         }
+         "cues": [
+          [
+           0,
+           {
+            "prop": {
+             "cake": null
+            }
+           }
+          ],
+          [
+           0,
+           {
+            "prop": {
+             "memory": {
+              "pic": "fotoreise",
+              "tone": "sepia",
+              "x": -1.02,
+              "y": 1.48,
+              "d": 0.16,
+              "s": 1.45
+             }
+            }
+           }
+          ]
+         ]
         }
        ]
       ]
@@ -3344,133 +3347,131 @@
        [
         "ohne Umlaut",
         {
-         "prop": {
-          "modalOne": {
-           "word": "gekonnt",
-           "x": -1.72,
-           "y": 1.48,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0
-          },
-          "modalTwo": {
-           "word": "gemusst",
-           "x": -0.65,
-           "y": 1.48,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0
-          },
-          "modalThree": {
-           "word": "gedurft",
-           "x": -1.15,
-           "y": 0.98,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0
-          },
-          "seeds": {
-           "thing": "umlautpunkte",
-           "x": -1.15,
-           "y": 1.17,
-           "d": 0.25
-          }
-         }
-        }
-       ],
-       [
-        "ohne Umlaut",
-        {
-         "move": {
-          "seeds": {
-           "x": -0.36,
-           "y": 0.36,
-           "rot": 4.8,
-           "alpha": 0.4,
-           "dur": 0.9,
-           "arc": 0.26
-          }
-         }
-        }
-       ],
-       [
-        "ohne Umlaut",
-        {
-         "wait": 0.95
-        }
-       ],
-       [
-        "ohne Umlaut",
-        {
-         "prop": {
-          "seeds": null
-         }
-        }
-       ],
-       [
-        "ohne Umlaut",
-        {
-         "prop": {
-          "seeds": {
-           "thing": "umlautpunkte",
-           "x": -1.7,
-           "y": 1.67,
-           "d": 0.25
-          },
-          "moreSeeds": {
-           "thing": "umlautpunkte",
-           "x": -0.67,
-           "y": 1.67,
-           "d": 0.25
-          }
-         }
-        }
-       ],
-       [
-        "ohne Umlaut",
-        {
-         "move": {
-          "seeds": {
-           "x": -1.81,
-           "y": 0.62,
-           "rot": -4.4,
-           "alpha": 0.6,
-           "dur": 0.88,
-           "arc": 0.25
-          },
-          "moreSeeds": {
-           "x": -0.29,
-           "y": 0.45,
-           "rot": 5,
-           "alpha": 0.4,
-           "dur": 0.98,
-           "arc": 0.31
-          }
-         }
-        }
-       ],
-       [
-        "ohne Umlaut",
-        {
-         "wait": 1
-        }
-       ],
-       [
-        "ohne Umlaut",
-        {
-         "prop": {
-          "seeds": null,
-          "moreSeeds": null
-         }
-        }
-       ],
-       [
-        "ohne Umlaut",
-        {
-         "sfx": "tick"
+         "cues": [
+          [
+           0,
+           {
+            "prop": {
+             "modalOne": {
+              "word": "gekonnt",
+              "x": -1.72,
+              "y": 1.48,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0
+             },
+             "modalTwo": {
+              "word": "gemusst",
+              "x": -0.65,
+              "y": 1.48,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0
+             },
+             "modalThree": {
+              "word": "gedurft",
+              "x": -1.15,
+              "y": 0.98,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0
+             },
+             "seeds": {
+              "thing": "umlautpunkte",
+              "x": -1.15,
+              "y": 1.17,
+              "d": 0.25,
+              "s": 1.65
+             }
+            }
+           }
+          ],
+          [
+           0,
+           {
+            "move": {
+             "seeds": {
+              "x": -0.36,
+              "y": 0.36,
+              "rot": 4.8,
+              "alpha": 0.4,
+              "dur": 0.9,
+              "arc": 0.26
+             }
+            }
+           }
+          ],
+          [
+           0.95,
+           {
+            "prop": {
+             "seeds": null
+            }
+           }
+          ],
+          [
+           0.95,
+           {
+            "prop": {
+             "seeds": {
+              "thing": "umlautpunkte",
+              "x": -1.7,
+              "y": 1.67,
+              "d": 0.25,
+              "s": 1.65
+             },
+             "moreSeeds": {
+              "thing": "umlautpunkte",
+              "x": -0.67,
+              "y": 1.67,
+              "d": 0.25,
+              "s": 1.65
+             }
+            }
+           }
+          ],
+          [
+           0.95,
+           {
+            "move": {
+             "seeds": {
+              "x": -1.81,
+              "y": 0.62,
+              "rot": -4.4,
+              "alpha": 0.6,
+              "dur": 0.88,
+              "arc": 0.25
+             },
+             "moreSeeds": {
+              "x": -0.29,
+              "y": 0.45,
+              "rot": 5,
+              "alpha": 0.4,
+              "dur": 0.98,
+              "arc": 0.31
+             }
+            }
+           }
+          ],
+          [
+           1.95,
+           {
+            "prop": {
+             "seeds": null,
+             "moreSeeds": null
+            }
+           }
+          ],
+          [
+           1.95,
+           {
+            "sfx": "tick"
+           }
+          ]
+         ]
         }
        ]
       ]
@@ -3516,28 +3517,29 @@
        [
         "heute",
         {
-         "morph": {
-          "memory": {
-           "to": "fotohut",
-           "fx": "flip"
-          }
-         }
-        }
-       ],
-       [
-        "heute",
-        {
-         "wait": 0.65
-        }
-       ],
-       [
-        "heute",
-        {
-         "prop": {
-          "memory": {
-           "tone": null
-          }
-         }
+         "cues": [
+          [
+           0,
+           {
+            "morph": {
+             "memory": {
+              "to": "fotohut",
+              "fx": "flip"
+             }
+            }
+           }
+          ],
+          [
+           0.65,
+           {
+            "prop": {
+             "memory": {
+              "tone": null
+             }
+            }
+           }
+          ]
+         ]
         }
        ]
       ]
@@ -3702,23 +3704,30 @@
        [
         "Sie nimmt",
         {
-         "prop": {
-          "memory": null
-         }
-        }
-       ],
-       [
-        "Sie nimmt",
-        {
-         "prop": {
-          "press": {
-           "thing": "zeitung",
-           "x": -1.09,
-           "y": 1.12,
-           "d": 0.2,
-           "s": 1.55
-          }
-         }
+         "cues": [
+          [
+           0,
+           {
+            "prop": {
+             "memory": null
+            }
+           }
+          ],
+          [
+           0,
+           {
+            "prop": {
+             "press": {
+              "thing": "zeitung",
+              "x": -1.09,
+              "y": 1.12,
+              "d": 0.2,
+              "s": 1.55
+             }
+            }
+           }
+          ]
+         ]
         }
        ]
       ]
@@ -3770,47 +3779,54 @@
        [
         "vor den zwei",
         {
-         "prop": {
-          "clauseVerb": {
-           "word": "{v:habe}",
-           "x": -0.42,
-           "y": 1.18,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0,
-           "alpha": 0
-          },
-          "clauseTail": {
-           "word": "{t:aufstehen} {e:müssen}",
-           "x": -1.19,
-           "y": 0.82,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0
-          }
-         }
-        }
-       ],
-       [
-        "vor den zwei",
-        {
-         "move": {
-          "clauseVerb": {
-           "x": -2.68,
-           "y": 0.82,
-           "dur": 0.8,
-           "arc": 0.34,
-           "alpha": 1
-          }
-         }
-        }
-       ],
-       [
-        "vor den zwei",
-        {
-         "sfx": "click"
+         "cues": [
+          [
+           0,
+           {
+            "prop": {
+             "clauseVerb": {
+              "word": "{v:habe}",
+              "x": -0.42,
+              "y": 1.18,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0,
+              "alpha": 0
+             },
+             "clauseTail": {
+              "word": "{t:aufstehen} {e:müssen}",
+              "x": -1.19,
+              "y": 0.82,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0
+             }
+            }
+           }
+          ],
+          [
+           0,
+           {
+            "move": {
+             "clauseVerb": {
+              "x": -2.68,
+              "y": 0.82,
+              "dur": 0.8,
+              "arc": 0.34,
+              "alpha": 1
+             }
+            }
+           }
+          ],
+          [
+           0,
+           {
+            "sfx": "click"
+           }
+          ]
+         ]
         }
        ]
       ]
@@ -4161,61 +4177,68 @@
        [
         "dann hat das ge frei",
         {
-         "prop": {
-          "ge": {
-           "word": "ge",
-           "x": -1.1,
-           "y": 0.84,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0
-          },
-          "tea": {
-           "thing": "tasse",
-           "x": -0.78,
-           "y": 0.73,
-           "d": 0.23,
-           "s": 0.63
-          },
-          "main": {
-           "word": "aufstehen",
-           "x": -1.94,
-           "y": 1.61,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0
-          },
-          "modal": {
-           "word": "{e:müssen}",
-           "x": -0.75,
-           "y": 1.61,
-           "d": 0.22,
-           "s": 0.88,
-           "look": "wood",
-           "rot": 0,
-           "glow": 1
-          }
-         }
-        }
-       ],
-       [
-        "dann hat das ge frei",
-        {
-         "move": {
-          "ge": {
-           "y": 0.68,
-           "dur": 0.4,
-           "arc": 0.17
-          }
-         }
-        }
-       ],
-       [
-        "dann hat das ge frei",
-        {
-         "sfx": "click"
+         "cues": [
+          [
+           0,
+           {
+            "prop": {
+             "ge": {
+              "word": "ge",
+              "x": -1.1,
+              "y": 0.84,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0
+             },
+             "tea": {
+              "thing": "tasse",
+              "x": -0.78,
+              "y": 0.73,
+              "d": 0.23,
+              "s": 0.63
+             },
+             "main": {
+              "word": "aufstehen",
+              "x": -1.94,
+              "y": 1.61,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0
+             },
+             "modal": {
+              "word": "{e:müssen}",
+              "x": -0.75,
+              "y": 1.61,
+              "d": 0.22,
+              "s": 0.88,
+              "look": "wood",
+              "rot": 0,
+              "glow": 1
+             }
+            }
+           }
+          ],
+          [
+           0,
+           {
+            "move": {
+             "ge": {
+              "y": 0.68,
+              "dur": 0.4,
+              "arc": 0.17
+             }
+            }
+           }
+          ],
+          [
+           0,
+           {
+            "sfx": "click"
+           }
+          ]
+         ]
         }
        ]
       ]
