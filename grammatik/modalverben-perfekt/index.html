@@ -12,11 +12,11 @@
 <link rel="stylesheet" href="../buehne/stage.css?v=10">
 <style>
   /* Keep the three controls inside the board player's reserved corner. */
-  #corner { gap: 3px; }
-  #corner button, #corner #cc { width: 30px; min-width: 30px; height: 32px; padding: 0; }
+  #corner { gap: 2px; }
+  #corner button, #corner #cc { width: 28px; min-width: 28px; height: 32px; padding: 0; }
   .tafel .cs.v { background: #a43443; color: #fff7ef; }
   .tafel .cs.e { background: #ffc279; color: #4e2a12; }
-  @media (max-width: 480px) {
+  @media (max-width: 480px), (min-width: 700px) and (min-aspect-ratio: 3/2) {
     .tafel .tf-rows { font-size: 14px; }
     .tafel .tf-rows .modal-tense-row td { white-space: nowrap; font-size: 13px; }
     .tafel .sb-rail { padding-top: 17px; }
@@ -24,7 +24,21 @@
     .tafel .sb-lab { font-size: 11px; }
     .tafel .tf-cards { gap: 4px; }
     .tafel .tf-card:not(.ic) { width: 78px; }
-    .tafel .tf-card canvas { width: 72px; height: 45px; }
+    .tafel .tf-card canvas { width: 72px !important; height: 45px !important; }
+  }
+  @media (min-width: 700px) and (min-aspect-ratio: 3/2) {
+    /* A landscape board fits beside the bench instead of spanning the stage. */
+    .tafel {
+      max-width: clamp(240px, calc(50vw - 51vh + 64px), 290px);
+      padding: 4px 7px 5px;
+      gap: 3px;
+    }
+    .tafel .tf-title { font-size: 17px; }
+    .tafel .tf-rows td { padding: 0 3px; }
+    .tafel .tf-card figcaption { font-size: 12px; }
+    .tafel .tf-chip { font-size: 14px; padding: 3px 6px; }
+    .tafel .sb-row { gap: 4px; }
+    .tafel .sb-w { font-size: calc(16px * var(--sbk, 1)); padding-inline: .35em; }
   }
   #corner #cc.on::after { left: 7px; right: 7px; bottom: 5px; }
 </style>
