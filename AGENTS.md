@@ -35,7 +35,7 @@ files with new names next to them.
 ## Showing the owner a film: private preview links
 
 Every branch pushed to this repository is published by Cloudflare Pages behind a Cloudflare login that only the owner
-can pass (build: `private/pages-build.sh`). Use **short, lowercase branch names** such as `idea-1` (Cloudflare turns the
+and invited team members can pass (build: `private/pages-build.sh`). Use **short, lowercase branch names** such as `idea-1` (Cloudflare turns the
 branch name into the address). When your work is pushed, give the owner the film links, in this form:
 
 `https://<branch>.deutschklinik-studio.pages.dev/grammatik/<page>/?local` (German) and `…/?local&lang=en` (English)
@@ -60,4 +60,7 @@ to your answer so the owner can see the result.
 - Never push to, deploy or release the public site, never upload recordings, never run `wrangler`. The owner releases.
 - Live films (do not change them unless the owner asks): k5, k17, k87, k89, k90, k91, k97, k99, k439, k482. Work on a copy with a new name when trying something new.
 - German must be correct and natural; scripts are changed only when the owner asks.
-- Work on a branch and describe what you did, what you checked, and what failed.
+- Work on a branch and describe what you did, what you checked, and what failed. `main` is protected: changes reach it
+  only through a pull request the owner approves. Never merge a pull request yourself.
+- Several people work here (see `TEAM.md`). One person per film at a time; never change files another person's open
+  pull request changes; shared files (player, sets, props, tests) change only in small, separate pull requests.
