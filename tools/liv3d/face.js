@@ -2,7 +2,7 @@
 // skips it), smooth blends, blinks every 2.2 to 5.4 s (close 70 ms, hold 30 ms, open 100 ms), a wink, gaze with idle
 // saccades and glances. Gaze is given as yaw / pitch offsets in radians relative to the head; the actor turns it into
 // a look-at target for vrm.lookAt.
-import { clamp, lerp } from './rig.js';
+import { clamp, lerp, smooth } from './rig.js';
 
 export const EXPRESSIONS = {
   happy: { relaxed: 0.38 },            // her resting face: a soft closed-mouth smile, eyes open (VRoid's 'happy' closes the eyes and opens the mouth)
@@ -17,14 +17,32 @@ export const EXPRESSIONS = {
   wink: { relaxed: 0.5, blinkLeft: 1.0 },
 };
 export const EXPRESSION_NAMES = Object.keys(EXPRESSIONS);
+// Liv exposes separate brow, eye and lip shapes. Keep the eyes open through a
+// smile and leave the mouth free to articulate independently of the upper face.
+const LIV = {
+  happy: { Fcl_BRW_Fun: .27, Fcl_EYE_Fun: .12, Fcl_MTH_Fun: .63, Fcl_MTH_Large: .12 },
+  smile: { Fcl_BRW_Joy: .65, Fcl_EYE_Joy: .12, Fcl_MTH_Fun: .62, Fcl_MTH_Joy: .38 },
+  neutral: { Fcl_MTH_Large: .16, Fcl_MTH_Close: .75 },
+  laugh: { Fcl_BRW_Joy: .95, Fcl_EYE_Joy: 1, Fcl_MTH_Joy: .96 },
+  surprised: { Fcl_BRW_Surprised: .92, Fcl_EYE_Surprised: .83, Fcl_MTH_Surprised: .87 },
+  sad: { Fcl_BRW_Sorrow: .8, Fcl_EYE_Sorrow: .62, Fcl_MTH_Angry: .85, Fcl_MTH_Large: .24 },
+  think: { Fcl_BRW_Sorrow: .35, Fcl_EYE_Angry: .25, Fcl_MTH_Angry: .36, Fcl_MTH_Close: .65 },
+  ouch: { Fcl_BRW_Sorrow: .92, Fcl_EYE_Angry: .5, ih: .55, blink: .45 },
+  effort: { Fcl_BRW_Angry: .7, Fcl_EYE_Angry: .7, ee: .4, blink: .14 },
+  wink: { Fcl_BRW_Fun: .38, Fcl_MTH_Fun: .78, blinkLeft: 1 },
+};
 // gaze offsets an expression adds (yaw + = her left, pitch + = up)
 const GAZE = { think: [0.35, 0.3], sad: [0, -0.3] };
+const VOWELS = ['aa', 'ih', 'ou', 'ee', 'oh'];
+const isMouth = (key) => key.startsWith('Fcl_MTH_') || VOWELS.includes(key);
 const GAPS = [2.6, 4.1, 3.3, 5.4, 2.9, 3.8, 2.2, 4.6];
 const SAC = [[0.9, 0.10, 0.04], [1.7, -0.06, -0.03], [1.1, 0.04, 0.07], [2.4, -0.55, 0.12], [0.8, 0, 0], [1.5, 0.08, -0.06], [2.1, -0.03, 0.03], [1.2, 0.35, -0.1], [0.9, 0, 0.02]];
 
 export class Face {
   constructor(vrm) {
     this.em = vrm.expressionManager; this.names = new Set(this.em ? Object.keys(this.em.expressionMap) : []);
+    this.poses = Object.values(LIV).every((pose) => Object.keys(pose).every((k) => this.names.has(k))) ? LIV : EXPRESSIONS;
+    this.viseme = null;
     this.cur = {}; this.expr = 'happy'; this.amount = 1; this.override = null;
     if (this.em) for (const n of this.names) this.em.setValue(n, 0);   // a new face starts clean (a reset must not leave the last expression on)
     this.t = 0; this.blinkT = -1; this.blinkI = 0; this.blinkAt = 1.4; this.winkT = -1;
@@ -32,26 +50,49 @@ export class Face {
   }
   set(name, amount = 1) { this.expr = name; this.amount = amount; }
   blink() { this.blinkT = 0; }
-  update(dt) {
+  setViseme(name, amount = 1) {
+    if (name != null && name !== 'closed' && !VOWELS.includes(name)) throw new RangeError('Unknown viseme: ' + name);
+    this.viseme = name == null ? null : { name, amount: clamp(amount, 0, 1) };
+  }
+  update(dt, focused = false) {
     this.t += dt;
     const name = this.override || this.expr, amt = this.override ? 1 : this.amount;
-    const target = {}; const def = EXPRESSIONS[name];
+    const target = {}; const def = this.poses[name];
     if (def) for (const k in def) target[k] = def[k] * amt; else if (this.names.has(name)) target[name] = amt;
+    // Dialogue replaces only the lips on Liv. A generic VRM can have
+    // inseparable full-face presets, so attenuate those during articulation.
+    if (this.viseme) {
+      const { name: sound, amount } = this.viseme;
+      for (const key in target) {
+        if (isMouth(key) || (this.poses !== LIV && !key.startsWith('blink'))) target[key] *= 1 - amount;
+      }
+      if (sound === 'closed') {
+        target.Fcl_MTH_Close = amount;
+        target.Fcl_MTH_Large = (target.Fcl_MTH_Large || 0) + .14 * amount;
+      } else target[sound] = (target[sound] || 0) + amount;
+    }
     // blink
     if (this.t >= this.blinkAt && this.blinkT < 0) { this.blinkT = 0; this.blinkAt = this.t + GAPS[this.blinkI++ % GAPS.length] * (0.85 + 0.15 * Math.sin(this.t * 7.3)); }
     let close = 0;
-    if (this.blinkT >= 0) { const b = (this.blinkT += dt); close = b < 0.07 ? b / 0.07 : b < 0.1 ? 1 : b < 0.2 ? 1 - (b - 0.1) / 0.1 : 0; if (b >= 0.2) this.blinkT = -1; }
-    const k = 1 - Math.exp(-dt * 13);
+    if (this.blinkT >= 0) { const b = (this.blinkT += dt); close = b < 0.07 ? smooth(b / 0.07) : b < 0.1 ? 1 : b < 0.2 ? 1 - smooth((b - 0.1) / 0.1) : 0; if (b >= 0.2) this.blinkT = -1; }
+    const k = 1 - Math.exp(-dt * 13), speech = 1 - Math.exp(-dt * 30);
     const keys = new Set([...Object.keys(this.cur), ...Object.keys(target)]);
-    for (const key of keys) this.cur[key] = lerp(this.cur[key] || 0, target[key] || 0, k);
+    for (const key of keys) this.cur[key] = lerp(this.cur[key] || 0, target[key] || 0, this.viseme && isMouth(key) ? speech : k);
     if (!this.em) return;
-    for (const key of keys) if (this.names.has(key) && key !== 'blink') this.em.setValue(key, clamp(this.cur[key], 0, 1));
-    // the blink is added on top of an expression's own lid closing; laughing eyes are already closed
-    const own = this.cur.blink || 0, happyEyes = clamp((this.cur.happy || 0) - 0.5, 0, 0.5) * 2;
-    if (this.names.has('blink')) this.em.setValue('blink', clamp(own + close * (1 - own) * (1 - happyEyes), 0, 1));
+    // Fade lid shapes during closure. Adding a full blink to a wink or a
+    // squint drives the same vertices twice and folds the eyelids over.
+    const own = this.cur.blink || 0;
+    const happyEyes = this.cur.Fcl_EYE_Joy || clamp(((this.cur.happy || 0) - .5) * 2, 0, 1);
+    const blink = own + close * (1 - own) * (1 - happyEyes);
+    for (const key of keys) {
+      if (!this.names.has(key) || key === 'blink') continue;
+      const lid = key.startsWith('Fcl_EYE_') || key === 'blinkLeft' || key === 'blinkRight';
+      this.em.setValue(key, clamp(this.cur[key] * (lid ? 1 - blink : 1), 0, 1));
+    }
+    if (this.names.has('blink')) this.em.setValue('blink', clamp(blink, 0, 1));
     // gaze: idle saccades and glances, expression offsets, springy eye motion
     let [tx, ty] = GAZE[name] ? GAZE[name].map((x) => x * amt) : [0, 0];
-    if (this.idle) {
+    if (this.idle && !focused) {
       this.sacT += dt; const s = SAC[this.sacI % SAC.length];
       if (this.sacT > s[0]) { this.sacT = 0; this.sacI++; const n = SAC[this.sacI % SAC.length]; this.sx = n[1]; this.sy = n[2]; }
       tx += this.sx; ty += this.sy;

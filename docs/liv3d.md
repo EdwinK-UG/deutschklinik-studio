@@ -1,9 +1,10 @@
 # Liv 3D: the VRM player
 
-Branch `feat/liv-2d-scenes` (the player was built on `liv/liv3d` and merged), local only. `tools/liv3d/` is a small runtime that makes any humanoid VRM
-walk, run, gesture and emote procedurally, without animation files. It replaces the abandoned Rive rig; the Rive rig's
-tuned gait numbers and the canvas engine's 27 actions are its specification. No model file is committed
-(`tools/liv3d/models/` is git-ignored).
+The 3D player in `tools/liv3d/` drives a humanoid VRM procedurally. The website and demo use
+`grammatik/liv/liv.vrm`. The original working models under `tools/liv3d/models/` are local.
+Liv's existing skeleton, skin, facial shapes and spring bones travel with the model. Her timing,
+gestures and tracking live in the player. Reuse both for the same performance in another scene.
+The 2D Rive characters are separate.
 
 ## Files
 
@@ -31,7 +32,7 @@ workshop). Plain ES modules, no bundler, no other dependencies.
   "@pixiv/three-vrm": "https://cdn.jsdelivr.net/npm/@pixiv/three-vrm@3.0.0/lib/three-vrm.module.min.js" } }</script>
 <script type="module">
   import { LivActor } from './tools/liv3d/liv3d.js';
-  const liv = await LivActor.load('tools/liv3d/models/liv.vrm', { scale: 1 });
+  const liv = await LivActor.load('grammatik/liv/liv.vrm', { scale: 1 });
   scene.add(liv.root);
   liv.run(); liv.play('wave'); liv.setExpression('laugh');
   // every frame: liv.update(dt); renderer.render(scene, camera);
@@ -55,6 +56,7 @@ World units are metres; `actor.root` is her world (place or scale it as a whole)
 | `stopAction(key?)` | blends actions out (`'act'`, `'arms'`, `'hold'`) |
 | `setHand('L'|'R', shape, grip)` | overrides one hand's shape (`null` = back to the pose's own) |
 | `setExpression(name, amount)` | happy (rest), smile, neutral, laugh, surprised, sad, think, ouch, effort, wink; or any VRM expression name |
+| `setViseme(name, amount = 1)` | blend in `aa`, `ih`, `ou`, `ee`, `oh` or `closed` over the expression. Pass `null` to restore its mouth |
 | `blink()` | one blink now (she also blinks by herself every 2.2 to 5.4 s) |
 | `lookAt(vec3 | null)` | head turns most of the way, eyes the rest; `null` = idle glances |
 | `holdProp('apple'|'crate'|'sawHandle'|null)` | a prop in the right hand (crate: both hands, carry pose); `throw` releases the apple |
@@ -69,9 +71,38 @@ World units are metres; `actor.root` is her world (place or scale it as a whole)
 Exports: `LivActor`, `ACTION_NAMES` (27, canvas order), `EXPRESSION_NAMES`, `SHAPE_NAMES` (17).
 Hand shapes: relaxed, open, flat, wave, fist, point, thumbsUp, pinch, gripSphere, gripHandle, carry, beckon, count1..5.
 
+### Reusing Liv in a scene
+
+Drive one actor per character. Use the actor clock for cues so seeks and replays agree.
+For example, after loading Liv and adding her root to the scene, run the following while updating
+the actor on each frame. These are visual cues only. Set their times from the scene's dialogue.
+
+```js
+liv.setExpression('smile');
+liv.play('wave');
+liv.setViseme('closed');
+liv.after(.25, a => a.setViseme('aa', .74));
+liv.after(.42, a => a.setViseme('ih', .55));
+liv.after(.62, a => a.setViseme('closed'));
+liv.after(.95, a => a.setViseme(null));
+```
+
+Liv uses independent eyebrow, eye and lip controls. A model without these custom shapes falls
+back to the original preset mixes. A full-face preset on such a model fades during a mouth override.
+The shared player eases the head and chest toward a target, raises the shoulders on reaches and
+limits sudden arm rotations. An explicit wrist pin bypasses the rotation limit for contact.
+
+Serve the repo root over HTTP and open `/tools/liv3d/demo/`. Use the Mouth buttons to try each
+shape. For a regression check on the default model at scale 1, run the following in the demo console.
+It pauses the live clock. Reload the page afterwards.
+
+```js
+await (await import('./check-liv.js')).checkLiv()
+```
+
 ### Pointing it at liv.vrm
 
-Put the model at `tools/liv3d/models/liv.vrm` (git-ignored; copy it from the lead's checkout when it exists). The demo
+The demo
 loads `grammatik/liv/liv.vrm` by default and falls back to `../models/sample.vrm` (the three-vrm sample
 `VRM1_Constraint_Twist_Sample.vrm`, download it there for development). `?model=<url>` loads any other VRM,
 `?scale=0.7` scales the model, `?ui=0` hides the panel.
@@ -146,7 +177,7 @@ Python server on 127.0.0.1:8794 that saves POST bodies; not part of the repo). A
 
 ## Liv's own model (14 Nov 2026)
 
-`grammatik/liv/liv.vrm` (2.6 MB, 1.5 MB as the server sends it; served with the site) is made in three steps, all repeatable:
+`grammatik/liv/liv.vrm` (2.6 MB, 1.5 MB as the server sends it; served with the site) is made in four steps:
 
 1. **VRoid Studio** gives the base (`models/liv-vroid.vrm`, project `models/Liv.vroid`): child body, dress preset, boots, wavy
    hair. `vroid_params.py` and `liv_textures.py` set the body sliders and recolour the preset inside the `.vroid` file.
@@ -154,13 +185,20 @@ Python server on 127.0.0.1:8794 that saves POST bodies; not part of the repo). A
 
 ```sh
 python3 tools/liv3d/vrm_fit.py tools/liv3d/models/liv-vroid.vrm tools/liv3d/models/liv.vrm
-python3 tools/liv3d/vrm_pack.py tools/liv3d/models/liv.vrm grammatik/liv/liv.vrm
+python3 tools/liv3d/vrm_pack.py tools/liv3d/models/liv.vrm tools/liv3d/models/liv-packed.vrm
+python3 tools/liv3d/liv_detail.py tools/liv3d/models/liv-packed.vrm grammatik/liv/liv.vrm
 node tools/version-assets.cjs   # new version hash for the model in index.html (npm run assets also rebuilds the catalog)
 ```
 
 3. **`vrm_pack.py`** stores the same model smaller (nothing visible changes; checked with pictures side by side): textures
    as WebP (`EXT_texture_webp`; colour lossy at quality 92 with exact alpha, so cut-out edges stay; normal maps lossless;
    the thumbnail stays PNG), 16-bit indices, joints and weights as bytes. 2.84 MB to 1.49 MB gzipped.
+
+4. **`liv_detail.py`** assigns the two rings around Liv's mouth to a warm ink material. The triangles
+   keep their original skin weights and blend shapes, so the seam stays visible even with the lips together.
+   It adds glints bound to the iris joints, tunes face shading and gaze ranges, and exposes separate
+   expressions. Apply once to a fresh fitted or packed model. To repeat just this step without the VRoid
+   source, use the packed model from commit `8f655c7` as input.
 
 | Step (`--no-<step>` switches it off) | What it does |
 |---|---|

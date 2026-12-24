@@ -70,6 +70,9 @@ function buildUI() {
   d = sec('Expressions');
   EXPRESSION_NAMES.forEach((n) => btn(d, n, () => actor.setExpression(n)));
   btn(d, 'blink', () => actor.blink());
+  d = sec('Mouth');
+  btn(d, 'auto', () => actor.setViseme(null));
+  for (const sound of ['closed', 'aa', 'ih', 'ou', 'ee', 'oh']) btn(d, sound, () => actor.setViseme(sound));
   d = sec('Hand shape (both hands)');
   btn(d, 'auto', () => { actor.setHand('L', null); actor.setHand('R', null); });
   SHAPE_NAMES.forEach((n) => btn(d, n, () => { actor.setHand('L', n); actor.setHand('R', n); }));
