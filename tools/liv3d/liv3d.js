@@ -16,6 +16,18 @@ import { makeProp, Satchel } from './props.js';
 export { ACTION_NAMES, EXPRESSION_NAMES, SHAPE_NAMES };
 const D2R = Math.PI / 180;
 
+// Exact critically damped response to a fixed target over one simulation step.
+// Retaining velocity matters when a character changes focus mid-turn.
+class Follow {
+  constructor() { this.x = 0; this.v = 0; }
+  step(target, rate, dt) {
+    const error = this.x - target, c = this.v + rate * error, decay = Math.exp(-rate * dt);
+    this.v = (this.v - rate * dt * c) * decay;
+    this.x = target + (error + dt * c) * decay;
+    return this.x;
+  }
+}
+
 // the 2D rig's tuned gait for a child with 0.39 m legs; vN is the speed scaled to that child (Froude number)
 const cadence0 = (vN) => 1.9 + (1.0 * Math.min(vN, 0.9)) / 0.9 + Math.max(0, vN - 0.9) * 0.45;      // steps per second
 const stanceOf = (vN) => 0.62 - 0.26 * smooth((vN - 0.9) / 1.1);                                    // share of the stride on the ground
@@ -80,6 +92,10 @@ export class LivActor {
     this.handOverride = { L: null, R: null }; this.handTarget = { L: null, R: null }; this.exprName = 'happy';
     this.face = new Face(this.vrm); this.face.set('happy', 1);
     this.hands = { L: new Hand(this.rig, 'L', 0.3), R: new Hand(this.rig, 'R', 1.7) };
+    this._lat = 1;
+    this._focus = { yaw: new Follow(), pitch: new Follow(), chest: new Follow() };
+    this._headWorld = null; this._eyeDir = V3(0, 0, 1);
+    this._armLocal = {};
     this.feet = {};
     for (const S of ['L', 'R']) {
       const a = this.neutral(S);
@@ -149,6 +165,8 @@ export class LivActor {
     return { wrist: out(rig.pos(n), this.x, this.z), fingers: out(rf.clone().applyQuaternion(q), 0, 0), palm: out(V3(0, -1, 0).addScaledVector(rf, rf.y).normalize().applyQuaternion(q), 0, 0) };
   }
   setExpression(name, amount = 1) { this.exprName = name; this.face.set(name, amount); }
+  /** Override the mouth with aa, ih, ou, ee, oh or closed. null restores the expression. */
+  setViseme(name, amount = 1) { this.face.setViseme(name, amount); }
   blink() { this.face.blink(); }
   /** Look at a point in actor.root space (head turns part of the way, eyes the rest), or null for idle glances. */
   lookAt(p) { this.lookTarget = p ? p.clone() : null; }
@@ -186,9 +204,8 @@ export class LivActor {
     this._locomotion(dt);
     const pose = this._pose(dt);
     this._solve(pose, dt);
-    this.face.update(dt);
-    this._gaze();
     this._place();
+    this._gaze(dt);
     if (this.prop || this.flying.length) this._props(dt);
     if (this.satchel && last) this.satchel.update();
     this._shadow();
@@ -328,10 +345,12 @@ export class LivActor {
   _pose(dt) {
     const pose = basePose(), t = this.t, M = this.rig.M, gw = this.gw, mv = this.move, rw = this.rw, phi = this.phi, sg = this.sg;
     // idle life: breathing, a slow weight shift, small head motion
-    const idle = 1 - gw * mv, br = Math.sin(t * 2 * Math.PI / 3.6);
-    pose.py += 0.004 * br * idle; pose.cpitch -= 0.012 * br * idle; pose.shL += 0.2 * (br * 0.5 + 0.5) * idle; pose.shR += 0.2 * (br * 0.5 + 0.5) * idle;
+    const idle = 1 - gw * mv, breath = t * 2 * Math.PI / 3.6 + .13 * Math.sin(t * .81);
+    const br = Math.sin(breath), lift = .1 * (1 + Math.sin(breath - .35)) * idle;
+    pose.py += 0.004 * br * idle; pose.cpitch -= 0.012 * br * idle; pose.shL += lift; pose.shR += lift;
     const ws = Math.sin(t * 2 * Math.PI / 7.3) * idle * (1 - gw);
     pose.psx += 0.3 * ws; pose.prl += 0.025 * ws; pose.crl -= 0.02 * ws;
+    pose.ctw -= .042 * ws; pose.hr += .018 * ws;
     pose.hr += 0.02 * Math.sin(t * 0.7 + 1) * idle; pose.hp += 0.015 * Math.sin(t * 0.53) * idle; pose.hy += 0.04 * Math.sin(t * 0.37 + 2) * idle;
     for (const n of ['aL', 'aR']) pose[n].h[2] += 0.012 * Math.sin(t * 1.1 + (n === 'aL' ? 0 : 2)) * idle;
     // gait: pelvis, twist, lean, arm swing
@@ -346,10 +365,12 @@ export class LivActor {
       };
       for (const [n, sgn] of [['aR', 1], ['aL', -1]]) {
         const m = M[n === 'aR' ? 'R' : 'L'], A = lerp(0.36, 0.62, rw) * mv, al = -sgn * A * Math.cos(2 * Math.PI * (phi - 0.04));
-        const fp = Math.max(0, al) / Math.max(A, 0.01), be = lerp(0.22 + 0.2 * fp, 1.55 - 0.2 * fp, rw) * Math.max(mv, 0.4), abd = lerp(6, 9, rw) * D2R;
+        // The elbow trails the upper arm, then flexes as it swings forward.
+        const fp = Math.max(0, -sgn * Math.cos(2 * Math.PI * (phi - .11))), be = lerp(0.22 + 0.2 * fp, 1.55 - 0.2 * fp, rw) * Math.max(mv, 0.4), abd = lerp(6, 9, rw) * D2R;
         const d1 = [Math.sin(abd), -Math.cos(al) * Math.cos(abd), Math.sin(al) * Math.cos(abd)];
         const d2 = [Math.sin(abd) * (1 - rw) - 0.22 * rw, -Math.cos(al + be), Math.sin(al + be)];
-        g[n] = { h: d1.map((x, i) => (x * m.A1 + d2[i] * m.A2) / m.arm), e: [0.3, -0.1, -1], palm: [-1, 0, 0.1], row: shapeRow('relaxed').map((x, i) => lerp(x, shapeRow('fist')[i], 0.6 * rw)) };
+        const trailing = sgn * Math.sin(2 * Math.PI * (phi - .04));
+        g[n] = { bend: .09 * trailing * mv, h: d1.map((x, i) => (x * m.A1 + d2[i] * m.A2) / m.arm), e: [0.3, -0.1, -1], palm: [-1, 0, 0.1], row: shapeRow('relaxed').map((x, i) => lerp(x, shapeRow('fist')[i], 0.6 * rw)) };
       }
       blendInto(pose, g, gw);
     }
@@ -364,20 +385,38 @@ export class LivActor {
       if (l.ending) { l.te += dt; l.w = l.w0 * (1 - smooth(l.te / l.tout)); if (l.te >= l.tout) l.dead = true; } else l.w = Math.max(l.w, smooth(l.t / l.tin));
       const fn = l.name === 'holdOne' ? this._holdOne : l.fn;
       const part = fn.call(this, l.t, ctx(l));
-      if (part) blendInto(pose, part, l.w, l.w * standW);
+      if (part) {
+        // A high hand takes an outward arc past the shoulder instead of
+        // crossing through it on a straight interpolation from rest.
+        for (const arm of ['aL', 'aR']) {
+          const h = part[arm]?.h;
+          if (!h || l.w >= 1) continue;
+          const arc = smooth((h[1] + .1) / .45) * smooth((h[1] - pose[arm].h[1] - .7) / .8);
+          pose[arm].h[0] += .58 * l.w * arc;
+          pose[arm].h[2] += .64 * l.w * arc;
+        }
+        blendInto(pose, part, l.w, l.w * standW);
+      }
       if (!l.ending && l.fn.expr) expr = l.fn.expr;
       if (l.fn.release && t0 < l.fn.release && l.t >= l.fn.release) this._release();
     }
     this.layers = this.layers.filter((l) => !l.dead);
     this.face.override = expr;
     for (const S of ['L', 'R']) { const o = this.handOverride[S]; if (o) pose['a' + S].row = shapeRow(o.shape, o.grip, t); }
-    // look: the head turns most of the way toward a target
+    this.face.update(dt, !!this.lookTarget);
+    // Eyes lead the head, then the thorax follows. With no explicit target,
+    // look into turns and follow only the larger spontaneous glances.
+    const f = this._focus;
+    let yaw = .14 * this.yawRate + .32 * this.face.gx * idle, pitch = .24 * this.face.gy * idle;
     if (this.lookTarget) {
-      const hp = this._headWorld || V3(this.x, M.headY, this.z), d = this.lookTarget.clone().sub(hp);
-      const [bx, bz] = toBody(this.lookTarget.x, this.lookTarget.z, hp.x, hp.z, this.yaw);
-      const yl = clamp(Math.atan2(bx, bz), -1.1, 1.1), pl = clamp(Math.atan2(d.y, Math.hypot(d.x, d.z)), -0.6, 0.5);
-      pose.hy += 0.65 * yl; pose.hp -= 0.55 * pl; pose.ctw += 0.15 * yl;
+      const hp = this._headWorld || V3(this.x, M.headY, this.z);
+      const [x, z] = toBody(this.lookTarget.x, this.lookTarget.z, hp.x, hp.z, this.yaw);
+      yaw = .65 * clamp(Math.atan2(x, z), -1.1, 1.1);
+      pitch = .55 * clamp(Math.atan2(this.lookTarget.y - hp.y, Math.hypot(x, z)), -.6, .5);
     }
+    pose.hy += f.yaw.step(yaw, 14, dt);
+    pose.hp -= f.pitch.step(pitch, 15, dt);
+    pose.ctw += f.chest.step(.23 * yaw, 9, dt);
     return pose;
   }
   // holding a small prop: the hand comes forward a little, palm up for the apple, gripping for the saw handle
@@ -405,7 +444,16 @@ export class LivActor {
     const headQ = qYPR(pose.hy + 0.2 * pose.ctw, pose.hp + 0.45 * lean, pose.hr);
     if (has('neck')) rig.set('neck', rig.D[cb].clone().slerp(headQ, 0.45));
     rig.set('head', headQ);
-    for (const S of ['L', 'R']) { const n = (S === 'L' ? 'left' : 'right') + 'Shoulder'; if (has(n)) rig.setLocal(n, qAxis(V3(0, 0, 1), M[S].sgn * 0.11 * pose['sh' + S])); }
+    // Clavicles lift with high gestures and roll forward during a reach.
+    // The wrist target stays in chest space so IK still owns hand contacts.
+    for (const S of ['L', 'R']) {
+      const n = (S === 'L' ? 'left' : 'right') + 'Shoulder';
+      if (!has(n)) continue;
+      const h = pose['a' + S].h, sign = M[S].sgn;
+      const lift = .11 * pose['sh' + S] + .23 * smooth((h[1] + .4) / 1.2);
+      const reach = .13 * smooth((h[2] - .12) / .74);
+      rig.setLocal(n, qYPR(-sign * reach, 0, sign * lift));
+    }
     // feet: planted spots (world) plus what an action does to them while she stands
     const feet = {};
     for (const S of ['L', 'R']) {
@@ -481,6 +529,19 @@ export class LivActor {
       const twist = clamp(wrapPi(2 * Math.atan2(d, rel.w)), -1.9, 1.9);
       rig.set(p + 'LowerArm', lo.multiply(qAxis(ax, 0.6 * twist)));
       rig.set(p + 'Hand', handQ);
+      // A changing IK pole or a palm parallel to the forearm can flip a
+      // joint in one frame. Limit LOCAL angular speed, leaving pinned IK exact.
+      const chain = [['UpperArm', 12], ['LowerArm', 15], ['Hand', 14]].map(([joint, speed]) => {
+        const n = p + joint;
+        return [n, speed, rig.D[rig.parent[n]].clone().invert().multiply(rig.D[n])];
+      });
+      for (const [n, speed, local] of chain) {
+        const prev = this._armLocal[n];
+        if (prev && !this.handTarget[S]) {
+          prev.rotateTowards(local, speed * dt);
+          rig.setLocal(n, prev);
+        } else this._armLocal[n] = local;
+      }
       this.hands[S].update(dt, a.row);
       this.hands[S].apply();
     }
@@ -542,17 +603,26 @@ export class LivActor {
     });
     return (this._pts = pts);
   }
-  _gaze() {
+  _gaze(dt) {
     const rig = this.rig, M = rig.M;
-    const head = rig.pos('head').clone().add(V3(0, 0.08 * M.ls, 0)), hw = this.body.localToWorld(head.clone());
-    this._headWorld = this.root.worldToLocal(hw.clone());
-    let tgt;
-    if (this.lookTarget) tgt = this.lookTarget.clone().add(V3(this.face.gx * 0.15, this.face.gy * 0.15, 0));
-    else {
-      const dir = V3(0, 0, 1).applyQuaternion(qYPR(this.face.gx, -this.face.gy, 0)).applyQuaternion(rig.D.head);
-      tgt = this.root.worldToLocal(this.body.localToWorld(head.clone().addScaledVector(dir, 2)));
+    const head = rig.pos('head').clone().add(V3(0, .08 * M.ls, 0));
+    const [x, z] = toWorld(head.x, head.z, this.x, this.z, this.yaw);
+    this._headWorld = V3(x, head.y, z);
+    // Track the gaze in head space. A quick eye movement precedes the
+    // slower neck response and also eases the return to idle.
+    const dir = V3(0, 0, 1);
+    if (this.lookTarget) {
+      const [bx, bz] = toBody(this.lookTarget.x, this.lookTarget.z, x, z, this.yaw);
+      dir.set(bx, this.lookTarget.y - head.y, bz).applyQuaternion(rig.D.head.clone().invert());
+      if (dir.lengthSq() < 1e-8) dir.set(0, 0, 1);
+      dir.normalize();
     }
-    this.gaze.position.copy(tgt); this.gaze.updateMatrixWorld();
+    const gain = this.lookTarget ? .1 : 1;
+    dir.applyQuaternion(qYPR(this.face.gx * gain, -this.face.gy * gain));
+    this._eyeDir.lerp(dir, 1 - Math.exp(-dt * 38)).normalize();
+    const aim = this._eyeDir.clone().applyQuaternion(rig.D.head).applyAxisAngle(V3(0, 1, 0), this.yaw);
+    this.gaze.position.copy(this._headWorld).addScaledVector(aim, 2 * M.ls);
+    this.gaze.updateMatrixWorld();
   }
   _props(dt) {
     const rig = this.rig, M = rig.M, p = this.prop;
