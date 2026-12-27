@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Deutschklinik · Cast</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 51% 40%,#fff4df,#dfd3c3 57%,#b9b1a3);color:#143832;font:500 16px system-ui,sans-serif;height:100dvh;overflow:hidden}
+canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+button{cursor:pointer;border:0;background:none;color:inherit;padding:12px 17px;font:600 15px system-ui,sans-serif;border-radius:99px}
+button[aria-pressed=true],button:hover{background:#144f46;color:#fffbef}
+header{position:fixed;left:4%;right:4%;top:4%;display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+header strong{font:700 23px Georgia,serif}nav,footer,aside{pointer-events:auto;padding:5px;background:#fffcf3ed;border-radius:60px;box-shadow:0 4px 25px #49351c17}
+section{position:fixed;left:5%;bottom:15%;pointer-events:none}
+h1{font:500 clamp(40px,6vw,94px) Georgia;letter-spacing:-.045em;margin:6px 0}
+small{font-size:12px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}p{font-size:15px}
+footer{position:fixed;bottom:4%;left:50%;transform:translateX(-50%);white-space:nowrap}
+aside{position:fixed;right:4%;bottom:4%}
+#msg{position:absolute;left:50%;top:40%;padding:20px;transform:translate(-50%,-50%);background:#fff6e6;border-radius:18px;max-width:90%}
+@media(max-width:850px){header{flex-direction:column;gap:14px;top:16px}button{font-size:14px;padding:10px 14px}aside{bottom:78px;right:12px}footer{bottom:16px}section{left:12px;bottom:76px;background:#fffaf0dd;padding:6px 12px;border-radius:15px}section p,section small{display:none}h1{font-size:25px}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script></head>
+<body>
+<header><strong>Deutschklinik</strong><nav><button>Jonas</button><button>Lena</button><button>Anton</button></nav></header>
+<section><small>Altenlinden · Character study</small><h1>Jonas</h1><p>Drag to rotate · Scroll to zoom<br>Silent animation study</p></section>
+<footer><button data-mode="Listen">Listen</button><button data-mode="Speak">Speak</button><button id="pause">Pause</button><button id="replay">Replay</button></footer>
+<aside><button id="view">Full body</button></aside>
+<div id="msg">Loading the studio…</div>
+<script>
+window.addEventListener('error',e=>{const msg=document.getElementById('msg');if(!msg.hidden)msg.textContent='Unable to start the 3D viewer. Check WebGL and your network, then refresh.'})
+</script><script type="module">
+import * as T from 'three'
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js'
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js'
+const $=s=>document.querySelector(s)
+const names=['Jonas','Lena','Anton'],models={}
+const scene=new T.Scene(),cam=new T.PerspectiveCamera(32,1,.018,30)
+const r=new T.WebGLRenderer({antialias:true,alpha:true})
+document.body.prepend(r.domElement)
+r.setPixelRatio(Math.min(2,devicePixelRatio))
+r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.07
+r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap
+const pmrem=new T.PMREMGenerator(r),room=new RoomEnvironment()
+scene.environment=pmrem.fromScene(room,.045).texture;scene.environmentIntensity=.46;pmrem.dispose();room.dispose()
+function spot(x,y,z,c,s){
+ let l=new T.DirectionalLight(c,s);l.position.set(x,y,z);l.target.position.set(0,1.3,0);scene.add(l,l.target);return l
+}
+let key=spot(2.1,4,2.7,0xffe1c4,2.45);key.shadow.mapSize.set(2048,2048)
+Object.assign(key.shadow.camera,{left:-1,right:1,top:1.3,bottom:-1.6,near:.1,far:10})
+key.castShadow=true;key.shadow.normalBias=.0016;key.shadow.bias=-.00007
+spot(-2,2,1.5,0xc7e2ff,.94);spot(-1.8,3,-2,0xffcc88,3.8)
+const ground=new T.Mesh(new T.PlaneGeometry(14,14),new T.ShadowMaterial({opacity:.16}))
+ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;scene.add(ground)
+const orbit=new OrbitControls(cam,r.domElement)
+orbit.enablePan=false;orbit.enableDamping=true;orbit.minDistance=.32;orbit.maxDistance=7;orbit.maxPolarAngle=2.15;orbit.minPolarAngle=.56
+let who=0,model,mixer,mode='Listen',full=false,paused=false,prev=performance.now(),generation=0
+function pose(){
+ let h=who===1?1.69:1.84,y=full?h*.49:h*.804,dist=(full?h*(innerWidth<=850?1.57:1.22):.854)/(2*Math.tan(16*Math.PI/180))*Math.max(1,(full?.42:.635)/cam.aspect)
+ cam.position.set(dist*.23,y+.046,dist);orbit.target.set(0,y,0);orbit.update()
+}
+function resize(){cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();r.setSize(innerWidth,innerHeight);pose()}
+addEventListener('resize',resize);resize()
+function run(){
+ if(!model)return
+ let time=0
+ mixer={update(dt){time=(time+dt)%4;model.update(time,mode)}}
+ mixer.update(0)
+ paused=false;$('#pause').textContent='Pause';prev=performance.now()
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode))
+}
+const sizes={"Lena":[2064125,2064125,2064125],"Anton":[2463435,2463435,2463434],"Jonas":[2935320,2935320,2935319]}
+async function createActor(data){
+ const decode=str=>{if(typeof Uint8Array.fromBase64==='function')return Uint8Array.fromBase64(str);const src=atob(str),out=new Uint8Array(src.length);for(let i=0;i<src.length;i++)out[i]=src.charCodeAt(i);return out}
+ const base=new Float32Array(decode(data.pos).buffer)
+ const positions=base.slice(),scene=new T.Group()
+ let offset=0
+ const texLoader=new T.TextureLoader()
+ const jobs=[]
+ for(let p of data.parts){
+   const geo=new T.BufferGeometry()
+   geo.setAttribute('position',new T.BufferAttribute(positions.subarray(offset,offset+p.size*3),3).setUsage(T.DynamicDrawUsage))
+   offset+=p.size*3
+   geo.setAttribute('normal',new T.BufferAttribute(new Int8Array(decode(p.normal).buffer),3,true))
+   if(p.uv)geo.setAttribute('uv',new T.BufferAttribute(new Float32Array(decode(p.uv).buffer),2))
+   geo.setIndex(new T.BufferAttribute(new Uint16Array(decode(p.idx).buffer),1))
+   const mat=new T.MeshStandardMaterial({color:new T.Color().fromArray(p.color),roughness:p.rough,metalness:p.metal,side:T.DoubleSide,alphaTest:p.cutoff,emissive:new T.Color().fromArray(p.emissive)})
+   if(p.tex)jobs.push(texLoader.loadAsync('data:image/webp;base64,'+p.tex).then(tex=>{
+      tex.flipY=false;tex.colorSpace=T.SRGBColorSpace;tex.wrapS=tex.wrapT=T.RepeatWrapping
+      mat.map=tex;if(mat.emissive.getHex())mat.emissiveMap=tex
+   }))
+   const mesh=new T.Mesh(geo,mat)
+   mesh.frustumCulled=false;mesh.castShadow=mesh.receiveShadow=true;scene.add(mesh)
+ }
+ if(offset!==positions.length)throw Error('Incomplete pose')
+ const motions=data.motions.map(({data,w,big,scale})=>{
+    const b=decode(data),d=new Float32Array(base.length)
+    let i=0,vertex=0
+    while(i<b.length){
+      let gap=0,shift=0,value
+      do{value=b[i++];gap|=(value&127)<<shift;shift+=7}while(value>=128)
+      vertex+=gap
+      for(let a=0;a<3;a++){
+        let q=b[i++]
+        if(big)q=(q|(b[i++]<<8))<<16>>16
+        else q=q<<24>>24
+        d[3*vertex+a]=q*scale
+      }
+    }
+    if(i!==b.length||vertex>=base.length/3)throw Error('Incomplete movement')
+    return {d,w}
+ })
+ await Promise.all(jobs)
+ function update(seconds,mode){
+   const start=mode==='Speak'?120:0,t=seconds*30%120,i=Math.floor(t),f=t-i
+   positions.set(base)
+   for(let m of motions){
+     const a=m.w[start+i]*(1-f)+m.w[start+(i+1)%120]*f
+     if(Math.abs(a)<.00001)continue
+     const d=m.d
+     for(let j=0;j<d.length;j++)positions[j]+=d[j]*a
+   }
+   for(let mesh of scene.children)mesh.geometry.attributes.position.needsUpdate=true
+ }
+ return {scene,update}
+}
+async function choose(i){
+ const n=++generation,name=names[i]
+ $('#msg').hidden=false;$('#msg').textContent='Loading '+name+'…'
+ try{
+ if(!models[name]){
+ const file=name.toLowerCase()
+ const assets=await Promise.all([0,1,2].map(async i=>{
+   const path=file+'-'+i+'.txt'
+   for(const url of [path,'https://raw.githubusercontent.com/EdwinK-UG/deutschklinik-studio/cast-preview-jun/cast-preview/'+path,'https://cdn.jsdelivr.net/gh/EdwinK-UG/deutschklinik-studio@cast-preview-jun/cast-preview/'+path]){
+     try{
+       const ac=new AbortController(),cancel=setTimeout(()=>ac.abort(),18000)
+       const response=await fetch(url,{signal:ac.signal})
+       if(response.ok){
+        const data=await response.text();clearTimeout(cancel)
+        if(data.length===sizes[name][i])return data
+       }
+     }catch{}
+   }
+   throw Error('The preview files are unavailable. Select the character again to retry.')
+ }))
+ models[name]=await createActor(JSON.parse(assets.join('')))
+ }
+ if(n!==generation)return
+ if(model)scene.remove(model.scene)
+ who=i;model=models[name];scene.add(model.scene);pose();run()
+ $('#msg').hidden=true;$('h1').textContent=name
+ document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ }catch(err){$('#msg').textContent='Could not load '+name+'. '+err.message}
+}
+document.querySelectorAll('nav button').forEach((b,i)=>b.onclick=()=>choose(i))
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;run()})
+$('#view').onclick=()=>{full=!full;$('#view').textContent=full?'Portrait':'Full body';pose()}
+$('#pause').onclick=()=>{paused=!paused;$('#pause').textContent=paused?'Play':'Pause'}
+$('#replay').onclick=run
+document.onvisibilitychange=()=>{prev=performance.now()}
+function frame(now){
+ let dt=Math.max(0,(now-prev)*.001);prev=now
+ if(mixer&&!paused&&!document.hidden)mixer.update(dt)
+ orbit.update();r.render(scene,cam);requestAnimationFrame(frame)
+}
+choose(0);requestAnimationFrame(frame)
+</script>
+<!-- embedded -->
+</body></html>
