@@ -624,7 +624,7 @@ function loadVocabulary(){
       link.onload=resolve;link.onerror=()=>{link.remove();reject(new Error('Vocabulary stylesheet unavailable'))};
       if(!link.isConnected)document.head.appendChild(link);
     });
-    if(!window.C1_ART)await scriptFile('grammatik/vocabulary-art.js?v=78e66bc4822b');
+    if(!window.C1_ART)await scriptFile('grammatik/vocabulary-art.js?v=1c3bf27eb562');
     if(!window.C1_VOCAB)await scriptFile('grammatik/vocabulary.js?v=1d22df008584');
   })().catch(e=>{vocabularyP=null;throw e});
   return vocabularyP;

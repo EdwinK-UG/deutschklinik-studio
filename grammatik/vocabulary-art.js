@@ -228,7 +228,68 @@
     return scene({kind:k},e,false);
   }
 
+  function frontPortrait({skin, hairline, mouth, freckles = ''}) {
+    return p('M-48 65Q-45 46 -20 43L-12 40H12L20 43Q45 46 48 65Z','fill="var(--va-ac)"')
+      + p('M-12 31V46Q0 54 12 46V31',`fill="${skin}"`)
+      + c(-35,3,6,skin) + c(35,3,6,skin)
+      + p('M-34 -19Q-32 -47 0 -47Q32 -47 34 -19V8Q32 27 19 35Q0 47 -19 35Q-32 27 -34 8Z',`fill="${skin}"`)
+      + p(`M-34 -9Q-49 -58 0 -58Q49 -58 34 -9${hairline}Z`,'fill="var(--va-ink)"')
+      + p('M-23 -8q5 -3 10 0M13 -8q5 -3 10 0M1 1l-4 11 6 1','fill="none" stroke-width="1.7"')
+      + c(-17,0,2.2,'var(--va-ink)') + c(17,0,2.2,'var(--va-ink)')
+      + p(mouth,'fill="none" stroke-width="1.9"') + freckles;
+  }
+
+  const chapterTwoArt = {
+    'c1-02-001': () => {
+      const portraits = [
+        [65, '#b47d59', 'Q27 -27 13 -30Q-5 -23 -30 -29L-34 -9'],
+        [150, '#edb68a', 'L28 -25Q4 -19 -15 -30L-30 -25L-34 -9'],
+        [235, '#cd956f', 'Q28 -28 21 -29Q0 -27 -22 -31L-34 -9']
+      ];
+      return portraits.map(([x,skin,hairline],i) =>
+        r(x-33,46,66,116,i===1?'var(--va-tint)':'var(--va-paper)',14)
+        + `<g transform="translate(${x} 103) scale(.57)">${frontPortrait({skin,hairline,mouth:'M-8 23Q0 25 8 23'})}</g>`
+      ).join('');
+    },
+    'c1-02-002': () => {
+      const bridge = 'M167 72Q182 82 192 101Q202 117 191 124Q183 127 177 120';
+      return c(146,102,72,'var(--va-tint)')
+        + p('M75 177Q85 152 113 148L114 129Q89 115 88 82Q87 48 117 38Q154 24 174 54L167 72Q182 82 192 101Q202 117 191 124Q183 127 177 120L174 130Q182 144 167 151L148 152L153 177Z','fill="#edb68a"')
+        + p('M88 91Q72 70 90 46Q111 19 151 32Q173 39 177 61Q144 61 126 48Q120 75 101 86L99 114Z','fill="var(--va-ink)"')
+        + p('M143 74q6 -5 13 -2M144 86q7 3 12 -1M156 135q8 1 16 -2','fill="none"')
+        + p(bridge,'fill="none" stroke="var(--va-coral)" stroke-width="5"')
+        + arr(243,71,190,91);
+    },
+    'c1-02-003': () => {
+      const freckles = [[-23,9],[-16,12],[-20,17],[-10,8],[8,9],[14,16],[20,10],[26,15],[3,7]];
+      const spots = freckles.map(([x,y])=>c(x,y,1.45,'#82442d')).join('');
+      return c(113,103,71,'var(--va-tint)')
+        + `<g transform="translate(109 99) scale(1.07)">${frontPortrait({skin:'#efb38e',hairline:'Q24 -28 16 -32Q0 -20 -29 -31L-34 -9',mouth:'M-9 21Q0 30 9 21',freckles:`<g stroke="none">${spots}</g>`})}</g>`
+        + line(139,111,175,104)
+        + c(216,105,41,'#efb38e')
+        + `<g transform="translate(200 83) scale(2.6)" stroke="none">${freckles.filter(([x])=>x>0).map(([x,y])=>c(x*.56,y,1.45,'#82442d')).join('')}</g>`
+        + p('M244 135l19 19','fill="none" stroke-width="7"');
+    },
+    'c1-02-004': () => {
+      // Use a theatrical disguise as the visual cue for the insult.
+      return r(61,31,178,145,'var(--va-ink)',13) + r(81,42,138,123,'var(--va-peach)',6)
+        + [51,76,101,126,151].map(y=>r(67,y,7,9,'var(--va-paper)',1)+r(226,y,7,9,'var(--va-paper)',1)).join('')
+        + `<g transform="translate(150 100) scale(.93)">${frontPortrait({skin:'#d29770',hairline:'L27 -28H-27L-34 -9',mouth:'M-8 25Q3 25 10 19'})}
+           ${p('M-35 -12Q-18 -22 0 -12Q18 -22 35 -12L32 7Q15 15 0 4Q-15 15 -32 7Z','fill="var(--va-ink)"')}
+           ${p('M-27 -3Q-18 -8 -8 -2Q-17 5 -27 -3ZM8 -2Q18 -8 27 -3Q17 5 8 -2Z','fill="var(--va-paper)"')}
+           ${c(-17,-2,2.1,'var(--va-ink)')}${c(17,-2,2.1,'var(--va-ink)')}</g>`;
+    },
+    'c1-02-005': () => {
+      const edge = 'L28 -35Q19 -44 0 -33Q-19 -44 -28 -35L-34 -9';
+      return c(143,100,73,'var(--va-tint)')
+        + `<g transform="translate(143 103) scale(1.17)">${frontPortrait({skin:'#c78f66',hairline:edge,mouth:'M-8 23Q0 25 8 23'})}
+           ${p(`M34 -9${edge}`,'fill="none" stroke="var(--va-gold)" stroke-width="4" stroke-dasharray="3 5"')}</g>`
+        + arr(239,50,180,63);
+    }
+  };
+
   function spec(e) {
+    if(Object.hasOwn(chapterTwoArt,e.id))return {kind:'chapter-two',detail:e.id};
     if(e.visual)return e.visual;
     const lemma=(e.term||e.w||'').replace(/^(?:etw\.|jmdn\.|jmdm\.|sich)\s+/,'');
     const special={hager:'thin',schmächtig:'slight',schlaksig:'lanky',gedrungen:'stocky',falsifizieren:'refute',verifizieren:'verify',empirisch:'observe',dogmatisch:'dogma',Legislative:'legislature',Exekutive:'executive',Judikative:'judiciary',Gewaltenteilung:'separation',abbuchen:'debit',gutschreiben:'credit',Gutschrift:'credit',Dauerauftrag:'standing-order',Dividende:'dividend',Zins:'interest',zinslos:'zero-interest',zinsfrei:'zero-interest',intravenös:'intravenous',intramuskulär:'intramuscular'};
@@ -260,6 +321,7 @@
   }
   function scene(v,e={},labels=true) {
     const kind=v.kind, meaning=(e.en||[])[0]||'', word=e.term||e.w||'';
+    if(kind==='chapter-two' && Object.hasOwn(chapterTwoArt,v.detail))return chapterTwoArt[v.detail]();
     let s='';
     if(kind==='precise'){
       const k=v.detail;
