@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>Am See · Deutschklinik</title>
+<title>Altenlinden · Sahne im Bart | Deutschklinik</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#102e2c;--paper:#fcf9ef;--gold:#ffda86;--muted:#abbbb6;--mint:#a9ead6;--glass:rgba(7,32,34,.78);font-family:system-ui,-apple-system,sans-serif;color:var(--ink)}
@@ -70,6 +70,8 @@ header{inset:11px 12px auto;align-items:start}.brand svg{width:23px;height:23px;
 @media(max-height:520px){header{top:6px}#intro{bottom:12px}h1{font-size:44px;margin:2px 0}#intro p{font-size:14px;margin-bottom:7px}#intro small{font-size:11px}#dock{padding:7px 14px;max-height:42dvh}#controls{margin-top:6px;padding-top:6px}#line{font-size:17px}#controls button{height:31px;min-width:31px}#tip{display:none}#stick{width:65px;height:65px}#walktools{bottom:7px}#tag{padding:5px}}
 #answers{display:flex;gap:8px;margin-top:13px;align-items:center;flex-wrap:wrap}#answers small{font-size:11px;letter-spacing:1px;color:#e9e9d4}#answers button{color:var(--mint);border-radius:21px;padding:9px 13px;border:1px solid #89d7b799}#answers button:hover{background:#1b4846}#answers:after{content:'';height:2px;width:100%;background:#94cebc;transform-origin:left;animation:choice 5.5s linear forwards}@keyframes choice{to{transform:scaleX(0)}}#line button{overflow-wrap:anywhere}
 @media(max-width:670px){#answers{gap:5px}#answers button{font-size:13px;padding:7px 10px}#answers small{width:100%}}
+#titleBeat{opacity:0;position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none;background:radial-gradient(ellipse at center,#062327a8,transparent 76%);color:white;text-shadow:0 2px 18px #071a19}#titleBeat strong{font:normal min(14vw,15vh) Georgia;letter-spacing:-.055em}#titleBeat span,#intro em{font:italic clamp(23px,3vw,35px) Georgia}#intro p span{display:inline-block;font-size:14px;margin-top:11px}#intro h1{font-size:clamp(42px,min(15vw,13vh),110px)}#intro .row{flex-wrap:wrap}
+@media(max-height:540px){#intro h1{font-size:40px}#intro p span{display:none}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
 </head>
@@ -78,8 +80,9 @@ header{inset:11px 12px auto;align-items:start}.brand svg{width:23px;height:23px;
 <header><div class="brand"><i data-i="mountain"></i><span>Deutschklinik</span></div>
 <button id="map" class="glass" aria-label="Tour stops"><b>01 / 03</b> Am Steg</button>
 <nav><button class="glass" id="words" title="Vocabulary"><i data-i="book"></i><span id="count">0 / 10</span></button><button id="practice" class="glass" title="Practice"><i data-i="study"></i><span class="label">Practice</span></button><button id="mute" class="round" aria-label="Mute"></button><button id="help" class="round" aria-label="Guide"><i data-i="guide"></i></button></nav></header>
-<div id="intro"><small>C1 vocabulary &nbsp; / &nbsp; Chapter 2</small><h1>Am See</h1><p>Eigenschaften und Gefühle</p>
-<div class="row"><button id="start" class="primary">Start tour <i data-i="go"></i></button><button id="explore" class="secondary"><i data-i="walk"></i> Free walk</button></div></div>
+<div id="titleBeat"><small>Eine Serie von Deutschklinik</small><strong>Altenlinden</strong><span>Folge 01 &nbsp; · &nbsp; Sahne im Bart</span></div>
+<div id="intro"><small>Staffel 01 &nbsp; / &nbsp; Folge 01</small><h1>Altenlinden</h1><p><em>Sahne im Bart</em><br><span>C1 · Kapitel 2 &nbsp; Eigenschaften und Gefühle</span></p>
+<div class="row"><button id="start" class="primary">Play pilot <i data-i="play"></i></button><button id="explore" class="secondary"><i data-i="walk"></i> Free walk</button></div></div>
 <div id="loading" class="glass">Loading the village…</div>
 <div id="walktools" hidden><button class="glass" id="walk"><i data-i="walk"></i> Free walk</button><button class="round" id="reset" title="Recenter"><i data-i="center"></i></button></div>
 <div id="stick" hidden><b></b></div>
@@ -127,7 +130,7 @@ const fill=new T.DirectionalLight(0xfff2db,.72);fill.position.set(-4,6,8);scene.
 const resize=()=>{
  let w=world.clientWidth,h=world.clientHeight
  if(!w||!h)return
- cam.aspect=w/h;cam.fov=Math.max(47,Math.min(98,2*Math.atan(.461/cam.aspect)*180/pi));cam.updateProjectionMatrix()
+ cam.aspect=w/h;cam.fov=cam.userData.baseFov=Math.max(47,Math.min(98,2*Math.atan(.461/cam.aspect)*180/pi));cam.updateProjectionMatrix()
  r.setPixelRatio(Math.min(devicePixelRatio,1.65,Math.sqrt(1700000/(w*h))))
  r.setSize(w,h)
 }
@@ -163,7 +166,7 @@ function label(text,w,h,x,y,z,bg='#123d33',ink='#ffe8aa',rot=pi){
  const m=plane(x,y,z,w,h,basic(imageTex(new T.CanvasTexture(c)),{side:T.DoubleSide}))
  m.rotation.y=rot;return m
 }
-let water,boats=[],birds=[],trees=[]
+let candle,water,boats=[],birds=[],trees=[]
 function build([alps,tiles,front,tree]){
  const sky=mesh(new T.SphereGeometry(270,56,30),new T.ShaderMaterial({
  side:T.BackSide,depthWrite:false,uniforms:{map:{value:alps}},
@@ -234,7 +237,60 @@ function build([alps,tiles,front,tree]){
  solid(x,z,radius*2,radius*2)
  }
  cafe(0,0,.655)
- const note=box(.08,.788,.237,.33,.013,.216,white);note.rotation.y=.24
+ const icing=std(0xfff2d3),cherry=std(0xb31733),sugar=std(0xf5949e),choc=std(0x421f13),peach=std(0xffcb94)
+ const lump=(x,y,z,a,b,c,m)=>{
+ const o=mesh(new T.SphereGeometry(1,18,13),m,x,y,z);o.scale.set(a,b,c);return o
+ }
+ cyl(.09,.786,.222,.174,.016,white,.159)
+ const rim=(x,y,z,r,s,m)=>{const o=mesh(new T.TorusGeometry(r,s,8,56),m,x,y,z);o.rotation.x=pi/2;return o}
+ rim(.09,.797,.222,.166,.006,copper)
+ const potato=lump(.09,.842,.222,.095,.057,.059,std(0xbd823f))
+ potato.rotation.y=.22
+ for(let j=0;j<11;j++){
+ const a=j*2.4,h=.43+.64*Math.sin(j*8)
+ lump(.09+.093*Math.cos(a)*Math.cos(h),.842+.057*Math.sin(h),.222+.06*Math.sin(a)*Math.cos(h),.004,.0028,.0037,choc)
+ }
+ cyl(.09,.956,.222,.011,.153,cherry)
+ for(let j=0;j<6;j++)cyl(.09,.902+.021*j,.222,.0114,.006,icing).rotation.z=.22
+ cyl(.09,1.04,.222,.0017,.016,choc)
+ const flame=mesh(new T.SphereGeometry(1,12,9),new T.MeshBasicMaterial({color:0xffd455}),.09,1.061,.222,scene)
+ flame.scale.set(.009,.021,.009);flame.castShadow=false
+ candle=flame
+ cafe(0,11.2,.59)
+ const cz=11.27
+ cyl(0,.794,cz,.379,.029,white,.347)
+ rim(0,.81,cz,.369,.006,copper)
+ cyl(0,.895,cz,.313,.17,sugar)
+ for(let y of [.833,.884,.942])rim(0,y,cz,.311,.007,icing)
+ cyl(0,.984,cz,.316,.032,icing)
+ for(let j=0;j<36;j++){
+ const a=pi*j/18,x=.297*Math.sin(a),z=cz+.297*Math.cos(a)
+ lump(x,1.006,z,.032,.031,.032,icing)
+ if(j%3===0)lump(x,1.04,z,.021,.021,.021,cherry)
+ }
+ lump(0,1.007,cz,.197,.028,.235,peach)
+ for(let s of [-1,1]){
+  lump(s*.074,1.036,cz+.047,.028,.014,.034,icing)
+  lump(s*.074,1.048,cz+.045,.014,.009,.016,choc)
+  lump(s*.108,1.034,cz-.026,.031,.005,.023,sugar)
+ }
+ lump(-.207,1.02,cz,.038,.019,.055,peach)
+ lump(-.21,1.036,cz,.019,.007,.032,sugar)
+ for(let j=0;j<14;j++){
+  let a=j*.215+.15
+  lump(.178*Math.cos(a),1.044,cz+.193*Math.sin(a),.038,.026,.037,choc)
+  lump(.07*Math.cos(a),1.034,cz-.099-.036*Math.sin(a),.011,.007,.011,cherry)
+ }
+ lump(0,1.089,cz-.007,.042,.095,.06,peach).rotation.x=-.44
+ for(let j=0;j<6;j++)lump(.21+.013*Math.cos(7*j),1.005,cz+.045*Math.sin(j*2),.007,.006,.009,peach)
+ const brass=std(0xe1ad4f,null,{metalness:.62,roughness:.36})
+ const kz=10.85
+ box(.113,.79,kz,.25,.013,.024,brass)
+ for(let x of [.188,.215])box(x,.79,kz-.025,.016,.013,.037,brass)
+ rim(-.042,.79,kz,.044,.009,brass)
+ box(-.162,.79,kz,.164,.017,.116,paint)
+ const tag=label('7',.136,.096,-.162,.8,kz,'#133c36','#ffe5a8',0)
+ tag.rotation.set(-pi/2,0,pi)
  box(.29,.802,-.072,.205,.052,.264,paint).rotation.y=-.22
  cyl(-.288,.786,.006,.146,.015,white);cyl(-.288,.851,.006,.083,.12,white,.056);cyl(-.288,.913,.006,.072,.003,coffee)
  mesh(new T.TorusGeometry(.043,.009,8,20),white,-.368,.856,.006)
@@ -280,7 +336,7 @@ function build([alps,tiles,front,tree]){
  for(let j of [-1,1])rod(V(x+j*2.4,2.91,12.95),V(x+j*2.4,3.19,11.53),.019,steel)
  }
  }
- label('SEEBANK',2.38,.49,0,3.88,12.75)
+ label('MARKTPLATZ',2.38,.49,0,3.88,12.75)
  label('BÄCKEREI',2.22,.39,5.4,3.2,11.48)
  label('CAFÉ AM SEE',2.38,.39,-5.4,3.2,11.48)
  for(let x of [-6.3,-4.27,-8.56]){
@@ -334,6 +390,7 @@ function build([alps,tiles,front,tree]){
  }
 }
 function surroundings(t){
+ if(candle){candle.scale.y=.021+.002*Math.sin(t*19)+.001*Math.cos(t*23);candle.rotation.z=.15*Math.sin(t*12)}
  if(!water)return
  water.material.uniforms.time.value=t
  boats.forEach((o,i)=>{o.position.set(-21+i*12+Math.sin(t*.069+i)*3,-.552+.044*Math.sin(t*1.7+i),-16-(i%3)*6);o.rotation.z=.045*Math.sin(t*1.4+i);o.rotation.y=.4*Math.sin(.07*t+i)})
@@ -341,44 +398,58 @@ function surroundings(t){
 }
 
 const names=['Lena','Anton','Jonas']
-const stops=['Am Steg','Die Bäckerei','Vor der Bank']
+const stops=['Am Steg','Die Bäckerei','Am Marktplatz']
 const vocab=[
- ['niedergeschlagen','downhearted','Adjective','Nach der Absage wirkt er niedergeschlagen.','The setback has left Anton feeling low.','Nach der Absage lässt Anton den Kopf hängen. Er wirkt ___.',['ausgelassen','niedergeschlagen','missgünstig'],1,'Think of his slumped shoulders after the rejection.'],
- ['nachempfinden','to relate to a feeling','Separable verb','Ich kann deine Enttäuschung nachempfinden.','Lena once felt the same way. The verb emphasizes sharing a feeling through experience.','„Das habe ich selbst erlebt. Ich kann deinen Ärger gut ___.“',['nachempfinden','ablenken','verbergen'],0,'Lena draws on something that happened to her.'],
- ['der Beistand','support in a difficult time','Noun','Sie leistet ihrem Freund Beistand.','Lena offers to stand by Anton at the bank. The usual phrase is jemandem Beistand leisten.','„Danke, dass du mitkommst. Dein ___ bedeutet mir viel.“',['Übermut','Kummer','Beistand'],2,'Which word describes the help Lena offers?'],
- ['der Kummer','sorrow or distress','Noun','Man sieht ihm den Kummer an.','A painful worry can weigh on someone. Jemandem etwas ansehen means you can tell by looking at them.','Sein Traum ist vorerst geplatzt. Man sieht ihm den ___ an.',['Kummer','Frohsinn','Übermut'],0,'Look for a noun describing the sadness you can see on his face.'],
- ['ablenken','to distract, take someone’s mind off something','Separable verb','Das Backen lenkt ihn von seinen Sorgen ab.','Jonas wants to shift Anton’s attention away from his worries for a while.','„Komm, wir backen zusammen. Das wird dich ein bisschen ___.“',['bedauern','ablenken','nachempfinden'],1,'The activity offers a break from worrying.'],
- ['das Einfühlungsvermögen','empathy','Noun','Sie zeigt viel Einfühlungsvermögen.','Lena can sense how Anton is feeling and what he needs.','Lena kann sich in Anton hineinversetzen. Sie hat viel ___.',['Gleichmut','Übermut','Einfühlungsvermögen'],2,'Think of understanding another person’s feelings from the inside.'],
- ['das Fingerspitzengefühl','tact, a delicate touch','Noun','So ein Gespräch erfordert Fingerspitzengefühl.','Knowing when to speak and when to wait takes tact.','Den richtigen Moment für einen Rat zu finden, erfordert ___.',['Fingerspitzengefühl','Hochmut','Kummer'],0,'The key here is timing your words sensitively.'],
- ['der Wagemut','boldness, courage to take a risk','Noun','Ein Neuanfang verlangt Wagemut.','Jonas has an idea that takes courage because success is uncertain.','Trotz des Risikos einen eigenen Laden zu eröffnen, verlangt ___.',['Nostalgie','Wagemut','Schwermut'],1,'Anton would be taking a chance on a new business.'],
- ['die Gelassenheit','composure','Noun','Er reagiert mit erstaunlicher Gelassenheit.','Anton stays calm even though he has no guarantee of success.','Obwohl die Entscheidung noch aussteht, strahlt Anton ___ aus. Er bleibt ganz ruhig.',['Hochmut','Übermut','Gelassenheit'],2,'Pay attention to how calm he sounds before going in.'],
- ['schwarzsehen','to expect the worst','Separable verb','Sie sieht schon wieder schwarz.','Anton refuses to assume everything will go wrong. Notice the separated form sieht … schwarz.','„Eine Absage heißt noch lange nicht, dass alles scheitert. Wir sollten nicht gleich ___.“',['schwarzsehen','ablenken','nachfühlen'],0,'What does a pessimist do when one plan falls through?']
+ ['niedergeschlagen','downhearted','Adjective','Er lässt den Kopf hängen. Er wirkt niedergeschlagen.','Lena notices Anton looks miserable. She suspects he knows something.','Anton schaut traurig auf den leeren Teller. Er wirkt ___.',['ausgelassen','niedergeschlagen','missgünstig'],1,'His favourite part of the party is missing.'],
+ ['nachempfinden','to relate to a feeling','Separable verb','Ich kann deinen Ärger gut nachempfinden.','Lena knows that feeling from experience. Listen for the teasing twist in her next breath.','„Mir ist das auch passiert. Ich kann deine Enttäuschung gut ___.“',['nachempfinden','ablenken','verbergen'],0,'You can put yourself in the other person’s shoes.'],
+ ['der Beistand','support in a difficult moment','Noun','Sie leistet ihm Beistand.','Jonas wants someone in his corner. Jemandem Beistand leisten means to stand by someone.','„Komm mit, bitte. Allein traue ich mich nicht. Ich brauche deinen ___.“',['Übermut','Kummer','Beistand'],2,'Jonas is asking you to stand by him.'],
+ ['der Kummer','sorrow or distress','Noun','Man sieht ihm den Kummer an.','This is quite a big word for a missing slice of cake. Anton is milking it.','„Du weinst ja fast! Was bereitet dir solchen ___?“',['Kummer','Frohsinn','Übermut'],0,'Look for a noun that describes distress.'],
+ ['ablenken','to distract','Separable verb','Anton lenkt Lena mit einem Trick ab.','Notice how ab moves to the end in the example. With sollte, the infinitive stays in one piece.','„Erzähl ihr einen Witz! Wir müssen sie von der Überraschung ___.“',['bedauern','ablenken','nachempfinden'],1,'Get her thinking about something else.'],
+ ['das Einfühlungsvermögen','empathy','Noun','Sie zeigt viel Einfühlungsvermögen.','Anton says this with a straight face after Lena teases him. He means the opposite.','Wer spürt, wie es anderen geht, hat viel ___.',['Gleichmut','Übermut','Einfühlungsvermögen'],2,'Think of understanding another person’s feelings from the inside.'],
+ ['das Fingerspitzengefühl','tact, a delicate touch','Noun','Kritik zu äußern erfordert Fingerspitzengefühl.','The word works both for handling a sensitive situation and for delicate work with your hands.','Wie sagt man ihr das, ohne sie zu kränken? Das erfordert ___.',['Fingerspitzengefühl','Hochmut','Kummer'],0,'Choose your words carefully.'],
+ ['der Wagemut','boldness, daring','Noun','Die Idee zeugt von Wagemut.','Lena is teasing Anton about the risk he took with her birthday surprise.','Vor hundert Gästen einen völlig neuen Trick auszuprobieren, erfordert ___.',['Nostalgie','Wagemut','Schwermut'],1,'What does it take to risk making a fool of yourself?'],
+ ['die Gelassenheit','composure','Noun','Er bleibt die Ruhe selbst. Ich bewundere seine Gelassenheit.','Lena can hardly believe how calm Anton is under questioning.','Selbst im größten Chaos bleibt er ruhig. Ich beneide ihn um seine ___.',['Ungeduld','Aufregung','Gelassenheit'],2,'Look for the quality of staying calm under pressure.'],
+ ['schwarzsehen','to expect the worst','Separable verb','Sie sieht schon wieder schwarz.','Jonas catches himself predicting disaster. Notice the separated form sieht … schwarz.','„Vielleicht gefällt ihr die Torte ja. Lass uns nicht gleich ___.“',['schwarzsehen','ablenken','nachfühlen'],0,'What does a pessimist do?']
 ]
-// speaker, German, English, recording number, term, spoken form, pause in ms
+// actor, dialogue, translation, acting cue, word index, highlighted form, hold in ms, camera
 const lines=[
  [
- [0,'Anton, du wirkst so niedergeschlagen. Was ist denn los?','Anton, you look so down. What’s the matter?',0,0,'niedergeschlagen',310],
- [1,'Die Bank hat meinen Antrag abgelehnt. Jetzt wird wohl nichts aus dem eigenen Café.','The bank turned down my application. I guess I won’t be opening my own café after all.',1,-1,'',550],
- [0,'Das kann ich gut nachempfinden. Mir ging es letztes Jahr ganz ähnlich.','I know just how that feels. I went through something very similar last year.',2,1,'nachempfinden',210],
- [1,'Echt? Und was hat dir damals geholfen?','Really? What helped you back then?',3,-1,'',390],
- [0,'Der Beistand meiner Freunde. Soll ich morgen mit dir zur Bank gehen?','The support of my friends. Would you like me to go to the bank with you tomorrow?',4,2,'Beistand',300],
- [1,'Ja, gern. Zu zweit traue ich mich, noch mal nachzufragen.','Yes, please. With someone by my side, I’ll have the courage to ask again.',5,-1,'',900]
+ [0,'Anton. Warum steckt da eine Kerze in einer Kartoffel?','Anton. Why is there a candle stuck in a potato?','down',-1,'',180,'plate'],
+ [1,'Die Torte war kurz weg.','The cake was gone for a second.','avoid',-1,'',260,'anton'],
+ [0,'Kurz?','A second?','brow',-1,'',125,'lena'],
+ [1,'Na ja. Sie ist immer noch weg.','Well. It’s still gone.','shrug',-1,'',410,'anton'],
+ [0,'Und warum bist du so niedergeschlagen? Ich hab Geburtstag.','And why are you the one looking so down? It’s my birthday.','tilt',0,'niedergeschlagen',180,'both'],
+ [1,'Du hast doch gesagt, ich krieg das größte Stück.','You said I could have the biggest slice.','sad',-1,'',300,'both'],
+ [0,'Ach, der arme Anton. So ein Kummer.','Oh, poor Anton. Such sorrow.','mock',3,'Kummer',150,'lena'],
+ [0,'Kann ich gut nachempfinden. Mir fehlt die ganze Torte.','I can relate. I’m missing the whole cake.','smile',1,'nachempfinden',260,'lena'],
+ [1,'Dein Einfühlungsvermögen haut mich echt um.','I’m blown away by your empathy.','dry',5,'Einfühlungsvermögen',200,'anton'],
+ [0,'Sag mal, ist das Sahne in deinem Bart?','Hang on, is that cream in your beard?','brow',-1,'',480,'both'],
+ [1,'Die ist von gestern.','That’s from yesterday.','avoid',-1,'',850,'anton']
  ],[
- [2,'Hey! Du kommst vom Steg, oder? Wie geht’s Anton?','Hey! You came from the pier, right? How’s Anton doing?',-1,-1,'',720],
- [2,'Ja, man sieht ihm den Kummer an.','Yeah, you can see the sadness in his face.',-1,3,'Kummer',340],
- [2,'Ich wollte ihn mit einem Stück Apfelkuchen ablenken.','I wanted to take his mind off it with a slice of apple cake.',-1,4,'ablenken',260],
- [2,'Und Lena? Die hat sich einfach zu ihm gesetzt.','And Lena? She just sat down next to him.',-1,-1,'',180],
- [2,'Dieses Einfühlungsvermögen hätte ich auch gern.','I wish I had that kind of empathy.',-1,5,'Einfühlungsvermögen',490],
- [2,'Weißt du, wann man besser mal nichts sagt? Dafür braucht man Fingerspitzengefühl.','Knowing when it’s better to say nothing? That takes tact.',-1,6,'Fingerspitzengefühl',490],
- [2,'Übrigens, die alte Backstube hier nebenan steht leer. Zwei Tische passen da locker rein.','By the way, the old bakehouse next door is empty. There’s easily room for two tables.',-1,-1,'',220],
- [2,'Ein kleines Café? Dafür braucht’s schon ein bisschen Wagemut. Aber ich trau’s ihm zu.','A little café? It takes a bit of nerve. But I think he can do it.',-1,7,'Wagemut',900]
+ [2,'Psst! Hat Anton noch Sahne im Bart?','Psst! Does Anton still have cream in his beard?','tilt',-1,'',230,'jonas'],
+ [2,'Ich hab ihm doch extra eine Serviette gegeben.','I even gave him a napkin.','dry',-1,'',230,'jonas'],
+ [2,'Der sollte Lena doch nur ablenken, bis ich fertig bin.','He was only supposed to distract Lena until I was done.','brow',4,'ablenken',190,'shop'],
+ [2,'Jetzt verhört sie ihn seit zehn Minuten. Läuft!','Now she’s been interrogating him for ten minutes. Going great!','grin',-1,'',390,'shop'],
+ [2,'So. Und jetzt brauch ich deinen Beistand.','Right. Now I need you to back me up.','nod',2,'Beistand',240,'jonas'],
+ [2,'Ich hab ihr Gesicht auf die Torte gemacht.','I put her face on the cake.','smile',-1,'',360,'jonas'],
+ [2,'Allein für die Nase hab ich drei Stunden gebraucht. Reines Marzipan!','The nose took me three hours. Pure marzipan!','grin',-1,'',260,'shop'],
+ [2,'Wie sag ich ihr, dass die Nase nicht kleiner ging?','How do I tell her I couldn’t make the nose any smaller?','tilt',-1,'',200,'shop'],
+ [2,'Da brauch ich jetzt echt Fingerspitzengefühl.','I’m really going to need some tact here.','sad',6,'Fingerspitzengefühl',350,'jonas'],
+ [2,'Ach, nicht gleich schwarzsehen. Sie liebt Marzipan.','Oh, let’s not expect the worst. She loves marzipan.','nod',9,'schwarzsehen',650,'jonas']
  ],[
- [0,'Du wirkst heute viel ruhiger. Woher kommt diese Gelassenheit?','You seem much calmer today. Where does that composure come from?',6,8,'Gelassenheit',210],
- [1,'Ich weiß jetzt, dass ich nicht alles allein schaffen muss.','Now I know I don’t have to do everything on my own.',7,-1,'',400],
- [0,'Und wenn sie den Antrag wieder ablehnen?','And if they turn down the application again?',8,-1,'',190],
- [1,'Dann suche ich einen kleineren Laden. Ich will nicht gleich schwarzsehen.','Then I’ll look for a smaller shop. I don’t want to assume the worst.',9,9,'schwarzsehen',370],
- [0,'Das klingt gut. Wollen wir reingehen?','That sounds good. Shall we go in?',10,-1,'',250],
- [1,'Ja. Danke, dass du mir gestern so viel Mut gemacht hast.','Yes. Thanks for giving me so much encouragement yesterday.',11,-1,'',950]
+ [0,'Das bin ja ich!','That’s me!','grin',-1,'',270,'cake'],
+ [1,'Alles Gute zum Geburtstag, Lena!','Happy birthday, Lena!','grin',-1,'',370,'both'],
+ [0,'Meine Nase als Skisprungschanze.','My nose as a ski jump.','down',-1,'',320,'cake'],
+ [0,'Also, so viel Wagemut hätte ich euch gar nicht zugetraut.','Well, I didn’t think you two had it in you.','smile',7,'Wagemut',230,'lena'],
+ [1,'Warte mal ab, bis du die Ohren probierst.','Just wait till you try the ears.','nod',-1,'',240,'anton'],
+ [0,'Ohren? Ich seh nur eins.','Ears? I only see one.','down',-1,'',400,'cake'],
+ [1,'Komisch.','Odd.','avoid',-1,'',600,'anton'],
+ [0,'Deine Gelassenheit hätte ich gern.','I wish I could stay as calm as you.','dry',8,'Gelassenheit',220,'lena'],
+ [0,'Anton. Was kaust du da?','Anton. What are you chewing?','brow',-1,'',460,'lena'],
+ [1,'Ich hör dich so schlecht.','I’m having trouble hearing you.','grin',-1,'',900,'anton'],
+ [0,'Moment mal. Da liegt ein Schlüssel unter dem Teller.','Hang on. There’s a key under the plate.','down',-1,'',180,'both'],
+ [1,'Seehotel. Zimmer sieben.','Lake Hotel. Room seven.','down',-1,'',550,'key'],
+ [0,'Das Hotel ist seit zwanzig Jahren zu.','That hotel’s been closed for twenty years.','brow',-1,'',1000,'lena']
  ]]
 const examples=Array.from({length:10},(_,k)=>lines.flatMap((a,i)=>a.map((l,j)=>[i,j,l])).find(t=>t[2][4]===k))
 
@@ -405,62 +476,94 @@ async function createActor(data){
    mesh.frustumCulled=false;mesh.castShadow=mesh.receiveShadow=true;scene.add(mesh)
  }
  if(offset!==positions.length)throw Error('Incomplete pose')
- const motions=data.motions.map(({data,w,big,scale})=>{
-    const b=decode(data),d=new Float32Array(base.length)
-    let i=0,vertex=0
-    while(i<b.length){
-      let gap=0,shift=0,value
-      do{value=b[i++];gap|=(value&127)<<shift;shift+=7}while(value>=128)
-      vertex+=gap
-      for(let a=0;a<3;a++){
-        let q=b[i++]
-        if(big)q=(q|(b[i++]<<8))<<16>>16
-        else q=q<<24>>24
-        d[3*vertex+a]=q*scale
-      }
-    }
-    if(i!==b.length||vertex>=base.length/3)throw Error('Incomplete movement')
-    return {d,w}
- })
+ const poses=data.poses.map(s=>new Int16Array(decode(s).buffer))
  await Promise.all(jobs)
- function update(seconds,talk){
-   const t=seconds*30%120,i=Math.floor(t),f=t-i
-   positions.set(base)
-   for(let m of motions){
-     const j=(i+1)%120,a=lerp(lerp(m.w[i],m.w[j],f),lerp(m.w[i+120],m.w[120+j],f),talk)
-     if(Math.abs(a)<.00001)continue
-     const d=m.d
-     for(let j=0;j<d.length;j++)positions[j]+=d[j]*a
-   }
-   for(let mesh of scene.children)mesh.geometry.attributes.position.needsUpdate=true
+ const weights=new Float32Array(poses.length),chin=data.chin
+ const moving=[],neck=[],torso=[],normals=new Map()
+ const zones=scene.children.map((m,i)=>m.geometry.attributes)
+ let first=0
+ for(let a of zones){
+  let active=false
+  const nj=a.normal.array.slice()
+  normals.set(a,nj)
+  for(let j=0;j<a.position.count;j++,first++){
+   const k=3*first,y=base[k+1],x=base[k]
+   const h=first<data.end||y>=chin?1:smooth((y-chin+.12)/.12)
+   const b=smooth((y-chin+.29)/.17)*(1-smooth((Math.abs(x)-.128)/.072))
+   if(!h&&!b)continue
+   active=true
+   if(h)neck.push(k,h)
+   if(b)torso.push(k,b)
+  }
+  if(active)moving.push(a)
  }
- return {scene,update}
+ const rot=new T.Matrix4(),euler=new T.Euler()
+ const face=new T.Group();scene.add(face)
+ const pivot=V(0,chin+.035,-.022)
+ function update(dt,target,angles,breath,snap){
+  positions.set(base)
+  for(let i=0;i<poses.length;i++){
+   let a=weights[i]=lerp(weights[i],target[i],snap?1:1-Math.exp(-dt*(i<5?40:i===5?55:9)))
+   if(a<.002)continue
+   const p=poses[i]
+   for(let j=0;j<p.length;j+=4){
+    const k=p[j]*3,c=.00001*a
+    positions[k]+=p[j+1]*c;positions[k+1]+=p[j+2]*c;positions[k+2]+=p[j+3]*c
+   }
+  }
+  euler.set(...angles,'YXZ')
+  const m=rot.makeRotationFromEuler(euler).elements
+  face.position.copy(pivot);face.position.y+=breath
+  face.rotation.copy(euler)
+  for(let j=0;j<neck.length;j+=2){
+   const k=neck[j],h=neck[j+1],x=positions[k],y=positions[k+1]-pivot.y,z=positions[k+2]-pivot.z
+   positions[k]+=h*((m[0]-1)*x+m[4]*y+m[8]*z)
+   positions[k+1]+=h*(m[1]*x+(m[5]-1)*y+m[9]*z)
+   positions[k+2]+=h*(m[2]*x+m[6]*y+(m[10]-1)*z)
+  }
+  for(let j=0;j<torso.length;j+=2)positions[torso[j]+1]+=breath*torso[j+1]
+  let cursor=0
+  for(let a of zones){
+   let end=cursor+3*a.position.count
+   if(end<=data.end*3||base[cursor+1]>chin&&a.position.count>9000){
+    const ns=a.normal.array,src=normals.get(a)
+    for(let j=0;j<ns.length;j+=3){
+     const x=src[j],y=src[j+1],z=src[j+2]
+     ns[j]=Math.round(clamp(m[0]*x+m[4]*y+m[8]*z,-127,127))
+     ns[j+1]=Math.round(clamp(m[1]*x+m[5]*y+m[9]*z,-127,127))
+     ns[j+2]=Math.round(clamp(m[2]*x+m[6]*y+m[10]*z,-127,127))
+    }
+    a.normal.needsUpdate=true
+   }
+   cursor=end
+  }
+  for(let a of moving)a.position.needsUpdate=true
+ }
+ return {scene,update,face,weights,angles:[0,0,0],blink:1+3*Math.random()}
 }
-const sizes={"Lena":[2064125,2064125,2064125],"Anton":[2463435,2463435,2463434],"Jonas":[2935320,2935320,2935319]}
 const cast=[],shadows=[]
 async function loadActor(name,i){
-
- const file=name.toLowerCase()
- const assets=await Promise.all([0,1,2].map(async i=>{
-   const path='../cast-preview/'+file+'-'+i+'.txt'
-   for(const url of [path,'https://raw.githubusercontent.com/EdwinK-UG/deutschklinik-studio/cast-preview-jun/cast-preview/'+path.split('/').pop(),'https://cdn.jsdelivr.net/gh/EdwinK-UG/deutschklinik-studio@cast-preview-jun/cast-preview/'+path.split('/').pop()]){
-     try{
-       const ac=new AbortController(),cancel=setTimeout(()=>ac.abort(),18000)
-       const response=await fetch(url,{signal:ac.signal})
-       if(response.ok){
-        const data=await response.text();clearTimeout(cancel)
-        if(data.length===sizes[name][i])return data
-       }
-     }catch{}
-   }
-   throw Error('The preview files are unavailable. Select the character again to retry.')
- }))
- 
- const actor=await createActor(JSON.parse(assets.join('')))
+ const file=name.toLowerCase()+'.json'
+ let asset
+ for(const url of [file,'https://raw.githubusercontent.com/EdwinK-UG/deutschklinik-studio/altenlinden-kuchen/am-see/'+file,'https://cdn.jsdelivr.net/gh/EdwinK-UG/deutschklinik-studio@altenlinden-kuchen/am-see/'+file]){
+  const ac=new AbortController(),cancel=setTimeout(()=>ac.abort(),18000)
+  try{
+   const response=await fetch(url,{signal:ac.signal})
+   if(response.ok){asset=await response.json();if(asset.poses)break}
+  }catch{}finally{clearTimeout(cancel)}
+ }
+ if(!asset?.poses)throw Error('Missing actor '+name)
+ const actor=await createActor(asset)
+ if(i===1){
+  const cream=std(0xfff8de)
+  for(let [x,y,z,s] of [[.033,-.033,.102,.013],[.026,-.025,.104,.009],[.04,-.041,.099,.007],[.017,-.051,.106,.005]]){
+   mesh(new T.SphereGeometry(s,12,8),cream,x,y,z,actor.face).scale.z=.67
+  }
+ }
  cast[i]=actor
  const shade=new T.ShaderMaterial({transparent:true,depthWrite:false,vertexShader:'varying vec2 st;void main(){st=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec2 st;void main(){float a=1.-smoothstep(0.,.5,distance(st,vec2(.5)));gl_FragColor=vec4(.063,.038,.022,.48*a);}'})
  shadows[i]=plane(0,.01,0,.94,.59,shade,scene);shadows[i].rotation.x=-pi/2;shadows[i].castShadow=false
- actor.phase=[.29,2.44,1.64][i];actor.talk=0;actor.last=-1
+ actor.last=-1
  scene.add(actor.scene)
  placeCast(pairAtBank)
 }
@@ -471,27 +574,47 @@ function placeCast(bank){
  let x=i===2?5.28:(i===0?-1:1)*(bank?-.94:1.02)
  let z=i===2?11.29:bank?11.31:-.12
  a.scene.position.set(x,.002,z)
- a.scene.rotation.y=i===2?pi-.12:(i===0?1:-1)*1.06+(bank?pi:0)
+ a.scene.rotation.y=i===2?pi-.12:(i===0?1:-1)*1.075+(bank?pi:0)
  shadows[i].position.set(x,.008,z)
  })
 }
+let track=null
 function updateCast(t,dt){
  cast.forEach((a,i)=>{
- let m=a.scene,dist=m.position.distanceTo(pos)
- if(t-a.last<(dist>7?.085:1/31))return
- const elapsed=Math.min(.24,t-a.last)
- a.last=t
- let speaking=voice===i&&!paused
- let aim=playingTime()
- const open=speaking?clamp(.83+.19*Math.cos(aim*14.3)+.13*Math.sin(aim*21.8)):0
- a.talk=lerp(a.talk,open,1-Math.exp(-elapsed*(speaking?18:11)))
- a.phase+=elapsed*(speaking?1.095+.097*Math.sin(aim*3.8):.98+.08*Math.sin(t*1.4+i))
- a.update(a.phase,a.talk)
- let face=i===2?pi+(dist<6?clamp(Math.atan2(m.position.x-pos.x,m.position.z-pos.z),-.55,.55):-.14):(i===0?1:-1)*(pairAtBank?1.17:1.06)+(pairAtBank?pi:0)
- m.rotation.y=lerp(m.rotation.y,face+.021*Math.sin(t*1.6+i)+.029*a.talk,1-Math.exp(-elapsed*5))
+ const m=a.scene,dist=m.position.distanceTo(pos)
+ if(t-a.last<(dist>7?.1:1/55))return
+ const elapsed=Math.min(.18,t-a.last);a.last=t
+ const talking=i===voice&&!paused,active=mode==='dialog'&&(stop===1)===(i===2)
+ const row=lines[stop][idx],turn=active&&row[0]===i
+ const time=active?playingTime():0
+ const cue=turn?row[3]:''
+ const pulse=(at,w)=>Math.exp(-(((time-at)/w)**2))
+ const target=talking&&track?track.pose(time):[0,0,0,0,0]
+ const q=t-a.blink
+ if(q>.23)a.blink=t+2.2+Math.random()*3.4
+ let blink=smooth(q/.063)*(1-smooth((q-.082)/.105))
+ const amused=active&&!turn&&((stop===0&&[1,3,7,8,10].includes(idx))||(stop===2&&[0,1,3,9].includes(idx)))
+ const startled=active&&!turn&&(stop===0&&idx===9||stop===2&&idx===12)
+ const smile=cue==='grin'?.88:cue==='smile'?.64:cue==='mock'?.42:amused?.47:active?.05:.2
+ const brow=cue==='brow'||cue==='mock'||cue==='tilt'?.33+.52*pulse(.35,.34):startled?.7:cue==='grin'?.26:0
+ target.push(blink,smile*(talking?.58:1),brow,cue==='sad'||cue==='mock'?.74:0,smile*(1-blink),cue==='dry'?.48:0)
+ const side=i===0?1:-1
+ let down=(cue==='down'||active&&row[3]==='down'&&!turn)
+ let pitch=i===2?0:(i===0?-.071:.069),head=i===2?0:side*.27,tilt=0
+ if(i===2&&dist<6)head=clamp(Math.atan2(m.position.x-pos.x,m.position.z-pos.z)+.12,-.46,.46)
+ if(down){pitch=.35;head=side*.06}
+ if(cue==='avoid'){head-=side*.39*pulse(.48,.48);pitch+=.17*pulse(.4,.43)}
+ if(cue==='tilt'||cue==='mock')tilt=side*.115
+ if(cue==='nod'||cue==='grin')pitch+=.105*pulse(.38,.135)-.034*pulse(.61,.13)
+ if(cue==='sad')pitch+=.14
+ if(cue==='brow'||cue==='shrug')pitch-=.081*pulse(.36,.26)
+ if(amused)tilt=-side*.06
+ if(startled)pitch-=.08
+ const wanted=[pitch,head,tilt]
+ a.angles=a.angles.map((v,j)=>lerp(v,wanted[j],1-Math.exp(-elapsed*(j===1?9:7))))
+ a.update(elapsed,target,a.angles,.0028*Math.sin(t*(1.4+i*.17)+i*2),false)
  })
 }
-
 let mode='intro',stop=0,idx=0,voice=-1,paused=false,muted=false,speed=1,translated=false,guided=true,transition=null
 let historySet=new Set(),seen=new Set(),starred=new Set(),lineStart=0,timer=0,serial=0,utterance=null,source='quiet',ready=false,pending=null,tipTimer
 const pos=V(.48,1.54,5.19)
@@ -499,10 +622,10 @@ let yaw=.095,pitch=-.098,pan=0,tilt=0,freeGoal=null,stick=[0,0],look=null
 const keys=new Set()
 const viewpoints=[[0,1.53,4.14,0,-.137],[5.43,1.56,8.22,pi,-.117],[.1,1.55,7.53,pi,-.126]]
 const points=[[0,0],[5.28,11.29],[0,11.31]]
-const places=['Am Steg','Vor der Bäckerei','Am nächsten Morgen']
+const places=['Am Steg','Vor der Bäckerei','Am Marktplatz']
 const audioBase='https://deutschklinik-am-see-c1.workspace-667280.chatgpt.site/'
-const audio=new Audio(),air=new Audio(audioBase+'amb.mp3')
-audio.preload='auto';air.loop=true;air.volume=.28
+const air=new Audio(audioBase+'amb.mp3')
+air.loop=true;air.volume=.28
 const synth=window.speechSynthesis
 const germanVoices=()=>synth?.getVoices().filter(x=>/^de[-_]/i.test(x.lang)).sort((a,b)=>score(b)-score(a))||[]
 function score(v){return (/premium|enhanced|natural|neural|google/i.test(v.name)?8:0)+(/de[-_]DE/i.test(v.lang)?3:0)+(/daniel|markus|stefan|yannick|martin|conrad|hans|felix/i.test(v.name)?2:0)}
@@ -518,11 +641,11 @@ function ambience(){
 function halt(){
  ++serial;voice=-1;$('answers').hidden=true;$('answers').innerHTML=''
  clearTimeout(timer)
- audio.onended=audio.onerror=audio.onplaying=null;audio.pause()
+ track=null
  if(utterance){synth?.cancel();utterance=null}
  source='quiet'
 }
-function playingTime(){return source==='audio'?audio.currentTime:Math.max(0,(performance.now()-lineStart)/1000)}
+function playingTime(){return Math.max(0,(performance.now()-lineStart)/1000)}
 function cue(){
  $('play').innerHTML=icon(paused?'play':'pause')
  $('play').title=paused?'Resume':'Pause'
@@ -538,7 +661,7 @@ function refresh(){
  $('stick').hidden=mode!=='free'
  $('dock').hidden=mode!=='dialog'
  $('landmark').hidden=mode!=='free'
- $('walk').innerHTML=mode==='free'||!guided?icon('play')+' Guided tour':icon('walk')+' Free walk'
+ $('walk').innerHTML=mode==='free'||!guided?icon('play')+' Play pilot':icon('walk')+' Free walk'
  $('count').textContent=seen.size+' / 10'
  $('fade').classList.toggle('visible',false)
  cue()
@@ -558,81 +681,130 @@ function showLine(){
 function responseTurn(n){
  source='gap'
  let answers=$('answers')
- answers.innerHTML='<small>Reply or listen</small><button id="reply0" lang="de">Er ist noch niedergeschlagen.</button><button id="reply1" lang="de">Lena ist bei ihm.</button>'
+ answers.innerHTML='<small>Reply or listen</small><button id="reply0" lang="de">Nur ein bisschen.</button><button id="reply1" lang="de">Welcher Teil ist Bart?</button>'
  answers.hidden=false
  const respond=i=>{
  if(serial!==n||paused)return
  clearTimeout(timer)
  const l=lines[1][1]
- l[1]=i===1?'Zum Glück. Man sieht ihm den Kummer an.':i===0?'Ja, man sieht ihm den Kummer an.':'Man sieht ihm den Kummer an, oder?'
- l[2]=i===1?'Thank goodness. You can see the sadness in his face.':i===0?'Yeah, you can see the sadness in his face.':'You can see the sadness in his face, can’t you?'
+ l[1]=i===1?'So schlimm? Ich hab ihm drei Servietten gegeben!':i===0?'Nur ein bisschen? Vorhin war der ganze Bart weiß!':'Ich hab ihm doch extra eine Serviette gegeben.'
+ l[2]=i===1?'That bad? I gave him three napkins!':i===0?'Just a little? His whole beard was white a minute ago!':'I even gave him a napkin.'
  advance()
  }
  $('reply0').onclick=()=>respond(0);$('reply1').onclick=()=>respond(1)
  timer=setTimeout(()=>respond(-1),5500)
 }
+function speechTrack(text,rate){
+ const beats=[],anchors=[]
+ let end=0,anchor=0,when=0,pace=rate,prior=-1
+ const add=(id,amp,len)=>{beats.push({id,amp,time:end+len*.5});end+=len}
+ const words=[...text.toLowerCase().matchAll(/[a-zäöüß]+/g)]
+ words.forEach(({0:w,index},i)=>{
+  anchors.push({index,time:end})
+  const bits=w.match(/sch|ch|ei|ai|eu|äu|ie|au|ph|ck|qu|[a-zäöüß]/g)
+  bits.forEach((c,j)=>{
+   if(c==='h'&&j&&/[aeiouäöü]/.test(bits[j-1]))return
+   if(j&&c===bits[j-1])return
+   if(c==='ei'||c==='ai'){add(0,.94,.08);add(1,.69,.06)}
+   else if(c==='au'){add(0,.92,.076);add(2,.86,.068)}
+   else if(c==='eu'||c==='äu'){add(4,.92,.08);add(1,.72,.065)}
+   else if(c==='a')add(0,.99,.109)
+   else if(c==='e'||c==='ä')add(3,j===bits.length-1?.48:.83,.085)
+   else if(c==='i'||c==='ie'||c==='y')add(1,.86,c==='ie'?.122:.082)
+   else if(c==='u'||c==='ü'||c==='qu')add(2,.93,.096)
+   else if(c==='o'||c==='ö')add(4,.97,.11)
+   else if(/^[mbp]$/.test(c))add(-1,0,.078)
+   else if(c==='sch')add(2,.55,.084)
+   else if(/^(s|ß|z|ch|f|ph|v|w)$/.test(c))add(1,.27,.057)
+   else add(3,.22,.043)
+  })
+  const gap=text.slice(index+w.length,words[i+1]?.index??text.length)
+  if(i===words.length-1)add(-1,0,.07)
+  else if(/[.?!…]/.test(gap))add(-1,0,.32)
+  else if(/,/.test(gap))add(-1,0,.125)
+  else end+=.021
+ })
+ return {length:end/rate,
+ boundary(at,t){
+  const next=anchors.find(a=>a.index===at)
+  if(!next||at<=prior)return
+  if(prior>=0&&t>.24)pace=lerp(pace,clamp(next.time/t,.63*rate,1.56*rate),.55)
+  prior=at;anchor=next.time;when=t
+ },
+ pose(t){
+  const now=anchor+Math.max(0,t-when)*pace+.024,out=[0,0,0,0,0]
+  if(now>end+.04)return out
+  let j=0
+  while(j<beats.length&&beats[j].time<now)j++
+  const l=beats[Math.max(0,j-1)],r=beats[Math.min(j,beats.length-1)]
+  if(!l||!r)return out
+  const f=l===r?0:smooth((now-l.time)/(r.time-l.time))
+  if(l.id>=0)out[l.id]+=l.amp*(1-f)
+  if(r.id>=0)out[r.id]+=r.amp*f
+  return out
+ }}
+}
+function voiceFor(actor){
+ const list=germanVoices()
+ const women=list.filter(v=>/anna|petra|katja|helena|hedda|amalie|marlene|vicki|lara|elke|amala|flora|klara|sandra|female|steffi|yvonne|google deutsch/i.test(v.name))
+ const men=list.filter(v=>!women.includes(v)&&/daniel|markus|stefan|yannick|martin|conrad|hans|felix|ralf|florian|thorsten|klaus|bernd|male|christoph/i.test(v.name))
+ const choices=[...men,...list.filter(v=>!women.includes(v)&&!men.includes(v))]
+ return actor===0?women[0]||list[0]:choices[actor-1]||choices[0]||list[actor%list.length]
+}
 function say(){
  halt();paused=false;showLine()
- const [actor,de,en,id,k,word,gap]=lines[stop][idx]
+ const [actor,de,en,act,k,word,gap]=lines[stop][idx]
  const n=serial
  let ended=false
  const valid=()=>n===serial&&!paused&&!ended
- const duration=clamp(730+de.split(/\s+/).length*361+de.length*10,1850,7700)/speed
+ const rate=speed*([1.03,.97,1.055][actor])*(act==='sad'||act==='avoid'?.94:act==='grin'?1.04:1)
+ track=speechTrack(de,rate)
+ const duration=Math.max(1300,track.length*1000+220)
+ lineStart=performance.now()
  function finish(){
   if(!valid())return
-  ended=true;voice=-1;source='gap';clearTimeout(timer)
+  ended=true;voice=-1;source='gap';clearTimeout(timer);utterance=null
   if(stop===1&&idx===0){responseTurn(n);return}
-  timer=setTimeout(()=>{if(n===serial&&!paused)advance()},gap)
+  const hold=Math.max(gap,Math.min(800,900-playingTime()*1000))
+  timer=setTimeout(()=>{if(n===serial&&!paused)advance()},hold)
  }
  function caption(){
-  if(!valid())return
-  source='caption';voice=actor;lineStart=performance.now()
-  clearTimeout(timer);timer=setTimeout(finish,duration)
+  if(!valid()||source==='caption')return
+  if(!muted&&!window.captionNotice){window.captionNotice=true;tip('German speech unavailable · Playing with captions',2800)}
+  clearTimeout(timer);source='caption';voice=actor;lineStart=performance.now()
+  if(utterance){utterance=null;synth?.cancel()}
+  timer=setTimeout(finish,duration)
  }
- function speak(){
-  if(!valid())return
-  audio.onplaying=audio.onended=audio.onerror=null;audio.pause();clearTimeout(timer)
-  if(muted||!synth)return caption()
-  const choices=germanVoices()
-  if(!choices.length&&!window.speechSynthesis)return caption()
-  let u=utterance=new SpeechSynthesisUtterance(de)
-  u.lang='de-DE'
-  const preferred=choices.find(v=>(actor===0?/anna|petra|vicki|katja|helena|marlene|female/i:actor===2?/markus|felix|conrad|martin|daniel|stefan/i:/yannick|hans|martin|stefan|daniel/i).test(v.name))
-  if(choices.length)u.voice=preferred||choices[actor%choices.length]
-  u.rate=speed*(actor===2?[1.035,.96,1.02,1,.96,1,1.045,1][idx]:1)
-  u.pitch=actor===2?1.035:actor===0?1.02:.94
-  source='tts';lineStart=performance.now();voice=actor
-  u.onstart=()=>{if(valid())lineStart=performance.now()}
-  u.onend=()=>{if(valid()){utterance=null;finish()}}
-  u.onerror=()=>{if(valid()){utterance=null;caption()}}
-  timer=setTimeout(()=>{if(valid()){u.onend=u.onerror=null;synth.cancel();finish()}},duration*1.8+1600)
-  synth.speak(u)
+ if(!synth||muted||typeof SpeechSynthesisUtterance==='undefined'){caption();return}
+ const u=utterance=new SpeechSynthesisUtterance(de)
+ u.lang='de-DE'
+ const pref=voiceFor(actor)
+ if(pref)u.voice=pref
+ u.rate=rate;u.pitch=[1.045,.91,1.01][actor]+(act==='brow'?.045:act==='dry'?-.03:0)
+ source='buffer'
+ function begin(){
+  if(!valid()||utterance!==u||source!=='buffer')return
+  clearTimeout(timer);source='tts';voice=actor;lineStart=performance.now()
+  timer=setTimeout(()=>{if(valid()){finish();synth.cancel()}},Math.max(duration*2.5,5300))
  }
- if(muted)return caption()
- if(id===-1)return speak()
- audio.src=audioBase+id+'.mp3'
- audio.playbackRate=speed*(actor===1?1.03:1.015);audio.preservesPitch=true
- source='buffer';let switched=false
- function fallback(){
-  if(!valid()||switched||source==='audio'&&!audio.error)return
-  switched=true;speak()
+ u.onstart=begin
+ u.onboundary=e=>{
+  if(!valid()||utterance!==u||e.name==='sentence')return
+  begin()
+  track.boundary(e.charIndex,playingTime())
  }
- audio.onended=finish;audio.onerror=fallback
- audio.onplaying=()=>{if(valid()){clearTimeout(timer);source='audio';voice=actor;lineStart=performance.now();timer=setTimeout(finish,14000)}}
- timer=setTimeout(fallback,3400)
- audio.play().catch(fallback)
+ u.onend=()=>{if(utterance===u)source==='buffer'?caption():finish()}
+ u.onerror=()=>{if(utterance===u)caption()}
+ timer=setTimeout(caption,3800)
+ try{synth.resume();synth.speak(u)}catch{caption()}
 }
 function pause(){
  if(paused)return
- paused=true
- if(source==='audio'){audio.pause();clearTimeout(timer)}else halt()
+ paused=true;halt()
+ cast.forEach(a=>{a.weights.fill(0,0,5);a.update(0,a.weights,a.angles,0,true)})
  cue()
 }
-function resume(){
- if(!paused)return
- paused=false;cue()
- if(source==='audio')audio.play().catch(()=>say());else say()
-}
+function resume(){if(paused)say()}
 function advance(){
  if(idx+1<lines[stop].length){idx++;say();return}
  historySet.add(stop)
@@ -662,7 +834,7 @@ function travel(to){
  halt();mode='travel';paused=false;pan=tilt=0
  transition={to,time:0,from:pos.clone(),yaw,pitch,turned:false}
  stop=to;idx=0;refresh()
- tip(to===1?'Follow the promenade to the bakery':'The next morning · Seebank',2300)
+ if(to===1){$('titleBeat').getAnimations().forEach(a=>a.cancel());$('titleBeat').animate([{opacity:0},{opacity:1,offset:.19},{opacity:1,offset:.73},{opacity:0}],4200)}
 }
 function travelFrame(dt){
  if(modal.open||document.hidden)return
@@ -676,7 +848,7 @@ function travelFrame(dt){
  if(u>=1)startAt(1)
  }else{
  const u=clamp(m.time/3.8)
- if(!m.turned&&u>.08){$('fade').innerHTML='<small>Altenlinden</small>Am nächsten Morgen';$('fade').classList.add('visible');m.turned=true}
+ if(!m.turned&&u>.08){$('fade').innerHTML='<small>Altenlinden</small>Zehn Minuten später';$('fade').classList.add('visible');m.turned=true}
  if(u>.23&&!pairAtBank){placeCast(true);pos.set(4,1.55,7.4);yaw=pi-.56}
  if(u>.48){
  $('fade').classList.remove('visible')
@@ -754,7 +926,7 @@ canvas.onpointerup=e=>{
  ray.setFromCamera({x:2*(e.clientX-rect.left)/rect.width-1,y:1-2*(e.clientY-rect.top)/rect.height},cam)
  let ins=ray.intersectObjects(cast.map(m=>m.scene),true)[0]
  if(ins&&ins.distance<6){
- let i=cast.findIndex(m=>m.scene===ins.object.parent)
+ let i=cast.findIndex(m=>m.scene===ins.object.parent||m.face===ins.object.parent)
  if(mode==='free')startAt(i===2?1:pairAtBank?2:0,0,false)
  else if(mode==='dialog'){idx=lines[stop].findIndex(l=>l[0]===i);if(idx<0)idx=0;say()}
  return
@@ -777,6 +949,32 @@ addEventListener('keydown',e=>{
 addEventListener('keyup',e=>keys.delete(e.code))
 addEventListener('blur',()=>{keys.clear();look=null;freeGoal=null;stick=[0,0]})
 document.onvisibilitychange=()=>{if(document.hidden){air.pause();if(mode==='dialog')pause()}else if(mode!=='intro')ambience()}
+function cut(){
+ const shot=lines[stop][idx][7]
+ let eye,focus,fov=37
+ const dir=stop===2?-1:1,z=stop===2?11.31:-.12
+ if(shot==='plate'){eye=V(.31,1.29,.91);focus=V(.09,.909,.22);fov=35}
+ if(shot==='cake'){eye=V(-.07,1.83,10.59);focus=V(0,1,11.27);fov=44}
+ if(shot==='key'){eye=V(0,1.24,10.56);focus=V(0,.80,10.85);fov=41}
+ if(shot==='lena'||shot==='anton'){
+  const s=shot==='lena'?-1:1,x=s*dir*(stop===2?.94:1.02),y=s<0?1.475:1.63
+  eye=V(x-s*dir*1.16,y+.027,z+dir*.96)
+  focus=V(x-s*dir*.15,y-.087,z+dir*.05)
+  fov=34
+ }
+ if(shot==='jonas'||shot==='shop'){
+  eye=shot==='jonas'?V(5.39,1.62,9.98):V(5.04,1.54,8.93)
+  focus=V(5.29,shot==='jonas'?1.535:1.39,11.26)
+  fov=shot==='jonas'?38:39
+ }
+ if(!eye)return
+ const dist=eye.distanceTo(focus)
+ cam.fov=Math.min(96,Math.max(fov,2*Math.atan((shot==='cake'?.409:shot==='key'?.28:.288)/(dist*cam.aspect))*180/pi))
+ cam.updateProjectionMatrix()
+ cam.position.copy(eye)
+ cam.lookAt(focus)
+ cam.rotateY(pan);cam.rotateX(tilt)
+}
 function animate(now){
  requestAnimationFrame(animate)
  const t=now*.001,elapsed=clamp(t-last,0,.3),dt=Math.min(.085,elapsed);last=t
@@ -800,11 +998,13 @@ function animate(now){
  if(mode==='intro'){pos.x=.44+.17*Math.sin(t*.34);yaw=.084+.027*Math.sin(t*.34)}
  cam.position.copy(pos)
  cam.rotation.set(pitch+tilt,yaw+pan,0,'YXZ')
+ if(cam.fov!==cam.userData.baseFov){cam.fov=cam.userData.baseFov;cam.updateProjectionMatrix()}
+ if(mode==='dialog')cut()
  cam.updateMatrixWorld()
  let point=V(.08,.944,.24)
  let visible=pos.z<5.5&&point.clone().sub(pos).dot(cam.getWorldDirection(V()))>0
  point.project(cam)
- $('tag').hidden=!visible||!['free','dialog'].includes(mode)||Math.abs(point.x)>.95||Math.abs(point.y)>.94
+ $('tag').hidden=!visible||mode!=='free'||Math.abs(point.x)>.95||Math.abs(point.y)>.94
  if(!$('tag').hidden){$('tag').style.left=(1+point.x)*50+'%';$('tag').style.top=(1-point.y)*50+'%'}
  surroundings(t)
  if(live)updateCast(clock,dt)
@@ -846,20 +1046,20 @@ function words(){
  $('train').onclick=()=>practice()
 }
 function letter(){
- show('<small>Am Steg · Der Brief</small><h2>Seebank</h2><blockquote lang="de">Lieber Anton,<br><br>leider müssen wir Ihren Antrag auf einen Kredit für das Café ablehnen.<br><br>Mit freundlichen Grüßen<br>Ihre Seebank</blockquote><details><summary>English</summary><p>Unfortunately, we have to turn down your application for a loan for the café.</p></details><button class="primary" id="backLetter">Back to the pier</button>')
+ show('<small>Am Steg · Die Kerze</small><h2>Geburtstagskartoffel?</h2><blockquote lang="de">Eine Kerze. Eine Kartoffel. Und wo ist die Torte?</blockquote><details><summary>English</summary><p>A candle. A potato. And where’s the cake?</p></details><button class="primary" id="backLetter">Back to the pier</button>')
  $('backLetter').onclick=()=>closeCard()
 }
 function guide(){
- const hints=['Look at the letter on the table. Listen for the difference between understanding someone’s disappointment and offering them help.','Jonas wanted to offer a slice of cake. Lena chose to sit quietly beside Anton. Which words describe how she understood him and chose the right moment?','Listen for what happens if the bank says no again. Why does Anton sound calmer this time?']
- show('<small>Tour guide · '+stops[stop]+'</small><h2>Am See</h2><p>'+hints[stop]+'</p><p>The guided tour plays all three conversations automatically. Tap a highlighted German word for its meaning. Use EN for translations.</p><p>To explore, drag to look around and use the stick or WASD to move. Tap the location at the top to jump to another stop.</p><details><summary>Audio & credits</summary><p>Lena and Anton use recorded German dialogue. Jonas uses a German voice on your device. If recordings are unavailable, the tour uses device speech or timed subtitles.</p><p>Deutschklinik · 3D cast and vocabulary. The setting is an imagined Bavarian village.</p></details>')
+ const hints=['Watch Anton when Lena mentions his beard. Is he genuinely upset? Listen for the moment Lena starts teasing him.','Jonas wants you in on a secret. Reply in German or let him keep talking. Listen for his pun about tact and delicate work.','Count the ears on the cake. Listen for the moment when teasing gives way to a real mystery.']
+ show('<small>Tour guide · '+stops[stop]+'</small><h2>Sahne im Bart</h2><p>'+hints[stop]+'</p><p>The guided tour plays all three conversations automatically. Tap a highlighted German word for its meaning. Use EN for translations.</p><p>To explore, drag to look around and use the stick or WASD to move. Tap the location at the top to jump to another stop.</p><details><summary>Audio & credits</summary><p>This pilot uses German device voices. Voice choice and word timing vary by browser. Muting the sound keeps the timed subtitles and animation.</p><p>Deutschklinik · 3D cast and vocabulary. The setting is an imagined Bavarian village.</p></details>')
 }
 function routes(){
- show('<small>Tour · 10 words</small><h2>Am See</h2>'+stops.map((s,i)=>'<button data-stop="'+i+'" class="entry"><div>0'+(i+1)+' &nbsp; '+s+'<span>'+['The letter · Lena and Anton','The empty bakehouse · Jonas','The next morning · Lena and Anton'][i]+'</span></div>'+icon(historySet.has(i)?'check':'go')+'</button>').join('')+'<button class="primary" id="roam">'+icon('walk')+'Explore on foot</button>')
+ show('<small>Tour · 10 words</small><h2>Sahne im Bart</h2>'+stops.map((s,i)=>'<button data-stop="'+i+'" class="entry"><div>0'+(i+1)+' &nbsp; '+s+'<span>'+['The birthday potato · Lena and Anton','An accomplice · Jonas','The missing ear · Lena and Anton'][i]+'</span></div>'+icon(historySet.has(i)?'check':'go')+'</button>').join('')+'<button class="primary" id="roam">'+icon('walk')+'Explore on foot</button>')
  document.querySelectorAll('[data-stop]').forEach(o=>o.onclick=()=>changeStop(+o.dataset.stop))
  $('roam').onclick=()=>{closeCard(false);freeWalk()}
 }
 function recap(){
- show('<small>Tour complete · '+seen.size+' / 10 words heard</small><h2>Ein neuer Anfang</h2><p>Anton has a second idea for his café. Can you describe how he went from feeling downhearted to facing the bank with composure?</p><div class="row"><button id="quiz" class="primary">Practice 10 words '+icon('go')+'</button><button class="secondary" id="again">Replay tour</button></div>')
+ show('<small>Altenlinden &nbsp; / &nbsp; Ende der Pilotfolge</small><h2>Fortsetzung folgt …</h2><blockquote lang="de"><small>Folge 02</small><br>Der Schlüssel zu Zimmer sieben</blockquote><p>Who slipped a hotel key under Lena’s birthday cake?</p><p>'+seen.size+' / 10 words heard · C1 · Kapitel 2</p><div class="row"><button id="quiz" class="primary">Practice 10 words '+icon('go')+'</button><button class="secondary" id="again">Replay pilot</button></div>')
  $('quiz').onclick=()=>practice()
  $('again').onclick=()=>{historySet.clear();changeStop(0)}
 }
@@ -889,7 +1089,7 @@ function practice(order=[0,3,1,5,2,4,8,6,9,7]){
  prompt()
 }
 $('words').onclick=words;$('map').onclick=routes;$('practice').onclick=()=>practice()
-$('tag').innerHTML=icon('mail');$('tag').onclick=letter;$('help').onclick=guide
+$('tag').innerHTML=icon('info');$('tag').onclick=letter;$('help').onclick=guide
 $('start').onclick=()=>{ambience();startAt(0)}
 $('explore').onclick=()=>{ambience();freeWalk()}
 $('walk').onclick=()=>{if(mode==='free'||!guided)startAt(stop,mode==='dialog'?idx:0);else freeWalk()}
