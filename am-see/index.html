@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Am See · Deutschklinik</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#102e2c;--paper:#fcf9ef;--gold:#ffda86;--muted:#abbbb6;--mint:#a9ead6;--glass:rgba(7,32,34,.78);font-family:system-ui,-apple-system,sans-serif;color:var(--ink)}
+body{margin:0;background:#13292c;overflow:hidden;height:100vh;height:100dvh;display:flex;flex-direction:column}
+button{font:650 15px/1.2 inherit;font-family:inherit;font-size:15px;font-weight:650;color:inherit;cursor:pointer;display:inline-flex;gap:9px;justify-content:center;align-items:center;border:0;padding:0;background:transparent}
+button:focus-visible{outline:3px solid #ec9136;outline-offset:3px}button:hover{filter:brightness(1.1)}button:disabled{cursor:default;opacity:.45}
+[hidden]{display:none!important}svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#world{flex:1;min-height:0;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(#3276ab,#99c9df 47%,#266478);touch-action:none;user-select:none;color:white}
+#world canvas{display:block;cursor:grab;touch-action:none}#world canvas:active{cursor:grabbing}
+#world:after{content:"";pointer-events:none;position:absolute;inset:0;background:linear-gradient(#03192382,transparent 22%,transparent 73%,#00161f52)}
+header,#intro,#stick,#walktools,#landmark,#loading,#tag,#fade,#tip{position:absolute;z-index:2}
+header{inset:22px 26px auto;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+header>*{pointer-events:auto}
+.brand{display:flex;align-items:center;gap:10px;font:600 23px Georgia,serif;letter-spacing:-.6px;color:white;text-shadow:0 2px 6px #0006}
+.brand svg{box-sizing:content-box;width:28px;height:28px;background:#124741;padding:9px;border-radius:15px;border:1px solid #fff7}
+nav{display:flex;gap:8px}
+.glass,.round,#tag,#landmark,#tip{background:var(--glass);color:white;backdrop-filter:blur(14px);border:1px solid #ffffff42;box-shadow:0 3px 18px #0918271c;border-radius:32px}
+.round{width:44px;height:44px;flex:none}
+#map{position:absolute;left:50%;transform:translateX(-50%);padding:10px 16px}
+#map b{font-size:12px;color:var(--gold);letter-spacing:1px}
+#count{font-size:13px;font-variant-numeric:tabular-nums}
+#words,#practice{padding:0 16px;min-height:43px}
+#intro{bottom:5.8%;left:5%;max-width:92%;text-shadow:0 2px 12px #0006}
+#intro:before{content:"";position:absolute;inset:-60% -90% -100% -60%;z-index:-1;background:radial-gradient(ellipse at 37% 58%,#001d27bb,transparent 66%);pointer-events:none}
+small{font:750 12px/1.4 system-ui;text-transform:uppercase;letter-spacing:1.85px;color:var(--gold)}
+h1{font:normal clamp(60px,7.4vw,112px)/1 Georgia;letter-spacing:-.053em;margin:8px 0 12px}#intro p{margin:0 0 23px;font-size:clamp(16px,1.5vw,20px);font-weight:500;max-width:470px}
+.row{display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+.primary,.secondary{padding:14px 22px;border-radius:30px;background:var(--gold);color:var(--ink);font-size:16px;font-weight:740;min-height:48px}.secondary{background:var(--glass);color:white;border:1px solid #fff6}
+#loading{right:22px;bottom:24px;max-width:75%;padding:12px 18px;font-size:14px}
+#loading:before{content:'';display:inline-block;width:10px;height:10px;border-radius:50%;background:#f1d286;margin-right:9px;animation:pulse 1.2s infinite alternate}@keyframes pulse{to{opacity:.3}}
+#walktools{right:22px;bottom:20px;display:flex;gap:8px}
+#walktools .glass{min-height:44px;padding:0 16px}#stick{display:grid;place-items:center;left:22px;bottom:19px;border-radius:50%;width:99px;height:99px;touch-action:none;background:#09262e60;border:2px solid #fffd}
+#stick b{width:42px;height:42px;border-radius:50%;background:var(--paper);box-shadow:0 2px 7px #15272266}
+#landmark{bottom:23px;left:50%;transform:translateX(-50%);padding:12px 18px}
+#tag{padding:10px 13px;transform:translate(-50%,-50%);background:var(--paper);color:var(--ink);box-shadow:0 0 0 5px #fffae533}
+#tip{left:50%;bottom:16px;transform:translateX(-50%);max-width:60%;font-size:14px;padding:10px 16px;text-align:center;pointer-events:none}
+#fade{inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:#0c262c;z-index:5;transition:opacity .38s;pointer-events:none;opacity:0;font:normal 30px Georgia}
+#fade.visible{opacity:1}
+#dock{flex:none;background:#0d2829;color:var(--paper);padding:18px max(calc((100% - 950px)/2),25px) max(15px,env(safe-area-inset-bottom));max-height:47dvh;overflow:auto}
+#speech{display:flex;align-items:baseline;gap:18px}
+#speaker{display:flex;gap:7px;align-items:center;color:var(--gold);font-size:16px;font-weight:700;white-space:nowrap}
+#speaker svg{align-self:center}
+#line{font:normal clamp(20px,1.78vw,26px)/1.4 Georgia;letter-spacing:-.2px}#line button{display:inline;color:var(--mint);font:inherit;border-bottom:1px dashed currentColor}
+#english{margin-top:7px;color:#d2e1de;font-size:16px}
+#controls{margin-top:14px;padding-top:13px;border-top:1px solid #ffffff27;display:flex;gap:8px;align-items:center}
+#controls button{height:38px;min-width:38px;background:#ffffff14;border-radius:23px}#controls #play{background:var(--gold);color:var(--ink)}#controls .wide{padding:0 13px;font-size:14px}#controls [aria-pressed=true]{color:var(--gold);box-shadow:inset 0 0 0 1px currentColor}
+#progress{flex:1;background:#ffffff26;margin:0 10px;height:4px;overflow:hidden;border-radius:4px}#progress b{display:block;height:100%;background:var(--gold);transition:width .3s}
+#page{font-variant-numeric:tabular-nums;font-size:13px;color:#d2e1de}
+dialog{border:0;outline:none;border-radius:25px;background:var(--paper);color:var(--ink);box-shadow:0 20px 100px #00131966;max-height:88dvh;overflow:auto;padding:30px;width:min(92vw,490px)}
+dialog::backdrop{background:#00141e78;backdrop-filter:blur(6px)}
+#close{position:absolute;right:16px;top:15px;width:34px;height:34px;border-radius:50%;background:#17392e0e}
+dialog small{color:#367265}dialog h2{font:500 30px/1.17 Georgia;letter-spacing:-.7px;overflow-wrap:anywhere;margin:12px 0 18px}
+dialog p,dialog li,summary{font-size:16px;line-height:1.55}dialog .secondary{background:#e1ece5;color:var(--ink)}
+.entry{display:flex;align-items:center;justify-content:space-between;width:100%;border-top:1px solid #18382521;min-height:53px;padding:10px 0;text-align:left;font-size:16px}
+.entry span{font-weight:450;font-size:14px;color:#50645e;display:block;margin-top:3px}
+.entry:disabled{opacity:.6}
+.answer{width:100%;justify-content:start;border:1px solid #bacdc7;padding:13px 18px;margin:4px 0;border-radius:14px;font-size:16px}.answer:hover{background:#ede9da}.answer.bad{background:#f4d6cc;opacity:1}.answer.good{background:#b4ead2;opacity:1}.hint{font-weight:500;color:#396359;margin-top:14px;line-height:1.5}dialog .primary{margin-top:14px}summary{cursor:pointer;font-weight:650}blockquote{margin:15px 0;padding:16px 18px;border-radius:12px;background:#e9efe7;font:normal 20px/1.44 Georgia}
+@media(max-width:970px){.brand span,.label{display:none}#words,#practice{padding:0 12px}#map{left:43%}#intro{bottom:7%}}
+@media(max-width:670px){
+header{inset:11px 12px auto;align-items:start}.brand svg{width:23px;height:23px;padding:7px}.round{width:39px;height:39px}#words,#practice{min-height:39px;padding:0 10px}nav{gap:6px}#map{top:50px;left:0;transform:none;font-size:13px;padding:7px 10px;gap:6px}#map svg{width:15px;height:15px}#map b{font-size:11px}#intro{left:20px;bottom:4%;max-width:calc(100% - 38px)}h1{font-size:57px}#intro p{margin-bottom:14px}#intro small{font-size:11px;letter-spacing:1.35px}.row{gap:7px}.primary,.secondary{font-size:15px;padding:11px 15px;min-height:43px}
+#loading{right:13px;top:62px;bottom:auto;padding:9px 12px;font-size:12px;max-width:48%}
+#walktools{right:11px;bottom:11px}#walktools .glass{font-size:13px;min-height:38px;padding:0 10px}#landmark{bottom:107px;white-space:nowrap}#stick{width:78px;height:78px;left:15px;bottom:13px}#stick b{width:35px;height:35px}#tip{bottom:61px;max-width:59%;font-size:13px;width:max-content}
+#dock{padding:13px 15px max(12px,env(safe-area-inset-bottom))}#line{font-size:19px}#speaker{font-size:14px;display:inline-flex;float:left;margin:3px 10px 0 0}#speech{display:block}#english{font-size:15px}#controls{gap:6px;padding-top:11px;margin-top:11px}#controls button{height:34px;min-width:34px}#controls .wide{padding:0 9px;font-size:13px}#progress{margin:0 2px}#page{display:none}dialog{padding:25px 20px}dialog h2{font-size:26px}#tag{padding:7px}
+}
+@media(max-height:520px){header{top:6px}#intro{bottom:12px}h1{font-size:44px;margin:2px 0}#intro p{font-size:14px;margin-bottom:7px}#intro small{font-size:11px}#dock{padding:7px 14px;max-height:42dvh}#controls{margin-top:6px;padding-top:6px}#line{font-size:17px}#controls button{height:31px;min-width:31px}#tip{display:none}#stick{width:65px;height:65px}#walktools{bottom:7px}#tag{padding:5px}}
+#answers{display:flex;gap:8px;margin-top:13px;align-items:center;flex-wrap:wrap}#answers small{font-size:11px;letter-spacing:1px;color:#e9e9d4}#answers button{color:var(--mint);border-radius:21px;padding:9px 13px;border:1px solid #89d7b799}#answers button:hover{background:#1b4846}#answers:after{content:'';height:2px;width:100%;background:#94cebc;transform-origin:left;animation:choice 5.5s linear forwards}@keyframes choice{to{transform:scaleX(0)}}#line button{overflow-wrap:anywhere}
+@media(max-width:670px){#answers{gap:5px}#answers button{font-size:13px;padding:7px 10px}#answers small{width:100%}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+</head>
+<body>
+<section id="world">
+<header><div class="brand"><i data-i="mountain"></i><span>Deutschklinik</span></div>
+<button id="map" class="glass" aria-label="Tour stops"><b>01 / 03</b> Am Steg</button>
+<nav><button class="glass" id="words" title="Vocabulary"><i data-i="book"></i><span id="count">0 / 10</span></button><button id="practice" class="glass" title="Practice"><i data-i="study"></i><span class="label">Practice</span></button><button id="mute" class="round" aria-label="Mute"></button><button id="help" class="round" aria-label="Guide"><i data-i="guide"></i></button></nav></header>
+<div id="intro"><small>C1 vocabulary &nbsp; / &nbsp; Chapter 2</small><h1>Am See</h1><p>Eigenschaften und Gefühle</p>
+<div class="row"><button id="start" class="primary">Start tour <i data-i="go"></i></button><button id="explore" class="secondary"><i data-i="walk"></i> Free walk</button></div></div>
+<div id="loading" class="glass">Loading the village…</div>
+<div id="walktools" hidden><button class="glass" id="walk"><i data-i="walk"></i> Free walk</button><button class="round" id="reset" title="Recenter"><i data-i="center"></i></button></div>
+<div id="stick" hidden><b></b></div>
+<button id="landmark" hidden></button>
+<button id="tag" title="Inspect" hidden></button>
+<div id="tip" hidden></div><div id="fade"></div>
+</section>
+<section id="dock" hidden>
+<div id="speech"><div id="speaker"></div><div><div id="line" lang="de"></div><div id="english" hidden></div></div></div>
+<div id="answers" hidden></div><div id="controls"><button id="prev" title="Previous line"><i data-i="back"></i></button><button id="play" title="Pause"></button><button id="next" title="Next line"><i data-i="next"></i></button><button id="repeat" title="Replay line"><i data-i="repeat"></i></button>
+<div id="progress"><b></b></div><span id="page"></span>
+<button class="wide" id="speed">1×</button><button class="wide" id="translate" title="Translation"><i data-i="lang"></i> EN</button></div>
+</section>
+<dialog id="modal"><button id="close" title="Close"><i data-i="x"></i></button><article id="body"></article></dialog>
+<script>setTimeout(()=>{if(!window.booted)document.getElementById('loading').textContent='Check your internet connection and WebGL 2, then reload.'},19000)</script>
+<script type="module">
+import * as T from 'three'
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js'
+import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js'
+const $=id=>document.getElementById(id)
+const icons={mountain:'M2 19 9 5l4 7 3-5 6 12H2ZM6 11l3 2 2-3',book:'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',study:'m2 9 10-5 10 5-10 5L2 9Zm4 3v5q6 5 12 0v-5M22 9v7',sound:'M11 4 6 9H3v6h3l5 5ZM15 9q3 3 0 6M18 6q6 6 0 12',muted:'M11 4 6 9H3v6h3l5 5ZM16 9l6 6m0-6-6 6',guide:'M12 22a10 10 0 1 0 0-20 10 10 0 1 0 0 20Zm5-15-3 7-7 3 3-7Z',go:'M3 12h18m-8-8 8 8-8 8',walk:'M10 5a2 2 0 1 0 4 0 2 2 0 0 0-4 0Zm-5 9 2-4 4-1 5 4h4M12 9l-2 6 5 2 2 5M9 17l-4 5',center:'M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5m11-3a3 3 0 1 0-6 0 3 3 0 0 0 6 0Z',back:'m15 5-7 7 7 7',next:'m9 5 7 7-7 7',play:'M6 4v16l13-8Z',pause:'M8 5v14m8 0V5',repeat:'M5 4v6h6M5 10a8 8 0 1 1 1 8',lang:'M2 6h12M8 3v3m4 0Q10 14 3 17m2-8 5 6m1 6 5-12 5 12m-8-4h6',x:'M5 5l14 14M19 5 5 19',mic:'M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4',down:'m6 9 6 6 6-6',mail:'M3 5h18v14H3Zm0 1 9 7 9-7',check:'m4 12 5 5 11-11',info:'M12 22a10 10 0 1 0 0-20 10 10 0 1 0 0 20ZM12 11v6m0-10v.2'}
+const icon=n=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[n]+'"/></svg>'
+document.querySelectorAll('[data-i]').forEach(e=>e.outerHTML=icon(e.dataset.i))
+const clamp=(a,l=0,h=1)=>Math.min(h,Math.max(l,a)),lerp=(a,b,t)=>a+(b-a)*t
+const smooth=t=>clamp(t)**2*(3-2*clamp(t))
+const world=$('world'),modal=$('modal'),pi=Math.PI,V=(x,y,z)=>new T.Vector3(x,y,z)
+const scene=new T.Scene(),cam=new T.PerspectiveCamera(47,1,.04,350)
+const r=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'})
+window.booted=true
+world.prepend(r.domElement)
+const canvas=r.domElement
+r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.04
+r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap
+const pmrem=new T.PMREMGenerator(r),room=new RoomEnvironment()
+scene.environment=pmrem.fromScene(room,.05).texture;scene.environmentIntensity=.37
+pmrem.dispose();room.dispose()
+const sun=new T.DirectionalLight(0xffe0b3,2.55)
+sun.position.set(11,13,-3);sun.target.position.set(0,0,5)
+sun.shadow.mapSize.set(2048,2048)
+Object.assign(sun.shadow.camera,{left:-16,right:16,top:15,bottom:-15,near:.2,far:45})
+sun.shadow.camera.updateProjectionMatrix()
+sun.castShadow=true;sun.shadow.normalBias=.012;sun.shadow.bias=-.00016
+scene.add(sun,sun.target,new T.HemisphereLight(0xe2edff,0xffdaba,1.05))
+const fill=new T.DirectionalLight(0xfff2db,.72);fill.position.set(-4,6,8);scene.add(fill)
+const resize=()=>{
+ let w=world.clientWidth,h=world.clientHeight
+ if(!w||!h)return
+ cam.aspect=w/h;cam.fov=clamp(47/Math.min(cam.aspect*1.28,1),47,79);cam.updateProjectionMatrix()
+ r.setPixelRatio(Math.min(devicePixelRatio,1.65,Math.sqrt(1700000/(w*h))))
+ r.setSize(w,h)
+}
+resize();new ResizeObserver(resize).observe(world)
+const staticSet=new T.Group();scene.add(staticSet)
+function mesh(geo,mat,x=0,y=0,z=0,group=staticSet){
+ let o=new T.Mesh(geo,mat);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;group.add(o);return o
+}
+const std=(color,map=null,params={})=>new T.MeshStandardMaterial({color,map,roughness:.83,...params})
+const basic=(map,props={})=>new T.MeshBasicMaterial({map,toneMapped:false,...props})
+const box=(x,y,z,w,h,d,m,g)=>mesh(new T.BoxGeometry(w,h,d),m,x,y,z,g)
+const cyl=(x,y,z,r,h,m,b=r,g)=>mesh(new T.CylinderGeometry(r,b,h,24),m,x,y,z,g)
+const plane=(x,y,z,w,h,m,g)=>mesh(new T.PlaneGeometry(w,h),m,x,y,z,g)
+function rod(a,b,width,m,g){
+ let p=a.clone().lerp(b,.5),o=cyl(p.x,p.y,p.z,width,a.distanceTo(b),m,width,g)
+ o.quaternion.setFromUnitVectors(V(0,1,0),b.clone().sub(a).normalize());return o
+}
+function imageTex(map){map.colorSpace=T.SRGBColorSpace;map.anisotropy=Math.min(r.capabilities.getMaxAnisotropy(),8);return map}
+const loader=new T.TextureLoader()
+const images=Promise.all(['alps','tiles','front','tree'].map(async n=>{
+ for(let url of [n+'.png','https://raw.githubusercontent.com/EdwinK-UG/deutschklinik-studio/altenlinden-tour/am-see/'+n+'.png']){
+  try{return imageTex(await loader.loadAsync(url))}catch{}
+ }
+ throw Error('Missing scenery: '+n)
+}))
+const obstacles=[]
+function solid(x,z,w,d){obstacles.push([x-w*.5-.25,x+w*.5+.25,z-d*.5-.25,z+d*.5+.25])}
+function label(text,w,h,x,y,z,bg='#123d33',ink='#ffe8aa',rot=pi){
+ const c=document.createElement('canvas');c.width=1024;c.height=Math.round(1024*h/w)
+ const pen=c.getContext('2d');pen.fillStyle=bg;pen.fillRect(0,0,1024,c.height)
+ pen.strokeStyle=pen.fillStyle=ink;pen.lineWidth=4;pen.strokeRect(10,10,1004,c.height-20)
+ pen.font='bold '+Math.min(c.height*.6,1380/text.length)+'px Georgia';pen.textAlign='center';pen.textBaseline='middle';pen.fillText(text,512,c.height*.52,934)
+ const m=plane(x,y,z,w,h,basic(imageTex(new T.CanvasTexture(c)),{side:T.DoubleSide}))
+ m.rotation.y=rot;return m
+}
+let water,boats=[],birds=[],trees=[]
+function build([alps,tiles,front,tree]){
+ const sky=mesh(new T.SphereGeometry(270,56,30),new T.ShaderMaterial({
+ side:T.BackSide,depthWrite:false,uniforms:{map:{value:alps}},
+ vertexShader:'varying vec3 dir;void main(){dir=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+ fragmentShader:`varying vec3 dir;uniform sampler2D map;
+ void main(){vec3 d=normalize(dir);float u=abs(1.-mod(1.5+atan(d.x,-d.z)/2.58,2.));float v=.463+asin(d.y)/1.24;
+ vec3 col=texture2D(map,vec2(u,clamp(v,.425,.99))).rgb;
+ gl_FragColor=vec4(mix(col,vec3(.058,.235,.56),smoothstep(.9,1.4,v)),1.);
+ #include <colorspace_fragment>
+ }`}),0,0,0,scene)
+ sky.castShadow=false;sky.renderOrder=-2
+ function tile(ix,iy){
+ const c=document.createElement('canvas');c.width=c.height=768
+ let im=tiles.image,s=im.width*.5
+ c.getContext('2d').drawImage(im,ix*s+3,iy*s+3,s-6,s-6,0,0,768,768)
+ let t=imageTex(new T.CanvasTexture(c));t.wrapS=t.wrapT=T.RepeatWrapping;return t
+ }
+ let deck=tile(0,0),stone=tile(1,0),grain=tile(0,1),lake=tile(1,1)
+ deck.repeat.set(6,6);stone.repeat.set(21,7)
+ const wood=std(0xdcc7b2,grain,{bumpMap:grain,bumpScale:.012})
+ const paving=std(0xe5dfd4,stone,{bumpMap:stone,bumpScale:.026})
+ const copper=std(0xa26a35,null,{metalness:.6,roughness:.33}),paint=std(0x214f43),steel=std(0x253134,null,{metalness:.57,roughness:.45}),pot=std(0xb95b3b),white=std(0xfff3de),coffee=std(0x381a0c)
+ water=mesh(new T.PlaneGeometry(330,290),new T.ShaderMaterial({
+ uniforms:{ripple:{value:lake},time:{value:0}},
+ vertexShader:'varying vec3 p; void main(){vec4 world=modelMatrix*vec4(position,1.);p=world.xyz;gl_Position=projectionMatrix*viewMatrix*world;}',
+ fragmentShader:`uniform sampler2D ripple;uniform float time;varying vec3 p;
+ void main(){vec2 uv=p.xz;vec3 v=p-cameraPosition;
+ vec3 a=texture2D(ripple,uv*.15+vec2(time*.011,-time*.022)).rgb;
+ vec3 b=texture2D(ripple,uv*.29+vec2(-time*.019,time*.012)+.032*a.gb).rgb;
+ float glint=pow(max(0.,dot(normalize(v),normalize(vec3(.85,0.,-.65)))),12.);
+ vec3 c=mix(a,b,.42)*1.4+vec3(.01,.035,.025);
+ c+=glint*smoothstep(.26,.52,c.g)*vec3(1.1,.94,.71);
+ c=mix(c,vec3(.09,.31,.48),smoothstep(8.,92.,length(v)));
+ gl_FragColor=vec4(c,1.);
+ #include <colorspace_fragment>
+ }`}),0,-.55,0,scene);water.castShadow=false;water.rotation.x=-pi/2
+ const ground=(x,z,w,d,mat)=>{let o=plane(x,0,z,w,d,mat);o.rotation.x=-pi/2;o.castShadow=false;return o}
+ ground(0,1.25,14,8.5,std(0xe6d4bf,deck,{bumpMap:deck,bumpScale:.016}))
+ box(0,-.23,1.25,14,.42,8.5,wood)
+ ground(0,10,32,9,paving)
+ box(0,-.48,10,32,.94,9,wood)
+ // Mooring posts, rails and taut rope
+ for(let i=-4;i<=4;i++){
+ let x=i*1.71
+ cyl(x,.12,-2.83,.088,1.86,wood);cyl(x,1.055,-2.83,.091,.052,copper)
+ for(let j=0;j<4;j++)cyl(x,.76+j*.033,-2.83,.102,.028,white)
+ }
+ for(let y of [.42,.89])box(0,y,-2.83,13.8,.078,.082,wood)
+ for(let side of [-1,1]){
+ for(let j=0;j<6;j++){let z=-2.83+j*1.64
+ cyl(side*6.84,.08,z,.083,1.88,wood);cyl(side*6.84,1.04,z,.087,.09,copper)}
+ for(let y of [.43,.92])box(side*6.84,y,1.25,.077,.075,8.3,wood)
+ box(side*11.48,.3,5.6,9,.61,.4,paving)
+ }
+ // Small furniture with bent steel backs
+ function chair(x,z,rot){
+ let g=new T.Group();staticSet.add(g);g.position.set(x,0,z);g.rotation.y=rot
+ cyl(0,.46,0,.219,.045,wood,.221,g)
+ for(let s of [-1,1])for(let f of [-1,1])rod(V(s*.17,.02,f*.17),V(s*.12,.46,f*.12),.019,steel,g)
+ let path=new T.CatmullRomCurve3([V(-.155,.44,-.12),V(-.19,.84,-.2),V(0,.92,-.213),V(.19,.84,-.2),V(.155,.44,-.12)])
+ mesh(new T.TubeGeometry(path,20,.023,9,false),wood,0,0,0,g)
+ box(0,.74,-.19,.36,.094,.032,wood,g)
+ solid(x,z,.41,.42)
+ }
+ function cafe(x,z,radius){
+ cyl(x,.034,z,.32,.067,steel);cyl(x,.37,z,.054,.68,steel)
+ cyl(x,.74,z,radius,.074,wood);cyl(x,.724,z,radius+.002,.017,copper)
+ solid(x,z,radius*2,radius*2)
+ }
+ cafe(0,0,.655)
+ const note=box(.08,.788,.237,.33,.013,.216,white);note.rotation.y=.24
+ box(.29,.802,-.072,.205,.052,.264,paint).rotation.y=-.22
+ cyl(-.288,.786,.006,.146,.015,white);cyl(-.288,.851,.006,.083,.12,white,.056);cyl(-.288,.913,.006,.072,.003,coffee)
+ mesh(new T.TorusGeometry(.043,.009,8,20),white,-.368,.856,.006)
+ cyl(.06,.87,-.29,.045,.195,paint,.083)
+ for(let j=0;j<8;j++){
+ const top=V(.06+.09*Math.cos(j*2.4),1.08+.085*Math.sin(j*1.68),-.29+.088*Math.sin(j*2.4))
+ rod(V(.06,.92,-.29),top,.004,paint)
+ for(let i=0;i<6;i++){
+ let o=mesh(new T.SphereGeometry(.026,7,5),j%2?white:pot,top.x+.024*Math.cos(i),top.y,top.z+.024*Math.sin(i));o.scale.y=.51}
+ }
+ for(let s of [-1,1]){
+ for(let z of [-1.82,4.97]){
+ cyl(s*5.68,1.93,z,.065,3.86,wood)
+ solid(s*5.68,z,.22,.22)}
+ for(let i=0;i<6;i++)box(s*4.65,.466,-2.09+i*.081,1.83,.058,.074,wood)
+ for(let y of [.67,.79,.91])box(s*4.65,y,-2.09,1.83,.102,.051,wood)
+ for(let i of [-1,1]){
+ box(s*4.65+i*.72,.493,-2.13,.057,.98,.065,steel)
+ box(s*4.65+i*.72,.218,-1.72,.057,.436,.065,steel)}
+ solid(s*4.65,-1.91,1.87,.57)
+ }
+ const light=std(0xfff9db,null,{emissive:0xffdf99,emissiveIntensity:1.65})
+ for(let z of [-1.82,4.97]){
+ const point=x=>V(x,2.91+.028*x*x,z)
+ for(let i=0;i<24;i++){
+ let x=-5.68+i*11.36/24,q=point(x)
+ rod(q,point(x+11.36/24),.011,steel)
+ if(i>0){cyl(x,q.y-.044,z,.03,.1,steel);mesh(new T.SphereGeometry(.063,12,10),light,x,q.y-.145,z)}
+ }}
+ // The waterfront street is built on several depth planes.
+ for(let off of [-16.2,0,16.2]){
+ let facade=plane(off,4.05,13,16.2,8.1,basic(front));facade.rotation.y=pi;facade.castShadow=false
+ box(off,8.04,12.84,16.23,.21,.82,wood)
+ for(let x of [off-5.4,off,off+5.4])box(x,4.26,12.82,4.96,.155,.57,wood)
+ for(let side of [-1,1]){
+ let x=off+5.4*side
+ for(let i=-6;i<=6;i++){
+ let mat=side===-1&&i%2?white:paint
+ let canopy=box(x+i*.378,3.45,12.28,.38,.056,1.51,mat)
+ canopy.rotation.x=-.31
+ box(x+i*.378,3.115,11.56,.38,.2,.052,mat)
+ }
+ for(let j of [-1,1])rod(V(x+j*2.4,2.91,12.95),V(x+j*2.4,3.19,11.53),.019,steel)
+ }
+ }
+ label('SEEBANK',2.38,.49,0,3.88,12.75)
+ label('BÄCKEREI',2.22,.39,5.4,3.2,11.48)
+ label('CAFÉ AM SEE',2.38,.39,-5.4,3.2,11.48)
+ for(let x of [-6.3,-4.27,-8.56]){
+ cafe(x,10,.46);chair(x+.75,10,-pi/2);chair(x-.74,10,pi/2)}
+ // Standing bakery chalkboard
+ box(7.05,.76,10.94,.95,1.34,.095,wood)
+ label('Apfelkuchen',.86,1.12,7.05,.79,10.875,'#1f302b','#fff6cd')
+ solid(7.05,10.94,1,.3)
+ function plant(x,z,height){
+ let g=new T.Group();g.position.set(x,0,z);scene.add(g)
+ for(let a of [0,pi*.33,pi*.66]){
+ let o=plane(0,height*.496,0,height*.827,height,basic(tree,{side:T.DoubleSide,alphaTest:.53}),g)
+ o.rotation.y=a
+ }
+ cyl(x,.25,z,.45,.5,pot,.32);cyl(x,.48,z,.48,.085,pot)
+ solid(x,z,.86,.86)
+ }
+ for(let x of [-10,10,-3,3])plant(x,6.24,5.34+Math.abs(x)*.082)
+ for(let x of [-13,13,-15,15])plant(x,9,6.7)
+ for(let x of [-2.25,2.25])plant(x,12.15,2.38)
+ for(let x of [-8.4,8.4,-1.77,1.77]){
+ let z=6.03;cyl(x,1.46,z,.046,2.93,steel);cyl(x,.31,z,.094,.62,steel)
+ cyl(x,2.83,z,.161,.4,white,.125);cyl(x,3.1,z,.034,.19,steel,.226);cyl(x,2.6,z,.145,.05,steel)
+ solid(x,z,.25,.25)
+ }
+ for(let i=0;i<4;i++){
+ let g=new T.Group();scene.add(g);boats.push(g)
+ let hull=mesh(new T.SphereGeometry(1,30,14),i%2?white:paint,0,.025,0,g);hull.scale.set(1.65,.36,.56)
+ cyl(0,1.72,0,.023,3.46,wood,.031,g)
+ for(let side of [-1,1]){
+ let geo=new T.BufferGeometry()
+ geo.setAttribute('position',new T.Float32BufferAttribute([side*.04,.43,0,side*1.27,.43,0,side*.04,side<0?2.95:3.42,0],3));geo.computeVertexNormals()
+ mesh(geo,std(i===2&&side>0?0xc56437:0xfff8e6,null,{side:T.DoubleSide}),0,0,0,g)
+ }}
+ for(let i=0;i<6;i++){
+ let g=new T.Group();scene.add(g);birds.push(g)
+ for(let side of [-1,1]){
+ let geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute([0,0,-.1,0,.01,.13,.27*side,.095,.085,.27*side,.095,.085,.58*side,.035,-.07,0,0,-.1],3))
+ mesh(geo,new T.MeshBasicMaterial({color:0xf7f7e9,side:T.DoubleSide}),0,0,0,g)
+ }}
+ // Combine static objects sharing a material.
+ const byMat=new Map()
+ staticSet.updateMatrixWorld(true)
+ staticSet.traverse(o=>{if(o.isMesh){if(!byMat.has(o.material))byMat.set(o.material,[]);byMat.get(o.material).push(o)}})
+ for(let [m,list] of byMat){
+ if(list.length<2)continue
+ let geos=list.map(o=>o.geometry.clone().applyMatrix4(o.matrixWorld))
+ let merged=mergeGeometries(geos)
+ if(merged){list.forEach(o=>{o.removeFromParent();o.geometry.dispose()});mesh(merged,m)}
+ geos.forEach(g=>g.dispose())
+ }
+}
+function surroundings(t){
+ if(!water)return
+ water.material.uniforms.time.value=t
+ boats.forEach((o,i)=>{o.position.set(-21+i*12+Math.sin(t*.069+i)*3,-.552+.044*Math.sin(t*1.7+i),-16-(i%3)*6);o.rotation.z=.045*Math.sin(t*1.4+i);o.rotation.y=.4*Math.sin(.07*t+i)})
+ birds.forEach((o,i)=>{o.position.set(Math.sin(t*.075+.08*i)*36,4+i*.38+Math.sin(.63*t+i),-23-i);o.children.forEach((b,j)=>b.rotation.z=(j?1:-1)*.43*Math.sin(t*5+i))})
+}
+
+const names=['Lena','Anton','Jonas']
+const stops=['Am Steg','Die Bäckerei','Vor der Bank']
+const vocab=[
+ ['niedergeschlagen','downhearted','Adjective','Nach der Absage wirkt er niedergeschlagen.','The setback has left Anton feeling low.','Nach der Absage lässt Anton den Kopf hängen. Er wirkt ___.',['ausgelassen','niedergeschlagen','missgünstig'],1,'Think of his slumped shoulders after the rejection.'],
+ ['nachempfinden','to relate to a feeling','Separable verb','Ich kann deine Enttäuschung nachempfinden.','Lena once felt the same way. The verb emphasizes sharing a feeling through experience.','„Das habe ich selbst erlebt. Ich kann deinen Ärger gut ___.“',['nachempfinden','ablenken','verbergen'],0,'Lena draws on something that happened to her.'],
+ ['der Beistand','support in a difficult time','Noun','Sie leistet ihrem Freund Beistand.','Lena offers to stand by Anton at the bank. The usual phrase is jemandem Beistand leisten.','„Danke, dass du mitkommst. Dein ___ bedeutet mir viel.“',['Übermut','Kummer','Beistand'],2,'Which word describes the help Lena offers?'],
+ ['der Kummer','sorrow or distress','Noun','Man sieht ihm den Kummer an.','A painful worry can weigh on someone. Jemandem etwas ansehen means you can tell by looking at them.','Sein Traum ist vorerst geplatzt. Man sieht ihm den ___ an.',['Kummer','Frohsinn','Übermut'],0,'Look for a noun describing the sadness you can see on his face.'],
+ ['ablenken','to distract, take someone’s mind off something','Separable verb','Das Backen lenkt ihn von seinen Sorgen ab.','Jonas wants to shift Anton’s attention away from his worries for a while.','„Komm, wir backen zusammen. Das wird dich ein bisschen ___.“',['bedauern','ablenken','nachempfinden'],1,'The activity offers a break from worrying.'],
+ ['das Einfühlungsvermögen','empathy','Noun','Sie zeigt viel Einfühlungsvermögen.','Lena can sense how Anton is feeling and what he needs.','Lena kann sich in Anton hineinversetzen. Sie hat viel ___.',['Gleichmut','Übermut','Einfühlungsvermögen'],2,'Think of understanding another person’s feelings from the inside.'],
+ ['das Fingerspitzengefühl','tact, a delicate touch','Noun','So ein Gespräch erfordert Fingerspitzengefühl.','Knowing when to speak and when to wait takes tact.','Den richtigen Moment für einen Rat zu finden, erfordert ___.',['Fingerspitzengefühl','Hochmut','Kummer'],0,'The key here is timing your words sensitively.'],
+ ['der Wagemut','boldness, courage to take a risk','Noun','Ein Neuanfang verlangt Wagemut.','Jonas has an idea that takes courage because success is uncertain.','Trotz des Risikos einen eigenen Laden zu eröffnen, verlangt ___.',['Nostalgie','Wagemut','Schwermut'],1,'Anton would be taking a chance on a new business.'],
+ ['die Gelassenheit','composure','Noun','Er reagiert mit erstaunlicher Gelassenheit.','Anton stays calm even though he has no guarantee of success.','Obwohl die Entscheidung noch aussteht, strahlt Anton ___ aus. Er bleibt ganz ruhig.',['Hochmut','Übermut','Gelassenheit'],2,'Pay attention to how calm he sounds before going in.'],
+ ['schwarzsehen','to expect the worst','Separable verb','Sie sieht schon wieder schwarz.','Anton refuses to assume everything will go wrong. Notice the separated form sieht … schwarz.','„Eine Absage heißt noch lange nicht, dass alles scheitert. Wir sollten nicht gleich ___.“',['schwarzsehen','ablenken','nachfühlen'],0,'What does a pessimist do when one plan falls through?']
+]
+// speaker, German, English, recording number, term, spoken form, pause in ms
+const lines=[
+ [
+ [0,'Anton, du wirkst so niedergeschlagen. Was ist denn los?','Anton, you look so down. What’s the matter?',0,0,'niedergeschlagen',310],
+ [1,'Die Bank hat meinen Antrag abgelehnt. Jetzt wird wohl nichts aus dem eigenen Café.','The bank turned down my application. I guess I won’t be opening my own café after all.',1,-1,'',550],
+ [0,'Das kann ich gut nachempfinden. Mir ging es letztes Jahr ganz ähnlich.','I know just how that feels. I went through something very similar last year.',2,1,'nachempfinden',210],
+ [1,'Echt? Und was hat dir damals geholfen?','Really? What helped you back then?',3,-1,'',390],
+ [0,'Der Beistand meiner Freunde. Soll ich morgen mit dir zur Bank gehen?','The support of my friends. Would you like me to go to the bank with you tomorrow?',4,2,'Beistand',300],
+ [1,'Ja, gern. Zu zweit traue ich mich, noch mal nachzufragen.','Yes, please. With someone by my side, I’ll have the courage to ask again.',5,-1,'',900]
+ ],[
+ [2,'Hey! Du kommst vom Steg, oder? Wie geht’s Anton?','Hey! You came from the pier, right? How’s Anton doing?',-1,-1,'',720],
+ [2,'Ja, man sieht ihm den Kummer an.','Yeah, you can see the sadness in his face.',-1,3,'Kummer',340],
+ [2,'Ich wollte ihn mit einem Stück Apfelkuchen ablenken.','I wanted to take his mind off it with a slice of apple cake.',-1,4,'ablenken',260],
+ [2,'Und Lena? Die hat sich einfach zu ihm gesetzt.','And Lena? She just sat down next to him.',-1,-1,'',180],
+ [2,'Dieses Einfühlungsvermögen hätte ich auch gern.','I wish I had that kind of empathy.',-1,5,'Einfühlungsvermögen',490],
+ [2,'Weißt du, wann man besser mal nichts sagt? Dafür braucht man Fingerspitzengefühl.','Knowing when it’s better to say nothing? That takes tact.',-1,6,'Fingerspitzengefühl',490],
+ [2,'Übrigens, die alte Backstube hier nebenan steht leer. Zwei Tische passen da locker rein.','By the way, the old bakehouse next door is empty. There’s easily room for two tables.',-1,-1,'',220],
+ [2,'Ein kleines Café? Dafür braucht’s schon ein bisschen Wagemut. Aber ich trau’s ihm zu.','A little café? It takes a bit of nerve. But I think he can do it.',-1,7,'Wagemut',900]
+ ],[
+ [0,'Du wirkst heute viel ruhiger. Woher kommt diese Gelassenheit?','You seem much calmer today. Where does that composure come from?',6,8,'Gelassenheit',210],
+ [1,'Ich weiß jetzt, dass ich nicht alles allein schaffen muss.','Now I know I don’t have to do everything on my own.',7,-1,'',400],
+ [0,'Und wenn sie den Antrag wieder ablehnen?','And if they turn down the application again?',8,-1,'',190],
+ [1,'Dann suche ich einen kleineren Laden. Ich will nicht gleich schwarzsehen.','Then I’ll look for a smaller shop. I don’t want to assume the worst.',9,9,'schwarzsehen',370],
+ [0,'Das klingt gut. Wollen wir reingehen?','That sounds good. Shall we go in?',10,-1,'',250],
+ [1,'Ja. Danke, dass du mir gestern so viel Mut gemacht hast.','Yes. Thanks for giving me so much encouragement yesterday.',11,-1,'',950]
+ ]]
+const examples=Array.from({length:10},(_,k)=>lines.flatMap((a,i)=>a.map((l,j)=>[i,j,l])).find(t=>t[2][4]===k))
+
+async function createActor(data){
+ const decode=str=>{if(typeof Uint8Array.fromBase64==='function')return Uint8Array.fromBase64(str);const src=atob(str),out=new Uint8Array(src.length);for(let i=0;i<src.length;i++)out[i]=src.charCodeAt(i);return out}
+ const base=new Float32Array(decode(data.pos).buffer)
+ const positions=base.slice(),scene=new T.Group()
+ let offset=0
+ const texLoader=new T.TextureLoader()
+ const jobs=[]
+ for(let p of data.parts){
+   const geo=new T.BufferGeometry()
+   geo.setAttribute('position',new T.BufferAttribute(positions.subarray(offset,offset+p.size*3),3).setUsage(T.DynamicDrawUsage))
+   offset+=p.size*3
+   geo.setAttribute('normal',new T.BufferAttribute(new Int8Array(decode(p.normal).buffer),3,true))
+   if(p.uv)geo.setAttribute('uv',new T.BufferAttribute(new Float32Array(decode(p.uv).buffer),2))
+   geo.setIndex(new T.BufferAttribute(new Uint16Array(decode(p.idx).buffer),1))
+   const mat=new T.MeshStandardMaterial({color:new T.Color().fromArray(p.color),roughness:p.rough,metalness:p.metal,side:T.DoubleSide,alphaTest:p.cutoff,emissive:new T.Color().fromArray(p.emissive)})
+   if(p.tex)jobs.push(texLoader.loadAsync('data:image/webp;base64,'+p.tex).then(tex=>{
+      tex.flipY=false;tex.colorSpace=T.SRGBColorSpace;tex.wrapS=tex.wrapT=T.RepeatWrapping
+      mat.map=tex;if(mat.emissive.getHex())mat.emissiveMap=tex
+   }))
+   if(p.tex&&p.cutoff>0)mat.alphaToCoverage=false;const mesh=new T.Mesh(geo,mat)
+   mesh.frustumCulled=false;mesh.castShadow=mesh.receiveShadow=true;scene.add(mesh)
+ }
+ if(offset!==positions.length)throw Error('Incomplete pose')
+ const motions=data.motions.map(({data,w,big,scale})=>{
+    const b=decode(data),d=new Float32Array(base.length)
+    let i=0,vertex=0
+    while(i<b.length){
+      let gap=0,shift=0,value
+      do{value=b[i++];gap|=(value&127)<<shift;shift+=7}while(value>=128)
+      vertex+=gap
+      for(let a=0;a<3;a++){
+        let q=b[i++]
+        if(big)q=(q|(b[i++]<<8))<<16>>16
+        else q=q<<24>>24
+        d[3*vertex+a]=q*scale
+      }
+    }
+    if(i!==b.length||vertex>=base.length/3)throw Error('Incomplete movement')
+    return {d,w}
+ })
+ await Promise.all(jobs)
+ function update(seconds,talk){
+   const t=seconds*30%120,i=Math.floor(t),f=t-i
+   positions.set(base)
+   for(let m of motions){
+     const j=(i+1)%120,a=lerp(lerp(m.w[i],m.w[j],f),lerp(m.w[i+120],m.w[120+j],f),talk)
+     if(Math.abs(a)<.00001)continue
+     const d=m.d
+     for(let j=0;j<d.length;j++)positions[j]+=d[j]*a
+   }
+   for(let mesh of scene.children)mesh.geometry.attributes.position.needsUpdate=true
+ }
+ return {scene,update}
+}
+const sizes={"Lena":[2064125,2064125,2064125],"Anton":[2463435,2463435,2463434],"Jonas":[2935320,2935320,2935319]}
+const cast=[],shadows=[]
+async function loadActor(name,i){
+
+ const file=name.toLowerCase()
+ const assets=await Promise.all([0,1,2].map(async i=>{
+   const path='../cast-preview/'+file+'-'+i+'.txt'
+   for(const url of [path,'https://raw.githubusercontent.com/EdwinK-UG/deutschklinik-studio/cast-preview-jun/cast-preview/'+path.split('/').pop(),'https://cdn.jsdelivr.net/gh/EdwinK-UG/deutschklinik-studio@cast-preview-jun/cast-preview/'+path.split('/').pop()]){
+     try{
+       const ac=new AbortController(),cancel=setTimeout(()=>ac.abort(),18000)
+       const response=await fetch(url,{signal:ac.signal})
+       if(response.ok){
+        const data=await response.text();clearTimeout(cancel)
+        if(data.length===sizes[name][i])return data
+       }
+     }catch{}
+   }
+   throw Error('The preview files are unavailable. Select the character again to retry.')
+ }))
+ 
+ const actor=await createActor(JSON.parse(assets.join('')))
+ cast[i]=actor
+ const shade=new T.ShaderMaterial({transparent:true,depthWrite:false,vertexShader:'varying vec2 st;void main(){st=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec2 st;void main(){float a=1.-smoothstep(0.,.5,distance(st,vec2(.5)));gl_FragColor=vec4(.063,.038,.022,.48*a);}'})
+ shadows[i]=plane(0,.01,0,.94,.59,shade,scene);shadows[i].rotation.x=-pi/2;shadows[i].castShadow=false
+ actor.phase=[.29,2.44,1.64][i];actor.talk=0;actor.last=-1
+ scene.add(actor.scene)
+ placeCast(pairAtBank)
+}
+let pairAtBank=false
+function placeCast(bank){
+ pairAtBank=bank
+ cast.forEach((a,i)=>{
+ let x=i===2?5.28:(i===0?-1:1)*(bank?-.94:1.02)
+ let z=i===2?11.29:bank?11.31:-.12
+ a.scene.position.set(x,.002,z)
+ a.scene.rotation.y=i===2?pi-.12:(i===0?1:-1)*1.06+(bank?pi:0)
+ shadows[i].position.set(x,.008,z)
+ })
+}
+function updateCast(t,dt){
+ cast.forEach((a,i)=>{
+ let m=a.scene,dist=m.position.distanceTo(pos)
+ if(t-a.last<(dist>7?.085:1/31))return
+ const elapsed=Math.min(.24,t-a.last)
+ a.last=t
+ let speaking=voice===i&&!paused
+ let aim=playingTime()
+ const open=speaking?clamp(.83+.19*Math.cos(aim*14.3)+.13*Math.sin(aim*21.8)):0
+ a.talk=lerp(a.talk,open,1-Math.exp(-elapsed*(speaking?18:11)))
+ a.phase+=elapsed*(speaking?1.095+.097*Math.sin(aim*3.8):.98+.08*Math.sin(t*1.4+i))
+ a.update(a.phase,a.talk)
+ let face=i===2?pi+(dist<6?clamp(Math.atan2(m.position.x-pos.x,m.position.z-pos.z),-.55,.55):-.14):(i===0?1:-1)*(pairAtBank?1.17:1.06)+(pairAtBank?pi:0)
+ m.rotation.y=lerp(m.rotation.y,face+.021*Math.sin(t*1.6+i)+.029*a.talk,1-Math.exp(-elapsed*5))
+ })
+}
+
+let mode='intro',stop=0,idx=0,voice=-1,paused=false,muted=false,speed=1,translated=false,guided=true,transition=null
+let historySet=new Set(),seen=new Set(),starred=new Set(),lineStart=0,timer=0,serial=0,utterance=null,source='quiet',ready=false,pending=null,tipTimer
+const pos=V(.48,1.54,5.19)
+let yaw=.095,pitch=-.098,pan=0,tilt=0,freeGoal=null,stick=[0,0],look=null
+const keys=new Set()
+const viewpoints=[[0,1.53,4.14,0,-.137],[5.43,1.56,8.22,pi,-.117],[.1,1.55,7.53,pi,-.126]]
+const points=[[0,0],[5.28,11.29],[0,11.31]]
+const places=['Am Steg','Vor der Bäckerei','Am nächsten Morgen']
+const audioBase='https://deutschklinik-am-see-c1.workspace-667280.chatgpt.site/'
+const audio=new Audio(),air=new Audio(audioBase+'amb.mp3')
+audio.preload='auto';air.loop=true;air.volume=.28
+const synth=window.speechSynthesis
+const germanVoices=()=>synth?.getVoices().filter(x=>/^de[-_]/i.test(x.lang)).sort((a,b)=>score(b)-score(a))||[]
+function score(v){return (/premium|enhanced|natural|neural|google/i.test(v.name)?8:0)+(/de[-_]DE/i.test(v.lang)?3:0)+(/daniel|markus|stefan|yannick|martin|conrad|hans|felix/i.test(v.name)?2:0)}
+germanVoices()
+function tip(message,ms=3000){
+ clearTimeout(tipTimer);$('tip').hidden=false;$('tip').textContent=message
+ tipTimer=setTimeout(()=>$('tip').hidden=true,ms)
+}
+function ambience(){
+ air.muted=muted
+ if(!muted&&!document.hidden)air.play().catch(()=>{})
+}
+function halt(){
+ ++serial;voice=-1;$('answers').hidden=true;$('answers').innerHTML=''
+ clearTimeout(timer)
+ audio.onended=audio.onerror=audio.onplaying=null;audio.pause()
+ if(utterance){synth?.cancel();utterance=null}
+ source='quiet'
+}
+function playingTime(){return source==='audio'?audio.currentTime:Math.max(0,(performance.now()-lineStart)/1000)}
+function cue(){
+ $('play').innerHTML=icon(paused?'play':'pause')
+ $('play').title=paused?'Resume':'Pause'
+ $('mute').innerHTML=icon(muted?'muted':'sound')
+ $('mute').ariaLabel=muted?'Turn sound on':'Mute'
+ $('speed').textContent=speed===1?'1×':'0.8×'
+ $('translate').setAttribute('aria-pressed',String(translated))
+}
+function refresh(){
+ $('map').innerHTML='<b>0'+(stop+1)+' / 03</b>'+stops[stop]+icon('down')
+ $('intro').hidden=mode!=='intro'
+ $('walktools').hidden=mode==='intro'
+ $('stick').hidden=mode!=='free'
+ $('dock').hidden=mode!=='dialog'
+ $('landmark').hidden=mode!=='free'
+ $('walk').innerHTML=mode==='free'||!guided?icon('play')+' Guided tour':icon('walk')+' Free walk'
+ $('count').textContent=seen.size+' / 10'
+ $('fade').classList.toggle('visible',false)
+ cue()
+}
+function showLine(){
+ const [actor,de,en,id,k,word]=lines[stop][idx]
+ if(k>=0)seen.add(k)
+ $('speaker').innerHTML=icon('mic')+names[actor]
+ $('line').innerHTML=k>=0?de.replace(word,'<button id="term">'+word+'</button>'):de
+ if(k>=0)$('term').onclick=()=>wordCard(k)
+ $('english').textContent=en;$('english').hidden=!translated
+ $('page').textContent=(idx+1)+' / '+lines[stop].length
+ $('progress').firstElementChild.style.width=(idx+1)*100/lines[stop].length+'%'
+ $('prev').disabled=idx===0
+ refresh()
+}
+function responseTurn(n){
+ source='gap'
+ let answers=$('answers')
+ answers.innerHTML='<small>Reply or listen</small><button id="reply0" lang="de">Er ist noch niedergeschlagen.</button><button id="reply1" lang="de">Lena ist bei ihm.</button>'
+ answers.hidden=false
+ const respond=i=>{
+ if(serial!==n||paused)return
+ clearTimeout(timer)
+ const l=lines[1][1]
+ l[1]=i===1?'Zum Glück. Man sieht ihm den Kummer an.':i===0?'Ja, man sieht ihm den Kummer an.':'Man sieht ihm den Kummer an, oder?'
+ l[2]=i===1?'Thank goodness. You can see the sadness in his face.':i===0?'Yeah, you can see the sadness in his face.':'You can see the sadness in his face, can’t you?'
+ advance()
+ }
+ $('reply0').onclick=()=>respond(0);$('reply1').onclick=()=>respond(1)
+ timer=setTimeout(()=>respond(-1),5500)
+}
+function say(){
+ halt();paused=false;showLine()
+ const [actor,de,en,id,k,word,gap]=lines[stop][idx]
+ const n=serial
+ let ended=false
+ const valid=()=>n===serial&&!paused&&!ended
+ const duration=clamp(730+de.split(/\s+/).length*361+de.length*10,1850,7700)/speed
+ function finish(){
+  if(!valid())return
+  ended=true;voice=-1;source='gap';clearTimeout(timer)
+  if(stop===1&&idx===0){responseTurn(n);return}
+  timer=setTimeout(()=>{if(n===serial&&!paused)advance()},gap)
+ }
+ function caption(){
+  if(!valid())return
+  source='caption';voice=actor;lineStart=performance.now()
+  clearTimeout(timer);timer=setTimeout(finish,duration)
+ }
+ function speak(){
+  if(!valid())return
+  audio.onplaying=audio.onended=audio.onerror=null;audio.pause();clearTimeout(timer)
+  if(muted||!synth)return caption()
+  const choices=germanVoices()
+  if(!choices.length&&!window.speechSynthesis)return caption()
+  let u=utterance=new SpeechSynthesisUtterance(de)
+  u.lang='de-DE'
+  const preferred=choices.find(v=>(actor===0?/anna|petra|vicki|katja|helena|marlene|female/i:actor===2?/markus|felix|conrad|martin|daniel|stefan/i:/yannick|hans|martin|stefan|daniel/i).test(v.name))
+  if(choices.length)u.voice=preferred||choices[actor%choices.length]
+  u.rate=speed*(actor===2?[1.035,.96,1.02,1,.96,1,1.045,1][idx]:1)
+  u.pitch=actor===2?1.035:actor===0?1.02:.94
+  source='tts';lineStart=performance.now();voice=actor
+  u.onstart=()=>{if(valid())lineStart=performance.now()}
+  u.onend=()=>{if(valid()){utterance=null;finish()}}
+  u.onerror=()=>{if(valid()){utterance=null;caption()}}
+  timer=setTimeout(()=>{if(valid()){u.onend=u.onerror=null;synth.cancel();finish()}},duration*1.8+1600)
+  synth.speak(u)
+ }
+ if(muted)return caption()
+ if(id===-1)return speak()
+ audio.src=audioBase+id+'.mp3'
+ audio.playbackRate=speed*(actor===1?1.03:1.015);audio.preservesPitch=true
+ source='buffer';let switched=false
+ function fallback(){
+  if(!valid()||switched||source==='audio'&&!audio.error)return
+  switched=true;speak()
+ }
+ audio.onended=finish;audio.onerror=fallback
+ audio.onplaying=()=>{if(valid()){clearTimeout(timer);source='audio';voice=actor;lineStart=performance.now();timer=setTimeout(finish,14000)}}
+ timer=setTimeout(fallback,3400)
+ audio.play().catch(fallback)
+}
+function pause(){
+ if(paused)return
+ paused=true
+ if(source==='audio'){audio.pause();clearTimeout(timer)}else halt()
+ cue()
+}
+function resume(){
+ if(!paused)return
+ paused=false;cue()
+ if(source==='audio')audio.play().catch(()=>say());else say()
+}
+function advance(){
+ if(idx+1<lines[stop].length){idx++;say();return}
+ historySet.add(stop)
+ if(!guided){freeWalk();tip('Conversation complete. Walk to the next stop.');return}
+ if(stop===2){halt();mode='done';refresh();recap();return}
+ travel(stop+1)
+}
+function frameStop(s){
+ let v=viewpoints[s];pos.set(v[0],v[1],v[2]);yaw=v[3];pitch=v[4];pan=tilt=0
+}
+function startAt(s,j=0,auto=true,jump=true){
+ if(!ready){pending=()=>startAt(s,j,auto,jump);$('start').textContent='Starting…';return}
+ freeGoal=null;transition=null;keys.clear()
+ stop=s;idx=j;mode='dialog';guided=auto
+ placeCast(s===2);if(jump)frameStop(s)
+ ambience();say()
+}
+function freeWalk(){
+ if(!ready){pending=freeWalk;return}
+ const joining=mode==='intro'||mode==='travel'
+ if(mode==='travel')stop=transition.to
+ halt();transition=null;mode='free';guided=false;paused=false
+ pan=tilt=0;freeGoal=null;refresh();ambience();lastNear=joining?-1:nearest().id
+ tip('Drag to look around · Walk with the stick or WASD',3600)
+}
+function travel(to){
+ halt();mode='travel';paused=false;pan=tilt=0
+ transition={to,time:0,from:pos.clone(),yaw,pitch,turned:false}
+ stop=to;idx=0;refresh()
+ tip(to===1?'Follow the promenade to the bakery':'The next morning · Seebank',2300)
+}
+function travelFrame(dt){
+ if(modal.open||document.hidden)return
+ let m=transition
+ m.time+=dt
+ if(m.to===1){
+ const u=clamp(m.time/5.2),a=smooth(u/.52),v=smooth((u-.08)/.92),f=1-(1-v)**2
+ pos.set(lerp(m.from.x,5.43,f),1.54+.018*Math.sin(u*32)*Math.sin(pi*u),lerp(m.from.z,8.22,v))
+ yaw=lerp(m.yaw,-pi,a)+.4*Math.sin(u*pi)*a
+ pitch=lerp(m.pitch,-.117,smooth(u))+.046*Math.sin(u*pi)
+ if(u>=1)startAt(1)
+ }else{
+ const u=clamp(m.time/3.8)
+ if(!m.turned&&u>.08){$('fade').innerHTML='<small>Altenlinden</small>Am nächsten Morgen';$('fade').classList.add('visible');m.turned=true}
+ if(u>.23&&!pairAtBank){placeCast(true);pos.set(4,1.55,7.4);yaw=pi-.56}
+ if(u>.48){
+ $('fade').classList.remove('visible')
+ let a=smooth((u-.48)/.52)
+ pos.set(lerp(4,.1,a),1.55,lerp(7.4,7.53,a));yaw=pi-.56*(1-a);pitch=-.126
+ }
+ if(u>=1)startAt(2)
+ }
+}
+function changeStop(s,j=0){
+ closeCard(false)
+ ambience();startAt(s,j)
+}
+function nearest(){
+ let id=0,dist=Infinity
+ points.forEach(([x,z],i)=>{let dst=Math.hypot(pos.x-x,pos.z-z);if(dst<dist){dist=dst;id=i}})
+ return {id,dist}
+}
+function lookAtStop(s){
+ let [x,z]=points[s];yaw=Math.atan2(pos.x-x,pos.z-z);pitch=-.12
+}
+let lastNear=-1
+function can(x,z){
+ if(z< -2.37||z>12.52||Math.abs(x)>(z<5.98?6.56:11.4))return false
+ return !obstacles.some(([a,b,c,d])=>x>a&&x<b&&z>c&&z<d)&&!cast.some(m=>m&&Math.hypot(m.scene.position.x-x,m.scene.position.z-z)<.62)
+}
+function walkFrame(dt,t){
+ if(modal.open)return
+ const held=(...k)=>k.some(s=>keys.has(s))?1:0
+ yaw+=dt*1.93*(held('KeyQ','ArrowLeft')-held('KeyE','ArrowRight'))
+ let forward=held('KeyW','ArrowUp')-held('KeyS','ArrowDown')+stick[1],side=held('KeyD')-held('KeyA')+stick[0]
+ let move=V(side*Math.cos(yaw)-forward*Math.sin(yaw),0,-forward*Math.cos(yaw)-side*Math.sin(yaw))
+ if(freeGoal){move=freeGoal.clone().sub(pos);move.y=0;if(move.length()<.14){freeGoal=null;move.setScalar(0)}else move.normalize()}
+ if(move.length()>1)move.normalize()
+ let goal=pos.clone().addScaledVector(move,dt*2.35),prev=pos.clone()
+ if(can(goal.x,pos.z))pos.x=goal.x
+ if(can(pos.x,goal.z))pos.z=goal.z
+ if(pos.distanceTo(prev)<.001)freeGoal=null
+ pos.y=lerp(pos.y,1.55+.019*Math.sin(t*10)*move.length(),1-Math.exp(-14*dt))
+ if(pos.z>7.3&&!pairAtBank)placeCast(true)
+ if(pos.z<5.6&&pairAtBank)placeCast(false)
+ const {id,dist}=nearest()
+ if(lastNear>=0&&Math.hypot(pos.x-points[lastNear][0],pos.z-points[lastNear][1])>5.5)lastNear=-1
+ let next=dist<4.7?id:historySet.has(0)?(historySet.has(1)?2:1):0
+ if(stop!==next){stop=next;idx=0;refresh()}
+ $('landmark').innerHTML=icon(dist<4.7?'mic':'guide')+stops[next]+(dist>4.7?' · '+Math.round(Math.hypot(points[next][0]-pos.x,points[next][1]-pos.z))+' m':'')
+ if(dist<3.55&&lastNear!==id&&Math.cos(yaw-Math.atan2(pos.x-points[id][0],pos.z-points[id][1]))>.36){
+ lastNear=id;startAt(id,0,false,true)
+ }
+}
+function movePointer(e){
+ const a=$('stick').getBoundingClientRect(),x=e.clientX-a.left-a.width/2,y=e.clientY-a.top-a.height/2
+ let k=Math.max(a.width*.3,Math.hypot(x,y));stick=[x/k,-y/k];freeGoal=null
+ $('stick').firstChild.style.transform='translate('+stick[0]*27+'px,'+(-stick[1])*27+'px)'
+}
+$('stick').onpointerdown=e=>{$('stick').setPointerCapture(e.pointerId);movePointer(e)}
+$('stick').onpointermove=e=>{if($('stick').hasPointerCapture(e.pointerId))movePointer(e)}
+$('stick').onlostpointercapture=()=>{stick=[0,0];$('stick').firstChild.style.transform=''}
+canvas.onpointerdown=e=>{
+ if(mode==='intro'||mode==='travel')return
+ canvas.setPointerCapture(e.pointerId);look=[e.clientX,e.clientY,mode==='free'?yaw:pan,mode==='free'?pitch:tilt];freeGoal=null
+}
+canvas.onpointermove=e=>{
+ if(!look||!canvas.hasPointerCapture(e.pointerId))return
+ const x=look[2]-(e.clientX-look[0])*.005,y=look[3]-(e.clientY-look[1])*.004
+ if(mode==='free'){yaw=x;pitch=clamp(y,-1.08,.93)}
+ else{pan=clamp(x,-.74,.74);tilt=clamp(y,-.6,.5)}
+}
+canvas.onpointercancel=()=>look=null
+canvas.onpointerup=e=>{
+ if(!look)return
+ let tap=Math.hypot(e.clientX-look[0],e.clientY-look[1])<6;look=null
+ if(!tap)return
+ let rect=canvas.getBoundingClientRect(),ray=new T.Raycaster()
+ ray.setFromCamera({x:2*(e.clientX-rect.left)/rect.width-1,y:1-2*(e.clientY-rect.top)/rect.height},cam)
+ let ins=ray.intersectObjects(cast.map(m=>m.scene),true)[0]
+ if(ins&&ins.distance<6){
+ let i=cast.findIndex(m=>m.scene===ins.object.parent)
+ if(mode==='free')startAt(i===2?1:pairAtBank?2:0,0,false)
+ else if(mode==='dialog'){idx=lines[stop].findIndex(l=>l[0]===i);if(idx<0)idx=0;say()}
+ return
+ }
+ let point=ray.ray.intersectPlane(new T.Plane(V(0,1,0),-.8),V())
+ if(point&&Math.hypot(point.x,point.z)<.77){letter();return}
+ if(mode!=='free')return
+ point=ray.ray.intersectPlane(new T.Plane(V(0,1,0),0),V())
+ if(point&&point.z> -3&&point.z<13&&Math.abs(point.x)<12)freeGoal=point
+}
+addEventListener('keydown',e=>{
+ if(modal.open)return
+ if(e.code==='Space'&&mode==='dialog'&&e.target===document.body){e.preventDefault();$('play').click()}
+ if(e.code==='Escape'&&mode==='dialog')freeWalk()
+ if(['KeyW','KeyA','KeyS','KeyD','ArrowRight','ArrowLeft','ArrowUp','ArrowDown','KeyQ','KeyE'].includes(e.code)){
+ if(mode!=='free')freeWalk()
+ keys.add(e.code);freeGoal=null;e.preventDefault()
+ }
+})
+addEventListener('keyup',e=>keys.delete(e.code))
+addEventListener('blur',()=>{keys.clear();look=null;freeGoal=null;stick=[0,0]})
+document.onvisibilitychange=()=>{if(document.hidden){air.pause();if(mode==='dialog')pause()}else if(mode!=='intro')ambience()}
+function animate(now){
+ requestAnimationFrame(animate)
+ const t=now*.001,elapsed=clamp(t-last,0,.3),dt=Math.min(.085,elapsed);last=t
+ if(document.hidden)return
+ const live=!modal.open&&!paused
+ if(live)clock+=elapsed
+ if(mode==='free')walkFrame(dt,t)
+ if(mode==='travel')travelFrame(elapsed)
+ if(mode==='dialog'&&live){
+ const v=viewpoints[stop],speaker=lines[stop][idx][0]
+ let targetX=v[0]+(speaker===2?.13:(speaker?-.29:.29))*(stop===2?-1:1)
+ pos.x=lerp(pos.x,targetX,1-Math.exp(-1.32*dt))
+ pos.y=lerp(pos.y,v[1]+.009*Math.sin(clock*1.3),1-Math.exp(-3*dt))
+ pos.z=lerp(pos.z,v[2]+(stop===0?-1:1)*.26*smooth(idx/lines[stop].length),1-Math.exp(-1.25*dt))
+ const focusX=points[stop][0]+(speaker===2?0:(speaker?.18:-.18))*(stop===2?-1:1)
+ let targetYaw=Math.atan2(pos.x-focusX,pos.z-points[stop][1])
+ yaw+=Math.atan2(Math.sin(targetYaw-yaw),Math.cos(targetYaw-yaw))*(1-Math.exp(-1.87*dt))
+ if(!look){pan*=Math.exp(-dt*1.15);tilt*=Math.exp(-dt*1.15)}
+ }
+ if(mode==='intro'){pos.x=.44+.17*Math.sin(t*.34);yaw=.084+.027*Math.sin(t*.34)}
+ cam.position.copy(pos)
+ cam.rotation.set(pitch+tilt,yaw+pan,0,'YXZ')
+ cam.updateMatrixWorld()
+ let point=V(.08,.944,.24)
+ let visible=pos.z<5.5&&point.clone().sub(pos).dot(cam.getWorldDirection(V()))>0
+ point.project(cam)
+ $('tag').hidden=!visible||!['free','dialog'].includes(mode)||Math.abs(point.x)>.95||Math.abs(point.y)>.94
+ if(!$('tag').hidden){$('tag').style.left=(1+point.x)*50+'%';$('tag').style.top=(1-point.y)*50+'%'}
+ surroundings(t)
+ if(live)updateCast(clock,dt)
+ r.render(scene,cam)
+}
+let last=performance.now()*.001,clock=0
+
+let reopen=false
+function show(content){
+ if(!modal.open){
+ reopen=mode==='dialog'&&!paused
+ if(reopen)pause()
+ keys.clear();freeGoal=null
+ }
+ $('body').innerHTML=content
+ if(!modal.open)modal.showModal()
+ modal.scrollTop=0
+}
+function closeCard(res=true){
+ let go=reopen&&res;reopen=false
+ modal.close()
+ if(go&&mode==='dialog'&&paused)resume()
+}
+$('close').onclick=()=>closeCard()
+modal.oncancel=e=>{e.preventDefault();closeCard()}
+modal.onclick=e=>{
+ let b=modal.getBoundingClientRect()
+ if(e.target===modal&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))closeCard()
+}
+function wordCard(k){
+ const [word,en,kind,ex,note]=vocab[k], [s,j,row]=examples[k]
+ show('<small>'+kind+' · C1</small><h2 lang="de">'+word+'</h2><b>'+en+'</b><p>'+note+'</p><blockquote lang="de">'+ex+'</blockquote><details><summary>From the conversation</summary><p lang="de">'+row[1]+'</p><p>'+row[2]+'</p></details><div class="row"><button class="primary" id="hear">'+icon('sound')+'Hear in context</button><button id="all" class="secondary">All words</button></div>')
+ $('hear').onclick=()=>changeStop(s,j)
+ $('all').onclick=words
+}
+function words(){
+ show('<small>C1 · Chapter 2</small><h2>Eigenschaften und Gefühle</h2><p>'+seen.size+' of 10 heard on this tour</p>'+vocab.map((v,i)=>'<button class="entry" data-w="'+i+'"><div>'+v[0]+'<span>'+v[1]+'</span></div>'+icon(starred.has(i)?'study':seen.has(i)?'check':'next')+'</button>').join('')+'<button class="primary" id="train">Practice all ten '+icon('go')+'</button>')
+ document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>wordCard(+b.dataset.w))
+ $('train').onclick=()=>practice()
+}
+function letter(){
+ show('<small>Am Steg · Der Brief</small><h2>Seebank</h2><blockquote lang="de">Lieber Anton,<br><br>leider müssen wir Ihren Antrag auf einen Kredit für das Café ablehnen.<br><br>Mit freundlichen Grüßen<br>Ihre Seebank</blockquote><details><summary>English</summary><p>Unfortunately, we have to turn down your application for a loan for the café.</p></details><button class="primary" id="backLetter">Back to the pier</button>')
+ $('backLetter').onclick=()=>closeCard()
+}
+function guide(){
+ const hints=['Look at the letter on the table. Listen for the difference between understanding someone’s disappointment and offering them help.','Jonas wanted to offer a slice of cake. Lena chose to sit quietly beside Anton. Which words describe how she understood him and chose the right moment?','Listen for what happens if the bank says no again. Why does Anton sound calmer this time?']
+ show('<small>Tour guide · '+stops[stop]+'</small><h2>Am See</h2><p>'+hints[stop]+'</p><p>The guided tour plays all three conversations automatically. Tap a highlighted German word for its meaning. Use EN for translations.</p><p>To explore, drag to look around and use the stick or WASD to move. Tap the location at the top to jump to another stop.</p><details><summary>Audio & credits</summary><p>Lena and Anton use recorded German dialogue. Jonas uses a German voice on your device. If recordings are unavailable, the tour uses device speech or timed subtitles.</p><p>Deutschklinik · 3D cast and vocabulary. The setting is an imagined Bavarian village.</p></details>')
+}
+function routes(){
+ show('<small>Tour · 10 words</small><h2>Am See</h2>'+stops.map((s,i)=>'<button data-stop="'+i+'" class="entry"><div>0'+(i+1)+' &nbsp; '+s+'<span>'+['The letter · Lena and Anton','The empty bakehouse · Jonas','The next morning · Lena and Anton'][i]+'</span></div>'+icon(historySet.has(i)?'check':'go')+'</button>').join('')+'<button class="primary" id="roam">'+icon('walk')+'Explore on foot</button>')
+ document.querySelectorAll('[data-stop]').forEach(o=>o.onclick=()=>changeStop(+o.dataset.stop))
+ $('roam').onclick=()=>{closeCard(false);freeWalk()}
+}
+function recap(){
+ show('<small>Tour complete · '+seen.size+' / 10 words heard</small><h2>Ein neuer Anfang</h2><p>Anton has a second idea for his café. Can you describe how he went from feeling downhearted to facing the bank with composure?</p><div class="row"><button id="quiz" class="primary">Practice 10 words '+icon('go')+'</button><button class="secondary" id="again">Replay tour</button></div>')
+ $('quiz').onclick=()=>practice()
+ $('again').onclick=()=>{historySet.clear();changeStop(0)}
+}
+function practice(order=[0,3,1,5,2,4,8,6,9,7]){
+ let q=0,errors=new Set()
+ function prompt(){
+ const id=order[q],v=vocab[id]
+ show('<small>Practice · '+(q+1)+' / '+order.length+'</small><h2 lang="de">'+v[5]+'</h2>'+v[6].map((s,i)=>'<button class="answer" data-a="'+i+'">'+s+'</button>').join('')+'<div class="hint" id="feedback" aria-live="polite"></div><button class="secondary" id="hint">'+icon('guide')+' Hint</button>')
+ const fb=$('feedback'),buttons=[...document.querySelectorAll('[data-a]')]
+ $('hint').onclick=()=>{fb.textContent=v[8];$('hint').hidden=true}
+ buttons.forEach((b,j)=>b.onclick=()=>{
+ if(j!==v[7]){
+ b.classList.add('bad');b.disabled=true;errors.add(id);fb.textContent=v[8];$('hint').hidden=true;return
+ }
+ buttons.forEach(el=>el.disabled=true)
+ b.classList.add('good');starred.add(id);$('hint').hidden=true
+ fb.innerHTML='<strong>Richtig! '+v[0]+' · '+v[1]+'</strong><p>'+v[4]+'</p><button id="more" class="primary">'+(q===order.length-1?'Results':'Continue')+icon('go')+'</button>'
+ $('more').onclick=()=>{q++;if(q<order.length)prompt();else result()}
+ $('more').scrollIntoView({block:'nearest'})
+ })
+ }
+ function result(){
+ show('<small>Practice complete</small><h2>Gut gemacht!</h2><p>'+(order.length-errors.size)+' of '+order.length+' correct on your first try.</p><p>'+(errors.size?'Worth another look: '+[...errors].map(i=>vocab[i][0]).join(', ')+'.':'You recognized every word in this round.')+'</p><div class="row"><button id="retry" class="primary">'+(errors.size?'Review missed words':'Practice again')+'</button><button class="secondary" id="review">Vocabulary</button></div>')
+ $('retry').onclick=()=>practice(errors.size?[...errors]:undefined)
+ $('review').onclick=words
+ }
+ prompt()
+}
+$('words').onclick=words;$('map').onclick=routes;$('practice').onclick=()=>practice()
+$('tag').innerHTML=icon('mail');$('tag').onclick=letter;$('help').onclick=guide
+$('start').onclick=()=>{ambience();startAt(0)}
+$('explore').onclick=()=>{ambience();freeWalk()}
+$('walk').onclick=()=>{if(mode==='free'||!guided)startAt(stop,mode==='dialog'?idx:0);else freeWalk()}
+$('reset').onclick=()=>{if(mode==='free'){frameStop(stop);placeCast(stop===2);lastNear=-1}else startAt(stop,idx)}
+$('landmark').onclick=()=>startAt(stop,0,false)
+$('prev').onclick=()=>{if(idx>0)idx--;say()}
+$('next').onclick=advance
+$('repeat').onclick=say
+$('play').onclick=()=>paused?resume():pause()
+$('translate').onclick=()=>{translated=!translated;$('english').hidden=!translated;cue()}
+$('speed').onclick=()=>{speed=speed===1?.8:1;say()}
+$('mute').onclick=()=>{
+ muted=!muted;air.muted=muted
+ if(!muted)ambience()
+ if(mode==='dialog'&&!paused)say()
+ cue()
+}
+refresh()
+requestAnimationFrame(animate)
+let found=0
+Promise.all([images.then(build),...names.map((n,i)=>loadActor(n,i).then(()=>{$('loading').textContent='Preparing the cast · '+(++found)+' / 3'}))]).then(()=>{
+ ready=true;$('loading').hidden=true;let action=pending;pending=null
+ if(action)action()
+}).catch(e=>{
+ console.error(e)
+ $('loading').innerHTML='The scene did not finish loading. <button id="retryLoad">Retry</button>'
+ $('retryLoad').onclick=()=>location.reload()
+})
+
+</script>
+</body></html>
