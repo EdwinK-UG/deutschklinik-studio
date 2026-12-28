@@ -620,12 +620,12 @@ function loadVocabulary(){
     await new Promise((resolve,reject)=>{
       let link=document.querySelector('link[data-c1-vocabulary]');
       if(link?.sheet){resolve();return}
-      if(!link){link=document.createElement('link');link.rel='stylesheet';link.href='grammatik/vocabulary.css?v=81f4c22daef2';link.dataset.c1Vocabulary='1'}
+      if(!link){link=document.createElement('link');link.rel='stylesheet';link.href='grammatik/vocabulary.css?v=aba1d93f5495';link.dataset.c1Vocabulary='1'}
       link.onload=resolve;link.onerror=()=>{link.remove();reject(new Error('Vocabulary stylesheet unavailable'))};
       if(!link.isConnected)document.head.appendChild(link);
     });
     if(!window.C1_ART)await scriptFile('grammatik/vocabulary-art.js?v=78e66bc4822b');
-    if(!window.C1_VOCAB)await scriptFile('grammatik/vocabulary.js?v=528c42b226bc');
+    if(!window.C1_VOCAB)await scriptFile('grammatik/vocabulary.js?v=622e652ebaaa');
   })().catch(e=>{vocabularyP=null;throw e});
   return vocabularyP;
 }
