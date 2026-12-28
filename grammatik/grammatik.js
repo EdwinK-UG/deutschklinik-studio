@@ -684,7 +684,7 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 /* Vocabulary chapters share a single reading column, including the C1 studio. */
 article.vocab-chapter{max-width:60rem;margin:0 auto;padding:0 0 5rem;overflow-wrap:anywhere;--vocab-nav:3.1rem;--vocab-offset:calc(var(--vocab-header, 65px) + var(--vocab-nav))}
 .vocab-chapter :is(button,a,summary,select,input):focus-visible{outline:2px solid var(--ac);outline-offset:2px}
-.vocab-chapter :is(#grs-l,#grs-u,#grs-s,.gr-ue,button,select,input,summary){scroll-margin-top:calc(var(--vocab-offset) + .6rem)}
+.vocab-chapter :is(#grs-l,#grs-k,#grs-u,#grs-s,.gr-ue,button,select,input,summary){scroll-margin-top:calc(var(--vocab-offset) + .6rem)}
 .vocab-chapter section[tabindex="-1"]:focus{outline:none}
 .vocab-meta,.vocab-nav,.vocab-tools,.vk-markbar,.vk-selbar{display:flex;align-items:center;gap:.7rem}
 .vocab-meta{justify-content:space-between;color:var(--mut);font-size:.85rem;font-weight:500}
@@ -744,18 +744,32 @@ article.vocab-chapter{max-width:60rem;margin:0 auto;padding:0 0 5rem;overflow-wr
 .vocab-chapter .gr-uen{font:600 .8rem Inter,sans-serif;text-transform:none;letter-spacing:0;background:none;padding:0}
 .vocab-chapter .gr-ue[hidden]+.vk-more{display:none}
 .vocab-chapter .vk-practice-fold{border:0;border-top:1px solid var(--line);border-radius:0;margin:0;padding:.3rem 0}
-.vocab-chapter .gr-welt{display:block;background:var(--ac-salt);border:none;box-shadow:none;border-radius:.7rem;margin:1rem 0}
-.vocab-chapter .gr-welt-txt{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.2rem .9rem;padding:.95rem 1.1rem}
-.vocab-chapter .gr-welt-txt h2{font:550 1.2rem/1.3 Fraunces,serif;letter-spacing:-.02em}
-.vocab-chapter .gr-welt-txt :is(p,small){grid-column:1;margin:0;color:var(--mut);font-size:.9rem}
+.vocab-chapter .gr-welt{box-shadow:none;margin:1rem 0;border-radius:1rem}
+.vocab-chapter .gr-welt-txt h2{font:550 1.45rem/1.2 Fraunces,serif;letter-spacing:-.02em}
+.vocab-chapter .gr-welt-txt :is(p,small){margin:0;color:var(--mut);font-size:.92rem}
 .vocab-chapter .gr-welt-txt small{font-size:.8rem}
-.vocab-chapter .gr-welt-txt button{grid-column:2;grid-row:1/4;font-size:.88rem;font-weight:600}
+.vocab-chapter #grs-l{margin:1rem 0 1.2rem}
+.vocab-chapter #grs-l>summary{display:flex;align-items:center;gap:.75rem;cursor:pointer;list-style:none;padding:.9rem 1rem;min-height:58px;background:var(--card);border:1px solid var(--line);border-radius:.8rem;color:var(--mut);font-size:.88rem}
+.vocab-chapter #grs-l>summary::-webkit-details-marker{display:none}
+.vocab-chapter #grs-l>summary:hover{border-color:var(--ac)}
+.vocab-chapter #grs-l>summary strong{font:550 1.25rem/1.3 Fraunces,serif;color:var(--fg)}
+.vk-disclose{margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;color:var(--ac);font-weight:600}
+#grs-l:not([open]) .vk-disclose span+span,#grs-l[open] .vk-disclose span:first-child{display:none}
+#grs-l[open] .vk-disclose svg{transform:rotate(180deg)}
+.vocab-chapter #grs-k{min-width:0;outline:none}
+.vocab-chapter #vk-practice{scroll-margin-top:calc(var(--vocab-offset) + .65rem)}
+.vocab-chapter [data-vpractice]:empty{min-height:645px}
+@media(max-width:440px){
+ .vocab-nav{justify-content:space-between;gap:.3rem}
+ .vocab-nav a{font-size:.88rem;gap:.25rem}
+ .vocab-chapter #grs-l>summary{padding:.8rem .65rem;gap:.5rem;font-size:.8rem}
+ .vocab-chapter #grs-l>summary strong{font-size:1.1rem}
+}
+@media(max-width:370px){.vocab-nav a span{display:none}}
 @media(max-width:640px){
  .vocab-search{flex:1 1 12rem;width:auto;min-width:0}
  .vocab-chapter .vk-open{grid-template-columns:minmax(0,1fr)}
  .vocab-chapter .gr-prog .gr-bar{order:1;flex-basis:100%}
- .vocab-chapter .gr-welt-txt{display:flex;align-items:flex-start;gap:.4rem}
- .vocab-chapter .gr-welt-txt button{margin-top:.25rem}
  .vocab-tools:has(.vk-selbar.on){position:static}
  .vk-selbar{margin-left:0}
  .vocab-chapter .gr-round-nav label{flex-basis:9rem}
@@ -1199,7 +1213,7 @@ async function pullPlace() {
     if (local && !local.uid && (!placeOk(placeRemote) || local.at > placeRemote.at)) { placeSave({ ...local, uid: user.id }); placeDirty = true; pushPlace(); }
   } catch {}
 }
-const PLACE_SECTIONS = { 'grs-v': 'Verstehen', 'grs-b': 'Beispiele', 'grs-u': 'Üben', 'grs-s': 'Sprechen', 'grs-l': 'Wortliste', 'grs-t': 'Tipps', 'grs-m': 'Mehr üben' };
+const PLACE_SECTIONS = { 'grs-v': 'Verstehen', 'grs-b': 'Beispiele', 'grs-u': 'Üben', 'grs-s': 'Sprechen', 'grs-l': 'Wortliste', 'grs-k': 'Lernkarten', 'grs-t': 'Tipps', 'grs-m': 'Mehr üben' };
 function placeCard(m) {
   const p = place(), info = p && chInfo(p.ch);
   if (!info || !READY[p.ch] || isRef(p.ch) || isV(p.ch) !== (m === 'v')) return '';
@@ -1278,7 +1292,7 @@ function chapterSummary(n) {
 }
 function contents(n) {
   const c = chapterSummary(n); if (!c) return `<p class="gr-clw">Inhalt wird geladen …</p>`;
-  const h = hashOf(n), parts = c.vocab ? [['grs-l', 'Wortliste', 'list'], ['grs-u', 'Übungen', 'pencil']] : [['grs-v', 'Verstehen', 'lightbulb'], ['grs-b', 'Beispiele', 'quote']];
+  const h = hashOf(n), parts = c.vocab ? [['grs-l', 'Wortliste', 'list'], ...(practiceLevel(n) ? [['grs-k','Lernkarten','layers']] : []), ['grs-u', 'Übungen', 'pencil']] : [['grs-v', 'Verstehen', 'lightbulb'], ['grs-b', 'Beispiele', 'quote']];
   const ex = c.exercises.map(x => { const b = best(n, x.id), ok = b && b.score / b.total >= PASS;
     return `<a href="${h}/ue-${x.id}"><span class="k">${exLabel(c, x)}</span><span class="t">${H(x.title)}</span>${x.graded === false ? '<span class="pc">ohne Note</span>' : ok ? `<span class="ok">${icn('circle-check')}</span>` : b ? `<span class="pc">${pct(b.score, b.total)} %</span>` : ''}</a>`; }).join('');
   return `<div class="gr-cl">${parts.map(p => `<a href="${h}/${p[0]}">${icn(p[2])}<span class="t">${p[1]}</span></a>`).join('')}${ex}${c.vocab ? '' : `<a href="${h}/grs-s">${icn('mic')}<span class="t">Sprechen</span></a>`}</div>`;
@@ -2064,7 +2078,7 @@ function renderVocabularyStudio(c, anchor) {
   window.loadVocabulary().then(()=>{
     if(!valid())return;
     window.C1_VOCAB.mount(V(),c,{
-      header:vocabHeader(c),filter:vocabFilter(),onHome:wireVocab,
+      header:vocabHeader(c),listSummary:listSummary(c),filter:vocabFilter(),onHome:wireVocab,
       worldCard:weltCard(c),
       practice:panel => mountC1Practice(c, panel, valid),
       pass:PASS,best:id=>best(c.n,id),toast:t=>typeof toast==='function'&&toast(t),say:t=>talk(t),
@@ -2112,12 +2126,18 @@ function known(n) { try { return new Set((JSON.parse(localStorage.getItem(VKKEY)
 function setKnown(n, set) { try { const all = JSON.parse(localStorage.getItem(VKKEY) || '{}') || {}; all[n] = [...set]; localStorage.setItem(VKKEY, JSON.stringify(all)); } catch (e) {} }
 const vdisp = x => x.d || (x.refl ? 'sich ' + x.w : x.w);
 function vocabHeader(c) {
+  const cards = practiceLevel(c.n);
   return `<div class="vocab-meta"><a href="#/v">← Wortschatz</a><span>${H(c.level)} · Thema ${topicNo(c.n)}</span></div>
    <h1 class="vocab-title">${H(c.title)}</h1>
    <nav class="vocab-nav" aria-label="Im Thema">
-    <a href="#/v/${c.n}/grs-l" data-vjump="grs-l" aria-current="location">Wortliste <span>${c.words.length}</span></a>
+    <a href="#/v/${c.n}/grs-l" data-vjump="grs-l"${cards?'':' aria-current="location"'}>Wortliste <span>${c.words.length}</span></a>
+    ${cards ? `<a href="#/v/${c.n}/grs-k" data-vjump="grs-k" aria-current="location">Lernkarten</a>` : ''}
     <a href="#/v/${c.n}/grs-u" data-vjump="grs-u">Übungen <span>${c.exercises.length}</span></a>
    </nav>`;
+}
+function listSummary(c) {
+  return `<summary><strong>Wortliste</strong><span>${c.words.length} Wörter</span>
+    <span class="vk-disclose"><span>Aufklappen</span><span>Zuklappen</span>${icn('chevron-down')}</span></summary>`;
 }
 function vocabFilter() {
   return `<label class="vocab-search">${icn('search')}<input type="search" placeholder="Wort suchen · DE / EN" aria-label="Wort auf Deutsch oder Englisch suchen" autocomplete="off" data-vfilter></label><span class="vocab-results" role="status"></span>`;
@@ -2138,16 +2158,17 @@ function activeVocabSection(section) {
   if (!cur?.vocab) return;
   const nav = V().querySelector('.vocab-nav'), exercises = $('grs-u');
   if (!nav || !exercises) return;
+  const cards = $('grs-k'), list = $('grs-l');
   if (!section) {
     const top = nav.getBoundingClientRect().bottom, bounds = exercises.getBoundingClientRect();
-    // A short filtered list and the exercise can fit together. Keep the last explicit choice.
-    if ($('grs-l').getBoundingClientRect().top >= top - 1 && bounds.bottom <= window.innerHeight) return;
+    if (list.getBoundingClientRect().top >= top - 1 && bounds.bottom <= window.innerHeight) return;
     const atEnd = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
     // Changing rounds can shift the focused exercise down as the page shrinks.
     const margin = exercises.contains(document.activeElement) ? Math.max(24, (window.innerHeight - top) / 3) : 24;
-    section = atEnd || bounds.top <= top + margin ? 'grs-u' : 'grs-l';
+    if (atEnd || bounds.top <= top + margin) section = 'grs-u';
+    else section = cards && (!list.open || cards.getBoundingClientRect().top <= top + 24) ? 'grs-k' : 'grs-l';
   }
-  const current = section === 'grs-l' ? nav.firstElementChild : nav.lastElementChild;
+  const current = section === 'grs-l' ? nav.firstElementChild : section === 'grs-k' ? nav.querySelector('[data-vjump="grs-k"]') : nav.lastElementChild;
   if (!current.hasAttribute('aria-current')) {
     nav.querySelector('[aria-current]')?.removeAttribute('aria-current');
     current.setAttribute('aria-current', 'location');
@@ -2156,6 +2177,15 @@ function activeVocabSection(section) {
 function wireVocab() {
   sizeVocabNav();
   const root = V().querySelector('.vocab-chapter'), field = root.querySelector('[data-vfilter]');
+  const list = root.querySelector('#grs-l');
+  list.ontoggle = () => {
+    if (!list.isConnected || !cur?.vocab) return;
+    if (list.open) activeVocabSection('grs-l');
+    else {
+      activeVocabSection();
+      if (location.hash === hashOf(cur.n) + '/grs-l') history.replaceState(history.state, '', hashOf(cur.n));
+    }
+  };
   // C1 restores focus here when its full-screen round closes.
   root.querySelector('#grs-u').onfocus = () => activeVocabSection('grs-u');
   const normalize = text => text.toLocaleLowerCase('de').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
@@ -2260,12 +2290,12 @@ const WELTEN = {
   201: { entry: 'seedorf', src: 'grammatik/seedorf/index.html?v=4029b2b2', bild: 'assets/seedorf/karte.webp', title: 'Willkommen in Seedorf',
     text: ['Entdecken Sie im Dorf 50 Wörter mit Ton und üben Sie in zehn Spielen.', 'Explore 50 words with audio in the village and practise in ten games.'],
     btn: ['Ins Dorf gehen', 'Enter the village'], note: ['Beim ersten Besuch empfehlen wir WLAN.', 'Wi-Fi is best for your first visit.'] },
-  261: { entry: 'haus-linde', grantPath: '/worlds/alltag', title: 'Alltag im Haus Linde',
+  261: { entry: 'haus-linde', preview: 'assets/haus-linde-preview.jpg', grantPath: '/worlds/alltag', title: 'Alltag im Haus Linde',
     text: ['Entdecken Sie 85 Wörter an 13 Orten und lösen Sie den Fall in zehn Spielen.', 'Explore 85 words in 13 locations and solve the case in ten games.'],
     btn: ['Haus Linde betreten', 'Enter Haus Linde'] },
 };
-const weltCard = (c, compact = false) => { const w = WELTEN[c.n], i = en() ? 1 : 0; return !w ? '' : `<section class="gr-welt" aria-label="${H(w.title)}"${i ? ' lang="en"' : ''}>
-    ${w.bild && !compact ? `<button type="button" class="gr-welt-pic" data-welt="${c.n}" tabindex="-1" aria-hidden="true"><img src="${w.bild}" alt="" width="1200" height="600" decoding="async"></button>` : ''}
+const weltCard = c => { const w = WELTEN[c.n], i = en() ? 1 : 0, picture = w?.bild || w?.preview; return !w ? '' : `<section class="gr-welt" aria-label="${H(w.title)}"${i ? ' lang="en"' : ''}>
+    ${picture ? `<button type="button" class="gr-welt-pic" data-welt="${c.n}" tabindex="-1" aria-hidden="true"><img src="${picture}" alt="" width="1200" height="600" decoding="async"></button>` : ''}
     <div class="gr-welt-txt"><h2 lang="de">${H(w.title)}</h2><p>${H(w.text[i])}</p><button type="button" class="btn primary" data-welt="${c.n}">${icn('play')} ${H(w.btn[i])}</button>${w.note ? `<small>${H(w.note[i])}</small>` : ''}${w.grantPath ? '<p role="status" data-welt-status></p>' : ''}</div></section>`; };
 async function openWelt(n) {
   const w = WELTEN[n]; if (!w || !cur || cur.n !== n || document.querySelector('dialog[data-welt-frame]')) return;
@@ -2341,7 +2371,7 @@ function c1PracticeAnswers(source, h) {
 async function mountC1Practice(c, panel, valid) {
   // Only the approved live chapter supplies headwords, articles and progress keys.
   if (!panel || !valid() || practiceLevel(c.n) !== 'c1') return;
-  const version = 'd510a0bcaceb';
+  const version = '747d0bbf9bf8';
   const current = () => valid() && panel.isConnected && V().contains(panel);
   try {
     const res = await fetch('grammatik/wortlabor/c1/sets/' + c.n + '.json?v=' + version);
@@ -2366,7 +2396,7 @@ async function mountC1Practice(c, panel, valid) {
     frame.id = 'vk-practice';
     frame.title = 'Wortschatz üben · ' + c.title;
     frame.allow = "microphone 'self'";
-    frame.style.cssText = 'display:block;width:100%;height:645px;border:0;scroll-margin-top:74px';
+    frame.style.cssText = 'display:block;width:100%;height:645px;border:0';
     frame.practice = {
       viewer: acct()?.id || 'guest', chapter, identity,
       valid: () => frame.isConnected && valid() && V().querySelector('#vk-practice') === frame
@@ -2411,15 +2441,17 @@ function renderVocab(c) {
   const pr = chapterProgress(c);
   V().innerHTML = `<article lang="de" class="gr-ch vk vocab-chapter">
    ${vocabHeader(c)}
-   <section id="grs-l" tabindex="-1" aria-label="Wortliste">
+   ${weltCard(c)}
+   <details id="grs-l" tabindex="-1">
+     ${listSummary(c)}
      <div class="vocab-tools">${vocabFilter()}<div class="vk-selbar" id="vksel">${selBar(c)}</div></div>
      <div id="vkwl">${wordList(c)}</div>
      <div class="vk-markbar" id="vkbar">${markBar(c)}</div>
      <details class="vocab-sources"><summary>Quellen</summary><p>Übersetzungen und Formen nach <a href="https://de.wiktionary.org" target="_blank" rel="noopener">Wiktionary</a> (CC BY-SA), Beispielsätze von <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> (CC BY 2.0 FR), Aussprache von <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>.</p></details>
-   </section>
+   </details>
+   ${practiceLevel(c.n) ? `<section id="grs-k" tabindex="-1" aria-label="Lernkarten"><iframe id="vk-practice" title="Wortschatz üben · ${H(c.title)}" allow="microphone 'self'" style="display:block;width:100%;height:645px;border:0"></iframe></section>` : ''}
    <section id="grs-u" tabindex="-1" aria-labelledby="vocab-exercises">
      <h2 id="vocab-exercises">Übungen</h2>
-     ${weltCard(c, true)}
      <div class="gr-prog" id="grprog">${progHTML(pr)}</div>
      ${c.exercises.length ? `<div class="gr-round-nav">
        <label><span data-round-status aria-live="polite"></span><select data-round-select aria-label="Übungsrunde">${c.exercises.map((x,i)=>`<option value="${i}">${exLabel(c, x)} · ${H(x.title)}</option>`).join('')}</select></label>
@@ -2427,7 +2459,6 @@ function renderVocab(c) {
        <button class="btn" data-round-step="1" aria-label="Nächste Runde">→</button>
      </div>` : ''}
      ${c.exercises.map(x => exHTML(x)).join('')}
-     ${practiceLevel(c.n) ? `<details class="vk-practice-fold"><summary>Interaktive Übungen</summary><iframe id="vk-practice" title="Wortschatz üben · ${H(c.title)}" allow="microphone 'self'" style="display:block;width:100%;height:645px;border:0;scroll-margin-top:74px"></iframe></details>` : ''}
      ${c.speak?.items?.length ? `<details class="vk-practice-fold" id="grs-s"><summary>Sprechübungen</summary>${(c.dialogs || []).map(block).join('')}${speakHTML(c.speak)}</details>` : ''}
    </section>
   </article>`;

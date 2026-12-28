@@ -8,10 +8,11 @@ function setup(c=fixture(),bridge={}){const dom=new JSDOM('<main id="view"></mai
 test('a C1 chapter contains a plain word list and exercises',()=>{
  let received,practicePanel,best;const {dom,host,instance}=setup(fixture(),{cards:es=>received=es,practice:panel=>practicePanel=panel,best:()=>best});try{
   assert.doesNotMatch(host.textContent,/Wörter, die bleiben|Eine kleine Runde|Weitere Runden/);
-  assert.deepEqual([...host.querySelectorAll('article > section')].map(section=>section.id),['grs-l','grs-u']);
+  assert.deepEqual([...host.querySelectorAll('article > [id]')].map(section=>section.id),['grs-l','grs-k','grs-u']);
   assert.equal(host.querySelector('article .va-art, article img, .vw-hero, .vw-tray, #vw-words, #vw-rounds'),null);
-  assert.equal(practicePanel,host.querySelector('#grs-u [data-vpractice]'));
-  assert.equal(practicePanel.closest('details').open,false);
+  assert.equal(practicePanel,host.querySelector('#grs-k[data-vpractice]'));
+  assert.equal(practicePanel.closest('details,[hidden]'),null);
+  assert.equal(host.querySelector('details#grs-l').open,false);
   best={score:3,total:3};instance.refresh();
   assert.match(host.querySelector('.vw-progress').textContent,/1 von 1 Runden/);
   const wordList=host.querySelector('.vw-word-index');
