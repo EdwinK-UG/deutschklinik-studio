@@ -2,6 +2,8 @@
 
 The owner can open the interactive world from C1 Alltag, chapter 261. The app issues the world link through the existing Worker after checking the founder role. The setting for open access to other lessons has no effect on this check.
 
+The direct entry link opens the launch card even if the page has not loaded the account profile. The button prompts for sign-in or shows the result of the access check. [Open Haus Linde](https://deutschklinik.com/?haus-linde=1#/v/261)
+
 The complete versioned package goes into the existing private film bucket. GitHub Pages serves only the launch card. Keep the recordings, texts, Rive files and release lists out of Git.
 
 ## Release
