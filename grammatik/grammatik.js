@@ -2111,58 +2111,51 @@ const WELTEN = {
     text: ['Gehen Sie durch ein Dorf in Bayern und tippen Sie auf Menschen und Dinge: Alle 50 Wörter passieren vor Ihren Augen, mit Ton. Danach zünden Sie mit zehn Spielen die Laternen für das Dorffest an.',
       'Walk through a village in Bavaria and tap people and things: all 50 words happen in front of you, with sound. Then ten games light the lanterns for the village party.'],
     btn: ['Ins Dorf gehen', 'Enter the village'], note: ['Beim ersten Mal lädt das Dorf viele Bilder. Am besten geht das im WLAN.', 'The first visit loads many pictures, so Wi-Fi is best.'] },
-  261: { ownerOnly: true, title: 'Alltag im Haus Linde',
-    text: ['Entdecken Sie 85 Wörter und lösen Sie den Fall in zehn Spielen.', 'Explore 85 words and solve the case in ten games.'],
-    btn: ['Haus Linde betreten', 'Enter Haus Linde'], note: ['Zugang mit dem Betreiberkonto.', 'Requires the site owner account.'] },
+  261: { grantPath: '/worlds/alltag', title: 'Alltag im Haus Linde',
+    text: ['Entdecken Sie 85 Wörter an 13 Orten und lösen Sie den Fall in zehn Spielen.', 'Explore 85 words in 13 locations and solve the case in ten games.'],
+    btn: ['Haus Linde betreten', 'Enter Haus Linde'] },
 };
-const worldOwner = () => window.KONTO?.profile?.()?.role === 'founder';
-const weltCard = c => { const w = WELTEN[c.n], i = en() ? 1 : 0; return !w || w.ownerOnly && !worldOwner() && !new URLSearchParams(location.search).has('haus-linde') ? '' : `<section class="gr-welt" aria-label="${H(w.title)}"${i ? ' lang="en"' : ''}>
+const weltCard = c => { const w = WELTEN[c.n], i = en() ? 1 : 0; return !w ? '' : `<section class="gr-welt" aria-label="${H(w.title)}"${i ? ' lang="en"' : ''}>
     ${w.bild ? `<button type="button" class="gr-welt-pic" data-welt="${c.n}" tabindex="-1" aria-hidden="true"><img src="${w.bild}" alt="" width="1200" height="600" decoding="async"></button>` : ''}
-    <div class="gr-welt-txt"><h2 lang="de">${H(w.title)}</h2><p>${H(w.text[i])}</p><button type="button" class="btn primary" data-welt="${c.n}">${icn('play')} ${H(w.btn[i])}</button><small>${H(w.note[i])}</small>${w.ownerOnly ? '<p role="status" data-welt-status></p>' : ''}</div></section>`; };
+    <div class="gr-welt-txt"><h2 lang="de">${H(w.title)}</h2><p>${H(w.text[i])}</p><button type="button" class="btn primary" data-welt="${c.n}">${icn('play')} ${H(w.btn[i])}</button>${w.note ? `<small>${H(w.note[i])}</small>` : ''}${w.grantPath ? '<p role="status" data-welt-status></p>' : ''}</div></section>`; };
 async function openWelt(n) {
   const w = WELTEN[n]; if (!w || !cur || cur.n !== n || document.querySelector('dialog[data-welt-frame]')) return;
-  const previous = document.activeElement, scroll = document.body.style.overflow, owner = w.ownerOnly;
+  const chapter = cur, previous = document.activeElement, scroll = document.body.style.overflow;
   let src = w.src;
-  if (owner) {
-    const userId = acct()?.id;
-    if (!userId) { window.ACCT?.open(); return; }
+  if (w.grantPath) {
+    const button = V().querySelector(`button[data-welt="${n}"]`);
     const status = V().querySelector('[data-welt-status]');
-    const report = (de, english) => { if (status) status.textContent = en() ? english : de; };
-    report('Zugang wird geprüft …', 'Checking access …');
+    if (!button || !status || button.disabled) return;
+    button.disabled = true;
+    status.textContent = en() ? 'Opening Haus Linde …' : 'Haus Linde wird geöffnet …';
     try {
       const worker = new URL(APP_CONFIG.workerUrl);
-      const response = await fetch(new URL('/worlds/alltag', worker), {
-        headers: { Authorization: 'Bearer ' + await ACCT.token() }, cache: 'no-store',
+      const response = await fetch(new URL(w.grantPath, worker), {
+        credentials: 'omit', cache: 'no-store',
       });
-      if (response.status === 401) {
-        report('Bitte melden Sie sich erneut mit dem Betreiberkonto an.', 'Please sign in again with the site owner account.');
-        return;
-      }
-      if (response.status === 403) {
-        report('Dieses Konto hat keinen Betreiberzugang.', 'This account does not have site owner access.');
-        return;
-      }
       if (!response.ok) throw Error('Unavailable');
       const url = new URL((await response.json()).url);
-      if (url.origin !== worker.origin || !url.pathname.startsWith('/worlds/alltag/')) throw Error('Invalid world URL');
+      if (url.origin !== worker.origin || !url.pathname.startsWith(w.grantPath + '/')) throw Error('Invalid world URL');
       src = url.href;
     } catch {
-      report('Haus Linde konnte nicht geöffnet werden. Bitte versuchen Sie es erneut.', 'Haus Linde could not be opened. Please try again.');
+      status.textContent = en() ? 'Haus Linde could not be opened. Please try again.' : 'Haus Linde konnte nicht geöffnet werden. Bitte versuchen Sie es erneut.';
       return;
+    } finally {
+      button.disabled = false;
     }
-    report('', '');
-    if (acct()?.id !== userId || cur?.n !== n || document.querySelector('dialog[data-welt-frame]')) return;
+    if (cur !== chapter || !status.isConnected || document.querySelector('dialog[data-welt-frame]')) return;
+    status.textContent = '';
   }
   const d = document.createElement('dialog'); d.dataset.weltFrame = n; d.setAttribute('aria-label', w.title);
   d.style.cssText = 'position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#a9c8dd';
   const f = document.createElement('iframe'); f.title = w.title; f.src = src; f.allow = 'autoplay; fullscreen'; f.style.cssText = 'display:block;width:100%;height:100%;border:0';
   // going back in the browser leaves the world too, never the page behind it
-  const close = () => { removeEventListener('hashchange', close); removeEventListener('acct:out', close); off(); if (d.open) d.close(); d.remove(); document.body.style.overflow = scroll; previous?.focus?.({ preventScroll: true }); };
+  const close = () => { removeEventListener('hashchange', close); off(); if (d.open) d.close(); d.remove(); document.body.style.overflow = scroll; previous?.focus?.({ preventScroll: true }); };
   // a list that did not come is forgotten, so the frame's next question asks the Worker again
   const ask = e => { if (e.source === f.contentWindow && e.data?.type === 'werkstatt-ready') filmAudio(n).then(l => { if (!l) filmAudioLists.delete(n); }); };
   addEventListener('message', ask); const unhook = sceneFrameMessages(n, f, close), off = () => { removeEventListener('message', ask); unhook(); };
   addEventListener('hashchange', close); d.addEventListener('cancel', e => { e.preventDefault(); close(); });
-  if (owner) {
+  if (w.grantPath) {
     const bar = document.createElement('header');
     bar.style.cssText = 'height:44px;display:flex;align-items:center;justify-content:flex-end;padding:0 .5rem;background:var(--card)';
     const exit = document.createElement('button');
@@ -2170,7 +2163,6 @@ async function openWelt(n) {
     exit.addEventListener('click', close); bar.append(exit); d.append(bar);
     f.style.height = 'calc(100% - 44px)';
     f.referrerPolicy = 'no-referrer';
-    addEventListener('acct:out', close);
   }
   d.append(f); document.body.append(d); d.showModal(); document.body.style.overflow = 'hidden'; f.focus();
 }

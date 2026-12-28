@@ -8,15 +8,19 @@ test('the topic opens the world from a card, in a frame that the ✕, Escape and
   const block = /const WELTEN = \{[\s\S]*?\n\};/.exec(app)[0], W = Function(block + ' return WELTEN;')();
   for (const [n, w] of Object.entries(W)) {
     assert.ok(new RegExp(`\\[${n}, '`).test(app), n + ' is a topic');
-    if (w.ownerOnly) {
-      assert.equal(w.src, undefined, 'an owner-only world has no public entry file');
-      assert.equal(w.bild, undefined, 'an owner-only world has no public lesson image');
+    if (w.grantPath) {
+      assert.equal(w.src, undefined, 'a signed world has no public entry file');
+      assert.equal(w.bild, undefined, 'a signed world has no public lesson image');
     } else {
       assert.ok(fs.existsSync(path.join(ROOT, w.src.split('?')[0])));
       assert.ok(fs.existsSync(path.join(ROOT, w.bild)));
+      assert.equal(w.note.filter(Boolean).length, 2, 'note in German and English');
     }
-    for (const k of ['text', 'btn', 'note']) assert.equal(w[k].filter(Boolean).length, 2, k + ' in German and English');
+    for (const k of ['text', 'btn']) assert.equal(w[k].filter(Boolean).length, 2, k + ' in German and English');
   }
+  const card = /const weltCard = [\s\S]*?\n(?=async function openWelt)/.exec(app)[0];
+  const renderCard = Function('en', 'H', 'icn', block + card + 'return weltCard;')(() => false, s => s, () => '');
+  assert.match(renderCard({ n: 261 }), /data-welt="261">\s*Haus Linde betreten/);
   assert.match(app, /\$\{weltCard\(c\)\}/); assert.match(app, /closest\('\[data-welt\]'\)/); assert.match(app, /addEventListener\('hashchange', close\)/);
   assert.match(read('start.js'), /werkstatt-close/); assert.match(read('index.html'), /id="zurueck"/);
 });
