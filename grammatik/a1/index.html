@@ -10,8 +10,9 @@
 <link rel="preload" href="https://cdn.jsdelivr.net/npm/@rive-app/canvas@2.49.0/rive.js" as="script" crossorigin>
 <script src="../../config.js"></script>
 <link rel="stylesheet" href="../buehne/stage.css?v=16">
-<link rel="modulepreload" href="main.js?v=18">
+<link rel="modulepreload" href="main.js?v=19">
 <link rel="modulepreload" href="../buehne/stage.js?v=20">
+<link rel="stylesheet" href="player.css?v=1">
 </head>
 <body>
 <div id="app">
@@ -22,6 +23,7 @@
     <div id="cards" aria-live="polite"></div>
     <div id="wheel" aria-live="polite"></div>
     <div id="merk" aria-live="polite"></div>
+    <div id="cap" aria-live="polite"></div>
     <div id="corner"><button id="sound" aria-pressed="true" title="Ton an/aus" aria-label="Ton an">🔊</button><button id="full" title="Vollbild" aria-label="Vollbild">⛶</button></div>
     <div id="start"><div class="box">
       <h2>A1 grammar film</h2>
@@ -31,7 +33,6 @@
     </div></div>
   </div>
   <div id="panel">
-    <div id="cap" aria-live="polite"></div>
     <div id="practice">
       <div id="prompt"></div>
       <div id="verdict" aria-live="polite"></div>
@@ -42,12 +43,12 @@
       <div id="say"><input id="inp" autocomplete="off" autocapitalize="sentences" spellcheck="false" placeholder="Schreib den Satz …" aria-label="Deine Antwort"><button id="ok" class="main">OK</button></div>
     </div>
     <div id="ctl">
-      <button id="prev" aria-label="Szene zurück">⏮</button><button id="play" aria-label="Pause">❚❚</button><button id="next" aria-label="Nächste Szene">⏭</button>
+      <button id="prev" aria-label="Szene zurück"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h2v14H5zm14 0L8 12l11 7z"/></svg></button><button id="play" aria-label="Pause">❚❚</button><button id="next" aria-label="Nächste Szene"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 5h2v14h-2zM5 5l11 7-11 7z"/></svg></button>
       <div id="dots"></div>
       <button id="try" class="main">Mitspielen</button><span id="score"></span>
     </div>
   </div>
 </div>
-<script type="module" src="main.js?v=18"></script>
+<script type="module" src="main.js?v=19"></script>
 </body>
 </html>

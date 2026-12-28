@@ -1,0 +1,102 @@
+/* A1 watch mode. Leave answer entry, feedback and practice sizing to the shared player. */
+#stage { container-type: size; }
+#stage > #cap {
+  position: absolute;
+  z-index: 32;
+  bottom: max(5px, 2cqh);
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: min(94%, 62ch);
+  padding: .28em .65em;
+  border-radius: 6px;
+  color: #fff;
+  background: rgb(11 19 28 / 88%);
+  font: 500 clamp(14px, min(2.45cqw, 4cqh), 22px)/1.29 system-ui, sans-serif;
+  text-align: center;
+  text-wrap: balance;
+  pointer-events: none;
+}
+#stage > #cap:empty, #stage > #cap .who { display: none; }
+#stage > #cap .gl { color: #d5e3ef; font-style: normal; font-size: .87em; }
+#stage > #cap .de { color: #ffdd91; font-style: normal; padding: 0; }
+#stage > #cap .cs.t { box-shadow: inset 0 -2px #ffc86c; }
+#stage > #cap .cs.v { color: #162634; background: #a3e8d9; }
+#stage .tafel {
+  left: 50%;
+  top: 7px;
+  transform-origin: top center;
+  transform: translateX(-50%) scale(var(--fit, 1)) !important;
+  background: #193e3b;
+  color: #fff8e8;
+  border: 1px solid #ffffff69;
+  padding: .35em .7em;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px #14272938;
+}
+#stage .tf-rows { font-size: clamp(16px, min(3cqw, 4.35cqh), 23px); line-height: 1.26; }
+#stage .tf-rows td:only-child { text-align: center; color: inherit; font-weight: 600; }
+#stage .tf-rows tr:last-child td { border: none; }
+#stage .tf-rows tr.now { background: #ffffff18; }
+#stage .tf-rows .cs.e { color: #302913; background: #ffda83; }
+#panel:not(.pr) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: #142332;
+  color: white;
+}
+#panel:not(.pr) > :is(.play-copy, #strip, #practice2, #round) { display: none; }
+#panel:not(.pr) #corner { position: static; gap: 2px; }
+#panel:not(.pr) button { background: transparent; color: #ecf3fa; border: none; box-shadow: none; }
+#panel:not(.pr) button:hover { background: #ffffff20; }
+#panel:not(.pr) #play, #panel:not(.pr) #dots button.on { color: #142332; background: #91e0ce; }
+#panel:not(.pr) #dots { margin-inline: 6px; }
+#panel:not(.pr) #dots button.done { color: #91e0ce; background: #263c4d; }
+#panel:not(.pr) #try { background: #294054; padding-inline: 14px; border-radius: 22px; }
+#panel:not(.pr) #fbBtn { padding: 0; width: 38px; }
+#panel:not(.pr) #fbBtn .t { display: none; }
+#panel:not(.pr) #corner #cc.on { color: #91e0ce; text-decoration: underline 2px; text-underline-offset: 4px; }
+#ctl svg { width: 21px; height: 21px; fill: currentColor; vertical-align: middle; }
+#start .box { background: #142332f5; color: white; border: 1px solid #ffffff45; }
+#start .box p, #start #load { color: #d2e1eb; }
+#start #goWatch { color: #142332; background: #91e0ce; }
+@media (max-width: 760px) {
+  #panel:not(.pr) { padding: 5px; gap: 2px; }
+  #panel:not(.pr) #ctl { display: contents; }
+  #panel:not(.pr) { grid-template-columns: repeat(3, auto) 1fr auto auto; }
+  #panel:not(.pr) #dots { grid-area: 1 / 1 / 2 / -1; justify-content: safe center; gap: 2px; margin: 0; }
+  #panel:not(.pr) #ctl #dots button {
+    flex: 0 1 36px;
+    min-width: 25px;
+    height: clamp(28px, 8.7vw, 36px);
+    margin: 0; }
+  #panel:not(.pr) #try { font-size: 13px; padding: 0 5px; justify-self: center; }
+  #panel:not(.pr) #score { display: none; }
+  #panel:not(.pr) :is(#corner, #ctl, #meta) button { width: 36px; min-width: 0; }
+  #panel:not(.pr) #ctl #try { width: auto; }
+}
+@media (max-height: 430px) {
+  #panel:not(.pr) { padding-block: 2px; }
+  #panel:not(.pr) #dots button { height: 26px; width: 32px; min-width: 32px; border-radius: 12px; }
+}
+/* A tall viewport leaves a generous band above the sets. Place the board near the action. */
+@container (aspect-ratio < 1) {
+  #stage .tafel { top: clamp(8px, 50cqh - 53cqw, 23cqh); }
+  #stage .tf-rows { font-size: clamp(16px, 4.8cqw, 21px); }
+}
+@container (width >= 660px) {
+  #stage .tf-rows:has(tr:nth-child(4)) { display: grid; grid-template-columns: repeat(2, auto); gap: 2px 12px; }
+  #stage .tf-rows:has(tr:nth-child(4)) tr { display: grid; place-items: center; }
+}
+/* Draw the transport glyphs consistently on devices that substitute emoji. */
+#panel:not(.pr) #play { font-size: 0; display: grid; place-items: center; }
+#play::before { content: ""; width: 13px; height: 15px; background: currentColor; clip-path: polygon(0 0, 35% 0, 35% 100%, 65% 100%, 65% 0, 100% 0, 100% 100%, 0 100%); }
+#play[data-paused]::before { clip-path: polygon(8% 0, 100% 50%, 8% 100%); }
+@media (max-width: 355px) {
+  #panel:not(.pr) { gap: 0; padding-inline: 2px; }
+  #panel:not(.pr) #ctl #try { font-size: 12px; white-space: nowrap; }
+  #panel:not(.pr) #ctl :is(#prev, #next), #panel:not(.pr) #meta #fbBtn { width: 32px; }
+}
