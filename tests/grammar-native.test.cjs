@@ -14,16 +14,28 @@ test('vocabulary levels show a plain word list and keep standard, extra and spea
     exercises:[exercise,{...exercise,id:'extra-practice',more:true}],
     speak:{intro:'Sprechen',items:[{who:'Ich',whom:'dir',what:'meinen Namen',say:'Ich sage dir meinen Namen.'}]}});
    const view=w.document.getElementById('view');
-   assert.deepEqual([...view.querySelectorAll('article > section')].map(section=>section.id),['grs-l','grs-u']);
+   assert.deepEqual([...view.querySelectorAll('article > [id]')].map(section=>section.id),level==='B2'?['grs-l','grs-u']:['grs-l','grs-k','grs-u']);
+   const list=view.querySelector('details#grs-l');
+   assert.equal(list.open,false);
+   assert.match(list.querySelector('summary').textContent,/Aufklappen/);
+   list.querySelector('summary').click();
+   assert.equal(list.open,true);
+   list.querySelector('summary').click();
+   assert.equal(list.open,false);
    assert.ok(view.querySelector('#grs-l [data-vw="Name"]'));
    assert.equal(view.querySelector('#grs-u [data-ex="extra-practice"]')?.closest('section')?.id,'grs-u');
    assert.ok(view.querySelector('#grs-u #grs-s [data-spk]'));
    assert.equal(view.querySelector('.gr-play, #grs-t, #grs-m'),null);
    assert.deepEqual([...view.querySelectorAll('.gr-welt')].map(card=>card.getAttribute('aria-label')),n===201?['Willkommen in Seedorf']:[]);
-   if(n===201)assert.ok(view.querySelector('#grs-u button[data-welt="201"]'));
+   if(n===201)assert.ok(view.querySelector('.gr-welt + #grs-l') && view.querySelector('button[data-welt="201"] img[src="assets/seedorf/karte.webp"]'));
    assert.doesNotMatch(view.textContent,/Extra introduction|Extra example|Extra tip|Extra box/);
    const practice=view.querySelector('#vk-practice');
-   if(level!=='B2')assert.equal(practice.closest('details').open,false);
+   if(level!=='B2'){
+    assert.equal(practice.closest('details,[hidden]'),null);
+    assert.equal(practice.parentElement.id,'grs-k');
+    assert.equal(practice.practice.id,n);
+    assert.ok(practice.src.includes('/wortlabor/'+level.toLowerCase()+'/'));
+   }
   }
  }finally{dom.window.close()}
 });
@@ -93,6 +105,7 @@ test('vocabulary exercise links select one round and section jumps preserve unfi
   q('[data-vjump="grs-l"]').click();
   assert.equal(w.location.hash,'#/v/221/grs-l');
   assert.equal(w.document.activeElement,q('#grs-l'));
+  assert.equal(q('#grs-l').open,true);
   q('[data-vjump="grs-u"]').click();
   assert.equal(w.location.hash,'#/v/221/grs-u');
   w.dispatchEvent(new w.Event('scroll'));
@@ -121,9 +134,10 @@ test('C1 shares the chapter links and search while retaining source order and ex
   await Promise.resolve();
   assert.equal(q('[data-vexercise]').value,'b');
   assert.deepEqual([...w.document.querySelectorAll('.vk-wg h3')].map(h=>h.textContent),['A','B','A']);
-  assert.deepEqual([...w.document.querySelectorAll('.vocab-nav a')].map(a=>a.hash),['#/v/262/grs-l','#/v/262/grs-u']);
+  assert.deepEqual([...w.document.querySelectorAll('.vocab-nav a')].map(a=>a.hash),['#/v/262/grs-l','#/v/262/grs-k','#/v/262/grs-u']);
   q('[data-vjump="grs-l"]').click();
   assert.equal(w.document.activeElement,q('#grs-l'));
+  assert.equal(q('#grs-l').open,true);
   q('[data-vfilter]').value='Entry 2';
   q('[data-vfilter]').dispatchEvent(new w.Event('input'));
   assert.equal(q('.vk-we:not([hidden]) [data-vopen]').dataset.vopen,'word-2');
@@ -150,7 +164,10 @@ test('Haus Linde returns to C1 Alltag and stays absent from the other C1 chapter
    assert.ok(chapter.querySelector('#grs-u'));
    if(n===261){
     assert.ok(card.querySelector('button[data-welt="261"]'));
+    assert.ok(card.querySelector('button[data-welt="261"] img[src="assets/haus-linde-preview.jpg"]'));
     assert.equal(card.nextElementSibling.id,'grs-l');
+    assert.equal(chapter.querySelector('#grs-l').open,false);
+    assert.ok(chapter.querySelector('#grs-l + #grs-k[data-vpractice] + #grs-u'));
    }else assert.equal(card,null);
   }
  }finally{dom.window.close()}

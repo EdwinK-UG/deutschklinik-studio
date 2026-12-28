@@ -11,6 +11,8 @@ test('dedicated world links open a frame that the ✕, Escape and the browser\'s
     if (w.grantPath) {
       assert.equal(w.src, undefined, 'a signed world has no public entry file');
       assert.equal(w.bild, undefined, 'a signed world has no public lesson image');
+      assert.equal(w.preview, 'assets/haus-linde-preview.jpg');
+      assert.ok(fs.existsSync(path.join(ROOT, w.preview)));
     } else {
       assert.ok(fs.existsSync(path.join(ROOT, w.src.split('?')[0])));
       assert.ok(fs.existsSync(path.join(ROOT, w.bild)));

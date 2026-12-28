@@ -97,15 +97,16 @@
    host.innerHTML=`<article class="vw-studio vocab-chapter" lang="de">
     ${bridge.header||`<h1 class="vocab-title">${H(c.title)}</h1>`}
     ${bridge.worldCard||''}
-    <section id="grs-l" tabindex="-1" aria-label="Wortliste">
+    <details id="grs-l" tabindex="-1">
+     ${bridge.listSummary||'<summary>Wortliste aufklappen</summary>'}
      ${bridge.filter?`<div class="vocab-tools">${bridge.filter}</div>`:''}
      <div class="vw-word-index">${wordList()}</div>
      <details class="vocab-sources"><summary>Quellen</summary><p>Grundlage: Deutsch intensiv Wortschatz C1, Klett, Kapitel ${c.n-260}. Belegte Beispiele und Wortverbindungen aus Tatoeba, Wiktionary und den jeweils verlinkten Originalquellen. Englische Belegübersetzungen ohne eigene Quellenangabe sind redaktionelle Übersetzungen.</p></details>
-    </section>
+    </details>
+    ${bridge.practice?`<section id="grs-k" tabindex="-1" aria-label="Lernkarten" data-vpractice></section>`:''}
     <section id="grs-u" tabindex="-1" aria-labelledby="vocab-exercises">
      <h2 id="vocab-exercises">Übungen</h2>
      ${next?`<div class="vw-progress">${progress()}</div><div class="vw-exercise-controls"><label>Übungsrunde<select data-vexercise>${c.exercises.map(x=>`<option value="${H(x.id)}" ${x===next?'selected':''}>${H(x.title)}</option>`).join('')}</select></label>${button('Übung starten '+icon('arrow'),'learn','vw-primary')}</div>`:''}
-     ${bridge.practice?`<details class="vk-practice-fold"><summary>Interaktive Übungen</summary><div data-vpractice></div></details>`:''}
     </section>
    </article>`;
    bridge.onHome?.();
