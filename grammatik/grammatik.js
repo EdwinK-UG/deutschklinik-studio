@@ -647,23 +647,6 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .vk-more p{margin:0;padding:.45rem .7rem .45rem 0;font-size:.9rem}
 .vk-qt{display:inline}
 .vk-ue .gr-uen{font-family:Fraunces,serif;font-size:1.05rem;color:var(--ac);background:var(--ac-salt)}
-/* word list in the style of a learner's word list */
-.vk-lhead{display:flex;gap:.8rem;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin:-.3rem 0 .8rem}.vk-lhead .sub{margin:0;flex:1 1 18rem}
-.vk-viewsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:.15rem;background:var(--card)}
-.vk-viewsw button{display:inline-flex;align-items:center;gap:.3rem;border:0;background:none;font:inherit;font-size:.8rem;font-weight:600;color:var(--mut);padding:.32rem .7rem;border-radius:999px;cursor:pointer}
-.vk-viewsw button.on{background:var(--fg);color:var(--bg)}.vk-viewsw svg{width:14px;height:14px}
-.vk-wl{display:grid;grid-template-columns:repeat(auto-fit,minmax(19rem,1fr));gap:1rem 1.6rem;background:var(--card);border:1px solid var(--line);border-radius:1.1rem;padding:1rem 1.1rem}
-.vk-wg h4{font-family:Fraunces,serif;font-size:1.15rem;color:var(--ac);margin:0 0 .4rem}
-.vk-wrows{display:flex;flex-direction:column;gap:.05rem}
-.vk-wr{display:grid;grid-template-columns:1fr;gap:.6rem}.vk-wr.pair{grid-template-columns:1fr 1fr}
-.vk-we{display:flex;align-items:center;gap:.4rem;padding:.16rem .3rem;border-radius:.45rem;cursor:pointer;min-width:0}
-.vk-we:hover{background:var(--line2)}
-.vk-wt{font-size:.98rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vk-wt b{font-weight:600}
-.vk-we .vk-ar{font-size:.95rem;font-weight:600}.vk-pn{color:var(--mut);font-size:.88rem}
-.vk-mk{flex:0 0 auto;width:20px;height:20px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:transparent;display:grid;place-items:center;padding:0;cursor:pointer}
-.vk-mk svg{width:12px;height:12px}
-.vk-we.known .vk-mk{background:var(--ok);border-color:var(--ok);color:#fff}
-.vk-we.known .vk-wt b{background:linear-gradient(transparent 45%,color-mix(in srgb,var(--sun) 55%,transparent) 45%)}
 .vk-box{border:2px solid var(--ac);border-radius:.6rem;padding:.55rem .8rem;margin:.7rem 0 0;background:var(--card)}
 .vk-box p{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin:.1rem 0;font-family:Newsreader,serif;font-size:1.05rem}.vk-box b{font-weight:700}
 .vk-box .gr-say{width:26px;height:26px}
@@ -672,13 +655,10 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .vk-info>div{padding:.5rem .8rem;flex:1;min-width:0;overflow-x:auto}
 .vk-info table{border-collapse:collapse;font-size:.92rem}.vk-info td{padding:.2rem .7rem;border-right:1px solid var(--line)}.vk-info tr:first-child td{border-bottom:1px solid var(--line);font-weight:600}
 .vk-ask{font-size:.95rem;color:var(--ac);margin:.6rem 0 .5rem}
-.vk-markbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;background:var(--ac-salt);border-radius:.8rem;padding:.55rem .75rem;font-size:.9rem}.vk-markbar .spacer{flex:1}
 .vk-tip{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;border-top:2px solid var(--der);padding:.1rem 0 .9rem;margin:0 0 .8rem}
 .vk-tip .lab{background:var(--der)}.vk-tip p{flex:1 1 18rem;margin:.25rem 0 0}
 .vk-hand{flex:0 1 auto;font-family:Newsreader,serif;font-style:italic;font-size:1.05rem;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);padding:.45rem .8rem;border-radius:.4rem;transform:rotate(-1deg);color:var(--fg)}
-.vk-chh{display:flex;align-items:center;gap:.8rem}.vk-chh h1{margin:0}
-.vk-chn{flex:0 0 auto;width:3rem;height:3rem;border-radius:.6rem;background:var(--ac);color:#fff;display:grid;place-items:center;font-family:Fraunces,serif;font-weight:700;font-size:1.6rem}
-@media(max-width:520px){.vk-wr.pair{gap:.2rem}.vk-wt{font-size:.9rem}.vk-we{padding:.16rem .1rem;gap:.3rem}.vk-wl{padding:.7rem .55rem}.gr-acc>summary small{display:none}.gr-items.grid{grid-template-columns:repeat(2,1fr)}.gr-secall span{display:none}}
+@media(max-width:520px){.gr-acc>summary small{display:none}.gr-items.grid{grid-template-columns:repeat(2,1fr)}.gr-secall span{display:none}}
 
 .vk-ico{display:grid;place-items:center;width:100%;height:100%;background:var(--line2);color:var(--faint)}
 .vk-ico svg,.vk-ico .lic{width:44%;height:44%;font-size:2.2rem;stroke-width:1.6}
@@ -701,15 +681,85 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .vk-steck p{margin:0;font-family:Newsreader,serif;font-size:1.08rem;line-height:1.5}
 @media(max-width:520px){.vk-steck{flex-direction:column;align-items:flex-start}}
 
-.vk-selbar{z-index:15;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:0 0 .6rem}
-.vk-selbar.on{position:sticky;top:104px;background:var(--card);border:1px solid color-mix(in srgb,var(--ac) 45%,var(--line));box-shadow:var(--shadow);border-radius:.9rem;padding:.45rem .6rem}
-.vk-seln{font-size:.9rem;margin-right:.3rem}
-#vkwl.selmode .vk-we,#vkwl.selmode .vk-card{cursor:copy}
-#vkwl.selmode .vk-mk{display:none}
-#vkwl .vk-we.picked{background:var(--ac-salt);box-shadow:inset 0 0 0 2px var(--ac)}
-#vkwl .vk-card.picked{box-shadow:0 0 0 3px var(--ac);transform:none}
-#vkwl .vk-card.picked::after{content:"✓";position:absolute;top:.5rem;right:.5rem;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-weight:800}
-@media(max-width:640px){.vk-selbar{top:58px}}
+/* Vocabulary chapters share a single reading column, including the C1 studio. */
+article.vocab-chapter{max-width:60rem;margin:0 auto;padding:0 0 5rem;overflow-wrap:anywhere;--vocab-nav:3.1rem;--vocab-offset:calc(var(--vocab-header, 65px) + var(--vocab-nav))}
+.vocab-chapter :is(button,a,summary,select,input):focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.vocab-chapter :is(#grs-l,#grs-u,#grs-s,.gr-ue,button,select,input,summary){scroll-margin-top:calc(var(--vocab-offset) + .6rem)}
+.vocab-chapter section[tabindex="-1"]:focus{outline:none}
+.vocab-meta,.vocab-nav,.vocab-tools,.vk-markbar,.vk-selbar{display:flex;align-items:center;gap:.7rem}
+.vocab-meta{justify-content:space-between;color:var(--mut);font-size:.85rem;font-weight:500}
+.vocab-meta a,.vocab-nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.vocab-meta a:hover,.vocab-nav a:hover{color:var(--ac)}
+.vocab-chapter .vocab-title{font:550 clamp(2.1rem,4.7vw,3.45rem)/1.1 Fraunces,serif;letter-spacing:-.035em;margin:.5rem 0 1rem;max-width:none;hyphens:auto;text-wrap:balance}
+.vocab-nav{position:sticky;top:var(--vocab-header,65px);z-index:16;gap:clamp(1rem,5vw,2.3rem);color:var(--mut);background:var(--bg);border-bottom:1px solid var(--line)}
+.vocab-nav a{gap:.5rem;height:var(--vocab-nav);font-size:.95rem;font-weight:600;margin-bottom:-1px;border-bottom:2px solid transparent}
+.vocab-nav span{font-size:.8rem;font-weight:500;font-variant-numeric:tabular-nums}
+.vocab-nav a[aria-current]{color:var(--ac);border-bottom-color:currentColor}
+.vocab-tools{flex-wrap:wrap;padding:.9rem 0 .4rem}
+.vocab-search{display:flex;align-items:center;gap:.45rem;border:1px solid var(--line);border-radius:.65rem;background:var(--card);padding:0 .7rem;color:var(--mut);width:min(100%,21rem)}
+.vocab-search:focus-within{outline:2px solid var(--ac)}
+.vocab-chapter .vocab-search input[type=search]{flex:1;min-width:0;height:44px;font:inherit;font-size:1rem;color:var(--fg);background:none;border:0;padding:0;outline:none}
+.vocab-search input::placeholder{color:var(--mut);font-size:.9rem}
+.vocab-results,.vk-seln{color:var(--mut);font-size:.85rem}
+.vocab-results:empty{display:none}
+.vocab-chapter .btn{min-height:44px;white-space:normal;box-shadow:none}
+.vocab-chapter .btn.sm{font-size:.85rem}
+.vk-selbar{margin-left:auto;flex-wrap:wrap;gap:.4rem}
+.vk-selbar.on{background:var(--bg);padding:.45rem 0}
+.vocab-tools:has(.vk-selbar.on){position:sticky;top:var(--vocab-offset);background:var(--bg);z-index:15;box-shadow:0 1px var(--line)}
+.vocab-chapter .vk-wg h3{margin:1.35rem 0 .5rem;font:550 1.35rem/1.25 Fraunces,serif;letter-spacing:-.02em;color:var(--fg)}
+.vk-wg ul{list-style:none;padding:0;margin:0}
+.vk-wr,.vk-wg li{border-bottom:1px solid var(--line)}
+.vk-wr.pair .vk-we:not([hidden])~.vk-we:not([hidden]){border-top:1px dashed var(--line)}
+.vk-we{display:flex;align-items:center;min-width:0}
+.vk-we[hidden],.vk-wr[hidden]{display:none}
+.vk-we:hover{background:var(--line2)}
+.vocab-chapter .vk-open{display:grid;align-items:baseline;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.1rem 1.5rem;flex:1;min-width:0;min-height:48px;padding:.67rem .25rem;border:0;background:none;color:var(--fg);font:inherit;text-align:left;overflow-wrap:anywhere;line-height:1.5}
+.vk-open:hover b{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:var(--ac)}
+.vk-open b,.vk-open .vk-ar{font-size:1.025rem;font-weight:600}
+.vk-pn,.vk-open [lang=en]{color:var(--mut);font-size:.94rem}
+.vk-mk{width:44px;height:44px;flex:none;display:grid;place-items:center;padding:0;background:none;border:0}
+.vk-mk span{display:grid;place-items:center;width:1.2rem;height:1.2rem;border:1.5px solid color-mix(in srgb,var(--mut) 53%,var(--line));border-radius:50%;color:transparent}
+.vk-mk svg{width:14px;height:14px;stroke-width:3}
+.vk-mk:hover span{border-color:var(--ac);color:var(--ac)}
+.vk-we.known .vk-mk span{background:var(--ok);border-color:var(--ok);color:white}
+.vk-we.picked{background:var(--ac-salt);box-shadow:inset 3px 0 var(--ac)}
+.selmode .vk-mk{display:none}
+.selmode .vk-open{padding-left:.75rem;cursor:copy}
+.selmode .vk-open[aria-pressed=true] .vk-wt::before{content:'✓ ';color:var(--ac)}
+.vk-markbar{flex-wrap:wrap;justify-content:space-between;font-size:.88rem;color:var(--mut);margin:1rem 0 .25rem}
+.vocab-sources{font-size:.85rem;color:var(--mut);line-height:1.7}
+.vocab-sources summary,.vocab-chapter .vk-practice-fold summary{padding:.65rem 0;min-height:44px;cursor:pointer}
+.vocab-chapter #grs-u{margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.vocab-chapter #vocab-exercises{font:550 2rem/1.2 Fraunces,serif;letter-spacing:-.03em;margin:0}
+.vocab-chapter :is(.gr-prog,.vw-progress){display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;max-width:32rem;font-size:.9rem;margin:1.2rem 0}
+.vocab-chapter :is(.gr-bar,.vw-progress-line){flex:1;height:4px;background:var(--line)}
+.vocab-chapter .gr-bar i{background:var(--ac)}
+.vocab-chapter :is(.gr-round-nav,.vw-exercise-controls){margin:1rem 0;gap:.5rem}
+.vocab-chapter :is(.gr-round-nav,.vw-exercise-controls) label{flex:1 1 12rem;font-size:.85rem;color:var(--mut)}
+.vocab-chapter :is(.gr-round-nav,.vw-exercise-controls) select{width:100%;min-width:0;min-height:44px;border-radius:.6rem;font-size:1rem;text-overflow:ellipsis;padding:.55rem .65rem}
+.vocab-chapter [data-round-step]{width:44px;justify-content:center;font-size:1.15rem}
+.vocab-chapter [data-round-step]:disabled{opacity:.45;cursor:default}
+.vocab-chapter .gr-ue{border:0;box-shadow:none;background:none;padding:.25rem 0 1rem}
+.vocab-chapter .gr-uen{font:600 .8rem Inter,sans-serif;text-transform:none;letter-spacing:0;background:none;padding:0}
+.vocab-chapter .gr-ue[hidden]+.vk-more{display:none}
+.vocab-chapter .vk-practice-fold{border:0;border-top:1px solid var(--line);border-radius:0;margin:0;padding:.3rem 0}
+.vocab-chapter .gr-welt{display:block;background:var(--ac-salt);border:none;box-shadow:none;border-radius:.7rem;margin:1rem 0}
+.vocab-chapter .gr-welt-txt{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.2rem .9rem;padding:.95rem 1.1rem}
+.vocab-chapter .gr-welt-txt h2{font:550 1.2rem/1.3 Fraunces,serif;letter-spacing:-.02em}
+.vocab-chapter .gr-welt-txt :is(p,small){grid-column:1;margin:0;color:var(--mut);font-size:.9rem}
+.vocab-chapter .gr-welt-txt small{font-size:.8rem}
+.vocab-chapter .gr-welt-txt button{grid-column:2;grid-row:1/4;font-size:.88rem;font-weight:600}
+@media(max-width:640px){
+ .vocab-search{flex:1 1 12rem;width:auto;min-width:0}
+ .vocab-chapter .vk-open{grid-template-columns:minmax(0,1fr)}
+ .vocab-chapter .gr-prog .gr-bar{order:1;flex-basis:100%}
+ .vocab-chapter .gr-welt-txt{display:flex;align-items:flex-start;gap:.4rem}
+ .vocab-chapter .gr-welt-txt button{margin-top:.25rem}
+ .vocab-tools:has(.vk-selbar.on){position:static}
+ .vk-selbar{margin-left:0}
+ .vocab-chapter .gr-round-nav label{flex-basis:9rem}
+}
 `;
 function css() { if (!$('grcss')) { const s = document.createElement('style'); s.id = 'grcss'; s.textContent = CSS; document.head.appendChild(s); } }
 
@@ -1901,6 +1951,11 @@ function jump(anchor) {
   if (round) { const i = [...root.querySelectorAll('.gr-ue')].indexOf(el); if (i >= 0) { round.value = String(i); round.onchange?.(); } }
   const sec = el.closest('.gr-sec'); if (sec) sec.classList.remove('closed');
   if (el.tagName === 'DETAILS') el.open = true;
+  if (cur?.vocab) {
+    el.scrollIntoView?.({block:'start'});
+    activeVocabSection(anchor);
+    return;
+  }
   const go = () => { const y = el.getBoundingClientRect().top + window.scrollY - 118; window.scrollTo(0, Math.max(0, y)); };
   setTimeout(go, 60); setTimeout(go, 500);
 }
@@ -1994,6 +2049,10 @@ function secToggleAll(btn) {
 }
 function progHTML(pr) {
   const p = pct(pr.passed, pr.total);
+  if (cur?.vocab) {
+    const scored = pr.total !== cur.exercises.length ? (pr.total === 1 ? ' gewerteter Übung' : ' gewerteten Übungen') : '';
+    return `<span>${pr.passed} von ${pr.total}${scored} bestanden</span><span class="gr-bar"><i style="width:${p}%"></i></span><span>ab ${Math.round(PASS * 100)} %</span>`;
+  }
   return `${ring(p)}<span>${U('<b>%1 von %2</b> Übungen bestanden', pr.passed, pr.total)}<br>${pr.passed === pr.total ? U('Kapitel geschafft! 🎉') : (acct() ? U('Ergebnisse werden in deinem Konto gespeichert.') : `<a href="#/g/fortschritt">${U('Wo werden meine Ergebnisse gespeichert?')}</a>`)}</span>`;
 }
 
@@ -2005,6 +2064,7 @@ function renderVocabularyStudio(c, anchor) {
   window.loadVocabulary().then(()=>{
     if(!valid())return;
     window.C1_VOCAB.mount(V(),c,{
+      header:vocabHeader(c),filter:vocabFilter(),onHome:wireVocab,
       worldCard:weltCard(c),
       practice:panel => mountC1Practice(c, panel, valid),
       pass:PASS,best:id=>best(c.n,id),toast:t=>typeof toast==='function'&&toast(t),say:t=>talk(t),
@@ -2051,30 +2111,109 @@ const VKKEY = 'gd_vknown';
 function known(n) { try { return new Set((JSON.parse(localStorage.getItem(VKKEY) || '{}') || {})[n] || []); } catch (e) { return new Set(); } }
 function setKnown(n, set) { try { const all = JSON.parse(localStorage.getItem(VKKEY) || '{}') || {}; all[n] = [...set]; localStorage.setItem(VKKEY, JSON.stringify(all)); } catch (e) {} }
 const vdisp = x => x.d || (x.refl ? 'sich ' + x.w : x.w);
-function wentry(c, x, kn) {
+function vocabHeader(c) {
+  return `<div class="vocab-meta"><a href="#/v">← Wortschatz</a><span>${H(c.level)} · Thema ${topicNo(c.n)}</span></div>
+   <h1 class="vocab-title">${H(c.title)}</h1>
+   <nav class="vocab-nav" aria-label="Im Thema">
+    <a href="#/v/${c.n}/grs-l" data-vjump="grs-l" aria-current="location">Wortliste <span>${c.words.length}</span></a>
+    <a href="#/v/${c.n}/grs-u" data-vjump="grs-u">Übungen <span>${c.exercises.length}</span></a>
+   </nav>`;
+}
+function vocabFilter() {
+  return `<label class="vocab-search">${icn('search')}<input type="search" placeholder="Wort suchen · DE / EN" aria-label="Wort auf Deutsch oder Englisch suchen" autocomplete="off" data-vfilter></label><span class="vocab-results" role="status"></span>`;
+}
+// The school header may wrap to several lines. Keep shortcuts just below it.
+let headerObserver;
+function sizeVocabNav() {
+  const header = document.querySelector('body > header');
+  if (!header || headerObserver) return;
+  const resize = () => document.documentElement.style.setProperty('--vocab-header', header.offsetHeight + 'px');
+  resize();
+  if (window.ResizeObserver) {
+    headerObserver = new ResizeObserver(resize);
+    headerObserver.observe(header);
+  }
+}
+function activeVocabSection(section) {
+  if (!cur?.vocab) return;
+  const nav = V().querySelector('.vocab-nav'), exercises = $('grs-u');
+  if (!nav || !exercises) return;
+  if (!section) {
+    const top = nav.getBoundingClientRect().bottom, bounds = exercises.getBoundingClientRect();
+    // A short filtered list and the exercise can fit together. Keep the last explicit choice.
+    if ($('grs-l').getBoundingClientRect().top >= top - 1 && bounds.bottom <= window.innerHeight) return;
+    const atEnd = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    // Changing rounds can shift the focused exercise down as the page shrinks.
+    const margin = exercises.contains(document.activeElement) ? Math.max(24, (window.innerHeight - top) / 3) : 24;
+    section = atEnd || bounds.top <= top + margin ? 'grs-u' : 'grs-l';
+  }
+  const current = section === 'grs-l' ? nav.firstElementChild : nav.lastElementChild;
+  if (!current.hasAttribute('aria-current')) {
+    nav.querySelector('[aria-current]')?.removeAttribute('aria-current');
+    current.setAttribute('aria-current', 'location');
+  }
+}
+function wireVocab() {
+  sizeVocabNav();
+  const root = V().querySelector('.vocab-chapter'), field = root.querySelector('[data-vfilter]');
+  // C1 restores focus here when its full-screen round closes.
+  root.querySelector('#grs-u').onfocus = () => activeVocabSection('grs-u');
+  const normalize = text => text.toLocaleLowerCase('de').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
+  const entries = [...root.querySelectorAll('.vk-we')].map(el => [el, normalize(el.querySelector('.vk-wt').textContent + ' ' + el.dataset.search)]);
+  field.oninput = () => {
+    activeVocabSection('grs-l');
+    const q = normalize(field.value.trim());
+    let count = 0;
+    for (const [el, text] of entries) {
+      el.hidden = !text.includes(q);
+      if (!el.hidden) count++;
+    }
+    root.querySelectorAll('.vk-wr,.vk-wg').forEach(el => el.hidden = !el.querySelector('.vk-we:not([hidden])'));
+    root.querySelector('.vocab-results').textContent = q ? (count ? count + ' Treffer' : 'Keine Treffer') : '';
+  };
+  icons();
+}
+function wentry(x, kn) {
   const pn = plNote(x), cls = x.ar && !x.pf ? x.ar : x.pf ? 'die' : 'x';
-  return `<span class="vk-we ${cls}${kn.has(x.w) ? ' known' : ''}" data-vw="${H(x.w)}"><button class="vk-mk" data-mk="${H(x.w)}" title="Kenne ich – markieren" aria-label="${H(x.w)} markieren">${icn('check')}</button><span class="vk-wt">${x.ar ? `<span class="vk-ar">${H(x.ar)}</span> ` : ''}<b>${H(vdisp(x))}</b>${pn ? `<span class="vk-pn">, ${H(pn)}</span>` : ''}</span></span>`;
+  return `<span class="vk-we ${cls}${kn.has(x.w) ? ' known' : ''}" data-vw="${H(x.w)}" data-search="${H([x.w, x.pl, ...x.en].join(' '))}">
+    <button type="button" class="vk-mk" data-mk="${H(x.w)}" title="Kenne ich" aria-label="${H(x.w)} kenne ich" aria-pressed="${kn.has(x.w)}"><span>${icn('check')}</span></button>
+    <button type="button" class="vk-open"><span class="vk-wt">${x.ar ? `<span class="vk-ar">${H(x.ar)}</span> ` : ''}<b>${H(vdisp(x))}</b>${pn ? `<span class="vk-pn">, ${H(pn)}</span>` : ''}</span><span lang="en">${H(x.en.slice(0,2).join(' · '))}</span></button>
+  </span>`;
 }
 function wordList(c) {
   const kn = known(c.n), byW = Object.fromEntries(c.words.map(x => [x.w, x]));
-  return `<div class="vk-wl">${c.wordlist.map(g => `<div class="vk-wg"><h4>${H(g.h)}</h4><div class="vk-wrows">${g.rows.map(r => `<div class="vk-wr${r.length > 1 ? ' pair' : ''}">${r.map(w => (w = byW[w] ? w : w.replace(/^(der|die|das|sich) /, ''), byW[w] ? wentry(c, byW[w], kn) : '')).join('')}</div>`).join('')}</div></div>`).join('')}</div>`;
+  return c.wordlist.map(g => `<div class="vk-wg"><h3>${H(g.h)}</h3>${g.rows.map(r => `<div class="vk-wr${r.length > 1 ? ' pair' : ''}">${r.map(w => {
+    const x = byW[w] || byW[w.replace(/^(der|die|das|sich) /, '')];
+    return x ? wentry(x, kn) : '';
+  }).join('')}</div>`).join('')}</div>`).join('');
 }
 function markBar(c) {
   const kn = known(c.n), n = c.words.filter(x => kn.has(x.w)).length;
-  return `<span>${icn('highlighter')} <b>${n}</b> von ${c.words.length} Wörtern markiert</span><span class="spacer"></span>
-    <button class="btn sm primary" data-lk="1">${icn('layers')} ${c.words.length - n} unbekannte Wörter als Lernkarten</button>`;
+  return `<span><b>${n}</b> von ${c.words.length} bekannt</span>
+    <button class="btn sm" data-lk="1"${n === c.words.length ? ' disabled' : ''}>${icn('layers')} Unbekannte als Lernkarten (${c.words.length - n})</button>`;
 }
 // selecting words for flashcards
 let vsel = new Set(), vselOn = false;
 function selBar(c) {
-  if (!vselOn) return `<button class="btn sm" data-vs="1">${icn('square-check')} Wörter für Lernkarten auswählen</button>`;
+  if (!vselOn) return `<button class="btn sm" data-vs="1">${icn('square-check')} Lernkarten auswählen</button>`;
   return `<span class="vk-seln"><b>${vsel.size}</b> ${vsel.size === 1 ? 'Wort' : 'Wörter'} ausgewählt</span><button class="btn sm" data-vsa="1">Alle</button><button class="btn sm" data-vsn="1">Keine</button>
     <button class="btn sm primary" data-vsc="1"${vsel.size ? '' : ' disabled'}>${icn('layers')} Als Lernkarten</button><button class="btn sm" data-vs="0">Fertig</button>`;
 }
 function selPaint() {
-  document.querySelectorAll('#vkwl [data-vw]').forEach(el => el.classList.toggle('picked', vsel.has(el.dataset.vw)));
+  document.querySelectorAll('#vkwl [data-vw]').forEach(el => {
+    const selected = vsel.has(el.dataset.vw), button = el.querySelector('.vk-open');
+    el.classList.toggle('picked', selected);
+    if (vselOn) button.setAttribute('aria-pressed', String(selected));
+    else button.removeAttribute('aria-pressed');
+  });
   const wl = $('vkwl'); if (wl) wl.classList.toggle('selmode', vselOn);
-  const b = $('vksel'); if (b) { b.innerHTML = selBar(cur); b.classList.toggle('on', vselOn); }
+  const bar = $('vksel');
+  if (bar) {
+    const focused = bar.contains(document.activeElement) && document.activeElement;
+    bar.innerHTML = selBar(cur);
+    bar.classList.toggle('on', vselOn);
+    if (focused) bar.querySelector(focused.hasAttribute('data-vsn') ? '[data-vsn]' : 'button')?.focus({preventScroll:true});
+  }
   icons();
 }
 async function deckFrom(c, words, label) {
@@ -2103,10 +2242,15 @@ function vocabClick(t) {
   const vs = t.closest('[data-vs]'); if (vs) { vselOn = vs.dataset.vs === '1'; if (!vselOn) vsel.clear(); selPaint(); return true; }
   const vsa = t.closest('[data-vsa]'); if (vsa) { document.querySelectorAll('#vkwl [data-vw]').forEach(el => { if (!el.hidden) vsel.add(el.dataset.vw); }); selPaint(); return true; }
   const vsn = t.closest('[data-vsn]'); if (vsn) { vsel.clear(); selPaint(); return true; }
-  const vsc = t.closest('[data-vsc]'); if (vsc) { if (vsel.size) { const ws = [...vsel]; vsel.clear(); vselOn = false; deckFrom(cur, ws, 'Auswahl'); } return true; }
+  const vsc = t.closest('[data-vsc]'); if (vsc) { if (vsel.size) { const ws = [...vsel]; vsel.clear(); vselOn = false; selPaint(); deckFrom(cur, ws, 'Auswahl'); } return true; }
   const mk = t.closest('[data-mk]');
   if (mk) { const n = cur.n, kn = known(n), w = mk.dataset.mk; kn.has(w) ? kn.delete(w) : kn.add(w); setKnown(n, kn);
-    mk.closest('.vk-we').classList.toggle('known', kn.has(w)); const bar = $('vkbar'); if (bar) { bar.innerHTML = markBar(cur); icons(); } return true; }
+    document.querySelectorAll('#vkwl [data-mk]').forEach(button => {
+      if (button.dataset.mk !== w) return;
+      button.setAttribute('aria-pressed', String(kn.has(w)));
+      button.closest('.vk-we').classList.toggle('known', kn.has(w));
+    });
+    const bar = $('vkbar'); if (bar) { bar.innerHTML = markBar(cur); icons(); } return true; }
   const lk = t.closest('[data-lk]'); if (lk) { toCards(cur); return true; }
   const pw = vselOn && t.closest('#vkwl [data-vw]'); if (pw) { const w = pw.dataset.vw; vsel.has(w) ? vsel.delete(w) : vsel.add(w); selPaint(); return true; }
   return false;
@@ -2114,15 +2258,14 @@ function vocabClick(t) {
 /* Interactive worlds open over the whole screen from their chapters or dedicated links. */
 const WELTEN = {
   201: { entry: 'seedorf', src: 'grammatik/seedorf/index.html?v=4029b2b2', bild: 'assets/seedorf/karte.webp', title: 'Willkommen in Seedorf',
-    text: ['Gehen Sie durch ein Dorf in Bayern und tippen Sie auf Menschen und Dinge: Alle 50 Wörter passieren vor Ihren Augen, mit Ton. Danach zünden Sie mit zehn Spielen die Laternen für das Dorffest an.',
-      'Walk through a village in Bavaria and tap people and things: all 50 words happen in front of you, with sound. Then ten games light the lanterns for the village party.'],
-    btn: ['Ins Dorf gehen', 'Enter the village'], note: ['Beim ersten Mal lädt das Dorf viele Bilder. Am besten geht das im WLAN.', 'The first visit loads many pictures, so Wi-Fi is best.'] },
+    text: ['Entdecken Sie im Dorf 50 Wörter mit Ton und üben Sie in zehn Spielen.', 'Explore 50 words with audio in the village and practise in ten games.'],
+    btn: ['Ins Dorf gehen', 'Enter the village'], note: ['Beim ersten Besuch empfehlen wir WLAN.', 'Wi-Fi is best for your first visit.'] },
   261: { entry: 'haus-linde', grantPath: '/worlds/alltag', title: 'Alltag im Haus Linde',
     text: ['Entdecken Sie 85 Wörter an 13 Orten und lösen Sie den Fall in zehn Spielen.', 'Explore 85 words in 13 locations and solve the case in ten games.'],
     btn: ['Haus Linde betreten', 'Enter Haus Linde'] },
 };
-const weltCard = c => { const w = WELTEN[c.n], i = en() ? 1 : 0; return !w ? '' : `<section class="gr-welt" aria-label="${H(w.title)}"${i ? ' lang="en"' : ''}>
-    ${w.bild ? `<button type="button" class="gr-welt-pic" data-welt="${c.n}" tabindex="-1" aria-hidden="true"><img src="${w.bild}" alt="" width="1200" height="600" decoding="async"></button>` : ''}
+const weltCard = (c, compact = false) => { const w = WELTEN[c.n], i = en() ? 1 : 0; return !w ? '' : `<section class="gr-welt" aria-label="${H(w.title)}"${i ? ' lang="en"' : ''}>
+    ${w.bild && !compact ? `<button type="button" class="gr-welt-pic" data-welt="${c.n}" tabindex="-1" aria-hidden="true"><img src="${w.bild}" alt="" width="1200" height="600" decoding="async"></button>` : ''}
     <div class="gr-welt-txt"><h2 lang="de">${H(w.title)}</h2><p>${H(w.text[i])}</p><button type="button" class="btn primary" data-welt="${c.n}">${icn('play')} ${H(w.btn[i])}</button>${w.note ? `<small>${H(w.note[i])}</small>` : ''}${w.grantPath ? '<p role="status" data-welt-status></p>' : ''}</div></section>`; };
 async function openWelt(n) {
   const w = WELTEN[n]; if (!w || !cur || cur.n !== n || document.querySelector('dialog[data-welt-frame]')) return;
@@ -2266,30 +2409,29 @@ function renderVocab(c) {
   for (const x of c.exercises) if (x.gen) x.items = x.gen();
   if (c.speak && c.speak.gen) c.speak.items = c.speak.gen();
   const pr = chapterProgress(c);
-  V().innerHTML = `<div class="row" style="margin-bottom:.6rem"><a class="btn sm" href="#/v">${icn('arrow-left')} Wortschatz</a></div>
-  <article lang="de" class="gr-ch vk">
-   <div class="gr-hero" style="display:block;margin-bottom:0">
-     <div class="vk-chh"><span class="vk-chn">${topicNo(c.n)}</span><div><p class="gr-eyebrow">Wortschatz ${H(c.level)} · Thema ${topicNo(c.n)}</p><h1>${H(c.title)}</h1></div></div>
-   </div>
-   <nav class="gr-toc"><a href="#grs-l" data-jump>${icn('list')} Wortliste</a><a href="#grs-u" data-jump>${icn('pencil')} Übungen</a></nav>
-   <section class="gr-sec" id="grs-l"><h2><span class="gr-sn">1</span>Wortliste <small class="vk-n">${c.words.length} Wörter</small></h2>
-     <div class="vk-lhead"><p class="sub">Tippen Sie auf ein Wort: Übersetzung, Formen, Aussprache und Beispielsätze. Mit ${icn('check')} markieren Sie Wörter, die Sie schon kennen. Mit „Wörter auswählen“ machen Sie aus beliebigen Wörtern schnell Lernkarten.</p>
-     </div>
-     <div class="vk-selbar" id="vksel">${selBar(c)}</div>
+  V().innerHTML = `<article lang="de" class="gr-ch vk vocab-chapter">
+   ${vocabHeader(c)}
+   <section id="grs-l" tabindex="-1" aria-label="Wortliste">
+     <div class="vocab-tools">${vocabFilter()}<div class="vk-selbar" id="vksel">${selBar(c)}</div></div>
      <div id="vkwl">${wordList(c)}</div>
      <div class="vk-markbar" id="vkbar">${markBar(c)}</div>
-     <p class="vk-src">Übersetzungen und Formen nach <a href="https://de.wiktionary.org" target="_blank" rel="noopener">Wiktionary</a> (CC BY-SA), Beispielsätze von <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> (CC BY 2.0 FR), Aussprache von <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>.</p>
+     <details class="vocab-sources"><summary>Quellen</summary><p>Übersetzungen und Formen nach <a href="https://de.wiktionary.org" target="_blank" rel="noopener">Wiktionary</a> (CC BY-SA), Beispielsätze von <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> (CC BY 2.0 FR), Aussprache von <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>.</p></details>
    </section>
-   <section class="gr-sec" id="grs-u"><h2><span class="gr-sn">2</span>Übungen</h2>
-     ${weltCard(c)}
-     ${practiceLevel(c.n) ? `<details class="vk-practice-fold"><summary>Interaktive Übungen</summary><iframe id="vk-practice" title="Wortschatz üben · ${H(c.title)}" allow="microphone 'self'" style="display:block;width:100%;height:645px;border:0;scroll-margin-top:74px"></iframe></details>` : ''}
+   <section id="grs-u" tabindex="-1" aria-labelledby="vocab-exercises">
+     <h2 id="vocab-exercises">Übungen</h2>
+     ${weltCard(c, true)}
      <div class="gr-prog" id="grprog">${progHTML(pr)}</div>
-     <p class="sub" style="margin:-.3rem 0 1rem">Bestanden ab ${Math.round(PASS * 100)} % richtigen Antworten. Die Lösung können Sie nach dem ersten Prüfen ansehen.</p>
+     ${c.exercises.length ? `<div class="gr-round-nav">
+       <label><span data-round-status aria-live="polite"></span><select data-round-select aria-label="Übungsrunde">${c.exercises.map((x,i)=>`<option value="${i}">${exLabel(c, x)} · ${H(x.title)}</option>`).join('')}</select></label>
+       <button class="btn" data-round-step="-1" aria-label="Vorherige Runde">←</button>
+       <button class="btn" data-round-step="1" aria-label="Nächste Runde">→</button>
+     </div>` : ''}
      ${c.exercises.map(x => exHTML(x)).join('')}
+     ${practiceLevel(c.n) ? `<details class="vk-practice-fold"><summary>Interaktive Übungen</summary><iframe id="vk-practice" title="Wortschatz üben · ${H(c.title)}" allow="microphone 'self'" style="display:block;width:100%;height:645px;border:0;scroll-margin-top:74px"></iframe></details>` : ''}
      ${c.speak?.items?.length ? `<details class="vk-practice-fold" id="grs-s"><summary>Sprechübungen</summary>${(c.dialogs || []).map(block).join('')}${speakHTML(c.speak)}</details>` : ''}
    </section>
   </article>`;
-  mountPractice(c); wire(c); icons();
+  mountPractice(c); wire(c); wireVocab();
 }
 function vplay(x, btn) {
   const fallback = () => talk(vlabel(x));
@@ -2486,6 +2628,16 @@ function onClick(ev) {
   const we = t.closest('[data-welt]'); if (we) { openWelt(+we.dataset.welt); return; }
   const sa = t.closest('[data-secall]'); if (sa) { secToggleAll(sa); return; }
   const sh2 = t.closest('.gr-ch .gr-sec>h2'); if (sh2) { sh2.parentNode.classList.toggle('closed'); return; }
+  const link = t.closest('[data-vjump]');
+  if (link && cur?.vocab && !ev.ctrlKey && !ev.metaKey && !ev.shiftKey && !ev.altKey && !ev.button) {
+    ev.preventDefault();
+    const id = link.dataset.vjump;
+    history.replaceState(history.state, '', link.href);
+    jump(id);
+    $(id)?.focus({preventScroll:true});
+    notePlace(cur.n, id);
+    return;
+  }
   const ch = t.closest('.gr-ch'); if (!ch || !cur) return;
   if (cur.vocab && vocabClick(t)) return;
   const sb = t.closest('[data-say]'); if (sb) { talk(sb.dataset.say); if (sb.dataset.cap != null) { const box = sb.closest('.gr-cream'), cp = box && box.querySelector('.vk-cap'); if (cp) cp.innerHTML = fmt(sb.dataset.cap); box.querySelectorAll('[data-cap]').forEach(g => g.classList.toggle('on', g === sb)); } return; }
@@ -2651,7 +2803,7 @@ function leave() { window.C1_VOCAB?.leave();closePop(); cur = null; }
 document.addEventListener('click', onClick);
 document.addEventListener('toggle', e => { const d = e.target; if (d && d.classList && d.classList.contains('gr-acc')) { const st = tocState(); st[d.dataset.k] = d.open ? 1 : 0; tocSave(st); } }, true);
 document.addEventListener('input', e => { const t = e.target; if (!t.closest || !t.closest('.gr-ue')) return; const S = cur && exState[t.closest('.gr-ue').dataset.ex]; if (S && S.shown) return; if (t.classList.contains('gr-fill')) t.classList.remove('right', 'wrong'); const it = t.closest('.gr-it'); if (it) clearMark(t); });
-window.addEventListener('scroll', () => { if ($('grpop')) closePop(); }, { passive: true });
+window.addEventListener('scroll', () => { if ($('grpop')) closePop(); activeVocabSection(); }, { passive: true });
 window.addEventListener('resize', closePop);
 
 const base = (document.currentScript && document.currentScript.src.replace(/[^/]*$/, '')) || 'grammatik/';

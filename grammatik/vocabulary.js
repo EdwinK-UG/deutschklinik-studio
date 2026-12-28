@@ -78,24 +78,37 @@
    const finished=done(),total=c.exercises.length;
    return `<span>${finished} von ${total} Runden</span><span class="vw-progress-line"><i style="width:${Math.round(finished/Math.max(1,total)*100)}%"></i></span>`;
   }
+  function wordList(){
+   // Group adjacent entries only. The printed order is part of the lesson.
+   const groups=[];
+   for(const e of words){
+    if(!groups.length||groups.at(-1).name!==e.group)groups.push({name:e.group,items:[]});
+    groups.at(-1).items.push(e);
+   }
+   return groups.map(g=>`<div class="vk-wg">${g.name?`<h3>${H(g.name)}</h3>`:''}<ul>${g.items.map(e=>{
+    const word=label(e),article=['der','die','das'].includes(e.article)&&word.startsWith(e.article+' ')?e.article:'';
+    const head=article?`<span class="vk-ar">${article}</span> ${H(word.slice(article.length+1))}`:H(word);
+    return `<li class="vk-we ${article}" data-search="${H([e.term,...e.en].join(' '))}"><button type="button" class="vk-open" data-vopen="${H(e.id)}"><span class="vk-wt"><b>${head}</b></span><span lang="en">${H(e.en.slice(0,2).join(' · '))}</span></button></li>`;
+   }).join('')}</ul></div>`).join('');
+  }
   function home(){
    state.round=null;
    const next=c.exercises.find(x=>{const b=best(x.id);return !b||b.score/b.total<pass})||c.exercises[0];
-   host.innerHTML=`<article class="vw-studio" lang="de">
-    <nav class="vw-back"><a href="#/v">${icon('back')} Wortschatz</a><span>C1 · Wortwelt ${c.n-260}</span></nav>
-    <h1 class="vw-chapter-title">${H(c.title)}</h1>
+   host.innerHTML=`<article class="vw-studio vocab-chapter" lang="de">
+    ${bridge.header||`<h1 class="vocab-title">${H(c.title)}</h1>`}
     ${bridge.worldCard||''}
-    <section class="vw-section" id="grs-l" aria-labelledby="vw-word-list-title">
-     <h2 id="vw-word-list-title">Wortliste</h2>
-     <ul class="vw-word-index">${words.map(e=>`<li><button data-vopen="${H(e.id)}">${H(label(e))}</button><span lang="en">${H(e.en.slice(0,2).join(' · '))}</span></li>`).join('')}</ul>
-     <details class="vw-method"><summary>Quellen</summary><p class="vw-small">Grundlage: Deutsch intensiv Wortschatz C1, Klett, Kapitel ${c.n-260}. Belegte Beispiele und Wortverbindungen aus Tatoeba, Wiktionary und den jeweils verlinkten Originalquellen. Englische Belegübersetzungen ohne eigene Quellenangabe sind redaktionelle Übersetzungen.</p></details>
+    <section id="grs-l" tabindex="-1" aria-label="Wortliste">
+     ${bridge.filter?`<div class="vocab-tools">${bridge.filter}</div>`:''}
+     <div class="vw-word-index">${wordList()}</div>
+     <details class="vocab-sources"><summary>Quellen</summary><p>Grundlage: Deutsch intensiv Wortschatz C1, Klett, Kapitel ${c.n-260}. Belegte Beispiele und Wortverbindungen aus Tatoeba, Wiktionary und den jeweils verlinkten Originalquellen. Englische Belegübersetzungen ohne eigene Quellenangabe sind redaktionelle Übersetzungen.</p></details>
     </section>
-    <section class="vw-section" id="grs-u" aria-labelledby="vw-exercises-title">
-     <h2 id="vw-exercises-title">Übungen</h2>
+    <section id="grs-u" tabindex="-1" aria-labelledby="vocab-exercises">
+     <h2 id="vocab-exercises">Übungen</h2>
+     ${next?`<div class="vw-progress">${progress()}</div><div class="vw-exercise-controls"><label>Übungsrunde<select data-vexercise>${c.exercises.map(x=>`<option value="${H(x.id)}" ${x===next?'selected':''}>${H(x.title)}</option>`).join('')}</select></label>${button('Übung starten '+icon('arrow'),'learn','vw-primary')}</div>`:''}
      ${bridge.practice?`<details class="vk-practice-fold"><summary>Interaktive Übungen</summary><div data-vpractice></div></details>`:''}
-     ${next?`<div class="vw-exercise-controls"><label>Übungsrunde<select data-vexercise>${c.exercises.map(x=>`<option value="${H(x.id)}" ${x===next?'selected':''}>${H(x.title)}</option>`).join('')}</select></label>${button('Übung starten '+icon('arrow'),'learn','vw-primary')}</div><div class="vw-progress">${progress()}</div>`:''}
     </section>
    </article>`;
+   bridge.onHome?.();
    if(bridge.practice)bridge.practice(host.querySelector('[data-vpractice]'));
   }
   function say(e){bridge.say?.(label(e).replace('der/die','der'))}
@@ -147,7 +160,13 @@
    const a=b.dataset.vact;if(!a)return;
    if(a==='single-card'){cards([b.dataset.id]);return}
    if(a==='learn'){const exercise=c.exercises.find(x=>x.id===host.querySelector('[data-vexercise]').value);if(exercise)startRound(exercise);return}
-   if(a==='leave-round'){home();return}
+   if(a==='leave-round'){
+    home();
+    const exercises=host.querySelector('#grs-u');
+    exercises.scrollIntoView?.({block:'start'});
+    exercises.focus({preventScroll:true});
+    return;
+   }
    if(a==='retry-round'){startRound(state.round.exercise);return}
    if(a==='missed-cards'){cards(state.round.answers.filter(x=>!x.ok).map(x=>x.wordId));return}
    if(a==='check-answer'){ev.preventDefault();checkAnswer();return}
