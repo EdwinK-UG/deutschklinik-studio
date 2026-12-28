@@ -289,7 +289,7 @@ const CSS = `
 .gr-open{margin:1.3rem 0 2rem}
 .gr-welt{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:1.1rem;overflow:hidden;box-shadow:var(--shadow);margin:1.2rem 0}
 .gr-welt-pic{border:0;padding:0;cursor:pointer;background:#a9c8dd;min-height:15rem;position:relative}.gr-welt-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}.gr-welt-pic:hover img{transform:scale(1.03)}
-.gr-welt-txt{padding:1.2rem 1.3rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.65rem}.gr-welt-txt h2{margin:0;font-size:1.4rem}.gr-welt-txt p{margin:0}.gr-welt-txt small{color:var(--mut)}
+.gr-welt-txt{padding:1.2rem 1.3rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.65rem}.gr-welt-txt:only-child{grid-column:1/-1}.gr-welt-txt h2{margin:0;font-size:1.4rem}.gr-welt-txt p{margin:0}.gr-welt-txt small{color:var(--mut)}.gr-welt-txt [role=status]:empty{display:none}
 @media(max-width:700px){.gr-welt{grid-template-columns:minmax(0,1fr)}.gr-welt-pic{min-height:0;aspect-ratio:2/1}.gr-welt-txt{padding:1rem 1.1rem 1.15rem}}
 @media(prefers-reduced-motion:reduce){.gr-welt-pic img{transition:none}}
 .gr-open-screen{position:relative;border-radius:1rem;overflow:hidden;background:#1d2731;aspect-ratio:16/9;max-width:calc((100vh - 190px)*16/9);max-width:calc((100dvh - 190px)*16/9);margin:0 auto;box-shadow:var(--shadow)}
@@ -2113,32 +2113,45 @@ const WELTEN = {
     btn: ['Ins Dorf gehen', 'Enter the village'], note: ['Beim ersten Mal lädt das Dorf viele Bilder. Am besten geht das im WLAN.', 'The first visit loads many pictures, so Wi-Fi is best.'] },
   261: { ownerOnly: true, title: 'Alltag im Haus Linde',
     text: ['Entdecken Sie 85 Wörter und lösen Sie den Fall in zehn Spielen.', 'Explore 85 words and solve the case in ten games.'],
-    btn: ['Haus Linde betreten', 'Enter Haus Linde'], note: ['Vorschau für den Betreiber.', 'Site owner preview.'] },
+    btn: ['Haus Linde betreten', 'Enter Haus Linde'], note: ['Zugang mit dem Betreiberkonto.', 'Requires the site owner account.'] },
 };
 const worldOwner = () => window.KONTO?.profile?.()?.role === 'founder';
-const weltCard = c => { const w = WELTEN[c.n], i = en() ? 1 : 0; return !w || w.ownerOnly && !worldOwner() ? '' : `<section class="gr-welt" aria-label="${H(w.title)}"${i ? ' lang="en"' : ''}>
+const weltCard = c => { const w = WELTEN[c.n], i = en() ? 1 : 0; return !w || w.ownerOnly && !worldOwner() && !new URLSearchParams(location.search).has('haus-linde') ? '' : `<section class="gr-welt" aria-label="${H(w.title)}"${i ? ' lang="en"' : ''}>
     ${w.bild ? `<button type="button" class="gr-welt-pic" data-welt="${c.n}" tabindex="-1" aria-hidden="true"><img src="${w.bild}" alt="" width="1200" height="600" decoding="async"></button>` : ''}
-    <div class="gr-welt-txt"><h2 lang="de">${H(w.title)}</h2><p>${H(w.text[i])}</p><button type="button" class="btn primary" data-welt="${c.n}">${icn('play')} ${H(w.btn[i])}</button><small>${H(w.note[i])}</small></div></section>`; };
+    <div class="gr-welt-txt"><h2 lang="de">${H(w.title)}</h2><p>${H(w.text[i])}</p><button type="button" class="btn primary" data-welt="${c.n}">${icn('play')} ${H(w.btn[i])}</button><small>${H(w.note[i])}</small>${w.ownerOnly ? '<p role="status" data-welt-status></p>' : ''}</div></section>`; };
 async function openWelt(n) {
   const w = WELTEN[n]; if (!w || !cur || cur.n !== n || document.querySelector('dialog[data-welt-frame]')) return;
   const previous = document.activeElement, scroll = document.body.style.overflow, owner = w.ownerOnly;
   let src = w.src;
   if (owner) {
-    if (!worldOwner()) return;
+    const userId = acct()?.id;
+    if (!userId) { window.ACCT?.open(); return; }
+    const status = V().querySelector('[data-welt-status]');
+    const report = (de, english) => { if (status) status.textContent = en() ? english : de; };
+    report('Zugang wird geprüft …', 'Checking access …');
     try {
       const worker = new URL(APP_CONFIG.workerUrl);
       const response = await fetch(new URL('/worlds/alltag', worker), {
         headers: { Authorization: 'Bearer ' + await ACCT.token() }, cache: 'no-store',
       });
+      if (response.status === 401) {
+        report('Bitte melden Sie sich erneut mit dem Betreiberkonto an.', 'Please sign in again with the site owner account.');
+        return;
+      }
+      if (response.status === 403) {
+        report('Dieses Konto hat keinen Betreiberzugang.', 'This account does not have site owner access.');
+        return;
+      }
       if (!response.ok) throw Error('Unavailable');
       const url = new URL((await response.json()).url);
       if (url.origin !== worker.origin || !url.pathname.startsWith('/worlds/alltag/')) throw Error('Invalid world URL');
       src = url.href;
     } catch {
-      toast(en() ? 'Haus Linde is unavailable. Try signing in again.' : 'Haus Linde ist nicht verfügbar. Melden Sie sich erneut an.');
+      report('Haus Linde konnte nicht geöffnet werden. Bitte versuchen Sie es erneut.', 'Haus Linde could not be opened. Please try again.');
       return;
     }
-    if (!worldOwner() || cur?.n !== n || document.querySelector('dialog[data-welt-frame]')) return;
+    report('', '');
+    if (acct()?.id !== userId || cur?.n !== n || document.querySelector('dialog[data-welt-frame]')) return;
   }
   const d = document.createElement('dialog'); d.dataset.weltFrame = n; d.setAttribute('aria-label', w.title);
   d.style.cssText = 'position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#a9c8dd';
