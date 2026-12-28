@@ -1569,7 +1569,7 @@ function prepareC1(c, audio) {
     if (!entries.length || !entries.every(([id, line]) => audio[prefix + id + '|' + line.who]?.url)) return;
   } catch { return; }
   const page = c.n === 417 ? 'repair' : 'index';
-  c1Players.set(c, { film: [`grammatik/c1/${page}.html?v=1&chapter=${c.n}`, c.title],
+  c1Players.set(c, { film: [`grammatik/c1/${page}.html?v=2&chapter=${c.n}`, c.title],
     hero: true, inline: true, audio: true, langs: ['en'], btn: ['film'] });
 }
 

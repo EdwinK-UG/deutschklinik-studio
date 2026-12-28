@@ -1708,9 +1708,22 @@ export async function mount(film, listen) {
     context;
   const voice = new Audio();
   let current = '';
+  // The picture waits for a clip to start, at most two seconds (see stage.js).
+  let starting = 0;
+  function begin() {
+    const asked = (starting = performance.now());
+    const ready = () => {
+      if (starting === asked) starting = 0;
+    };
+    return voice.play().then(ready, (e) => {
+      ready();
+      throw e;
+    });
+  }
   function stopVoice() {
     voice.pause();
     current = '';
+    starting = 0;
   }
   function cue(id, t, playing) {
     if (!playing || t < 0 || t >= L[id].dur) {
@@ -1724,7 +1737,7 @@ export async function mount(film, listen) {
     }
     voice.currentTime = t;
     if (voice.paused)
-      voice.play().catch((e) => {
+      begin().catch((e) => {
         if (e.name === 'NotAllowedError') $('notice').textContent = 'Tap the sound button to enable audio.';
       });
   }
@@ -2049,6 +2062,7 @@ export async function mount(film, listen) {
     const elapsed = Math.max(0, (now - prev) / 1000);
     prev = lastFrame = now;
     clockDt = Math.min(elapsed, 0.1);
+    if (starting && now - starting < 2000) return;
     if (mode === 'game') {
       timeInGame += Math.min(elapsed, 0.2);
       gameFrame();
