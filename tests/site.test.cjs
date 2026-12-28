@@ -824,3 +824,35 @@ test('a word page searches like the dictionary, word after word, and Back return
  assert.deepEqual(s.errors,[]);
  }finally{await s.close()}
 });
+
+test("manual dictionary downloads skip private responses and keep public files for retry", async () => {
+  const s = await site();
+  try {
+    const w = s.window, saved = new Map();
+    assert.equal(s.document.querySelector('meta[name="referrer"]').content, 'strict-origin');
+    Object.defineProperty(w.navigator, "serviceWorker", {value: {getRegistration: async () => ({}), ready: Promise.resolve()}});
+    w.caches = {open: async () => ({match: url => saved.get(url), put: (url, response) => saved.set(url, response)})};
+    const button = s.document.createElement("button");
+    const data = s.document.querySelector("#data").dataset;
+    const downloads = [];
+    let policy = "no-store";
+    const previous = w.fetch;
+    w.fetch = async (url, opts) => {
+      if (url !== data.src && url !== data.defs && !String(url).includes('content/english/')) return previous(url, opts);
+      downloads.push([url, opts?.credentials]);
+      return new Response('fixture', {headers: {'Cache-Control': url === data.defs ? policy : 'public'}});
+    };
+    await w.downloadDictionary(button);
+    assert.equal(button.disabled, false);
+    assert.ok(saved.has(data.src));
+    assert.ok(!saved.has(data.defs));
+    policy = "public";
+    await w.downloadDictionary(button);
+    assert.ok(saved.has(data.defs));
+    assert.equal(downloads.filter(([url]) => url === data.src).length, 1);
+    assert.ok(downloads.every(([,credentials]) => credentials === "omit"));
+    assert.ok(button.textContent.includes("saved") || button.textContent.includes("gespeichert"));
+  } finally {
+    await s.close();
+  }
+});

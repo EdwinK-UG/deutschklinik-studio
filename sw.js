@@ -8,11 +8,20 @@ importScripts('release.js');
 //   only when the network is slow (over 4 s) or offline.
 const DATA = 'wb-data', PICS = 'wb-pics-1', PIC_HOST = 'woerterbuch-bilder.edwin1kitaka.workers.dev', MAXPICS = 1500;
 
+// Cache Storage does not enforce HTTP cache directives. Keep it for public resources only.
+const cacheable = response => response.ok &&
+  !/(?:^|,)\s*(?:private|no-store)\s*(?:=|,|$)/i.test(response.headers.get('Cache-Control') || '');
 const SCOPE = self.registration.scope;
 const SHELL = 'wb-shell-' + new URL(SCOPE).pathname + '-' + SHELL_RELEASE;
 self.addEventListener('install', event => event.waitUntil((async()=>{
   const cache=await caches.open(SHELL);
-  await cache.addAll(SHELL_ASSETS.map(file=>new URL(file,SCOPE).href));
+  const assets = await Promise.all(SHELL_ASSETS.map(async file => {
+    const url = new URL(file, SCOPE).href;
+    const response = await fetch(url, { credentials: 'omit' });
+    if (!cacheable(response)) throw Error('Offline shell requires public assets');
+    return [url, response];
+  }));
+  await Promise.all(assets.map(([url, response]) => cache.put(url, response)));
   await self.skipWaiting();
 })()));
 self.addEventListener('activate', event => event.waitUntil((async()=>{
@@ -34,7 +43,7 @@ async function picture(e, u) {
   const c = await caches.open(PICS), key = u.href;
   const hit = await c.match(key);
   const refresh = () => fetch(key, { mode: 'cors', credentials: 'omit' }).then(async r => {
-    if (r.ok && /^image\//.test(r.headers.get('content-type') || '')) {
+    if (cacheable(r) && /^image\//.test(r.headers.get('content-type') || '')) {
       const copy = new Response(await r.clone().blob(), { headers: { 'Content-Type': r.headers.get('content-type'), 'X-Saved': String(Date.now()) } });
       await c.put(key, copy); trimPics(c);
     }
@@ -51,6 +60,7 @@ async function picture(e, u) {
 self.addEventListener('fetch', e => {
   const req = e.request, u = new URL(req.url);
   if (req.method !== 'GET') return;
+  if (req.headers.has('Authorization') || req.headers.has('apikey') || req.cache === 'no-store') return;
 
   if (u.host === PIC_HOST && u.pathname === '/pic') { e.respondWith(picture(e, u)); return; }
   if (u.origin !== self.location.origin || !u.pathname.startsWith(new URL(SCOPE).pathname)) return;
@@ -62,7 +72,7 @@ self.addEventListener('fetch', e => {
       const hit = await c.match(req);
       if (hit) return hit;
       const r = await fetch(req);
-      if (r.ok) {
+      if (cacheable(r)) {
         await c.put(req, r.clone());
         const name = fileOf(req.url);       // remove older versions of this file and the old single data.bin
         (await c.keys()).forEach(k => { const f = fileOf(k.url); if ((f === name || f === 'data.bin') && k.url !== req.url) c.delete(k); });
@@ -78,7 +88,7 @@ self.addEventListener('fetch', e => {
       const hit = await c.match(req);
       if (hit) return hit;
       const r = await fetch(req);
-      if (r.ok) {
+      if (cacheable(r)) {
         await c.put(req, r.clone());
         const path = new URL(req.url).pathname;
         (await c.keys()).forEach(k => { if (new URL(k.url).pathname === path && k.url !== req.url) c.delete(k); });
@@ -93,7 +103,7 @@ self.addEventListener('fetch', e => {
       const cache=await caches.open(SHELL),hit=await cache.match(req);
       if(hit)return hit;
       const response=await fetch(req);
-      if(response.ok)await cache.put(req,response.clone());
+      if(cacheable(response))await cache.put(req,response.clone());
       return response;
     })());return;
   }
@@ -104,7 +114,7 @@ self.addEventListener('fetch', e => {
   if (req.mode === 'navigate' && (u.pathname === start || u.pathname === start + 'index.html')) {
     e.respondWith((async () => {
       const c = await caches.open(SHELL);
-      const net = fetch(req).then(r => { if (r.ok) e.waitUntil(c.put(SCOPE, r.clone())); return r; });
+      const net = fetch(req).then(r => { if (!u.search && cacheable(r)) e.waitUntil(c.put(SCOPE, r.clone())); return r; });
       const slow = new Promise(res => setTimeout(res, 4000)).then(() => c.match(SCOPE));
       try {
         const r = await Promise.race([net, slow]);
