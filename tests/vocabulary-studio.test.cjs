@@ -5,11 +5,13 @@ const vm=require('node:vm');
 const {JSDOM}=require('jsdom');
 function fixture(n=38){return {n:261,title:'Fixture word world',vocabularyVersion:2,words:Array.from({length:n},(_,i)=>({id:'fixture-'+i,term:i===0?'den Faden verlieren':'Wort '+i,article:'',group:i<19?'Gruppe A':'Gruppe B',pos:'phrase',en:['meaning '+i],forms:[],examples:[{de:'Dies ist der belegte Kontext für Wort '+i+'.',en:'Fixture translation '+i,source:{kind:'corpus',title:'Fixture, not a real corpus sentence',url:'https://fixture.invalid/'+i,author:'Fixture'}}]})),exercises:[{id:'c1v2-fixture',title:'Fixture round',mode:'meaning',wordIds:['fixture-0','fixture-1','fixture-2']}]} }
 function setup(c=fixture(),bridge={}){const dom=new JSDOM('<main id="view"></main>',{url:'https://preview.invalid/#/v/261',runScripts:'outside-only'}),w=dom.window;w.eval(fs.readFileSync('grammatik/vocabulary-art.js','utf8'));w.eval(fs.readFileSync('grammatik/vocabulary.js','utf8'));const host=w.document.querySelector('main'),instance=w.C1_VOCAB.mount(host,c,bridge);return {dom,w,host,instance};}
-test('the chapter keeps practice and individual word cards without the catalogue and round grids',()=>{
- let received,practiceHero,best;const {dom,host,instance}=setup(fixture(),{cards:es=>received=es,practice:hero=>practiceHero=hero,best:()=>best});try{
+test('a C1 chapter contains a plain word list and exercises',()=>{
+ let received,practicePanel,best;const {dom,host,instance}=setup(fixture(),{cards:es=>received=es,practice:panel=>practicePanel=panel,best:()=>best});try{
   assert.doesNotMatch(host.textContent,/Wörter, die bleiben|Eine kleine Runde|Weitere Runden/);
-  assert.equal(host.querySelector('#vw-words, [href="#vw-words"], .vw-tile, [data-vsearch], #vw-rounds, [data-vround]'),null);
-  assert.equal(practiceHero,host.querySelector('.vw-hero'));
+  assert.deepEqual([...host.querySelectorAll('article > section')].map(section=>section.id),['grs-l','grs-u']);
+  assert.equal(host.querySelector('article .va-art, article img, .vw-hero, .vw-tray, #vw-words, #vw-rounds'),null);
+  assert.equal(practicePanel,host.querySelector('#grs-u [data-vpractice]'));
+  assert.equal(practicePanel.closest('details').open,false);
   best={score:3,total:3};instance.refresh();
   assert.match(host.querySelector('.vw-progress').textContent,/1 von 1 Runden/);
   const wordList=host.querySelector('.vw-word-index');
@@ -19,12 +21,8 @@ test('the chapter keeps practice and individual word cards without the catalogue
   assert.equal(received.length,1);assert.equal(received[0].term,'den Faden verlieren');assert.ok(received[0].examples[0].source.url);assert.equal(received[0].version,2);
  }finally{dom.window.close()}
 });
-test('one click adds a word to the game; selected games never silently expand to the whole chapter',()=>{
- let received;const {dom,w,host,instance}=setup(fixture(),{game:ids=>received=ids});try{
-  host.querySelector('.vw-word-index [data-vopen="fixture-0"]').click();
-  host.querySelector('[data-vact="single-game"]').click();assert.equal(instance.state.game.size,1);
-  host.querySelector('[data-vclose]').click();
-  host.querySelector('[data-vact="play"]').click();assert.deepEqual([...received],['fixture-0']);
+test('quiz questions for selected words never silently expand to the whole chapter',()=>{
+ const {dom,w}=setup();try{
   const qs=w.C1_VOCAB.questions(fixture(),['fixture-0'],20);assert.equal(qs.length,1);assert.equal(qs[0].wordId,'fixture-0');
   assert.equal(w.C1_VOCAB.questions(fixture(),['nonexistent'],20).length,0);
  }finally{dom.window.close()}
@@ -50,9 +48,9 @@ test('cloze answers are exact attested forms, umlaut transliteration is accepted
   const front=w.C1_VOCAB.cardHTML({...e,term:'GEHEIMES-ZIEL'},false);assert.doesNotMatch(front,/GEHEIMES-ZIEL|humpelte/);
  }finally{dom.window.close()}
 });
-test('source links are safe and a first tap opens an illustrated, accessible dialog',()=>{
+test('source links are safe and a first tap opens a text-only word dialog',()=>{
  const c=fixture();c.words[0].term='<img src=x onerror=alert(1)>';const {dom,w,host}=setup(c);try{
-  host.querySelector('[data-vopen="fixture-0"]').click();const d=host.querySelector('dialog');assert.ok(d);assert.ok(d.querySelector('svg.va-art'));assert.equal(d.querySelectorAll('img').length,0);assert.ok(d.querySelector('h2').textContent.includes('<img'));
+  host.querySelector('[data-vopen="fixture-0"]').click();const d=host.querySelector('dialog');assert.ok(d);assert.equal(d.querySelector('.va-art, img'),null);assert.ok(d.querySelector('h2').textContent.includes('<img'));
   const unsafe=w.C1_VOCAB.sourceHTML({url:'javascript:alert(1)',title:'<script>bad</script>'});assert.doesNotMatch(unsafe,/href=|<script>/);
   d.querySelector('[data-vclose]').click();assert.equal(host.querySelector('dialog'),null);
   w.C1_VOCAB.leave();assert.equal(host.querySelector('dialog'),null);
@@ -99,7 +97,7 @@ test('recognition does not use a synonymous flock gloss as an incorrect alternat
  const c=fixture(4);c.words[0].en=['flock or crowd'];c.words[1].en=['herd; flock'];c.words[2].en=['river'];c.words[3].en=['mountain'];const {dom,w}=setup(c);try{const q=w.C1_VOCAB.questions(c,[c.words[0].id],1,'meaning')[0];assert.equal(q.t,'mc');assert.ok(!q.o.includes('herd; flock'));assert.ok(q.o.includes('flock or crowd'));}finally{dom.window.close()}
 });
 
-test('interactive photos are discoverable from C1 chapter 3 and from the five matching words', () => {
+test('interactive photos remain a separate experience from the C1 word list and exercises', () => {
   const scenes = JSON.parse(fs.readFileSync('grammatik/interaktive-fotos/scenes.json', 'utf8')).lessons;
   const expectedIds = ['c1-03-014', 'c1-03-041', 'c1-03-043', 'c1-03-070', 'c1-03-083'];
   assert.deepEqual(scenes.map(scene => scene.id), expectedIds);
@@ -108,21 +106,13 @@ test('interactive photos are discoverable from C1 chapter 3 and from the five ma
   expectedIds.forEach((id, index) => { chapter.words[index].id = id; });
   const { dom, host } = setup(chapter);
   try {
-    assert.equal(host.querySelector('.vw-hero .vw-photo-link').getAttribute('href'), 'grammatik/interaktive-fotos/');
+    assert.equal(host.querySelector('a[href*="interaktive-fotos"]'), null);
     for (const id of expectedIds) {
       host.querySelector(`[data-vopen="${id}"]`).click();
-      assert.equal(host.querySelector('dialog .vw-photo-link').getAttribute('href'), `grammatik/interaktive-fotos/?wort=${id}`);
+      assert.equal(host.querySelector('dialog a[href*="interaktive-fotos"]'), null);
       host.querySelector('[data-vclose]').click();
     }
-    host.querySelector('[data-vopen="fixture-5"]').click();
-    assert.equal(host.querySelector('dialog .vw-photo-link'), null);
   } finally {
     dom.window.close();
-  }
-  const otherChapter = setup({ ...chapter, n: 264 });
-  try {
-    assert.equal(otherChapter.host.querySelector('.vw-photo-link'), null);
-  } finally {
-    otherChapter.dom.window.close();
   }
 });
