@@ -9,7 +9,20 @@
    muting also closes the box. */
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-export const LIMITS = { stuck: 4000, slow: 20000, still: 8000, off: 400, again: 500, idle: 4000 };   // milliseconds
+export const LIMITS = { stuck: 4000, slow: 6000, still: 8000, off: 400, again: 500, idle: 4000 };   // milliseconds
+
+// Private cue dictionaries can be in a different order from the film. Use the
+// director's say and line steps to find the first recording and its successors.
+export function recordingOrder(acts, audio) {
+  const ids = [];
+  for (const act of acts || []) for (const beat of act.beats || []) for (const step of beat) {
+    const cue = step.say ?? step.line;
+    const id = typeof cue === 'string' ? cue : cue?.id;
+    if (audio.has(id)) ids.push(id);
+  }
+  return ids;
+}
+
 // a twentieth of a second of silence (WAV)
 function silence() {
   const n = 800, b = new DataView(new ArrayBuffer(44 + n * 2)), s = (o, x) => [...x].forEach((c, i) => b.setUint8(o + i, c.charCodeAt(0)));
@@ -38,7 +51,31 @@ export function createTon({ box, text, paused, setPaused, muted, mute, session =
     const free = players.filter((pl) => !playing.includes(pl)); for (const pl of free) pl.src = silent;
     ready = Promise.race([Promise.all(free.map((pl) => pl.play().catch(() => {}))), sleep(1000)]); rest();
   }
-  const load = () => playing.forEach((pl, i) => { pl.src = urls[i]; pl.currentTime = startAt; });
+  // A media element can issue a second (range) request even after fetch completed.
+  // Keep just the next recording in memory. Never wait for a speculative fetch.
+  let next = null, activeUrl = null;
+  async function prepare(url) {
+    if (!url || url === next?.url) return;
+    next?.controller.abort();
+    const entry = next = { url, controller: new AbortController() };
+    try {
+      const response = await fetch(url, { signal: entry.controller.signal });
+      if (!response.ok) throw Error('audio ' + response.status);
+      entry.blob = await response.blob();
+    } catch {
+      if (next === entry) next = null;    // play directly, including on hosts without CORS
+    }
+  }
+  function release() {
+    if (activeUrl) URL.revokeObjectURL(activeUrl);
+    activeUrl = null;
+  }
+  function load() {
+    playing.forEach((pl, i) => {
+      pl.src = (i === 0 && activeUrl) || urls[i];
+      pl.currentTime = startAt;
+    });
+  }
   // starts one player: '' when it plays, else why not. A start that never answers counts too: with the sound already
   // here the phone holds it back; without it, the download hangs
   function begin(pl) {
@@ -53,17 +90,22 @@ export function createTon({ box, text, paused, setPaused, muted, mute, session =
   async function play(list, { live, resumed, offset = 0 }) {
     stop(); await ready; live(); hold();
     startAt = offset;
-    urls = list.slice(0, players.length); const mine = playing = players.slice(0, urls.length); load();
+    urls = list.slice(0, players.length); const mine = playing = players.slice(0, urls.length);
+    if (next?.url === urls[0] && next.blob?.size) activeUrl = URL.createObjectURL(next.blob);
+    next?.controller.abort();
+    next = null;
+    load();
     for (let tries = 0; ; tries++) {
       const res = await Promise.all(mine.map(begin)); live();
       if (playing !== mine) return [];                         // muted meanwhile
       if (res.every((r) => !r)) { told = false; watchFrom(); return mine; }
       if (!paused()) {
         const refused = res.some((r) => r === 'NotAllowedError' || r === 'Stuck');
-        if (!refused && !tries) { await sleep(limits.again); live(); if (playing !== mine) return []; load(); continue; }
+        if (!refused && !tries) { release(); await sleep(limits.again); live(); if (playing !== mine) return []; load(); continue; }
         if (!refused && told) { playing = mine.filter((_, i) => !res[i]); watchFrom(); return playing; }      // the learner tried again: it isn't there
         if (!refused) told = true;
-        ask(!refused);
+        // A pending network request needs a fresh source on the retry tap.
+        ask(!refused || res.some((r, i) => r === 'Stuck' && mine[i].readyState <= 2));
       }
       await resumed(); if (playing !== mine) return [];
     }
@@ -78,12 +120,12 @@ export function createTon({ box, text, paused, setPaused, muted, mute, session =
   }
   function done() { playing = playing.filter((pl) => !pl.ended); rest(); }
   function stop() {
-    for (const pl of playing) pl.pause(); playing = []; rest();
+    for (const pl of playing) pl.pause(); playing = []; release(); rest();
     if (el) { close(); setPaused(false); }
   }
   function toggle(p) {                                          // the film pauses or goes on
     if (p) { for (const pl of playing) pl.pause(); rest(); return; }
-    if (el) { close(); if (reload) load(); unlock(); }
+    if (el) { close(); if (reload) { release(); load(); } unlock(); }
     if (playing.length) hold(); watchFrom();
     for (const pl of playing) if (!pl.ended) pl.play().catch(() => {});
   }
@@ -99,5 +141,5 @@ export function createTon({ box, text, paused, setPaused, muted, mute, session =
     box.appendChild(el);
   }
   addEventListener('pagehide', () => { clearTimeout(timer); kind('auto'); });
-  return { players, unlock, play, over, done, stop, toggle, get playing() { return playing; } };
+  return { players, unlock, prepare, play, over, done, stop, toggle, get playing() { return playing; } };
 }

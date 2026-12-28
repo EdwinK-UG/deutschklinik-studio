@@ -10,7 +10,7 @@ const LIMITS = { stuck: 60, slow: 200, still: 60, off: 20, again: 5, idle: 30 };
 class Jump extends Error {}
 
 // phone(pl, tap): what play() does: '' plays, 'hang' never answers, else the name of the error. tap: inside a tap
-function setup({ phone = () => '', session = { type: 'auto' }, micPage = false } = {}) {
+function setup({ fetch, phone = () => '', session = { type: 'auto' }, micPage = false } = {}) {
   const t = { S: { paused: false, muted: false, gen: 0 }, tap: false, log: [], box: null, types: [] };
   class Player {
     constructor() { this.src = ''; this.currentTime = 0; this.paused = true; this.ended = false; this.error = null; this.readyState = 4; this.unlocked = false; }
@@ -29,8 +29,11 @@ function setup({ phone = () => '', session = { type: 'auto' }, micPage = false }
   const node = () => ({ textContent: '', onclick: null });
   const document = { createElement: () => { const p = node(), b = [node(), node()]; return { id: '', innerHTML: '', querySelector: () => p, querySelectorAll: () => b, p, b, remove() { t.box = null; } }; } };
   const nav = session ? { audioSession: { get type() { return session.type; }, set type(v) { t.types.push(v); session.type = v; } } } : {};
-  const context = vm.createContext({ document, navigator: nav, Audio: Player, URL: { createObjectURL: () => 'silence' }, Blob: class {}, performance, setTimeout, clearTimeout, Date, addEventListener: (k, f) => { t['on' + k] = f; } });
-  const { createTon } = vm.runInContext(read('grammatik/buehne/ton.js').replace(/export /g, '') + ';({ createTon })', context);
+  t.revoked = [];
+  const context = vm.createContext({ document, navigator: nav, Audio: Player, fetch, AbortController,
+    URL: { createObjectURL: blob => blob.url || 'silence', revokeObjectURL: url => t.revoked.push(url) }, Blob: class {}, performance, setTimeout, clearTimeout, Date, addEventListener: (k, f) => { t['on' + k] = f; } });
+  const { createTon, recordingOrder } = vm.runInContext(read('grammatik/buehne/ton.js').replace(/export /g, '') + ';({ createTon, recordingOrder })', context);
+  t.recordingOrder = recordingOrder;
   const setPaused = (p) => { t.S.paused = p; t.ton.toggle(p); };
   t.setPaused = setPaused;
   t.born = []; const make = () => { t.born.push(t.tap); return new Player(); };
@@ -161,4 +164,56 @@ test('every scene page loads this player: the stage and the village use it, and 
   const pages = fs.readdirSync(path.join(ROOT, 'grammatik')).map((d) => `grammatik/${d}/index.html`).filter((f) => fs.existsSync(path.join(ROOT, f)) && read(f).includes('buehne/stage.js'));
   const v = new Set([...pages, 'grammatik/buehne/szene.js', 'grammatik/sprechen/main.js'].flatMap((f) => [...read(f).matchAll(/stage\.js\?v=(\d+)/g)].map((m) => m[1])));
   assert.equal(v.size, 1, 'one version of the stage: ' + [...v]);
+});
+
+
+test('preparation follows spoken lines, including bubble dialogue, ignoring cues without audio', () => {
+  const { recordingOrder } = setup();
+  const audio = new Map([['b', 'two'], ['a', 'one'], ['c', 'three']]);
+  const acts = [
+    { beats: [[{ wait: 1 }, { say: 'intro' }], [{ say: { id: 'a' } }]] },
+    { beats: [[{ line: { id: 'b' } }], [{ say: 'c' }], [{ say: 'a' }]] },
+  ];
+  assert.deepEqual(Array.from(recordingOrder(acts, audio)), ['a', 'b', 'c', 'a']);
+});
+
+test('a prepared voice plays from its bytes once, and a jump releases its URL', async () => {
+  const requests = [];
+  const t = setup({ phone: iphone, fetch: async url => {
+    requests.push(url);
+    return { ok: true, blob: async () => ({ size: 4, url: 'blob:' + url }) };
+  } });
+  await t.ton.prepare('a.mp3');
+  t.start();
+  await t.ton.prepare('a.mp3');
+  const line = t.say('a.mp3');
+  await sleep(20);
+  assert.deepEqual(requests, ['a.mp3']);
+  assert.equal(t.ton.playing[0].src, 'blob:a.mp3');
+  assert.deepEqual(t.revoked, []);
+  t.jump();
+  await assert.rejects(line, Jump);
+  assert.deepEqual(t.revoked, ['blob:a.mp3']);
+});
+
+test('a hanging prefetch never holds up play, and a rejected blob retries the original URL', async () => {
+  let pending;
+  const t = setup({
+    phone: pl => pl.src === 'blob:bad' ? 'NotSupportedError' : '',
+    fetch: async (url, { signal }) => {
+      if (url === 'slow') { pending = signal; return new Promise(() => {}); }
+      return { ok: true, blob: async () => ({ size: 4, url: 'blob:bad' }) };
+    },
+  });
+  t.ton.prepare('slow');
+  t.start();
+  const options = { live() {}, resumed() {} };
+  const [first] = await t.ton.play(['slow'], options);
+  assert.equal(first.src, 'slow');
+  assert.ok(pending.aborted);
+  await t.ton.prepare('retry');
+  const [next] = await t.ton.play(['retry'], options);
+  assert.equal(next.src, 'retry');
+  assert.deepEqual(t.revoked, ['blob:bad']);
+  t.ton.stop();
 });

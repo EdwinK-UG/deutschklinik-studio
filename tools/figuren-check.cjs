@@ -61,11 +61,11 @@ const FILMPAGE = "/grammatik/klammer/index.html?local&debug", EN = FILMPAGE + "&
       "a normal load": async () => {
         await open(FILMPAGE, () => "ok"); await until("ready", READY); check("no box", !(await ev(BOX))); await plays();
         check("one engine, one wasm, one file per figure: " + seen.join(" "), count(/rive\.js/) <= 2 && count(/\.wasm/) === 1 && count(/\.riv/) === 3);
-        check("Rive's own servers", seen.every((u) => !/unpkg.*rive\.js|jsdelivr.*wasm/.test(u))); await shot("normal");
+        check("no external servers", seen.every((u) => new URL(u).origin === new URL(BASE).origin)); await shot("normal");
       },
       "rive.js fails once, then loads by itself": async () => {
-        await open(FILMPAGE, (u) => (/jsdelivr.*rive\.js/.test(u) ? "fail" : "ok")); await until("ready", READY);
-        check("from the other server", count(/unpkg.*rive\.js/) === 1); check("no box", !(await ev(BOX))); await plays();
+        await open(FILMPAGE, (u) => (/interaktive-fotos.*rive\.js/.test(u) ? "fail" : "ok")); await until("ready", READY);
+        check("from the other server", count(/jsdelivr.*rive\.js/) === 1); check("no box", !(await ev(BOX))); await plays();
       },
       "rive.js keeps failing: the message, then the retry button": async () => {
         let down = true; await open(FILMPAGE, (u) => (down && /rive\.js/.test(u) ? "fail" : "ok")); await until("the box", CAN);
@@ -81,10 +81,10 @@ const FILMPAGE = "/grammatik/klammer/index.html?local&debug", EN = FILMPAGE + "&
         check("English", await ev("/^The characters aren/.test(document.querySelector('#nofig p').textContent)")); await shot("message-en-390x844");
         down = false; await ev("dispatchEvent(new Event('online')), true"); await until("ready without a tap", READY); check("no box", !(await ev(BOX))); await plays();
       },
-      "the wasm hangs: the message after 40 seconds, then the retry button": async () => {
-        await open(FILMPAGE, (u, n) => (/unpkg.*wasm/.test(u) && n === 0 ? "hang" : "ok")); await sleep(15000); check("not yet", !(await ev(BOX)));
-        await until("the box", CAN, 40); check("the film cannot start", !(await ev(READY)));
-        await ev(AGAIN); await until("ready", READY); check("from the other server", count(/jsdelivr.*rive\.wasm/) === 1); await plays();
+      "the local wasm hangs: a mirror takes over automatically": async () => {
+        await open(FILMPAGE, (u) => (/interaktive-fotos.*wasm/.test(u) ? "hang" : "ok"));
+        await until("ready", READY); check("no message", !(await ev(BOX)));
+        check("from the other server", count(/jsdelivr.*rive\.wasm/) === 1); await plays();
       },
       "a figure's file hangs": async () => {
         await open(FILMPAGE, (u, n) => (/a02\.riv/.test(u) && n === 0 ? "hang" : "ok")); await until("the box", CAN, 60); check("the film cannot start", !(await ev(READY)));

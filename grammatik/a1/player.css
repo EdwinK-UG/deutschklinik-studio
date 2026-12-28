@@ -39,48 +39,106 @@
 #stage .tf-rows tr:last-child td { border: none; }
 #stage .tf-rows tr.now { background: #ffffff18; }
 #stage .tf-rows .cs.e { color: #302913; background: #ffda83; }
+/* Keep the controls in a single row on wide screens. On phones the scene
+   strip has its own scrollable row so the controls keep their shape. */
+#app:has(#start:not([style*="display: none"])) #panel { display: none; }
 #panel:not(.pr) {
+  --control: 40px;
+  --step: 34px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto auto;
   align-items: center;
   gap: 6px;
-  padding: 8px 12px;
+  padding: 9px 12px;
   background: #142332;
-  color: white;
+  color: #ecf3fa;
 }
-#panel:not(.pr) > :is(.play-copy, #strip, #practice2, #round) { display: none; }
+#panel:not(.pr) > :is(.play-copy, #strip, #practice2, #round),
+#panel:not(.pr) :is(#score, #fbBtn .t) { display: none; }
 #panel:not(.pr) #corner { position: static; gap: 2px; }
-#panel:not(.pr) button { background: transparent; color: #ecf3fa; border: none; box-shadow: none; }
-#panel:not(.pr) button:hover { background: #ffffff20; }
-#panel:not(.pr) #play, #panel:not(.pr) #dots button.on { color: #142332; background: #91e0ce; }
-#panel:not(.pr) #dots { margin-inline: 6px; }
+#panel:not(.pr) :is(#ctl, #meta, #corner) button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: var(--control);
+  height: var(--control);
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  box-shadow: none;
+  background: transparent;
+  color: inherit;
+  line-height: 1;
+}
+#panel:not(.pr) #ctl #play, #panel:not(.pr) #dots button.on { background: #91e0ce; color: #102833; }
+#panel:not(.pr) #dots { margin-inline: 6px; gap: 3px; justify-content: safe center; }
+#panel:not(.pr) #ctl #dots button { width: var(--step); height: var(--step); margin: 0; }
 #panel:not(.pr) #dots button.done { color: #91e0ce; background: #263c4d; }
-#panel:not(.pr) #try { background: #294054; padding-inline: 14px; border-radius: 22px; }
-#panel:not(.pr) #fbBtn { padding: 0; width: 38px; }
-#panel:not(.pr) #fbBtn .t { display: none; }
-#panel:not(.pr) #corner #cc.on { color: #91e0ce; text-decoration: underline 2px; text-underline-offset: 4px; }
-#ctl svg { width: 21px; height: 21px; fill: currentColor; vertical-align: middle; }
+#panel:not(.pr) #ctl #try {
+  width: auto;
+  padding-inline: 15px;
+  border-radius: 999px;
+  background: #294054;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+#panel:not(.pr) #meta #fbBtn { font-size: 19px; }
+#panel:not(.pr) #corner #cc.on { color: #91e0ce; background: #91e0ce1a; border-radius: 12px; }
+#panel:not(.pr) #corner #cc.on::after { display: none; }
+#panel:not(.pr) button:focus-visible { outline: 2px solid #ffdd91; outline-offset: -2px; }
+@media (hover: hover) {
+  #panel:not(.pr) button:hover:not(:disabled) { box-shadow: inset 0 0 0 30px #ffffff1c; }
+}
+#ctl svg { width: 21px; height: 21px; fill: currentColor; }
+/* The shared player writes a text glyph. Position the icon independently
+   of that glyph's font metrics, including iOS emoji substitutions. */
+#panel:not(.pr) #ctl #play { position: relative; font-size: 0; color: transparent; }
+#play::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 14px;
+  height: 16px;
+  border-inline: 5px solid #102833;
+  box-sizing: border-box;
+}
+#play[data-paused]::before {
+  border: none;
+  background: #102833;
+  transform: translateX(1px);
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
 #start .box { background: #142332f5; color: white; border: 1px solid #ffffff45; }
 #start .box p, #start #load { color: #d2e1eb; }
 #start #goWatch { color: #142332; background: #91e0ce; }
 @media (max-width: 760px) {
-  #panel:not(.pr) { padding: 5px; gap: 2px; }
+  #panel:not(.pr) {
+    --control: clamp(32px, 10vw, 40px);
+    --step: clamp(30px, 9vw, 34px);
+    grid-template-columns: repeat(3, auto) 1fr auto auto;
+    padding: 6px;
+    gap: 5px 2px;
+  }
   #panel:not(.pr) #ctl { display: contents; }
-  #panel:not(.pr) { grid-template-columns: repeat(3, auto) 1fr auto auto; }
-  #panel:not(.pr) #dots { grid-area: 1 / 1 / 2 / -1; justify-content: safe center; gap: 2px; margin: 0; }
-  #panel:not(.pr) #ctl #dots button {
-    flex: 0 1 36px;
-    min-width: 25px;
-    height: clamp(28px, 8.7vw, 36px);
-    margin: 0; }
-  #panel:not(.pr) #try { font-size: 13px; padding: 0 5px; justify-self: center; }
-  #panel:not(.pr) #score { display: none; }
-  #panel:not(.pr) :is(#corner, #ctl, #meta) button { width: 36px; min-width: 0; }
-  #panel:not(.pr) #ctl #try { width: auto; }
+  #panel:not(.pr) #dots {
+    grid-area: 1 / 1 / 2 / -1;
+    margin: 0;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #ffffff1c;
+  }
+  #panel:not(.pr) #ctl #try { font-size: 13px; padding-inline: 10px; justify-self: center; }
+}
+@media (max-width: 374px) {
+  #panel:not(.pr) { column-gap: 0; padding-inline: 3px; }
+  #panel:not(.pr) #ctl #try { font-size: 12px; padding-inline: 7px; }
 }
 @media (max-height: 430px) {
-  #panel:not(.pr) { padding-block: 2px; }
-  #panel:not(.pr) #dots button { height: 26px; width: 32px; min-width: 32px; border-radius: 12px; }
+  #panel:not(.pr) { padding-block: 2px; --step: 28px; }
 }
 /* A tall viewport leaves a generous band above the sets. Place the board near the action. */
 @container (aspect-ratio < 1) {
@@ -90,13 +148,4 @@
 @container (width >= 660px) {
   #stage .tf-rows:has(tr:nth-child(4)) { display: grid; grid-template-columns: repeat(2, auto); gap: 2px 12px; }
   #stage .tf-rows:has(tr:nth-child(4)) tr { display: grid; place-items: center; }
-}
-/* Draw the transport glyphs consistently on devices that substitute emoji. */
-#panel:not(.pr) #play { font-size: 0; display: grid; place-items: center; }
-#play::before { content: ""; width: 13px; height: 15px; background: currentColor; clip-path: polygon(0 0, 35% 0, 35% 100%, 65% 100%, 65% 0, 100% 0, 100% 100%, 0 100%); }
-#play[data-paused]::before { clip-path: polygon(8% 0, 100% 50%, 8% 100%); }
-@media (max-width: 355px) {
-  #panel:not(.pr) { gap: 0; padding-inline: 2px; }
-  #panel:not(.pr) #ctl #try { font-size: 12px; white-space: nowrap; }
-  #panel:not(.pr) #ctl :is(#prev, #next), #panel:not(.pr) #meta #fbBtn { width: 32px; }
 }

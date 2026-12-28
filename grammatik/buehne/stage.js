@@ -9,8 +9,8 @@
    Like every lesson scene, nothing here holds lesson text: the chapter's lines come from its private lines file
    (?local, from the git-ignored .local/scenes/<chapter>/) or, embedded, from the lesson page. */
 
-import { createFiguren, makeRive } from './figuren.js?v=19';
-import { createTon } from './ton.js?v=2';
+import { createFiguren, makeRive } from './figuren.js?v=20';
+import { createTon, recordingOrder } from './ton.js?v=3';
 import { feedbackPosition, readFeedbackPosition } from './feedback-position.mjs';
 
 const qs = new URLSearchParams(location.search);
@@ -138,7 +138,7 @@ export function actButtons(root, scenes, { label, jump, reduced = false }) {
 /* create the stage
    set: the drawn place ({ V, size, setCam, foot, draw })
    priv: the private folder for ?local (e.g. '../../.local/scenes/k05/'), tag: the cue tag when embedded ('k05')
-   keys: the figures this chapter uses, in loading order (the first is waited for before the start buttons)
+   keys: this chapter's figures, in loading order (the first is the fallback for pages without acts)
    clothes: { figure: file } (since k415) the same figure dressed for this film; its own .riv, with the same artboard and actions
    onCast(keys): put the figures that always live in the set in their places (called at every scene start) */
 export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75, minW = 3.6, roomy = false, edge = 0, clothes = {}, corner = false, sprites = {} }) {
@@ -197,9 +197,14 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
   // the voices (ton.js): a line that has a recording is heard, or the film stops and offers to turn the sound on
   const ton = createTon({ box: $('stage'), text: { msg: T('noSound'), on: T('soundGo'), without: T('soundNo') }, paused: () => S.paused, setPaused: (p) => setPaused(p),
     muted: () => S.muted, mute: () => $('sound').click(), session: tag !== 'speak' });
-  function preloadAudio(ids) {
-    for (const id of ids) { const ln = S.lines.lines[id]; const u = ln && audioUrl(ln); if (u) S.audio.set(id, u); }
-    (async () => { for (const u of new Set(S.audio.values())) { try { await (await fetch(u, { priority: 'low' })).arrayBuffer(); } catch (e) { /* later */ } } })();
+  let order = [], cursor = 0;
+  function preloadAudio(lines) {
+    for (const [id, line] of Object.entries(lines.lines)) {
+      const url = audioUrl(line);
+      if (url) S.audio.set(id, url);
+    }
+    order = recordingOrder(lines.acts, S.audio);
+    ton.prepare(S.audio.get(order[0]));
   }
 
   /* ---------- clock, waits, tweens ---------- */
@@ -417,6 +422,10 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
     const startVoice = async (offset = 0) => {
       stopAudio();
       const active = await ton.play(clips, { live: () => live(gen), resumed: () => until(() => true, gen), offset });
+      if (S.mode === 'watch' && !S.muted) {
+        const index = order.indexOf(id0, cursor);
+        if (index >= 0) { cursor = index + 1; ton.prepare(S.audio.get(order[cursor])); }
+      }
       return active[0] || null;
     };
     if (!replay && voiced) player = await startVoice();
@@ -469,6 +478,9 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
   async function watch(from = 0, feedbackTarget = null) {
     abortAll(); for (const h of resetHooks) h('watch'); S.mode = 'watch'; setPaused(false); const gen = S.gen;
     seek = feedbackTarget; S.feedbackSeeking = !!seek;
+    cursor = 0;
+    order = recordingOrder(S.lines.acts?.slice(from), S.audio);
+    if (!seek && !S.muted) ton.prepare(S.audio.get(order[0]));
     try {
       for (let i = from; i < S.scenes.length; i++) {
         S.scene = i; markDot(); for (const h of resetHooks) h('scene'); S.cutAt = S.t;
@@ -623,12 +635,17 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
     return (async () => {
       let lines = given || null; if (!lines) try { lines = await loadLines(); } catch (e) { lines = null; }
       if (!lines) { $('load').textContent = EMBED ? T('signin') : T('none'); return false; }
-      S.lines = lines; preloadAudio(Object.keys(lines.lines));
+      S.lines = lines; preloadAudio(lines);
       if (typeof scenes === 'function') { S.scenes = scenes(lines); dots(); }
       // the tab's title: the version's own title; the grammar topic after " – " stays as the page writes it
       const title = lines.title || (lines.start && lines.start.title); if (title) { const i = document.title.indexOf(' – '); document.title = title + (i >= 0 ? document.title.slice(i) : ''); }
       if (lines.start) { const h = document.querySelector('#start h2'), p = document.querySelector('#start p'); if (h && lines.start.title) h.textContent = lines.start.title; if (p && lines.start.text) p.textContent = lines.start.text; }
-      await figuren.wait([keys[0]]);
+      // Keep the loading indicator up until the opening cast can actually be
+      // drawn. Otherwise the first tap appears to do nothing while need() waits.
+      const first = lines.acts?.[0];
+      const opening = [...(first?.cast || []), ...(first?.need || [])].filter(k => A[k]);
+      if (opening.length) await need(...opening);
+      else await figuren.wait([keys[0]]);
       $('goWatch').disabled = false; $('goTry').disabled = false; $('load').textContent = '';
       const go = (fn) => { ton.unlock(); $('start').style.display = 'none'; fn(); };
       $('goWatch').onclick = () => go(() => watch(0)); $('goTry').onclick = () => go(() => practise());

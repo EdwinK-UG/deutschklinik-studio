@@ -5,8 +5,8 @@
    Mobile first: the picture keeps a fixed shape (4:3 on phones) and the words sit below it, not over it; only the
    characters a scene needs are loaded first, the rest while Elisa speaks. */
 import { createVillage, PLACES, BRIDGE } from './village.js?v=1';
-import { createFiguren, makeRive } from '../buehne/figuren.js?v=10';
-import { createTon } from '../buehne/ton.js?v=1';
+import { createFiguren, makeRive } from '../buehne/figuren.js?v=20';
+import { createTon } from '../buehne/ton.js?v=3';
 
 const $ = (id) => document.getElementById(id);
 const qs = new URLSearchParams(location.search);

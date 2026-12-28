@@ -9,8 +9,8 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const TEXT = { msg: 'not loading', again: 'try again', loading: 'loading' };
 
 function setup({ fetch = async () => ({ ok: true, arrayBuffer: async () => new ArrayBuffer(8) }), engine = async () => ({ lib: true }), pauses = [5, 5], slow = 1000 } = {}) {
-  const dom = new JSDOM('<div id="stage"></div>'), w = dom.window, calls = [];
-  const context = vm.createContext({ window: w, document: w.document, addEventListener: w.addEventListener.bind(w), console: { warn() {} }, setTimeout, clearTimeout,
+  const dom = new JSDOM('<div id="stage"></div>', { url: 'https://local.test/grammatik/a1/index.html' }), w = dom.window, calls = [];
+  const context = vm.createContext({ window: w, URL, document: w.document, addEventListener: w.addEventListener.bind(w), console: { warn() {} }, setTimeout, clearTimeout,
     fetch: (src, o) => { calls.push({ src, o }); return fetch(src, calls.length, o); } });
   const M = vm.runInContext(read('grammatik/buehne/figuren.js').replace(/export /g, '') + ';({ createJob, createFiguren, loadEngine, makeRive, HOSTS })', context);
   const box = w.document.getElementById('stage');
@@ -93,10 +93,41 @@ test('the engine: each try is a fresh copy, the servers take turns, and wasm fai
     t.w.rive = { n, RuntimeLoader: { setWasmUrl: (u) => wasm.push(u), awaitInstance: () => new Promise(answer || results[0]) } };
     s.dispatchEvent(new t.w.Event(event)); return { src, p };
   };
-  const a = await run(0, 'load'); assert.equal((await a.p).n, 0); assert.equal(a.src, t.M.HOSTS[0] + 'rive.js'); assert.deepEqual(wasm, [], 'the first try is Rive\'s own');
-  const b = await run(1, 'load'); assert.equal((await b.p).n, 1); assert.equal(b.src, t.M.HOSTS[1] + 'rive.js'); assert.deepEqual(wasm, [t.M.HOSTS[0] + 'rive.wasm']);
-  await assert.rejects((await run(2, 'error')).p); await assert.rejects((await run(2, 'load', results[1])).p, /wasm/);
-  assert.ok(t.M.HOSTS.every((h) => h.endsWith('/@rive-app/canvas@2.49.0/')), 'both servers: the pinned version');
+  for (const [i, host] of t.M.HOSTS.entries()) {
+    const result = await run(i, 'load');
+    assert.equal((await result.p).n, i);
+    assert.equal(result.src, new URL(host + 'rive.js', doc.baseURI).href);
+    assert.equal(wasm[i], new URL(host + 'rive.wasm', doc.baseURI).href);
+  }
+  assert.equal(new URL(wasm[0]).origin, t.w.location.origin, 'the site already has a matched pair');
+  assert.ok(t.M.HOSTS.slice(1).every(h => h.endsWith('/@rive-app/canvas@2.49.0/')));
+  await assert.rejects((await run(2, 'error')).p);
+  await assert.rejects((await run(2, 'load', results[1])).p, /wasm/);
+});
+
+test('a mirror can finish a stuck first attempt without a tap', async () => {
+  const { M } = setup();
+  const attempts = [];
+  const job = M.createJob(n => new Promise(ok => attempts.push(ok)), undefined, { slow: 120, fallbackAfter: 10 });
+  const first = job.run();
+  await sleep(45);
+  assert.equal(attempts.length, 2);
+  attempts[1]('mirror');
+  assert.equal(await job.ready, 'mirror');
+  attempts[0]('late');
+  await first;
+  assert.equal(job.value, 'mirror');
+});
+
+test('cast files download during engine startup, but drawing waits for it', async () => {
+  let start, draws = 0;
+  const t = setup({ engine: () => new Promise(ok => { start = ok; }) });
+  const ready = t.F.add('liv', 'liv.riv', async () => ++draws);
+  assert.equal(t.calls.length, 1);
+  await sleep(5);
+  assert.equal(draws, 0);
+  start('engine');
+  assert.equal(await ready, 1);
 });
 
 test('a figure that cannot be drawn is cleaned up and reported, never taken as loaded', async () => {
@@ -112,8 +143,9 @@ test('both players use the shared loader, wait for it, and the pages preload the
     assert.match(src, /figuren\.add\(key, (?:clothes\[key\] \|\| )?RIV_DIR/, f); assert.match(src, /await figuren\.wait\(/, f);
     assert.doesNotMatch(src, /createElement\('script'\)|riveReady|window\.rive/, f + ': no loader of its own');
   }
+  assert.match(stage, /if \(opening.length\) await need\(\.\.\.opening\)/);
   assert.match(stage, /await figuren\.wait\(\[keys\[0\]\]\);\n\s*\$\('goWatch'\)\.disabled = false/, 'the start buttons wait too');
   assert.match(stage, /await figuren\.wait\(ks, check\); while \(ks\.some\(\(k\) => !A\[k\]\.clean\)\)/);
   const { HOSTS } = setup().M;
-  for (const p of ['klammer', 'jagd', 'angaben', 'sprechen', 'dorf']) assert.ok(read(`grammatik/${p}/index.html`).includes(`href="${HOSTS[0]}rive.js" as="script" crossorigin`), p);
+  for (const p of ['a1', 'a2', 'b1', 'klammer', 'jagd', 'angaben', 'sprechen', 'dorf']) assert.ok(read(`grammatik/${p}/index.html`).includes(`href="${HOSTS[0]}rive.js" as="script" crossorigin`), p);
 });

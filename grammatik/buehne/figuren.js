@@ -5,18 +5,17 @@
    (a download that hangs reports nothing), and the film is waiting for it, a small box says so and offers to try again.
    A slow download is never thrown away: whichever try finishes first counts, and then the film goes on by itself.
 
-   Every try at the engine loads rive.js afresh, so it starts from a clean state (after a failure Rive keeps using its
-   fallback wasm, and while a download hangs it never starts another). The tries take turns between the two servers Rive
-   uses anyway; both hold the same files of the pinned version. The first try is exactly Rive's own way. */
+   Use the site's existing Rive JS + WASM pair first. On failure, load a fresh copy from one of the two
+   mirrors of the original player version. Never mix a script with another version's WASM. */
 
 const VERSION = '@rive-app/canvas@2.49.0/';
-export const HOSTS = ['https://cdn.jsdelivr.net/npm/' + VERSION, 'https://unpkg.com/' + VERSION];
+export const HOSTS = ['../interaktive-fotos/', 'https://cdn.jsdelivr.net/npm/' + VERSION, 'https://unpkg.com/' + VERSION];
 export const PAUSES = [1000, 2500, 5000];        // before the 2nd, 3rd and 4th try (milliseconds)
-export const SLOW = 40000;                       // still not there: say so (the download goes on)
+export const SLOW = 15000;                       // still not there: say so (the download goes on)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // One thing to load. attempt(n) makes the n-th try. ready resolves once, when a try succeeds, and never rejects.
-export function createJob(attempt, changed = () => {}, { pauses = PAUSES, slow = SLOW } = {}) {
+export function createJob(attempt, changed = () => {}, { pauses = PAUSES, slow = SLOW, fallbackAfter = 0 } = {}) {
   let round = 0, n = 0, ok;
   const job = { done: false, stuck: false, told: false, value: null, ready: new Promise((r) => { ok = r; }), run };
   const stuck = () => { job.stuck = job.told = true; changed(); };
@@ -25,6 +24,10 @@ export function createJob(attempt, changed = () => {}, { pauses = PAUSES, slow =
     const mine = ++round, current = () => !job.done && mine === round;
     job.stuck = false; changed();
     const timer = setTimeout(() => { if (current()) stuck(); }, slow);
+    // If the first server never answers, try the mirror too. A late success still wins.
+    const fallback = fallbackAfter && n === 0 && setTimeout(() => {
+      if (current() && n === 1) run();
+    }, fallbackAfter);
     for (let i = 0; current(); i++) {
       try {
         const v = await attempt(n++);
@@ -36,7 +39,7 @@ export function createJob(attempt, changed = () => {}, { pauses = PAUSES, slow =
         await sleep(pauses[i]);
       }
     }
-    clearTimeout(timer);
+    clearTimeout(timer); clearTimeout(fallback);
   }
   return job;
 }
@@ -44,11 +47,15 @@ export function createJob(attempt, changed = () => {}, { pauses = PAUSES, slow =
 // the n-th try at the engine: rive.js and its wasm; resolves with this copy of the library
 export function loadEngine(n) {
   return new Promise((ok, bad) => {
-    const s = document.createElement('script'); s.src = HOSTS[n % 2] + 'rive.js'; s.crossOrigin = 'anonymous';
-    s.onload = () => {
+    const host = HOSTS[n % HOSTS.length];
+    const s = document.createElement('script'); s.src = host + 'rive.js'; s.crossOrigin = 'anonymous';
+    s.onload = async () => {
       const lib = window.rive; if (!lib || !lib.RuntimeLoader) { s.remove(); bad(Error('rive.js is incomplete')); return; }
-      if (n % 2) lib.RuntimeLoader.setWasmUrl(HOSTS[0] + 'rive.wasm');     // Rive's own choice is unpkg
-      lib.RuntimeLoader.awaitInstance().then(() => ok(lib), bad);
+      try {
+        lib.RuntimeLoader.setWasmUrl(new URL('rive.wasm', s.src).href);
+        await lib.RuntimeLoader.awaitInstance();
+        ok(lib);
+      } catch (e) { s.remove(); bad(e); }
     };
     s.onerror = () => { s.remove(); bad(Error('rive.js')); };
     document.head.appendChild(s);
@@ -61,7 +68,7 @@ export function loadEngine(n) {
    wait(keys, check): resolves when the engine and these figures are there; check() may throw to stop waiting */
 export function createFiguren({ box, text, engine = loadEngine, pauses = PAUSES, slow = SLOW }) {
   const opt = { pauses, slow }, figs = new Map(), waiting = new Set();
-  const core = createJob(engine, draw, opt);
+  const core = createJob(engine, draw, { ...opt, fallbackAfter: 5000 });
   let el = null, started = false;
 
   function add(key, src, make) {
@@ -69,13 +76,14 @@ export function createFiguren({ box, text, engine = loadEngine, pauses = PAUSES,
     const job = createJob(async (n) => {
       const r = await fetch(src, n ? { cache: 'reload' } : {}); if (!r.ok) throw Error(src + ' ' + r.status);
       const buffer = await r.arrayBuffer();
-      making = making || make(core.value, buffer).catch((e) => { making = null; throw e; });
+      const lib = await core.ready;
+      making = making || make(lib, buffer).catch((e) => { making = null; throw e; });
       return making;
     }, draw, opt);
     job.usesRive = true;
     figs.set(key, job);
     if (!started) { started = true; core.run(); }
-    core.ready.then(() => job.run());
+    job.run();   // Fetch the cast in parallel with the engine. Only drawing needs the runtime.
     return job.ready;
   }
   function addSprite(key, load) {
