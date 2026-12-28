@@ -2005,6 +2005,7 @@ function renderVocabularyStudio(c, anchor) {
   window.loadVocabulary().then(()=>{
     if(!valid())return;
     window.C1_VOCAB.mount(V(),c,{
+      worldCard:weltCard(c),
       practice:panel => mountC1Practice(c, panel, valid),
       pass:PASS,best:id=>best(c.n,id),toast:t=>typeof toast==='function'&&toast(t),say:t=>talk(t),
       record:a=>{if(valid()){record(a);bestCache=null;}},
@@ -2110,7 +2111,7 @@ function vocabClick(t) {
   const pw = vselOn && t.closest('#vkwl [data-vw]'); if (pw) { const w = pw.dataset.vw; vsel.has(w) ? vsel.delete(w) : vsel.add(w); selPaint(); return true; }
   return false;
 }
-/* Interactive worlds use dedicated links and open over the whole screen. */
+/* Interactive worlds open over the whole screen from their chapters or dedicated links. */
 const WELTEN = {
   201: { entry: 'seedorf', src: 'grammatik/seedorf/index.html?v=4029b2b2', bild: 'assets/seedorf/karte.webp', title: 'Willkommen in Seedorf',
     text: ['Gehen Sie durch ein Dorf in Bayern und tippen Sie auf Menschen und Dinge: Alle 50 Wörter passieren vor Ihren Augen, mit Ton. Danach zünden Sie mit zehn Spielen die Laternen für das Dorffest an.',
@@ -2280,6 +2281,7 @@ function renderVocab(c) {
      <p class="vk-src">Übersetzungen und Formen nach <a href="https://de.wiktionary.org" target="_blank" rel="noopener">Wiktionary</a> (CC BY-SA), Beispielsätze von <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> (CC BY 2.0 FR), Aussprache von <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>.</p>
    </section>
    <section class="gr-sec" id="grs-u"><h2><span class="gr-sn">2</span>Übungen</h2>
+     ${weltCard(c)}
      ${practiceLevel(c.n) ? `<details class="vk-practice-fold"><summary>Interaktive Übungen</summary><iframe id="vk-practice" title="Wortschatz üben · ${H(c.title)}" allow="microphone 'self'" style="display:block;width:100%;height:645px;border:0;scroll-margin-top:74px"></iframe></details>` : ''}
      <div class="gr-prog" id="grprog">${progHTML(pr)}</div>
      <p class="sub" style="margin:-.3rem 0 1rem">Bestanden ab ${Math.round(PASS * 100)} % richtigen Antworten. Die Lösung können Sie nach dem ersten Prüfen ansehen.</p>

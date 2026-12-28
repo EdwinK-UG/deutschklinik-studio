@@ -84,6 +84,7 @@
    host.innerHTML=`<article class="vw-studio" lang="de">
     <nav class="vw-back"><a href="#/v">${icon('back')} Wortschatz</a><span>C1 · Wortwelt ${c.n-260}</span></nav>
     <h1 class="vw-chapter-title">${H(c.title)}</h1>
+    ${bridge.worldCard||''}
     <section class="vw-section" id="grs-l" aria-labelledby="vw-word-list-title">
      <h2 id="vw-word-list-title">Wortliste</h2>
      <ul class="vw-word-index">${words.map(e=>`<li><button data-vopen="${H(e.id)}">${H(label(e))}</button><span lang="en">${H(e.en.slice(0,2).join(' · '))}</span></li>`).join('')}</ul>
