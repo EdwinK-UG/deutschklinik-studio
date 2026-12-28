@@ -27,6 +27,115 @@ test('vocabulary levels show a plain word list and keep standard, extra and spea
   }
  }finally{dom.window.close()}
 });
+function vocabFixture(){
+ const exercise={id:'first',type:'type',title:'Wort ergänzen',instr:'Schreiben.',items:[{pre:'',end:'.',ok:['Name']}]};
+ return {n:221,level:'A2',vocab:true,title:'Testthema',
+  words:[{w:'Name',ar:'der',ps:'n',pl:'Namen',en:['name'],ex:[]},{w:'Ort',ar:'der',ps:'n',pl:'Orte',en:['place'],ex:[]},{w:'Straße',ar:'die',ps:'n',pl:'Straßen',en:['street','road','lane'],ex:[]}],
+  wordlist:[{h:'Gruppe A',rows:[['der Name','Ort']]},{h:'Gruppe B',rows:[['Straße']]}],
+  exercises:[exercise,{...exercise,id:'second',more:true,title:'Wiederholen'}]};
+}
+test('known words, bilingual search and card selection stay independent',()=>{
+ const {dom,w}=setup(),q=s=>w.document.querySelector(s);
+ try{
+  let sheet;
+  w.openSheet=html=>sheet=html;
+  w.GRAM._test.render(vocabFixture());
+  const filter=value=>{q('[data-vfilter]').value=value;q('[data-vfilter]').dispatchEvent(new w.Event('input'))};
+  assert.deepEqual([...w.document.querySelectorAll('.pair [data-vw]')].map(el=>el.dataset.vw),['Name','Ort']);
+  const mark=q('button[data-mk="Name"]'),open=mark.nextElementSibling;
+  assert.equal(open.tagName,'BUTTON');
+  assert.equal(open.querySelector('[lang=en]').textContent,'name');
+  assert.match(open.textContent,/der Name, -n/);
+  mark.click();
+  assert.equal(mark.getAttribute('aria-pressed'),'true');
+  assert.equal(sheet,undefined);
+  open.click();
+  assert.match(sheet,/GRAM.voc.play/);
+  filter('LANE');
+  assert.equal(q('.vk-wg').hidden,true);
+  assert.equal(q('[data-vw="Name"]').hidden,true);
+  assert.equal(q('[data-vw="Straße"]').hidden,false);
+  q('[data-vs="1"]').focus();
+  q('[data-vs="1"]').click();
+  assert.equal(w.document.activeElement,q('[data-vsa]'));
+  q('[data-vsa]').click();
+  filter('strasse');
+  assert.equal(q('.vocab-results').textContent,'1 Treffer');
+  assert.equal(q('[data-vw="Straße"] .vk-open').getAttribute('aria-pressed'),'true');
+  assert.equal(open.getAttribute('aria-pressed'),'false');
+  filter('absent');
+  assert.equal(q('.vocab-results').textContent,'Keine Treffer');
+  filter('');
+  assert.equal(q('.vk-wg').hidden,false);
+  assert.equal(q('.vk-seln b').textContent,'1');
+  q('[data-vs="0"]').click();
+  assert.equal(open.hasAttribute('aria-pressed'),false);
+  assert.equal(mark.getAttribute('aria-pressed'),'true');
+ }finally{dom.window.close()}
+});
+test('vocabulary exercise links select one round and section jumps preserve unfinished work',async()=>{
+ const {dom,w}=setup(),q=s=>w.document.querySelector(s);
+ try{
+  w.APP_CONFIG={openAccess:true};
+  w.ACCT.token=async()=>null;
+  w.fetch=async()=>({ok:true,text:async()=>''});
+  const chapter=vocabFixture();
+  chapter.exercises.push({id:'free',type:'free',graded:false,title:'Schreiben',instr:'Schreiben.',items:[{q:'Ein Satz',ph:''}]});
+  w.GRAM.add(chapter);
+  w.history.replaceState(null,'','#/v/221/ue-second');
+  w.GRAM.view('221/ue-second','v');
+  await new Promise(resolve=>setImmediate(resolve));
+  const field=q('#ue-second input');
+  assert.equal(q('#ue-first').hidden,true);
+  assert.equal(q('#ue-second').hidden,false);
+  assert.equal(q('[data-round-select]').value,'1');
+  field.value='Na';
+  q('[data-vjump="grs-l"]').click();
+  assert.equal(w.location.hash,'#/v/221/grs-l');
+  assert.equal(w.document.activeElement,q('#grs-l'));
+  q('[data-vjump="grs-u"]').click();
+  assert.equal(w.location.hash,'#/v/221/grs-u');
+  w.dispatchEvent(new w.Event('scroll'));
+  assert.equal(q('.vocab-nav [aria-current]').dataset.vjump,'grs-u');
+  q('[data-round-step="-1"]').click();
+  assert.equal(q('#ue-second').hidden,true);
+  q('[data-round-step="1"]').click();
+  assert.equal(q('#ue-second input'),field);
+  assert.equal(field.value,'Na');
+  field.value='Name';
+  q('#ue-second [data-act="check"]').click();
+  assert.equal(w.GRAM._test.attempts().at(-1).score,1);
+  assert.equal(q('[data-vjump="grs-u"] span').textContent,'3');
+  assert.match(q('#grprog').textContent,/1 von 2 gewerteten Übungen bestanden/);
+ }finally{dom.window.close()}
+});
+test('C1 shares the chapter links and search while retaining source order and exercise deep links',async()=>{
+ const {dom,w}=setup(),q=s=>w.document.querySelector(s);
+ try{
+  w.APP_CONFIG={openAccess:true};
+  w.loadVocabulary=async()=>{};
+  w.eval(fs.readFileSync('grammatik/vocabulary.js','utf8'));
+  const words=['A','B','A'].map((group,i)=>({id:'word-'+i,term:'Eintrag '+i,group,en:['entry '+i]}));
+  const exercises=['a','b'].map(id=>({id,title:id,wordIds:words.map(x=>x.id)}));
+  w.GRAM._test.render({n:262,level:'C1',vocab:true,vocabularyVersion:2,title:'Test',words,exercises},'ue-b');
+  await Promise.resolve();
+  assert.equal(q('[data-vexercise]').value,'b');
+  assert.deepEqual([...w.document.querySelectorAll('.vk-wg h3')].map(h=>h.textContent),['A','B','A']);
+  assert.deepEqual([...w.document.querySelectorAll('.vocab-nav a')].map(a=>a.hash),['#/v/262/grs-l','#/v/262/grs-u']);
+  q('[data-vjump="grs-l"]').click();
+  assert.equal(w.document.activeElement,q('#grs-l'));
+  q('[data-vfilter]').value='Entry 2';
+  q('[data-vfilter]').dispatchEvent(new w.Event('input'));
+  assert.equal(q('.vk-we:not([hidden]) [data-vopen]').dataset.vopen,'word-2');
+  q('[data-vjump="grs-u"]').click();
+  assert.equal(w.document.activeElement,q('#grs-u'));
+  assert.equal(q('[data-vexercise]').value,'b');
+  q('[data-vact="learn"]').click();
+  q('[data-vact="leave-round"]').click();
+  assert.equal(w.document.activeElement,q('#grs-u'));
+  assert.equal(q('.vocab-nav [aria-current]').dataset.vjump,'grs-u');
+ }finally{dom.window.close()}
+});
 test('Haus Linde returns to C1 Alltag and stays absent from the other C1 chapters',async()=>{
  const {dom,w}=setup();
  try{
