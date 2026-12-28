@@ -48,7 +48,9 @@ function helpFor(n, source) {
   helped++;
   return out;
 }
-for (const { n, level } of context.window.GRAM.chapters()) {
+for (const { n, level, vocab } of context.window.GRAM.chapters()) {
+  // The open B2 vocabulary player uses original Wortlabor assets, not a private lesson.
+  if (vocab && level === "B2") continue;
   const bytes = fs.readFileSync(path.join(directory, "k" + n + ".js"));
   let source = bytes.toString("utf8");
   const file = visuals && path.join(visuals, "k" + n + ".visual.json");

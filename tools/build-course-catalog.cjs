@@ -15,7 +15,9 @@ vm.runInContext(read("grammatik/grammatik.js"), context);
 context.GRAM = context.window.GRAM;
 const directory = process.env.LESSON_SOURCE_DIR || path.join(root, ".local/lessons");
 const privateSources = fs.existsSync(directory);
-if (!privateSources && (!process.argv.includes("--check") || process.argv.includes("--require-private")))
+// --practice-only reuses the checked-in metadata for all protected lessons.
+const practiceOnly = process.argv.includes("--practice-only") && !process.argv.includes("--require-private");
+if (!privateSources && !practiceOnly && (!process.argv.includes("--check") || process.argv.includes("--require-private")))
   throw Error("Restore private lessons to .local/lessons or set LESSON_SOURCE_DIR first.");
 if (privateSources) {
   for (const f of fs.readdirSync(directory).filter((f) => /^k\d+\.js$/.test(f)))
@@ -26,7 +28,8 @@ if (privateSources) {
 const metadata = {},
   counts = {};
 for (const { n, level, vocab, ref } of context.GRAM.chapters()) {
-  const ch = privateSources ? context.GRAM._test.CH[n] : { n, exercises: (context.catalog[n] || []).map(([id, title, flags]) => ({ id, title, more: !!(flags & 1), graded: !(flags & 2) })) };
+  const practice = vocab && level === "B2";
+  const ch = practice ? context.GRAM._test.b2Topic(JSON.parse(read("grammatik/wortlabor/b2/sets/" + n + ".json"))) : privateSources ? context.GRAM._test.CH[n] : { n, exercises: (context.catalog[n] || []).map(([id, title, flags]) => ({ id, title, more: !!(flags & 1), graded: !(flags & 2) })) };
   assert.equal(ch?.n, n, "missing private lesson " + n);
   assert.ok(ch.exercises.length, "missing exercises in " + n);
   for (const x of ch.exercises) {
@@ -50,7 +53,8 @@ for (const { n, level, vocab, ref } of context.GRAM.chapters()) {
 }
 assert.equal(
   Object.keys(metadata).length,
-  Object.keys(privateSources ? context.GRAM._test.CH : context.catalog).length,
+  new Set([...Object.keys(privateSources ? context.GRAM._test.CH : context.catalog),
+    ...context.GRAM.chapters().filter(c => c.vocab && c.level === "B2").map(c => String(c.n))]).size,
 );
 const outputs = {
   "grammatik/catalog.js":
