@@ -43,3 +43,23 @@ test('the revision document keeps feedback under its exact animation and quotes 
   assert.equal(target.get('lang'), 'en');
   assert.equal(JSON.parse(target.get('seek')).cueMs,450);
 });
+
+test('A1 cues reuse private examples and respect existing character direction', async () => {
+  const { stageLesson } = await import('../grammatik/a1/player.js');
+  const scene = {
+    world: 'cinema',
+    lines: {
+      e05: { text: '{de:One.} Next {de:Two.} Then {de:Three.}' },
+      e08: { text: '{de:Example.}' },
+      l03: { who: 'lena' }, l08: { who: 'lena' },
+    },
+    boards: { e08: { title: 'Existing' } },
+    acts: [{ cast: ['lena'], beats: [[{ say: 'l03' }], [{ walk: { lena: 1 } }, { say: 'l08' }]] }],
+  };
+  stageLesson(scene);
+  stageLesson(scene);
+  assert.deepEqual(scene.boards.e05.items[0].rows.map(r => r.at), ['One.', 'Two.', 'Three.']);
+  assert.deepEqual(scene.boards.e08, { title: 'Existing' });
+  assert.deepEqual(scene.acts[0].beats[0], [{ trig: { lena: 'point' } }, { say: 'l03' }]);
+  assert.equal(scene.acts[0].beats[1].length, 2);
+});
