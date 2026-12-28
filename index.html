@@ -609,7 +609,7 @@ function loadGram(){
     if(!window.GRAM_ART)await scriptFile('grammatik/illustrations.js?v=990e867b0dec');
     // Illustrations stay static. Authored films opt in per private lesson;
     // the old picture-type motion wrapper is retained only in its review prototype.
-    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=80bfc73ac462');
+    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=75d0d6765556');
   })().catch(e=>{gramP=null;throw e});
   return gramP;
 }
@@ -620,12 +620,12 @@ function loadVocabulary(){
     await new Promise((resolve,reject)=>{
       let link=document.querySelector('link[data-c1-vocabulary]');
       if(link?.sheet){resolve();return}
-      if(!link){link=document.createElement('link');link.rel='stylesheet';link.href='grammatik/vocabulary.css?v=ff121a8b1127';link.dataset.c1Vocabulary='1'}
+      if(!link){link=document.createElement('link');link.rel='stylesheet';link.href='grammatik/vocabulary.css?v=4242338b8ba2';link.dataset.c1Vocabulary='1'}
       link.onload=resolve;link.onerror=()=>{link.remove();reject(new Error('Vocabulary stylesheet unavailable'))};
       if(!link.isConnected)document.head.appendChild(link);
     });
     if(!window.C1_ART)await scriptFile('grammatik/vocabulary-art.js?v=78e66bc4822b');
-    if(!window.C1_VOCAB)await scriptFile('grammatik/vocabulary.js?v=163e389438e2');
+    if(!window.C1_VOCAB)await scriptFile('grammatik/vocabulary.js?v=67f04348fab1');
   })().catch(e=>{vocabularyP=null;throw e});
   return vocabularyP;
 }

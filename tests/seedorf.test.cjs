@@ -4,7 +4,7 @@ const { test } = require('node:test'), assert = require('node:assert/strict'), f
 const ROOT = path.join(__dirname, '..'), DIR = path.join(ROOT, 'grammatik', 'seedorf'), read = (f) => fs.readFileSync(path.join(DIR, f), 'utf8');
 const app = fs.readFileSync(path.join(ROOT, 'grammatik', 'grammatik.js'), 'utf8'), code = fs.readdirSync(DIR).filter((f) => f.endsWith('.js'));
 
-test('the topic opens the world from a card, in a frame that the ✕, Escape and the browser\'s back close', () => {
+test('dedicated world links open a frame that the ✕, Escape and the browser\'s back close', () => {
   const block = /const WELTEN = \{[\s\S]*?\n\};/.exec(app)[0], W = Function(block + ' return WELTEN;')();
   for (const [n, w] of Object.entries(W)) {
     assert.ok(new RegExp(`\\[${n}, '`).test(app), n + ' is a topic');
@@ -21,6 +21,9 @@ test('the topic opens the world from a card, in a frame that the ✕, Escape and
   const card = /const weltCard = [\s\S]*?\n(?=async function openWelt)/.exec(app)[0];
   const renderCard = Function('en', 'H', 'icn', block + card + 'return weltCard;')(() => false, s => s, () => '');
   assert.match(renderCard({ n: 261 }), /data-welt="261">\s*Haus Linde betreten/);
+  assert.equal(W[261].entry, 'haus-linde');
+  assert.equal(W[201].entry, 'seedorf');
+  assert.match(app, /world && new URLSearchParams\(location\.search\).has\(world\.entry\)/);
   assert.match(app, /\$\{weltCard\(c\)\}/); assert.match(app, /closest\('\[data-welt\]'\)/); assert.match(app, /addEventListener\('hashchange', close\)/);
   assert.match(read('start.js'), /werkstatt-close/); assert.match(read('index.html'), /id="zurueck"/);
 });

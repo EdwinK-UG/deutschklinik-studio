@@ -529,6 +529,9 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 /* Wortschatz */
 .vk-feat .th{background:var(--cream)}
 .vk-n{font-family:Inter,sans-serif;font-size:.8rem;color:var(--mut);font-weight:600;margin-left:.3rem}
+.vk-practice-fold{margin:1rem 0;border:1px solid var(--line);border-radius:.7rem;padding:.6rem .85rem;min-width:0}
+.vk-practice-fold>summary{cursor:pointer;font-size:.9rem;font-weight:600}
+.vk-practice-fold[open]>summary{margin-bottom:.6rem}
 .vk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.6rem,1fr));gap:.7rem}
 .vk-card{display:flex;flex-direction:column;align-items:stretch;text-align:left;gap:.12rem;padding:.55rem .6rem .65rem;border:1px solid var(--line);border-radius:1rem;background:var(--card);color:var(--fg);cursor:pointer;font:inherit;position:relative;transition:transform .15s,box-shadow .15s}
 .vk-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
@@ -1225,10 +1228,10 @@ function chapterSummary(n) {
 }
 function contents(n) {
   const c = chapterSummary(n); if (!c) return `<p class="gr-clw">Inhalt wird geladen …</p>`;
-  const h = hashOf(n), parts = c.vocab ? [['grs-l', 'Wortliste', 'list'], ['grs-t', 'Tipps', 'lightbulb']] : [['grs-v', 'Verstehen', 'lightbulb'], ['grs-b', 'Beispiele', 'quote']];
+  const h = hashOf(n), parts = c.vocab ? [['grs-l', 'Wortliste', 'list'], ['grs-u', 'Übungen', 'pencil']] : [['grs-v', 'Verstehen', 'lightbulb'], ['grs-b', 'Beispiele', 'quote']];
   const ex = c.exercises.map(x => { const b = best(n, x.id), ok = b && b.score / b.total >= PASS;
     return `<a href="${h}/ue-${x.id}"><span class="k">${exLabel(c, x)}</span><span class="t">${H(x.title)}</span>${x.graded === false ? '<span class="pc">ohne Note</span>' : ok ? `<span class="ok">${icn('circle-check')}</span>` : b ? `<span class="pc">${pct(b.score, b.total)} %</span>` : ''}</a>`; }).join('');
-  return `<div class="gr-cl">${parts.map(p => `<a href="${h}/${p[0]}">${icn(p[2])}<span class="t">${p[1]}</span></a>`).join('')}${ex}<a href="${h}/grs-s">${icn('mic')}<span class="t">Sprechen</span></a></div>`;
+  return `<div class="gr-cl">${parts.map(p => `<a href="${h}/${p[0]}">${icn(p[2])}<span class="t">${p[1]}</span></a>`).join('')}${ex}${c.vocab ? '' : `<a href="${h}/grs-s">${icn('mic')}<span class="t">Sprechen</span></a>`}</div>`;
 }
 function list() {
   const m = mode, F = filt[m], f = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''), q = f(F.q.trim()), st = tocState(), searching = !!q || !!F.lv;
@@ -1881,11 +1884,23 @@ async function openWatch(n, archived=false) {
   window.WATCH.open(c, { art: art ? art.outerHTML : '', draw: scene => window.GRAM_ART.draw(K, scene), number: gNo(c.n), onExercises: () => jump('grs-u') });
 }
 function jump(anchor) {
+  if (cur?.vocab) {
+    if (anchor === 'grs-t') anchor = 'grs-l';
+    if (anchor === 'grs-m') anchor = 'grs-u';
+    if (cur.vocabularyVersion === 2 && anchor?.startsWith('ue-')) {
+      const select = V().querySelector('[data-vexercise]');
+      if (!select) return;
+      const id = anchor.slice(3);
+      if ([...select.options].some(option => option.value === id)) select.value = id;
+      anchor = 'grs-u';
+    }
+  }
   const el = anchor && $(anchor); if (!el) return;
   // chapters that show one training round at a time: switch to the round that holds this exercise first
   const root = el.closest('.gr-ch'), round = el.hidden && root?.querySelector('[data-round-select]');
   if (round) { const i = [...root.querySelectorAll('.gr-ue')].indexOf(el); if (i >= 0) { round.value = String(i); round.onchange?.(); } }
   const sec = el.closest('.gr-sec'); if (sec) sec.classList.remove('closed');
+  if (el.tagName === 'DETAILS') el.open = true;
   const go = () => { const y = el.getBoundingClientRect().top + window.scrollY - 118; window.scrollTo(0, Math.max(0, y)); };
   setTimeout(go, 60); setTimeout(go, 500);
 }
@@ -1910,18 +1925,23 @@ async function chapter(n, anchor) {
     prepareC1(CH[n], audio);
   }
   if (helpLang() !== 'de' && HL()?.eligible(CH[n])) { await loadHelp(CH[n], helpLang()); if (!onCh(n) || !CH[n]) return; }
-  if (cur !== CH[n] || !V().querySelector(CH[n].vocabularyVersion === 2 ? '.vw-studio' : '.gr-ch')) render(CH[n]);
+  if (cur !== CH[n] || !V().querySelector(CH[n].vocabularyVersion === 2 ? '.vw-studio' : '.gr-ch')) render(CH[n], anchor);
   jump(anchor);
   notePlace(n, /^(ue-[\w-]+|grs-[a-z])$/.test(anchor || '') ? anchor : null);
   pull().then(() => { if (cur === CH[n] && onCh(n)) { refreshBadges(); sync(); } });
 }
-function render(c) {
+function render(c, anchor) {
   lessonFilm?.dispose();lessonFilm=null;
   window.C1_VOCAB?.leave();
   cur = c; curView = c;
   const helpOn = !!HL()?.eligible(c), hl = helpOn ? helpLang() : 'de', hmap = hl === 'de' ? null : helpMaps.get(c.n + ':' + hl);
   uiLang = hl;
-  if (c.vocabularyVersion === 2) { renderVocabularyStudio(c); return; }
+  const world = c.vocab && WELTEN[c.n];
+  if (world && new URLSearchParams(location.search).has(world.entry)) {
+    V().innerHTML = `<div class="row"><a class="btn sm" href="./${hashOf(c.n)}">${icn('arrow-left')} Wortliste und Übungen</a></div>${weltCard(c)}`;
+    icons(); return;
+  }
+  if (c.vocabularyVersion === 2) { renderVocabularyStudio(c, anchor); return; }
   if (c.vocab) { renderVocab(c); return; }
   for (const x of c.exercises) if (x.gen) x.items = x.gen();
   if (c.speak && c.speak.gen) c.speak.items = c.speak.gen(); const info = chInfo(c.n), pr = chapterProgress(c);
@@ -1978,31 +1998,19 @@ function progHTML(pr) {
 }
 
 /* ---------- Wortschatz topics: word cards, dictionary sheet (DE/EN), forms, examples ---------- */
-function renderVocabularyStudio(c) {
+function renderVocabularyStudio(c, anchor) {
   const epoch=lessonEpoch, user=acct()?.id;
   const valid=()=>cur===c && epoch===lessonEpoch && acct()?.id===user && allowed(c.n);
   V().innerHTML='<div class="loading"><div class="spin"></div>Wortwelt wird geöffnet …</div>';
   window.loadVocabulary().then(()=>{
     if(!valid())return;
-    const view = V(), card = weltCard(c);
-    let host = view;
-    if (card) {
-      view.innerHTML = card;
-      host = document.createElement('div');
-      view.append(host);
-    }
-    window.C1_VOCAB.mount(host,c,{
-      practice:heading => mountC1Practice(c, heading, valid),
+    window.C1_VOCAB.mount(V(),c,{
+      practice:panel => mountC1Practice(c, panel, valid),
       pass:PASS,best:id=>best(c.n,id),toast:t=>typeof toast==='function'&&toast(t),say:t=>talk(t),
       record:a=>{if(valid()){record(a);bestCache=null;}},
-      cards:entries=>{if(valid()&&typeof createVocabularyDeck==='function')return createVocabularyDeck(c,entries)},
-      game:ids=>{
-        if(!valid()||!ids.length)return;
-        const k='gd_gset_solo';let st={};try{st=JSON.parse(localStorage.getItem(k)||'{}')||{}}catch{}
-        Object.assign(st,{src:'gram',id:String(c.n),title:c.title,wordIds:ids,n:Math.min(20,ids.length)});
-        localStorage.setItem(k,JSON.stringify(st));location.hash='#/play/solo';
-      }
+      cards:entries=>{if(valid()&&typeof createVocabularyDeck==='function')return createVocabularyDeck(c,entries)}
     });
+    jump(anchor);
   }).catch(()=>{if(valid())V().innerHTML='<div class="empty"><p>Die Wortwelt konnte nicht geladen werden.</p><button class="btn" onclick="GRAM.refresh()">Erneut versuchen</button></div>'});
 }
 const VPOS = { n: 'Nomen', v: 'Verb', adj: 'Adjektiv', adv: 'Adverb', w: 'Fragewort', intj: 'Gruß', num: 'Zahl', prep: 'Präposition', pron: 'Pronomen', conj: 'Konjunktion' };
@@ -2048,8 +2056,7 @@ function wentry(c, x, kn) {
 }
 function wordList(c) {
   const kn = known(c.n), byW = Object.fromEntries(c.words.map(x => [x.w, x]));
-  return `<div class="vk-wl">${c.wordlist.map(g => `<div class="vk-wg"><h4>${H(g.h)}</h4><div class="vk-wrows">${g.rows.map(r => `<div class="vk-wr${r.length > 1 ? ' pair' : ''}">${r.map(w => (w = byW[w] ? w : w.replace(/^(der|die|das|sich) /, ''), byW[w] ? wentry(c, byW[w], kn) : '')).join('')}</div>`).join('')}</div>
-    ${g.box ? `<div class="vk-box">${g.box.map(t => `<p><span>${t.replace(/\{b:([^}]*)\}/g, '<b>$1</b>')}</span>${sayBtn(t.replace(/\{b:([^}]*)\}/g, '$1'))}</p>`).join('')}</div>` : ''}</div>`).join('')}</div>`;
+  return `<div class="vk-wl">${c.wordlist.map(g => `<div class="vk-wg"><h4>${H(g.h)}</h4><div class="vk-wrows">${g.rows.map(r => `<div class="vk-wr${r.length > 1 ? ' pair' : ''}">${r.map(w => (w = byW[w] ? w : w.replace(/^(der|die|das|sich) /, ''), byW[w] ? wentry(c, byW[w], kn) : '')).join('')}</div>`).join('')}</div></div>`).join('')}</div>`;
 }
 function markBar(c) {
   const kn = known(c.n), n = c.words.filter(x => kn.has(x.w)).length;
@@ -2103,15 +2110,13 @@ function vocabClick(t) {
   const pw = vselOn && t.closest('#vkwl [data-vw]'); if (pw) { const w = pw.dataset.vw; vsel.has(w) ? vsel.delete(w) : vsel.add(w); selPaint(); return true; }
   return false;
 }
-/* A topic's world: a street to walk through, where its words are acted out (grammatik/seedorf/). It opens over the whole
-   screen from a card at the top of the topic; the list, the tips and the exercises below stay as they are. Its words,
-   voices and people come with the topic's private files (film-audio route, the lesson's own rule), like a scene's lines. */
+/* Interactive worlds use dedicated links and open over the whole screen. */
 const WELTEN = {
-  201: { src: 'grammatik/seedorf/index.html?v=4029b2b2', bild: 'assets/seedorf/karte.webp', title: 'Willkommen in Seedorf',
+  201: { entry: 'seedorf', src: 'grammatik/seedorf/index.html?v=4029b2b2', bild: 'assets/seedorf/karte.webp', title: 'Willkommen in Seedorf',
     text: ['Gehen Sie durch ein Dorf in Bayern und tippen Sie auf Menschen und Dinge: Alle 50 Wörter passieren vor Ihren Augen, mit Ton. Danach zünden Sie mit zehn Spielen die Laternen für das Dorffest an.',
       'Walk through a village in Bavaria and tap people and things: all 50 words happen in front of you, with sound. Then ten games light the lanterns for the village party.'],
     btn: ['Ins Dorf gehen', 'Enter the village'], note: ['Beim ersten Mal lädt das Dorf viele Bilder. Am besten geht das im WLAN.', 'The first visit loads many pictures, so Wi-Fi is best.'] },
-  261: { grantPath: '/worlds/alltag', title: 'Alltag im Haus Linde',
+  261: { entry: 'haus-linde', grantPath: '/worlds/alltag', title: 'Alltag im Haus Linde',
     text: ['Entdecken Sie 85 Wörter an 13 Orten und lösen Sie den Fall in zehn Spielen.', 'Explore 85 words in 13 locations and solve the case in ten games.'],
     btn: ['Haus Linde betreten', 'Enter Haus Linde'] },
 };
@@ -2189,11 +2194,11 @@ function c1PracticeAnswers(source, h) {
   answers.delete(h);
   return [...answers];
 }
-async function mountC1Practice(c, heading, valid) {
+async function mountC1Practice(c, panel, valid) {
   // Only the approved live chapter supplies headwords, articles and progress keys.
-  if (!heading || !valid() || practiceLevel(c.n) !== 'c1') return;
+  if (!panel || !valid() || practiceLevel(c.n) !== 'c1') return;
   const version = 'd510a0bcaceb';
-  const current = () => valid() && heading.isConnected && V().contains(heading);
+  const current = () => valid() && panel.isConnected && V().contains(panel);
   try {
     const res = await fetch('grammatik/wortlabor/c1/sets/' + c.n + '.json?v=' + version);
     if (!res.ok) throw Error('Missing C1 practice');
@@ -2223,14 +2228,14 @@ async function mountC1Practice(c, heading, valid) {
       valid: () => frame.isConnected && valid() && V().querySelector('#vk-practice') === frame
     };
     frame.src = 'grammatik/wortlabor/c1/index.html?v=' + version;
-    heading.after(frame);
+    panel.append(frame);
   } catch {
     if (!current()) return;
     const retry = document.createElement('button');
     retry.className = 'vw-button vw-secondary';
     retry.textContent = 'Übungen erneut laden';
-    retry.onclick = () => { retry.remove(); mountC1Practice(c, heading, valid); };
-    heading.after(retry);
+    retry.onclick = () => { retry.remove(); mountC1Practice(c, panel, valid); };
+    panel.append(retry);
   }
 }
 function mountPractice(c) {
@@ -2259,35 +2264,28 @@ function renderVocab(c) {
   vsel = new Set(); vselOn = false;
   for (const x of c.exercises) if (x.gen) x.items = x.gen();
   if (c.speak && c.speak.gen) c.speak.items = c.speak.gen();
-  const pr = chapterProgress(c), main = c.exercises.filter(x => !x.more), more = c.exercises.filter(x => x.more);
+  const pr = chapterProgress(c);
   V().innerHTML = `<div class="row" style="margin-bottom:.6rem"><a class="btn sm" href="#/v">${icn('arrow-left')} Wortschatz</a></div>
   <article lang="de" class="gr-ch vk">
    <div class="gr-hero" style="display:block;margin-bottom:0">
      <div class="vk-chh"><span class="vk-chn">${topicNo(c.n)}</span><div><p class="gr-eyebrow">Wortschatz ${H(c.level)} · Thema ${topicNo(c.n)}</p><h1>${H(c.title)}</h1></div></div>
    </div>
-   ${practiceLevel(c.n) ? `<iframe id="vk-practice" title="Wortschatz üben · ${H(c.title)}" allow="microphone 'self'" style="display:block;width:100%;height:645px;border:0;scroll-margin-top:74px"></iframe>` : ''}
-   <p class="gr-kick">${H(c.kicker)}</p><p class="gr-intro">${rich(c.intro)}</p>
-   <div class="gr-prog" id="grprog">${progHTML(pr)}</div>
-   <p>${fmt(c.hero)} ${sayBtn(c.hero)}</p>
-   <nav class="gr-toc"><a href="#grs-l" data-jump>${icn('list')} Wortliste</a><a href="#grs-t" data-jump>${icn('lightbulb')} Tipps</a><a href="#grs-u" data-jump>${icn('pencil')} Übungen</a><a href="#grs-m" data-jump>${icn('plus')} Mehr üben</a><a href="#grs-s" data-jump>${icn('mic')} Sprechen</a>${secAllBtn()}</nav>
+   <nav class="gr-toc"><a href="#grs-l" data-jump>${icn('list')} Wortliste</a><a href="#grs-u" data-jump>${icn('pencil')} Übungen</a></nav>
    <section class="gr-sec" id="grs-l"><h2><span class="gr-sn">1</span>Wortliste <small class="vk-n">${c.words.length} Wörter</small></h2>
      <div class="vk-lhead"><p class="sub">Tippen Sie auf ein Wort: Übersetzung, Formen, Aussprache und Beispielsätze. Mit ${icn('check')} markieren Sie Wörter, die Sie schon kennen. Mit „Wörter auswählen“ machen Sie aus beliebigen Wörtern schnell Lernkarten.</p>
      </div>
      <div class="vk-selbar" id="vksel">${selBar(c)}</div>
      <div id="vkwl">${wordList(c)}</div>
-     ${c.info ? `<div class="vk-info"><span class="lab">Info</span><div>${c.info}</div></div>` : ''}
-     <div class="vk-ask"><b>Welche Wörter kennen Sie? Markieren Sie.</b> Lernen Sie die unbekannten Wörter mit Lernkarten.</div>
-     <div class="vk-markbar" id="vkbar">${markBar(c)}</div></section>
-   <section class="gr-sec" id="grs-t"><h2><span class="gr-sn">2</span>Tipps</h2>${(c.tips || []).map(tp => `<div class="vk-tip"><span class="lab">Tipp</span><p>${rich(tp.t)}</p>${tp.note ? `<span class="vk-hand">${H(tp.note)}</span>` : ''}</div>`).join('')}</section>
-   <section class="gr-sec" id="grs-u"><h2><span class="gr-sn">3</span>Übungen</h2>
+     <div class="vk-markbar" id="vkbar">${markBar(c)}</div>
+     <p class="vk-src">Übersetzungen und Formen nach <a href="https://de.wiktionary.org" target="_blank" rel="noopener">Wiktionary</a> (CC BY-SA), Beispielsätze von <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> (CC BY 2.0 FR), Aussprache von <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>.</p>
+   </section>
+   <section class="gr-sec" id="grs-u"><h2><span class="gr-sn">2</span>Übungen</h2>
+     ${practiceLevel(c.n) ? `<details class="vk-practice-fold"><summary>Interaktive Übungen</summary><iframe id="vk-practice" title="Wortschatz üben · ${H(c.title)}" allow="microphone 'self'" style="display:block;width:100%;height:645px;border:0;scroll-margin-top:74px"></iframe></details>` : ''}
+     <div class="gr-prog" id="grprog">${progHTML(pr)}</div>
      <p class="sub" style="margin:-.3rem 0 1rem">Bestanden ab ${Math.round(PASS * 100)} % richtigen Antworten. Die Lösung können Sie nach dem ersten Prüfen ansehen.</p>
-     ${main.map(x => exHTML(x)).join('')}</section>
-   <section class="gr-sec" id="grs-m"><h2><span class="gr-sn">4</span>Mehr üben</h2>
-     ${weltCard(c)}
-     <div class="gr-play"><span>${icn('gamepad-2')} Die Wörter auch im Spiel üben:</span><button class="btn sm primary" onclick="GRAM.practice('solo')">${icn('user-round')} Allein spielen</button><button class="btn sm" onclick="GRAM.practice('host')">${icn('users')} Live mit Gruppe</button></div>
-     ${more.map(x => exHTML(x)).join('')}</section>
-   <section class="gr-sec" id="grs-s"><h2><span class="gr-sn">5</span>Sprechen</h2>${(c.dialogs || []).map(block).join('')}${speakHTML(c.speak)}</section>
-   <p class="vk-src">Übersetzungen und Formen nach <a href="https://de.wiktionary.org" target="_blank" rel="noopener">Wiktionary</a> (CC BY-SA), Beispielsätze von <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> (CC BY 2.0 FR), Aussprache von <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>. Bilder, Wortliste, Tipps und Übungen: Wörterbuch.</p>
+     ${c.exercises.map(x => exHTML(x)).join('')}
+     ${c.speak?.items?.length ? `<details class="vk-practice-fold" id="grs-s"><summary>Sprechübungen</summary>${(c.dialogs || []).map(block).join('')}${speakHTML(c.speak)}</details>` : ''}
+   </section>
   </article>`;
   mountPractice(c); wire(c); icons();
 }
