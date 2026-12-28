@@ -32,7 +32,7 @@ const groupName = (g) => g.replace(/\s·\s(A1|A2|B1|B2|C1)$/, "").replace(/^(A1|
 
 const SECTIONS = {
   grammatik: { name: "Grammar", de: "Grammatik", kind: "German grammar", levels: ["A1", "A2", "B1", "B2", "C1"], unit: "Chapter" },
-  wortschatz: { name: "Vocabulary", de: "Wortschatz", kind: "German vocabulary", levels: ["A1", "A2", "B1", "C1"], unit: "Topic" },
+  wortschatz: { name: "Vocabulary", de: "Wortschatz", kind: "German vocabulary", levels: ["A1", "A2", "B1", "B2", "C1"], unit: "Topic" },
   listen: { name: "Reference lists", de: "Listen", kind: "German reference list", levels: [], unit: "List" },
 };
 const sectionOf = (c) => (c.ref ? "listen" : c.vocab ? "wortschatz" : "grammatik");

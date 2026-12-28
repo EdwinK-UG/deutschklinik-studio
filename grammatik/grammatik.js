@@ -38,7 +38,20 @@ const GROUPS = [
     [245, 'Freizeit und Kultur', 'Verabredungen, Veranstaltungen, Medien', 'B1'], [246, 'Reisen und Verkehr', 'Unterkünfte, unterwegs', 'B1'],
     [247, 'Gesundheit', 'Alltag, Krankenhaus', 'B1'], [248, 'Umwelt', 'Tiere, Umweltprobleme, Wetter und Klima', 'B1'],
     [249, 'Beruf und Karriere', 'Bewerben, Arbeitsalltag, Rechte', 'B1'], [250, 'Behörden und Institutionen', 'Verwaltung, Bank, Versicherungen', 'B1'] ] },
-  { t: 'Wortschatz B2', ic: 'book-a', h: 340, vocab: true, lv: 'B2', soon: true, ch: [] },
+  { t: 'Wortschatz B2', ic: 'book-a', h: 340, vocab: true, lv: 'B2', ch: [
+    [281, 'Sprache und Kommunikation', 'Sprache im Alltag · Nonverbale Kommunikation', 'B2'],
+    [282, 'Gefühle und Beziehungen', 'Emotionen · Reaktionen und Beziehungen', 'B2'],
+    [283, 'Im In- und Ausland', 'Migration · Kultur und Mentalität', 'B2'],
+    [284, 'Dinge, Sachen, Gegenstände', 'Dinge beschreiben · Der Umgang mit den Dingen', 'B2'],
+    [285, 'Kunst, Musik und Literatur', 'Kunst und Musik · Literatur', 'B2'],
+    [286, 'Geschichte', 'Ereignisse und Epochen · Die Moderne', 'B2'],
+    [287, 'Studium und Arbeit', 'Im Studium · Bei der Arbeit', 'B2'],
+    [288, 'Gesundheit und Pflege', 'Gesundheitliche Probleme · Untersuchungen und Behandlungen', 'B2'],
+    [289, 'Handwerk und Technik', 'Berufe und Tätigkeiten · Technik und Trends', 'B2'],
+    [290, 'Umwelt und Zukunft', 'Nachhaltigkeit · Klima und Zukunft', 'B2'],
+    [291, 'Wissenschaft', 'Vorträge und Diskussionen · Naturwissenschaften', 'B2'],
+    [292, 'Die Gesellschaft', 'Menschenrechte · Gesellschaft beschreiben', 'B2'],
+    [293, 'Behörden und Institutionen', 'Amtsdeutsch · Ihr gutes Recht', 'B2'] ] },
   { t: 'Wortschatz C1', ic: 'book-a', h: 10, vocab: true, lv: 'C1', ch: [
     [261, 'Alltag', 'Tätigkeiten, Gegenstände', 'C1'], [262, 'Eigenschaften und Gefühle', 'Charakter, Empfindungen', 'C1'],
     [263, 'Kommunikation und Medien', 'Gespräche, Presse', 'C1'], [264, 'Landwirtschaft und Ernährung', 'Anbau, Nahrung', 'C1'],
@@ -190,7 +203,7 @@ const GROUPS = [
   {"t":"Nachschlagen und trainieren","ic":"library","h":40,"ref":true,"ch":[[101,"Unregelmäßige Verben","Präteritum, Partizip, haben oder sein – mit Trainer","Liste"],[102,"Verben mit Dativ","helfen, danken, gefallen … – mit Trainer","Liste"],[103,"Verben mit Dativ und Akkusativ","jemandem etwas geben … – mit Trainer","Liste"],[104,"Verben mit Präpositionen","warten auf, denken an … – mit Trainer","Liste"],[106,"Ordinalzahlen und Datum","der erste, am zweiten Mai – mit Trainer","Liste"],[180,"Grammatikbegriffe: Namen aus anderen Büchern","","Liste"],[181,"Satzbau im Überblick: alle Felder auf einen Blick","","Liste"],[182,"Präpositionen nach Fällen geordnet","","Liste"],[183,"Feste Präpositionen: die Liste nach Präpositionen","","Liste"],[184,"Wörter mit fester Präposition: Register von A bis Z","","Liste"],[185,"Besondere Ergänzungen: Dativ, Genitiv und zwei Akkusative","","Liste"],[186,"Stammformen nach Vokalreihen","","Liste"],[187,"Starke und gemischte Verben: alle Stammformen von A bis Z","","Liste"]]}
 ];
 const B2C1_READY = [86,401,87,88,89,90,91,407,408,94,95,410,96,97,412,98,413,99,414,100,415,105,417,418,419,109,110,111,112,113,114,426,116,427,428,429,430,120,431,432,122,123,124,125,126,437,127,128,439,440,130,441,131,443,133,134,445,446,136,137,138,449,139,140,141,142,453,143,144,456,146,457,147,148,149,461,151,152,463,153,464,154,465,155,466,156,467,157,468,158,159,160,471,161,472,162,473,163,164,475,165,166,167,479,169,170,482,483,484,485,486,176,487,488,180,181,182,183,184,185,186,187];   // B2–C1 grammar chapters that are finished
-const READY = Object.fromEntries([...B2C1_READY, ...Array.from({ length: 85 }, (_, i) => i + 1), 101, 102, 103, 104, 106, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273].map(n => [n, 1]));   // chapters that exist so far
+const READY = Object.fromEntries([...B2C1_READY, ...Array.from({ length: 85 }, (_, i) => i + 1), 101, 102, 103, 104, 106, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273].map(n => [n, 1]));   // chapters that exist so far
 const TOTAL = GROUPS.reduce((s, g) => s + (g.ref || g.vocab ? 0 : g.ch.length), 0);
 /* level gating: a learner enrolled at level X sees chapters up to X; no level = everything open */
 const LVS = ['A1', 'A2', 'B1', 'B2', 'C1'];
@@ -198,7 +211,7 @@ const myLevel = () => (window.KONTO && KONTO.level && KONTO.level()) || null;
 const chLevel = n => { for (const g of GROUPS) for (const c of g.ch) if (c[0] === n) return c[3]; return null; };
 const lvOpen = l => !!window.APP_CONFIG?.openAccess || !!(window.KONTO && KONTO.profile() && (LVS.includes(l) ? KONTO.canOpen(l) : KONTO.profile().role !== 'learner' || KONTO.unlocked().length));
 const allowed = n => lvOpen(chLevel(n));
-const topicNo = n => n > 260 ? n - 260 : n > 240 ? n - 240 : n > 220 ? n - 220 : n - 200;
+const topicNo = n => n >= 281 && n <= 293 ? n - 280 : n > 260 ? n - 260 : n > 240 ? n - 240 : n > 220 ? n - 220 : n - 200;
 const en = () => !!(window.KONTO && KONTO.lang && KONTO.lang() === 'en');
 /* Explanations in the learner's language (A1–B1 grammar, js/lesson-help.js). The German lesson object is never changed:
    render() draws a translated view of its explanation texts, and the exercises, answers and grading stay the same. */
@@ -538,6 +551,9 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .vk-card::before{content:"";position:absolute;left:.6rem;right:.6rem;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--faint)}
 .vk-card.der::before{background:var(--der)}.vk-card.die::before{background:var(--die)}.vk-card.das::before{background:var(--das)}
 .vk-pic{display:block;aspect-ratio:4/3;border-radius:.7rem;background:var(--cream);overflow:hidden;margin-bottom:.35rem}
+.vk-b2 #vk-practice{scroll-margin-top:var(--vocab-offset)!important;margin-top:.6rem}
+.vk-b2 .vk-wt,.vk-b2 .gr-ib,.vk-b2 .gr-scp,.vk-b2 .gr-mopts,.vk-b2 .gr-gap button,.vk-b2 .gr-hero,.vk-b2 .vk-wg{overflow-wrap:anywhere;min-width:0}
+.vk-b2 .gr-gap button,.vk-b2 .vk-markbar button,.vk-b2 .vk-selbar button{max-width:100%;white-space:normal}
 .vk-qpic img{display:block;width:100%;height:100%;object-fit:cover}
 .vk-pic svg,.vk-shp svg,.vk-qpic svg{display:block;width:100%;height:100%}
 .vk-w{font-family:Fraunces,serif;font-weight:600;font-size:1.08rem;line-height:1.2}
@@ -1355,6 +1371,8 @@ async function progressView(m) {
 
 /* ---------- chapter ---------- */
 let lessonEpoch = 0;
+const b2PracticeVersion = '86f8435d47ae';
+const b2Practice = n => n >= 281 && n <= 293;
 /* Private film visual overlays arrive inside the protected lesson response (appended by tools/build-lesson-bundle.cjs).
    Without one, a film keeps its classic pictures. */
 const filmVisuals = new Map();
@@ -1419,6 +1437,17 @@ async function loadChapter(n) {
   if (lessonLoads.has(n)) return lessonLoads.get(n);
   const current = () => epoch === lessonEpoch && acct()?.id === user?.id && allowed(n);
   const loading = (async () => {
+    // These newly authored open practice sets also supply the native B2 word
+    // list and drills. Do not send account credentials to the static host.
+    if (open && b2Practice(n)) {
+      const response = await fetch('grammatik/wortlabor/b2/sets/' + n + '.json?v=' + b2PracticeVersion, {cache:'no-cache', credentials:'omit'});
+      if (!current()) throw new Error('account changed');
+      if (!response.ok) { delete CH[n]; throw new Error('Practice unavailable'); }
+      const data = await response.json();
+      if (!current()) throw new Error('account changed');
+      if (data.id !== n || !Array.isArray(data.words) || data.words.length < 4) throw new Error('Invalid topic');
+      return CH[n] = b2Topic(data);
+    }
     const token = user ? await ACCT.token() : null;
     if (!current()) throw new Error('account changed');
     const response = await fetch(lessonsUrl() + '?chapter=' + encodeURIComponent(n), {
@@ -1935,8 +1964,8 @@ async function openWatch(n, archived=false) {
 }
 function jump(anchor) {
   if (cur?.vocab) {
-    if (anchor === 'grs-t') anchor = 'grs-l';
-    if (anchor === 'grs-m') anchor = 'grs-u';
+    if (anchor === 'grs-t' && !cur.practiceEntries) anchor = 'grs-l';
+    if (anchor === 'grs-m' && !cur.practiceEntries) anchor = 'grs-u';
     if (cur.vocabularyVersion === 2 && anchor?.startsWith('ue-')) {
       const select = V().querySelector('[data-vexercise]');
       if (!select) return;
@@ -2074,9 +2103,10 @@ function renderVocabularyStudio(c, anchor) {
     jump(anchor);
   }).catch(()=>{if(valid())V().innerHTML='<div class="empty"><p>Die Wortwelt konnte nicht geladen werden.</p><button class="btn" onclick="GRAM.refresh()">Erneut versuchen</button></div>'});
 }
-const VPOS = { n: 'Nomen', v: 'Verb', adj: 'Adjektiv', adv: 'Adverb', w: 'Fragewort', intj: 'Gruß', num: 'Zahl', prep: 'Präposition', pron: 'Pronomen', conj: 'Konjunktion' };
+const VPOS = { expr: 'Wendung', n: 'Nomen', v: 'Verb', adj: 'Adjektiv', adv: 'Adverb', w: 'Fragewort', intj: 'Gruß', num: 'Zahl', prep: 'Präposition', pron: 'Pronomen', conj: 'Konjunktion' };
 const vlabel = x => (x.ar ? x.ar + ' ' : '') + x.w;
 function vsub(x) {
+  if (x.formsText !== undefined) return x.formsText;
   if (x.ps === 'n') return x.pf ? 'nur Plural' : x.sg ? 'nur Singular' : x.pl ? (x.pl === x.w ? 'die ' + x.pl + ' (gleich)' : 'die ' + x.pl) : '';
   if (x.ps === 'v') return 'er/sie ' + x.pres[2];
   if (x.ps === 'adj' && x.comp) return x.comp + ' · ' + x.sup;
@@ -2100,6 +2130,7 @@ function vmark(x, sent) {
 }
 // plural as in a learner's word list: -n, ¨-er, -s, Pl., Sg.
 function plNote(x) {
+  if (x.formsText !== undefined) return '';
   if (x.ps !== 'n') return '';
   if (x.pf) return 'Pl.'; if (x.sg || !x.pl) return 'Sg.'; if (x.pl === x.w) return '-';
   const uml = w => w.replace(/(au|a|o|u)(?=[^aouäöü]*$)/i, m => ({ au: 'äu', a: 'ä', o: 'ö', u: 'ü', Au: 'Äu', A: 'Ä', O: 'Ö', U: 'Ü' })[m] || m);
@@ -2217,6 +2248,7 @@ function selPaint() {
   icons();
 }
 async function deckFrom(c, words, label) {
+  if (c.practiceEntries) return createVocabularyDeck(c, b2Cards(c, words));
   if(typeof requireFeature==='function'&&!requireFeature('cards'))return;
   const user=acct()?.id, hash=location.hash;
   try{if(typeof ensureCore==='function')await ensureCore()}catch{if(typeof toast==='function')toast('Wörterbuch konnte nicht geladen werden. Bitte erneut versuchen.');return}
@@ -2315,9 +2347,99 @@ async function openWelt(n) {
   }
   d.append(f); document.body.append(d); d.showModal(); document.body.style.overflow = 'hidden'; f.focus();
 }
+// New B2 topics are constructed from the learner's Wortlabor set. The full
+// headword is the key, so variants such as der/die Angeklagte stay separate.
+function b2Audio(key) { return 'grammatik/wortlabor/b2/audio/' + key[0] + '/' + key + '.mp3'; }
+function b2Topic(topic) {
+  const {id:n, title, words:items, intro, hero, tips, kicker} = topic;
+  const unmark = s => s.replace(/[\[\]]/g, '');
+  const phrase = w => w.pair.slice(0, 2).join(' ');
+  const group = w => w.group || w.section;
+  const words = items.map(w => ({
+    w:w.h, d:w.ar ? w.w : w.h, ar:w.ar, ps:w.ps, formsText:w.forms, en:[w.en],
+    note:w.note, au:b2Audio(w.clips[0]), ex:[[phrase(w), w.pair[2]], [unmark(w.talk[2]), w.talk[3]]]
+  }));
+  const wordlist = [...new Set(items.map(group))].map(h => {
+    const subset = items.filter(w => group(w) === h);
+    return {h, rows:subset.map(w => [w.h]), box:subset.slice(0, 2).map(w => w.talk[2].replace(/\[([^\]]+)\]/g, '{b:$1}'))};
+  });
+  const draw = (arr, count = 6) => shuffle(arr).slice(0, count);
+  // Match only unique left/right strings, avoiding related terms in the same round.
+  const distinct = (left, right) => {
+    const seen = new Set(), group = [];
+    for (const w of shuffle(items)) {
+      const l = left(w), r = right(w);
+      if (seen.has(l) || seen.has(r) || group.some(v => w.avoid?.includes(items.indexOf(v)))) continue;
+      seen.add(l); seen.add(r); group.push(w);
+      if (group.length === 6) break;
+    }
+    return group.map(w => ({l:left(w), r:right(w)}));
+  };
+  const gap = s => s.replace(/\[([^\]]+)\]/g, '[[$1]]');
+  const answers = w => [...new Set(items.filter(v => v.en === w.en).flatMap(v => [v.h, ...(v.accepted || [])]))];
+  const exercises = [
+    {id:'1', type:'match', title:'Was bedeutet das?', instr:'Ordnen Sie den deutschen Ausdrücken die englischen Bedeutungen zu.',
+      gen:() => distinct(w => w.h, w => w.en)},
+    {id:'2', type:'match', title:'Wortverbindungen', instr:'Welche Wortgruppe passt zur englischen Übersetzung?',
+      gen:() => distinct(phrase, w => w.pair[2])},
+    {id:'3', type:'fill', title:'Die richtige Form', instr:'Ergänzen Sie den Ausdruck in der passenden Form. Achten Sie auf getrennte Verbteile.',
+      gen:() => draw(items.filter(w => w.ps === 'v')).map(w => '(' + w.h + ') ' + gap(w.story[0]))},
+    {id:'4', type:'choice', title:'Zwischen den Zeilen', instr:'Lesen Sie den kurzen Text und wählen Sie die passende Antwort.',
+      gen:() => draw(items.filter(w => !/[()]/.test(w.story.slice(2).join('')))).map(w => unmark(w.story[0]) + ' ' + w.story[1] + ' ((' + w.story.slice(2).join('|') + '))')},
+    {id:'5', type:'fill', title:'Im Gespräch', instr:'Ergänzen Sie die Antwort. Die englische Bedeutung steht in Klammern.',
+      gen:() => draw(items).map(w => '(' + w.en.replace(/[()]/g, '') + ') ' + w.talk[0] + '\n' + gap(w.talk[2]))},
+    {id:'6', type:'type', title:'Auf Deutsch, bitte!', instr:'Schreiben Sie den deutschen Ausdruck aus der Liste. Ergänzen Sie bei Nomen den Artikel, wenn er angegeben ist.',
+      gen:() => draw(items).map(w => ({q:'[' + w.en + ']', pre:'', end:'', ok:answers(w)}))},
+    {id:'m1', more:true, type:'choice', title:'Was passt zur Szene?', instr:'Lesen Sie den Hinweis zum Foto. Wählen Sie den passenden Ausdruck.',
+      gen:() => draw(items).map(w => {
+        const other = draw(items.filter((v,i) => v !== w && !w.avoid?.includes(i)), 2);
+        return '{p:' + w.h + '|' + w.en + '} ' + w.tip + ' ((' + [w,...other].map(v => v.h).join('|') + '))';
+      })},
+    {id:'m2', more:true, type:'match', title:'Mit eigenen Worten', instr:'Ordnen Sie jedem Ausdruck die passende Erklärung aus der Fotoszene zu.',
+      gen:() => distinct(w => w.h, w => w.note)},
+    {id:'m3', more:true, type:'fill', title:'Den Kontext nutzen', instr:'Ergänzen Sie den passenden Ausdruck in der richtigen Form.',
+      gen:() => draw(items.filter(w => w.ps !== 'v')).map(w => '(' + w.en.replace(/[()]/g, '') + ') ' + gap(w.story[0]))},
+    {id:'m4', more:true, type:'type', title:'Den Ausdruck vervollständigen', instr:'Schreiben Sie nur den fehlenden zweiten Teil der Wortverbindung.',
+      gen:() => draw(items).map(w => ({q:'[' + w.pair[2] + ']', pre:w.pair[0], end:'', ok:[w.pair[1]]}))}
+  ];
+  const speak = {intro:'Antworten Sie laut auf die Frage. Verwenden Sie den angegebenen Ausdruck und vergleichen Sie dann mit dem Vorschlag.',
+    gen:() => draw(items, 8).map(w => ({cue:[['n','message-circle',w.talk[0]],['arr'],['d','mic',w.h]], say:unmark(w.talk[2])}))};
+  return {n, level:'B2', group:'Wortschatz B2', vocab:true, title, kicker, intro, hero, tips, words, wordlist,
+    practiceEntries:items, exercises, speak, understand:[], examples:[]};
+}
+function b2Cards(c, keys) {
+  const wanted = new Set(keys);
+  return c.practiceEntries.filter(w => wanted.has(w.h)).map(w => ({
+    version:2, b2:true, id:c.n + '-' + w.clips[0], display:w.h, term:w.ar ? w.w : w.h, article:w.ar, pos:w.ps,
+    variants:w.accepted, en:[w.en], forms:w.forms ? [w.forms] : [], photo:w.photo, by:w.by, audio:w.clips[0],
+    examples:[{de:w.talk[2].replace(/[\[\]]/g,''), en:w.talk[3]}]
+  }));
+}
+function b2Sheet(c, k) {
+  const list = c.practiceEntries, w = list[k];
+  const link = i => {
+    const name = list[(k + i + list.length) % list.length].h;
+    return `<button class="btn sm" data-word="${H(name)}" onclick="GRAM.voc.open(${c.n},this.dataset.word)">${i < 0 ? icn('arrow-left') : ''}${H(name)}${i > 0 ? icn('arrow-right') : ''}</button>`;
+  };
+  const play = (j, label) => `<button class="gr-say sm" aria-label="${H(label)}" onclick="GRAM.voc.b2Play(${c.n},${k},${j},this)">${icn('volume-2')}</button>`;
+  const line = (s, en, j) => `<div class="vk-exr"><div class="de"><span>${H(s).replace(/\[([^\]]+)\]/g,'<mark>$1</mark>')}</span>${play(j,'Anhören')}</div><div class="en" lang="en">${H(en)}</div></div>`;
+  openSheet(`<div class="vk-sh" style="overflow-wrap:anywhere">
+    <div class="vk-shw ${H(w.ar || 'x')}" style="padding-right:2.6rem"><b>${H(w.h)}</b> ${play(0,'Aussprache anhören')}</div>
+    <div class="vk-meta">${H(VPOS[w.ps])} · ${H(w.group || w.section)}</div>
+    ${w.forms ? `<div class="vk-fm">${H(w.forms)}</div>` : ''}
+    <div class="vk-tr"><span class="lab">EN</span><b lang="en">${H(w.en)}</b></div>
+    <img src="grammatik/wortlabor/b2/photos/${Number(w.photo)}.jpeg" alt="${H(w.tip)}" style="width:100%;max-height:225px;object-fit:contain;border-radius:12px">
+    <p class="vk-note">${play(4,'Erklärung anhören')}<span>${H(w.note)}</span></p>
+    <div class="vk-exs">${line(w.pair.slice(0,2).join(' '),w.pair[2],1)}${line(w.talk[0],w.talk[1],2)}${line(w.talk[2],w.talk[3],3)}</div>
+    <div class="vk-shf">${link(-1)}${link(1)}<button class="btn sm primary" onclick="closeSheet()">Fertig</button></div>
+    <p class="vk-cred">Foto von <a href="https://www.pexels.com/photo/${Number(w.photo)}/" target="_blank" rel="noopener">${H(w.by)} · Pexels</a> · Stimme von Piper (Thorsten)</p>
+  </div>`);
+  icons();
+}
+
 // Only the authorised chapter supplies the headwords. The player has its own
 // local completion history and never records a grade in the main course.
-const practiceLevel = n => n >= 201 && n <= 216 ? 'a1' : n >= 221 && n <= 233 ? 'a2' : n >= 241 && n <= 250 ? 'b1' : n >= 261 && n <= 273 ? 'c1' : '';
+const practiceLevel = n => n >= 201 && n <= 216 ? 'a1' : n >= 221 && n <= 233 ? 'a2' : n >= 241 && n <= 250 ? 'b1' : n >= 261 && n <= 273 ? 'c1' : b2Practice(n) ? 'b2' : '';
 function c1PracticeAnswers(source, h) {
   const answers = new Set(source.variants || []);
   if (source.article === 'der/die') answers.add('die ' + source.term.split(' / ').pop());
@@ -2387,6 +2509,7 @@ function mountPractice(c) {
   if (!frame || !practiceLevel(c.n) || practiceLevel(c.n) === 'c1') return;
   frame.practice = {
     id:c.n, title:c.title, viewer:acct()?.id || 'guest',
+    entries:c.practiceEntries,
     words:c.words.map(({w,ps,ar}) => ({w,ps,ar:ar || ''}))
   };
   frame.addEventListener('practice-ready', () => {
@@ -2396,11 +2519,14 @@ function mountPractice(c) {
       if (c.words[i]) el.innerHTML = frame.drawWord(i);
     });
   });
-  frame.src = 'grammatik/wortlabor/' + practiceLevel(c.n) + '/index.html?v=f3e0052504e2';
+  frame.src = 'grammatik/wortlabor/' + practiceLevel(c.n) + '/index.html?v=' + (c.practiceEntries ? b2PracticeVersion : 'f3e0052504e2');
 }
 function practiceImage(c, word) {
   const i = c?.words?.findIndex(w => w.w === word) ?? -1;
   const frame = V().querySelector('#vk-practice');
+  // The chapter HTML is assembled before its iframe is attached.
+  const entry = c?.practiceEntries?.[i];
+  if (entry) return `<img src="grammatik/wortlabor/b2/photos/${Number(entry.photo)}.jpeg" alt="${H(entry.tip)}" decoding="async">`;
   if (i < 0 || !frame) return c?.pic?.(word) || '';
   return frame.drawWord ? frame.drawWord(i) : `<span data-practice-image="${i}">${c.pic?.(word) || ''}</span>`;
 }
@@ -2408,14 +2534,19 @@ function renderVocab(c) {
   vsel = new Set(); vselOn = false;
   for (const x of c.exercises) if (x.gen) x.items = x.gen();
   if (c.speak && c.speak.gen) c.speak.items = c.speak.gen();
+  const player = practiceLevel(c.n) ? `<iframe id="vk-practice" title="Wortschatz üben · ${H(c.title)}" allow="microphone 'self'" style="display:block;width:100%;height:645px;border:0;scroll-margin-top:74px"></iframe>` : '';
   const pr = chapterProgress(c);
-  V().innerHTML = `<article lang="de" class="gr-ch vk vocab-chapter">
+  V().innerHTML = `<article lang="de" class="gr-ch vk vocab-chapter${c.practiceEntries ? ' vk-b2' : ''}">
    ${vocabHeader(c)}
+   ${c.practiceEntries ? player : ''}
    <section id="grs-l" tabindex="-1" aria-label="Wortliste">
      <div class="vocab-tools">${vocabFilter()}<div class="vk-selbar" id="vksel">${selBar(c)}</div></div>
      <div id="vkwl">${wordList(c)}</div>
+     ${c.practiceEntries ? `<details class="vk-practice-fold" id="grs-t"><summary>Tipps</summary><p>${H(c.intro)}</p><p><strong>${H(c.hero)}</strong></p>
+       ${c.tips.map(t=>`<p>${H(t.t)}<br><em>${H(t.note)}</em></p>`).join('')}</details>` : ''}
      <div class="vk-markbar" id="vkbar">${markBar(c)}</div>
-     <details class="vocab-sources"><summary>Quellen</summary><p>Übersetzungen und Formen nach <a href="https://de.wiktionary.org" target="_blank" rel="noopener">Wiktionary</a> (CC BY-SA), Beispielsätze von <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> (CC BY 2.0 FR), Aussprache von <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>.</p></details>
+     ${c.practiceEntries ? '<details class="vocab-sources"><summary>Quellen</summary><p>Wortauswahl nach Deutsch intensiv – Wortschatz B2. Das Training (Klett), Teil B. Beispiele und Übungen von Deutschklinik. Fotos von Pexels. Deutsche Sprachausgabe mit Piper (Thorsten).</p></details>' :
+      `<details class="vocab-sources"><summary>Quellen</summary><p>Übersetzungen und Formen nach <a href="https://de.wiktionary.org" target="_blank" rel="noopener">Wiktionary</a> (CC BY-SA), Beispielsätze von <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> (CC BY 2.0 FR), Aussprache von <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>.</p></details>`}
    </section>
    <section id="grs-u" tabindex="-1" aria-labelledby="vocab-exercises">
      <h2 id="vocab-exercises">Übungen</h2>
@@ -2427,7 +2558,10 @@ function renderVocab(c) {
        <button class="btn" data-round-step="1" aria-label="Nächste Runde">→</button>
      </div>` : ''}
      ${c.exercises.map(x => exHTML(x)).join('')}
-     ${practiceLevel(c.n) ? `<details class="vk-practice-fold"><summary>Interaktive Übungen</summary><iframe id="vk-practice" title="Wortschatz üben · ${H(c.title)}" allow="microphone 'self'" style="display:block;width:100%;height:645px;border:0;scroll-margin-top:74px"></iframe></details>` : ''}
+     ${!c.practiceEntries && practiceLevel(c.n) ? `<details class="vk-practice-fold"><summary>Interaktive Übungen</summary>${player}</details>` : ''}
+     ${c.practiceEntries ? `<div class="gr-play" id="grs-m"><span>${icn('gamepad-2')} Im Spiel üben</span>
+        <button class="btn sm" onclick="GRAM.practice('solo')">Allein spielen</button>
+        <button class="btn sm" onclick="GRAM.practice('host')">Mit anderen spielen</button></div>` : ''}
      ${c.speak?.items?.length ? `<details class="vk-practice-fold" id="grs-s"><summary>Sprechübungen</summary>${(c.dialogs || []).map(block).join('')}${speakHTML(c.speak)}</details>` : ''}
    </section>
   </article>`;
@@ -2442,6 +2576,7 @@ function vocabSheet(c, w) {
   if (typeof openSheet !== 'function') return;
   const list = c.words, k = Math.max(0, list.findIndex(x => x.w === w)), x = list[k] || c.words[0];
   const prev = list[(k - 1 + list.length) % list.length], next = list[(k + 1) % list.length];
+  if (c.practiceEntries) return b2Sheet(c, k);
   let forms = '';
   if (x.ps === 'n') forms = x.pf ? `<span>${H(vlabel(x))}</span> <small>nur Plural</small>` : x.sg ? `<span>${H(vlabel(x))}</span> <small>meist nur Singular</small>` : `<span>${H(vlabel(x))}</span>${x.pl ? ` · <span>die ${H(x.pl)}</span> <small>Plural</small>` : ''}`;
   if (x.ps === 'adj' && x.comp) forms = `${H(x.w)} · ${H(x.comp)} · ${H(x.sup)}`;
@@ -2844,7 +2979,16 @@ async function quiz(n, count, wordIds) {
   const user=acct()?.id,epoch=lessonEpoch;
   const c = await loadChapter(n), pool = [];
   if(c.vocabularyVersion===2){await window.loadVocabulary();if(!allowed(n)||acct()?.id!==user||epoch!==lessonEpoch)return [];return window.C1_VOCAB.questions(c,wordIds,count||10);}
-  for (const x of c.exercises) { if (x.type === 'free' || x.quiz === false) continue; for (const it of (x.gen ? x.gen() : x.items)) { const q = toQuestions(x, it); if (q && q.o !== undefined ? q.c >= 0 || q.t === 'order' : q) pool.push(q); } }
+  for (const x of c.exercises) {
+    if (x.type === 'free' || x.quiz === false) continue;
+    // Matching questions need the alternatives from this exact draw, even
+    // when a game starts directly from the menu and no lesson was rendered.
+    const round = x.gen ? {...x, items:x.gen()} : x;
+    for (const it of round.items) {
+      const q = toQuestions(round, it);
+      if (q && (q.o === undefined || q.c >= 0 || q.t === 'order')) pool.push(q);
+    }
+  }
   // a fair mix: shuffle, but spread the exercise types
   return shuffle(pool).slice(0, count || 10);
 }
@@ -2902,19 +3046,25 @@ const VKIT = {
 };
 window.GRAM = { kit: VKIT, view, leave, base, quiz, list: chapterList, practice, homePlace, lessonEpoch: () => lessonEpoch, add(c) { CH[c.n] = c; }, filmVisual(n, v) { if (Number.isInteger(n) && v && typeof v === 'object') filmVisuals.set(n, v); }, allowed, chLevel,
   chapters: () => GROUPS.flatMap(g => g.ch.filter(c => READY[c[0]]).map(c => ({ n: c[0], title: c[1], kick: c[2], level: c[3], vocab: !!g.vocab, ref: !!g.ref, group: g.t, no: g.vocab ? topicNo(c[0]) : gNo(c[0]) })))
-    .sort((a, b) => (a.vocab === b.vocab ? 0 : a.vocab ? -1 : 1) || (a.vocab ? a.n - b.n : 0)),   // grammar keeps the table-of-contents (learning) order
+    .sort((a, b) => (a.vocab === b.vocab ? 0 : a.vocab ? -1 : 1) || (a.vocab ? LVS.indexOf(a.level) - LVS.indexOf(b.level) || a.n - b.n : 0)),   // grammar keeps the table-of-contents (learning) order
   requiredExercises: n => (LESSON_EXERCISES[n] || []).filter(row => !(row[2] & 2)).map(row => row[0]),
   async results() { await pull(); return attempts(); },
   setPass(p) { PASS = p > 1 ? p / 100 : p; if (cur) render(cur); }, pass: () => PASS, refresh() { if (window.KONTO && KONTO.can && !KONTO.can(mode === 'v' ? 'vocab' : 'grammar')) return; if (mode && location.hash.match(/^#\/[gv](\/|$)/)) view(decodeURIComponent(location.hash.split('/').slice(2).join('/')), mode); },
-  voc: { open: (n, w) => CH[n] && vocabSheet(CH[n], w), play: (n, w, b) => { const x = CH[n] && CH[n].words.find(v => v.w === w); if (x) vplay(x, b); }, say: t => talk(t) }, _test: { findWord, norm, sentenceNorm, render, answers, attempts, best, help: (n, l, map) => helpMaps.set(n + ':' + l, map), store, PASS, CH,
+  voc: {
+    b2Play(n, k, j, button) {
+      const w = CH[n]?.practiceEntries?.[k]; if (!w || !w.clips[j]) return;
+      const text = [w.h, w.pair.slice(0,2).join(' '), w.talk[0], plain(w.talk[2]), w.note][j];
+      vplay({w:text, au:b2Audio(w.clips[j])}, button);
+    },
+    open: (n, w) => CH[n] && vocabSheet(CH[n], w), play: (n, w, b) => { const x = CH[n] && CH[n].words.find(v => v.w === w); if (x) vplay(x, b); }, say: t => talk(t) }, _test: { b2Topic, b2Cards, findWord, norm, sentenceNorm, render, answers, attempts, best, help: (n, l, map) => helpMaps.set(n + ':' + l, map), store, PASS, CH,
   // answers every exercise with its own key; used to check new chapters ("ok" = all 100 %)
   async check(list) {
     const sl = ms => new Promise(r => setTimeout(r, ms)), report = {};
     for (const n of list) {
       location.hash = hashOf(n); for (let k = 0; k < 40 && !(CH[n] && cur === CH[n]); k++) await sl(120); await sl(150);
       const c = CH[n]; if (!c) { report[n] = 'NOT LOADED'; continue; }
-      const r = []; if (!document.querySelector('.gr-art svg')) r.push('no art');
-      if (c.vocab && c.wordlist) { const inRows = new Set(c.wordlist.flatMap(g => g.rows.flat()).map(w => w.replace(/^(der|die|das|sich) /, '')));
+      const r = []; if (!c.vocab && !document.querySelector('.gr-art svg')) r.push('no art');
+      if (c.vocab && c.wordlist) { const inRows = new Set(c.wordlist.flatMap(g => g.rows.flat()).map(w => c.practiceEntries ? w : w.replace(/^(der|die|das|sich) /, '')));
         inRows.forEach(w => { if (!c.words.some(x => x.w === w)) r.push('row word missing: ' + w); }); c.words.forEach(x => { if (!inRows.has(x.w)) r.push('not in word list: ' + x.w); }); }
       for (const x of c.exercises) {
         const ue = $('ue-' + x.id); if (!ue) { r.push(x.id + ' missing'); continue; } if (x.type === 'free') continue;
