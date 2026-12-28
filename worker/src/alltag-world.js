@@ -1,4 +1,4 @@
-import { enrolment, LINK_SECONDS, signClip, verifyClip } from "./film-audio.js";
+import { LINK_SECONDS, signClip, verifyClip } from "./film-audio.js";
 
 const route = "/worlds/alltag";
 const prefix = "worlds/alltag";
@@ -20,11 +20,6 @@ const reply = (status, data, headers) => Response.json(data, {
 
 export async function alltagGrant(req, env, headers) {
   if (req.method !== "GET") return reply(405, { error: "GET only." }, headers);
-  const authorization = req.headers.get("Authorization") || "";
-  if (!/^Bearer \S+$/i.test(authorization)) return reply(401, { error: "Sign in to open Alltag." }, headers);
-  const profile = await enrolment(env, authorization, headers);
-  if (profile instanceof Response) return profile;
-  if (profile.role !== "founder") return reply(403, { error: "Owner access required." }, headers);
   if (!available(env)) return reply(404, { error: "Alltag is not available yet." }, headers);
 
   const release = await env.FILM_AUDIO.get(`${prefix}/current.json`);
