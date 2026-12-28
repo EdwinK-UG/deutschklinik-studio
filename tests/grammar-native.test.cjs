@@ -18,10 +18,31 @@ test('vocabulary levels show a plain word list and keep standard, extra and spea
    assert.ok(view.querySelector('#grs-l [data-vw="Name"]'));
    assert.equal(view.querySelector('#grs-u [data-ex="extra-practice"]')?.closest('section')?.id,'grs-u');
    assert.ok(view.querySelector('#grs-u #grs-s [data-spk]'));
-   assert.equal(view.querySelector('.gr-welt, .gr-play, #grs-t, #grs-m'),null);
+   assert.equal(view.querySelector('.gr-play, #grs-t, #grs-m'),null);
+   assert.deepEqual([...view.querySelectorAll('.gr-welt')].map(card=>card.getAttribute('aria-label')),n===201?['Willkommen in Seedorf']:[]);
+   if(n===201)assert.ok(view.querySelector('#grs-u button[data-welt="201"]'));
    assert.doesNotMatch(view.textContent,/Extra introduction|Extra example|Extra tip|Extra box/);
    const practice=view.querySelector('#vk-practice');
    if(level!=='B2')assert.equal(practice.closest('details').open,false);
+  }
+ }finally{dom.window.close()}
+});
+test('Haus Linde returns to C1 Alltag and stays absent from the other C1 chapters',async()=>{
+ const {dom,w}=setup();
+ try{
+  w.APP_CONFIG={openAccess:true};
+  w.loadVocabulary=async()=>{};
+  w.eval(fs.readFileSync('grammatik/vocabulary.js','utf8'));
+  for(const [n,title] of [[261,'Alltag'],[262,'Eigenschaften und Gefühle']]){
+   w.GRAM._test.render({n,level:'C1',vocab:true,vocabularyVersion:2,title,words:[],exercises:[]});
+   await Promise.resolve();
+   const chapter=w.document.querySelector('.vw-studio'), card=chapter.querySelector('.gr-welt');
+   assert.equal(chapter.querySelector('h1').textContent,title);
+   assert.ok(chapter.querySelector('#grs-u'));
+   if(n===261){
+    assert.ok(card.querySelector('button[data-welt="261"]'));
+    assert.equal(card.nextElementSibling.id,'grs-l');
+   }else assert.equal(card,null);
   }
  }finally{dom.window.close()}
 });
