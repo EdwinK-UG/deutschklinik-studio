@@ -1,4 +1,5 @@
 import { createHaende } from './haende.js';
+import { ahead, clipTime, viewingTime } from './pace.js';
 
 // The private lesson supplies all speech, text, practice and drawing labels.
 export async function mount(film, listen) {
@@ -1678,6 +1679,10 @@ export async function mount(film, listen) {
       duration += dur + linger;
       return { id, start, end: duration, act };
     });
+  const viewed = viewingTime(
+    seq,
+    seq.map((s) => L[s.id]),
+  );
   const starts = titleList.map((_, i) => seq.find((s) => s.act === i + 1).start);
   const icons = {
     prev: 'M5 5v14M19 5 8 12l11 7Z',
@@ -1730,12 +1735,13 @@ export async function mount(film, listen) {
       if (current) stopVoice();
       return;
     }
-    if (id === current && Math.abs(voice.currentTime - t) < 0.35) return;
+    const at = clipTime(L[id], t);
+    if (id === current && Math.abs(voice.currentTime - at) < 0.35) return;
     if (current !== id) {
       voice.src = L[id].sound;
       current = id;
     }
-    voice.currentTime = t;
+    voice.currentTime = at;
     if (voice.paused)
       begin().catch((e) => {
         if (e.name === 'NotAllowedError') $('notice').textContent = 'Tap the sound button to enable audio.';
@@ -1835,7 +1841,7 @@ export async function mount(film, listen) {
       }
     }
     if ($('scrub').valueAsNumber !== at) $('scrub').value = at;
-    $('time').textContent = fmt(at) + ' / ' + fmt(duration);
+    $('time').textContent = fmt(viewed(at)) + ' / ' + fmt(viewed(duration));
     $('chapters').value = act - 1;
     $('prev').disabled = act === 1 && at < 1;
     $('next').disabled = act === 10;
@@ -1888,16 +1894,19 @@ export async function mount(film, listen) {
     since = 0,
     results = [],
     timeInGame = 0,
+    heard = null,
     bell = false;
   function gameFrame() {
     let t = timeInGame - since,
       reaction = '',
       rt = 0;
+    heard = null;
     if (state === 'end') {
       const second = t > L.end1.dur + 0.44,
         id = second ? 'end2' : 'end1',
         at = second ? t - L.end1.dur - 0.44 : t;
       filmScene(id, at, timeInGame);
+      heard = { l: L[id], t: at };
       cue(id, at, true);
       caption(id, at);
       return;
@@ -1912,6 +1921,7 @@ export async function mount(film, listen) {
         rt -= L[r].dur + 0.26;
       }
       if (reaction) {
+        heard = { l: L[reaction], t: rt };
         cue(reaction, rt, true);
       }
     }
@@ -2064,12 +2074,14 @@ export async function mount(film, listen) {
     clockDt = Math.min(elapsed, 0.1);
     if (starting && now - starting < 2000) return;
     if (mode === 'game') {
-      timeInGame += Math.min(elapsed, 0.2);
+      const step = Math.min(elapsed, 0.2);
+      timeInGame += heard ? ahead(heard.l, heard.t, step) - heard.t : step;
       gameFrame();
       return;
     }
     if (!run) return;
-    pos = Math.min(duration, pos + elapsed);
+    const { id, start } = locate(pos);
+    pos = Math.min(duration, start + ahead(L[id], pos - start, elapsed));
     if (pos >= duration) {
       run = false;
       hero();
