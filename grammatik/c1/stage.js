@@ -1,4 +1,5 @@
 import { createHaende } from './haende.js';
+import { ahead, clipTime, viewingTime } from './pace.js';
 
 // The private lesson supplies all speech, text, practice and drawing labels.
 export async function mount(film, listen) {
@@ -1752,7 +1753,7 @@ export async function mount(film, listen) {
   function demonstrate(l, t, g, state = '', answer = '', round = null) {
     const id = film.id,
       act = l?.act ?? 2,
-      raw = (l?.text || '') + ' ' + (round?.prompt || '') + ' ' + answer;
+      raw = (l?.look || l?.text || '') + ' ' + (round?.look || round?.prompt || '') + ' ' + answer;
     const is = (s) => s.test(raw),
       intro = act === 0 && !state,
       quiz = !!state,
@@ -4760,7 +4761,9 @@ export async function mount(film, listen) {
   }
   function formerCommaRule(l, t) {
     return (
-      film.id === 487 && (['e19', 'e20', 'e30'].includes(l.id) || (l.id === 'e31' && t >= 16.4 && t < 27))
+      film.id === 487 &&
+      !film.revised &&
+      (['e19', 'e20', 'e30'].includes(l.id) || (l.id === 'e31' && t >= 16.4 && t < 27))
     );
   }
   function teach(l, t, g) {
@@ -5140,7 +5143,8 @@ export async function mount(film, listen) {
   }
   const fmt = (t) => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
   const seq = Object.values(L).filter((l) => l.start !== undefined),
-    duration = film.duration;
+    duration = film.duration,
+    viewed = viewingTime(seq, seq);
   const voice = new Audio();
   let pos = 0,
     run = false,
@@ -5173,12 +5177,13 @@ export async function mount(film, listen) {
       if (current) stop();
       return;
     }
-    if (current === l.id && Math.abs(voice.currentTime - t) < 0.32) return;
+    const at = clipTime(l, t);
+    if (current === l.id && Math.abs(voice.currentTime - at) < 0.32) return;
     if (current !== l.id) {
       voice.src = l.sound;
       current = l.id;
     }
-    voice.currentTime = t;
+    voice.currentTime = at;
     if (voice.paused)
       begin().catch((e) => {
         if (e.name === 'NotAllowedError') $('notice').textContent = 'Tap Play to enable sound.';
@@ -5199,7 +5204,7 @@ export async function mount(film, listen) {
       if (time < duration) caption(l, t);
       say(l, t, run);
     }
-    $('time').textContent = fmt(time) + ' / ' + fmt(duration);
+    $('time').textContent = fmt(viewed(time)) + ' / ' + fmt(viewed(duration));
     $('scrub').value = time;
     $('section').value = l.act;
     $('next').disabled = l.act === film.sections.length - 1;
@@ -5222,7 +5227,7 @@ export async function mount(film, listen) {
             return el;
           }),
         );
-        if (film.id === 487 && ['e19', 'e20', 'e30', 'e31'].includes(l.id)) {
+        if (film.id === 487 && !film.revised && ['e19', 'e20', 'e30', 'e31'].includes(l.id)) {
           const update = document.createElement('p');
           update.textContent = captions.c4ec92855a5;
           $('transcript').prepend(update);
@@ -5252,7 +5257,8 @@ export async function mount(film, listen) {
     chosen = '',
     placed = [],
     timeGame = 0,
-    since = 0;
+    since = 0,
+    heard = null;
   function drawGame() {
     let t = timeGame - since,
       rt = t,
@@ -5265,6 +5271,7 @@ export async function mount(film, listen) {
         }
         rt -= L[id].dur + 0.27;
       }
+    heard = l && { l, t: rt };
     stage.S.t = timeGame;
     storyScene(l, t, timeGame, state, chosen, games[n], rt);
     if (l) {
@@ -5637,12 +5644,14 @@ export async function mount(film, listen) {
     clockDt = Math.min(0.13, delta);
     if (starting && now - starting < 2000) return;
     if (mode === 'game') {
-      timeGame += Math.min(delta, 0.22);
+      const step = Math.min(delta, 0.22);
+      timeGame += heard ? ahead(heard.l, heard.t, step) - heard.t : step;
       drawGame();
       return;
     }
     if (!run) return;
-    pos = Math.min(pos + delta, duration);
+    const l = find(pos);
+    pos = Math.min(l.start + ahead(l, pos - l.start, delta), duration);
     if (pos >= duration) {
       run = false;
       stop();
