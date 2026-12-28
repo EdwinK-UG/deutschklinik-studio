@@ -76,7 +76,7 @@
  let active=null;
  function mount(host,c,bridge={}){
   if(active)active.destroy();
-  const state={game:new Set(),roundPage:1,round:null,dialog:null,alive:true};
+  const state={game:new Set(),round:null,dialog:null,alive:true};
   const words=c.words||[],byId=new Map(words.map(e=>[e.id,e]));
   const notify=s=>bridge.toast?.(s), art=e=>root.C1_ART.draw(e),best=id=>bridge.best?.(id),pass=bridge.pass??.7;
   const done=()=>c.exercises.filter(x=>{const b=best(x.id);return b&&b.score/b.total>=pass}).length;
@@ -85,13 +85,13 @@
    if(!state.game.size)return '';
    return `<div class="vw-tray">${button(icon('game')+' '+state.game.size+' im Spiel','play','vw-primary')}</div>`;
   }
-  function rounds(){
-   const blocks=c.exercises.slice(0,state.roundPage*6),total=c.exercises.length;
-   return `<section class="vw-rounds" id="vw-rounds" aria-labelledby="vw-rounds-title"><div class="vw-section-head"><div><p class="vw-overline">Abrufen statt nur lesen</p><h2 id="vw-rounds-title">Eine kleine Runde.</h2></div><span class="vw-count">${done()} / ${total} geschafft</span></div><p class="vw-intro">Erkennen, im Kontext ergänzen, später wiederholen. Jede Runde wird bewertet.</p><div class="vw-round-grid">${blocks.map((x,i)=>{const b=best(x.id),ok=b&&b.score/b.total>=pass;return `<button class="vw-round-link ${ok?'is-passed':''}" data-vround="${H(x.id)}"><span class="vw-round-number">${ok?icon('check'):String(i+1).padStart(2,'0')}</span><span><strong>${H(x.title)}</strong><small>${x.wordIds.length} Wörter · ${x.mode==='context'?'Im Kontext':'Bedeutungen'}${b?' · '+Math.round(b.score/b.total*100)+' %':''}</small></span>${icon('arrow')}</button>`}).join('')}</div>${blocks.length<total?`<div class="vw-more">${button('Weitere Runden','more-rounds','vw-secondary')}<span>${blocks.length} von ${total}</span></div>`:''}</section>`;
+  function progress(){
+   const finished=done(),total=c.exercises.length;
+   return `<span>${finished} von ${total} Runden</span><span class="vw-progress-line"><i style="width:${Math.round(finished/Math.max(1,total)*100)}%"></i></span>`;
   }
   function home(){
    state.round=null;
-   host.innerHTML=`<article class="vw-studio" lang="de"><nav class="vw-back"><a href="#/v">${icon('back')} Wortschatz</a><span>C1 · Wortwelt ${c.n-260}</span></nav><section class="vw-hero"><div><p class="vw-overline">Deutsch fürs echte Leben</p><h1>${H(c.title)}</h1><p class="vw-hero-line">${H(c.tagline||'Verstehen. Verbinden. Erinnern.')}</p><div class="vw-hero-actions">${button('Lernen starten '+icon('arrow'),'learn','vw-primary')}${photoLink(c.n)}</div><div class="vw-progress"><span>${done()} von ${c.exercises.length} Runden</span><span class="vw-progress-line"><i style="width:${Math.round(done()/Math.max(1,c.exercises.length)*100)}%"></i></span></div></div><div class="vw-hero-art" aria-hidden="true">${root.C1_ART.hero(c.n-260)}</div></section><div class="vw-content">${rounds()}<details class="vw-method"><summary>So lernst du mit dieser Wortwelt</summary><div class="vw-method-grid"><p><b>1. Verstehen.</b> Öffne ein Wort. Verbinde Bedeutung, Merkbild und belegten Kontext.</p><p><b>2. Erinnern.</b> Versuche die Antwort, bevor du sie ansiehst. Ein Fehler zeigt dir, was du wiederholen kannst.</p><p><b>3. Verteilen.</b> Erstelle Lernkarten und komm zu den fälligen Karten zurück. Die Abstände richten sich nach deinen Antworten.</p><p><b>4. Anwenden.</b> Spiele mit deinen Wörtern. Sprich oder schreibe danach einen eigenen Satz.</p></div><p class="vw-small">Lernprinzipien: <a href="https://doi.org/10.1126/science.1152408" target="_blank" rel="noopener">Abrufübungen</a> und <a href="https://doi.org/10.1177/1529100612453266" target="_blank" rel="noopener">verteilte Wiederholung</a>. Ein Bild hilft beim Verstehen; die eigene Erinnerung prüfst du ohne eingeblendete Lösung.</p></details><details class="vw-method"><summary>Quellen & vollständige Wortliste</summary><p class="vw-small">Alle ${words.length} Einträge dieses Kapitels sind hier enthalten. Grundlage: Deutsch intensiv Wortschatz C1, Klett, Kapitel ${c.n-260}. Die Wortkarten, Illustrationen und Abrufübungen wurden neu gestaltet. Beispiele sind belegte Sätze und Wortverbindungen aus Tatoeba, Wiktionary oder den jeweils verlinkten Originalquellen. Die Belege der Wortliste bleiben von den eigens verfassten Übungsszenen getrennt. Lückentexte sind aus diesen Belegen abgeleitet; Auslassungen sind mit … markiert. Englische Belegübersetzungen ohne eigene Quellenangabe sind redaktionelle Übersetzungen.</p><ul class="vw-word-index">${words.map(e=>`<li><button data-vopen="${H(e.id)}">${H(label(e))}</button></li>`).join('')}</ul></details></div><div id="vw-tray-host">${toolbar()}</div><div class="vw-sr" role="status" aria-live="polite" id="vw-status"></div></article>`;
+   host.innerHTML=`<article class="vw-studio" lang="de"><nav class="vw-back"><a href="#/v">${icon('back')} Wortschatz</a><span>C1 · Wortwelt ${c.n-260}</span></nav><section class="vw-hero"><div><p class="vw-overline">Deutsch fürs echte Leben</p><h1>${H(c.title)}</h1><p class="vw-hero-line">${H(c.tagline||'Verstehen. Verbinden. Erinnern.')}</p><div class="vw-hero-actions">${button('Lernen starten '+icon('arrow'),'learn','vw-primary')}${photoLink(c.n)}</div><div class="vw-progress">${progress()}</div></div><div class="vw-hero-art" aria-hidden="true">${root.C1_ART.hero(c.n-260)}</div></section><div class="vw-content"><details class="vw-method"><summary>So lernst du mit dieser Wortwelt</summary><div class="vw-method-grid"><p><b>1. Verstehen.</b> Öffne ein Wort. Verbinde Bedeutung, Merkbild und belegten Kontext.</p><p><b>2. Erinnern.</b> Versuche die Antwort, bevor du sie ansiehst. Ein Fehler zeigt dir, was du wiederholen kannst.</p><p><b>3. Verteilen.</b> Erstelle Lernkarten und komm zu den fälligen Karten zurück. Die Abstände richten sich nach deinen Antworten.</p><p><b>4. Anwenden.</b> Spiele mit deinen Wörtern. Sprich oder schreibe danach einen eigenen Satz.</p></div><p class="vw-small">Lernprinzipien: <a href="https://doi.org/10.1126/science.1152408" target="_blank" rel="noopener">Abrufübungen</a> und <a href="https://doi.org/10.1177/1529100612453266" target="_blank" rel="noopener">verteilte Wiederholung</a>. Ein Bild hilft beim Verstehen; die eigene Erinnerung prüfst du ohne eingeblendete Lösung.</p></details><details class="vw-method"><summary>Quellen & vollständige Wortliste</summary><p class="vw-small">Alle ${words.length} Einträge dieses Kapitels sind hier enthalten. Grundlage: Deutsch intensiv Wortschatz C1, Klett, Kapitel ${c.n-260}. Die Wortkarten, Illustrationen und Abrufübungen wurden neu gestaltet. Beispiele sind belegte Sätze und Wortverbindungen aus Tatoeba, Wiktionary oder den jeweils verlinkten Originalquellen. Die Belege der Wortliste bleiben von den eigens verfassten Übungsszenen getrennt. Lückentexte sind aus diesen Belegen abgeleitet; Auslassungen sind mit … markiert. Englische Belegübersetzungen ohne eigene Quellenangabe sind redaktionelle Übersetzungen.</p><ul class="vw-word-index">${words.map(e=>`<li><button data-vopen="${H(e.id)}">${H(label(e))}</button></li>`).join('')}</ul></details></div><div id="vw-tray-host">${toolbar()}</div><div class="vw-sr" role="status" aria-live="polite" id="vw-status"></div></article>`;
    bridge.practice?.(host.querySelector('.vw-hero'));
   }
   function say(e){bridge.say?.(label(e).replace('der/die','der'))}
@@ -146,7 +146,6 @@
    if(b.hasAttribute('data-vclose')){closeWord();return}
    if(b.dataset.vsay){say(byId.get(b.dataset.vsay));return}
    if(b.dataset.vopen){openWord(b.dataset.vopen,b);return}
-   if(b.dataset.vround){startRound(c.exercises.find(x=>x.id===b.dataset.vround));return}
    const a=b.dataset.vact;if(!a)return;
    if(a==='single-card'){cards([b.dataset.id]);return}
    if(a==='single-game'){const id=b.dataset.id;addGame(id);b.innerHTML=icon(state.game.has(id)?'check':'plus')+' '+(state.game.has(id)?'Im Spiel':'Ins Spiel');return}
@@ -158,12 +157,11 @@
    if(a==='check-answer'){ev.preventDefault();checkAnswer();return}
    if(a==='skip-answer'){checkAnswer(true);return}
    if(a==='next-answer'){state.round.index++;state.round.checked=false;paintRound();return}
-   if(a==='more-rounds'){state.roundPage++;host.querySelector('.vw-rounds').outerHTML=rounds();return}
   }
   function onSubmit(ev){if(ev.target.hasAttribute('data-vanswer')){ev.preventDefault();checkAnswer()}}
   host.addEventListener('click',onClick);host.addEventListener('submit',onSubmit);
   home();
-  const instance={refresh(){if(!state.round&&host.querySelector('.vw-rounds'))host.querySelector('.vw-rounds').outerHTML=rounds()},destroy(){if(!state.alive)return;state.alive=false;host.querySelector('#vk-practice')?.remove();closeWord();host.removeEventListener('click',onClick);host.removeEventListener('submit',onSubmit);if(active===instance)active=null},get state(){return state},open:id=>openWord(id),chapter:c};
+  const instance={refresh(){const panel=host.querySelector('.vw-progress');if(panel)panel.innerHTML=progress()},destroy(){if(!state.alive)return;state.alive=false;host.querySelector('#vk-practice')?.remove();closeWord();host.removeEventListener('click',onClick);host.removeEventListener('submit',onSubmit);if(active===instance)active=null},get state(){return state},open:id=>openWord(id),chapter:c};
   active=instance;return instance;
  }
  root.C1_VOCAB={mount,refresh(){active?.refresh()},leave(){active?.destroy()},questions,grade,cloze,label,wordPayload,cardHTML,selected,sourceHTML,exampleHTML,norm};

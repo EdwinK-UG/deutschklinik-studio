@@ -5,12 +5,13 @@ const vm=require('node:vm');
 const {JSDOM}=require('jsdom');
 function fixture(n=38){return {n:261,title:'Fixture word world',vocabularyVersion:2,words:Array.from({length:n},(_,i)=>({id:'fixture-'+i,term:i===0?'den Faden verlieren':'Wort '+i,article:'',group:i<19?'Gruppe A':'Gruppe B',pos:'phrase',en:['meaning '+i],forms:[],examples:[{de:'Dies ist der belegte Kontext für Wort '+i+'.',en:'Fixture translation '+i,source:{kind:'corpus',title:'Fixture, not a real corpus sentence',url:'https://fixture.invalid/'+i,author:'Fixture'}}]})),exercises:[{id:'c1v2-fixture',title:'Fixture round',mode:'meaning',wordIds:['fixture-0','fixture-1','fixture-2']}]} }
 function setup(c=fixture(),bridge={}){const dom=new JSDOM('<main id="view"></main>',{url:'https://preview.invalid/#/v/261',runScripts:'outside-only'}),w=dom.window;w.eval(fs.readFileSync('grammatik/vocabulary-art.js','utf8'));w.eval(fs.readFileSync('grammatik/vocabulary.js','utf8'));const host=w.document.querySelector('main'),instance=w.C1_VOCAB.mount(host,c,bridge);return {dom,w,host,instance};}
-test('the chapter has no discovery catalogue and keeps practice, rounds, and individual word cards',()=>{
- let received,practiceHero;const {dom,host}=setup(fixture(),{cards:es=>received=es,practice:hero=>practiceHero=hero});try{
-  assert.doesNotMatch(host.textContent,/Wörter, die bleiben/);
-  assert.equal(host.querySelector('#vw-words, [href="#vw-words"], .vw-tile, [data-vsearch]'),null);
+test('the chapter keeps practice and individual word cards without the catalogue and round grids',()=>{
+ let received,practiceHero,best;const {dom,host,instance}=setup(fixture(),{cards:es=>received=es,practice:hero=>practiceHero=hero,best:()=>best});try{
+  assert.doesNotMatch(host.textContent,/Wörter, die bleiben|Eine kleine Runde|Weitere Runden/);
+  assert.equal(host.querySelector('#vw-words, [href="#vw-words"], .vw-tile, [data-vsearch], #vw-rounds, [data-vround]'),null);
   assert.equal(practiceHero,host.querySelector('.vw-hero'));
-  assert.ok(host.querySelector('#vw-rounds'));
+  best={score:3,total:3};instance.refresh();
+  assert.match(host.querySelector('.vw-progress').textContent,/1 von 1 Runden/);
   const wordList=host.querySelector('.vw-word-index');
   assert.equal(wordList.querySelectorAll('[data-vopen]').length,38);
   wordList.querySelector('[data-vopen="fixture-0"]').click();
