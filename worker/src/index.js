@@ -3,6 +3,7 @@ import { handleWelcome, welcomeHook, drainMail } from "./welcome.js";
 import { sendCourseInvitation, previewCourseInvitation, courseInvitationStatus, sendSiteInvitation, requestLiveClass } from "./invitations.js";
 import { english } from "./english.js";
 import { filmAudioList, filmAudioClip } from "./film-audio.js";
+import { alltagAsset, alltagGrant } from "./alltag-world.js";
 import { sceneFeedback } from "./scene-feedback.js";
 import { sceneFeedbackOwner } from "./scene-feedback-owner.js";
 import { speakAccess, speakRedeem, speakCodes, speakRevoke, speakTurn } from "./speak.js";
@@ -85,6 +86,7 @@ async function route(req, env, ctx) {
   if (url.pathname === "/hooks/welcome") return welcomeHook(req, env, h);
   // audio elements send no Origin; the signature in the link is the permission
   if (url.pathname === "/film-audio/clip") return filmAudioClip(req, env, h);
+  if (url.pathname.startsWith("/worlds/alltag/")) return alltagAsset(req, env, h, ALLOWED);
   if (req.method === "OPTIONS") {
     return new Response(null, {
       headers: {
@@ -117,6 +119,10 @@ async function route(req, env, ctx) {
   if (url.pathname === "/film-audio") {
     if (!permitted) return json({ error: "Forbidden" }, 403, h);
     return filmAudioList(req, env, h);
+  }
+  if (url.pathname === "/worlds/alltag") {
+    if (!permitted) return json({ error: "Forbidden" }, 403, h);
+    return alltagGrant(req, env, h);
   }
   if (url.pathname === "/english") {
     if (!permitted) return json({error:'Forbidden'},403,h);
