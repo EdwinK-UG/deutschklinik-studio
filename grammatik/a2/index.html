@@ -10,8 +10,9 @@
 <link rel="preload" href="https://cdn.jsdelivr.net/npm/@rive-app/canvas@2.49.0/rive.js" as="script" crossorigin>
 <script src="../../config.js"></script>
 <link rel="stylesheet" href="../buehne/stage.css?v=16">
-<link rel="modulepreload" href="main.js?v=2">
+<link rel="modulepreload" href="main.js?v=3">
 <link rel="modulepreload" href="../buehne/stage.js?v=20">
+<link rel="stylesheet" href="player.css?v=1">
 </head>
 <body>
 <div id="app">
@@ -22,6 +23,7 @@
     <div id="cards" aria-live="polite"></div>
     <div id="wheel" aria-live="polite"></div>
     <div id="merk" aria-live="polite"></div>
+    <div id="cap" aria-live="polite" aria-atomic="true"></div>
     <div id="corner"><button id="sound" aria-pressed="true" title="Ton an/aus" aria-label="Ton an">🔊</button><button id="full" title="Vollbild" aria-label="Vollbild">⛶</button></div>
     <div id="start"><div class="box">
       <h2>A2 grammar film</h2>
@@ -31,7 +33,6 @@
     </div></div>
   </div>
   <div id="panel">
-    <div id="cap" aria-live="polite"></div>
     <div id="practice">
       <div id="prompt"></div>
       <div id="verdict" aria-live="polite"></div>
@@ -48,6 +49,6 @@
     </div>
   </div>
 </div>
-<script type="module" src="main.js?v=2"></script>
+<script type="module" src="main.js?v=3"></script>
 </body>
 </html>
