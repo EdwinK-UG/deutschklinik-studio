@@ -5150,9 +5150,23 @@ export async function mount(film, listen) {
     last = performance.now();
   const find = (t) => seq.find((l) => l.end > t) || seq.at(-1);
   const startOf = (s) => seq.find((l) => l.act === s).start;
+  // A phone can need a moment to start a clip. The picture waits for it, at most two
+  // seconds, so that the first words are not skipped and the clip is not restarted.
+  let starting = 0;
+  function begin() {
+    const asked = (starting = performance.now());
+    const ready = () => {
+      if (starting === asked) starting = 0;
+    };
+    return voice.play().then(ready, (e) => {
+      ready();
+      throw e;
+    });
+  }
   function stop() {
     voice.pause();
     current = '';
+    starting = 0;
   }
   function say(l, t, play) {
     if (!play || !l || t < 0 || t >= l.dur) {
@@ -5166,7 +5180,7 @@ export async function mount(film, listen) {
     }
     voice.currentTime = t;
     if (voice.paused)
-      voice.play().catch((e) => {
+      begin().catch((e) => {
         if (e.name === 'NotAllowedError') $('notice').textContent = 'Tap Play to enable sound.';
       });
   }
@@ -5621,6 +5635,7 @@ export async function mount(film, listen) {
     const delta = Math.max(0, (now - last) / 1000);
     last = now;
     clockDt = Math.min(0.13, delta);
+    if (starting && now - starting < 2000) return;
     if (mode === 'game') {
       timeGame += Math.min(delta, 0.22);
       drawGame();
