@@ -7,7 +7,14 @@ const app = fs.readFileSync(path.join(ROOT, 'grammatik', 'grammatik.js'), 'utf8'
 test('the topic opens the world from a card, in a frame that the ✕, Escape and the browser\'s back close', () => {
   const block = /const WELTEN = \{[\s\S]*?\n\};/.exec(app)[0], W = Function(block + ' return WELTEN;')();
   for (const [n, w] of Object.entries(W)) {
-    assert.ok(new RegExp(`\\[${n}, '`).test(app), n + ' is a topic'); assert.ok(fs.existsSync(path.join(ROOT, w.src.split('?')[0]))); assert.ok(fs.existsSync(path.join(ROOT, w.bild)));
+    assert.ok(new RegExp(`\\[${n}, '`).test(app), n + ' is a topic');
+    if (w.ownerOnly) {
+      assert.equal(w.src, undefined, 'an owner-only world has no public entry file');
+      assert.equal(w.bild, undefined, 'an owner-only world has no public lesson image');
+    } else {
+      assert.ok(fs.existsSync(path.join(ROOT, w.src.split('?')[0])));
+      assert.ok(fs.existsSync(path.join(ROOT, w.bild)));
+    }
     for (const k of ['text', 'btn', 'note']) assert.equal(w[k].filter(Boolean).length, 2, k + ' in German and English');
   }
   assert.match(app, /\$\{weltCard\(c\)\}/); assert.match(app, /closest\('\[data-welt\]'\)/); assert.match(app, /addEventListener\('hashchange', close\)/);
