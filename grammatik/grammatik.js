@@ -1910,7 +1910,7 @@ async function chapter(n, anchor) {
     prepareC1(CH[n], audio);
   }
   if (helpLang() !== 'de' && HL()?.eligible(CH[n])) { await loadHelp(CH[n], helpLang()); if (!onCh(n) || !CH[n]) return; }
-  if (cur !== CH[n] || !V().querySelector('.gr-ch')) render(CH[n]);
+  if (cur !== CH[n] || !V().querySelector(CH[n].vocabularyVersion === 2 ? '.vw-studio' : '.gr-ch')) render(CH[n]);
   jump(anchor);
   notePlace(n, /^(ue-[\w-]+|grs-[a-z])$/.test(anchor || '') ? anchor : null);
   pull().then(() => { if (cur === CH[n] && onCh(n)) { refreshBadges(); sync(); } });
@@ -1985,6 +1985,7 @@ function renderVocabularyStudio(c) {
   window.loadVocabulary().then(()=>{
     if(!valid())return;
     window.C1_VOCAB.mount(V(),c,{
+      practice:heading => mountC1Practice(c, heading, valid),
       pass:PASS,best:id=>best(c.n,id),toast:t=>typeof toast==='function'&&toast(t),say:t=>talk(t),
       record:a=>{if(valid()){record(a);bestCache=null;}},
       cards:entries=>{if(valid()&&typeof createVocabularyDeck==='function')return createVocabularyDeck(c,entries)},
@@ -2123,10 +2124,74 @@ function openWelt(n) {
 }
 // Only the authorised chapter supplies the headwords. The player has its own
 // local completion history and never records a grade in the main course.
-const practiceLevel = n => n >= 201 && n <= 216 ? 'a1' : n >= 221 && n <= 233 ? 'a2' : n >= 241 && n <= 250 ? 'b1' : '';
+const practiceLevel = n => n >= 201 && n <= 216 ? 'a1' : n >= 221 && n <= 233 ? 'a2' : n >= 241 && n <= 250 ? 'b1' : n >= 261 && n <= 273 ? 'c1' : '';
+function c1PracticeAnswers(source, h) {
+  const answers = new Set(source.variants || []);
+  if (source.article === 'der/die') answers.add('die ' + source.term.split(' / ').pop());
+  if (h.includes('trinken/saufen')) ['trinken wie ein Loch','saufen wie ein Loch'].forEach(x=>answers.add(x));
+  if (h.includes('gelb/grün')) ['gelb vor Neid werden','grün vor Neid werden'].forEach(x=>answers.add(x));
+  if (h.includes('π')) ['die Kreiszahl Pi','die Kreiszahl'].forEach(x=>answers.add(x));
+  const expanded = text => text.replaceAll('jmdn.', 'jemanden').replaceAll('jmdm.', 'jemandem')
+    .replaceAll('jmds.', 'jemandes').replaceAll('jmd.', 'jemand').replaceAll('etw.', 'etwas')
+    .replaceAll('Etw.', 'Etwas').replace(/\s*\/\s*/g, ' oder ');
+  if (h.includes('etw.') || h.toLowerCase().includes('jmd')) {
+    answers.add(expanded(h));
+    for (const label of ['etw.', 'jmdn.']) {
+      const variant = h.replace(/etw\. ?\/ ?jmdn\./, label);
+      answers.add(variant); answers.add(expanded(variant));
+    }
+    if (source.pos === 'verb') answers.add(h.replace(/^(?:etw\.\s*\/\s*jmdn\.|etw\.|jmdn\.|jmdm\.)\s+/i, ''));
+  }
+  answers.delete(h);
+  return [...answers];
+}
+async function mountC1Practice(c, heading, valid) {
+  // Only the approved live chapter supplies headwords, articles and progress keys.
+  if (!heading || !valid() || practiceLevel(c.n) !== 'c1') return;
+  const version = 'd510a0bcaceb';
+  const current = () => valid() && heading.isConnected && V().contains(heading);
+  try {
+    const res = await fetch('grammatik/wortlabor/c1/sets/' + c.n + '.json?v=' + version);
+    if (!res.ok) throw Error('Missing C1 practice');
+    const data = await res.json();
+    const keys = JSON.stringify(c.words.map(w => [w.id, w.term, w.article]));
+    const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(keys));
+    const hash = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2,'0')).join('');
+    if (!current()) return;
+    if (data.fingerprint !== hash || data.words.length !== c.words.length) throw Error('Chapter changed');
+    const identity = {};
+    const words = c.words.map((source, i) => {
+      const {avoid, ...activity} = data.words[i];
+      const dual = source.article === 'der/die';
+      const ar = dual ? 'der' : source.article || (activity.ps === 'n' ? 'die' : '');
+      const h = ((ar ? ar + ' ' : '') + (dual ? source.term.split(' / ')[0] : source.term)).trim();
+      identity[c.n + '-' + i] = {key:source.id, answers:c1PracticeAnswers(source, h), avoid};
+      return {...activity, w:source.term, ar, h};
+    });
+    const chapter = {id:c.n, title:c.title, words};
+    const frame = document.createElement('iframe');
+    frame.id = 'vk-practice';
+    frame.title = 'Wortschatz üben · ' + c.title;
+    frame.allow = "microphone 'self'";
+    frame.style.cssText = 'display:block;width:100%;height:645px;border:0;scroll-margin-top:74px';
+    frame.practice = {
+      viewer: acct()?.id || 'guest', chapter, identity,
+      valid: () => frame.isConnected && valid() && V().querySelector('#vk-practice') === frame
+    };
+    frame.src = 'grammatik/wortlabor/c1/index.html?v=' + version;
+    heading.after(frame);
+  } catch {
+    if (!current()) return;
+    const retry = document.createElement('button');
+    retry.className = 'vw-button vw-secondary';
+    retry.textContent = 'Übungen erneut laden';
+    retry.onclick = () => { retry.remove(); mountC1Practice(c, heading, valid); };
+    heading.after(retry);
+  }
+}
 function mountPractice(c) {
   const frame = V().querySelector('#vk-practice');
-  if (!frame || !practiceLevel(c.n)) return;
+  if (!frame || !practiceLevel(c.n) || practiceLevel(c.n) === 'c1') return;
   frame.practice = {
     id:c.n, title:c.title, viewer:acct()?.id || 'guest',
     words:c.words.map(({w,ps,ar}) => ({w,ps,ar:ar || ''}))

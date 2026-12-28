@@ -609,7 +609,7 @@ function loadGram(){
     if(!window.GRAM_ART)await scriptFile('grammatik/illustrations.js?v=990e867b0dec');
     // Illustrations stay static. Authored films opt in per private lesson;
     // the old picture-type motion wrapper is retained only in its review prototype.
-    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=397ddadd9cbb');
+    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=d8f1b0091459');
   })().catch(e=>{gramP=null;throw e});
   return gramP;
 }
@@ -625,7 +625,7 @@ function loadVocabulary(){
       if(!link.isConnected)document.head.appendChild(link);
     });
     if(!window.C1_ART)await scriptFile('grammatik/vocabulary-art.js?v=78e66bc4822b');
-    if(!window.C1_VOCAB)await scriptFile('grammatik/vocabulary.js?v=a7b1b2e842dc');
+    if(!window.C1_VOCAB)await scriptFile('grammatik/vocabulary.js?v=528c42b226bc');
   })().catch(e=>{vocabularyP=null;throw e});
   return vocabularyP;
 }
