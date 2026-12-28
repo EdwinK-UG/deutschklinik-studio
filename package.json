@@ -12,6 +12,6 @@
   "devDependencies": {
     "@anthropic-ai/sdk": "1.6.0",
     "@electric-sql/pglite": "0.5.14",
-    "jsdom": "22.1.0"
+    "jsdom": "27.4.0"
   }
 }
