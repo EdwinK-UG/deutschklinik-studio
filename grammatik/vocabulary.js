@@ -9,7 +9,7 @@
  const glossTokens=e=>new Set((e.en||[]).join(' ').toLowerCase().match(/[a-z]+/g)?.filter(x=>x.length>2&&!glossStop.has(x))||[]);
  const synonymSets=[['talkative','garrulous','gabby','loquacious','communicative','chatty'],['silent','taciturn','reticent','discreet'],['sly','cunning','sneaky','underhand','treacherous','insidious','perfidious'],['reduce','decline','decrease','shrink','diminish','lower'],['increase','rise','grow','climb','expand','soar']];
  function overlaps(a,b){const left=glossTokens(a),right=glossTokens(b);return (a.en||[]).some(x=>(b.en||[]).some(y=>norm(x)===norm(y)))||[...left].some(x=>right.has(x))||synonymSets.some(xs=>xs.some(x=>left.has(x))&&xs.some(x=>right.has(x)))}
- const svg=(name)=>({arrow:'M5 12h14m-5-5 5 5-5 5',check:'m5 12 4 4L19 6',close:'m6 6 12 12M6 18 18 6',cards:'M7 4h12v14H7zM3 8v14h12',game:'M7 7h10l4 9q0 4-4 0H7q-4 4-4 0zM8 9v6m-3-3h6m5 0h.01',search:'M16 16l5 5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0',sound:'M11 4 5 9H2v6h3l6 5zM15 8q5 4 0 8m3-12q8 8 0 16',plus:'M12 5v14M5 12h14',back:'M19 12H5m5-5-5 5 5 5',star:'m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z'}[name]||'');
+ const svg=(name)=>({arrow:'M5 12h14m-5-5 5 5-5 5',check:'m5 12 4 4L19 6',close:'m6 6 12 12M6 18 18 6',cards:'M7 4h12v14H7zM3 8v14h12',game:'M7 7h10l4 9q0 4-4 0H7q-4 4-4 0zM8 9v6m-3-3h6m5 0h.01',sound:'M11 4 5 9H2v6h3l6 5zM15 8q5 4 0 8m3-12q8 8 0 16',plus:'M12 5v14M5 12h14',back:'M19 12H5m5-5-5 5 5 5',star:'m12 3 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z'}[name]||'');
  const icon=n=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${'<path d="'+svg(n)+'"/>'}</svg>`;
  const safeURL=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.href:''}catch{return ''}};
  function sourceHTML(s){
@@ -76,23 +76,14 @@
  let active=null;
  function mount(host,c,bridge={}){
   if(active)active.destroy();
-  const state={selected:new Set(),game:new Set(),group:'',query:'',page:1,roundPage:1,view:'cards',round:null,dialog:null,alive:true};
-  const words=c.words||[],byId=new Map(words.map(e=>[e.id,e])),groups=[...new Set(words.flatMap(e=>e.groups||[e.group]))],PAGE=24;
+  const state={game:new Set(),roundPage:1,round:null,dialog:null,alive:true};
+  const words=c.words||[],byId=new Map(words.map(e=>[e.id,e]));
   const notify=s=>bridge.toast?.(s), art=e=>root.C1_ART.draw(e),best=id=>bridge.best?.(id),pass=bridge.pass??.7;
-  const filtered=()=>words.filter(e=>(!state.group||(e.groups||[e.group]).includes(state.group))&&(!state.query||norm(label(e)+' '+e.en.join(' ')+' '+(e.note||'')).includes(norm(state.query))));
   const done=()=>c.exercises.filter(x=>{const b=best(x.id);return b&&b.score/b.total>=pass}).length;
   const button=(text,act,cls='',extra='')=>`<button ${/\btype=/.test(extra)?'':'type="button"'} class="vw-button ${cls}" data-vact="${act}" ${extra}>${text}</button>`;
   function toolbar(){
-   if(!state.selected.size&&!state.game.size)return '';
-   return `<div class="vw-tray" aria-label="Ausgewählte Wörter"><div><span class="vw-tray-count">${state.selected.size}</span><span>ausgewählt</span>${state.selected.size?button('Keine','none','vw-quiet'):''}</div><div>${button(icon('cards')+' Lernkarten','cards','vw-secondary',state.selected.size?'':'disabled')}${button(icon('game')+' '+(state.game.size?state.game.size+' im Spiel':'Ins Spiel'),'play','vw-primary',state.game.size||state.selected.size?'':'disabled')}</div></div>`;
-  }
-  function tile(e){
-   const pick=state.selected.has(e.id),g=state.game.has(e.id);
-   return `<article class="vw-tile${pick?' is-picked':''}" data-word="${H(e.id)}"><label class="vw-pick"><input type="checkbox" data-vpick="${H(e.id)}" ${pick?'checked':''}><span class="vw-sr">${H(label(e))} auswählen</span></label><button class="vw-open" data-vopen="${H(e.id)}" aria-label="${H(label(e))}: Wort entdecken"><span class="vw-tile-art">${art(e)}</span><span class="vw-tile-title">${e.article?`<small>${H(e.article)}</small> `:''}${H(e.term)}</span><span class="vw-tile-meaning" lang="en">${H(e.en.slice(0,2).join(' · '))}</span></button><button class="vw-game-add${g?' is-added':''}" data-vgame="${H(e.id)}" aria-label="${H(label(e))} ${g?'aus Spiel entfernen':'zum Spiel hinzufügen'}" aria-pressed="${g}">${icon(g?'check':'plus')}${g?'Im Spiel':'Spiel'}</button></article>`;
-  }
-  function catalogue(){
-   const list=filtered(),visible=list.slice(0,state.page*PAGE);
-   return `<section id="vw-words" aria-labelledby="vw-words-title"><div class="vw-section-head"><div><p class="vw-overline">Entdecken</p><h2 id="vw-words-title">Wörter, die bleiben.</h2></div><span class="vw-count">${list.length} Wörter & Wendungen</span></div><div class="vw-discover-controls"><label class="vw-search">${icon('search')}<span class="vw-sr">Wörter oder Bedeutungen suchen</span><input type="search" value="${H(state.query)}" placeholder="Ein Wort, eine Bedeutung …" data-vsearch></label><label class="vw-group-label"><span class="vw-sr">Wortgruppe</span><select data-vgroup><option value="">Alle Wortgruppen</option>${groups.map(g=>`<option ${state.group===g?'selected':''} value="${H(g)}">${H(g)}</option>`).join('')}</select></label></div><div class="vw-list-actions">${button('Ganzes Kapitel auswählen','all','vw-quiet')}${state.group||state.query?button('Diese Treffer auswählen','filtered','vw-quiet'):''}<div class="vw-view-switch" aria-label="Darstellung">${button('Bildkarten','view-cards',state.view==='cards'?'is-on':'','aria-pressed="'+(state.view==='cards')+'"')}${button('Kompakt','view-list',state.view==='list'?'is-on':'','aria-pressed="'+(state.view==='list')+'"')}</div></div><div class="vw-word-grid ${state.view==='list'?'vw-compact':''}" id="vw-grid">${visible.length?visible.map(tile).join(''):'<p class="vw-empty">Kein Treffer. Versuch ein anderes Wort oder eine englische Bedeutung.</p>'}</div>${list.length>visible.length?`<div class="vw-more">${button('Weitere '+Math.min(PAGE,list.length-visible.length)+' entdecken','more','vw-secondary')}<span>${visible.length} von ${list.length}</span></div>`:''}</section>`;
+   if(!state.game.size)return '';
+   return `<div class="vw-tray">${button(icon('game')+' '+state.game.size+' im Spiel','play','vw-primary')}</div>`;
   }
   function rounds(){
    const blocks=c.exercises.slice(0,state.roundPage*6),total=c.exercises.length;
@@ -100,17 +91,8 @@
   }
   function home(){
    state.round=null;
-   host.innerHTML=`<article class="vw-studio" lang="de"><nav class="vw-back"><a href="#/v">${icon('back')} Wortschatz</a><span>C1 · Wortwelt ${c.n-260}</span></nav><section class="vw-hero"><div><p class="vw-overline">Deutsch fürs echte Leben</p><h1>${H(c.title)}</h1><p class="vw-hero-line">${H(c.tagline||'Verstehen. Verbinden. Erinnern.')}</p><div class="vw-hero-actions">${button('Lernen starten '+icon('arrow'),'learn','vw-primary')}<a class="vw-text-link" href="#vw-words" data-vjump="vw-words">${words.length} Wörter entdecken</a>${photoLink(c.n)}</div><div class="vw-progress"><span>${done()} von ${c.exercises.length} Runden</span><span class="vw-progress-line"><i style="width:${Math.round(done()/Math.max(1,c.exercises.length)*100)}%"></i></span></div></div><div class="vw-hero-art" aria-hidden="true">${root.C1_ART.hero(c.n-260)}</div></section><div class="vw-content">${catalogue()}${rounds()}<details class="vw-method"><summary>So lernst du mit dieser Wortwelt</summary><div class="vw-method-grid"><p><b>1. Verstehen.</b> Öffne ein Wort. Verbinde Bedeutung, Merkbild und belegten Kontext.</p><p><b>2. Erinnern.</b> Versuche die Antwort, bevor du sie ansiehst. Ein Fehler zeigt dir, was du wiederholen kannst.</p><p><b>3. Verteilen.</b> Erstelle Lernkarten und komm zu den fälligen Karten zurück. Die Abstände richten sich nach deinen Antworten.</p><p><b>4. Anwenden.</b> Spiele mit deinen Wörtern. Sprich oder schreibe danach einen eigenen Satz.</p></div><p class="vw-small">Lernprinzipien: <a href="https://doi.org/10.1126/science.1152408" target="_blank" rel="noopener">Abrufübungen</a> und <a href="https://doi.org/10.1177/1529100612453266" target="_blank" rel="noopener">verteilte Wiederholung</a>. Ein Bild hilft beim Verstehen; die eigene Erinnerung prüfst du ohne eingeblendete Lösung.</p></details><details class="vw-method"><summary>Quellen & vollständige Wortliste</summary><p class="vw-small">Alle ${words.length} Einträge dieses Kapitels sind hier enthalten. Grundlage: Deutsch intensiv Wortschatz C1, Klett, Kapitel ${c.n-260}. Die Wortkarten, Illustrationen und Abrufübungen wurden neu gestaltet. Beispiele sind belegte Sätze und Wortverbindungen aus Tatoeba, Wiktionary oder den jeweils verlinkten Originalquellen. Die Belege im Katalog bleiben von den eigens verfassten Übungsszenen getrennt. Lückentexte sind aus diesen Belegen abgeleitet; Auslassungen sind mit … markiert. Englische Belegübersetzungen ohne eigene Quellenangabe sind redaktionelle Übersetzungen.</p><ul class="vw-word-index">${words.map(e=>`<li><button data-vopen="${H(e.id)}">${H(label(e))}</button></li>`).join('')}</ul></details></div><div id="vw-tray-host">${toolbar()}</div><div class="vw-sr" role="status" aria-live="polite" id="vw-status"></div></article>`;
+   host.innerHTML=`<article class="vw-studio" lang="de"><nav class="vw-back"><a href="#/v">${icon('back')} Wortschatz</a><span>C1 · Wortwelt ${c.n-260}</span></nav><section class="vw-hero"><div><p class="vw-overline">Deutsch fürs echte Leben</p><h1>${H(c.title)}</h1><p class="vw-hero-line">${H(c.tagline||'Verstehen. Verbinden. Erinnern.')}</p><div class="vw-hero-actions">${button('Lernen starten '+icon('arrow'),'learn','vw-primary')}${photoLink(c.n)}</div><div class="vw-progress"><span>${done()} von ${c.exercises.length} Runden</span><span class="vw-progress-line"><i style="width:${Math.round(done()/Math.max(1,c.exercises.length)*100)}%"></i></span></div></div><div class="vw-hero-art" aria-hidden="true">${root.C1_ART.hero(c.n-260)}</div></section><div class="vw-content">${rounds()}<details class="vw-method"><summary>So lernst du mit dieser Wortwelt</summary><div class="vw-method-grid"><p><b>1. Verstehen.</b> Öffne ein Wort. Verbinde Bedeutung, Merkbild und belegten Kontext.</p><p><b>2. Erinnern.</b> Versuche die Antwort, bevor du sie ansiehst. Ein Fehler zeigt dir, was du wiederholen kannst.</p><p><b>3. Verteilen.</b> Erstelle Lernkarten und komm zu den fälligen Karten zurück. Die Abstände richten sich nach deinen Antworten.</p><p><b>4. Anwenden.</b> Spiele mit deinen Wörtern. Sprich oder schreibe danach einen eigenen Satz.</p></div><p class="vw-small">Lernprinzipien: <a href="https://doi.org/10.1126/science.1152408" target="_blank" rel="noopener">Abrufübungen</a> und <a href="https://doi.org/10.1177/1529100612453266" target="_blank" rel="noopener">verteilte Wiederholung</a>. Ein Bild hilft beim Verstehen; die eigene Erinnerung prüfst du ohne eingeblendete Lösung.</p></details><details class="vw-method"><summary>Quellen & vollständige Wortliste</summary><p class="vw-small">Alle ${words.length} Einträge dieses Kapitels sind hier enthalten. Grundlage: Deutsch intensiv Wortschatz C1, Klett, Kapitel ${c.n-260}. Die Wortkarten, Illustrationen und Abrufübungen wurden neu gestaltet. Beispiele sind belegte Sätze und Wortverbindungen aus Tatoeba, Wiktionary oder den jeweils verlinkten Originalquellen. Die Belege der Wortliste bleiben von den eigens verfassten Übungsszenen getrennt. Lückentexte sind aus diesen Belegen abgeleitet; Auslassungen sind mit … markiert. Englische Belegübersetzungen ohne eigene Quellenangabe sind redaktionelle Übersetzungen.</p><ul class="vw-word-index">${words.map(e=>`<li><button data-vopen="${H(e.id)}">${H(label(e))}</button></li>`).join('')}</ul></details></div><div id="vw-tray-host">${toolbar()}</div><div class="vw-sr" role="status" aria-live="polite" id="vw-status"></div></article>`;
    bridge.practice?.(host.querySelector('.vw-hero'));
-  }
-  function refreshCatalogue(){
-   const section=host.querySelector('#vw-words'),focus=host.ownerDocument.activeElement,search=focus?.hasAttribute('data-vsearch'),start=focus?.selectionStart;
-   if(section)section.outerHTML=catalogue();
-   const tray=host.querySelector('#vw-tray-host');if(tray)tray.innerHTML=toolbar();
-   if(search){const input=host.querySelector('[data-vsearch]');input?.focus();try{input?.setSelectionRange(start,start)}catch{}}
-   else if(focus?.dataset.vpick){host.querySelector('[data-vpick="'+focus.dataset.vpick+'"]')?.focus()}
-   else if(focus?.dataset.vgame){host.querySelector('[data-vgame="'+focus.dataset.vgame+'"]')?.focus()}
-   else if(focus?.hasAttribute('data-vgroup'))host.querySelector('[data-vgroup]')?.focus();
   }
   function say(e){bridge.say?.(label(e).replace('der/die','der'))}
   function openWord(id,opener){
@@ -128,7 +110,12 @@
    if(!ids.length)return;const list=selected(c,ids).map(wordPayload);
    try{await bridge.cards?.(list,c)}catch{notify('Lernkarten konnten nicht gespeichert werden. Bitte noch einmal versuchen.')}
   }
-  function addGame(id){state.game.has(id)?state.game.delete(id):state.game.add(id);refreshCatalogue();const e=byId.get(id);host.querySelector('#vw-status').textContent=label(e)+(state.game.has(id)?' ist im Spiel.':' wurde aus dem Spiel entfernt.');}
+  function addGame(id){
+   state.game.has(id)?state.game.delete(id):state.game.add(id);
+   const tray=host.querySelector('#vw-tray-host'),status=host.querySelector('#vw-status');
+   if(tray)tray.innerHTML=toolbar();
+   if(status)status.textContent=label(byId.get(id))+(state.game.has(id)?' ist im Spiel.':' wurde aus dem Spiel entfernt.');
+  }
   function startRound(ex){
    closeWord();state.round={exercise:ex,qs:questions(c,ex.wordIds,ex.wordIds.length,ex.mode==='context'?'context':'meaning'),index:0,answers:[],checked:false,given:null};paintRound();host.querySelector('h1')?.focus();
   }
@@ -155,21 +142,15 @@
    host.innerHTML=`<article class="vw-studio vw-finish"><div class="vw-finish-art">${root.C1_ART.hero(c.n-260)}</div><p class="vw-overline">${passed?'Gut verbunden.':'Die erste Verbindung steht.'}</p><h1>${score} von ${total}</h1><p>${Math.round(score/total*100)} % · ${passed?'Runde bestanden':'Bestanden ab '+Math.round(pass*100)+' %'}</p><p class="vw-intro">${missed.length?'Diese Wörter profitieren von einer zweiten Begegnung.':'Komm später zu deinen Lernkarten zurück. Mit Abstand wird Erinnern wertvoller.'}</p><div class="vw-finish-actions">${button('Zur Wortwelt','leave-round','vw-primary')}${missed.length?button(icon('cards')+' '+missed.length+' Wörter als Lernkarten','missed-cards','vw-secondary'):''}${button('Noch einmal','retry-round','vw-quiet')}</div></article>`;
   }
   function onClick(ev){
-   const b=ev.target.closest('button,[data-vjump]');if(!b||!host.contains(b))return;
+   const b=ev.target.closest('button');if(!b||!host.contains(b))return;
    if(b.hasAttribute('data-vclose')){closeWord();return}
    if(b.dataset.vsay){say(byId.get(b.dataset.vsay));return}
    if(b.dataset.vopen){openWord(b.dataset.vopen,b);return}
-   if(b.dataset.vgame){addGame(b.dataset.vgame);return}
    if(b.dataset.vround){startRound(c.exercises.find(x=>x.id===b.dataset.vround));return}
-   if(b.dataset.vjump){ev.preventDefault();host.querySelector('#'+b.dataset.vjump)?.scrollIntoView({behavior:'auto',block:'start'});return}
    const a=b.dataset.vact;if(!a)return;
-   if(a==='all')state.selected=new Set(words.map(e=>e.id));
-   if(a==='filtered')filtered().forEach(e=>state.selected.add(e.id));
-   if(a==='none')state.selected.clear();
-   if(a==='cards'){cards([...state.selected]);return}
    if(a==='single-card'){cards([b.dataset.id]);return}
    if(a==='single-game'){const id=b.dataset.id;addGame(id);b.innerHTML=icon(state.game.has(id)?'check':'plus')+' '+(state.game.has(id)?'Im Spiel':'Ins Spiel');return}
-   if(a==='play'){const ids=[...new Set([...state.game,...state.selected])];bridge.game?.(ids,c);return}
+   if(a==='play'){bridge.game?.([...state.game],c);return}
    if(a==='learn'){startRound(c.exercises.find(x=>{const b=best(x.id);return !b||b.score/b.total<pass})||c.exercises[0]);return}
    if(a==='leave-round'){home();return}
    if(a==='retry-round'){startRound(state.round.exercise);return}
@@ -177,20 +158,12 @@
    if(a==='check-answer'){ev.preventDefault();checkAnswer();return}
    if(a==='skip-answer'){checkAnswer(true);return}
    if(a==='next-answer'){state.round.index++;state.round.checked=false;paintRound();return}
-   if(a==='more')state.page++;
    if(a==='more-rounds'){state.roundPage++;host.querySelector('.vw-rounds').outerHTML=rounds();return}
-   if(a.startsWith('view-'))state.view=a.slice(5);
-   refreshCatalogue();
   }
-  function onChange(ev){
-   if(ev.target.dataset.vpick){const id=ev.target.dataset.vpick;ev.target.checked?state.selected.add(id):state.selected.delete(id);refreshCatalogue()}
-   if(ev.target.hasAttribute('data-vgroup')){state.group=ev.target.value;state.page=1;refreshCatalogue()}
-  }
-  function onInput(ev){if(ev.target.hasAttribute('data-vsearch')){state.query=ev.target.value;state.page=1;refreshCatalogue()}}
   function onSubmit(ev){if(ev.target.hasAttribute('data-vanswer')){ev.preventDefault();checkAnswer()}}
-  host.addEventListener('click',onClick);host.addEventListener('change',onChange);host.addEventListener('input',onInput);host.addEventListener('submit',onSubmit);
+  host.addEventListener('click',onClick);host.addEventListener('submit',onSubmit);
   home();
-  const instance={refresh(){if(!state.round&&host.querySelector('.vw-rounds'))host.querySelector('.vw-rounds').outerHTML=rounds()},destroy(){if(!state.alive)return;state.alive=false;host.querySelector('#vk-practice')?.remove();closeWord();host.removeEventListener('click',onClick);host.removeEventListener('change',onChange);host.removeEventListener('input',onInput);host.removeEventListener('submit',onSubmit);if(active===instance)active=null},get state(){return state},open:id=>openWord(id),chapter:c};
+  const instance={refresh(){if(!state.round&&host.querySelector('.vw-rounds'))host.querySelector('.vw-rounds').outerHTML=rounds()},destroy(){if(!state.alive)return;state.alive=false;host.querySelector('#vk-practice')?.remove();closeWord();host.removeEventListener('click',onClick);host.removeEventListener('submit',onSubmit);if(active===instance)active=null},get state(){return state},open:id=>openWord(id),chapter:c};
   active=instance;return instance;
  }
  root.C1_VOCAB={mount,refresh(){active?.refresh()},leave(){active?.destroy()},questions,grade,cloze,label,wordPayload,cardHTML,selected,sourceHTML,exampleHTML,norm};
