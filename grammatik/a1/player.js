@@ -49,7 +49,7 @@ export function stageLesson(scene) {
 function groundCast(B, set, ctx) {
   const { dpr, cam } = set.V;
   for (const actor of Object.values(B.A)) {
-    if (!actor.show || !actor.clean) continue;
+    if (!actor.show || !actor.clean || actor.key === set.V.remote) continue;
     const foot = set.foot(actor.x, actor.d);
     const z = cam.z * foot.k * dpr;
     ctx.save();
