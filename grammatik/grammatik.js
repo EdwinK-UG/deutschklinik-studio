@@ -1768,10 +1768,24 @@ const openingHTML = c => { const o = openingOf(c); return !o ? '' : `<section cl
 function mountOpening(c) {
   const box = document.querySelector(`[data-opening="${c.n}"]`); if (!box) return () => {};
   const video = box.querySelector('video'), start = box.querySelector('[data-open-play]'), label = start.querySelector('.gr-open-label'), end = box.querySelector('.gr-open-end'), cap = box.querySelector('.gr-open-cap');
-  const idle = label.textContent, tag = `k${c.n}-opening|`; let src = null, loading = null, wanted = false, gone = false, lines = [], shown = -1, from = 0, later = 0;
+  const idle = label.textContent, tag = `k${c.n}-opening|`;
+  let src = null, recording = null, loading = null, wanted = false, gone = false;
+  let lines = [], shown = -1, from = 0, later = 0, attempt = 0, cancelStart = null;
   const say = t => { label.textContent = t; };
+  const busy = () => { wanted = true; start.classList.add('busy'); say(U('Lädt …')); };
+  const ready = () => { wanted = false; start.classList.remove('busy'); say(idle); };
+  const release = () => {
+    if (src && recording) URL.revokeObjectURL(src);
+    src = recording = null;
+  };
+  function failed() {
+    ready(); start.hidden = false;
+    say(U('Der Film lädt gerade nicht. Tippe, um es noch einmal zu versuchen.'));
+  }
   const load = () => loading || (loading = (async () => {
+    const generation = attempt;
     const cues = await filmAudio(c.n), film = cues && cues[tag + 'film|-']; if (!film) throw Error('no opening film');
+    if (gone) return;
     try { lines = JSON.parse(cues[tag + 'data|-'].say).lines || []; } catch (e) { lines = []; }
     const r = await fetch(film.url); if (!r.ok) throw Error('opening film ' + r.status);
     const total = +r.headers.get('Content-Length') || 0, parts = []; let got = 0;
@@ -1781,33 +1795,108 @@ function mountOpening(c) {
       parts.push(value); got += value.length; if (wanted && total) say(U('Lädt …') + ' ' + Math.min(99, Math.round(100 * got / total)) + ' %');
     }
     if (gone) return;
-    src = URL.createObjectURL(new Blob(parts, { type: 'video/mp4' })); video.src = src; if (wanted) play();
-  })().catch(() => { loading = null; if (!gone && wanted) { wanted = false; start.classList.remove('busy'); say(U('Der Film lädt gerade nicht. Tippe, um es noch einmal zu versuchen.')); } }));
-  // On an iPhone the lesson below had no voice once this film had played: the film kept the phone's sound, even after its
-  // end. So it lets go of its recording at its end and when the lesson starts; the next start takes it up again.
-  const letGo = () => {
-    clearTimeout(later); if (wanted) { wanted = false; start.classList.remove('busy'); say(idle); }
-    if (!video.getAttribute('src')) return;
-    from = video.ended ? 0 : video.currentTime; video.pause(); video.controls = false; video.removeAttribute('src'); video.load();
-    cap.classList.remove('on'); cap.innerHTML = ''; shown = -1; say(idle); start.hidden = !end.hidden;
-  };
-  function play() {                     // a browser that wants a fresh tap for sound shows the button again
-    clearTimeout(later); document.querySelector('iframe[data-hero]')?.contentWindow?.postMessage({ type: 'werkstatt-pause' }, location.origin);   // one film at a time
-    if (!video.getAttribute('src')) { const t = from; from = 0; if (t) video.addEventListener('loadedmetadata', () => { video.currentTime = t; }, { once: true }); video.src = src; }
-    wanted = false; end.hidden = true; start.classList.remove('busy');
-    Promise.resolve(video.play()).then(() => { start.hidden = true; cap.classList.toggle('on', lines.length > 0); }, () => { start.hidden = false; say(idle); });
+    if (!got || (total && got < total)) throw Error('Incomplete opening film');
+    recording = new Blob(parts, { type: 'video/mp4' });
+    src = URL.createObjectURL(recording);
+    if (generation === attempt) video.src = src;
+    if (wanted) play();
+  })().catch(() => { if (!gone && wanted) failed(); }).finally(() => { loading = null; }));
+  // A pending start must never take the sound back from the lesson.
+  function stopStarting() {
+    ++attempt;
+    cancelStart?.(); cancelStart = null; video.onerror = null;
+    clearTimeout(later); ready();
   }
+  const letGo = () => {
+    stopStarting();
+    if (!video.hasAttribute('src')) return;
+    from = video.ended ? 0 : video.currentTime; video.pause(); video.controls = false; video.removeAttribute('src'); video.load();
+    cap.classList.remove('on'); cap.innerHTML = ''; shown = -1; start.hidden = !end.hidden;
+  };
+  // A local blob can fail in WebKit before the first frame. Retry once with
+  // the exact bytes inline. No second network request or re-encoding.
+  function inlineSource() {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result);
+      reader.onerror = reader.onabort = () => reject(reader.error);
+      cancelStart = () => reader.abort();
+      reader.readAsDataURL(recording);
+    });
+  }
+  function startVideo() {
+    // WebKit can signal "playing" and then fail to decode the first frame.
+    // Keep listening for errors until the playback clock actually advances.
+    return new Promise((resolve, reject) => {
+      const timer = setTimeout(() => finish(Error('Opening did not start')), 8000);
+      const begin = from || video.currentTime;
+      const progress = () => { if (!video.paused && video.currentTime > begin) finish(); };
+      const cancel = () => finish(Error('Opening cancelled'));
+      function finish(error) {
+        if (cancelStart !== cancel) return;
+        cancelStart = null; clearTimeout(timer); video.onerror = video.ontimeupdate = null;
+        if (error) reject(error); else resolve();
+      }
+      cancelStart = cancel;
+      video.onerror = () => finish(video.error || Error('Opening media error'));
+      video.ontimeupdate = progress;
+      try { Promise.resolve(video.play()).then(progress, finish); }
+      catch (error) { finish(error); }
+    });
+  }
+  function play() {
+    clearTimeout(later);
+    document.querySelector('iframe[data-hero]')?.contentWindow?.postMessage({ type: 'werkstatt-pause' }, location.origin);
+    const id = ++attempt;
+    end.hidden = true; busy();
+    function attach() {
+      const t = from;
+      if (t) video.addEventListener('loadedmetadata', () => { if (id === attempt) video.currentTime = t; }, { once: true });
+      video.src = src;
+    }
+    async function begin() {
+      try { await startVideo(); }
+      catch (error) { return recover(error); }
+      if (id !== attempt) return;
+      from = 0; ready(); start.hidden = true; cap.classList.toggle('on', lines.length > 0);
+      // Some decoders report the error just after playback begins.
+      video.onerror = () => recover(video.error);
+    }
+    async function recover(error) {
+      if (id !== attempt) return;
+      video.onerror = null;
+      start.hidden = false;
+      // Safari can require a new tap if the first one came before loading finished.
+      if (error?.name === 'NotAllowedError') { ready(); return; }
+      if (recording) {
+        busy();
+        from = video.currentTime || from;
+        try {
+          const inline = await inlineSource();
+          if (id !== attempt) return;
+          cancelStart = null;
+          release(); src = inline; attach();
+          return begin();
+        } catch { /* Show the retry button below. */ }
+      }
+      if (id !== attempt) return;
+      letGo(); release(); failed();
+    }
+    if (!video.hasAttribute('src')) attach();
+    return begin();
+  }
+
   const rich2 = t => H(t).replace(/\{v:([^}]*)\}/g, '<b>$1</b>').replace(/\{t:([^}]*)\}/g, '<u>$1</u>');
   const step = () => {
-    if (!video.getAttribute('src')) return;
+    if (!video.hasAttribute('src')) return;
     const t = video.currentTime, i = lines.findIndex(l => t >= l.at && t < l.to); if (i === shown) return; shown = i; const l = lines[i];
     cap.innerHTML = l ? `${l.name ? `<small>${H(l.name)}</small>` : ''}<span${l.en ? '' : ' lang="en"'}>${rich2(l.text)}</span>${l.en ? `<i lang="en">${H(l.en)}</i>` : ''}` : '';
   };
-  start.onclick = () => { if (src) return play(); wanted = true; start.classList.add('busy'); say(U('Lädt …')); video.load(); load(); };
+  start.onclick = () => { if (wanted || gone) return; if (src) return play(); busy(); video.load(); load(); };
   // the browser's own controls would cover the subtitles: they come with the first tap on the picture (which also pauses), and go at the end
-  const touch = e => { if (video.controls || !video.getAttribute('src') || (e.key && e.key !== 'Enter' && e.key !== ' ')) return; e.preventDefault(); video.controls = true; video.pause(); };
+  const touch = e => { if (video.controls || !video.hasAttribute('src') || (e.key && e.key !== 'Enter' && e.key !== ' ')) return; e.preventDefault(); video.controls = true; video.pause(); };
   video.addEventListener('click', touch); video.addEventListener('keydown', touch);
-  box.querySelector('[data-open-again]').onclick = () => { if (video.getAttribute('src')) video.currentTime = 0; play(); };
+  box.querySelector('[data-open-again]').onclick = () => { if (wanted || gone) return; if (video.hasAttribute('src')) video.currentTime = 0; play(); };
   box.querySelector('[data-open-next]').onclick = () => { const f = document.querySelector('iframe[data-hero]') || document.querySelector('.gr-hero'); if (f) scrollTo({ top: scrollY + f.getBoundingClientRect().top - topBar() - 6, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); };
   video.addEventListener('timeupdate', step); video.addEventListener('seeked', step);
   video.addEventListener('play', () => { end.hidden = true; });
@@ -1815,10 +1904,10 @@ function mountOpening(c) {
   // separately so that resuming also restores the readable phone caption.
   video.addEventListener('pause', () => cap.classList.remove('on'));
   video.addEventListener('playing', () => cap.classList.toggle('on', lines.length > 0));
-  video.addEventListener('ended', () => { if (document.fullscreenElement === video) document.exitFullscreen(); video.webkitExitFullscreen?.(); video.controls = false; end.hidden = false; later = setTimeout(letGo, 600); });
+  video.addEventListener('ended', () => { stopStarting(); if (document.fullscreenElement === video) document.exitFullscreen(); video.webkitExitFullscreen?.(); video.controls = false; end.hidden = false; later = setTimeout(letGo, 600); });
   if (!navigator.connection?.saveData) load();
   box.pauseOpening = letGo;
-  return () => { gone = true; clearTimeout(later); video.pause(); video.removeAttribute('src'); if (src) URL.revokeObjectURL(src); };
+  return () => { gone = true; stopStarting(); video.pause(); video.removeAttribute('src'); release(); };
 }
 let heroCleanup = null;
 function mountHero(c) {
