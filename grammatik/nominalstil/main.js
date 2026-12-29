@@ -4,6 +4,8 @@
    scene does – set, cast, props, film, practice – is data in its private file (.local/scenes/k482-long/lines.json with
    ?local, or from the lesson page when embedded), played by the shared player (grammatik/buehne/szene.js, format v1:
    docs/scene-format.md). This file only names the scene. */
+// Since 28 Dec 2026 a film tells the start of the story (WERKSTATT 482, opening), so the web page plays k482b: k482 without
+// those four lines. k482 itself, the whole story, stays in the private cues for players that have no opening film.
 import { playScene } from '../buehne/szene.js?v=21';
 
-playScene({ base: 'k482', set: 'redaktion', cast: ['lena', 'adler', 'berger'], feedback: 'k482', langs: ['de', 'en'], hook: '__nominalstil' });
+playScene({ base: 'k482b', set: 'redaktion', cast: ['lena', 'adler', 'berger'], feedback: 'k482', langs: ['de', 'en'], hook: '__nominalstil', roomy: true });
