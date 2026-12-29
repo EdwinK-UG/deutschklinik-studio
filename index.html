@@ -634,17 +634,17 @@ function activityStyle(url) {
   return activityStyles.get(url);
 }
 const grammarActivities = {
-  A2:()=>import('./grammatik/activities/a2.mjs?v=06666ac5348a'),
+  A2:()=>import('./grammatik/activities/a2.mjs?v=d434a64b7e2e'),
   B1:()=>import('./grammatik/activities/b1.mjs?v=d72b7a6e5c25'),
-  B2:()=>import('./grammatik/activities/b2.mjs?v=46318e5b3e3f'),
-  C1:()=>import('./grammatik/activities/c1.mjs?v=5915a06d1601'),
+  B2:()=>import('./grammatik/activities/b2.mjs?v=b238b33952e1'),
+  C1:()=>import('./grammatik/activities/c1.mjs?v=5ef39b3bcc6d'),
   ref:()=>import('./grammatik/activities/ref.mjs?v=c20151821c6d')
 };
 async function loadGrammarInteraction(n,level) {
   const extra=grammarActivities[level];
   try {
     const [lesson,course,tools]=await Promise.all([
-      n===1 ? import('./grammatik/pronouns.mjs?v=dafc88f3b2a4') : import('./grammatik/a1.mjs?v=283949dbdb73'),
+      n===1 ? import('./grammatik/pronouns.mjs?v=dafc88f3b2a4') : import('./grammatik/a1.mjs?v=5a49d25cd578'),
       extra?.(),
       extra && import('./grammatik/activities/explore.mjs?v=212be96fa008'),
       activityStyle('grammatik/pronouns.css?v=f86751f35f44'),

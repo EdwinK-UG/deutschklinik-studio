@@ -164,3 +164,19 @@ test('the A1 module leaves the pilot, vocabulary, and other levels untouched',()
     assert.equal(page.innerHTML,html);
   }
 });
+
+test('each cat picture gives an accessible clue without naming the missing preposition',()=>{
+  const {page,q,start,click}=fixture(35);
+  start();
+  for(const [pic,prompt,options] of lessons.get(35).checks){
+    const art=q('.a1-practice .a1-art');
+    assert.equal(art.getAttribute('role'),'img');
+    assert.equal(art.getAttribute('aria-hidden'),null);
+    assert.ok(pic.description);
+    assert.equal(art.getAttribute('aria-label'),pic.description);
+    const solution=options.split('|')[0];
+    if(!prompt.includes('zwischen'))assert.ok(!pic.description.toLowerCase().split(' ').includes(solution));
+    [...page.querySelectorAll('.a1-practice .a1-option')].find(el=>el.textContent===solution).click();
+    click('.a1-feedback button');
+  }
+});

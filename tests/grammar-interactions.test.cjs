@@ -123,6 +123,18 @@ test('the complete course supports switching, comparison, practice, correction a
     finish();
   }
 });
+test('adjective choices vary the ending, and interchangeable connectors never compete',()=>{
+  for(const [i,stem] of ['klein','rot','neu'].entries()){
+    const choices=course[41].checks[i][2].split('|');
+    assert.ok(choices.every(word=>word.startsWith(stem)));
+  }
+  for(const [n,pair] of [[152,['weil','da']],[412,['selbst wenn','auch wenn']]]){
+    for(const [, ,options] of course[n].checks.slice(0,2)){
+      const words=options.toLowerCase().split('|');
+      assert.equal(words.filter(word=>pair.includes(word)).length,1);
+    }
+  }
+});
 test('changing each object adjusts the order, including accusative before dative',()=>{
   const {click,voice,finish}=setup(22);
   assert.equal(voice(),'Ich gebe es ihr.');

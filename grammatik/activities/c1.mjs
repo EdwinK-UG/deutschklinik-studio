@@ -28,8 +28,8 @@ export default {
   ],
   412: [
     ["link", "Wann bleibt das Ergebnis gleich?", "Einwand", "Unveränderte Folge"],
-    ["@train", "Gedankenspiel", "Ein Taxi hätte nicht gereicht.", "[Selbst wenn] wir ein Taxi genommen hätten, wäre der Zug weg gewesen."],
-    ["@rain", "Tatsache", "Es regnet. Wir spielen trotzdem.", "[Auch wenn] es regnet, spielen wir weiter."],
+    ["@train", "Gedankenspiel", "Ein Taxi hätte nicht gereicht.", "[Selbst wenn] wir ein Taxi genommen hätten, wäre der Zug weg gewesen.", "Damit", "Deshalb"],
+    ["@rain", "Tatsache", "Es regnet. Wir spielen trotzdem.", "[Auch wenn] es regnet, spielen wir weiter.", "Weil", "Trotzdem"],
     ["@office", "Ohne wenn", "Mehr Zeit hätte nichts geändert.", "[Hätten] wir auch mehr Zeit gehabt, wäre es dabei geblieben."],
   ],
   413: [

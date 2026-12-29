@@ -376,10 +376,10 @@ lesson(35,'Wo ist die Katze? Wähle einen Platz.|Where is the cat? Pick a spot.|
     return demo('Die Katze '+(i===8?'ist':'sitzt')+' {d:'+location+'}.',
       ['auf + dem','unter + dem','neben + dem','vor + dem','hinter + dem','zwischen + den · Plural','in + dem → im','an + dem → am','über + dem'][i],{place:positions[i]});
   },[
-    [{place:'unter'},'Die Katze sitzt __ dem Tisch.','unter|auf|neben','Wo? ↓'],
-    [{place:'zwischen'},'Die Katze sitzt zwischen __ Stühlen.','den|die|dem','Dativ Plural → den'],
-    [{place:'in'},'Die Katze sitzt __ Karton.','im|in den|am','in + dem → im'],
-    [{place:'hinter'},'Die Katze sitzt __ dem Karton.','hinter|vor|auf','Der Karton ist vorn.']
+    [{place:'unter',description:'Die Katze sitzt auf dem Boden zwischen den Tischbeinen.'},'Die Katze sitzt __ dem Tisch.','unter|auf|neben','Wo? ↓'],
+    [{place:'zwischen',description:'Links und rechts von der Katze steht je ein Stuhl.'},'Die Katze sitzt zwischen __ Stühlen.','den|die|dem','Dativ Plural → den'],
+    [{place:'in',description:'Nur der Kopf und die Brust der Katze ragen aus dem Karton.'},'Die Katze sitzt __ Karton.','im|in den|am','in + dem → im'],
+    [{place:'hinter',description:'Der Karton verdeckt einen Teil der Katze. Die Katze sitzt außerhalb des Kartons.'},'Die Katze sitzt __ dem Karton.','hinter|vor|auf','Der Karton ist vorn.']
   ],[1]);
 
 // A diary in two tenses, then linking main clauses
@@ -610,7 +610,18 @@ function quizPanel(section,lesson,ctx) {
     const solution=words[0];
     const offset=(ctx.n+index)%words.length;
     find(root,'.a1-progress').textContent=(index+1)+' / '+checks.length;
-    find(root,'.a1-art').innerHTML=artwork(pic);
+    const art=find(root,'.a1-art');
+    art.innerHTML=artwork(pic);
+    if(pic.description){
+      art.removeAttribute('aria-hidden');
+      art.setAttribute('role','img');
+      art.setAttribute('aria-label',pic.description);
+      art.lang='de';
+    }else{
+      art.setAttribute('aria-hidden','true');
+      art.removeAttribute('role');
+      art.removeAttribute('aria-label');
+    }
     gap.innerHTML='<span class="pp-line">'+ctx.fmt(before)+'<span class="pp-gap">…</span>'+ctx.fmt(after)+'</span>';
     answers.replaceChildren();
     feedback.textContent='';

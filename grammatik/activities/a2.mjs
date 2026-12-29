@@ -27,7 +27,7 @@ export default {
     ["kato", "Lockere Bitte", "Zeig mir das Foto.", "Zeig mir [mal] das Foto."],
   ],
   22: [
-    ["give", "Wer bekommt was?", "Nomen", "Zwei Pronomen"],
+    ["give", "Wer bekommt was?", "Nomen", "Ersetzen"],
     ["book>mia", "Mia", "Ich gebe ~Mia~ das Buch.", "Ich gebe [es] ~ihr~."],
     ["ball>opa", "Opa", "Ich zeige ~Opa~ den Ball.", "Ich zeige [ihn] ~ihm~."],
     ["bag>kids", "Kinder", "Ich bringe ~den Kindern~ die Tasche.", "Ich bringe [sie] ~ihnen~."],
@@ -123,9 +123,9 @@ export default {
   ],
   41: [
     ["case", "Die Endung wechselt mit dem Fall", "Ohne Adjektiv", "Mit Adjektiv"],
-    ["dog", "Nominativ", "Ein Hund spielt.", "Ein [kleiner] Hund spielt."],
-    ["ball", "Akkusativ", "Ich kaufe einen Ball.", "Ich kaufe einen [roten] Ball."],
-    ["book", "Dativ", "Ich komme mit einem Buch.", "Ich komme mit einem [neuen] Buch."],
+    ["dog", "Nominativ", "Ein Hund spielt.", "Ein [kleiner] Hund spielt.", "kleine", "kleines"],
+    ["ball", "Akkusativ", "Ich kaufe einen Ball.", "Ich kaufe einen [roten] Ball.", "rote", "roter"],
+    ["book", "Dativ", "Ich komme mit einem Buch.", "Ich komme mit einem [neuen] Buch.", "neue", "neuem"],
   ],
   42: [
     ["compare", "Größer, kleiner oder gleich?", "Zwei Dinge", "Vergleich"],

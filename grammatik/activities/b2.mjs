@@ -11,9 +11,9 @@ export default {
   ],
   87: [
     ["link", "Drei Plätze für die Verbindung", "Zwei Gedanken", "Verbposition"],
-    ["@rain", "Position 0", "Wir gehen hinein. Es regnet.", "Wir gehen hinein, [denn] es ~regnet~."],
+    ["@rain", "Position 0", "Wir gehen hinein. Es regnet jetzt.", "Wir gehen hinein, [denn] es ~regnet~ jetzt."],
     ["@rain", "Position 1", "Es regnet. Wir gehen hinein.", "Es regnet. [Deshalb] ~gehen~ wir hinein."],
-    ["@rain", "Nebensatz", "Wir gehen hinein. Es regnet.", "Wir gehen hinein, [weil] es ~regnet~."],
+    ["@rain", "Nebensatz", "Wir gehen hinein. Es regnet jetzt.", "Wir gehen hinein, [weil] es jetzt ~regnet~."],
   ],
   88: [
     ["give", "Die Reihenfolge in der Satzmitte", "Zwei Nomen", "Ersetzen"],
@@ -276,7 +276,7 @@ export default {
     ["tea", "Ohne Artikel", "mit Tee", "mit [warmem] Tee"],
   ],
   146: [
-    ["compare", "Wie verändern sich die Stufen?", "Zwei Dinge", "Steigerung"],
+    ["compare", "Wie verändern sich die Stufen?", "Grundform", "Steigerung"],
     ["apple", "Positiv", "groß", "Alle drei Äpfel sind [gleich groß]."],
     ["ball", "Komparativ", "groß", "Der erste Ball ist [größer] als der zweite."],
     ["book", "Superlativ", "klein", "Das dritte Buch ist [am kleinsten]."],
@@ -308,8 +308,8 @@ export default {
   ],
   152: [
     ["link", "Grund oder Gegengrund?", "Situation", "Verbindung"],
-    ["@rain", "Grund am Ende", "Ich bleibe hier. Es regnet.", "Ich bleibe hier, [weil] es regnet."],
-    ["@snow", "Grund am Anfang", "Es schneit. Die Straße ist gesperrt.", "[Da] es schneit, ist die Straße gesperrt."],
+    ["@rain", "Grund am Ende", "Ich bleibe hier. Es regnet.", "Ich bleibe hier, [weil] es regnet.", "obwohl", "damit"],
+    ["@snow", "Grund am Anfang", "Es schneit. Die Straße ist gesperrt.", "[Da] es schneit, ist die Straße gesperrt.", "Obwohl", "Damit"],
     ["@walk", "Gegengrund", "Es regnet. Wir gehen trotzdem raus.", "Wir gehen raus, [obwohl] es regnet."],
   ],
   153: [
