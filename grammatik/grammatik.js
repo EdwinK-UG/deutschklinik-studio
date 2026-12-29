@@ -318,9 +318,12 @@ const CSS = `
 .gr-open-end{position:absolute;inset:0;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:center;align-content:center;background:rgba(20,30,38,.55)}
 .gr-open-cap{display:none}
 @media(max-width:600px){.gr-open{margin:1.1rem 0 1.6rem}.gr-open-screen{border-radius:.8rem}.gr-open-disc{width:62px;height:62px}.gr-parthead h2{font-size:1.15rem}.gr-parthead p:last-child{font-size:.9rem}
-  .gr-open-cap.on{display:block;min-height:3.9rem;margin:.6rem 0 0;text-align:center;font-weight:600;font-size:1.02rem;line-height:1.35}
-  .gr-open-cap small{display:block;font-weight:700;font-size:.74rem;color:var(--mut)}.gr-open-cap i{display:block;font-style:normal;font-weight:500;font-size:.86rem;color:var(--mut)}
-  .gr-open-cap b{background:#ffe08a;color:#2a2f3a;border-radius:.3rem;padding:0 .25rem}.gr-open-cap u{text-decoration:none;box-shadow:inset 0 0 0 1.5px currentColor;border-radius:.3rem;padding:0 .25rem}}
+  /* The movie has its own small burned-in text. The phone version covers it
+     inside the picture and lets native controls take over when tapped. */
+  .gr-open-screen .gr-open-cap.on:not(:empty){position:absolute;inset:auto 0 0;display:grid;align-content:center;min-height:15%;margin:0;padding:.3rem .55rem .4rem;pointer-events:none;background:#0d1013;color:white;text-align:center;text-wrap:balance;overflow-wrap:anywhere;font:500 clamp(14px,3.6vw,17px)/1.24 system-ui,sans-serif}
+  .gr-open-cap small{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .gr-open-cap i{font-style:normal;font-size:.88em;color:#dce8ee}
+  .gr-open-cap b{color:#a3e8d9}.gr-open-cap u{color:#ffdf96;text-underline-offset:.15em}}
 @media(prefers-reduced-motion:reduce){.gr-open-play.busy .gr-open-disc{animation:none}.gr-open-disc{transition:none}}
 iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;z-index:2000!important;border-radius:0!important;margin:0!important;max-width:none!important}
 .gr-hero-after{grid-template-columns:1fr!important}
@@ -329,6 +332,36 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .gr-hero h1{font-family:Fraunces,serif;font-weight:700;font-size:2.25rem;line-height:1.08;letter-spacing:-.02em;margin:.1rem 0 .25rem}
 .gr-kick{font-family:Newsreader,serif;font-style:italic;font-size:1.35rem;color:var(--mut);margin:0 0 .8rem}
 .gr-intro{font-size:1rem;margin:0 0 1rem}
+/* Still illustrations use HTML for the teaching text so it wraps at phone sizes.
+   Neither these rules nor the art kit are installed inside a film frame. */
+.gr-still{display:grid;grid-template-columns:minmax(0,1fr);text-align:center;background:var(--card);color:var(--fg);overflow:hidden;overflow-wrap:anywhere}
+.gr-still>img,.gr-still>svg{width:100%;height:auto;display:block;background:var(--cream)}
+.gr-still>img{aspect-ratio:3/2;object-fit:cover}
+.gr-still .gr-example{padding:.75rem 1rem;font:600 clamp(1rem,1.8vw,1.125rem)/1.38 Inter,system-ui,sans-serif;letter-spacing:-.01em;text-wrap:balance}
+.gr-still .gr-example strong{color:var(--ac);font-weight:750}
+.gr-still .gr-key{padding:.65rem 1rem;font:550 .92rem/1.4 Inter,system-ui,sans-serif;text-wrap:balance;background:var(--cream);border-top:1px solid var(--cream-b)}
+.gr-concept>figure:has(.gr-still){width:min(100%,32rem);margin:1.5rem auto .85rem;border:1px solid var(--line);box-shadow:var(--shadow)}
+.gr-time{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;padding:.95rem .4rem;background:var(--cream);font:550 .92rem/1.35 Inter,system-ui,sans-serif;hyphens:auto}
+.gr-time span{position:relative;padding-top:.15rem;color:var(--fg)}
+.gr-time span::before{content:'';display:block;margin:0 auto .55rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--mut);position:relative;z-index:1}
+.gr-time span:nth-child(2)::before{background:var(--ac);box-shadow:0 0 0 4px var(--card)}
+.gr-time::before{content:'';position:absolute;inset:calc(1.475rem - 1px) 17% auto;height:2px;background:var(--line)}
+.gr-phrase{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:.45rem;padding:.9rem .7rem;background:var(--cream);border-top:1px solid var(--cream-b)}
+.gr-phrase>span{min-width:0;padding:.32rem .45rem;color:var(--term);background:var(--card);border:1px solid var(--line);border-radius:.45rem;font:550 1rem/1.4 Inter,system-ui,sans-serif;hyphens:auto}
+.gr-phrase strong,.gr-roles strong{color:var(--ac)}
+.gr-scale{display:grid;gap:.65rem;padding:1rem;border-block:1px solid var(--cream-b);background:var(--cream)}
+.gr-scale>span{display:grid;grid-template-columns:46% 1fr;align-items:center;gap:.6rem;text-align:left;font:550 .95rem/1.35 Inter,system-ui,sans-serif}
+.gr-scale i{height:.55rem;border-radius:.4rem;background:linear-gradient(to right,var(--ac) var(--amount),var(--line) var(--amount))}
+.gr-still{scroll-margin-top:calc(var(--dk-header,65px) + 4.5rem)}
+.gr-terms,.gr-roles{display:flex;flex-wrap:wrap;gap:.5rem;padding:1rem;background:var(--cream);border-top:1px solid var(--cream-b);align-items:stretch;justify-content:center}
+.gr-terms>span,.gr-roles>span{display:grid;place-content:center;gap:.25rem;background:var(--card);border:1px solid var(--line);border-bottom:3px solid var(--term);border-radius:.55rem;padding:.6rem .5rem;min-width:0;font:600 1rem/1.3 Inter,system-ui,sans-serif;flex:1 1 5.5rem}
+/* Wrap all four terms into two pairs when one row would make the words too small. */
+.gr-terms{padding-inline:.625rem}
+.gr-terms>span{color:var(--term);flex-basis:clamp(0px,(24rem - 100%)*100,calc(50% - .25rem));padding-inline:.25rem;display:flex;flex-direction:column;min-width:min-content;max-width:100%;overflow-wrap:break-word;hyphens:auto}
+.gr-roles>b{flex:1 0 100%;padding:.45rem .75rem;border-radius:.6rem;background:var(--ink);color:var(--card);font:600 1.05rem/1.25 Inter,system-ui,sans-serif}
+.gr-roles>span{display:block;align-content:center;flex:1 1 4.4rem;min-width:min-content;max-width:100%;overflow-wrap:break-word;hyphens:auto;color:var(--fg)}
+.gr-ref-art .gr-roles>span{flex-basis:3rem}
+.gr-roles small{display:block;color:var(--term);margin-bottom:.2rem}.gr-terms small{font-weight:500}
 .gr-art{margin:0;background:var(--cream);border:1px solid var(--cream-b);border-radius:1.4rem;overflow:hidden;box-shadow:var(--shadow)}
 .gr-art svg{display:block;width:100%;height:auto}
 .gr-art figcaption{display:flex;align-items:center;gap:.6rem;justify-content:center;padding:.75rem 1rem .9rem;font-family:Newsreader,serif;font-size:1.3rem;text-align:center;flex-wrap:wrap}
@@ -795,66 +828,9 @@ function css() { if (!$('grcss')) { const s = document.createElement('style'); s
 
 /* ---------- illustrations (drawn in code, follow light/dark theme) ---------- */
 const ART = {
-  kite(small) {
-    const lab = (x, y, t, c) => `<g transform="translate(${x} ${y})"><rect x="-27" y="-15" width="54" height="26" rx="13" fill="var(--${c})"/><text y="3" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="13" fill="var(--card)">${t}</text></g>`;
-    return `<svg viewBox="0 0 520 360" role="img" aria-label="Ein Opa schenkt seinem Enkel einen Drachen.">
-<defs><linearGradient id="grsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
-<marker id="grarr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--dat)"/></marker></defs>
-<rect width="520" height="360" fill="url(#grsky)"/>
-<circle cx="440" cy="70" r="40" fill="var(--sun)" opacity=".25"/><circle cx="440" cy="70" r="27" fill="var(--sun)"/>
-<g fill="var(--cloud)"><ellipse cx="96" cy="66" rx="40" ry="13"/><ellipse cx="118" cy="56" rx="24" ry="15"/><ellipse cx="326" cy="40" rx="30" ry="9"/><ellipse cx="342" cy="33" rx="16" ry="10"/></g>
-<path d="M60 112q6-6 12 0q6-6 12 0M380 132q5-5 10 0q5-5 10 0" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" opacity=".45"/>
-<path d="M0 262Q120 212 250 248T520 236V360H0Z" fill="var(--hill2)"/>
-<path d="M0 300Q170 262 310 290T520 282V360H0Z" fill="var(--hill1)"/>
-<g opacity=".18" fill="var(--ink)"><ellipse cx="170" cy="330" rx="56" ry="8"/><ellipse cx="372" cy="330" rx="40" ry="7"/></g>
-<!-- Opa -->
-<g>
- <rect x="150" y="250" width="17" height="76" rx="8" fill="var(--pants)"/><rect x="173" y="250" width="17" height="76" rx="8" fill="var(--pants)"/>
- <ellipse cx="156" cy="326" rx="14" ry="6" fill="var(--ink)"/><ellipse cx="186" cy="326" rx="14" ry="6" fill="var(--ink)"/>
- <path d="M134 214q0-46 36-46q36 0 36 46v44q0 8-8 8h-56q-8 0-8-8z" fill="var(--nom)"/>
- <path d="M170 170v96" stroke="var(--card)" stroke-width="2" opacity=".5"/>
- <g fill="var(--card)" opacity=".75"><circle cx="176" cy="196" r="2.4"/><circle cx="176" cy="214" r="2.4"/><circle cx="176" cy="232" r="2.4"/></g>
- <path d="M140 200q-14 30-4 58" stroke="var(--nom)" stroke-width="15" stroke-linecap="round" fill="none"/>
- <circle cx="138" cy="260" r="7.5" fill="var(--skin1)"/>
- <path d="M200 192q24 6 40 -12" stroke="var(--nom)" stroke-width="15" stroke-linecap="round" fill="none"/>
- <rect x="162" y="150" width="16" height="20" rx="6" fill="var(--skin1)"/>
- <circle cx="170" cy="134" r="28" fill="var(--skin1)"/>
- <path d="M143 136q-3-26 13-34q-12 14-6 34zM197 136q3-26-13-34q12 14 6 34z" fill="var(--hair1)"/>
- <path d="M150 112q20-14 40 0" stroke="var(--hair1)" stroke-width="5" stroke-linecap="round" fill="none"/>
- <circle cx="141" cy="138" r="5" fill="var(--skin2)"/><circle cx="199" cy="138" r="5" fill="var(--skin2)"/>
- <g fill="none" stroke="var(--ink)" stroke-width="2"><circle cx="160" cy="132" r="7"/><circle cx="180" cy="132" r="7"/><path d="M167 132h6"/></g>
- <circle cx="160" cy="132" r="2" fill="var(--ink)"/><circle cx="180" cy="132" r="2" fill="var(--ink)"/>
- <path d="M157 147q13-9 26 0q-4 6-13 3q-9 3-13-3z" fill="var(--hair1)"/>
- <path d="M164 154q6 4 12 0" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" fill="none"/>
-</g>
-<!-- Drachen -->
-<g transform="rotate(-12 268 148)">
- <path d="M268 74L310 140L268 214L228 140Z" fill="var(--akk)"/>
- <path d="M268 74L310 140H268Z" fill="var(--card)" opacity=".28"/><path d="M228 140L268 214V140Z" fill="var(--card)" opacity=".18"/>
- <path d="M268 74V214M228 140H310" stroke="var(--card)" stroke-width="2.5" opacity=".7"/>
- <path d="M268 214q-10 22 6 38q16 16 0 40" stroke="var(--ink)" stroke-width="1.6" fill="none" opacity=".55"/>
- <g fill="var(--nom)"><path d="M262 232l12-6l-2 12z"/><path d="M270 262l12-4l-4 11z"/></g><path d="M266 284l11-2l-5 10z" fill="var(--dat)"/>
-</g>
-<circle cx="241" cy="180" r="7.5" fill="var(--skin1)"/>
-<!-- Enkel -->
-<g>
- <rect x="357" y="270" width="14" height="56" rx="7" fill="var(--pants)"/><rect x="376" y="270" width="14" height="56" rx="7" fill="var(--pants)"/>
- <ellipse cx="362" cy="326" rx="11" ry="5" fill="var(--ink)"/><ellipse cx="386" cy="326" rx="11" ry="5" fill="var(--ink)"/>
- <path d="M350 246q0-36 24-36q24 0 24 36v26q0 6-6 6h-36q-6 0-6-6z" fill="var(--dat)"/>
- <path d="M356 228q-18-14-26-36" stroke="var(--dat)" stroke-width="12" stroke-linecap="round" fill="none"/>
- <circle cx="329" cy="188" r="6.5" fill="var(--skin1)"/>
- <path d="M393 228q16-14 18-38" stroke="var(--dat)" stroke-width="12" stroke-linecap="round" fill="none"/>
- <circle cx="411" cy="186" r="6.5" fill="var(--skin1)"/>
- <circle cx="374" cy="186" r="24" fill="var(--skin1)"/>
- <g fill="var(--hair2)"><circle cx="356" cy="170" r="9"/><circle cx="366" cy="163" r="10"/><circle cx="379" cy="161" r="10"/><circle cx="391" cy="167" r="9"/><circle cx="396" cy="176" r="6"/><circle cx="352" cy="179" r="6"/></g>
- <circle cx="351" cy="190" r="4.5" fill="var(--skin2)"/><circle cx="397" cy="190" r="4.5" fill="var(--skin2)"/>
- <circle cx="366" cy="188" r="2.6" fill="var(--ink)"/><circle cx="382" cy="188" r="2.6" fill="var(--ink)"/>
- <path d="M364 198q10 10 20 0z" fill="var(--ink)"/>
- <g fill="var(--die)" opacity=".35"><circle cx="360" cy="196" r="3.5"/><circle cx="388" cy="196" r="3.5"/></g>
-</g>
-<path d="M300 106Q348 96 352 150" fill="none" stroke="var(--dat)" stroke-width="2.4" stroke-dasharray="5 6" marker-end="url(#grarr)"/>
-${small ? '' : lab(170, 84, 'Wer?', 'nom') + lab(374, 132, 'Wem?', 'dat') + lab(222, 60, 'Was?', 'akk')}
-</svg>`;
+  kite() {
+    return PAGE.svg('<image href="assets/grammar/kite.webp" width="520" height="360" preserveAspectRatio="xMidYMid slice"/>',
+      'Ein Opa schenkt seinem Enkel einen Drachen.');
   },
   vcover() {
     const card = (x, y, r, ar, w, c) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-92" y="-40" width="184" height="80" rx="14" fill="var(--card)" stroke="var(--line)" stroke-width="2"/><rect x="-92" y="-40" width="184" height="9" rx="4" fill="${c}"/>
@@ -866,13 +842,8 @@ ${small ? '' : lab(170, 84, 'Wer?', 'nom') + lab(374, 132, 'Wem?', 'dat') + lab(
   cover() {
     const tile = (x, y, r, t, c, s) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-38" y="-22" width="76" height="44" rx="12" fill="var(--${s})" stroke="var(--${c})" stroke-width="2"/><text y="8" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="22" fill="var(--${c})">${t}</text></g>`;
     return `<svg viewBox="0 0 320 230" role="img" aria-label="Ein offenes Buch mit Artikeln">
-<ellipse cx="160" cy="206" rx="120" ry="10" fill="var(--ink)" opacity=".1"/>
-<path d="M160 70Q110 48 40 58V190Q110 180 160 202Z" fill="var(--card)" stroke="var(--cream-b)" stroke-width="2"/>
-<path d="M160 70Q210 48 280 58V190Q210 180 160 202Z" fill="var(--card)" stroke="var(--cream-b)" stroke-width="2"/>
-<path d="M160 70V202" stroke="var(--cream-b)" stroke-width="2"/>
-<g stroke="var(--faint)" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"><path d="M60 92q40-6 80 2M60 112q40-6 80 2M60 132q40-6 66 2M60 152q40-6 80 2"/><path d="M180 94q40-8 80-2M180 114q40-8 80-2M194 134q32-6 66-2M180 154q40-8 80-2"/></g>
-${tile(88, 34, -10, 'der', 'nom', 'nom-s')}${tile(236, 30, 9, 'dem', 'dat', 'dat-s')}${tile(162, 18, -2, 'den', 'akk', 'akk-s')}
-<g fill="var(--sun)"><path d="M30 30l3 8l8 3l-8 3l-3 8l-3-8l-8-3l8-3z"/><path d="M292 108l2 5l5 2l-5 2l-2 5l-2-5l-5-2l5-2z"/></g>
+<image href="assets/grammar/desk.webp" width="320" height="230" preserveAspectRatio="xMidYMid slice"/>
+${tile(65, 49, -7, 'der', 'nom', 'nom-s')}${tile(252, 48, 7, 'dem', 'dat', 'dat-s')}${tile(160, 34, 0, 'den', 'akk', 'akk-s')}
 </svg>`;
   }
 };
@@ -987,6 +958,16 @@ ${o.beard ? `<path d="M-19 -158Q-20 -132 0 -130Q20 -132 19 -158Q14 -146 0 -144Q-
   bananas: (x, y) => [0, 1, 2].map(i => `<path d="M${x - 24 + i * 6} ${y - 6 - i * 7}q24 14 46 -10q-20 8 -46 4z" fill="var(--sun)" stroke="var(--nom)" stroke-width="1.5"/>`).join(''),
   oranges: (x, y) => [[-14, -9], [6, -9], [26, -9], [-4, -26], [16, -26]].map(([dx, dy]) => `<circle cx="${x + dx}" cy="${y + dy}" r="10" fill="var(--nom)"/>`).join('')
 };
+
+// The still kit is scoped to grammar pages. Other consumers keep K.
+const PAGE = window.GRAM_ART?.lessonKit?.(K) || K;
+const still = scene => window.GRAM_ART.lesson(PAGE, scene);
+function chapterStill(c) {
+  if (c.scene && typeof c.art!=='function') return still(c.scene);
+  const reference = isRef(c.n) && window.GRAM_ART?.reference?.(c.n);
+  if (reference) return reference;
+  return typeof c.art==='function' ? c.art(c.vocab ? K : PAGE) : ART[c.art]?.() || '';
+}
 
 /* ---------- text helpers ---------- */
 // {n:…} Nominativ, {d:…} Dativ, {a:…} Akkusativ, {e:…} Endung/wichtiger Teil, {v:…} Verb (Position 2), {t:…} Verbteil am Ende
@@ -1515,7 +1496,7 @@ const watchBtn = c => (hasWatch(c) ? `<button class="btn sm" data-watch="${c.n}"
 const WERKSTATT = {
   // inline: opens in the page under its card (sized to fit a phone), not over the whole screen. audio: the scene's
   // lines and recordings come through the private film-audio route of the chapter (signed in, enrolled).
-  1: { dorf: ['grammatik/dorf/index.html?v=3', 'Im Dorf – Personalpronomen'], inline: true, audio: true,
+  1: { dorf: ['grammatik/dorf/index.html?v=4', 'Im Dorf – Personalpronomen'], inline: true, audio: true,
     btn: ['dorf', 'users', 'Im Dorf'], card: ['Im Dorf: ich, du, Sie …', 'Liv und ihre Nachbarn stellen sich vor – mit Ton. Danach fragt Liv dich.', [['dorf', 'Animation starten', 'play']]] },
   // the shared animation stage (grammatik/buehne/, docs/buehne.md): lines, boards and recordings come through the
   // chapter's private film-audio route, like Im Dorf
@@ -1776,9 +1757,10 @@ const openingOf = c => (!c.vocab && WERKSTATT[c.n]?.opening) || null;
 const partHead = (no, label, title, text) => `<div class="gr-parthead">${no ? `<span class="gr-partno" aria-hidden="true">${no}</span>` : ''}<div><p class="gr-eyebrow">${U(label)}</p><h2>${U(title)}</h2><p>${U(text)}</p></div></div>`;
 const openingHTML = c => { const o = openingOf(c); return !o ? '' : `<section class="gr-open" data-opening="${c.n}" aria-label="${H(U(o.title))}">${partHead(o.next ? 1 : 0, 'Zuerst ansehen', o.title, o.text)}
     <div class="gr-open-screen"><video tabindex="0" playsinline webkit-playsinline preload="none" poster="${o.poster}" controlslist="nodownload" aria-label="${H(U(o.title))}"></video>
+      <p class="gr-open-cap" lang="de" aria-hidden="true"></p>
       <button type="button" class="gr-open-play" data-open-play><span class="gr-open-disc">${icn('play')}</span><span class="gr-open-label">${U('Film ansehen')} · ${o.seconds} s</span></button>
       <div class="gr-open-end" hidden><button type="button" class="btn primary" data-open-next>${icn('arrow-down')} ${U(o.next ? 'Weiter zur Animation' : 'Weiter zum Kapitel')}</button><button type="button" class="btn" data-open-again>${icn('rotate-ccw')} ${U('Noch einmal')}</button></div></div>
-    <p class="gr-open-cap" lang="de" aria-hidden="true"></p></section>${o.next ? `
+    </section>${o.next ? `
    ${partHead(2, 'Danach: Animation mit Übungen', o.next, o.nextText)}` : ''}`; };
 // The recording is fetched whole and played from memory: the private route serves signed links to sound clips, and a phone
 // needs either byte ranges with the right type or the whole file. It starts loading with the page (not when the reader
@@ -1786,10 +1768,30 @@ const openingHTML = c => { const o = openingOf(c); return !o ? '' : `<section cl
 function mountOpening(c) {
   const box = document.querySelector(`[data-opening="${c.n}"]`); if (!box) return () => {};
   const video = box.querySelector('video'), start = box.querySelector('[data-open-play]'), label = start.querySelector('.gr-open-label'), end = box.querySelector('.gr-open-end'), cap = box.querySelector('.gr-open-cap');
-  const idle = label.textContent, tag = `k${c.n}-opening|`; let src = null, loading = null, wanted = false, gone = false, lines = [], shown = -1, from = 0, later = 0;
+  const idle = label.textContent, tag = `k${c.n}-opening|`;
+  let src = null, recording = null, loading = null, wanted = false, gone = false;
+  let lines = [], shown = -1, from = 0, later = 0, attempt = 0, cancelStart = null;
+  let source = null;
+  const attached = () => !!source || video.hasAttribute('src');
+  const detach = () => {
+    if (source) { source.onerror = null; source.remove(); source = null; }
+    video.removeAttribute('src');
+  };
   const say = t => { label.textContent = t; };
+  const busy = () => { wanted = true; start.classList.add('busy'); say(U('Lädt …')); };
+  const ready = () => { wanted = false; start.classList.remove('busy'); say(idle); };
+  const release = () => {
+    if (src && recording) URL.revokeObjectURL(src);
+    src = recording = null;
+  };
+  function failed() {
+    ready(); start.hidden = false;
+    say(U('Der Film lädt gerade nicht. Tippe, um es noch einmal zu versuchen.'));
+  }
   const load = () => loading || (loading = (async () => {
+    const generation = attempt;
     const cues = await filmAudio(c.n), film = cues && cues[tag + 'film|-']; if (!film) throw Error('no opening film');
+    if (gone) return;
     try { lines = JSON.parse(cues[tag + 'data|-'].say).lines || []; } catch (e) { lines = []; }
     const r = await fetch(film.url); if (!r.ok) throw Error('opening film ' + r.status);
     const total = +r.headers.get('Content-Length') || 0, parts = []; let got = 0;
@@ -1799,40 +1801,141 @@ function mountOpening(c) {
       parts.push(value); got += value.length; if (wanted && total) say(U('Lädt …') + ' ' + Math.min(99, Math.round(100 * got / total)) + ' %');
     }
     if (gone) return;
-    src = URL.createObjectURL(new Blob(parts, { type: 'video/mp4' })); video.src = src; if (wanted) play();
-  })().catch(() => { loading = null; if (!gone && wanted) { wanted = false; start.classList.remove('busy'); say(U('Der Film lädt gerade nicht. Tippe, um es noch einmal zu versuchen.')); } }));
-  // On an iPhone the lesson below had no voice once this film had played: the film kept the phone's sound, even after its
-  // end. So it lets go of its recording at its end and when the lesson starts; the next start takes it up again.
-  const letGo = () => {
-    clearTimeout(later); if (wanted) { wanted = false; start.classList.remove('busy'); say(idle); }
-    if (!video.getAttribute('src')) return;
-    from = video.ended ? 0 : video.currentTime; video.pause(); video.controls = false; video.removeAttribute('src'); video.load();
-    cap.classList.remove('on'); cap.innerHTML = ''; shown = -1; say(idle); start.hidden = !end.hidden;
-  };
-  function play() {                     // a browser that wants a fresh tap for sound shows the button again
-    clearTimeout(later); document.querySelector('iframe[data-hero]')?.contentWindow?.postMessage({ type: 'werkstatt-pause' }, location.origin);   // one film at a time
-    if (!video.getAttribute('src')) { const t = from; from = 0; if (t) video.addEventListener('loadedmetadata', () => { video.currentTime = t; }, { once: true }); video.src = src; }
-    wanted = false; end.hidden = true; start.classList.remove('busy');
-    Promise.resolve(video.play()).then(() => { start.hidden = true; cap.classList.toggle('on', lines.length > 0); }, () => { start.hidden = false; say(idle); });
+    if (!got || (total && got < total)) throw Error('Incomplete opening film');
+    recording = new Blob(parts, { type: 'video/mp4' });
+    src = URL.createObjectURL(recording);
+    if (generation === attempt && !wanted) video.src = src;
+  })().finally(() => { loading = null; }));
+  // A pending start must never take the sound back from the lesson.
+  function stopStarting() {
+    ++attempt;
+    cancelStart?.(); cancelStart = null; video.onerror = null;
+    clearTimeout(later); ready();
   }
+  const letGo = () => {
+    stopStarting();
+    if (attached()) from = video.ended ? 0 : video.currentTime;
+    video.pause(); video.controls = false; detach(); video.load();
+    cap.classList.remove('on'); cap.innerHTML = ''; shown = -1; start.hidden = !end.hidden;
+  };
+  // A local blob can fail in WebKit before the first frame. Retry once with
+  // the exact bytes inline. No second network request or re-encoding.
+  function inlineSource() {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result);
+      reader.onerror = reader.onabort = () => reject(reader.error);
+      cancelStart = () => reader.abort();
+      reader.readAsDataURL(recording);
+    });
+  }
+  function startVideo(pending) {
+    // WebKit can signal "playing" and then fail to decode the first frame.
+    // Keep listening for errors until the playback clock actually advances.
+    return new Promise((resolve, reject) => {
+      const timer = setTimeout(() => finish(Error('Opening did not start')), 8000);
+      const begin = from || video.currentTime;
+      const progress = () => { if (!video.paused && video.currentTime > begin) finish(); };
+      const cancel = () => finish(Error('Opening cancelled'));
+      function finish(error) {
+        if (cancelStart !== cancel) return;
+        cancelStart = null; clearTimeout(timer); video.onerror = video.ontimeupdate = null;
+        if (source) source.onerror = null;
+        if (error) reject(error); else resolve();
+      }
+      cancelStart = cancel;
+      video.onerror = () => finish(video.error || Error('Opening media error'));
+      if (source) source.onerror = video.onerror;
+      video.ontimeupdate = progress;
+      try { Promise.resolve(pending || video.play()).then(progress, finish); }
+      catch (error) { finish(error); }
+    });
+  }
+  function play() {
+    clearTimeout(later);
+    document.querySelector('iframe[data-hero]')?.contentWindow?.postMessage({ type: 'werkstatt-pause' }, location.origin);
+    const id = ++attempt;
+    end.hidden = true; busy();
+    function attach() {
+      const t = from;
+      if (t) video.addEventListener('loadedmetadata', () => { if (id === attempt) video.currentTime = t; }, { once: true });
+      video.src = src;
+    }
+    async function begin(pending) {
+      try { await startVideo(pending); }
+      catch (error) { return recover(error); }
+      if (id !== attempt) return;
+      from = 0; ready(); start.hidden = true; cap.classList.toggle('on', lines.length > 0);
+      // Some decoders report the error just after playback begins.
+      video.onerror = () => recover(video.error);
+    }
+    async function recover(error) {
+      if (id !== attempt) return;
+      video.onerror = null;
+      start.hidden = false;
+      // Respect an explicit browser playback restriction even after a direct tap.
+      if (error?.name === 'NotAllowedError') { ready(); return; }
+      if (recording) {
+        busy();
+        from = video.currentTime || from;
+        try {
+          const inline = await inlineSource();
+          if (id !== attempt) return;
+          cancelStart = null;
+          detach(); release(); src = inline; attach();
+          return begin();
+        } catch { /* Show the retry button below. */ }
+      }
+      if (id !== attempt) return;
+      letGo(); release(); failed();
+    }
+    if (src) {
+      if (!attached()) attach();
+      return begin();
+    }
+    // Ask Safari to play this very element during the tap, even before the
+    // recording arrives. Appending a <source> keeps that request alive.
+    // Setting video.src or calling load() here would cancel the pending play.
+    video.preload = 'auto';
+    let pending;
+    try {
+      pending = video.play();
+      pending?.catch(() => { pending = null; });
+    } catch { /* Older players need a source before they accept play(). */ }
+    return load().then(() => {
+      if (id !== attempt) return;
+      if (!pending || video.paused) { attach(); return begin(); }
+      source = document.createElement('source');
+      source.type = 'video/mp4'; source.src = src;
+      video.appendChild(source);
+      return begin(pending);
+    }, () => {
+      if (id === attempt) { letGo(); failed(); }
+    });
+  }
+
   const rich2 = t => H(t).replace(/\{v:([^}]*)\}/g, '<b>$1</b>').replace(/\{t:([^}]*)\}/g, '<u>$1</u>');
   const step = () => {
-    if (!video.getAttribute('src')) return;
+    if (!attached()) return;
     const t = video.currentTime, i = lines.findIndex(l => t >= l.at && t < l.to); if (i === shown) return; shown = i; const l = lines[i];
     cap.innerHTML = l ? `${l.name ? `<small>${H(l.name)}</small>` : ''}<span${l.en ? '' : ' lang="en"'}>${rich2(l.text)}</span>${l.en ? `<i lang="en">${H(l.en)}</i>` : ''}` : '';
   };
-  start.onclick = () => { if (src) return play(); wanted = true; start.classList.add('busy'); say(U('Lädt …')); video.load(); load(); };
+  start.onclick = () => { if (!wanted && !gone) return play(); };
   // the browser's own controls would cover the subtitles: they come with the first tap on the picture (which also pauses), and go at the end
-  const touch = e => { if (video.controls || !video.getAttribute('src') || (e.key && e.key !== 'Enter' && e.key !== ' ')) return; e.preventDefault(); video.controls = true; video.pause(); };
+  const touch = e => { if (video.controls || !attached() || (e.key && e.key !== 'Enter' && e.key !== ' ')) return; e.preventDefault(); video.controls = true; video.pause(); };
   video.addEventListener('click', touch); video.addEventListener('keydown', touch);
-  box.querySelector('[data-open-again]').onclick = () => { if (video.getAttribute('src')) video.currentTime = 0; play(); };
+  box.querySelector('[data-open-again]').onclick = () => { if (wanted || gone) return; if (attached()) video.currentTime = 0; play(); };
   box.querySelector('[data-open-next]').onclick = () => { const f = document.querySelector('iframe[data-hero]') || document.querySelector('.gr-hero'); if (f) scrollTo({ top: scrollY + f.getBoundingClientRect().top - topBar() - 6, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); };
   video.addEventListener('timeupdate', step); video.addEventListener('seeked', step);
   video.addEventListener('play', () => { end.hidden = true; });
-  video.addEventListener('ended', () => { if (document.fullscreenElement === video) document.exitFullscreen(); video.webkitExitFullscreen?.(); video.controls = false; end.hidden = false; later = setTimeout(letGo, 600); });
-  if (!navigator.connection?.saveData) load();
+  // Native controls can stay enabled after the first tap. Track playback
+  // separately so that resuming also restores the readable phone caption.
+  video.addEventListener('pause', () => cap.classList.remove('on'));
+  video.addEventListener('playing', () => cap.classList.toggle('on', lines.length > 0));
+  video.addEventListener('ended', () => { stopStarting(); if (document.fullscreenElement === video) document.exitFullscreen(); video.webkitExitFullscreen?.(); video.controls = false; end.hidden = false; later = setTimeout(letGo, 600); });
+  if (!navigator.connection?.saveData) load().catch(() => {}); // A tap retries a failed preload.
   box.pauseOpening = letGo;
-  return () => { gone = true; clearTimeout(later); video.pause(); video.removeAttribute('src'); if (src) URL.revokeObjectURL(src); };
+  return () => { gone = true; stopStarting(); video.pause(); detach(); release(); };
 }
 let heroCleanup = null;
 function mountHero(c) {
@@ -1940,8 +2043,12 @@ function openWerkstatt(n, kind) {
   f.style.cssText = 'display:block;width:100%;height:100%;border:0';
   const send = () => f.contentWindow?.postMessage({ type: 'werkstatt-texts', texts: werkTexts(c) }, location.origin);
   const onMsg = e => { if (e.source !== f.contentWindow || e.origin !== location.origin) return; if (e.data?.type === 'werkstatt-ready') send(); else if (e.data?.type === 'werkstatt-close') close(); };
-  const close = () => { removeEventListener('message', onMsg); d.close(); d.remove(); document.body.style.overflow = scroll; previous?.focus?.(); };
-  addEventListener('message', onMsg); f.addEventListener('load', send);
+  // Once the main film replaces the inline card, an archived scene can
+  // open in this dialog. It still needs the same lines as the inline player.
+  const close = () => { disconnect(); d.close(); d.remove(); document.body.style.overflow = scroll; previous?.focus?.(); };
+  const recorded = W.audio && w === W[W.btn[0]];
+  const disconnect = recorded ? sceneFrameMessages(n, f, close, () => {}) : () => removeEventListener('message', onMsg);
+  if (!recorded) { addEventListener('message', onMsg); f.addEventListener('load', send); }
   d.addEventListener('cancel', e => { e.preventDefault(); close(); });
   d.append(f); document.body.append(d); d.showModal(); document.body.style.overflow = 'hidden'; f.focus();
 }
@@ -1973,8 +2080,11 @@ async function openWatch(n, archived=false) {
     return;
   }
   try { await window.loadWatch(); } catch (e) { if (typeof toast === 'function') toast('Das Video konnte nicht geladen werden. Bitte prüfe die Internetverbindung.'); return; }
-  const art = document.querySelector('.gr-art svg');
-  window.WATCH.open(c, { art: art ? art.outerHTML : '', draw: scene => window.GRAM_ART.draw(K, scene), number: gNo(c.n), onExercises: () => jump('grs-u') });
+  // The narrated title slide uses its original drawing, independently of
+  // the still the learner sees on the page.
+  const art = heroOf(c) ? '' : typeof c.art==='function' ? c.art(K) :
+    c.scene ? window.GRAM_ART.draw(K, c.scene) : ART[c.art]?.() || '';
+  window.WATCH.open(c, { art, draw: scene => window.GRAM_ART.draw(K, scene), number: gNo(c.n), onExercises: () => jump('grs-u') });
 }
 function jump(anchor) {
   if (cur?.vocab) {
@@ -2060,7 +2170,7 @@ function render(c, anchor) {
      <h1>${H(c.title)}</h1>${ttl}`}<p class="gr-kick">${H(c.kicker)}</p><p class="gr-intro">${rich(v.intro)}</p>
      <div class="gr-prog" id="grprog">${progHTML(pr)}</div>
      <div class="row" style="margin-top:.8rem">${watchBtn(c)}${werkBtn(c)}<button class="btn sm" onclick="GRAM.practice('solo')">${icn('gamepad-2')} ${U('Im Spiel üben')}</button></div></div>
-     ${heroOf(c) ? '' : `<figure class="gr-art">${typeof c.art === 'function' ? c.art(K) : c.scene ? window.GRAM_ART.draw(K,c.scene) : ART[c.art] ? ART[c.art]() : ''}<figcaption><span>${fmt(c.hero)}</span>${sayBtn(c.hero)}</figcaption></figure>`}
+     ${heroOf(c) ? '' : `<figure class="gr-art">${chapterStill(c)}<figcaption><span>${fmt(c.hero)}</span>${sayBtn(c.hero)}</figcaption></figure>`}
    </div>
    <nav class="gr-toc"><a href="#grs-v" data-jump>${icn('lightbulb')} ${U('Verstehen')}</a>${hasExamples?`<a href="#grs-b" data-jump>${icn('quote')} ${U('Beispiele')}</a>`:''}<a href="#grs-u" data-jump>${icn('pencil')} ${U('Üben')}</a>${hasSpeak?`<a href="#grs-s" data-jump>${icn('mic')} ${U('Sprechen')}</a>`:''}${secAllBtn()}</nav>
    <section class="gr-sec" id="grs-v"><h2><span class="gr-sn">1</span>${U('Verstehen')}</h2>${c.film?'<div class="gf-inline" data-film-host></div>':''}${heroOf(c) ? '' : werkCard(c)}${blocks}</section>
@@ -2635,8 +2745,8 @@ function vocabSheet(c, w) {
 
 /* explanation blocks */
 function block(b) {
-  if (b.type === 'scenes') return `<div class="gr-cream"><h3>${H(b.title)}</h3><div class="gr-scene-grid">${b.items.map(item => `<figure class="gr-scene">${window.GRAM_ART.draw(K,item.scene)}<figcaption><b>${H(item.title)}</b><p>${fmt(item.example)}</p><p class="gr-foot">${rich(item.explain || '')}</p></figcaption></figure>`).join('')}</div></div>`;
-  if (b.scene) { const rest = {...b}; delete rest.scene; return `<div class="gr-concept"><figure>${window.GRAM_ART.draw(K,b.scene)}</figure>${block(rest)}</div>`; }
+  if (b.type === 'scenes') return `<div class="gr-cream"><h3>${H(b.title)}</h3><div class="gr-scene-grid">${b.items.map(item => `<figure class="gr-scene">${still(item.scene)}<figcaption><b>${H(item.title)}</b><p>${fmt(item.example)}</p><p class="gr-foot">${rich(item.explain || '')}</p></figcaption></figure>`).join('')}</div></div>`;
+  if (b.scene) { const rest = {...b}; delete rest.scene; return `<div class="gr-concept"><figure>${still(b.scene)}</figure>${block(rest)}</div>`; }
 
   if (b.type === 'q3') return `<div class="gr-cream"><h3>${H(b.title)}</h3><div class="gr-q3">${b.items.map(i =>
     `<div class="gr-qc ${i.k}"><span class="gr-qi">${icn(i.icon)}</span><b class="gr-qq">${H(i.q)}</b><span class="gr-qk">${H(i.c)}</span><p>${H(i.t)}</p><p class="gr-qex">${fmt(i.ex)}</p></div>`).join('')}</div></div>`;
@@ -2668,7 +2778,7 @@ function block(b) {
     return `<div class="gr-cream gr-ref"><h3>${H(b.title)}</h3>${b.intro ? `<p class="gr-foot" style="margin:-.3rem 0 .7rem">${rich(b.intro)}</p>` : ''}<input class="gr-refq" data-list="${id}" placeholder="${H(U('Suchen …'))}" autocomplete="off">
       <div class="gr-tblw gr-refw"><table class="gr-tbl gr-grid" id="${id}"><thead><tr>${b.head.map(h => `<th>${H(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r =>
       `<tr data-s="${H(r.map(plain).join(' ').toLowerCase())}">${r.map((c, i) => `<td${i === 0 ? ' class="gr-ref0"' : ''}>${i === 0 ? `<span class="gw">${H(plain(c))}</span>` : fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="gr-foot gr-refn" style="margin-top:.5rem">${U('%1 Einträge', b.rows.length)}</p></div>`; }
-  if (b.type === 'html') return `<div class="gr-cream">${b.title ? `<h3>${H(b.title)}</h3>` : ''}${typeof b.html === 'function' ? b.html(K) : b.html}${b.foot ? `<p class="gr-foot">${rich(b.foot)}</p>` : ''}</div>`;
+  if (b.type === 'html') return `<div class="gr-cream">${b.title ? `<h3>${H(b.title)}</h3>` : ''}${typeof b.html === 'function' ? b.html(cur?.vocab ? K : PAGE) : b.html}${b.foot ? `<p class="gr-foot">${rich(b.foot)}</p>` : ''}</div>`;
   if (b.type === 'dialog') return `<div class="gr-cream"><h3>${H(b.title)}</h3><div class="vk-dlg">${b.lines.map((l, k) => `<div class="vk-ln ${k % 2 ? 'r' : ''}"><span class="vk-who">${H(l[0])}</span><span class="vk-bub">${fmt(l[1])}</span>${sayBtn(l[1])}</div>`).join('')}</div>${b.foot ? `<p class="gr-foot">${rich(b.foot)}</p>` : ''}</div>`;
   if (b.type === 'note') return `<div class="gr-note">${icn('triangle-alert')}<p><b class="t">${H(b.title)}</b>${fmt(b.text)}</p></div>`;
   return '';
@@ -2719,7 +2829,7 @@ function machine(el) {
 /* ---------- exercises ---------- */
 const LET = 'abcdefghijklmnop';
 function matchOpts(x) { x._opts = shuffle(x.items.map(it => it.r)); return `<div class="gr-mopts">${x._opts.map((r, k) => `<span><b>${LET[k]})</b> ${H(r)}</span>`).join('')}</div>`; }
-const itemBody = (x,it,i) => `${it.scene ? `<figure class="gr-scene">${window.GRAM_ART.draw(K,it.scene)}</figure>` : ''}${itemHTML(x,it,i)}<div class="gr-sol" hidden></div>`;
+const itemBody = (x,it,i) => `${it.scene ? `<figure class="gr-scene">${still(it.scene)}</figure>` : ''}${itemHTML(x,it,i)}<div class="gr-sol" hidden></div>`;
 const itemsHTML = x => (x.type === 'match' ? matchOpts(x) : '') + x.items.map((it, i) => `<div class="gr-it" data-i="${i}"><span class="gr-in">${i + 1}</span><div class="gr-ib">${itemBody(x,it,i)}</div></div>`).join('');
 // `see: [n, …]` on an exercise group: lessons to look at first (e.g. a form this exercise uses before its own chapter)
 function seeHTML(x) {
@@ -3092,7 +3202,7 @@ window.GRAM = { kit: VKIT, view, leave, base, quiz, list: chapterList, practice,
     for (const n of list) {
       location.hash = hashOf(n); for (let k = 0; k < 40 && !(CH[n] && cur === CH[n]); k++) await sl(120); await sl(150);
       const c = CH[n]; if (!c) { report[n] = 'NOT LOADED'; continue; }
-      const r = []; if (!c.vocab && !document.querySelector('.gr-art svg')) r.push('no art');
+      const r = []; if (!c.vocab && !heroOf(c) && !document.querySelector('.gr-art svg, .gr-art .gr-still')) r.push('no art');
       if (c.vocab && c.wordlist) { const inRows = new Set(c.wordlist.flatMap(g => g.rows.flat()).map(w => c.practiceEntries ? w : w.replace(/^(der|die|das|sich) /, '')));
         inRows.forEach(w => { if (!c.words.some(x => x.w === w)) r.push('row word missing: ' + w); }); c.words.forEach(x => { if (!inRows.has(x.w)) r.push('not in word list: ' + x.w); }); }
       for (const x of c.exercises) {

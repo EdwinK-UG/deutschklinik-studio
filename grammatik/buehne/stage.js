@@ -118,6 +118,22 @@ export function subtitleParts(text, max = 84) {
   return fit(parts);
 }
 
+// Keep the same live region for CC, translated lines and exercise feedback.
+// Some chapters start with it in #panel, others already put it in #stage.
+function dockSubtitles(stage, panel, copy, subtitles) {
+  const dock = () => {
+    const dest = panel.classList.contains('pr') ? copy : stage;
+    if (subtitles.parentElement !== dest) dest.prepend(subtitles);
+  };
+  dock();
+  new MutationObserver(dock).observe(panel, { attributes: true, attributeFilter: ['class'] });
+  // Reserve space for the actual wrapped lines below a teaching card.
+  new ResizeObserver(() => {
+    const height = subtitles.parentElement === stage ? subtitles.offsetHeight : 0;
+    stage.style.setProperty('--sub-height', height ? (height + 8) + 'px' : '0px');
+  }).observe(subtitles);
+}
+
 /* The act buttons (docs/scene-format.md, player behaviour): one round numbered button per act under the transport
    controls; a tap jumps to the start of that act (jump(i)). mark(i) highlights the act that is playing (the ones before
    it as done) and scrolls the row so it is in view when the row is wider than the screen; mark(n) after the last act. */
@@ -546,8 +562,7 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
   function start({ scenes, practise, end, langs, feedback, lines: given }) {
     const copy = document.createElement('div'); copy.className = 'play-copy';
     $('panel').prepend(copy);
-    const cap = $('cap');
-    if (cap.parentElement !== $('stage')) copy.append(cap);
+    dockSubtitles($('stage'), $('panel'), copy, $('cap'));
     copy.append($('practice'));
     const round = document.createElement('div'); round.id = 'round'; round.setAttribute('role', 'progressbar'); round.setAttribute('aria-label', T('play')); round.setAttribute('aria-valuemin', '0');
     $('panel').prepend(round);
