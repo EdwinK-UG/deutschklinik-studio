@@ -3,6 +3,7 @@
 <head>
 <link rel="canonical" href="https://deutschklinik.com/">
 <meta charset="utf-8">
+<meta name="referrer" content="strict-origin">
 <link rel="stylesheet" href="/assets/brand/brand.css?v=7">
 <link rel="manifest" href="/site.webmanifest?v=7">
 <link rel="icon" href="favicon.svg?v=7" type="image/svg+xml">
@@ -514,10 +515,17 @@ async function downloadDictionary(button){
     if(!registration)throw new Error();
     await navigator.serviceWorker.ready;
     const data=document.getElementById('data').dataset,cache=await caches.open('wb-data');
-    for(const url of [data.src,data.defs])if(!await cache.match(url))await cache.add(url);
+    // A manual download can run before the service worker controls this tab.
+    const savePublic=async url=>{
+      if(await cache.match(url))return;
+      const r=await fetch(url,{credentials:'omit'});
+      if(!r.ok||/(?:^|,)\s*(?:private|no-store)\s*(?:=|,|$)/i.test(r.headers.get('Cache-Control')||''))throw new Error('Offline file unavailable');
+      await cache.put(url,r);
+    };
+    for(const url of [data.src,data.defs])await savePublic(url);
     // The pre-translated English goes along, so English works offline too (256 small files).
     const english=window.DictionaryEnglish?.shardURLs?.()||[];
-    for(let k=0;k<english.length;k+=16)await Promise.all(english.slice(k,k+16).map(async url=>{if(!await cache.match(url)){const r=await fetch(url);if(r.ok)await cache.put(url,r)}}));
+    for(let k=0;k<english.length;k+=16)await Promise.all(english.slice(k,k+16).map(savePublic));
     button.textContent=KONTO.T('Dictionary saved on this device','Wörterbuch auf diesem Gerät gespeichert');
   }catch{button.disabled=false;toast(KONTO.T('Download failed. Please try again online.','Download fehlgeschlagen. Bitte online erneut versuchen.'))}
 }

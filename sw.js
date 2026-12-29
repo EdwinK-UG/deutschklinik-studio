@@ -8,11 +8,20 @@ importScripts('release.js');
 //   only when the network is slow (over 4 s) or offline.
 const DATA = 'wb-data', PICS = 'wb-pics-1', PIC_HOST = 'woerterbuch-bilder.edwin1kitaka.workers.dev', MAXPICS = 1500;
 
+// Cache Storage does not enforce HTTP cache directives. Keep it for public resources only.
+const cacheable = response => response.ok &&
+  !/(?:^|,)\s*(?:private|no-store)\s*(?:=|,|$)/i.test(response.headers.get('Cache-Control') || '');
 const SCOPE = self.registration.scope;
 const SHELL = 'wb-shell-' + new URL(SCOPE).pathname + '-' + SHELL_RELEASE;
 self.addEventListener('install', event => event.waitUntil((async()=>{
   const cache=await caches.open(SHELL);
-  await cache.addAll(SHELL_ASSETS.map(file=>new URL(file,SCOPE).href));
+  const assets = await Promise.all(SHELL_ASSETS.map(async file => {
+    const url = new URL(file, SCOPE).href;
+    const response = await fetch(url, { credentials: 'omit' });
+    if (!cacheable(response)) throw Error('Offline shell requires public assets');
+    return [url, response];
+  }));
+  await Promise.all(assets.map(([url, response]) => cache.put(url, response)));
   await self.skipWaiting();
 })()));
 self.addEventListener('activate', event => event.waitUntil((async()=>{
@@ -36,7 +45,7 @@ async function cacheFirst(event, name, replaceOlder = false) {
   const hit = await cache.match(req).catch(() => null);
   if (hit) return hit;
   const response = await fetch(req);
-  if (response.ok) {
+  if (cacheable(response)) {
     saveInBackground(event, cache.put(req, response.clone()).then(async () => {
       if (!replaceOlder) return;
       // A dictionary download can include 256 shards. Only look up versions of this path.
@@ -61,7 +70,7 @@ async function picture(e, u) {
   const c = await caches.open(PICS).catch(() => null), key = u.href;
   const hit = c && await c.match(key).catch(() => null);
   const refresh = () => fetch(key, { mode: 'cors', credentials: 'omit' }).then(r => {
-    if (c && r.ok && /^image\//.test(r.headers.get('content-type') || '')) {
+    if (c && cacheable(r) && /^image\//.test(r.headers.get('content-type') || '')) {
       const copy = new Response(hit ? r.body : r.clone().body, { headers: { 'Content-Type': r.headers.get('content-type'), 'X-Saved': String(Date.now()) } });
       saveInBackground(e, c.put(key, copy).then(() => trimPics(c)));
     }
@@ -78,6 +87,7 @@ async function picture(e, u) {
 self.addEventListener('fetch', e => {
   const req = e.request, u = new URL(req.url);
   if (req.method !== 'GET') return;
+  if (req.headers.has('Authorization') || req.headers.has('apikey') || req.cache === 'no-store') return;
 
   if (u.host === PIC_HOST && u.pathname === '/pic') { e.respondWith(picture(e, u)); return; }
   if (u.origin !== self.location.origin || !u.pathname.startsWith(new URL(SCOPE).pathname)) return;
@@ -103,7 +113,7 @@ self.addEventListener('fetch', e => {
     const net = fetch(req);
     const cache = caches.open(SHELL).catch(() => null);
     saveInBackground(e, net.then(r => {
-      if (!r.ok) return;
+      if (u.search || !cacheable(r)) return;
       const copy = r.clone();
       return cache.then(c => c?.put(SCOPE, copy));
     }));

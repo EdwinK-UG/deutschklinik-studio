@@ -26,3 +26,26 @@ test('learners delete only their own account, after typing its email; founders a
  members=[];const ok=await call({headers:{Origin:'https://deutschklinik.com'}});
  assert.equal(ok.status,200);assert.deepEqual(await ok.json(),{deleted:true});assert.ok(deleted());
 });
+
+test('both account functions grant browser access only to listed origins', async () => {
+  const {deleteAccountHandler} = await import('../supabase/functions/delete-account/handler.mjs');
+  const {ownerAccountHandler} = await import('../supabase/functions/owner-accounts/handler.mjs');
+  for (const makeHandler of [deleteAccountHandler, ownerAccountHandler]) {
+    const handler = makeHandler({});
+    const site = 'https://deutschklinik.com';
+    for (const origin of [site, 'null', 'https://other.invalid']) {
+      const response = await handler(new Request('https://auth.invalid/', {
+        method: 'OPTIONS', headers: { Origin: origin }
+      }));
+      assert.equal(response.headers.get('Access-Control-Allow-Origin'), origin === site ? site : null);
+      assert.equal(response.headers.get('Vary'), 'Origin');
+      assert.equal(response.headers.get('X-Content-Type-Options'), 'nosniff');
+      assert.equal(response.headers.get('Cache-Control'), 'no-store');
+    }
+    const native = await handler(new Request('https://auth.invalid/', {
+      method: 'POST', headers: { 'X-Deutschklinik-Client': 'ios/1.0' }
+    }));
+    assert.equal(native.status, 401);
+    assert.equal(native.headers.get('Access-Control-Allow-Origin'), null);
+  }
+});

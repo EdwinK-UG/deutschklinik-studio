@@ -31,7 +31,8 @@ Never mention text, letters, words, signs, labels, books or the German word. Out
 
 function cors(origin, allowed) {
   return {
-    "Access-Control-Allow-Origin": allowed.includes(origin) ? origin : "null",
+    ...(origin && origin !== "null" && allowed.includes(origin) ? { "Access-Control-Allow-Origin": origin } : {}),
+    "X-Content-Type-Options": "nosniff",
     "Access-Control-Expose-Headers": "X-Scene, X-Seed",
     Vary: "Origin",
   };
@@ -39,7 +40,7 @@ function cors(origin, allowed) {
 function json(obj, status, headers) {
   return new Response(JSON.stringify(obj), {
     status,
-    headers: { ...headers, "Content-Type": "application/json" },
+    headers: { "Cache-Control": "private, no-store", ...headers, "Content-Type": "application/json" },
   });
 }
 

@@ -13,7 +13,8 @@ export function deleteAccountHandler({url,key,serviceKey,fetcher=fetch}){
   const allowed=['https://deutschklinik.com','https://www.deutschklinik.com','https://edwink-ug.github.io'];
   return async request=>{
     const origin=request.headers.get('Origin')||'';
-    const headers={'Content-Type':'application/json','Cache-Control':'no-store','Access-Control-Allow-Origin':allowed.includes(origin)?origin:'null','Vary':'Origin','Access-Control-Allow-Headers':'authorization,apikey,content-type,x-client-info','Access-Control-Allow-Methods':'POST,OPTIONS'};
+    const headers={'Content-Type':'application/json','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Vary':'Origin','Access-Control-Allow-Headers':'authorization,apikey,content-type,x-client-info','Access-Control-Allow-Methods':'POST,OPTIONS'};
+    if(allowed.includes(origin))headers['Access-Control-Allow-Origin']=origin;
     const answer=(status,data)=>new Response(JSON.stringify(data),{status,headers});
     if(request.method==='OPTIONS')return answer(200,{});
     const nativeApp=!origin&&/^(ios|android)\/[0-9A-Za-z.\-]{1,20}$/.test(request.headers.get('X-Deutschklinik-Client')||'');

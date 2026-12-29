@@ -644,3 +644,17 @@ test('native apps reach the site routes with their client header, foreign pages 
   assert.equal((await call({ 'X-Deutschklinik-Client': 'web/1.0' })).status, 403);
   assert.equal((await call({ 'X-Deutschklinik-Client': 'ios/1.0', Origin: 'https://evil.example' })).status, 403); // a foreign page
 });
+
+test('Worker grants browser access only to listed origins and keeps JSON errors out of caches', async () => {
+  const site = 'https://deutschklinik.com';
+  for (const origin of [site, 'null', 'https://other.invalid']) {
+    const response = await worker.fetch(new Request('https://worker.invalid/img', {
+      headers: { Origin: origin }
+    }), { ALLOWED_ORIGINS: site }, {});
+    assert.equal(response.status, origin === site ? 400 : 403);
+    assert.equal(response.headers.get('Access-Control-Allow-Origin'), origin === site ? site : null);
+    assert.equal(response.headers.get('Vary'), 'Origin');
+    assert.equal(response.headers.get('X-Content-Type-Options'), 'nosniff');
+    assert.equal(response.headers.get('Cache-Control'), 'private, no-store');
+  }
+});
