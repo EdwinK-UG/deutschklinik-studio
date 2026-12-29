@@ -320,7 +320,7 @@ const CSS = `
 @media(max-width:600px){.gr-open{margin:1.1rem 0 1.6rem}.gr-open-screen{border-radius:.8rem}.gr-open-disc{width:62px;height:62px}.gr-parthead h2{font-size:1.15rem}.gr-parthead p:last-child{font-size:.9rem}
   /* The movie has its own small burned-in text. The phone version covers it
      inside the picture and lets native controls take over when tapped. */
-  .gr-open-screen video:not([controls])~.gr-open-cap.on:not(:empty){position:absolute;inset:auto 0 0;display:grid;align-content:center;min-height:15%;margin:0;padding:.3rem .55rem .4rem;pointer-events:none;background:#0d1013;color:white;text-align:center;text-wrap:balance;overflow-wrap:anywhere;font:500 clamp(14px,3.6vw,17px)/1.24 system-ui,sans-serif}
+  .gr-open-screen .gr-open-cap.on:not(:empty){position:absolute;inset:auto 0 0;display:grid;align-content:center;min-height:15%;margin:0;padding:.3rem .55rem .4rem;pointer-events:none;background:#0d1013;color:white;text-align:center;text-wrap:balance;overflow-wrap:anywhere;font:500 clamp(14px,3.6vw,17px)/1.24 system-ui,sans-serif}
   .gr-open-cap small{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .gr-open-cap i{font-style:normal;font-size:.88em;color:#dce8ee}
   .gr-open-cap b{color:#a3e8d9}.gr-open-cap u{color:#ffdf96;text-underline-offset:.15em}}
@@ -341,11 +341,17 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .gr-still .gr-example strong{color:var(--ac);font-weight:750}
 .gr-still .gr-key{padding:.65rem 1rem;font:550 .92rem/1.4 Inter,system-ui,sans-serif;text-wrap:balance;background:var(--cream);border-top:1px solid var(--cream-b)}
 .gr-concept>figure:has(.gr-still){width:min(100%,32rem);margin:1.5rem auto .85rem;border:1px solid var(--line);box-shadow:var(--shadow)}
-.gr-chart>svg{background:var(--cream);border-top:1px solid var(--cream-b)}
-.gr-chart text{font-family:Inter,system-ui,sans-serif;font-weight:550}
-.gr-chart rect[rx]{rx:10px}
-.gr-chart rect[rx][fill="var(--card)"]{filter:drop-shadow(0 3px 3px #382a1612)}
-.gr-chart path{stroke-linecap:round;stroke-linejoin:round}
+.gr-time{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;padding:.95rem .4rem;background:var(--cream);font:550 .92rem/1.35 Inter,system-ui,sans-serif;hyphens:auto}
+.gr-time span{position:relative;padding-top:.15rem;color:var(--fg)}
+.gr-time span::before{content:'';display:block;margin:0 auto .55rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--mut);position:relative;z-index:1}
+.gr-time span:nth-child(2)::before{background:var(--ac);box-shadow:0 0 0 4px var(--card)}
+.gr-time::before{content:'';position:absolute;inset:calc(1.475rem - 1px) 17% auto;height:2px;background:var(--line)}
+.gr-phrase{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:.45rem;padding:.9rem .7rem;background:var(--cream);border-top:1px solid var(--cream-b)}
+.gr-phrase>span{min-width:0;padding:.32rem .45rem;color:var(--term);background:var(--card);border:1px solid var(--line);border-radius:.45rem;font:550 1rem/1.4 Inter,system-ui,sans-serif;hyphens:auto}
+.gr-phrase strong,.gr-roles strong{color:var(--ac)}
+.gr-scale{display:grid;gap:.65rem;padding:1rem;border-block:1px solid var(--cream-b);background:var(--cream)}
+.gr-scale>span{display:grid;grid-template-columns:46% 1fr;align-items:center;gap:.6rem;text-align:left;font:550 .95rem/1.35 Inter,system-ui,sans-serif}
+.gr-scale i{height:.55rem;border-radius:.4rem;background:linear-gradient(to right,var(--ac) var(--amount),var(--line) var(--amount))}
 .gr-still{scroll-margin-top:calc(var(--dk-header,65px) + 4.5rem)}
 .gr-terms,.gr-roles{display:flex;flex-wrap:wrap;gap:.5rem;padding:1rem;background:var(--cream);border-top:1px solid var(--cream-b);align-items:stretch;justify-content:center}
 .gr-terms>span,.gr-roles>span{display:grid;place-content:center;gap:.25rem;background:var(--card);border:1px solid var(--line);border-bottom:3px solid var(--term);border-radius:.55rem;padding:.6rem .5rem;min-width:0;font:600 1rem/1.3 Inter,system-ui,sans-serif;flex:1 1 5.5rem}
@@ -353,8 +359,9 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .gr-terms{padding-inline:.625rem}
 .gr-terms>span{color:var(--term);flex-basis:clamp(0px,(24rem - 100%)*100,calc(50% - .25rem));padding-inline:.25rem;display:flex;flex-direction:column;min-width:min-content;max-width:100%;overflow-wrap:break-word;hyphens:auto}
 .gr-roles>b{flex:1 0 100%;padding:.45rem .75rem;border-radius:.6rem;background:var(--ink);color:var(--card);font:600 1.05rem/1.25 Inter,system-ui,sans-serif}
-.gr-roles>span{flex:1 1 7rem}
-.gr-roles small{color:var(--term)}
+.gr-roles>span{display:block;align-content:center;flex:1 1 4.4rem;min-width:min-content;max-width:100%;overflow-wrap:break-word;hyphens:auto;color:var(--fg)}
+.gr-ref-art .gr-roles>span{flex-basis:3rem}
+.gr-roles small{display:block;color:var(--term);margin-bottom:.2rem}.gr-terms small{font-weight:500}
 .gr-art{margin:0;background:var(--cream);border:1px solid var(--cream-b);border-radius:1.4rem;overflow:hidden;box-shadow:var(--shadow)}
 .gr-art svg{display:block;width:100%;height:auto}
 .gr-art figcaption{display:flex;align-items:center;gap:.6rem;justify-content:center;padding:.75rem 1rem .9rem;font-family:Newsreader,serif;font-size:1.3rem;text-align:center;flex-wrap:wrap}
@@ -821,14 +828,8 @@ function css() { if (!$('grcss')) { const s = document.createElement('style'); s
 
 /* ---------- illustrations (drawn in code, follow light/dark theme) ---------- */
 const ART = {
-  kite(small) {
-    const lab = (x,y,t,c) => `<g transform="translate(${x} ${y})"><rect x="-33" y="-17" width="66" height="30" rx="10" fill="var(--${c})"/><text y="4" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="16" fill="var(--card)">${t}</text></g>`;
-    return PAGE.svg(PAGE.sky()+PAGE.person({x:128,skin:4,hair:'white',glasses:true,armR:'out'})+
-      PAGE.person({x:385,s:.72,skin:3,hair:'curly',shirt:'var(--akk)',armL:'out'})+
-      `<path d="M195 222Q255 247 257 170T333 250" stroke="#514234" stroke-width="2" fill="none"/>
-       <path d="M255 71L310 109L257 171L198 109Z" fill="#c45333"/><path d="M255 71L257 171L198 109H310L257 171Z" fill="#ffbd56"/>
-       <path d="M255 71L257 171M198 109H310" stroke="#fff2d4" stroke-width="2"/>`+
-      (small ? '' : lab(128,101,'Wer?','nom')+lab(385,143,'Wem?','dat')+lab(255,40,'Was?','akk')),
+  kite() {
+    return PAGE.svg('<image href="assets/grammar/kite.webp" width="520" height="360" preserveAspectRatio="xMidYMid slice"/>',
       'Ein Opa schenkt seinem Enkel einen Drachen.');
   },
   vcover() {
@@ -961,6 +962,12 @@ ${o.beard ? `<path d="M-19 -158Q-20 -132 0 -130Q20 -132 19 -158Q14 -146 0 -144Q-
 // The still kit is scoped to grammar pages. Other consumers keep K.
 const PAGE = window.GRAM_ART?.lessonKit?.(K) || K;
 const still = scene => window.GRAM_ART.lesson(PAGE, scene);
+function chapterStill(c) {
+  if (c.scene && typeof c.art!=='function') return still(c.scene);
+  const reference = isRef(c.n) && window.GRAM_ART?.reference?.(c.n);
+  if (reference) return reference;
+  return typeof c.art==='function' ? c.art(c.vocab ? K : PAGE) : ART[c.art]?.() || '';
+}
 
 /* ---------- text helpers ---------- */
 // {n:…} Nominativ, {d:…} Dativ, {a:…} Akkusativ, {e:…} Endung/wichtiger Teil, {v:…} Verb (Position 2), {t:…} Verbteil am Ende
@@ -1804,6 +1811,10 @@ function mountOpening(c) {
   box.querySelector('[data-open-next]').onclick = () => { const f = document.querySelector('iframe[data-hero]') || document.querySelector('.gr-hero'); if (f) scrollTo({ top: scrollY + f.getBoundingClientRect().top - topBar() - 6, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); };
   video.addEventListener('timeupdate', step); video.addEventListener('seeked', step);
   video.addEventListener('play', () => { end.hidden = true; });
+  // Native controls can stay enabled after the first tap. Track playback
+  // separately so that resuming also restores the readable phone caption.
+  video.addEventListener('pause', () => cap.classList.remove('on'));
+  video.addEventListener('playing', () => cap.classList.toggle('on', lines.length > 0));
   video.addEventListener('ended', () => { if (document.fullscreenElement === video) document.exitFullscreen(); video.webkitExitFullscreen?.(); video.controls = false; end.hidden = false; later = setTimeout(letGo, 600); });
   if (!navigator.connection?.saveData) load();
   box.pauseOpening = letGo;
@@ -1952,8 +1963,11 @@ async function openWatch(n, archived=false) {
     return;
   }
   try { await window.loadWatch(); } catch (e) { if (typeof toast === 'function') toast('Das Video konnte nicht geladen werden. Bitte prüfe die Internetverbindung.'); return; }
-  const art = document.querySelector('.gr-art svg');
-  window.WATCH.open(c, { art: art ? art.outerHTML : '', draw: scene => window.GRAM_ART.draw(K, scene), number: gNo(c.n), onExercises: () => jump('grs-u') });
+  // The narrated title slide uses its original drawing, independently of
+  // the still the learner sees on the page.
+  const art = heroOf(c) ? '' : typeof c.art==='function' ? c.art(K) :
+    c.scene ? window.GRAM_ART.draw(K, c.scene) : ART[c.art]?.() || '';
+  window.WATCH.open(c, { art, draw: scene => window.GRAM_ART.draw(K, scene), number: gNo(c.n), onExercises: () => jump('grs-u') });
 }
 function jump(anchor) {
   if (cur?.vocab) {
@@ -2039,7 +2053,7 @@ function render(c, anchor) {
      <h1>${H(c.title)}</h1>${ttl}`}<p class="gr-kick">${H(c.kicker)}</p><p class="gr-intro">${rich(v.intro)}</p>
      <div class="gr-prog" id="grprog">${progHTML(pr)}</div>
      <div class="row" style="margin-top:.8rem">${watchBtn(c)}${werkBtn(c)}<button class="btn sm" onclick="GRAM.practice('solo')">${icn('gamepad-2')} ${U('Im Spiel üben')}</button></div></div>
-     ${heroOf(c) ? '' : `<figure class="gr-art">${typeof c.art === 'function' ? c.art(c.vocab ? K : PAGE) : c.scene ? still(c.scene) : ART[c.art] ? ART[c.art]() : ''}<figcaption><span>${fmt(c.hero)}</span>${sayBtn(c.hero)}</figcaption></figure>`}
+     ${heroOf(c) ? '' : `<figure class="gr-art">${chapterStill(c)}<figcaption><span>${fmt(c.hero)}</span>${sayBtn(c.hero)}</figcaption></figure>`}
    </div>
    <nav class="gr-toc"><a href="#grs-v" data-jump>${icn('lightbulb')} ${U('Verstehen')}</a>${hasExamples?`<a href="#grs-b" data-jump>${icn('quote')} ${U('Beispiele')}</a>`:''}<a href="#grs-u" data-jump>${icn('pencil')} ${U('Üben')}</a>${hasSpeak?`<a href="#grs-s" data-jump>${icn('mic')} ${U('Sprechen')}</a>`:''}${secAllBtn()}</nav>
    <section class="gr-sec" id="grs-v"><h2><span class="gr-sn">1</span>${U('Verstehen')}</h2>${c.film?'<div class="gf-inline" data-film-host></div>':''}${heroOf(c) ? '' : werkCard(c)}${blocks}</section>

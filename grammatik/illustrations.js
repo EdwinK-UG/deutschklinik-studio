@@ -6,7 +6,7 @@ const kinds=['bridge','coffee','clause-end','clause-zero','clause-compare','toke
 kinds.push('ending-signal','degree','participle','participle-object','dinner','reported-speech','cat-kitchen','bus-stop','pull-ring');
 kinds.push('evidence','paired-links','insect-es','nominalization','attribute-orbit','comma');
 const wrap=(s,max=14)=>{const lines=[''];for(const word of s.split(' ')){const last=lines.length-1;if(lines[last]&&(lines[last]+' '+word).length>max)lines.push(word);else lines[last]+=(lines[last]?' ':'')+word;}return lines;};
-function draw(K,scene={},still=false){
+function draw(K,scene={}){
  const kind=scene.kind||'conversation',person=(x,o={})=>K.person({x,y:292,s:.78,skin:3,hair:'curly',shirt:'var(--akk)',...o});
  if(!kinds.includes(kind))throw new Error('Unknown grammar illustration: '+kind);
  let picture=K.sky(),extra='';
@@ -68,12 +68,6 @@ function draw(K,scene={},still=false){
   const labels=scene.tokens||(kind==='verb-cluster'?['weil','er','hätte','kommen sollen']:kind==='clause-compare'?['als','würdest','du','brauchen']:kind==='clause-end'?['obwohl','ich','arbeiten','müsste']:kind==='clause-zero'?['denn','das Wetter','ist','schön']:['ich','kaufe','mir','trotzdem']);
   const colors=kind==='clause-end'?['var(--nom)','var(--mut)','var(--mut)','var(--ac)']:kind==='clause-compare'?['var(--nom)','var(--ac)','var(--mut)','var(--mut)']:kind==='clause-zero'||kind==='verb-cluster'?['var(--nom)','var(--mut)','var(--ac)','var(--mut)']:['var(--mut)','var(--ac)','var(--nom)','var(--dat)'];
   if(labels.length!==4)throw new Error('A sentence diagram needs four token groups');
-  if(still) {
-   const numbers = kind==='clause-zero' ? ['0','1','2'] : kind==='clause-compare' ? ['1','2'] : [];
-   const end = kind==='clause-end'||kind==='verb-cluster';
-   return `<div class="gr-terms" lang="de" role="img" aria-label="${escape(scene.alt||labels.join(' '))}">${labels.map((t,i)=>
-     `<span style="--term:${colors[i]}">${numbers[i] ? `<small>${numbers[i]}</small>` : ''}${end&&i===3 ? '→ ' : ''}${escape(t)}</span>`).join('')}</div>`;
-  }
   picture+=`<path d="M70 154H450" stroke="var(--line)" stroke-width="3"/>`+labels.map((label,i)=>{const lines=wrap(label);return `<rect x="${35+i*122}" y="121" width="110" height="62" rx="17" fill="var(--card)" stroke="${colors[i]}" stroke-width="2"/><text x="${90+i*122}" y="${158-(lines.length-1)*8}" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="${label.length>9?13:17}" font-weight="600" fill="${colors[i]}">${lines.map((line,j)=>`<tspan x="${90+i*122}" dy="${j?16:0}">${escape(line)}</tspan>`).join('')}</text>`}).join('');
   if(kind==='clause-end')picture+='<path d="M172 199Q295 257 453 200m-15-1l17-1-7 16" fill="none" stroke="var(--ac)" stroke-width="4"/>';
   if(kind==='clause-zero')picture+='<path d="M151 109v92" stroke="var(--nom)" stroke-width="2" stroke-dasharray="5 5"/><text x="90" y="213" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="16" fill="var(--nom)">0</text><text x="212" y="213" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="16" fill="var(--mut)">1</text><text x="334" y="213" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="16" fill="var(--ac)">2</text>';
@@ -165,9 +159,6 @@ function draw(K,scene={},still=false){
  }else if(kind==='valency'){
   const roles=scene.roles||[{case:'N',text:'Er'},{case:'D',text:'seinem Sohn'},{case:'A',text:'ein Fahrrad'}],lab={N:'Nominativ',A:'Akkusativ',D:'Dativ',G:'Genitiv',P:'Präposition'},color={N:'var(--nom)',A:'var(--akk)',D:'var(--dat)',G:'var(--ac)',P:'var(--mut)'},positions=[[94,153],[426,153],[260,267]];
   if(!roles.length||roles.length>3||roles.some(r=>!lab[r.case]))throw new Error('A verb diagram needs one to three valid case groups');
-  if(still) return `<div class="gr-roles" role="img" aria-label="${escape(scene.alt||scene.bubble||scene.verb||'Verb')}">
-    <b>${escape(scene.verb||'schenkt')}</b>
-    ${roles.map(r=>`<span style="--term:${color[r.case]}"><small>${escape(r.label||lab[r.case])}</small>${escape(r.text)}</span>`).join('')}</div>`;
   picture=K.grad()+roles.map((r,i)=>{const [x,y]=positions[i];return `<path d="M260 185L${x} ${y}" stroke="${color[r.case]}" stroke-width="3" fill="none"/>`}).join('')+roles.map((r,i)=>{const [x,y]=positions[i],lines=wrap(r.text,19);return `<rect x="${x-84}" y="${y-39}" width="168" height="78" rx="19" fill="var(--card)" stroke="${color[r.case]}" stroke-width="2"/><text x="${x}" y="${y-17}" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" fill="${color[r.case]}">${escape(r.label||lab[r.case])}</text><text x="${x}" y="${y+10-(lines.length-1)*7}" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="16" fill="var(--fg)">${lines.map((line,j)=>`<tspan x="${x}" dy="${j?17:0}">${escape(line)}</tspan>`).join('')}</text>`}).join('')+`<rect x="191" y="161" width="138" height="49" rx="24" fill="var(--ink)"/><text x="260" y="192" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="18" fill="var(--card)">${escape(scene.verb||'schenkt')}</text>`;
  }else if(kind==='adposition'){
   const rows=scene.rows||[['nach','seiner Meinung',''],['','seiner Meinung','nach']];
@@ -271,92 +262,201 @@ function draw(K,scene={},still=false){
   picture=K.sky()+person(170,{armR:'wave'})+person(366,{skin:1,hair:'long',shirt:'var(--nom)',armL:'wave'});
   if(kind==='walk')extra='<path d="M220 305q30-20 60 0t60 0" stroke="var(--wood)" stroke-width="5" stroke-dasharray="10 8" fill="none"/>';
  }
- if(still) return K.svg(picture+extra,scene.alt||scene.bubble||scene.label||'Eine illustrierte Grammatiksituation.');
  if(scene.bubble&&kind!=='wish')extra+=K.bubble(260,51,scene.bubble,{tail:'c',w:440});
  if(scene.label){const words=scene.label.split(' '),lines=[''];for(const word of words){const i=lines.length-1;if((lines[i]+' '+word).trim().length>45&&lines[i])lines.push(word);else lines[i]+=(lines[i]?' ':'')+word;}const top=lines.length>1?296:311;extra+=`<rect x="55" y="${top}" width="410" height="${lines.length*19+16}" rx="12" fill="var(--card)"/><text x="260" y="${top+23}" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="var(--fg)">${lines.map((line,i)=>`<tspan x="260" dy="${i?19:0}">${escape(line)}</tspan>`).join('')}</text>`;}
  return K.svg(picture+extra,scene.alt||scene.bubble||scene.label||'Eine illustrierte Grammatiksituation.');
 }
-// Still artwork only. Film renderers keep their original drawing kit and frames.
-// The examples in the same scene family can describe very different objects.
-// Select from local assets only. Never turn lesson text into a URL.
+
+// Stills use their own artwork. The same scene object can also be passed to
+// draw() by a film, so never rewrite the object or its animation primitives.
 const paintings = {
-  conversation:'friends', phone:'phone', happy:'friends', question:'kitchen', advice:'cafe', command:'friends',
-  rain:'rain', tennis:'tennis', court:'judge', music:'choir', party:'party', tired:'sleep', dinner:'kitchen',
-  'past-wish':'window', window:'friends', presentation:'talk', shopping:'market', parcel:'parcel',
-  coffee:'cafe', gift:'party', walk:'street', obligation:'office', village:'village'
+  bridge:'train', coffee:'cafe', calendar:'calendar', location:'village', tired:'sleep', tennis:'tennis',
+  presentation:'talk', shopping:'market', party:'party', gift:'party', negation:'letter', focus:'savings',
+  parcel:'parcel', 'past-wish':'window', window:'friends', cinema:'cinema', advice:'cafe', phone:'phone',
+  swim:'swim', music:'choir', rain:'rain', repair:'pump', wish:'window', comparison:'breakfast',
+  conditional:'friends', question:'kitchen', command:'friends', reflexive:'knee', happy:'laugh', walk:'walk',
+  conversation:'friends', 'near-miss':'bus', passive:'office', tools:'drill', impression:'cold',
+  obligation:'office', construction:'path', sign:'fire', puzzle:'suitcase', dissolve:'tea', books:'library',
+  spatial:'room', route:'street', village:'village', cause:'calendar', court:'judge', missing:'pump',
+  reference:'savings', 'phone-mystery':'phone', umfahren:'road', article:'van', heart:'village', people:'neighbors',
+  both:'breakfast', dice:'shop', degree:'temperature', participle:'service', dinner:'kitchen',
+  'reported-speech':'talk', 'cat-kitchen':'flour', 'bus-stop':'shelter', 'pull-ring':'tin',
+  solar:'solar', telescope:'telescope', 'broken-glass':'cup', 'bat-weasel':'bat', space:'space',
+  bionics:'bird', eclipse:'eclipse', 'participle-object':'calendar',
+  evidence:'applications', 'insect-es':'bicycle', comma:'desk'
+};
+
+// Some lesson families are used for several different subjects. Match within
+// the family only, using an allowlist of local illustrations.
+const subjects = {
+  both: [[/kochen/i,'cooking']],
+  'pull-ring': [[/Karton/i,'cardboard']],
+  bridge: [[/Erdbeer/i,'garden']],
+  coffee: [[/leiht|Buch/i,'library'],[/Trainer/i,'talk'],[/Tee/i,'tea']],
+  calendar: [[/\bBus\b/i,'shelter'],[/im Park/i,'walk'],[/abgegeben/i,'applications']],
+  presentation: [[/Brücke/i,'bridge'],[/betreut/i,'doctor'],[/Gutachten/i,'applications']],
+  shopping: [[/Boot|Insel/i,'island']],
+  gift: [[/Essen|Mahlzeit/i,'meal'],[/Blumen|Strauß/i,'flowers'],[/Opa|Brei/i,'porridge']],
+  negation: [[/Tomaten/i,'tomatoes'],[/rauch/i,'quit'],[/höre/i,'phone'],[/alles/i,'packing'],[/hagelt/i,'hail']],
+  focus: [[/Hund/i,'dog'],[/Kino/i,'cinema'],[/Wartezimmer/i,'reunion']],
+  parcel: [[/Schirm/i,'umbrella'],[/Brief/i,'letter']],
+  'past-wish': [[/ausruhen/i,'sleep'],[/losgefahren/i,'road']],
+  advice: [[/schlafen/i,'sleep']],
+  rain: [[/schenkte/i,'parcel'],[/hagel/i,'hail']],
+  repair: [[/Fahrr|Räder|\bRad\b/i,'bicycle'],[/Dach|Ziegel/i,'roof']],
+  wish: [[/schwimm/i,'swim'],[/Klavier/i,'piano']],
+  comparison: [[/Kuchen/i,'cake'],[/Zug/i,'train'],[/Hamburg/i,'port'],[/Dame/i,'walk'],[/Wege/i,'run']],
+  conditional: [[/Boot|Insel/i,'island'],[/Telefon/i,'phone'],[/gerannt/i,'run'],[/Strom/i,'blackout'],
+                [/Regen/i,'rain'],[/Einwände/i,'vote']],
+  question: [[/Kaffee/i,'cafe'],[/fahren/i,'street']],
+  command: [[/Licht/i,'light'],[/beeilt/i,'run'],[/Platz/i,'chair']],
+  reflexive: [[/Schuh/i,'shoes'],[/\bBus\b/i,'bus']],
+  walk: [[/Fahrr|Räder|\bRad\b/i,'bicycle']],
+  conversation: [[/telefon|anruf/i,'phone'],[/Kinder/i,'family'],[/Ärztin/i,'doctor'],[/Beitrag|gemeinsam/i,'neighbors'],
+                 [/aufgegessen/i,'breakfast'],[/getroffen/i,'greeting']],
+  'near-miss': [[/Vase|Versehen/i,'vase']],
+  passive: [[/Regel.*Anwendung/i,'rule'],[/Turnhalle/i,'key'],[/Dach/i,'roof'],[/Kurzschluss/i,'blackout'],
+            [/geschlafen/i,'sleep'],[/abgeholt/i,'greeting'],[/Kurier/i,'parcel'],[/Brücke/i,'bridge']],
+  tools: [[/Dach|Leiter/i,'roof'],[/Temperatur/i,'temperature'],[/Dose/i,'tin']],
+  impression: [[/eiskalt/i,'snow']],
+  obligation: [[/Pflanz|gieß|gegoss/i,'plants'],[/Kasse/i,'shop']],
+  books: [[/Fahrr|Räder|\bRad\b/i,'bicycle'],[/Pfarrer/i,'village'],[/Schneiden/i,'kitchen']],
+  spatial: [[/Sessel/i,'chair'],[/Sofa|Katze/i,'cat'],[/Tunnel/i,'tunnel'],[/Lampe/i,'lamp'],[/Bild/i,'picture']],
+  route: [[/jogg|Wald|Lauf/i,'run'],[/Küche/i,'kitchen'],[/Kanal/i,'canal'],[/geregnet/i,'rain'],
+          [/Gießkanne/i,'plants'],[/Bahnhof/i,'train'],[/Komm/i,'greeting']],
+  village: [[/Rathaus|Kiosk/i,'street'],[/Küste/i,'coast'],[/Gebirge|Schnee/i,'alps'],[/Speicherstadt/i,'port']],
+  cause: [[/stürm|Sturm/i,'window'],[/Kälte/i,'snow'],[/Rohr/i,'pipe'],[/Freude/i,'laugh'],[/nebl|nebel/i,'fog'],[/Zug/i,'train']],
+  reference: [[/telefon|ruft an/i,'phone'],[/Regal/i,'shelf'],[/zuhört/i,'friends']],
+  people: [[/Lehrer/i,'talk'],[/abstimmen/i,'vote']],
+  degree: [[/Museum/i,'museum'],[/Apotheke/i,'pharmacy']],
+  participle: [[/Blumen/i,'wilted']],
+  'reported-speech': [[/Polizei/i,'police'],[/Zug/i,'train'],[/Formular/i,'applications'],[/Café/i,'cafe'],
+                      [/Hause/i,'room'],[/Nachbar/i,'neighbors']],
+  comma: [[/heim|Straßenbahn/i,'street'],[/Lehrer/i,'talk'],[/Schwester/i,'run'],[/Mieten/i,'street'],[/Studie/i,'applications']]
 };
 function painting(scene) {
-  const {kind} = scene, cue = [scene.bubble, scene.alt].join(' ');
-  switch (kind) {
-    case 'reflexive':
-      if (/Schuh/i.test(cue)) return 'shoes';
-      if (/\bBus\b/i.test(cue)) return 'bus';
-      break;
-    case 'passive':
-      if (/Regel.*Anwendung/i.test(cue)) return 'rule';
-      break;
-    case 'attribute-orbit':
-      if (!scene.noun && !scene.left && !scene.right && /Anträge/i.test(cue)) return 'applications';
-      break;
-    case 'information':
-      if (/Plan.*Kritik/i.test(cue)) return 'plan';
-      break;
-    case 'command':
-      if (/Licht/i.test(cue)) return 'light';
-      break;
-    case 'comparison':
-      if (/Kuchen/i.test(cue)) return 'cake';
-      break;
-    case 'comma':
-      if (/heim|Straßenbahn/i.test(cue)) return 'street';
-      break;
-    case 'gift':
-      if (/Essen|Mahlzeit/i.test(cue)) return 'meal';
-      if (/Blumen|Strauß/i.test(cue)) return 'flowers';
-      if (/Opa|Brei/i.test(cue)) return 'porridge';
-      break;
-    case 'coffee':
-      if (/leiht|Buch/i.test(cue)) return 'library';
-      if (/Trainer/i.test(cue)) return 'talk';
-      break;
-    case 'conversation':
-      if (/telefon|anruf/i.test(cue)) return 'phone';
-      if (/alle|beitrag|gemeinsam/i.test(cue)) return 'neighbors';
-      break;
-    case 'question':
-      if (/Kaffee/i.test(cue)) return 'cafe';
-      break;
-    case 'obligation':
-      if (/Pflanz|gieß|gegoss/i.test(cue)) return 'plants';
-      if (/Kasse/i.test(cue)) return 'shop';
-      break;
-    case 'near-miss':
-      if (/Bus/i.test(cue)) return 'bus';
-      break;
-    case 'repair': case 'tools': case 'walk': case 'books':
-      if (/Fahrr|Räder|Rad\b/i.test(cue)) return 'bicycle';
-      if (/Dach|Ziegel/i.test(cue)) return 'roof';
-      break;
-    case 'cause':
-      if (/stürm|Sturm/i.test(cue)) return 'window';
-      break;
-    case 'shopping':
-      if (/Boot|Insel/i.test(cue)) return null;
-      break;
-    case 'parcel':
-      if (/Schirm/i.test(cue)) return null;
-      break;
-    case 'village':
-      if (/Rathaus|Kiosk/i.test(cue)) return 'street';
-      if (/Küste/i.test(cue)) return null;
-      break;
+  const kind = scene.kind || 'conversation';
+  const cue = [scene.bubble, scene.alt].join(' ').replace(/\*/g,'');
+  if (kind==='information' && /Plan.*Kritik/i.test(cue)) return 'plan';
+  if (kind==='attribute-orbit' && !scene.noun && !scene.left && !scene.right && /Anträge/i.test(cue)) return 'applications';
+  if (kind==='participle-object') {
+    const objects = {clock:'calendar',egg:'breakfast',car:'road',money:'savings',cigarette:'quit',
+      children:'kite',apple:'market',cry:'cold',laugh:'laugh'};
+    if (Object.hasOwn(objects,scene.object)) return objects[scene.object];
   }
-  return paintings[kind];
+  const match = subjects[kind]?.find(([pattern]) => pattern.test(cue));
+  return match ? match[1] : paintings[kind];
 }
 
-const charts = new Set(['adposition','attribute-orbit','certainty','clause-compare','clause-end','clause-zero',
-  'ending-signal','forms','gender','information','nominalization','paired-links','prefix','tekamolo','time-span','timeline',
-  'token-path','valency','verb-cluster']);
+
+// Keep the lesson's own words and case labels as wrapping, selectable text.
+// A marker never splits a word, even when it highlights only its ending.
+const marked = text => escape(text).replace(/\*([^*]+)\*/g,'<strong>$1</strong>');
+const term = (text, color='ac', label='') => `<span style="--term:var(--${color})">${label ? '<small>'+escape(label)+'</small>' : ''}${marked(text)}</span>`;
+const row = (body, cls='gr-roles') => `<div class="${cls}" lang="de">${body}</div>`;
+const bands = (words, colors) => row(words.map((t,i)=>term(t,colors[i])).join(''));
+const caseLabels = {N:'Nominativ', A:'Akkusativ', D:'Dativ', G:'Genitiv', P:'Präposition'};
+const cases = {N:'nom', A:'akk', D:'dat', G:'ac', P:'mut'};
+
+const timeLine = points => row(points.map(t=>`<span>${escape(t)}</span>`).join(''),'gr-time');
+
+function diagram(s) {
+  const words = s.bubble || '';
+  if (s.kind==='valency' && s.roles) {
+    return row(`<b>${escape(s.verb)}</b>` + s.roles.map(r => term(r.text,cases[r.case],r.label||caseLabels[r.case])).join(''));
+  }
+  if (s.kind==='gender' && s.words) {
+    return row(s.words.map(([article,word],i) => term(word,['der','die','das'][i],article)).join(''));
+  }
+  if (s.kind==='prefix' && s.parts) return bands(s.parts,['ac','nom','akk']);
+  if (s.kind==='attribute-orbit' && s.noun) return bands([s.left, s.noun, s.right].filter(Boolean),['mut','nom','mut']);
+  if (s.kind==='nominalization' && s.left && s.right) return bands([s.left,s.right],['nom','ac']);
+  if (s.kind==='time-span') return timeLine(s.tokens||['Beginn','Zeitraum','Ende']);
+  if (s.kind==='timeline') return timeLine(['vorher','jetzt','später']);
+  if (s.kind==='tekamolo') return row(['wann?','warum?','wie?','wohin?'].map((t,i)=>term(t,['nom','akk','dat','ac'][i],['Te','Ka','Mo','Lo'][i])).join(''),'gr-terms');
+  if (s.kind==='certainty') {
+    const scale = [['muss',100],['müsste',84],['dürfte',68],['kann / könnte / mag',40]];
+    return row(scale.map(([word,amount]) => `<span>${word}<i style="--amount:${amount}%"></i></span>`).join(''),'gr-scale');
+  }
+  if (s.tokens) {
+    const colors = {
+      'clause-end':['nom','mut','mut','ac'], 'clause-compare':['nom','ac','mut','mut'],
+      'clause-zero':['nom','mut','ac','mut'], 'verb-cluster':['nom','mut','ac','mut']
+    }[s.kind] || ['mut','ac','nom','dat'];
+    const positions = s.kind==='clause-zero' ? ['0','1','2'] : s.kind==='clause-compare' ? ['1','2'] : [];
+    return row(s.tokens.map((t,i)=>term(t,colors[i],positions[i])).join(''),'gr-terms');
+  }
+  if (s.rows) {
+    const ending = s.kind==='ending-signal';
+    return s.rows.map((line,i) => row(line.map((t,j) => t ? term(t,(ending ? i===j : j!==1) ? 'ac' : 'fg') : '').join(''),'gr-phrase')).join('');
+  }
+  // Older cards without separate terms carry the full example in the bubble.
+  // Group those words instead of illustrating an unrelated stock sentence.
+  const parts = words.split(/\s*(?:→|↔|·)\s*/).filter(Boolean);
+  if (parts.length>1) return bands(parts,['nom','ac','dat']);
+  const groups = words.match(/(?:[^\s*]+|\*[^*]+\*)+/g) || [];
+  return row(groups.map(t => term(t,t.includes('*') ? 'ac' : 'fg')).join(''),'gr-phrase');
+}
+
+function lesson(K, scene) {
+  const {kind='conversation', bubble, label, alt} = scene;
+  if (!kinds.includes(kind)) throw new Error('Unknown grammar illustration: '+kind);
+  const name = painting(scene);
+  const title = bubble ? `<div class="gr-example">${marked(bubble)}</div>` : '';
+  const note = label ? `<div class="gr-key">${escape(label)}</div>` : '';
+  let art;
+  if (!name) {
+    art = diagram(scene);
+  } else {
+    const url = 'assets/grammar/'+name+'.webp';
+    art = `<img width="504" height="334" src="${url}" decoding="async" loading="lazy" alt="${escape(alt||'')}">`;
+    if (kind==='bridge' || (kind==='route' && !bubble && scene.place)) {
+      // A bracket links the parts of a sentence. A directional arrow marks
+      // motion towards a destination in the illustrated location exercises.
+      const cue = kind==='bridge' ? 'M60 303v20h400v-20' :
+        scene.moving ? 'M185 314h150m-19-17 19 17-19 17' : 'M283 327a30 21 0 1 1 5-21m-13-6 14 8 3-15';
+      art = K.svg(`<image href="${url}" width="520" height="360" preserveAspectRatio="xMidYMid slice"/>
+        <path d="${cue}" fill="none" stroke="#16212c" opacity=".65" stroke-width="10" stroke-linejoin="round"/>
+        <path d="${cue}" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>`,alt||bubble||'');
+    }
+    if (kind==='reported-speech' && scene.direct && scene.reported) {
+      art += row(term(scene.direct,'nom','Direkt') + term(scene.reported,'ac','Indirekt'));
+    }
+  }
+  return `<div class="gr-still${name ? '' : ' gr-chart'}">${title}${art}${note}</div>`;
+}
+
+
+
+// These reference pages are supplied as drawing functions instead of scenes.
+// Use the same responsive text and case colours as the lesson diagrams.
+function reference(n) {
+  let body;
+  switch(n) {
+    case 101:
+      body = row(term('singen','nom','Infinitiv')+term('sang','akk','Präteritum')+term('gesungen','dat','Partizip II'));
+      break;
+    case 102:
+      body = row('<b>Wem? · Dativ</b>' + ['mir','dir','ihm','ihr','uns','euch','ihnen','Ihnen'].map(t=>term(t,'dat')).join(''));
+      break;
+    case 103:
+      body = '<img width="504" height="332" src="assets/grammar/book.webp" alt="Ein Mann gibt einer Frau ein Buch.">' +
+        row(term('ich','nom','Wer?')+term('dir','dat','Wem?')+term('das Buch','akk','Was?'));
+      break;
+    case 104:
+      body = row(term('warten','nom')+term('auf','akk'),'gr-phrase') +
+        row(term('denken','nom')+term('an','akk'),'gr-phrase') + '<div class="gr-key">+ Akkusativ</div>';
+      break;
+    case 106:
+      body = '<img width="504" height="332" src="assets/grammar/birthday.webp" alt="Eine Geburtstagstorte mit drei Kerzen.">' +
+        '<div class="gr-key">3. März · am dritten März</div>';
+      break;
+    default: return '';
+  }
+  return `<div class="gr-still gr-ref-art">${body}</div>`;
+}
+
+
 const backdrop = (name, opacity) => `<rect width="520" height="360" fill="var(--cream)"/><image href="assets/grammar/${name}.webp" width="520" height="360" opacity="${opacity}" preserveAspectRatio="xMidYMid slice"/>`;
 function lessonKit(K) {
   return {
@@ -367,26 +467,6 @@ function lessonKit(K) {
     grad: () => '<rect width="520" height="360" fill="var(--cream)"/>',
     shadow: (x,w=44,y=328) => `<ellipse cx="${x}" cy="${y}" rx="${w}" ry="5" fill="#483123" opacity=".19"/>`
   };
-}
-
-// At phone widths the caption can need several lines. Let the browser lay it
-// out at reading size, independently of the drawing and its coordinate system.
-function lesson(K, scene) {
-  const {kind='conversation', bubble, label, alt} = scene;
-  if (!kinds.includes(kind)) throw new Error('Unknown grammar illustration: '+kind);
-  const name = painting(scene);
-  const title = bubble ? `<div class="gr-example">${escape(bubble).replace(/\*([^*]+)\*/g,'<strong>$1</strong>')}</div>` : '';
-  const note = label ? `<div class="gr-key">${escape(label)}</div>` : '';
-  let art;
-  if (name) {
-    art = `<img width="504" height="334" src="assets/grammar/${name}.webp" decoding="async" loading="lazy" alt="${escape(alt||'')}">`;
-  } else {
-    const chart = charts.has(kind);
-    const kit = chart ? {...K, room: K.grad, sky: K.grad, street: K.grad} : K;
-    art = draw(kit, scene, true);
-    if (chart) art = art.replace('viewBox="0 0 520 360"', 'viewBox="0 72 520 260"');
-  }
-  return `<div class="gr-still${charts.has(kind) ? ' gr-chart' : ''}">${title}${art}${note}</div>`;
 }
 
 // Custom chapter drawings place objects in people's hands. Keep the original
@@ -479,5 +559,5 @@ function figure(o) {
     </g>${o.extra||''}</g>`;
 }
 
-window.GRAM_ART={draw,kinds,lessonKit,lesson};
+window.GRAM_ART={draw,kinds,lessonKit,lesson,reference};
 })();

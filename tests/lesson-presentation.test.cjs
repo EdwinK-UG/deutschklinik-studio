@@ -17,6 +17,7 @@ test('every still illustration family renders with local assets and the supplied
   const scenes = w.GRAM_ART.kinds.map(kind => ({
     kind, bubble:'Ein *Beispiel*.', label:'<b>Test</b>', alt:kind, object:'clock'
   }));
+  scenes.find(scene => scene.kind==='token-path').tokens = ['Sie', 'hat', 'es', 'verstanden'];
   scenes.push({kind:'gift', bubble:'*Essen*', label:'<b>Test</b>', alt:'A & B'});
   const before = JSON.stringify(scenes);
   w.GRAM._test.render({
@@ -30,7 +31,10 @@ test('every still illustration family renders with local assets and the supplied
   for (const [i, card] of cards.entries()) {
     assert.equal(card.querySelector('.gr-key').textContent, scenes[i].label);
     assert.equal(card.querySelector('.gr-example strong').textContent, i===cards.length-1?'Essen':'Beispiel');
-    assert.ok(card.querySelector('svg, img, .gr-terms, .gr-roles'), scenes[i].kind);
+    const body = card.querySelector('img, svg image, .gr-terms, .gr-roles, .gr-phrase, .gr-scale, .gr-time');
+    assert.ok(body, scenes[i].kind);
+    assert.ok(body.matches('img, image') || body.textContent.trim(), scenes[i].kind);
+    assert.equal(card.querySelector('svg g, svg circle, svg ellipse'), null, scenes[i].kind);
     for (const el of card.querySelectorAll('img, image')) {
       const file = el.getAttribute('src') || el.getAttribute('href');
       assert.match(file, /^assets\/grammar\/[a-z]+\.webp$/);
@@ -46,7 +50,10 @@ test('every still illustration family renders with local assets and the supplied
     ['reflexive', 'Schuhe', 'shoes'], ['reflexive', 'Bus', 'bus'],
     ['passive', 'Regel *zur Anwendung*', 'rule'], ['attribute-orbit', 'Anträge', 'applications'],
     ['information', 'Plan und Kritik', 'plan'], ['command', 'Licht', 'light'],
-    ['comparison', 'Kuchen', 'cake']
+    ['comparison', 'Kuchen', 'cake'], ['article', 'Lieferwagen', 'van'],
+    ['focus', 'Hund', 'dog'], ['cat-kitchen', 'Katze', 'flour'],
+    ['reported-speech', 'Polizei', 'police'], ['construction', 'Radweg', 'path'],
+    ['cause', 'Kälte', 'snow'], ['sign', 'Feuer', 'fire'], ['repair', 'Pumpe', 'pump']
   ]) {
     assert.ok(still({kind, bubble}).includes('assets/grammar/'+name+'.webp'), name);
     assert.ok(fs.existsSync('assets/grammar/'+name+'.webp'), name);
@@ -59,6 +66,20 @@ test('every still illustration family renders with local assets and the supplied
   assert.equal(block.querySelectorAll('.gr-terms > span').length, 4);
   const original = w.GRAM_ART.draw({sky:()=>'',room:()=>'',person:()=>'',gift:()=>'',bubble:()=>'',svg:x=>x}, scenes.at(-1));
   assert.doesNotMatch(original,/gr-still|\.webp/, 'the independent animation renderer keeps its scene');
+});
+
+test('custom grammar reference cards keep their teaching labels and contain no drawn characters', t => {
+  const dom = new JSDOM('<main></main>', {runScripts:'outside-only'});
+  t.after(() => dom.window.close());
+  const w = dom.window, main = w.document.querySelector('main');
+  w.eval(source('illustrations.js'));
+  for (const [n, label] of [[101,'gesungen'],[102,'Wem?'],[103,'das Buch'],[104,'Akkusativ'],[106,'am dritten März']]) {
+    main.innerHTML = w.GRAM_ART.reference(n);
+    assert.ok(main.textContent.includes(label));
+    assert.equal(main.querySelector('svg, iframe, video'), null);
+    for (const img of main.querySelectorAll('img')) assert.ok(fs.existsSync(img.getAttribute('src')));
+  }
+  assert.equal(w.GRAM_ART.reference(417), '');
 });
 
 test('caption docking retains one live region, CC state, gloss and practice feedback', async t => {
