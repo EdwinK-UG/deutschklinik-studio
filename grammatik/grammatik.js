@@ -1771,6 +1771,12 @@ function mountOpening(c) {
   const idle = label.textContent, tag = `k${c.n}-opening|`;
   let src = null, recording = null, loading = null, wanted = false, gone = false;
   let lines = [], shown = -1, from = 0, later = 0, attempt = 0, cancelStart = null;
+  let source = null;
+  const attached = () => !!source || video.hasAttribute('src');
+  const detach = () => {
+    if (source) { source.onerror = null; source.remove(); source = null; }
+    video.removeAttribute('src');
+  };
   const say = t => { label.textContent = t; };
   const busy = () => { wanted = true; start.classList.add('busy'); say(U('Lädt …')); };
   const ready = () => { wanted = false; start.classList.remove('busy'); say(idle); };
@@ -1798,9 +1804,8 @@ function mountOpening(c) {
     if (!got || (total && got < total)) throw Error('Incomplete opening film');
     recording = new Blob(parts, { type: 'video/mp4' });
     src = URL.createObjectURL(recording);
-    if (generation === attempt) video.src = src;
-    if (wanted) play();
-  })().catch(() => { if (!gone && wanted) failed(); }).finally(() => { loading = null; }));
+    if (generation === attempt && !wanted) video.src = src;
+  })().finally(() => { loading = null; }));
   // A pending start must never take the sound back from the lesson.
   function stopStarting() {
     ++attempt;
@@ -1809,8 +1814,8 @@ function mountOpening(c) {
   }
   const letGo = () => {
     stopStarting();
-    if (!video.hasAttribute('src')) return;
-    from = video.ended ? 0 : video.currentTime; video.pause(); video.controls = false; video.removeAttribute('src'); video.load();
+    if (attached()) from = video.ended ? 0 : video.currentTime;
+    video.pause(); video.controls = false; detach(); video.load();
     cap.classList.remove('on'); cap.innerHTML = ''; shown = -1; start.hidden = !end.hidden;
   };
   // A local blob can fail in WebKit before the first frame. Retry once with
@@ -1824,7 +1829,7 @@ function mountOpening(c) {
       reader.readAsDataURL(recording);
     });
   }
-  function startVideo() {
+  function startVideo(pending) {
     // WebKit can signal "playing" and then fail to decode the first frame.
     // Keep listening for errors until the playback clock actually advances.
     return new Promise((resolve, reject) => {
@@ -1835,12 +1840,14 @@ function mountOpening(c) {
       function finish(error) {
         if (cancelStart !== cancel) return;
         cancelStart = null; clearTimeout(timer); video.onerror = video.ontimeupdate = null;
+        if (source) source.onerror = null;
         if (error) reject(error); else resolve();
       }
       cancelStart = cancel;
       video.onerror = () => finish(video.error || Error('Opening media error'));
+      if (source) source.onerror = video.onerror;
       video.ontimeupdate = progress;
-      try { Promise.resolve(video.play()).then(progress, finish); }
+      try { Promise.resolve(pending || video.play()).then(progress, finish); }
       catch (error) { finish(error); }
     });
   }
@@ -1854,8 +1861,8 @@ function mountOpening(c) {
       if (t) video.addEventListener('loadedmetadata', () => { if (id === attempt) video.currentTime = t; }, { once: true });
       video.src = src;
     }
-    async function begin() {
-      try { await startVideo(); }
+    async function begin(pending) {
+      try { await startVideo(pending); }
       catch (error) { return recover(error); }
       if (id !== attempt) return;
       from = 0; ready(); start.hidden = true; cap.classList.toggle('on', lines.length > 0);
@@ -1866,7 +1873,7 @@ function mountOpening(c) {
       if (id !== attempt) return;
       video.onerror = null;
       start.hidden = false;
-      // Safari can require a new tap if the first one came before loading finished.
+      // Respect an explicit browser playback restriction even after a direct tap.
       if (error?.name === 'NotAllowedError') { ready(); return; }
       if (recording) {
         busy();
@@ -1875,28 +1882,49 @@ function mountOpening(c) {
           const inline = await inlineSource();
           if (id !== attempt) return;
           cancelStart = null;
-          release(); src = inline; attach();
+          detach(); release(); src = inline; attach();
           return begin();
         } catch { /* Show the retry button below. */ }
       }
       if (id !== attempt) return;
       letGo(); release(); failed();
     }
-    if (!video.hasAttribute('src')) attach();
-    return begin();
+    if (src) {
+      if (!attached()) attach();
+      return begin();
+    }
+    // Ask Safari to play this very element during the tap, even before the
+    // recording arrives. Appending a <source> keeps that request alive.
+    // Setting video.src or calling load() here would cancel the pending play.
+    video.preload = 'auto';
+    let pending;
+    try {
+      pending = video.play();
+      pending?.catch(() => { pending = null; });
+    } catch { /* Older players need a source before they accept play(). */ }
+    return load().then(() => {
+      if (id !== attempt) return;
+      if (!pending || video.paused) { attach(); return begin(); }
+      source = document.createElement('source');
+      source.type = 'video/mp4'; source.src = src;
+      video.appendChild(source);
+      return begin(pending);
+    }, () => {
+      if (id === attempt) { letGo(); failed(); }
+    });
   }
 
   const rich2 = t => H(t).replace(/\{v:([^}]*)\}/g, '<b>$1</b>').replace(/\{t:([^}]*)\}/g, '<u>$1</u>');
   const step = () => {
-    if (!video.hasAttribute('src')) return;
+    if (!attached()) return;
     const t = video.currentTime, i = lines.findIndex(l => t >= l.at && t < l.to); if (i === shown) return; shown = i; const l = lines[i];
     cap.innerHTML = l ? `${l.name ? `<small>${H(l.name)}</small>` : ''}<span${l.en ? '' : ' lang="en"'}>${rich2(l.text)}</span>${l.en ? `<i lang="en">${H(l.en)}</i>` : ''}` : '';
   };
-  start.onclick = () => { if (wanted || gone) return; if (src) return play(); busy(); video.load(); load(); };
+  start.onclick = () => { if (!wanted && !gone) return play(); };
   // the browser's own controls would cover the subtitles: they come with the first tap on the picture (which also pauses), and go at the end
-  const touch = e => { if (video.controls || !video.hasAttribute('src') || (e.key && e.key !== 'Enter' && e.key !== ' ')) return; e.preventDefault(); video.controls = true; video.pause(); };
+  const touch = e => { if (video.controls || !attached() || (e.key && e.key !== 'Enter' && e.key !== ' ')) return; e.preventDefault(); video.controls = true; video.pause(); };
   video.addEventListener('click', touch); video.addEventListener('keydown', touch);
-  box.querySelector('[data-open-again]').onclick = () => { if (wanted || gone) return; if (video.hasAttribute('src')) video.currentTime = 0; play(); };
+  box.querySelector('[data-open-again]').onclick = () => { if (wanted || gone) return; if (attached()) video.currentTime = 0; play(); };
   box.querySelector('[data-open-next]').onclick = () => { const f = document.querySelector('iframe[data-hero]') || document.querySelector('.gr-hero'); if (f) scrollTo({ top: scrollY + f.getBoundingClientRect().top - topBar() - 6, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); };
   video.addEventListener('timeupdate', step); video.addEventListener('seeked', step);
   video.addEventListener('play', () => { end.hidden = true; });
@@ -1905,9 +1933,9 @@ function mountOpening(c) {
   video.addEventListener('pause', () => cap.classList.remove('on'));
   video.addEventListener('playing', () => cap.classList.toggle('on', lines.length > 0));
   video.addEventListener('ended', () => { stopStarting(); if (document.fullscreenElement === video) document.exitFullscreen(); video.webkitExitFullscreen?.(); video.controls = false; end.hidden = false; later = setTimeout(letGo, 600); });
-  if (!navigator.connection?.saveData) load();
+  if (!navigator.connection?.saveData) load().catch(() => {}); // A tap retries a failed preload.
   box.pauseOpening = letGo;
-  return () => { gone = true; stopStarting(); video.pause(); video.removeAttribute('src'); release(); };
+  return () => { gone = true; stopStarting(); video.pause(); detach(); release(); };
 }
 let heroCleanup = null;
 function mountHero(c) {

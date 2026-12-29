@@ -72,7 +72,11 @@ async function openingPlayer(t, options = {}) {
   const box = w.document.querySelector('section'), video = box.querySelector('video'), button = box.querySelector('[data-open-play]');
   const cap = box.querySelector('p'), bytes = Uint8Array.of(0, 1, 255, 127, 128), revoked = [], requests = [];
   const cues = { 'k439-opening|film|-': { url: 'test' }, 'k439-opening|data|-': { say: '{"lines":[{"at":0,"to":2,"text":"Hallo!"}]}' } };
-  const fetch = async url => { requests.push(url); return new Response(bytes); };
+  const fetch = async url => {
+    requests.push(url);
+    if (options.download) await options.download;
+    return new Response(bytes);
+  };
   const urls = { createObjectURL: () => 'blob:opening', revokeObjectURL: url => revoked.push(url) };
   video.pause = video.load = () => {};
   Object.defineProperty(video, 'paused', { value: false });
@@ -159,26 +163,84 @@ test('a stalled start retries once, then offers a manual retry if neither source
   assert.equal(button.hidden, false);
   assert.match(button.textContent, /noch einmal/);
   assert.ok(!video.hasAttribute('src'));
-  video.play = async () => advance();
-  button.click();
+  const next = Promise.withResolvers();
+  video.play = () => next.promise;
+  const retry = button.onclick();
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(requests.length, 2);
+  advance(); next.resolve(); await retry;
   assert.ok(button.hidden);
 });
 
-test('an early tap with data saving starts one download and cannot interrupt a later animation', async t => {
-  const { video, button, box, requests, advance } = await openingPlayer(t, { saveData: true });
-  let plays = 0;
-  video.play = async () => { plays++; advance(); };
-  assert.equal(requests.length, 0);
-  button.click(); button.click(); box.pauseOpening();
+test('one tap starts the same unmuted player after a slow download, even after the gesture expires', async t => {
+  const download = Promise.withResolvers(), start = Promise.withResolvers();
+  const { video, button, requests, advance } = await openingPlayer(t, { download: download.promise });
+  t.mock.timers.enable({ apis: ['setTimeout'] });
+  let tapping = true, plays = 0;
+  video.play = () => {
+    plays++;
+    if (!tapping) throw new DOMException('Gesture expired', 'NotAllowedError');
+    return start.promise;
+  };
+  const playing = button.onclick();
+  tapping = false;
+  assert.equal(plays, 1, 'the actual playback request runs inside the tap');
+  assert.equal(video.muted, false);
+  assert.equal(video.preload, 'auto');
+  button.click();
+  t.mock.timers.tick(15000);
+  assert.ok(button.classList.contains('busy'), 'network time does not count against the decoder timeout');
+  assert.equal(video.querySelector('source'), null);
+  download.resolve();
   await new Promise(resolve => setImmediate(resolve));
-  assert.equal(requests.length, 1);
-  assert.equal(plays, 0);
-  assert.ok(!video.hasAttribute('src'));
-  await button.onclick();
+  assert.equal(video.querySelector('source').src, 'blob:opening');
+  assert.ok(!video.hasAttribute('src'), 'assigning src directly would cancel the original play request');
+  advance(); start.resolve(); await playing;
   assert.equal(plays, 1);
   assert.equal(requests.length, 1);
+  assert.ok(button.hidden);
+});
+
+test('the animation cancels an early tap in data saving mode without any later playback', async t => {
+  const { video, button, box, requests, advance } = await openingPlayer(t, { saveData: true });
+  const pending = Promise.withResolvers();
+  let plays = 0, pauses = 0;
+  video.play = () => { plays++; return pending.promise; };
+  video.pause = () => { pauses++; pending.reject(new DOMException('Cancelled', 'AbortError')); };
+  assert.equal(requests.length, 0);
+  const first = button.onclick(); button.click(); box.pauseOpening();
+  await first;
+  assert.equal(requests.length, 1);
+  assert.equal(plays, 1);
+  assert.equal(pauses, 1);
+  assert.ok(!video.hasAttribute('src') && !video.querySelector('source'));
+  video.play = async () => { plays++; advance(); };
+  await button.onclick();
+  assert.equal(plays, 2);
+  assert.equal(requests.length, 1);
+  assert.equal(video.src, 'blob:opening');
+});
+
+test('a failed source after an early tap recovers on the same element and detaches on handoff', async t => {
+  const { video, button, box, requests, advance } = await openingPlayer(t, { saveData: true });
+  const pending = Promise.withResolvers();
+  let plays = 0;
+  video.play = () => {
+    if (++plays === 1) return pending.promise;
+    advance(); return Promise.resolve();
+  };
+  const playing = button.onclick();
+  await new Promise(resolve => setImmediate(resolve));
+  video.querySelector('source').dispatchEvent(new video.ownerDocument.defaultView.Event('error'));
+  pending.reject(new DOMException('Source rejected', 'NotSupportedError'));
+  await playing;
+  assert.equal(plays, 2);
+  assert.equal(requests.length, 1);
+  assert.ok(video.src.startsWith('data:video/mp4;'));
+  assert.ok(!video.querySelector('source'));
+  assert.ok(button.hidden);
+  box.pauseOpening();
+  assert.ok(!video.hasAttribute('src'));
 });
 
 test('a decode error at time zero still recovers after WebKit reported playing', async t => {
