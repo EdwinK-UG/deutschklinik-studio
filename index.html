@@ -617,28 +617,43 @@ function loadGram(){
     if(!window.GRAM_ART)await scriptFile('grammatik/illustrations.js?v=fd38d95aa169');
     // Illustrations stay static. Authored films opt in per private lesson;
     // the old picture-type motion wrapper is retained only in its review prototype.
-    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=975bcd122a86');
+    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=4a486c2d63c1');
   })().catch(e=>{gramP=null;throw e});
   return gramP;
 }
-/* Optional A1 interactions. Keep the original lesson available if a file is offline. */
-const a1Files = new Map();
-function a1Style(url) {
-  if (!a1Files.has(url)) a1Files.set(url,new Promise((resolve,reject)=>{
+/* Load only the current level's examples. The fully rendered lesson is the fallback. */
+const activityStyles = new Map();
+function activityStyle(url) {
+  if (!activityStyles.has(url)) activityStyles.set(url,new Promise((resolve,reject)=>{
     const link=document.createElement('link');
     link.rel='stylesheet';link.href=url;
     link.onload=resolve;
-    link.onerror=()=>{link.remove();a1Files.delete(url);reject(new Error('Lesson styles unavailable'))};
+    link.onerror=()=>{link.remove();activityStyles.delete(url);reject(new Error('Lesson styles unavailable'))};
     document.head.appendChild(link);
   }));
-  return a1Files.get(url);
+  return activityStyles.get(url);
 }
-function loadA1Interaction(n) {
-  return Promise.all([
-    n===1 ? import('./grammatik/pronouns.mjs?v=dafc88f3b2a4') : import('./grammatik/a1.mjs?v=bc8a96b8a07e'),
-    a1Style('grammatik/pronouns.css?v=f86751f35f44'),
-    n===1 ? null : a1Style('grammatik/a1.css?v=ed7876046ba8')
-  ]).then(([lesson])=>lesson).catch(()=>null);
+const grammarActivities = {
+  A2:()=>import('./grammatik/activities/a2.mjs?v=06666ac5348a'),
+  B1:()=>import('./grammatik/activities/b1.mjs?v=d72b7a6e5c25'),
+  B2:()=>import('./grammatik/activities/b2.mjs?v=46318e5b3e3f'),
+  C1:()=>import('./grammatik/activities/c1.mjs?v=5915a06d1601'),
+  ref:()=>import('./grammatik/activities/ref.mjs?v=c20151821c6d')
+};
+async function loadGrammarInteraction(n,level) {
+  const extra=grammarActivities[level];
+  try {
+    const [lesson,course,tools]=await Promise.all([
+      n===1 ? import('./grammatik/pronouns.mjs?v=dafc88f3b2a4') : import('./grammatik/a1.mjs?v=283949dbdb73'),
+      extra?.(),
+      extra && import('./grammatik/activities/explore.mjs?v=212be96fa008'),
+      activityStyle('grammatik/pronouns.css?v=f86751f35f44'),
+      n===1 ? null : activityStyle('grammatik/a1.css?v=ed7876046ba8'),
+      extra && activityStyle('grammatik/activities/explore.css?v=d4c14139110e')
+    ]);
+    const activity=course ? tools.createActivity(n,course.default[n]) : null;
+    return (page,ctx)=>lesson.enhance(page,{...ctx,activity});
+  } catch { return null; }
 }
 /* Native C1 vocabulary: load its renderer and illustrations only when needed. */
 let vocabularyP=null;

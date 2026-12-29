@@ -596,8 +596,17 @@ function quizPanel(section,lesson,ctx) {
   const feedback=find(root,'[role="status"]'),next=find(root,'.pp-action');
   let index=0;
   function show(){
-    const [pic,prompt,options,clue]=checks[index],words=split(options);
+    const [pic,prompt,options,clue,context]=checks[index],words=split(options);
     const [before,after]=prompt.split('__');
+    if (context) {
+      let brief=find(root,'.gx-brief');
+      if (!brief) {
+        root.classList.add('gx-check');
+        brief=node(root,'div','gx-brief');
+        gap.before(brief);
+      }
+      brief.textContent=context;
+    }
     const solution=words[0];
     const offset=(ctx.n+index)%words.length;
     find(root,'.a1-progress').textContent=(index+1)+' / '+checks.length;
@@ -614,7 +623,7 @@ function quizPanel(section,lesson,ctx) {
         if(!next.hidden) return;
         const ok=word===solution;
         button.dataset.correct=String(ok);
-        feedback.innerHTML='<b lang="'+lang+'">'+t(ok?'right':'hint')+'</b> · '+H(clue);
+        feedback.innerHTML='<b lang="'+lang+'">'+t(ok?'right':'hint')+'</b> · '+H(context&&ok?solution:clue);
         if (!ok) return;
         const spoken=(before+(word==='∅'?'':word)+after).replace(/\s*\([^)]*\)/g,'').replace(/\s+/g,' ').trim();
         find(gap,'.pp-gap').replaceWith(node(gap,'span','cs e',H(word)));
@@ -637,7 +646,7 @@ function quizPanel(section,lesson,ctx) {
 
 // Work on the actual lesson nodes. Preserve original dictionary targets, notes
 // and language spans when a learner opens an example or uncovers a word.
-function revealMode(container,targets,ctx,table=false){
+function revealMode(container,targets,ctx,table=false,whole=false){
   if(!targets.length) return;
   const {lang,t}=ctx;
   const bar=node(container,'div','pp pp-recall a1-recall');
@@ -661,7 +670,7 @@ function revealMode(container,targets,ctx,table=false){
   });
   function set(on) {
     pressed(toggle,on);
-    toggle.textContent=t(on?'show':table?'test':'hide');
+    toggle.textContent=t(on?'show':table||whole?'test':'hide');
     hint.hidden=!on;
     for (const {gap,original} of targetsByGap) {
       if(on) original.replaceWith(gap);
@@ -749,28 +758,32 @@ function rebuild(model,ctx){
   model.before(bar);
 }
 
-export function enhance(page, {n,lang='de',fmt,H,sayBtn}){
-  const lesson=lessons.get(n),section=find(page,'#grs-v');
+export function enhance(page, {n,lang='de',fmt,H,sayBtn,activity}){
+  const lesson=activity||lessons.get(n),section=find(page,'#grs-v');
   if(!lesson||!section||section.dataset.a1Lesson) return;
   // Direct explanation blocks only. Never traverse a media host or a graded exercise.
-  const panels=list(section,':scope > .gr-cream:not([data-film-host])');
+  const panels=list(section,':scope > .gr-cream:not([data-film-host]), :scope > .gr-concept > .gr-cream');
+  const block=panel=>panel.closest('.gr-concept')||panel;
   if(!panels.length) return;
   const language=Math.max(0,['de','en','fr','sw'].indexOf(lang));
   const t=key=>split(strings[key])[language];
   const ctx={n,lang,fmt,H,sayBtn,language,t};
-  const lab=interactivePanel(section,lesson,ctx),quiz=quizPanel(section,lesson,ctx);
+  const lab=activity ? activity.mount(section,ctx,{node,picture,image,artwork,svg,pressed,audioLine}) :
+    interactivePanel(section,lesson,ctx);
+  const quiz=quizPanel(section,lesson,ctx);
   section.dataset.a1Lesson=n;
   const intro=find(page,'.gr-hero .gr-intro');
   if(intro){
     const link=node(intro,'a','pp-start a1-start',`<span>${['lena','mia','opa'].map(image).join('')}</span><b lang="${lang}">${t('start')}</b>${svg('down')}`);
-    link.href='#grs-v';
+    link.href=activity?'#grs-x':'#grs-v';
     link.dataset.jump='';
     link.onclick=()=>section.classList.remove('closed');
     intro.after(link);
   }
-  panels[0].before(lab);
-  panels[Math.min(1,panels.length-1)].after(quiz);
+  block(panels[0]).before(lab);
+  block(panels[Math.min(1,panels.length-1)]).after(quiz);
   panels.forEach(panel=>{
+    if(panel.classList.contains('gr-ref'))return;
     const cards=find(panel,':scope > .gr-cards2');
     if(cards) browseCards(cards,ctx);
     const slots=find(panel,':scope > .gr-slots');
@@ -784,7 +797,8 @@ export function enhance(page, {n,lang='de',fmt,H,sayBtn}){
   const examples=find(page,'#grs-b .gr-exs');
   if(examples){
     const marked=list(examples,'li .s .cs').filter(el=>el.textContent.trim()&&!el.parentElement.closest('.cs'));
-    revealMode(examples,marked,ctx);
+    if(marked.length) revealMode(examples,marked,ctx);
+    else if(activity) revealMode(examples,list(examples,'li > .s'),ctx,false,true);
     list(examples,'.gr-say i[data-lucide="volume-2"]').forEach(el=>el.outerHTML=svg('audio'));
   }
 }
