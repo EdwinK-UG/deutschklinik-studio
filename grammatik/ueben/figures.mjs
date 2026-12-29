@@ -91,7 +91,7 @@ function workshop(scene) {
       blade.rotation.z=-.75+i%4*.18;
     }
   }
-  return {pose(t,energy,active) {
+  return {stand,cat,pose(t,energy,active) {
     head.rotation.z=(active?.04:-.06)+Math.sin(t*5)*energy*.14;
     head.rotation.y=active?-.05:-.41;
     head.position.y=.412+energy*.017*Math.sin(t*10);
@@ -101,7 +101,7 @@ function workshop(scene) {
   }};
 }
 
-export async function renderActors(canvas,onLoss) {
+export async function renderActors(canvas,onLoss,createLesson) {
   const renderer=new T.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true,alpha:true,powerPreference:'low-power'});
   const scene=new T.Scene(),camera=new T.OrthographicCamera(-1,1,1,-1,.05,20);
   const sky=new T.HemisphereLight(0xfff9f1,0xcba577,1.99);
@@ -126,6 +126,7 @@ export async function renderActors(canvas,onLoss) {
   liv.root.scale.setScalar(k);
   liv.root.position.x=-.39;liv.reset({yaw:.17});liv.setExpression('smile');
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const lesson=createLesson?.({T,scene,liv,scale:k,reduced,stage:cat});
   let turn=0,angle=0,last=0,until=0,moment=0,frame=0,active=0,visible=false,disposed=false;
   function draw(now){
     frame=0;
@@ -137,6 +138,7 @@ export async function renderActors(canvas,onLoss) {
     camera.lookAt(0,y,0);
     if(!reduced)liv.update(dt);
     cat.pose(now*.001,reduced?0:Math.max(0,1-(now-moment)/1800),active);
+    lesson?.frame(now);
     renderer.render(scene,camera);
     if(now<until&&!reduced)frame=requestAnimationFrame(draw);
   }
@@ -161,6 +163,10 @@ export async function renderActors(canvas,onLoss) {
   size();visible=true;draw(performance.now());
   return {
     move(x){turn=Math.min(.95,Math.max(-.95,x));wake(500);},
+    explain(cue){
+      moment=performance.now();active=cue.speaker;
+      lesson.show(cue,moment);wake(2800);
+    },
     pose(which,mood){
       active=which;moment=performance.now();
       liv.turnTo(which?.59:.08);

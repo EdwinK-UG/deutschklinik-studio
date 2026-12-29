@@ -574,7 +574,18 @@ function interactivePanel(section,lesson,ctx) {
       });
     }
     audioLine(find(root,'.pp-audio'),line,ctx);
+    root.dispatchEvent(new root.ownerDocument.defaultView.Event('explanationchange'));
   }
+  root.explanation={
+    state(){
+      const {line,rule,art,verdict}=lesson.render(...choices);
+      const options=rows.map(row=>row.hidden?[]:[...row.querySelectorAll('b')].map(b=>b.textContent));
+      const labels=options.map((row,i)=>row[choices[i]]||'');
+      return {n:Number(n),index:choices[0],title:lesson.prompt[0],options,labels,indices:[...choices],
+        line,rule,art,verdict,after:line.replace(/\{[a-z]:([^}]+)\}/g,'$1'),label:labels.filter(Boolean).join(' · '),view:1};
+    },
+    select({row,index}){if(!rows[row]?.hidden)rows[row]?.children[index]?.click();}
+  };
   find(root,'.a1-reset').onclick=()=>{choices.splice(0,choices.length,...lesson.initial);update();};
   update();
   return root;

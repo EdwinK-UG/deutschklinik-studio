@@ -617,7 +617,7 @@ function loadGram(){
     if(!window.GRAM_ART)await scriptFile('grammatik/illustrations.js?v=fd38d95aa169');
     // Illustrations stay static. Authored films opt in per private lesson;
     // the old picture-type motion wrapper is retained only in its review prototype.
-    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=65cf9621df5b');
+    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=1a3fbc05b9a2');
   })().catch(e=>{gramP=null;throw e});
   return gramP;
 }
@@ -645,7 +645,7 @@ async function loadExerciseInteraction(n,level) {
     const [practice,art,a1,course]=await Promise.all([
       import('./grammatik/ueben/practice.mjs?v=67ae08bb2367'),
       import('./grammatik/ueben/art.mjs?v=3462e835e651'),
-      import('./grammatik/a1.mjs?v=5a49d25cd578'),
+      import('./grammatik/a1.mjs?v=5cae59740167'),
       grammarActivities[level]?.(),
       activityStyle('grammatik/ueben/practice.css?v=38c436373880')
     ]);
@@ -657,15 +657,33 @@ async function loadGrammarInteraction(n,level) {
   const extra=grammarActivities[level];
   try {
     const [lesson,course,tools]=await Promise.all([
-      n===1 ? import('./grammatik/pronouns.mjs?v=dafc88f3b2a4') : import('./grammatik/a1.mjs?v=5a49d25cd578'),
+      n===1 ? import('./grammatik/pronouns.mjs?v=dafc88f3b2a4') : import('./grammatik/a1.mjs?v=5cae59740167'),
       extra?.(),
-      extra && import('./grammatik/activities/explore.mjs?v=212be96fa008'),
+      extra && import('./grammatik/activities/explore.mjs?v=5810ca836966'),
       activityStyle('grammatik/pronouns.css?v=f86751f35f44'),
       n===1 ? null : activityStyle('grammatik/a1.css?v=ed7876046ba8'),
       extra && activityStyle('grammatik/activities/explore.css?v=d4c14139110e')
     ]);
     const activity=course ? tools.createActivity(n,course.default[n]) : null;
-    return (page,ctx)=>lesson.enhance(page,{...ctx,activity});
+    return (page,ctx)=>{
+      lesson.enhance(page,{...ctx,activity});
+      if(level==='ref')return;
+      Promise.all([
+        n===1?import('./grammatik/verstehen/roles.mjs?v=5bb2920f7d26'):import('./grammatik/verstehen/course.mjs?v=f7dec6820e67'),
+        activityStyle('grammatik/verstehen/roles.css?v=d9a42892c5d3')
+      ]).then(async ([lesson])=>{
+        if(!page.isConnected)return;
+        const lab=await lesson.mount(page,n===1?ctx.lang:{n,level,lang:ctx.lang});
+        // Enable live reports only after the separate feedback service is deployed.
+        const config=window.APP_CONFIG||{};
+        if(!lab?.host.isConnected||!(config.grammarFeedback||config.readOnly))return;
+        const feedback=await import('./grammatik/verstehen/feedback.mjs?v=e66184ca6e6e');
+        if(lab.host.isConnected)feedback.attach(lab.host,{
+          lang:ctx.lang,chapter:ctx.chapter,number:ctx.number,
+          build:new URL(document.querySelector('script[src*="grammatik/grammatik.js"]')?.src||location.href).searchParams.get('v')||'preview'
+        },config);
+      }).catch(()=>{}); // The illustrated lesson always remains available.
+    };
   } catch { return null; }
 }
 /* Native C1 vocabulary: load its renderer and illustrations only when needed. */
@@ -3400,5 +3418,5 @@ if(tabs&&!tabs.querySelector('[data-t="play"]')){const a=document.createElement(
 </script>
 <!-- ===== /Spiele ===== -->
 <script src="js/course-mail.js"></script>
-<script src="konto.js?v=ada0b7ec5940"></script>
+<script src="konto.js?v=bfa55d49ae6d"></script>
 </body></html>
