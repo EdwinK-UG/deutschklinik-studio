@@ -2190,10 +2190,10 @@ function render(c, anchor) {
   V().innerHTML = HL() ? HL().marks(html, uiLang) : html;
   const pick = V().querySelector('[data-help-lang]'); if (pick) pick.onchange = () => setHelpLang(pick.value);
   wire(c); icons(); mountHero(c); mountSpeak(c);
-  if (c.n === 1 && typeof loadPronouns === 'function') {
+  if (c.level === 'A1' && !isRef(c.n) && typeof loadA1Interaction === 'function') {
     const page = V().querySelector('.gr-ch');
-    loadPronouns().then(lesson => {
-      if (page.isConnected && cur === c) lesson?.enhance(page, { lang: hl, fmt, H, sayBtn });
+    loadA1Interaction(c.n).then(lesson => {
+      if (page.isConnected && cur === c) lesson?.enhance(page, { n:c.n, lang:hl, fmt, H, sayBtn });
     });
   }
   if(c.film){
