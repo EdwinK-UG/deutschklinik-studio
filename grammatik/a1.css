@@ -1,0 +1,242 @@
+/* Follow the Chapter 1 palette, type and illustrated controls. */
+.a1-head { display:flex; align-items:center; gap:.6rem; justify-content:space-between; margin-bottom:1rem }
+.gr-cream.pp .a1-head h3 { margin:0; text-wrap:balance; font-size:clamp(1.24rem,2.2vw,1.56rem) }
+.pp .a1-reset {
+  width:2.75rem; height:2.75rem; flex:none; display:grid; place-items:center;
+  border:1px solid var(--cream-b); background:var(--pp-paper); color:var(--cream-ink); border-radius:50%
+}
+.a1-reset .lic,.a1-result .gr-say .lic { height:1.1rem; width:1.1rem }
+.a1-inputs { display:grid; gap:.85rem }
+.a1-row { display:flex; flex-wrap:wrap; gap:.48rem; align-items:stretch }
+.pp .a1-option {
+  display:flex; align-items:center; justify-content:center; padding:.56rem 1.1rem; gap:.4rem;
+  font-size:.99rem; font-weight:600; line-height:1.28; min-height:44px;
+  border:1px solid var(--cream-b); background:var(--pp-paper); color:var(--fg); border-radius:.84rem;
+  transition:background-color .16s, border-color .16s; text-wrap:balance;
+}
+.a1-option b { font-weight:650 }
+.a1-lab .a1-options .a1-option { flex:1 1 auto }
+.a1-pictures { display:grid; grid-template-columns:repeat(var(--columns),minmax(0,1fr)); gap:.7rem }
+.a1-pictures .a1-option { flex-direction:column; padding:.68rem .25rem .56rem; border-radius:1.1rem }
+.a1-pictures .a1-option b { font:650 clamp(1.12rem,1.9vw,1.4rem)/1.2 Fraunces,Georgia,serif; letter-spacing:-.012em }
+.a1-pictures .pp-face,.a1-pictures .a1-object { width:min(96%,6.3rem); aspect-ratio:1 }
+.a1-pictures .a1-scene { width:calc(100% - .7rem); max-width:12rem; height:6.3rem; border-radius:.7rem }
+.a1-pictures .a1-scene img { object-fit:cover }
+.a1-pictures .a1-option:has(.a1-scene) { padding-top:.55rem }
+.a1-scene,.a1-object { display:grid; place-items:center; min-width:0; position:relative; overflow:hidden; flex:none }
+.a1-scene img,.a1-object img { width:100%; height:100%; position:absolute; object-fit:contain }
+.a1-scene img { object-fit:cover }
+.a1-row .a1-option[aria-pressed=true] {
+  background:var(--pp-soft);color:var(--pp-blue);border-color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac)
+}
+@media(hover:hover) {
+  .pp .a1-option:hover,.pp .a1-reset:hover { border-color:var(--ac); color:var(--pp-blue) }
+  .a1-option:hover>.pp-face,.a1-option:hover>.a1-object { translate:0 -3px }
+}
+.a1-option>.a1-object { transition:translate .2s }
+.a1-result {
+  display:flex; align-items:center; gap:1.3rem; padding:1rem 1.3rem 1rem 1rem;
+  background:var(--card); border:1px solid var(--cream-b); border-radius:1.25rem; box-shadow:0 4px 14px #71470f06;
+}
+.a1-lab .a1-result { margin-top:1.1rem }
+.a1-output { flex:1; min-width:0 }
+.a1-rule { font-size:1rem; color:var(--pp-ink); font-weight:600; margin-bottom:.36rem; line-height:1.4; white-space:pre-wrap }
+.a1-result .pp-line { font-size:clamp(1.32rem,2.4vw,1.72rem); line-height:1.45; font-weight:550 }
+.a1-result .cs { overflow-wrap:anywhere }
+.a1-result .a1-art { flex:none; width:clamp(6.8rem,14%,9.5rem); display:grid; place-items:center }
+.a1-art:has(.a1-count,.a1-pair,.a1-room) { width:32% }
+.a1-art:has(.a1-scene):not(:has(.a1-pair)) { width:25% }
+.a1-art .a1-scene { width:100%; aspect-ratio:1.52; border-radius:.9rem }
+.a1-art .a1-object { width:100%; aspect-ratio:1 }
+.a1-art .pp-face { width:100% }
+.a1-art .a1-pair { width:100%; display:grid; grid-template-columns:1fr auto 1fr; gap:.45rem; align-items:center }
+.a1-pair .a1-scene { aspect-ratio:1 }
+.a1-pair .lic { color:var(--pp-gold); width:1.5rem; height:1.5rem }
+.a1-art .a1-count { width:100%; display:flex; flex-wrap:wrap; justify-content:center; align-items:center; min-height:7rem }
+.a1-count img { width:31%; aspect-ratio:1 }
+.a1-count[data-total="1"] img,.a1-count[data-total="2"] img { width:46% }
+.a1-count[data-total="4"] img { margin-inline:6% }
+.a1-state,.a1-neg { display:block; width:100%; position:relative }
+.a1-neg[data-no="true"] img { opacity:.55 }
+.a1-neg[data-no="true"]::after { content:"";position:absolute; height:4px; inset:48% 0 auto; transform:rotate(-40deg); background:var(--bad); border-radius:2px }
+.a1-state[data-thing="0"][data-off="1"] img,.a1-state[data-thing="3"][data-off="1"] img { filter:brightness(.42) saturate(.55) }
+.a1-state[data-thing="1"][data-off="1"]::after {
+  content:"";position:absolute; inset:9% 10%; border:3px solid #997956; border-radius:.3rem;
+  background:linear-gradient(90deg, transparent 47%, #997956 47% 53%, transparent 53%),repeating-linear-gradient(#bccfd5,#bccfd5 5%,#8198aa 5%,#8198aa 8%);
+}
+.a1-state[data-thing="2"][data-off="1"] img { visibility:hidden }
+.a1-state[data-thing="2"][data-off="1"] .pp-face { border:2px dashed var(--cream-b) }
+.a1-state>b { font-size:.83rem;position:absolute;bottom:5%;left:50%;transform:translateX(-50%);background:var(--card);padding:.22rem .5rem;border-radius:.35rem }
+.a1-date { display:grid; text-align:center; overflow:hidden; width:100%; border:1px solid var(--cream-b); border-radius:.72rem }
+.a1-date b { background:var(--pp-gold);color:var(--card);font-size:.85rem;padding:.25rem }
+.a1-date strong { display:block; padding:.55rem .12rem; font:650 1.25rem/1.2 Fraunces,serif }
+
+/* The location changes are still arrangements of separate illustrated objects. */
+.a1-lab[data-lesson="35"] .a1-result { flex-direction:column; align-items:stretch; gap:.85rem }
+.a1-lab[data-lesson="35"] .a1-art { width:100% }
+.a1-lab[data-lesson="35"] .a1-output { display:flex; gap:1em; justify-content:space-between; align-items:center }
+.a1-lab[data-lesson="35"] .a1-rule { margin:0 }
+.a1-lab[data-lesson="35"] .a1-options { display:grid; grid-template-columns:repeat(5,1fr) }
+.a1-room {
+  display:block; position:relative; width:100%; height:clamp(12rem,23vw,17.5rem); border-radius:.94rem; overflow:hidden;
+  background:linear-gradient(#f5edda,#f8ebce 76%,#cba478 76% 77.5%,#ebcca1 77.5%,#f2dcb9)
+}
+.a1-room>span { display:block; position:absolute; inset:auto auto 12% 50%; transform:translateX(-50%); height:56%; width:72% }
+.a1-room img { width:100%; height:100%; object-position:center bottom }
+.a1-room .a1-cat { height:37%; bottom:58%; width:36% }
+.a1-room[data-place=unter] .a1-cat { bottom:12%; height:35% }
+.a1-room[data-place=neben] .a1-furniture { left:39%; width:46% }
+.a1-room[data-place=neben] .a1-cat { bottom:12%;left:77%; height:49% }
+.a1-room[data-place=vor] .a1-cat { bottom:3%; left:46%;height:47% }
+.a1-room[data-place=hinter] .a1-cat { bottom:26%;left:48%;height:50% }
+.a1-room[data-place=hinter] .a1-furniture { z-index:1 }
+.a1-room[data-place=zwischen] .a1-cat { bottom:12%;height:44% }
+.a1-room[data-place=zwischen] .a1-furniture,.a1-room .a1-other { width:31%;height:67%; left:23% }
+.a1-room .a1-other { left:77% }
+.a1-room[data-place=in] .a1-cat { bottom:29%;height:56%;clip-path:inset(0 0 36% 0) }
+.a1-room[data-place=an] .a1-furniture { bottom:18%;height:79%;left:48% }
+.a1-room[data-place=an] .a1-cat { bottom:11%;left:55%;height:41% }
+.a1-room[data-place=über] .a1-cat { bottom:65%;height:33% }
+.a1-room[data-place=über] .a1-furniture { height:43% }
+.a1-room[data-place=über]::before { position:absolute; content:""; width:38%; height:3.5%; bottom:65%; left:31%; background:#ac6c32; border-radius:.15rem }
+.a1-practice .a1-room { height:10rem }
+
+/* Practice in context, card comparisons and self-testing in existing tables. */
+.a1-progress { flex:none; font-size:.87rem; font-weight:700; color:var(--cream-ink) }
+.a1-cloze { display:flex; align-items:center; gap:.48rem; justify-content:space-between; margin-bottom:.75rem }
+.a1-cloze .pp-gap { padding-inline:.28rem; min-width:2.4em }
+.a1-feedback { display:flex; align-items:center; gap:.65rem; justify-content:space-between; margin-top:.85rem; line-height:1.45 }
+.a1-feedback:has([role=status]:empty){ display:none }
+.a1-feedback b { color:var(--pp-blue) }
+.a1-feedback .pp-action { flex:none }
+.pp .a1-option[data-correct=true] { background:color-mix(in srgb,var(--ok) 12%,var(--card)); border-color:var(--ok) }
+.pp .a1-option[data-correct=false] { background:color-mix(in srgb,var(--bad) 9%,var(--card));border-color:var(--bad) }
+.a1-option[aria-disabled=true],.a1-option:disabled { cursor:default }
+.a1-recall .pp-action,.a1-sort .pp-action { min-height:44px }
+.gr-cream .a1-gap,.gr-exs .a1-gap { min-height:42px; min-width:44px; border-radius:.53rem; border:1px dashed var(--ac); color:var(--ac); background:var(--ac-salt); padding:0 .32rem }
+.a1-browse { display:flex;align-items:flex-start;gap:.48rem;justify-content:space-between;margin-bottom:.65rem }
+.a1-browse .a1-option { min-height:42px; padding:.48rem .8rem; font-size:.94rem }
+.a1-browse .a1-all { min-height:42px; flex:none; text-decoration:underline; text-underline-offset:.2rem; font-size:.88rem; color:var(--pp-blue); font-weight:650 }
+.gr-cards2.a1-single { grid-template-columns:minmax(0,1fr) }
+.gr-cards2.a1-single .gr-c2 { padding:1rem 1.2rem }
+.gr-cards2.a1-single .gr-c2 p { max-width:65ch; font-size:1rem }
+.gr-cards2.a1-single .gr-c2 .ex { font-size:1.24rem; color:var(--fg) }
+.gr-cards2 .gr-c2[hidden],.gr-slots[hidden] {display:none!important}
+.a1-sort { margin-bottom:.8rem }
+.a1-sort-body p { margin:.7rem 0 .3rem; color:var(--pp-ink) }
+.a1-sort .a1-made { margin:.55rem 0; padding:.6rem .8rem; border:1px solid var(--cream-b); border-radius:.6rem; background:var(--card) }
+.a1-sort [role=status] { display:block; font-weight:650; margin-top:.4rem; color:var(--pp-blue) }
+
+@media(max-width:740px){
+  .a1-head { gap:.4rem; margin-bottom:.8rem }
+  .gr-cream.pp .a1-head h3 { font-size:1.19rem }
+  .a1-inputs { gap:.7rem }
+  .a1-row { gap:.38rem }
+  .a1-row .a1-option { padding:.48rem .73rem; font-size:.92rem }
+  .a1-pictures .a1-option { padding:.4rem .1rem; border-radius:.9rem }
+  .a1-pictures .a1-option b { font-size:1.02rem }
+  .a1-pictures .pp-face,.a1-pictures .a1-object { width:min(95%,4.3rem) }
+  .a1-pictures .a1-scene { height:4.3rem;width:calc(100% - .45rem);border-radius:.5rem }
+  .a1-pictures .a1-option:has(.a1-scene) { padding-top:.3rem }
+  .a1-pictures:is([data-count="5"],[data-count="6"]) { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .a1-pictures[data-count="7"] { grid-template-columns:repeat(4,minmax(0,1fr)) }
+  .a1-pictures[data-count="4"]:has(.a1-scene) { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .a1-result { gap:.75rem; padding:.75rem }
+  .a1-result .pp-line { font-size:1.24rem;line-height:1.38 }
+  .a1-rule { font-size:.91rem; white-space:normal }
+  .a1-lab .a1-result { margin-top:.85rem }
+  .a1-lab[data-lesson="35"] .a1-options { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .a1-lab[data-lesson="35"] .a1-option { padding-inline:.15rem }
+  .a1-lab[data-lesson="35"] .a1-output { display:block }
+  .a1-lab[data-lesson="35"] .a1-rule { margin-bottom:.35rem }
+  .a1-result .a1-art { width:6rem }
+  .a1-art:has(.a1-scene):not(:has(.a1-pair)) { width:30% }
+  .a1-art:has(.a1-count,.a1-pair,.a1-room) { width:40% }
+  .a1-date strong { font-size:1rem }
+  .a1-feedback { font-size:.92rem; flex-wrap:wrap }
+  .a1-browse { display:block }
+  .a1-browse .a1-all { display:block; margin-left:auto; padding:0 .15rem }
+  .a1-browse .a1-row .a1-option { font-size:.86rem; padding:.4rem .62rem }
+  .gr-cards2.a1-single .gr-c2 { padding:.75rem }
+  .a1-recall+ .gr-tblw .gr-grid td { overflow-wrap:normal }
+}
+@media(max-width:540px){
+  .a1-result { flex-direction:column; align-items:stretch }
+  .a1-result .a1-art { width:100%; height:5.2rem }
+  .a1-result .a1-art>.a1-object,.a1-art>.pp-face,.a1-state,.a1-neg { width:5.2rem }
+  .a1-result .a1-art:has(.a1-scene):not(:has(.a1-pair)) { width:100%;height:6.1rem }
+  .a1-practice .a1-art>.a1-scene,.a1-state:has(.a1-scene),.a1-neg:has(.a1-scene) { width:9.3rem }
+  .a1-art .a1-pair { max-width:12rem; gap:.6rem }
+  .a1-art .a1-pair .lic { width:1.15rem }
+  .a1-art .a1-count { flex-wrap:nowrap; min-height:0; gap:.2rem }
+  .a1-count img,.a1-count[data-total="1"] img,.a1-count[data-total="2"] img { flex:1; min-width:0; max-width:5rem; margin-inline:0 }
+  .a1-count[data-total="4"] img { margin-inline:0 }
+  .a1-art:has(.a1-room) { height:auto }
+  .a1-room { height:11rem }
+  .a1-date { width:7rem }
+  .a1-cloze { margin-bottom:.6rem }
+  .a1-result .pp-audio { gap:.35rem }
+  .a1-practice .a1-options .a1-option { flex:1 1 auto }
+  .a1-practice .a1-art:not(:has(.a1-room,.a1-scene)) { height:4.25rem }
+  .a1-practice .a1-art>.pp-face,.a1-practice .a1-art>.a1-object { width:4.25rem }
+  .a1-pictures[data-count="4"] .a1-option b {font-size:.9rem}
+  .a1-lab[data-lesson="49"] .a1-pictures {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .a1-lab[data-lesson="49"] .a1-option b {font-size:.89rem}
+  .a1-lab[data-lesson="17"] .a1-option b {font-size:.96rem}
+  .a1-lab[data-lesson="18"] .a1-option b {font-size:.91rem}
+  .a1-lab[data-lesson="32"] .a1-options .a1-option { padding-inline:.5rem }
+  .a1-lab[data-lesson="14"] .a1-options { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)) }
+}
+@media(orientation:landscape) and (min-width:500px) and (max-height:460px){
+  .gr-ch:has(.a1-lab)>.gr-toc { position:static }
+  .a1-lab .a1-pictures { grid-template-columns:repeat(var(--columns), minmax(0,1fr)) }
+  .a1-lab .a1-pictures .pp-face,.a1-lab .a1-pictures .a1-object { width:min(100%,3.1rem) }
+  .a1-lab .a1-pictures .a1-scene { height:3.5rem }
+  .a1-lab .a1-pictures .a1-option b { font-size:.92rem }
+  .a1-lab .a1-option { padding:.24rem .38rem; font-size:.86rem }
+  .a1-lab .a1-result,.a1-practice .a1-result { padding:.55rem; margin-top:.55rem; flex-direction:row;align-items:center }
+  .a1-result .a1-art { max-width:26% }
+  .a1-result .a1-art:has(.a1-room) { max-width:42% }
+  .a1-art .a1-room { height:8.6rem }
+  .a1-lab[data-lesson="35"] .a1-output { display:block }
+  .a1-lab[data-lesson="35"] .a1-options { display:flex }
+  .a1-inputs { gap:.4rem }
+  .a1-result .pp-line {font-size:1.18rem}
+}
+@media(prefers-reduced-motion:reduce) {
+  .pp .a1-option,.a1-option>.a1-object { transition:none }
+}
+
+/* Keep the changing phrase within reach on narrow phones. */
+.a1-lab .a1-option[aria-pressed=true][data-correct=false] { color:var(--bad); box-shadow:none }
+.a1-lab .a1-option[aria-pressed=true][data-correct=true] { color:var(--ok); box-shadow:none }
+@media(max-width:740px) {
+  .a1-pictures[data-count="8"] { grid-template-columns:repeat(4,minmax(0,1fr)) }
+  .a1-lab .a1-options[data-count="4"] { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .a1-lab .a1-options[data-count="6"] { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .a1-lab .a1-options[data-count="6"] .a1-option { padding-inline:.15rem; font-size:.86rem }
+  .a1-lab[data-lesson="17"] .a1-options .a1-option { padding-inline:.35rem; font-size:.86rem }
+}
+@media(max-width:540px){
+  .a1-lab:not([data-lesson="35"]) .a1-result:not(:has(.a1-pair,.a1-count,.a1-date,.a1-state)) {
+    display:grid; grid-template-columns:auto minmax(0,1fr); gap:.6rem .8rem; align-items:center
+  }
+  .a1-lab .a1-result:not(:has(.a1-pair,.a1-count,.a1-date,.a1-state,.a1-room)) .a1-output { display:contents }
+  .a1-lab .a1-result:not(:has(.a1-pair,.a1-count,.a1-date,.a1-state,.a1-room)) .pp-audio { grid-column:1/-1 }
+  .a1-lab .a1-result .a1-art:has(>.a1-scene) { width:6rem; height:auto }
+  .a1-lab .a1-result .a1-art:is(:has(>.a1-object),:has(>.pp-face),:has(>.a1-neg)) { width:4.6rem; height:auto }
+  .a1-lab .a1-art>.a1-object,.a1-lab .a1-art>.pp-face,.a1-lab .a1-neg { width:100% }
+  .a1-lab .a1-result .a1-art .a1-neg:has(.a1-scene) { width:100% }
+  .a1-lab .a1-pictures[data-count="8"] b { font-size:.87rem }
+  .a1-lab[data-lesson="5"] .a1-pictures .a1-option { flex-direction:row; padding:.32rem .12rem; gap:.22rem }
+  .a1-lab[data-lesson="5"] .a1-pictures .pp-face { width:2.1rem }
+  .a1-lab[data-lesson="5"] .a1-pictures b { font-size:.94rem }
+  .a1-lab[data-lesson="5"] .a1-options[data-count="3"] .a1-option { padding-inline:.32rem; font-size:.81rem }
+}
+@media(max-width:400px) {
+  .a1-lab .a1-pictures .pp-face,.a1-lab .a1-pictures .a1-object { max-width:3.6rem }
+  .a1-lab .a1-pictures .a1-scene { height:3.6rem }
+  .a1-lab .a1-inputs { gap:.56rem }
+  .a1-lab .a1-result { margin-top:.65rem }
+  .a1-lab .a1-rule { font-size:.86rem }
+}
