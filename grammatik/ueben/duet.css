@@ -1,0 +1,43 @@
+.duet{font:1rem/1.42 Inter,system-ui,sans-serif;color:var(--fg);width:100%;max-width:39rem;margin:auto}
+.duet *{box-sizing:border-box}
+.duet [hidden]{display:none!important}
+.duet button{font:inherit;color:inherit;background:none;cursor:pointer;border:0;touch-action:manipulation;padding:0;min-height:44px;-webkit-tap-highlight-color:transparent}
+.duet button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.du-head,.du-sentence,.du-foot{display:flex;align-items:center;justify-content:space-between;gap:.7rem}
+.du-head{margin-bottom:.85rem}
+.du-head small{display:block;color:var(--ac);font-weight:700;font-size:.76rem;letter-spacing:.07em;text-transform:uppercase}
+.duet .du-head h3{font:650 1.72rem/1.22 Fraunces,Georgia,serif;color:var(--fg);margin:.1rem 0 0}
+.du-step{font-size:.85rem;background:var(--ac-salt);color:var(--ac);border-radius:1rem;padding:.35rem .82rem;white-space:nowrap}
+.du-park{isolation:isolate;position:relative;border-radius:1.3rem;background:radial-gradient(circle at 16% 12%,#fff6d7 3%,transparent 48%),linear-gradient(180deg,#cfebe9,#fff1d7 71%,#edd3af 72%,#fcf0d7);height:clamp(14rem,64vw,20rem);overflow:hidden}
+.du-park:before,.du-park:after{content:"";position:absolute;border-radius:50% 50% 0 0;left:-15%;bottom:27%;width:80%;height:32%;transform:rotate(0);background:linear-gradient(#bad6b8aa,#b7ce9c);z-index:-1}
+.du-park:after{left:32%;height:25%;transform:rotate(0);background:linear-gradient(#8ebdaa99,#a5c59a)}
+.du-park canvas,.du-pair,.du-poster{position:absolute;inset:0;width:100%;height:100%}
+.du-park canvas{height:calc(100% - 2.1rem);top:.15rem;opacity:.001}
+.du-ready canvas{opacity:1}
+.du-ready .du-poster{display:none}
+.du-poster{display:flex;align-items:center;padding:0 6% 2rem}
+.du-poster img{width:50%;max-height:100%;object-fit:contain}
+.du-mode,.du-center{position:absolute;top:.65rem;left:.7rem;color:#38534f;font-size:.75rem;font-weight:700;letter-spacing:.035em;background:#fffffff0;border-radius:.7rem;padding:.18rem .5rem;pointer-events:none}
+.duet .du-center{left:auto;right:.45rem;top:.45rem;width:44px;background:#fffd;color:#304846;pointer-events:auto;border-radius:50%;font-size:1.38rem}
+.du-pair{display:grid;grid-template-columns:1fr 1fr;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.du-pair button{border-radius:.9rem;display:flex;justify-content:center;align-items:flex-end;padding-bottom:.48rem;touch-action:pan-y}
+.du-pair button:focus-visible{outline-offset:-4px}
+.du-pair b{border-radius:999px;background:#fff;color:#34403e;padding:.32rem 1rem;box-shadow:0 2px 6px #52300018;font-size:.91rem}
+.du-pair [aria-pressed=true] b{background:#1e60cf;color:white}
+.du-pair [aria-pressed=true] b:before{content:"";display:inline-block;width:.45em;height:.45em;background:currentColor;border-radius:50%;margin-right:.44em;vertical-align:.12em}
+.duet .du-tip{margin:.55rem 0 .95rem;color:color-mix(in srgb,var(--fg) 60%,var(--mut));font-size:.84rem;text-align:center}
+.du-ex{border-radius:1.1rem;padding:1rem 1.16rem .68rem;background:var(--cream);border:1px solid var(--cream-b);text-align:left}
+.du-ex strong{display:block;font-size:.96rem;font-weight:600;color:var(--cream-ink)}
+.du-sentence{font:500 clamp(1.32rem,4vw,1.64rem)/1.45 Newsreader,Georgia,serif;min-height:48px}
+.du-sentence b{display:inline-block;min-width:2.4em;text-align:center;color:var(--ac);background:var(--ac-salt);border-bottom:2px solid var(--ac);border-radius:.42rem}
+.duet .du-sound{color:var(--ac);width:44px;flex:none;display:grid;place-items:center;border-radius:50%;background:var(--card)}
+.du-opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.54rem;margin:.85rem 0}
+.du-opts button{background:var(--card);border:1px solid var(--line);border-radius:.87rem;min-height:50px;font:600 1.2rem Georgia,serif;box-shadow:0 2px 0 var(--line)}
+.du-opts [data-mark=ok]{color:var(--ok);border-color:currentColor;background:color-mix(in srgb,var(--ok) 9%,var(--card))}
+.du-opts [data-mark=no]{color:var(--bad);border-color:currentColor}
+.du-foot{font-size:.9rem;min-height:45px;flex-wrap:wrap}
+.du-foot span{flex:1 1 10rem}
+.du-foot .du-next{border-radius:1.4rem;background:#1b60d4;color:#fff;font-weight:650;padding:.56rem 1rem}
+@media(hover:hover){.du-opts button:hover:not([aria-disabled=true]){border-color:var(--ac)}}
+@media(max-width:360px){.duet .du-tip{font-size:.79rem}.du-head small{font-size:.68rem}.du-ex{padding:.75rem}}
+.du-foot .du-reveal{color:var(--ac);font-weight:650;text-decoration:underline;text-underline-offset:.2rem}

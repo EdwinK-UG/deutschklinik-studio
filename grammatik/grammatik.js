@@ -2190,6 +2190,15 @@ function render(c, anchor) {
   V().innerHTML = HL() ? HL().marks(html, uiLang) : html;
   const pick = V().querySelector('[data-help-lang]'); if (pick) pick.onchange = () => setHelpLang(pick.value);
   wire(c); icons(); mountHero(c); mountSpeak(c);
+  if (!c.vocab && typeof loadExerciseInteraction === 'function') {
+    const section = V().querySelector('#grs-u');
+    loadExerciseInteraction(c.n, isRef(c.n) ? 'ref' : c.level).then(enhance => {
+      if (section?.isConnected && cur === c) enhance?.(section, hl, (row, i) => {
+        const id = row.closest('.gr-ue').dataset.ex;
+        return inspectItem(c.exercises.find(ex => ex.id === id), row, i);
+      });
+    });
+  }
   if (!c.vocab && typeof loadGrammarInteraction === 'function') {
     const page = V().querySelector('.gr-ch');
     loadGrammarInteraction(c.n, isRef(c.n) ? 'ref' : c.level).then(enhance => {
@@ -2929,7 +2938,10 @@ function onClick(ev) {
   const ue = t.closest('.gr-ue'); if (!ue) { spk(t); return; }
   const x = cur.exercises.find(e => e.id === ue.dataset.ex), S = exState[x.id];
   const act = t.closest('[data-act]');
-  if (act) { if (act.disabled) return; if (act.dataset.act === 'check') check(x, ue); else if (act.dataset.act === 'show') show(x, ue); else reset(x, ue); return; }
+  if (act) { if (act.disabled) return; if (act.dataset.act === 'check') check(x, ue); else if (act.dataset.act === 'show') show(x, ue); else reset(x, ue);
+    if (ue.classList.contains('up-body')) ue.dispatchEvent(new CustomEvent('practice-action', {detail: act.dataset.act}));
+    return;
+  }
   if (S.shown) return;                  // answers on screen: nothing to change until "Neu"
   if (t.matches('.gr-select input')) { clearMark(t); return; }
   const tag = t.closest('.gr-tag');
@@ -2948,24 +2960,31 @@ function spk(t) {
   out.classList.remove('hid'); out.innerHTML = fmt(s); talk(plain(s));
 }
 function answers(x, ue) {
-  return [...ue.querySelectorAll('.gr-it')].map((el, i) => {
-    const it = x.items[i];
-    if (x.type === 'select') { const selected=[...el.querySelectorAll('input:checked')].map(input=>it.options[+input.value]); return {ok:selected.length===it.ok.length&&it.ok.every(value=>selected.includes(value)),given:selected.join(' | '),empty:!selected.length}; }
-    if (x.type === 'cases') { const tags = [...el.querySelectorAll('.gr-tag')]; return { ok: tags.every(g => g.dataset.st === g.dataset.k), given: tags.map(g => g.dataset.st || '-').join(''), empty: tags.every(g => !g.dataset.st) }; }
-    if (x.type === 'choice') { const gaps = [...el.querySelectorAll('.gr-gap')], val = gaps.map(g => (g.querySelector('.sel') || {}).textContent || '');
-      return { ok: gaps.every((g, k) => val[k] === g.dataset.ok), points: gaps.filter((g,k)=>val[k]===g.dataset.ok).length, total: gaps.length, given: val.join('|'), empty: val.every(v => !v) }; }
-    if (x.type === 'order') { const v = [...el.querySelectorAll('.gr-line .gr-tile')].map(b => b.textContent).join(' ');
-      return { ok: it.ok.includes(v) && !el.querySelector('.gr-pool').children.length, given: v, empty: !v }; }
-    if (x.type === 'fill') { const ins = [...el.querySelectorAll('.gr-fill')], res = ins.map(i => { const ok = JSON.parse(i.dataset.ok), h = i.dataset.h, low = o => o.toLowerCase(); let v = i.value.trim();
-        if (h && v && !ok.some(o => low(o) === low(v)) && ok.some(o => low(o) === low(h + v))) v = h + v;
-        return { v, ok: ok.includes(v), ci: !x.strictCase && !ok.includes(v) && ok.some(o => o.toLowerCase() === v.toLowerCase()) }; });
-      ins.forEach((inp, k) => { inp.classList.remove('right', 'wrong'); inp.classList.add(res[k].ok || res[k].ci ? 'right' : 'wrong'); });
-      return { ok: res.every(r => r.ok || r.ci), points: res.filter(r=>r.ok||r.ci).length, total: res.length, ci: res.some(r => r.ci), given: res.map(r => r.v).join('|'), empty: res.every(r => !r.v) }; }
-    if (x.type === 'match') { const v = el.querySelector('select').value, ok = v && x._opts[LET.indexOf(v)] === it.r; return { ok: !!ok, given: v ? x._opts[LET.indexOf(v)] : '', empty: !v }; }
-    if (x.type === 'type') { const raw = el.querySelector('input,textarea').value, v = sentenceNorm(raw, x.commas, x.apostrophe), ok = it.ok.some(a => sentenceNorm(a, x.commas, x.apostrophe) === v), ci = !x.strictCase && !ok && it.ok.some(a => sentenceNorm(a, x.commas, x.apostrophe).toLowerCase() === v.toLowerCase());
-      return { ok: ok || ci, ci, given: raw.trim(), empty: !v }; }
-    return { ok: false, given: '', empty: true };
-  });
+  return [...ue.querySelectorAll('.gr-it')].map((el, i) => itemAnswer(x, el, i, true));
+}
+// A single-question preview uses exactly the round's rules without marking
+// other items, recording an attempt, or unlocking the whole answer sheet.
+function itemAnswer(x, el, i, mark = false) {
+  const it = x.items[i];
+  if (x.type === 'select') { const selected=[...el.querySelectorAll('input:checked')].map(input=>it.options[+input.value]); return {ok:selected.length===it.ok.length&&it.ok.every(value=>selected.includes(value)),given:selected.join(' | '),empty:!selected.length}; }
+  if (x.type === 'cases') { const tags = [...el.querySelectorAll('.gr-tag')]; return { ok: tags.every(g => g.dataset.st === g.dataset.k), given: tags.map(g => g.dataset.st || '-').join(''), empty: tags.every(g => !g.dataset.st) }; }
+  if (x.type === 'choice') { const gaps = [...el.querySelectorAll('.gr-gap')], val = gaps.map(g => (g.querySelector('.sel') || {}).textContent || '');
+    return { ok: gaps.every((g, k) => val[k] === g.dataset.ok), points: gaps.filter((g,k)=>val[k]===g.dataset.ok).length, total: gaps.length, given: val.join('|'), empty: val.every(v => !v) }; }
+  if (x.type === 'order') { const v = [...el.querySelectorAll('.gr-line .gr-tile')].map(b => b.textContent).join(' ');
+    return { ok: it.ok.includes(v) && !el.querySelector('.gr-pool').children.length, given: v, empty: !v }; }
+  if (x.type === 'fill') { const ins = [...el.querySelectorAll('.gr-fill')], res = ins.map(i => { const ok = JSON.parse(i.dataset.ok), h = i.dataset.h, low = o => o.toLowerCase(); let v = i.value.trim();
+      if (h && v && !ok.some(o => low(o) === low(v)) && ok.some(o => low(o) === low(h + v))) v = h + v;
+      return { v, ok: ok.includes(v), ci: !x.strictCase && !ok.includes(v) && ok.some(o => o.toLowerCase() === v.toLowerCase()) }; });
+    if (mark) ins.forEach((inp, k) => { inp.classList.remove('right', 'wrong'); inp.classList.add(res[k].ok || res[k].ci ? 'right' : 'wrong'); });
+    return { ok: res.every(r => r.ok || r.ci), points: res.filter(r=>r.ok||r.ci).length, total: res.length, ci: res.some(r => r.ci), given: res.map(r => r.v).join('|'), empty: res.every(r => !r.v) }; }
+  if (x.type === 'match') { const v = el.querySelector('select').value, ok = v && x._opts[LET.indexOf(v)] === it.r; return { ok: !!ok, given: v ? x._opts[LET.indexOf(v)] : '', empty: !v }; }
+  if (x.type === 'type') { const raw = el.querySelector('input,textarea').value, v = sentenceNorm(raw, x.commas, x.apostrophe), ok = it.ok.some(a => sentenceNorm(a, x.commas, x.apostrophe) === v), ci = !x.strictCase && !ok && it.ok.some(a => sentenceNorm(a, x.commas, x.apostrophe).toLowerCase() === v.toLowerCase());
+    return { ok: ok || ci, ci, given: raw.trim(), empty: !v }; }
+  return { ok: false, given: '', empty: true };
+}
+function inspectItem(x, row, i) {
+  const result = itemAnswer(x, row, i);
+  return { ...result, solution: () => solText(x, x.items[i]) };
 }
 function solText(x, it) {
   if (x.type === 'select') return U('Richtig: ') + it.ok.join(' · ');
@@ -3203,7 +3222,7 @@ window.GRAM = { kit: VKIT, view, leave, base, quiz, list: chapterList, practice,
       const text = [w.h, w.pair.slice(0,2).join(' '), w.talk[0], plain(w.talk[2]), w.note][j];
       vplay({w:text, au:b2Audio(w.clips[j])}, button);
     },
-    open: (n, w) => CH[n] && vocabSheet(CH[n], w), play: (n, w, b) => { const x = CH[n] && CH[n].words.find(v => v.w === w); if (x) vplay(x, b); }, say: t => talk(t) }, _test: { b2Topic, b2Cards, findWord, norm, sentenceNorm, render, answers, attempts, best, help: (n, l, map) => helpMaps.set(n + ':' + l, map), store, PASS, CH,
+    open: (n, w) => CH[n] && vocabSheet(CH[n], w), play: (n, w, b) => { const x = CH[n] && CH[n].words.find(v => v.w === w); if (x) vplay(x, b); }, say: t => talk(t) }, _test: { b2Topic, b2Cards, findWord, norm, sentenceNorm, render, answers, inspectItem, attempts, best, help: (n, l, map) => helpMaps.set(n + ':' + l, map), store, PASS, CH,
   // answers every exercise with its own key; used to check new chapters ("ok" = all 100 %)
   async check(list) {
     const sl = ms => new Promise(r => setTimeout(r, ms)), report = {};
