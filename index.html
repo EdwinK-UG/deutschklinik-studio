@@ -659,13 +659,28 @@ async function loadGrammarInteraction(n,level) {
     const [lesson,course,tools]=await Promise.all([
       n===1 ? import('./grammatik/pronouns.mjs?v=dafc88f3b2a4') : import('./grammatik/a1.mjs?v=5a49d25cd578'),
       extra?.(),
-      extra && import('./grammatik/activities/explore.mjs?v=212be96fa008'),
+      extra && import('./grammatik/activities/explore.mjs?v=42f088b730c5'),
       activityStyle('grammatik/pronouns.css?v=f86751f35f44'),
       n===1 ? null : activityStyle('grammatik/a1.css?v=ed7876046ba8'),
       extra && activityStyle('grammatik/activities/explore.css?v=d4c14139110e')
     ]);
     const activity=course ? tools.createActivity(n,course.default[n]) : null;
-    return (page,ctx)=>lesson.enhance(page,{...ctx,activity});
+    return (page,ctx)=>{
+      lesson.enhance(page,{...ctx,activity});
+      if(new URLSearchParams(location.search).get('review')!=='liv-erklaert')return;
+      if(n!==1){
+        import('./grammatik/verstehen/course.mjs?v=3a95de82fc4d').then(course=>{
+          if(page.isConnected)return course.mount(page,{n,level,lang:ctx.lang});
+        }).catch(()=>{});
+      }else{
+        Promise.all([
+          import('./grammatik/verstehen/roles.mjs?v=fcca3059c386'),
+          activityStyle('grammatik/verstehen/roles.css?v=948dd92a44b2')
+        ]).then(([sample])=>{
+          if(page.isConnected)sample.mount(page,ctx.lang);
+        }).catch(()=>{}); // Keep the original illustrated explanation available.
+      }
+    };
   } catch { return null; }
 }
 /* Native C1 vocabulary: load its renderer and illustrations only when needed. */

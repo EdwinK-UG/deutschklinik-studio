@@ -320,6 +320,19 @@ function mount(section,ctx,kit,lesson) {
       if(rank) top.insertAdjacentHTML('beforeend','<span class="gx-level">'+H(items[current][1])+'</span>');
     }
   }
+  // Optional 3D Verstehen preview. Expose semantic data, never learner input.
+  root.explanation={
+    state(){
+      const [art,label,source,target]=items[current];
+      const result=objects[n]?giveLine(objects[n][current],person,thing).replace(/\{[a-z]:([^}]+)\}/g,'$1'):plain(target);
+      return {n:Number(n),mode,title,first,second,index:current,count:items.length,art,label,
+        source,target,before:plain(source),after:result,view:active,practising,person,thing};
+    },
+    select({index=current,view=active}={}){
+      if(practising||!Number.isInteger(index)||index<0||index>=items.length||![0,1,2].includes(view))return;
+      active=view;pick(index);
+    }
+  };
   function draw() {
     const [id,,source,target]=items[current];
     diagram(id);
@@ -362,6 +375,7 @@ function mount(section,ctx,kit,lesson) {
         play.prepend(model);
       }
     }
+    root.dispatchEvent(new root.ownerDocument.defaultView.Event('explanationchange'));
   }
   toggle.onclick=()=>{
     practising=!practising;active=1;draw();

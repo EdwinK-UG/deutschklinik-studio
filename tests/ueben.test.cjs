@@ -182,3 +182,13 @@ test('checking a typed answer is local and the learner can revise before reveali
   assert.equal(q('.up-response').dataset.correct,'true');
   assert.equal(api.attempts().length,0);
 });
+test('3D pronouns follow the same player from a new point of view',()=>{
+  const {line,changeSpeaker}=require('../grammatik/verstehen/roles.mjs');
+  for(const speaker of [0,1]){
+    const cue=line(speaker,'ich'),other=changeSpeaker(cue,1-speaker);
+    assert.equal(other.player,cue.player);
+    assert.equal(other.text,'Du spielst mit dem Ball.');
+    assert.equal(line(other.speaker,'sie').text,'Sie spielt mit dem Ball.');
+    assert.equal(changeSpeaker(line(speaker,'wir'),1-speaker).text,'Wir spielen mit dem Ball.');
+  }
+});
