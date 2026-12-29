@@ -1,6 +1,12 @@
 // The grammatical subject is the player with the ball. The speaker can change
-// independently. Keep the prop in the same 3D world as the two characters.
-export function playground({T,scene,liv,scale,reduced}){
+// independently. Keep the prop in the same 3D world as the three characters.
+import {puppy} from './luna.mjs';
+export function playground({T,scene,liv,scale,reduced,stage}){
+  liv.root.position.x=-.665;
+  stage.stand.position.x=0;
+  stage.stand.scale.setScalar(.86);
+  const luna=puppy(T,scene);
+  let playing=2;
   const radius=.119, ball=new T.Group();
   const paint=color=>new T.MeshStandardMaterial({color,roughness:.65});
   const ivory=paint(0xfff2cb),sea=paint(0x1676a2),red=paint(0xe4512f);
@@ -18,7 +24,7 @@ export function playground({T,scene,liv,scale,reduced}){
   }));
   shadow.rotation.x=-Math.PI/2;
   scene.add(shadow);
-  const anchors=[[-.60,radius,.19],[.325,.604+radius,.17],[.012,radius,.24]];
+  const anchors=[[-.51,radius,.265],[-.125,.52+radius,.21],[.51,radius,.32],[-.34,radius,.26]];
   let start=0,path=[],lastX=anchors[0][0],spin=.66;
   ball.position.set(...anchors[0]);
   function show({speaker,player,form},now){
@@ -26,10 +32,11 @@ export function playground({T,scene,liv,scale,reduced}){
     start=now;
     // Short parabolic passes. A shared sentence sends the ball to both
     // characters, ending midway between them.
-    path=player===2?[current,anchors[current[0]<0?1:0],anchors[current[0]<0?0:1],anchors[2]]:
+    playing=player;
+    path=player===3?[current,anchors[current[0]<0?1:0],anchors[current[0]<0?0:1],anchors[3]]:
       [current,anchors[player]];
     if(reduced)path=[anchors[player],anchors[player]];
-    const facingCat=form==='du'||(speaker===1&&form!=='sie');
+    const facingCat=player===1||player===2||form==='wir';
     liv.turnTo(facingCat?.77:.07);
     liv.lookAt(new T.Vector3(facingCat?1.5:0,1.07/scale,facingCat?.24:3));
     if(!reduced){
@@ -39,6 +46,7 @@ export function playground({T,scene,liv,scale,reduced}){
   }
   function frame(now){
     if(!path.length)return;
+    luna(reduced?0:now,playing===2);
     const phase=Math.max(0,(now-start)/680);
     const step=Math.min(path.length-2,Math.floor(phase));
     const t=reduced?1:Math.min(1,phase-step);
@@ -48,8 +56,8 @@ export function playground({T,scene,liv,scale,reduced}){
     const x=blend(0),y=blend(1)+4*height*t*(1-t);
     spin-=(x-lastX)/radius;lastX=x;
     ball.position.set(x,y,blend(2));ball.rotation.set(.44,spin*.48,spin);
-    const onStool=x>.23 && y>.6;
-    shadow.position.set(x,onStool?.609:.004,ball.position.z);
+    const onStool=Math.abs(x)<.22 && y>.51;
+    shadow.position.set(x,onStool?.526:.004,ball.position.z);
     shadow.material.opacity=.23*Math.max(0,1-(y-radius-shadow.position.y)*1.6);
   }
   return {frame,show};

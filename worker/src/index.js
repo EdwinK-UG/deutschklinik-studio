@@ -1,3 +1,4 @@
+import { grammarFeedback } from './grammar-feedback.js';
 import {drainVerification,verificationWake,verificationHook} from './email-verification.js';
 import { handleWelcome, welcomeHook, drainMail } from "./welcome.js";
 import { sendCourseInvitation, previewCourseInvitation, courseInvitationStatus, sendSiteInvitation, requestLiveClass } from "./invitations.js";
@@ -108,6 +109,10 @@ async function route(req, env, ctx) {
     const routes = { "/speak/access": speakAccess, "/speak/redeem": speakRedeem, "/speak/codes": speakCodes, "/speak/codes/revoke": speakRevoke, "/speak/turn": speakTurn };
     const handler = routes[url.pathname];
     return handler ? handler(req, env, h) : json({ error: "Not found" }, 404, h);
+  }
+  if (url.pathname === "/grammar-feedback" || url.pathname === "/grammar-feedback/owner") {
+    if (!permitted) return json({ error: "Forbidden" }, 403, h);
+    return grammarFeedback(req, env, h);
   }
   if (url.pathname === "/scene-feedback/owner") {
     if (!permitted) return json({ error: "Forbidden" }, 403, h);

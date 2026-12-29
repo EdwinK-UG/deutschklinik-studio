@@ -5,7 +5,7 @@ export function inChapterSet(level,n) {
   return level==='A2' ? laterA2.includes(n) : ['B1','B2','C1'].includes(level);
 }
 export function connect(page,{n,level,lang='de'},mount) {
-  const root=page.querySelector('#grs-v .gx-lab[data-lesson="'+n+'"]');
+  const root=page.querySelector('#grs-v .a1-lab[data-lesson="'+n+'"]');
   if(!root?.explanation || root.querySelector('.lv-course'))return;
   const doc=root.ownerDocument,win=doc.defaultView;
   const abort=new win.AbortController();
@@ -44,7 +44,9 @@ export function connect(page,{n,level,lang='de'},mount) {
   } catch { stop(); }
 }
 export async function mount(page,options) {
-  if(!inChapterSet(options.level,options.n))return;
-  const chapters=await import('./chapters/index.mjs');
+  const {level,n,lang}=options;
+  const assigned=inChapterSet(level,n);
+  if(!assigned&&level!=='A1'&&level!=='A2')return;
+  const chapters=assigned?await import('./chapters/index.mjs'):await import('./foundations.mjs');
   if(page.isConnected)return connect(page,options,chapters.mount);
 }

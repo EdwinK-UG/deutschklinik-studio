@@ -2202,7 +2202,7 @@ function render(c, anchor) {
   if (!c.vocab && typeof loadGrammarInteraction === 'function') {
     const page = V().querySelector('.gr-ch');
     loadGrammarInteraction(c.n, isRef(c.n) ? 'ref' : c.level).then(enhance => {
-      if (page?.isConnected && cur === c) enhance?.(page, { n:c.n, lang:hl, fmt, H, sayBtn });
+      if (page?.isConnected && cur === c) enhance?.(page, { n:c.n, lang:hl, fmt, H, sayBtn, chapter:c.title, number:gNo(c.n) });
     });
   }
   if(c.film){
