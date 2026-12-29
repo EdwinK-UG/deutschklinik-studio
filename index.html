@@ -659,7 +659,7 @@ async function loadGrammarInteraction(n,level) {
     const [lesson,course,tools]=await Promise.all([
       n===1 ? import('./grammatik/pronouns.mjs?v=dafc88f3b2a4') : import('./grammatik/a1.mjs?v=5cae59740167'),
       extra?.(),
-      extra && import('./grammatik/activities/explore.mjs?v=42f088b730c5'),
+      extra && import('./grammatik/activities/explore.mjs?v=5810ca836966'),
       activityStyle('grammatik/pronouns.css?v=f86751f35f44'),
       n===1 ? null : activityStyle('grammatik/a1.css?v=ed7876046ba8'),
       extra && activityStyle('grammatik/activities/explore.css?v=d4c14139110e')
@@ -667,18 +667,21 @@ async function loadGrammarInteraction(n,level) {
     const activity=course ? tools.createActivity(n,course.default[n]) : null;
     return (page,ctx)=>{
       lesson.enhance(page,{...ctx,activity});
-      if(new URLSearchParams(location.search).get('review')!=='liv-erklaert')return;
+      if(level==='ref')return;
       Promise.all([
-        n===1?import('./grammatik/verstehen/roles.mjs?v=5bb2920f7d26'):import('./grammatik/verstehen/course.mjs?v=b7e3c53da838'),
-        import('./grammatik/verstehen/feedback.mjs?v=e66184ca6e6e'),
+        n===1?import('./grammatik/verstehen/roles.mjs?v=5bb2920f7d26'):import('./grammatik/verstehen/course.mjs?v=f7dec6820e67'),
         activityStyle('grammatik/verstehen/roles.css?v=d9a42892c5d3')
-      ]).then(async ([lesson,feedback])=>{
+      ]).then(async ([lesson])=>{
         if(!page.isConnected)return;
         const lab=await lesson.mount(page,n===1?ctx.lang:{n,level,lang:ctx.lang});
-        if(lab?.host.isConnected)feedback.attach(lab.host,{
+        // Enable live reports only after the separate feedback service is deployed.
+        const config=window.APP_CONFIG||{};
+        if(!lab?.host.isConnected||!(config.grammarFeedback||config.readOnly))return;
+        const feedback=await import('./grammatik/verstehen/feedback.mjs?v=e66184ca6e6e');
+        if(lab.host.isConnected)feedback.attach(lab.host,{
           lang:ctx.lang,chapter:ctx.chapter,number:ctx.number,
           build:new URL(document.querySelector('script[src*="grammatik/grammatik.js"]')?.src||location.href).searchParams.get('v')||'preview'
-        },window.APP_CONFIG||{});
+        },config);
       }).catch(()=>{}); // The illustrated lesson always remains available.
     };
   } catch { return null; }
@@ -3415,5 +3418,5 @@ if(tabs&&!tabs.querySelector('[data-t="play"]')){const a=document.createElement(
 </script>
 <!-- ===== /Spiele ===== -->
 <script src="js/course-mail.js"></script>
-<script src="konto.js?v=993b0026ec49"></script>
+<script src="konto.js?v=bfa55d49ae6d"></script>
 </body></html>

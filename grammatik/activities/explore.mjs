@@ -320,7 +320,7 @@ function mount(section,ctx,kit,lesson) {
       if(rank) top.insertAdjacentHTML('beforeend','<span class="gx-level">'+H(items[current][1])+'</span>');
     }
   }
-  // Optional 3D Verstehen preview. Expose semantic data, never learner input.
+  // Optional 3D Verstehen view. Expose semantic data, never learner input.
   root.explanation={
     state(){
       const [art,label,source,target]=items[current];

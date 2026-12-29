@@ -1,4 +1,4 @@
-// Preview-only bridge. The original lab owns the German sentences, examples,
+// The original lab owns the German sentences, examples,
 // audio, compare state and practice. The 3D view is another input to that lab.
 export const laterA2 = Object.freeze([29,30,36,37,38,39,40,41,42,51]);
 export function inChapterSet(level,n) {
