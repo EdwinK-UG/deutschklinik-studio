@@ -617,7 +617,7 @@ function loadGram(){
     if(!window.GRAM_ART)await scriptFile('grammatik/illustrations.js?v=fd38d95aa169');
     // Illustrations stay static. Authored films opt in per private lesson;
     // the old picture-type motion wrapper is retained only in its review prototype.
-    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=4a486c2d63c1');
+    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=65cf9621df5b');
   })().catch(e=>{gramP=null;throw e});
   return gramP;
 }
@@ -640,6 +640,19 @@ const grammarActivities = {
   C1:()=>import('./grammatik/activities/c1.mjs?v=5ef39b3bcc6d'),
   ref:()=>import('./grammatik/activities/ref.mjs?v=c20151821c6d')
 };
+async function loadExerciseInteraction(n,level) {
+  try {
+    const [practice,art,a1,course]=await Promise.all([
+      import('./grammatik/ueben/practice.mjs?v=67ae08bb2367'),
+      import('./grammatik/ueben/art.mjs?v=3462e835e651'),
+      import('./grammatik/a1.mjs?v=5a49d25cd578'),
+      grammarActivities[level]?.(),
+      activityStyle('grammatik/ueben/practice.css?v=38c436373880')
+    ]);
+    const examples=art.examplesFor(n,a1.lessons,course?.default);
+    return (section,lang,inspect)=>practice.enhance(section,{n,lang,inspect,examples,imagePath:a1.imagePath,illustrate:art.illustrate});
+  } catch { return null; }
+}
 async function loadGrammarInteraction(n,level) {
   const extra=grammarActivities[level];
   try {
