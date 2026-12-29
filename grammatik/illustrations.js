@@ -6,7 +6,7 @@ const kinds=['bridge','coffee','clause-end','clause-zero','clause-compare','toke
 kinds.push('ending-signal','degree','participle','participle-object','dinner','reported-speech','cat-kitchen','bus-stop','pull-ring');
 kinds.push('evidence','paired-links','insect-es','nominalization','attribute-orbit','comma');
 const wrap=(s,max=14)=>{const lines=[''];for(const word of s.split(' ')){const last=lines.length-1;if(lines[last]&&(lines[last]+' '+word).length>max)lines.push(word);else lines[last]+=(lines[last]?' ':'')+word;}return lines;};
-function draw(K,scene={}){
+function draw(K,scene={},still=false){
  const kind=scene.kind||'conversation',person=(x,o={})=>K.person({x,y:292,s:.78,skin:3,hair:'curly',shirt:'var(--akk)',...o});
  if(!kinds.includes(kind))throw new Error('Unknown grammar illustration: '+kind);
  let picture=K.sky(),extra='';
@@ -68,6 +68,12 @@ function draw(K,scene={}){
   const labels=scene.tokens||(kind==='verb-cluster'?['weil','er','hätte','kommen sollen']:kind==='clause-compare'?['als','würdest','du','brauchen']:kind==='clause-end'?['obwohl','ich','arbeiten','müsste']:kind==='clause-zero'?['denn','das Wetter','ist','schön']:['ich','kaufe','mir','trotzdem']);
   const colors=kind==='clause-end'?['var(--nom)','var(--mut)','var(--mut)','var(--ac)']:kind==='clause-compare'?['var(--nom)','var(--ac)','var(--mut)','var(--mut)']:kind==='clause-zero'||kind==='verb-cluster'?['var(--nom)','var(--mut)','var(--ac)','var(--mut)']:['var(--mut)','var(--ac)','var(--nom)','var(--dat)'];
   if(labels.length!==4)throw new Error('A sentence diagram needs four token groups');
+  if(still) {
+   const numbers = kind==='clause-zero' ? ['0','1','2'] : kind==='clause-compare' ? ['1','2'] : [];
+   const end = kind==='clause-end'||kind==='verb-cluster';
+   return `<div class="gr-terms" role="img" aria-label="${escape(scene.alt||labels.join(' '))}">${labels.map((t,i)=>
+     `<span style="--term:${colors[i]}">${numbers[i] ? `<small>${numbers[i]}</small>` : ''}${end&&i===3 ? '→ ' : ''}${escape(t)}</span>`).join('')}</div>`;
+  }
   picture+=`<path d="M70 154H450" stroke="var(--line)" stroke-width="3"/>`+labels.map((label,i)=>{const lines=wrap(label);return `<rect x="${35+i*122}" y="121" width="110" height="62" rx="17" fill="var(--card)" stroke="${colors[i]}" stroke-width="2"/><text x="${90+i*122}" y="${158-(lines.length-1)*8}" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="${label.length>9?13:17}" font-weight="600" fill="${colors[i]}">${lines.map((line,j)=>`<tspan x="${90+i*122}" dy="${j?16:0}">${escape(line)}</tspan>`).join('')}</text>`}).join('');
   if(kind==='clause-end')picture+='<path d="M172 199Q295 257 453 200m-15-1l17-1-7 16" fill="none" stroke="var(--ac)" stroke-width="4"/>';
   if(kind==='clause-zero')picture+='<path d="M151 109v92" stroke="var(--nom)" stroke-width="2" stroke-dasharray="5 5"/><text x="90" y="213" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="16" fill="var(--nom)">0</text><text x="212" y="213" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="16" fill="var(--mut)">1</text><text x="334" y="213" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="16" fill="var(--ac)">2</text>';
@@ -159,6 +165,9 @@ function draw(K,scene={}){
  }else if(kind==='valency'){
   const roles=scene.roles||[{case:'N',text:'Er'},{case:'D',text:'seinem Sohn'},{case:'A',text:'ein Fahrrad'}],lab={N:'Nominativ',A:'Akkusativ',D:'Dativ',G:'Genitiv',P:'Präposition'},color={N:'var(--nom)',A:'var(--akk)',D:'var(--dat)',G:'var(--ac)',P:'var(--mut)'},positions=[[94,153],[426,153],[260,267]];
   if(!roles.length||roles.length>3||roles.some(r=>!lab[r.case]))throw new Error('A verb diagram needs one to three valid case groups');
+  if(still) return `<div class="gr-roles" role="img" aria-label="${escape(scene.alt||scene.bubble||scene.verb||'Verb')}">
+    <b>${escape(scene.verb||'schenkt')}</b>
+    ${roles.map(r=>`<span style="--term:${color[r.case]}"><small>${escape(r.label||lab[r.case])}</small>${escape(r.text)}</span>`).join('')}</div>`;
   picture=K.grad()+roles.map((r,i)=>{const [x,y]=positions[i];return `<path d="M260 185L${x} ${y}" stroke="${color[r.case]}" stroke-width="3" fill="none"/>`}).join('')+roles.map((r,i)=>{const [x,y]=positions[i],lines=wrap(r.text,19);return `<rect x="${x-84}" y="${y-39}" width="168" height="78" rx="19" fill="var(--card)" stroke="${color[r.case]}" stroke-width="2"/><text x="${x}" y="${y-17}" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="13" fill="${color[r.case]}">${escape(r.label||lab[r.case])}</text><text x="${x}" y="${y+10-(lines.length-1)*7}" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="16" fill="var(--fg)">${lines.map((line,j)=>`<tspan x="${x}" dy="${j?17:0}">${escape(line)}</tspan>`).join('')}</text>`}).join('')+`<rect x="191" y="161" width="138" height="49" rx="24" fill="var(--ink)"/><text x="260" y="192" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="18" fill="var(--card)">${escape(scene.verb||'schenkt')}</text>`;
  }else if(kind==='adposition'){
   const rows=scene.rows||[['nach','seiner Meinung',''],['','seiner Meinung','nach']];
@@ -262,9 +271,191 @@ function draw(K,scene={}){
   picture=K.sky()+person(170,{armR:'wave'})+person(366,{skin:1,hair:'long',shirt:'var(--nom)',armL:'wave'});
   if(kind==='walk')extra='<path d="M220 305q30-20 60 0t60 0" stroke="var(--wood)" stroke-width="5" stroke-dasharray="10 8" fill="none"/>';
  }
+ if(still) return K.svg(picture+extra,scene.alt||scene.bubble||scene.label||'Eine illustrierte Grammatiksituation.');
  if(scene.bubble&&kind!=='wish')extra+=K.bubble(260,51,scene.bubble,{tail:'c',w:440});
  if(scene.label){const words=scene.label.split(' '),lines=[''];for(const word of words){const i=lines.length-1;if((lines[i]+' '+word).trim().length>45&&lines[i])lines.push(word);else lines[i]+=(lines[i]?' ':'')+word;}const top=lines.length>1?296:311;extra+=`<rect x="55" y="${top}" width="410" height="${lines.length*19+16}" rx="12" fill="var(--card)"/><text x="260" y="${top+23}" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="var(--fg)">${lines.map((line,i)=>`<tspan x="260" dy="${i?19:0}">${escape(line)}</tspan>`).join('')}</text>`;}
  return K.svg(picture+extra,scene.alt||scene.bubble||scene.label||'Eine illustrierte Grammatiksituation.');
 }
-window.GRAM_ART={draw,kinds};
+// Still artwork only. Film renderers keep their original drawing kit and frames.
+// The examples in the same scene family can describe very different objects.
+// Select from local assets only. Never turn lesson text into a URL.
+const paintings = {
+  conversation:'friends', phone:'phone', happy:'friends', question:'kitchen', advice:'cafe', command:'friends',
+  rain:'rain', tennis:'tennis', court:'judge', music:'choir', party:'party', tired:'sleep', dinner:'kitchen',
+  'past-wish':'window', window:'friends', presentation:'talk', shopping:'market', parcel:'parcel',
+  coffee:'cafe', gift:'party', walk:'street', obligation:'office', village:'village'
+};
+function painting(scene) {
+  const {kind} = scene, cue = [scene.bubble, scene.alt].join(' ');
+  switch (kind) {
+    case 'gift':
+      if (/Essen|Mahlzeit/i.test(cue)) return 'meal';
+      if (/Blumen|Strauß/i.test(cue)) return 'flowers';
+      if (/Opa|Brei/i.test(cue)) return 'porridge';
+      break;
+    case 'coffee':
+      if (/leiht|Buch/i.test(cue)) return 'library';
+      if (/Trainer/i.test(cue)) return 'talk';
+      break;
+    case 'conversation':
+      if (/telefon|anruf/i.test(cue)) return 'phone';
+      if (/alle|beitrag|gemeinsam/i.test(cue)) return 'neighbors';
+      break;
+    case 'question':
+      if (/Kaffee/i.test(cue)) return 'cafe';
+      break;
+    case 'obligation':
+      if (/Pflanz|gieß|gegoss/i.test(cue)) return 'plants';
+      if (/Kasse/i.test(cue)) return 'shop';
+      break;
+    case 'near-miss':
+      if (/Bus/i.test(cue)) return 'bus';
+      break;
+    case 'repair': case 'tools': case 'walk': case 'books':
+      if (/Fahrr|Räder|Rad\b/i.test(cue)) return 'bicycle';
+      if (/Dach|Ziegel/i.test(cue)) return 'roof';
+      break;
+    case 'cause':
+      if (/stürm|Sturm/i.test(cue)) return 'window';
+      break;
+    case 'shopping':
+      if (/Boot|Insel/i.test(cue)) return null;
+      break;
+    case 'parcel':
+      if (/Schirm/i.test(cue)) return null;
+      break;
+    case 'village':
+      if (/Rathaus|Kiosk/i.test(cue)) return 'street';
+      if (/Küste/i.test(cue)) return null;
+      break;
+  }
+  return paintings[kind];
+}
+
+const charts = new Set(['adposition','attribute-orbit','certainty','clause-compare','clause-end','clause-zero',
+  'ending-signal','forms','gender','information','nominalization','paired-links','prefix','tekamolo','time-span','timeline',
+  'token-path','valency','verb-cluster']);
+const backdrop = (name, opacity) => `<rect width="520" height="360" fill="var(--cream)"/><image href="assets/grammar/${name}.webp" width="520" height="360" opacity="${opacity}" preserveAspectRatio="xMidYMid slice"/>`;
+function lessonKit(K) {
+  return {
+    ...K, person: figure,
+    sky: () => backdrop('meadow', .76),
+    room: () => backdrop('room', .64),
+    street: () => backdrop('street', .57),
+    grad: () => '<rect width="520" height="360" fill="var(--cream)"/>',
+    shadow: (x,w=44,y=328) => `<ellipse cx="${x}" cy="${y}" rx="${w}" ry="5" fill="#483123" opacity=".19"/>`
+  };
+}
+
+// At phone widths the caption can need several lines. Let the browser lay it
+// out at reading size, independently of the drawing and its coordinate system.
+function lesson(K, scene) {
+  const {kind='conversation', bubble, label, alt} = scene;
+  if (!kinds.includes(kind)) throw new Error('Unknown grammar illustration: '+kind);
+  const name = painting(scene);
+  const title = bubble ? `<div class="gr-example">${escape(bubble).replace(/\*([^*]+)\*/g,'<strong>$1</strong>')}</div>` : '';
+  const note = label ? `<div class="gr-key">${escape(label)}</div>` : '';
+  let art;
+  if (name) {
+    art = `<img width="504" height="334" src="assets/grammar/${name}.webp" decoding="async" loading="lazy" alt="${escape(alt||'')}">`;
+  } else {
+    const chart = charts.has(kind);
+    const kit = chart ? {...K, room: K.grad, sky: K.grad, street: K.grad} : K;
+    art = draw(kit, scene, true);
+    if (chart) art = art.replace('viewBox="0 0 520 360"', 'viewBox="0 72 520 260"');
+  }
+  return `<div class="gr-still${charts.has(kind) ? ' gr-chart' : ''}">${title}${art}${note}</div>`;
+}
+
+// Custom chapter drawings place objects in people's hands. Keep the original
+// floor, wrist positions, scale, handedness and accessory layers.
+const poses = {
+  down:  [26,-101,27,-68,84], up: [30,-149,33,-176,-85],
+  wave:  [48,-140,55,-172,-75], out: [41,-101,69,-104,-9],
+  hold:  [29,-94,9,-92,-151], hip: [37,-104,29,-84,112],
+  chest: [28,-99,1,-118,-148], front: [32,-101,51,-96,6]
+};
+const styles = {
+  curly: 'M-12-157Q-17-158-16-166Q-22-172-16-178Q-16-185-9-184Q-6-191 1-187Q9-192 12-184Q20-183 16-175Q20-170 13-167L10-176Q5-172 1-175Q-3-170-8-173Z',
+  short: 'M-13-158Q-17-170-13-178Q-8-185 1-183L11-185L9-182Q18-182 15-173L11-167L9-176Q2-171-8-173L-10-158Z',
+  long: 'M-15-151Q-22-185-2-185Q17-188 16-161L11-166L5-178Q2-171-9-168Z',
+  white: 'M-12-155Q-21-174-9-179L-10-163ZM13-164L10-178Q18-175 14-158Z',
+  bun: 'M-13-158Q-22-164-15-180Q-12-187 0-184Q15-186 15-166L7-177Q-1-168-11-169Z',
+  bald: ''
+};
+// The same two speakers appear in several different diagrams. Anchor each
+// cutout at the feet, not the center of the image (an extended arm is wider).
+const portraits = {
+  explain: [81,31], listen: [66,31], standing: [74,38], myself: [70,35],
+  offer: [95,39], reply: [94,55], hello: [104,48], reflect: [91,43],
+  wave: [96,53], wait: [96,50], hold: [96,41], concern: [96,37]
+};
+function portrait(o) {
+  if (o.extra || o.under || o.glasses || o.beard || o.dress || o.apron || o.hc ||
+      o.pants || (o.face && !['smile','flat'].includes(o.face))) return;
+  const pose = (o.armL && o.armL!=='down' ? o.armL : o.armR) || 'down';
+  const gold = o.shirt==='var(--nom)';
+  if (!gold && o.shirt!=='var(--akk)') return;
+  if (o.skin===3 && o.hair==='curly') {
+    if (o.face==='flat') return !gold && {out:'concern',chest:'reflect',hold:'hold'}[pose];
+    if (gold) return pose==='out' ? 'explain' : null;
+    return {down:'listen',out:'offer',wave:'hello',chest:'reflect',hold:'hold'}[pose];
+  }
+  if (o.skin===1 && o.hair==='long' && o.face!=='flat') {
+    if (!gold) return pose==='down' ? 'standing' : null;
+    return {down:'wait',out:'reply',chest:'myself',wave:'wave'}[pose];
+  }
+}
+function figure(o) {
+  const name=portrait(o);
+  if (name) {
+    const [width,anchor]=portraits[name], scale=o.s||1;
+    const reverse = o.hair==='long' ? Boolean(o.armR) : Boolean(o.armL);
+    return `<g transform="translate(${o.x} ${o.y||326}) scale(${reverse!==!!o.flip?-scale:scale} ${scale})">
+      <ellipse rx="29" ry="4" fill="#39271a" opacity=".2"/>
+      <image href="assets/grammar/${name}.webp" x="${-anchor}" y="-188" width="${width}" height="192"/></g>`;
+  }
+  const scale=o.s||1, shirt=o.shirt||'var(--nom)', pants=o.pants||'var(--pants)';
+  const skin='var(--skin'+(o.skin||1)+')', style=o.hair||'short';
+  const hair=style==='white'?'var(--hair1)':o.hc||'var(--hair2)';
+  const faceRight=(o.armR && o.armR!=='down') || (!o.armL && o.x<260);
+  const arm=(side,pose)=>{
+    const [x,y,u,v,a]=poses[pose]||poses.down;
+    return `<g transform="scale(${side} 1)">
+      <path d="M18 -130L${x} ${y}L${u} ${v}" fill="none" stroke="${shirt}" stroke-linejoin="round" stroke-linecap="round" stroke-width="12"/>
+      <path d="M16 -128L${x-3} ${y+2}L${u} ${v+3}" fill="none" stroke="#241b19" opacity=".17" stroke-width="4"/>
+      <g transform="translate(${u} ${v}) rotate(${a})"><path d="M-4-5H1V5H-4Z" fill="#fff6e7"/>
+        <path d="M0-3L4-4L9-8Q11-7 8-3L16-2Q20 0 14 3L7 5L0 3Z" fill="${skin}"/>
+        <path d="M4 3L15 2" stroke="#452515" opacity=".32"/></g></g>`;
+  };
+  return `<g transform="translate(${o.x} ${o.y||326}) scale(${o.flip?-scale:scale} ${scale})">
+    <path fill="${o.dress?skin:pants}" d="M-20-81L18-83L21-52L17-5H5L4-42L-1-68L-7-40L-13-5H-26L-21-48Z"/>
+    <path fill="#191e28" opacity=".32" d="M-20-78H15L0-69L-11-35L-18-5H-26L-19-50ZM4-55L12-37L10-5H5Z"/>
+    <path d="M-26-7L-14-6L-10-1Q-8 3-13 3H-31Q-37 0-26-7M5-6H17L28-1Q30 3 24 3H5Z" fill="#332a29"/>
+    <path d="M-21-134L-5-141L7-141L21-134L16-106L21-79L-2-77L-21-81L-17-109Z" fill="${shirt}"/>
+    <path d="M-20-134L-12-133L-13-110L-5-100L-13-103L-16-90L16-85L19-78L-22-79L-17-111Z" fill="#322022" opacity=".22"/>
+    <path d="M-3-133L2-85" stroke="#fff" opacity=".37"/><path d="M6-121H15V-113L11-111L6-113Z" fill="#261624" opacity=".16"/>
+    ${o.dress?`<path d="M-17-96H17L27-42Q0-38-28-44Z" fill="${o.dress}"/><path d="M-18-95L-28-44L-12-42Z" opacity=".19"/>`:''}
+    ${o.apron?`<path d="M-12-127H12L21-66H-21Z" fill="${o.apron}"/>`:''}
+    ${o.under||''}${arm(-1,o.armL)}${arm(1,o.armR)}
+    <g transform="scale(${faceRight?1:-1} 1)">
+      ${style==='long'?`<path d="M-16-168Q-15-146-24-134Q-15-126 15-134L16-166Z" fill="${hair}"/>`:''}
+      ${style==='bun'?`<circle cx="-12" cy="-180" r="9" fill="${hair}"/>`:''}
+      <path fill="${skin}" d="M-7-160L-8-138L1-130L6-139L5-158Z"/>
+      <path d="M-7-157L5-150V-143L-7-148Z" fill="#54291b" opacity=".26"/>
+      <path d="M-8-141L1-131L-6-127L-13-137ZM6-141L1-131L7-128L10-138Z" fill="#fff7e6"/>
+      <path d="M-13-162Q-16-182 0-181Q14-181 13-165L15-160L12-159Q11-147 5-147Q-1-146-9-156Q-16-156-15-162Z" fill="${skin}"/>
+      <path d="M-12-167Q-5-168-4-159T5-147Q-2-147-10-156L-14-160Z" fill="#552c26" opacity=".2"/>
+      ${style==='bald'?'':`<path d="${styles[style]||styles.short}" fill="${hair}"/>`}
+      <g fill="none" stroke="#39231e" stroke-width="1.15" stroke-linecap="round">
+        <path d="M-4-168L1-169M8-169L11-168M5-164L7-159L5-158"/>
+        <path d="${o.face==='sleep'?'M-4-164q2 2 5 0M8-164q2 2 3 0':'M-4-164q2-2 5 0m-2 0v1M8-164h3m-2 0v1'}"/>
+        ${o.glasses?'<path d="M-6-167H3V-162Q-3-158-6-163ZM6-167H13V-162Q9-158 6-162ZM3-165H6M-6-166L-11-164"/>':''}
+      </g>
+      ${o.beard?`<path d="M-10-163Q-6-152 1-155L10-155L12-158Q13-143 5-144Q-9-147-10-163Z" fill="${o.beard}"/>`:''}
+      <path d="${({open:'M1-155L9-154Q6-148 1-155',o:'M4-154a2 2 0 1 0 4 0a2 2 0 1 0-4 0',flat:'M3-154H9',sleep:'M3-154H9'})[o.face]||'M1-155Q5-152 9-154'}" stroke="#623027" stroke-width="1.2" fill="none"/>
+    </g>${o.extra||''}</g>`;
+}
+
+window.GRAM_ART={draw,kinds,lessonKit,lesson};
 })();

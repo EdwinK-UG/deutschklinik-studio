@@ -75,12 +75,10 @@ export function layoutPlayer({ B, set }) {
   const syncPlay = () => play.toggleAttribute('data-paused', B.S.paused);
   new MutationObserver(syncPlay).observe(play, { childList: true });
   syncPlay();
-  const panel = $('panel'), cap = $('cap'), corner = $('corner');
-  // Practice has its own layout and needs the retry and completion messages in the dock.
+  const panel = $('panel'), corner = $('corner');
+  // The shared stage handles subtitles and exercise feedback.
   const dock = () => {
     const practice = panel.classList.contains('pr');
-    const parent = practice ? panel.querySelector('.play-copy') : $('stage');
-    if (cap.parentNode !== parent) parent.prepend(cap);
     const controls = practice ? $('stage') : panel;
     if (corner.parentNode !== controls) controls.append(corner);
   };

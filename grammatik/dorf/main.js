@@ -2,7 +2,7 @@
    (2D Rive figures of the cast over a Canvas 2D village), then the learner answers Liv, Max and Herr Berger.
    Like the other lesson scenes this file holds no lesson text: every spoken line and practice text comes from the
    private lines file (opened with ?local from the git-ignored .local/a1k1/, embedded from the lesson page).
-   Mobile first: the picture keeps a fixed shape (4:3 on phones) and the words sit below it, not over it; only the
+   Mobile first: the picture keeps a fixed shape (4:3 on phones) with captions inside the picture; only the
    characters a scene needs are loaded first, the rest while Elisa speaks. */
 import { createVillage, PLACES, BRIDGE } from './village.js?v=1';
 import { createFiguren, makeRive } from '../buehne/figuren.js?v=20';
@@ -277,7 +277,11 @@ function setPaused(p) {
 
 /* ---------- practice ---------- */
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-function setPractice(on) { $('practice').classList.toggle('on', on); $('ctl').classList.toggle('pr', on); $('try').textContent = on ? 'Film ansehen' : 'Selbst sprechen'; $('ring').style.display = 'none'; }
+function setPractice(on) {
+  $(on ? 'panel' : 'stage').prepend($('cap'));
+  $('practice').classList.toggle('on', on); $('ctl').classList.toggle('pr', on);
+  $('try').textContent = on ? 'Film ansehen' : 'Selbst sprechen'; $('ring').style.display = 'none';
+}
 const busy = (on) => $('practice').classList.toggle('busy', on);
 function answerWith(text) { $('inp').value = text; $('ok').click(); }
 async function ringOn(target) {
