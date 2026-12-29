@@ -617,9 +617,23 @@ function loadGram(){
     if(!window.GRAM_ART)await scriptFile('grammatik/illustrations.js?v=fd38d95aa169');
     // Illustrations stay static. Authored films opt in per private lesson;
     // the old picture-type motion wrapper is retained only in its review prototype.
-    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=ac90042fc704');
+    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=c15288cc8cf8');
   })().catch(e=>{gramP=null;throw e});
   return gramP;
+}
+/* The first A1 lesson works as plain HTML if the optional interactions are unavailable. */
+let pronounsP;
+function loadPronouns(){
+  if(!pronounsP)pronounsP=Promise.all([
+    import('./grammatik/pronouns.mjs?v=dafc88f3b2a4'),
+    new Promise((resolve,reject)=>{
+      const link=document.createElement('link');
+      link.rel='stylesheet';link.href='grammatik/pronouns.css?v=f86751f35f44';
+      link.onload=resolve;link.onerror=()=>{link.remove();reject(new Error('Pronoun stylesheet unavailable'))};
+      document.head.appendChild(link);
+    })
+  ]).then(([lesson])=>lesson).catch(()=>{pronounsP=null;return null});
+  return pronounsP;
 }
 /* Native C1 vocabulary: load its renderer and illustrations only when needed. */
 let vocabularyP=null;

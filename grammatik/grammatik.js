@@ -2190,6 +2190,12 @@ function render(c, anchor) {
   V().innerHTML = HL() ? HL().marks(html, uiLang) : html;
   const pick = V().querySelector('[data-help-lang]'); if (pick) pick.onchange = () => setHelpLang(pick.value);
   wire(c); icons(); mountHero(c); mountSpeak(c);
+  if (c.n === 1 && typeof loadPronouns === 'function') {
+    const page = V().querySelector('.gr-ch');
+    loadPronouns().then(lesson => {
+      if (page.isConnected && cur === c) lesson?.enhance(page, { lang: hl, fmt, H, sayBtn });
+    });
+  }
   if(c.film){
     const host=document.querySelector('[data-film-host]');
     filmWithAudio(c.n).then(audio=>{if(host.isConnected&&cur===c)lessonFilm=window.GRAM_FILM.mount(host,c.film,{...filmTheme(),...filmVisual(c),audio,onExercises:()=>jump('grs-u')});})

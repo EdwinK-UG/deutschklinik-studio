@@ -24,6 +24,8 @@ const files = [
   "grammatik/catalog.js",
   "grammatik/grammatik.js",
   "grammatik/illustrations.js",
+  "grammatik/pronouns.mjs",
+  "grammatik/pronouns.css",
   "grammatik/motion.js",
   "grammatik/watch.js",
   "grammatik/film-stage.js",
