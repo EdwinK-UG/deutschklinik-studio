@@ -350,7 +350,8 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .gr-terms,.gr-roles{display:flex;flex-wrap:wrap;gap:.5rem;padding:1rem;background:var(--cream);border-top:1px solid var(--cream-b);align-items:stretch;justify-content:center}
 .gr-terms>span,.gr-roles>span{display:grid;place-content:center;gap:.25rem;background:var(--card);border:1px solid var(--line);border-bottom:3px solid var(--term);border-radius:.55rem;padding:.6rem .5rem;min-width:0;font:600 1rem/1.3 Inter,system-ui,sans-serif;flex:1 1 5.5rem}
 /* Wrap all four terms into two pairs when one row would make the words too small. */
-.gr-terms>span{color:var(--term);flex-basis:clamp(0px,(24rem - 100%)*100,calc(50% - .25rem))}
+.gr-terms{padding-inline:.625rem}
+.gr-terms>span{color:var(--term);flex-basis:clamp(0px,(24rem - 100%)*100,calc(50% - .25rem));padding-inline:.25rem;display:flex;flex-direction:column;min-width:min-content;max-width:100%;overflow-wrap:break-word;hyphens:auto}
 .gr-roles>b{flex:1 0 100%;padding:.45rem .75rem;border-radius:.6rem;background:var(--ink);color:var(--card);font:600 1.05rem/1.25 Inter,system-ui,sans-serif}
 .gr-roles>span{flex:1 1 7rem}
 .gr-roles small{color:var(--term)}

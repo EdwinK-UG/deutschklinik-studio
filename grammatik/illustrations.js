@@ -71,7 +71,7 @@ function draw(K,scene={},still=false){
   if(still) {
    const numbers = kind==='clause-zero' ? ['0','1','2'] : kind==='clause-compare' ? ['1','2'] : [];
    const end = kind==='clause-end'||kind==='verb-cluster';
-   return `<div class="gr-terms" role="img" aria-label="${escape(scene.alt||labels.join(' '))}">${labels.map((t,i)=>
+   return `<div class="gr-terms" lang="de" role="img" aria-label="${escape(scene.alt||labels.join(' '))}">${labels.map((t,i)=>
      `<span style="--term:${colors[i]}">${numbers[i] ? `<small>${numbers[i]}</small>` : ''}${end&&i===3 ? '→ ' : ''}${escape(t)}</span>`).join('')}</div>`;
   }
   picture+=`<path d="M70 154H450" stroke="var(--line)" stroke-width="3"/>`+labels.map((label,i)=>{const lines=wrap(label);return `<rect x="${35+i*122}" y="121" width="110" height="62" rx="17" fill="var(--card)" stroke="${colors[i]}" stroke-width="2"/><text x="${90+i*122}" y="${158-(lines.length-1)*8}" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="${label.length>9?13:17}" font-weight="600" fill="${colors[i]}">${lines.map((line,j)=>`<tspan x="${90+i*122}" dy="${j?16:0}">${escape(line)}</tspan>`).join('')}</text>`}).join('');
@@ -288,6 +288,28 @@ const paintings = {
 function painting(scene) {
   const {kind} = scene, cue = [scene.bubble, scene.alt].join(' ');
   switch (kind) {
+    case 'reflexive':
+      if (/Schuh/i.test(cue)) return 'shoes';
+      if (/\bBus\b/i.test(cue)) return 'bus';
+      break;
+    case 'passive':
+      if (/Regel.*Anwendung/i.test(cue)) return 'rule';
+      break;
+    case 'attribute-orbit':
+      if (!scene.noun && !scene.left && !scene.right && /Anträge/i.test(cue)) return 'applications';
+      break;
+    case 'information':
+      if (/Plan.*Kritik/i.test(cue)) return 'plan';
+      break;
+    case 'command':
+      if (/Licht/i.test(cue)) return 'light';
+      break;
+    case 'comparison':
+      if (/Kuchen/i.test(cue)) return 'cake';
+      break;
+    case 'comma':
+      if (/heim|Straßenbahn/i.test(cue)) return 'street';
+      break;
     case 'gift':
       if (/Essen|Mahlzeit/i.test(cue)) return 'meal';
       if (/Blumen|Strauß/i.test(cue)) return 'flowers';

@@ -39,6 +39,22 @@ test('every still illustration family renders with local assets and the supplied
   }
   assert.equal(cards.at(-1).querySelector('img').getAttribute('src'), 'assets/grammar/meal.webp');
   assert.equal(cards.at(-1).querySelector('img').alt, 'A & B');
+  // A shared scene type can have several meanings. Pick artwork from the
+  // example, but always preserve an explicitly authored noun diagram.
+  const still = scene => w.GRAM_ART.lesson({}, scene);
+  for (const [kind, bubble, name] of [
+    ['reflexive', 'Schuhe', 'shoes'], ['reflexive', 'Bus', 'bus'],
+    ['passive', 'Regel *zur Anwendung*', 'rule'], ['attribute-orbit', 'Anträge', 'applications'],
+    ['information', 'Plan und Kritik', 'plan'], ['command', 'Licht', 'light'],
+    ['comparison', 'Kuchen', 'cake']
+  ]) {
+    assert.ok(still({kind, bubble}).includes('assets/grammar/'+name+'.webp'), name);
+    assert.ok(fs.existsSync('assets/grammar/'+name+'.webp'), name);
+  }
+  const kit = {sky:()=>'', grad:()=>'', svg:x=>x};
+  const diagram = w.GRAM_ART.lesson(kit, {kind:'attribute-orbit', bubble:'Anträge', noun:'Anträge', left:'die beiden'});
+  assert.match(diagram, /die beiden/);
+  assert.doesNotMatch(diagram, /applications\.webp/);
   const block = cards[scenes.findIndex(scene => scene.kind==='token-path')];
   assert.equal(block.querySelectorAll('.gr-terms > span').length, 4);
   const original = w.GRAM_ART.draw({sky:()=>'',room:()=>'',person:()=>'',gift:()=>'',bubble:()=>'',svg:x=>x}, scenes.at(-1));
