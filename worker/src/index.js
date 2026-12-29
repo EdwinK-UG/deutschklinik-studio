@@ -3,6 +3,7 @@ import { handleWelcome, welcomeHook, drainMail } from "./welcome.js";
 import { sendCourseInvitation, previewCourseInvitation, courseInvitationStatus, sendSiteInvitation, requestLiveClass } from "./invitations.js";
 import { english } from "./english.js";
 import { filmAudioList, filmAudioClip } from "./film-audio.js";
+import { alltagAsset, alltagGrant } from "./alltag-world.js";
 import { sceneFeedback } from "./scene-feedback.js";
 import { sceneFeedbackOwner } from "./scene-feedback-owner.js";
 import { speakAccess, speakRedeem, speakCodes, speakRevoke, speakTurn } from "./speak.js";
@@ -30,7 +31,8 @@ Never mention text, letters, words, signs, labels, books or the German word. Out
 
 function cors(origin, allowed) {
   return {
-    "Access-Control-Allow-Origin": allowed.includes(origin) ? origin : "null",
+    ...(origin && origin !== "null" && allowed.includes(origin) ? { "Access-Control-Allow-Origin": origin } : {}),
+    "X-Content-Type-Options": "nosniff",
     "Access-Control-Expose-Headers": "X-Scene, X-Seed",
     Vary: "Origin",
   };
@@ -38,7 +40,7 @@ function cors(origin, allowed) {
 function json(obj, status, headers) {
   return new Response(JSON.stringify(obj), {
     status,
-    headers: { ...headers, "Content-Type": "application/json" },
+    headers: { "Cache-Control": "private, no-store", ...headers, "Content-Type": "application/json" },
   });
 }
 
@@ -85,6 +87,7 @@ async function route(req, env, ctx) {
   if (url.pathname === "/hooks/welcome") return welcomeHook(req, env, h);
   // audio elements send no Origin; the signature in the link is the permission
   if (url.pathname === "/film-audio/clip") return filmAudioClip(req, env, h);
+  if (url.pathname.startsWith("/worlds/alltag/")) return alltagAsset(req, env, h, ALLOWED);
   if (req.method === "OPTIONS") {
     return new Response(null, {
       headers: {
@@ -117,6 +120,10 @@ async function route(req, env, ctx) {
   if (url.pathname === "/film-audio") {
     if (!permitted) return json({ error: "Forbidden" }, 403, h);
     return filmAudioList(req, env, h);
+  }
+  if (url.pathname === "/worlds/alltag") {
+    if (!permitted) return json({ error: "Forbidden" }, 403, h);
+    return alltagGrant(req, env, h);
   }
   if (url.pathname === "/english") {
     if (!permitted) return json({error:'Forbidden'},403,h);

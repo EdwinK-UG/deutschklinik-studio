@@ -25,8 +25,12 @@ export async function signClip(env, key, expires) {
   return b64url(await crypto.subtle.sign("HMAC", await hmac(env), new TextEncoder().encode(key + "|" + expires)));
 }
 
+export async function verifyClip(env, key, expires, signature) {
+  return crypto.subtle.verify("HMAC", await hmac(env), unb64url(signature), new TextEncoder().encode(key + "|" + expires));
+}
+
 // The caller's profile, or the Response that refuses them.
-async function enrolment(env, authorization, h) {
+export async function enrolment(env, authorization, h) {
   const base = new URL(env.SUPABASE_URL);
   if (base.protocol !== "https:") throw Error("Invalid Auth endpoint");
   const auth = { apikey: env.SUPABASE_PUBLISHABLE_KEY, Authorization: authorization };
@@ -81,7 +85,7 @@ export async function filmAudioClip(req, env, h) {
   const now = Math.floor(Date.now() / 1000);
   if (!CLIP.test(key) || !Number.isInteger(expires) || !/^[\w-]{43}$/.test(sig)) return reply(400, { error: "Invalid link." }, h);
   if (expires < now || expires > now + LINK_SECONDS + 60) return reply(403, { error: "This link has expired." }, h);
-  const valid = await crypto.subtle.verify("HMAC", await hmac(env), unb64url(sig), new TextEncoder().encode(key + "|" + expires));
+  const valid = await verifyClip(env, key, expires, sig);
   if (!valid) return reply(403, { error: "Invalid link." }, h);
 
   let object;

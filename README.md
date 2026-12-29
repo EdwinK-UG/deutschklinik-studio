@@ -125,7 +125,7 @@ node tools/lesson-help/preview.cjs 8799   # local preview with lessons and trans
 
 The translation and review briefs are `.local/lesson-help/TRANSLATING.md` and `REVIEWING.md`. A lesson text changed after translation simply shows in German until it is translated again; the build counts such entries. Release: build the bundle from the live lesson folder with the translations, deploy the `lessons` function, then publish the site.
 
-Public Git history may retain earlier copies of lessons. They cannot be recalled from existing clones or downloads. B2 remains empty until the owner supplies its content.
+Public Git history may retain earlier copies of lessons. They cannot be recalled from existing clones or downloads. B2 vocabulary topics 281–293 use original learner-facing practice sets in `grammatik/wortlabor/b2/`. The shared renderer builds the word lists and exercises from each set while open access is enabled. The existing private lesson bundle is unchanged. The uploaded list and editorial inputs are kept outside the website. Run `node tools/build-course-catalog.cjs --practice-only`, `npm run pages` and `node tools/version-assets.cjs` to refresh practice metadata without restoring private lessons. Before restricting access to these B2 materials, move the public practice sets and media behind the lesson service. Switching off open access stops loading the public sets in the app but cannot revoke public assets.
 
 Public CI validates the catalog, engine and access rules without private content. A release also requires `npm run lessons:bundle` with the restored private sources. Back up private source changes separately before deploying a new lesson bundle.
 

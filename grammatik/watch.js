@@ -183,8 +183,9 @@ function css() {
 .w-exs li.on{opacity:.55;transform:none}.w-exs li.cur{opacity:1;border-color:var(--ac,#1f6feb);box-shadow:0 6px 18px rgba(20,24,32,.1)}
 .w-outro{display:grid;gap:1rem;justify-items:center;text-align:center}.w-outro .w-btn{min-height:46px}
 /* captions + controls */
-.w-cap{max-height:30vh;overflow:auto;min-height:3.4rem;padding:.7rem 1rem;text-align:center;font:500 clamp(.92rem,1.9vw,1.15rem)/1.45 Inter,sans-serif;background:var(--panel,#fffdf8);border-top:1px solid var(--line,#e7e2d7)}
-.w-cap span{border-radius:.3em;padding:0 .08em;transition:background .15s}.w-cap span.hl{background:var(--ac-salt,#e9f1ff);color:var(--ac,#1f6feb)}
+.w-stage{grid-template-rows:minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr)}
+.w-stage>.w-cap{justify-self:center;width:max-content;max-width:min(94%,62ch);max-height:25vh;overflow:auto;margin:0 0 clamp(5px,1.8vh,14px);border-radius:4px;padding:.2em .5em .25em;text-align:center;text-wrap:balance;overflow-wrap:anywhere;font:500 clamp(14px,min(2.45vw,4vh),22px)/1.25 system-ui,sans-serif;background:rgb(9 12 15 / 86%);color:#fff}
+.w-cap:empty{display:none}.w-cap span{border-radius:.3em;padding:0 .08em;transition:background .15s}.w-cap span.hl{background:#ffdf96;color:#171b21}
 .w-bar{display:flex;gap:4px;padding:.45rem .8rem 0;background:var(--card,#fff)}
 .w-dot{flex:1;height:8px;min-width:6px;padding:0;border:0;border-radius:6px;background:var(--line,#e7e2d7);cursor:pointer;position:relative;overflow:hidden}.w-dot i{position:absolute;inset:0;width:0;background:var(--ac,#1f6feb);transition:width .4s}
 .w-dot.done i{width:100%}.w-dot:focus-visible{outline:3px solid var(--ac,#1f6feb);outline-offset:2px}
@@ -305,7 +306,7 @@ function open(c, opt) {
     <span class="w-sp" role="group" aria-label="${L('Speed', 'Tempo')}"><button class="w-btn" data-sp="0.8" aria-pressed="false">0.8×</button><button class="w-btn" data-sp="1" aria-pressed="true">1×</button><button class="w-btn" data-sp="1.25" aria-pressed="false">1.25×</button></span>
     <button class="w-btn" data-a="full" title="${L('Full screen', 'Vollbild')}" aria-label="${L('Full screen', 'Vollbild')}">${ICON.full}</button>
     <button class="w-btn" data-a="close" title="${L('Close (Esc)', 'Schließen (Esc)')}" aria-label="${L('Close', 'Schließen')}">${ICON.close}</button></div>
-    <div class="w-stage"><div class="w-body"></div></div><div class="w-cap" aria-hidden="true"></div>
+    <div class="w-stage"><div class="w-body"></div><div class="w-cap" aria-hidden="true"></div></div>
     <div class="w-bar" role="group" aria-label="${L('Scenes', 'Szenen')}">${scenes.map((s, i) => `<button class="w-dot" data-i="${i}" title="${esc(s.label)}" aria-label="${L('Scene', 'Szene')} ${i + 1}: ${esc(s.label)}"><i></i></button>`).join('')}</div>
     <div class="w-ctl"><button class="w-btn" data-a="prev" aria-label="${L('Previous scene', 'Vorige Szene')}">${ICON.prev}</button><button class="w-btn pri" data-a="play" aria-label="${L('Play', 'Abspielen')}">${ICON.play}</button><button class="w-btn" data-a="next" aria-label="${L('Next scene', 'Nächste Szene')}">${ICON.next}</button><button class="w-btn" data-a="restart" aria-label="${L('Start again', 'Von vorn')}">${ICON.replay}</button></div></div>`;
   document.body.appendChild(ov);

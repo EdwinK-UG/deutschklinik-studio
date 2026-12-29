@@ -7,7 +7,7 @@
 <link rel="icon" href="../../favicon.svg?v=7">
 <meta name="robots" content="noindex">
 <link rel="preload" href="../interaktive-fotos/rive.js" as="script" crossorigin>
-<link rel="modulepreload" href="main.js?v=4">
+<link rel="modulepreload" href="main.js?v=5">
 <link rel="modulepreload" href="village.js?v=1">
 <style>
   :root { --ink: #2a2f3a; --mut: #6b7482; --paper: #fffcf6; --line: #e6dccb; --bg: #f4efe4; --acc: #2f7d5b;
@@ -69,6 +69,16 @@
   #cap .who { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: var(--mut); letter-spacing: .02em; margin-bottom: 2px; }
   #cap .who i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); display: inline-block; }
   #cap .t { display: block; }
+  #stage > #cap {
+    position: absolute; bottom: clamp(5px, 1.8vh, 14px); left: 50%; transform: translateX(-50%);
+    z-index: 35; min-height: 0; width: max-content; max-width: min(94%,62ch); pointer-events: none;
+    padding: .2em .5em .25em; border: 0; border-radius: 4px; color: white; background: rgb(9 12 15 / 86%);
+    font: 500 clamp(14px, min(2.45vw, 4vh), 22px)/1.25 system-ui, sans-serif;
+    text-align: center; text-wrap: balance; overflow-wrap: anywhere;
+  }
+  #stage > #cap .who { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+  #stage > #cap .pr { color: #ffdf96; }
+  #stage > #cap:empty { display: none; }
   .pr { font-weight: 700; color: var(--c); }
   #ctl { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
   #dots { display: flex; gap: 5px; align-items: center; flex: 1; min-width: 120px; }
@@ -121,6 +131,6 @@
     </div>
   </div>
 </div>
-<script type="module" src="main.js?v=4"></script>
+<script type="module" src="main.js?v=5"></script>
 </body>
 </html>

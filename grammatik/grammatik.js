@@ -38,7 +38,20 @@ const GROUPS = [
     [245, 'Freizeit und Kultur', 'Verabredungen, Veranstaltungen, Medien', 'B1'], [246, 'Reisen und Verkehr', 'Unterkünfte, unterwegs', 'B1'],
     [247, 'Gesundheit', 'Alltag, Krankenhaus', 'B1'], [248, 'Umwelt', 'Tiere, Umweltprobleme, Wetter und Klima', 'B1'],
     [249, 'Beruf und Karriere', 'Bewerben, Arbeitsalltag, Rechte', 'B1'], [250, 'Behörden und Institutionen', 'Verwaltung, Bank, Versicherungen', 'B1'] ] },
-  { t: 'Wortschatz B2', ic: 'book-a', h: 340, vocab: true, lv: 'B2', soon: true, ch: [] },
+  { t: 'Wortschatz B2', ic: 'book-a', h: 340, vocab: true, lv: 'B2', ch: [
+    [281, 'Sprache und Kommunikation', 'Sprache im Alltag · Nonverbale Kommunikation', 'B2'],
+    [282, 'Gefühle und Beziehungen', 'Emotionen · Reaktionen und Beziehungen', 'B2'],
+    [283, 'Im In- und Ausland', 'Migration · Kultur und Mentalität', 'B2'],
+    [284, 'Dinge, Sachen, Gegenstände', 'Dinge beschreiben · Der Umgang mit den Dingen', 'B2'],
+    [285, 'Kunst, Musik und Literatur', 'Kunst und Musik · Literatur', 'B2'],
+    [286, 'Geschichte', 'Ereignisse und Epochen · Die Moderne', 'B2'],
+    [287, 'Studium und Arbeit', 'Im Studium · Bei der Arbeit', 'B2'],
+    [288, 'Gesundheit und Pflege', 'Gesundheitliche Probleme · Untersuchungen und Behandlungen', 'B2'],
+    [289, 'Handwerk und Technik', 'Berufe und Tätigkeiten · Technik und Trends', 'B2'],
+    [290, 'Umwelt und Zukunft', 'Nachhaltigkeit · Klima und Zukunft', 'B2'],
+    [291, 'Wissenschaft', 'Vorträge und Diskussionen · Naturwissenschaften', 'B2'],
+    [292, 'Die Gesellschaft', 'Menschenrechte · Gesellschaft beschreiben', 'B2'],
+    [293, 'Behörden und Institutionen', 'Amtsdeutsch · Ihr gutes Recht', 'B2'] ] },
   { t: 'Wortschatz C1', ic: 'book-a', h: 10, vocab: true, lv: 'C1', ch: [
     [261, 'Alltag', 'Tätigkeiten, Gegenstände', 'C1'], [262, 'Eigenschaften und Gefühle', 'Charakter, Empfindungen', 'C1'],
     [263, 'Kommunikation und Medien', 'Gespräche, Presse', 'C1'], [264, 'Landwirtschaft und Ernährung', 'Anbau, Nahrung', 'C1'],
@@ -190,7 +203,7 @@ const GROUPS = [
   {"t":"Nachschlagen und trainieren","ic":"library","h":40,"ref":true,"ch":[[101,"Unregelmäßige Verben","Präteritum, Partizip, haben oder sein – mit Trainer","Liste"],[102,"Verben mit Dativ","helfen, danken, gefallen … – mit Trainer","Liste"],[103,"Verben mit Dativ und Akkusativ","jemandem etwas geben … – mit Trainer","Liste"],[104,"Verben mit Präpositionen","warten auf, denken an … – mit Trainer","Liste"],[106,"Ordinalzahlen und Datum","der erste, am zweiten Mai – mit Trainer","Liste"],[180,"Grammatikbegriffe: Namen aus anderen Büchern","","Liste"],[181,"Satzbau im Überblick: alle Felder auf einen Blick","","Liste"],[182,"Präpositionen nach Fällen geordnet","","Liste"],[183,"Feste Präpositionen: die Liste nach Präpositionen","","Liste"],[184,"Wörter mit fester Präposition: Register von A bis Z","","Liste"],[185,"Besondere Ergänzungen: Dativ, Genitiv und zwei Akkusative","","Liste"],[186,"Stammformen nach Vokalreihen","","Liste"],[187,"Starke und gemischte Verben: alle Stammformen von A bis Z","","Liste"]]}
 ];
 const B2C1_READY = [86,401,87,88,89,90,91,407,408,94,95,410,96,97,412,98,413,99,414,100,415,105,417,418,419,109,110,111,112,113,114,426,116,427,428,429,430,120,431,432,122,123,124,125,126,437,127,128,439,440,130,441,131,443,133,134,445,446,136,137,138,449,139,140,141,142,453,143,144,456,146,457,147,148,149,461,151,152,463,153,464,154,465,155,466,156,467,157,468,158,159,160,471,161,472,162,473,163,164,475,165,166,167,479,169,170,482,483,484,485,486,176,487,488,180,181,182,183,184,185,186,187];   // B2–C1 grammar chapters that are finished
-const READY = Object.fromEntries([...B2C1_READY, ...Array.from({ length: 85 }, (_, i) => i + 1), 101, 102, 103, 104, 106, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273].map(n => [n, 1]));   // chapters that exist so far
+const READY = Object.fromEntries([...B2C1_READY, ...Array.from({ length: 85 }, (_, i) => i + 1), 101, 102, 103, 104, 106, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273].map(n => [n, 1]));   // chapters that exist so far
 const TOTAL = GROUPS.reduce((s, g) => s + (g.ref || g.vocab ? 0 : g.ch.length), 0);
 /* level gating: a learner enrolled at level X sees chapters up to X; no level = everything open */
 const LVS = ['A1', 'A2', 'B1', 'B2', 'C1'];
@@ -198,7 +211,7 @@ const myLevel = () => (window.KONTO && KONTO.level && KONTO.level()) || null;
 const chLevel = n => { for (const g of GROUPS) for (const c of g.ch) if (c[0] === n) return c[3]; return null; };
 const lvOpen = l => !!window.APP_CONFIG?.openAccess || !!(window.KONTO && KONTO.profile() && (LVS.includes(l) ? KONTO.canOpen(l) : KONTO.profile().role !== 'learner' || KONTO.unlocked().length));
 const allowed = n => lvOpen(chLevel(n));
-const topicNo = n => n > 260 ? n - 260 : n > 240 ? n - 240 : n > 220 ? n - 220 : n - 200;
+const topicNo = n => n >= 281 && n <= 293 ? n - 280 : n > 260 ? n - 260 : n > 240 ? n - 240 : n > 220 ? n - 220 : n - 200;
 const en = () => !!(window.KONTO && KONTO.lang && KONTO.lang() === 'en');
 /* Explanations in the learner's language (A1–B1 grammar, js/lesson-help.js). The German lesson object is never changed:
    render() draws a translated view of its explanation texts, and the exercises, answers and grading stay the same. */
@@ -289,7 +302,7 @@ const CSS = `
 .gr-open{margin:1.3rem 0 2rem}
 .gr-welt{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:1.1rem;overflow:hidden;box-shadow:var(--shadow);margin:1.2rem 0}
 .gr-welt-pic{border:0;padding:0;cursor:pointer;background:#a9c8dd;min-height:15rem;position:relative}.gr-welt-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}.gr-welt-pic:hover img{transform:scale(1.03)}
-.gr-welt-txt{padding:1.2rem 1.3rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.65rem}.gr-welt-txt h2{margin:0;font-size:1.4rem}.gr-welt-txt p{margin:0}.gr-welt-txt small{color:var(--mut)}
+.gr-welt-txt{padding:1.2rem 1.3rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.65rem}.gr-welt-txt:only-child{grid-column:1/-1}.gr-welt-txt h2{margin:0;font-size:1.4rem}.gr-welt-txt p{margin:0}.gr-welt-txt small{color:var(--mut)}.gr-welt-txt [role=status]:empty{display:none}
 @media(max-width:700px){.gr-welt{grid-template-columns:minmax(0,1fr)}.gr-welt-pic{min-height:0;aspect-ratio:2/1}.gr-welt-txt{padding:1rem 1.1rem 1.15rem}}
 @media(prefers-reduced-motion:reduce){.gr-welt-pic img{transition:none}}
 .gr-open-screen{position:relative;border-radius:1rem;overflow:hidden;background:#1d2731;aspect-ratio:16/9;max-width:calc((100vh - 190px)*16/9);max-width:calc((100dvh - 190px)*16/9);margin:0 auto;box-shadow:var(--shadow)}
@@ -305,9 +318,12 @@ const CSS = `
 .gr-open-end{position:absolute;inset:0;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:center;align-content:center;background:rgba(20,30,38,.55)}
 .gr-open-cap{display:none}
 @media(max-width:600px){.gr-open{margin:1.1rem 0 1.6rem}.gr-open-screen{border-radius:.8rem}.gr-open-disc{width:62px;height:62px}.gr-parthead h2{font-size:1.15rem}.gr-parthead p:last-child{font-size:.9rem}
-  .gr-open-cap.on{display:block;min-height:3.9rem;margin:.6rem 0 0;text-align:center;font-weight:600;font-size:1.02rem;line-height:1.35}
-  .gr-open-cap small{display:block;font-weight:700;font-size:.74rem;color:var(--mut)}.gr-open-cap i{display:block;font-style:normal;font-weight:500;font-size:.86rem;color:var(--mut)}
-  .gr-open-cap b{background:#ffe08a;color:#2a2f3a;border-radius:.3rem;padding:0 .25rem}.gr-open-cap u{text-decoration:none;box-shadow:inset 0 0 0 1.5px currentColor;border-radius:.3rem;padding:0 .25rem}}
+  /* The movie has its own small burned-in text. The phone version covers it
+     inside the picture and lets native controls take over when tapped. */
+  .gr-open-screen .gr-open-cap.on:not(:empty){position:absolute;inset:auto 0 0;display:grid;align-content:center;min-height:15%;margin:0;padding:.3rem .55rem .4rem;pointer-events:none;background:#0d1013;color:white;text-align:center;text-wrap:balance;overflow-wrap:anywhere;font:500 clamp(14px,3.6vw,17px)/1.24 system-ui,sans-serif}
+  .gr-open-cap small{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .gr-open-cap i{font-style:normal;font-size:.88em;color:#dce8ee}
+  .gr-open-cap b{color:#a3e8d9}.gr-open-cap u{color:#ffdf96;text-underline-offset:.15em}}
 @media(prefers-reduced-motion:reduce){.gr-open-play.busy .gr-open-disc{animation:none}.gr-open-disc{transition:none}}
 iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;z-index:2000!important;border-radius:0!important;margin:0!important;max-width:none!important}
 .gr-hero-after{grid-template-columns:1fr!important}
@@ -316,6 +332,36 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .gr-hero h1{font-family:Fraunces,serif;font-weight:700;font-size:2.25rem;line-height:1.08;letter-spacing:-.02em;margin:.1rem 0 .25rem}
 .gr-kick{font-family:Newsreader,serif;font-style:italic;font-size:1.35rem;color:var(--mut);margin:0 0 .8rem}
 .gr-intro{font-size:1rem;margin:0 0 1rem}
+/* Still illustrations use HTML for the teaching text so it wraps at phone sizes.
+   Neither these rules nor the art kit are installed inside a film frame. */
+.gr-still{display:grid;grid-template-columns:minmax(0,1fr);text-align:center;background:var(--card);color:var(--fg);overflow:hidden;overflow-wrap:anywhere}
+.gr-still>img,.gr-still>svg{width:100%;height:auto;display:block;background:var(--cream)}
+.gr-still>img{aspect-ratio:3/2;object-fit:cover}
+.gr-still .gr-example{padding:.75rem 1rem;font:600 clamp(1rem,1.8vw,1.125rem)/1.38 Inter,system-ui,sans-serif;letter-spacing:-.01em;text-wrap:balance}
+.gr-still .gr-example strong{color:var(--ac);font-weight:750}
+.gr-still .gr-key{padding:.65rem 1rem;font:550 .92rem/1.4 Inter,system-ui,sans-serif;text-wrap:balance;background:var(--cream);border-top:1px solid var(--cream-b)}
+.gr-concept>figure:has(.gr-still){width:min(100%,32rem);margin:1.5rem auto .85rem;border:1px solid var(--line);box-shadow:var(--shadow)}
+.gr-time{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;padding:.95rem .4rem;background:var(--cream);font:550 .92rem/1.35 Inter,system-ui,sans-serif;hyphens:auto}
+.gr-time span{position:relative;padding-top:.15rem;color:var(--fg)}
+.gr-time span::before{content:'';display:block;margin:0 auto .55rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--mut);position:relative;z-index:1}
+.gr-time span:nth-child(2)::before{background:var(--ac);box-shadow:0 0 0 4px var(--card)}
+.gr-time::before{content:'';position:absolute;inset:calc(1.475rem - 1px) 17% auto;height:2px;background:var(--line)}
+.gr-phrase{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:.45rem;padding:.9rem .7rem;background:var(--cream);border-top:1px solid var(--cream-b)}
+.gr-phrase>span{min-width:0;padding:.32rem .45rem;color:var(--term);background:var(--card);border:1px solid var(--line);border-radius:.45rem;font:550 1rem/1.4 Inter,system-ui,sans-serif;hyphens:auto}
+.gr-phrase strong,.gr-roles strong{color:var(--ac)}
+.gr-scale{display:grid;gap:.65rem;padding:1rem;border-block:1px solid var(--cream-b);background:var(--cream)}
+.gr-scale>span{display:grid;grid-template-columns:46% 1fr;align-items:center;gap:.6rem;text-align:left;font:550 .95rem/1.35 Inter,system-ui,sans-serif}
+.gr-scale i{height:.55rem;border-radius:.4rem;background:linear-gradient(to right,var(--ac) var(--amount),var(--line) var(--amount))}
+.gr-still{scroll-margin-top:calc(var(--dk-header,65px) + 4.5rem)}
+.gr-terms,.gr-roles{display:flex;flex-wrap:wrap;gap:.5rem;padding:1rem;background:var(--cream);border-top:1px solid var(--cream-b);align-items:stretch;justify-content:center}
+.gr-terms>span,.gr-roles>span{display:grid;place-content:center;gap:.25rem;background:var(--card);border:1px solid var(--line);border-bottom:3px solid var(--term);border-radius:.55rem;padding:.6rem .5rem;min-width:0;font:600 1rem/1.3 Inter,system-ui,sans-serif;flex:1 1 5.5rem}
+/* Wrap all four terms into two pairs when one row would make the words too small. */
+.gr-terms{padding-inline:.625rem}
+.gr-terms>span{color:var(--term);flex-basis:clamp(0px,(24rem - 100%)*100,calc(50% - .25rem));padding-inline:.25rem;display:flex;flex-direction:column;min-width:min-content;max-width:100%;overflow-wrap:break-word;hyphens:auto}
+.gr-roles>b{flex:1 0 100%;padding:.45rem .75rem;border-radius:.6rem;background:var(--ink);color:var(--card);font:600 1.05rem/1.25 Inter,system-ui,sans-serif}
+.gr-roles>span{display:block;align-content:center;flex:1 1 4.4rem;min-width:min-content;max-width:100%;overflow-wrap:break-word;hyphens:auto;color:var(--fg)}
+.gr-ref-art .gr-roles>span{flex-basis:3rem}
+.gr-roles small{display:block;color:var(--term);margin-bottom:.2rem}.gr-terms small{font-weight:500}
 .gr-art{margin:0;background:var(--cream);border:1px solid var(--cream-b);border-radius:1.4rem;overflow:hidden;box-shadow:var(--shadow)}
 .gr-art svg{display:block;width:100%;height:auto}
 .gr-art figcaption{display:flex;align-items:center;gap:.6rem;justify-content:center;padding:.75rem 1rem .9rem;font-family:Newsreader,serif;font-size:1.3rem;text-align:center;flex-wrap:wrap}
@@ -529,12 +575,19 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 /* Wortschatz */
 .vk-feat .th{background:var(--cream)}
 .vk-n{font-family:Inter,sans-serif;font-size:.8rem;color:var(--mut);font-weight:600;margin-left:.3rem}
+.vk-practice-fold{margin:1rem 0;border:1px solid var(--line);border-radius:.7rem;padding:.6rem .85rem;min-width:0}
+.vk-practice-fold>summary{cursor:pointer;font-size:.9rem;font-weight:600}
+.vk-practice-fold[open]>summary{margin-bottom:.6rem}
 .vk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.6rem,1fr));gap:.7rem}
 .vk-card{display:flex;flex-direction:column;align-items:stretch;text-align:left;gap:.12rem;padding:.55rem .6rem .65rem;border:1px solid var(--line);border-radius:1rem;background:var(--card);color:var(--fg);cursor:pointer;font:inherit;position:relative;transition:transform .15s,box-shadow .15s}
 .vk-card:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
 .vk-card::before{content:"";position:absolute;left:.6rem;right:.6rem;top:0;height:3px;border-radius:0 0 3px 3px;background:var(--faint)}
 .vk-card.der::before{background:var(--der)}.vk-card.die::before{background:var(--die)}.vk-card.das::before{background:var(--das)}
 .vk-pic{display:block;aspect-ratio:4/3;border-radius:.7rem;background:var(--cream);overflow:hidden;margin-bottom:.35rem}
+.vk-b2 #vk-practice{scroll-margin-top:var(--vocab-offset)!important;margin-top:.6rem}
+.vk-b2 .vk-wt,.vk-b2 .gr-ib,.vk-b2 .gr-scp,.vk-b2 .gr-mopts,.vk-b2 .gr-gap button,.vk-b2 .gr-hero,.vk-b2 .vk-wg{overflow-wrap:anywhere;min-width:0}
+.vk-b2 .gr-gap button,.vk-b2 .vk-markbar button,.vk-b2 .vk-selbar button{max-width:100%;white-space:normal}
+.vk-qpic img{display:block;width:100%;height:100%;object-fit:cover}
 .vk-pic svg,.vk-shp svg,.vk-qpic svg{display:block;width:100%;height:100%}
 .vk-w{font-family:Fraunces,serif;font-weight:600;font-size:1.08rem;line-height:1.2}
 .vk-ar{font-family:Inter,sans-serif;font-size:.82rem;font-weight:700}
@@ -643,23 +696,6 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .vk-more p{margin:0;padding:.45rem .7rem .45rem 0;font-size:.9rem}
 .vk-qt{display:inline}
 .vk-ue .gr-uen{font-family:Fraunces,serif;font-size:1.05rem;color:var(--ac);background:var(--ac-salt)}
-/* word list in the style of a learner's word list */
-.vk-lhead{display:flex;gap:.8rem;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin:-.3rem 0 .8rem}.vk-lhead .sub{margin:0;flex:1 1 18rem}
-.vk-viewsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:.15rem;background:var(--card)}
-.vk-viewsw button{display:inline-flex;align-items:center;gap:.3rem;border:0;background:none;font:inherit;font-size:.8rem;font-weight:600;color:var(--mut);padding:.32rem .7rem;border-radius:999px;cursor:pointer}
-.vk-viewsw button.on{background:var(--fg);color:var(--bg)}.vk-viewsw svg{width:14px;height:14px}
-.vk-wl{display:grid;grid-template-columns:repeat(auto-fit,minmax(19rem,1fr));gap:1rem 1.6rem;background:var(--card);border:1px solid var(--line);border-radius:1.1rem;padding:1rem 1.1rem}
-.vk-wg h4{font-family:Fraunces,serif;font-size:1.15rem;color:var(--ac);margin:0 0 .4rem}
-.vk-wrows{display:flex;flex-direction:column;gap:.05rem}
-.vk-wr{display:grid;grid-template-columns:1fr;gap:.6rem}.vk-wr.pair{grid-template-columns:1fr 1fr}
-.vk-we{display:flex;align-items:center;gap:.4rem;padding:.16rem .3rem;border-radius:.45rem;cursor:pointer;min-width:0}
-.vk-we:hover{background:var(--line2)}
-.vk-wt{font-size:.98rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vk-wt b{font-weight:600}
-.vk-we .vk-ar{font-size:.95rem;font-weight:600}.vk-pn{color:var(--mut);font-size:.88rem}
-.vk-mk{flex:0 0 auto;width:20px;height:20px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:transparent;display:grid;place-items:center;padding:0;cursor:pointer}
-.vk-mk svg{width:12px;height:12px}
-.vk-we.known .vk-mk{background:var(--ok);border-color:var(--ok);color:#fff}
-.vk-we.known .vk-wt b{background:linear-gradient(transparent 45%,color-mix(in srgb,var(--sun) 55%,transparent) 45%)}
 .vk-box{border:2px solid var(--ac);border-radius:.6rem;padding:.55rem .8rem;margin:.7rem 0 0;background:var(--card)}
 .vk-box p{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin:.1rem 0;font-family:Newsreader,serif;font-size:1.05rem}.vk-box b{font-weight:700}
 .vk-box .gr-say{width:26px;height:26px}
@@ -668,13 +704,10 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .vk-info>div{padding:.5rem .8rem;flex:1;min-width:0;overflow-x:auto}
 .vk-info table{border-collapse:collapse;font-size:.92rem}.vk-info td{padding:.2rem .7rem;border-right:1px solid var(--line)}.vk-info tr:first-child td{border-bottom:1px solid var(--line);font-weight:600}
 .vk-ask{font-size:.95rem;color:var(--ac);margin:.6rem 0 .5rem}
-.vk-markbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;background:var(--ac-salt);border-radius:.8rem;padding:.55rem .75rem;font-size:.9rem}.vk-markbar .spacer{flex:1}
 .vk-tip{display:flex;flex-wrap:wrap;gap:.7rem;align-items:flex-start;border-top:2px solid var(--der);padding:.1rem 0 .9rem;margin:0 0 .8rem}
 .vk-tip .lab{background:var(--der)}.vk-tip p{flex:1 1 18rem;margin:.25rem 0 0}
 .vk-hand{flex:0 1 auto;font-family:Newsreader,serif;font-style:italic;font-size:1.05rem;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);padding:.45rem .8rem;border-radius:.4rem;transform:rotate(-1deg);color:var(--fg)}
-.vk-chh{display:flex;align-items:center;gap:.8rem}.vk-chh h1{margin:0}
-.vk-chn{flex:0 0 auto;width:3rem;height:3rem;border-radius:.6rem;background:var(--ac);color:#fff;display:grid;place-items:center;font-family:Fraunces,serif;font-weight:700;font-size:1.6rem}
-@media(max-width:520px){.vk-wr.pair{gap:.2rem}.vk-wt{font-size:.9rem}.vk-we{padding:.16rem .1rem;gap:.3rem}.vk-wl{padding:.7rem .55rem}.gr-acc>summary small{display:none}.gr-items.grid{grid-template-columns:repeat(2,1fr)}.gr-secall span{display:none}}
+@media(max-width:520px){.gr-acc>summary small{display:none}.gr-items.grid{grid-template-columns:repeat(2,1fr)}.gr-secall span{display:none}}
 
 .vk-ico{display:grid;place-items:center;width:100%;height:100%;background:var(--line2);color:var(--faint)}
 .vk-ico svg,.vk-ico .lic{width:44%;height:44%;font-size:2.2rem;stroke-width:1.6}
@@ -697,80 +730,107 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .vk-steck p{margin:0;font-family:Newsreader,serif;font-size:1.08rem;line-height:1.5}
 @media(max-width:520px){.vk-steck{flex-direction:column;align-items:flex-start}}
 
-.vk-selbar{z-index:15;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:0 0 .6rem}
-.vk-selbar.on{position:sticky;top:104px;background:var(--card);border:1px solid color-mix(in srgb,var(--ac) 45%,var(--line));box-shadow:var(--shadow);border-radius:.9rem;padding:.45rem .6rem}
-.vk-seln{font-size:.9rem;margin-right:.3rem}
-#vkwl.selmode .vk-we,#vkwl.selmode .vk-card{cursor:copy}
-#vkwl.selmode .vk-mk{display:none}
-#vkwl .vk-we.picked{background:var(--ac-salt);box-shadow:inset 0 0 0 2px var(--ac)}
-#vkwl .vk-card.picked{box-shadow:0 0 0 3px var(--ac);transform:none}
-#vkwl .vk-card.picked::after{content:"✓";position:absolute;top:.5rem;right:.5rem;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-weight:800}
-@media(max-width:640px){.vk-selbar{top:58px}}
+/* Vocabulary chapters share a single reading column, including the C1 studio. */
+article.vocab-chapter{max-width:60rem;margin:0 auto;padding:0 0 5rem;overflow-wrap:anywhere;--vocab-nav:3.1rem;--vocab-offset:calc(var(--vocab-header, 65px) + var(--vocab-nav))}
+.vocab-chapter :is(button,a,summary,select,input):focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.vocab-chapter :is(#grs-l,#grs-k,#grs-u,#grs-s,.gr-ue,button,select,input,summary){scroll-margin-top:calc(var(--vocab-offset) + .6rem)}
+.vocab-chapter section[tabindex="-1"]:focus{outline:none}
+.vocab-meta,.vocab-nav,.vocab-tools,.vk-markbar,.vk-selbar{display:flex;align-items:center;gap:.7rem}
+.vocab-meta{justify-content:space-between;color:var(--mut);font-size:.85rem;font-weight:500}
+.vocab-meta a,.vocab-nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.vocab-meta a:hover,.vocab-nav a:hover{color:var(--ac)}
+.vocab-chapter .vocab-title{font:550 clamp(2.1rem,4.7vw,3.45rem)/1.1 Fraunces,serif;letter-spacing:-.035em;margin:.5rem 0 1rem;max-width:none;hyphens:auto;text-wrap:balance}
+.vocab-nav{position:sticky;top:var(--vocab-header,65px);z-index:16;gap:clamp(1rem,5vw,2.3rem);color:var(--mut);background:var(--bg);border-bottom:1px solid var(--line)}
+.vocab-nav a{gap:.5rem;height:var(--vocab-nav);font-size:.95rem;font-weight:600;margin-bottom:-1px;border-bottom:2px solid transparent}
+.vocab-nav span{font-size:.8rem;font-weight:500;font-variant-numeric:tabular-nums}
+.vocab-nav a[aria-current]{color:var(--ac);border-bottom-color:currentColor}
+.vocab-tools{flex-wrap:wrap;padding:.9rem 0 .4rem}
+.vocab-search{display:flex;align-items:center;gap:.45rem;border:1px solid var(--line);border-radius:.65rem;background:var(--card);padding:0 .7rem;color:var(--mut);width:min(100%,21rem)}
+.vocab-search:focus-within{outline:2px solid var(--ac)}
+.vocab-chapter .vocab-search input[type=search]{flex:1;min-width:0;height:44px;font:inherit;font-size:1rem;color:var(--fg);background:none;border:0;padding:0;outline:none}
+.vocab-search input::placeholder{color:var(--mut);font-size:.9rem}
+.vocab-results,.vk-seln{color:var(--mut);font-size:.85rem}
+.vocab-results:empty{display:none}
+.vocab-chapter .btn{min-height:44px;white-space:normal;box-shadow:none}
+.vocab-chapter .btn.sm{font-size:.85rem}
+.vk-selbar{margin-left:auto;flex-wrap:wrap;gap:.4rem}
+.vk-selbar.on{background:var(--bg);padding:.45rem 0}
+.vocab-tools:has(.vk-selbar.on){position:sticky;top:var(--vocab-offset);background:var(--bg);z-index:15;box-shadow:0 1px var(--line)}
+.vocab-chapter .vk-wg h3{margin:1.35rem 0 .5rem;font:550 1.35rem/1.25 Fraunces,serif;letter-spacing:-.02em;color:var(--fg)}
+.vk-wg ul{list-style:none;padding:0;margin:0}
+.vk-wr,.vk-wg li{border-bottom:1px solid var(--line)}
+.vk-wr.pair .vk-we:not([hidden])~.vk-we:not([hidden]){border-top:1px dashed var(--line)}
+.vk-we{display:flex;align-items:center;min-width:0}
+.vk-we[hidden],.vk-wr[hidden]{display:none}
+.vk-we:hover{background:var(--line2)}
+.vocab-chapter .vk-open{display:grid;align-items:baseline;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.1rem 1.5rem;flex:1;min-width:0;min-height:48px;padding:.67rem .25rem;border:0;background:none;color:var(--fg);font:inherit;text-align:left;overflow-wrap:anywhere;line-height:1.5}
+.vk-open:hover b{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:var(--ac)}
+.vk-open b,.vk-open .vk-ar{font-size:1.025rem;font-weight:600}
+.vk-pn,.vk-open [lang=en]{color:var(--mut);font-size:.94rem}
+.vk-mk{width:44px;height:44px;flex:none;display:grid;place-items:center;padding:0;background:none;border:0}
+.vk-mk span{display:grid;place-items:center;width:1.2rem;height:1.2rem;border:1.5px solid color-mix(in srgb,var(--mut) 53%,var(--line));border-radius:50%;color:transparent}
+.vk-mk svg{width:14px;height:14px;stroke-width:3}
+.vk-mk:hover span{border-color:var(--ac);color:var(--ac)}
+.vk-we.known .vk-mk span{background:var(--ok);border-color:var(--ok);color:white}
+.vk-we.picked{background:var(--ac-salt);box-shadow:inset 3px 0 var(--ac)}
+.selmode .vk-mk{display:none}
+.selmode .vk-open{padding-left:.75rem;cursor:copy}
+.selmode .vk-open[aria-pressed=true] .vk-wt::before{content:'✓ ';color:var(--ac)}
+.vk-markbar{flex-wrap:wrap;justify-content:space-between;font-size:.88rem;color:var(--mut);margin:1rem 0 .25rem}
+.vocab-sources{font-size:.85rem;color:var(--mut);line-height:1.7}
+.vocab-sources summary,.vocab-chapter .vk-practice-fold summary{padding:.65rem 0;min-height:44px;cursor:pointer}
+.vocab-chapter #grs-u{margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.vocab-chapter #vocab-exercises{font:550 2rem/1.2 Fraunces,serif;letter-spacing:-.03em;margin:0}
+.vocab-chapter :is(.gr-prog,.vw-progress){display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;max-width:32rem;font-size:.9rem;margin:1.2rem 0}
+.vocab-chapter :is(.gr-bar,.vw-progress-line){flex:1;height:4px;background:var(--line)}
+.vocab-chapter .gr-bar i{background:var(--ac)}
+.vocab-chapter :is(.gr-round-nav,.vw-exercise-controls){margin:1rem 0;gap:.5rem}
+.vocab-chapter :is(.gr-round-nav,.vw-exercise-controls) label{flex:1 1 12rem;font-size:.85rem;color:var(--mut)}
+.vocab-chapter :is(.gr-round-nav,.vw-exercise-controls) select{width:100%;min-width:0;min-height:44px;border-radius:.6rem;font-size:1rem;text-overflow:ellipsis;padding:.55rem .65rem}
+.vocab-chapter [data-round-step]{width:44px;justify-content:center;font-size:1.15rem}
+.vocab-chapter [data-round-step]:disabled{opacity:.45;cursor:default}
+.vocab-chapter .gr-ue{border:0;box-shadow:none;background:none;padding:.25rem 0 1rem}
+.vocab-chapter .gr-uen{font:600 .8rem Inter,sans-serif;text-transform:none;letter-spacing:0;background:none;padding:0}
+.vocab-chapter .gr-ue[hidden]+.vk-more{display:none}
+.vocab-chapter .vk-practice-fold{border:0;border-top:1px solid var(--line);border-radius:0;margin:0;padding:.3rem 0}
+.vocab-chapter .gr-welt{box-shadow:none;margin:1rem 0;border-radius:1rem}
+.vocab-chapter .gr-welt-txt h2{font:550 1.45rem/1.2 Fraunces,serif;letter-spacing:-.02em}
+.vocab-chapter .gr-welt-txt :is(p,small){margin:0;color:var(--mut);font-size:.92rem}
+.vocab-chapter .gr-welt-txt small{font-size:.8rem}
+.vocab-chapter #grs-l{margin:1rem 0 1.2rem}
+.vocab-chapter #grs-l>summary{display:flex;align-items:center;gap:.75rem;cursor:pointer;list-style:none;padding:.9rem 1rem;min-height:58px;background:var(--card);border:1px solid var(--line);border-radius:.8rem;color:var(--mut);font-size:.88rem}
+.vocab-chapter #grs-l>summary::-webkit-details-marker{display:none}
+.vocab-chapter #grs-l>summary:hover{border-color:var(--ac)}
+.vocab-chapter #grs-l>summary strong{font:550 1.25rem/1.3 Fraunces,serif;color:var(--fg)}
+.vk-disclose{margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;color:var(--ac);font-weight:600}
+#grs-l:not([open]) .vk-disclose span+span,#grs-l[open] .vk-disclose span:first-child{display:none}
+#grs-l[open] .vk-disclose svg{transform:rotate(180deg)}
+.vocab-chapter #grs-k{min-width:0;outline:none}
+.vocab-chapter #vk-practice{scroll-margin-top:calc(var(--vocab-offset) + .65rem)}
+.vocab-chapter [data-vpractice]:empty{min-height:645px}
+@media(max-width:440px){
+ .vocab-nav{justify-content:space-between;gap:.3rem}
+ .vocab-nav a{font-size:.88rem;gap:.25rem}
+ .vocab-chapter #grs-l>summary{padding:.8rem .65rem;gap:.5rem;font-size:.8rem}
+ .vocab-chapter #grs-l>summary strong{font-size:1.1rem}
+}
+@media(max-width:370px){.vocab-nav a span{display:none}}
+@media(max-width:640px){
+ .vocab-search{flex:1 1 12rem;width:auto;min-width:0}
+ .vocab-chapter .vk-open{grid-template-columns:minmax(0,1fr)}
+ .vocab-chapter .gr-prog .gr-bar{order:1;flex-basis:100%}
+ .vocab-tools:has(.vk-selbar.on){position:static}
+ .vk-selbar{margin-left:0}
+ .vocab-chapter .gr-round-nav label{flex-basis:9rem}
+}
 `;
 function css() { if (!$('grcss')) { const s = document.createElement('style'); s.id = 'grcss'; s.textContent = CSS; document.head.appendChild(s); } }
 
 /* ---------- illustrations (drawn in code, follow light/dark theme) ---------- */
 const ART = {
-  kite(small) {
-    const lab = (x, y, t, c) => `<g transform="translate(${x} ${y})"><rect x="-27" y="-15" width="54" height="26" rx="13" fill="var(--${c})"/><text y="3" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="13" fill="var(--card)">${t}</text></g>`;
-    return `<svg viewBox="0 0 520 360" role="img" aria-label="Ein Opa schenkt seinem Enkel einen Drachen.">
-<defs><linearGradient id="grsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
-<marker id="grarr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--dat)"/></marker></defs>
-<rect width="520" height="360" fill="url(#grsky)"/>
-<circle cx="440" cy="70" r="40" fill="var(--sun)" opacity=".25"/><circle cx="440" cy="70" r="27" fill="var(--sun)"/>
-<g fill="var(--cloud)"><ellipse cx="96" cy="66" rx="40" ry="13"/><ellipse cx="118" cy="56" rx="24" ry="15"/><ellipse cx="326" cy="40" rx="30" ry="9"/><ellipse cx="342" cy="33" rx="16" ry="10"/></g>
-<path d="M60 112q6-6 12 0q6-6 12 0M380 132q5-5 10 0q5-5 10 0" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" opacity=".45"/>
-<path d="M0 262Q120 212 250 248T520 236V360H0Z" fill="var(--hill2)"/>
-<path d="M0 300Q170 262 310 290T520 282V360H0Z" fill="var(--hill1)"/>
-<g opacity=".18" fill="var(--ink)"><ellipse cx="170" cy="330" rx="56" ry="8"/><ellipse cx="372" cy="330" rx="40" ry="7"/></g>
-<!-- Opa -->
-<g>
- <rect x="150" y="250" width="17" height="76" rx="8" fill="var(--pants)"/><rect x="173" y="250" width="17" height="76" rx="8" fill="var(--pants)"/>
- <ellipse cx="156" cy="326" rx="14" ry="6" fill="var(--ink)"/><ellipse cx="186" cy="326" rx="14" ry="6" fill="var(--ink)"/>
- <path d="M134 214q0-46 36-46q36 0 36 46v44q0 8-8 8h-56q-8 0-8-8z" fill="var(--nom)"/>
- <path d="M170 170v96" stroke="var(--card)" stroke-width="2" opacity=".5"/>
- <g fill="var(--card)" opacity=".75"><circle cx="176" cy="196" r="2.4"/><circle cx="176" cy="214" r="2.4"/><circle cx="176" cy="232" r="2.4"/></g>
- <path d="M140 200q-14 30-4 58" stroke="var(--nom)" stroke-width="15" stroke-linecap="round" fill="none"/>
- <circle cx="138" cy="260" r="7.5" fill="var(--skin1)"/>
- <path d="M200 192q24 6 40 -12" stroke="var(--nom)" stroke-width="15" stroke-linecap="round" fill="none"/>
- <rect x="162" y="150" width="16" height="20" rx="6" fill="var(--skin1)"/>
- <circle cx="170" cy="134" r="28" fill="var(--skin1)"/>
- <path d="M143 136q-3-26 13-34q-12 14-6 34zM197 136q3-26-13-34q12 14 6 34z" fill="var(--hair1)"/>
- <path d="M150 112q20-14 40 0" stroke="var(--hair1)" stroke-width="5" stroke-linecap="round" fill="none"/>
- <circle cx="141" cy="138" r="5" fill="var(--skin2)"/><circle cx="199" cy="138" r="5" fill="var(--skin2)"/>
- <g fill="none" stroke="var(--ink)" stroke-width="2"><circle cx="160" cy="132" r="7"/><circle cx="180" cy="132" r="7"/><path d="M167 132h6"/></g>
- <circle cx="160" cy="132" r="2" fill="var(--ink)"/><circle cx="180" cy="132" r="2" fill="var(--ink)"/>
- <path d="M157 147q13-9 26 0q-4 6-13 3q-9 3-13-3z" fill="var(--hair1)"/>
- <path d="M164 154q6 4 12 0" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" fill="none"/>
-</g>
-<!-- Drachen -->
-<g transform="rotate(-12 268 148)">
- <path d="M268 74L310 140L268 214L228 140Z" fill="var(--akk)"/>
- <path d="M268 74L310 140H268Z" fill="var(--card)" opacity=".28"/><path d="M228 140L268 214V140Z" fill="var(--card)" opacity=".18"/>
- <path d="M268 74V214M228 140H310" stroke="var(--card)" stroke-width="2.5" opacity=".7"/>
- <path d="M268 214q-10 22 6 38q16 16 0 40" stroke="var(--ink)" stroke-width="1.6" fill="none" opacity=".55"/>
- <g fill="var(--nom)"><path d="M262 232l12-6l-2 12z"/><path d="M270 262l12-4l-4 11z"/></g><path d="M266 284l11-2l-5 10z" fill="var(--dat)"/>
-</g>
-<circle cx="241" cy="180" r="7.5" fill="var(--skin1)"/>
-<!-- Enkel -->
-<g>
- <rect x="357" y="270" width="14" height="56" rx="7" fill="var(--pants)"/><rect x="376" y="270" width="14" height="56" rx="7" fill="var(--pants)"/>
- <ellipse cx="362" cy="326" rx="11" ry="5" fill="var(--ink)"/><ellipse cx="386" cy="326" rx="11" ry="5" fill="var(--ink)"/>
- <path d="M350 246q0-36 24-36q24 0 24 36v26q0 6-6 6h-36q-6 0-6-6z" fill="var(--dat)"/>
- <path d="M356 228q-18-14-26-36" stroke="var(--dat)" stroke-width="12" stroke-linecap="round" fill="none"/>
- <circle cx="329" cy="188" r="6.5" fill="var(--skin1)"/>
- <path d="M393 228q16-14 18-38" stroke="var(--dat)" stroke-width="12" stroke-linecap="round" fill="none"/>
- <circle cx="411" cy="186" r="6.5" fill="var(--skin1)"/>
- <circle cx="374" cy="186" r="24" fill="var(--skin1)"/>
- <g fill="var(--hair2)"><circle cx="356" cy="170" r="9"/><circle cx="366" cy="163" r="10"/><circle cx="379" cy="161" r="10"/><circle cx="391" cy="167" r="9"/><circle cx="396" cy="176" r="6"/><circle cx="352" cy="179" r="6"/></g>
- <circle cx="351" cy="190" r="4.5" fill="var(--skin2)"/><circle cx="397" cy="190" r="4.5" fill="var(--skin2)"/>
- <circle cx="366" cy="188" r="2.6" fill="var(--ink)"/><circle cx="382" cy="188" r="2.6" fill="var(--ink)"/>
- <path d="M364 198q10 10 20 0z" fill="var(--ink)"/>
- <g fill="var(--die)" opacity=".35"><circle cx="360" cy="196" r="3.5"/><circle cx="388" cy="196" r="3.5"/></g>
-</g>
-<path d="M300 106Q348 96 352 150" fill="none" stroke="var(--dat)" stroke-width="2.4" stroke-dasharray="5 6" marker-end="url(#grarr)"/>
-${small ? '' : lab(170, 84, 'Wer?', 'nom') + lab(374, 132, 'Wem?', 'dat') + lab(222, 60, 'Was?', 'akk')}
-</svg>`;
+  kite() {
+    return PAGE.svg('<image href="assets/grammar/kite.webp" width="520" height="360" preserveAspectRatio="xMidYMid slice"/>',
+      'Ein Opa schenkt seinem Enkel einen Drachen.');
   },
   vcover() {
     const card = (x, y, r, ar, w, c) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-92" y="-40" width="184" height="80" rx="14" fill="var(--card)" stroke="var(--line)" stroke-width="2"/><rect x="-92" y="-40" width="184" height="9" rx="4" fill="${c}"/>
@@ -782,13 +842,8 @@ ${small ? '' : lab(170, 84, 'Wer?', 'nom') + lab(374, 132, 'Wem?', 'dat') + lab(
   cover() {
     const tile = (x, y, r, t, c, s) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-38" y="-22" width="76" height="44" rx="12" fill="var(--${s})" stroke="var(--${c})" stroke-width="2"/><text y="8" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="22" fill="var(--${c})">${t}</text></g>`;
     return `<svg viewBox="0 0 320 230" role="img" aria-label="Ein offenes Buch mit Artikeln">
-<ellipse cx="160" cy="206" rx="120" ry="10" fill="var(--ink)" opacity=".1"/>
-<path d="M160 70Q110 48 40 58V190Q110 180 160 202Z" fill="var(--card)" stroke="var(--cream-b)" stroke-width="2"/>
-<path d="M160 70Q210 48 280 58V190Q210 180 160 202Z" fill="var(--card)" stroke="var(--cream-b)" stroke-width="2"/>
-<path d="M160 70V202" stroke="var(--cream-b)" stroke-width="2"/>
-<g stroke="var(--faint)" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"><path d="M60 92q40-6 80 2M60 112q40-6 80 2M60 132q40-6 66 2M60 152q40-6 80 2"/><path d="M180 94q40-8 80-2M180 114q40-8 80-2M194 134q32-6 66-2M180 154q40-8 80-2"/></g>
-${tile(88, 34, -10, 'der', 'nom', 'nom-s')}${tile(236, 30, 9, 'dem', 'dat', 'dat-s')}${tile(162, 18, -2, 'den', 'akk', 'akk-s')}
-<g fill="var(--sun)"><path d="M30 30l3 8l8 3l-8 3l-3 8l-3-8l-8-3l8-3z"/><path d="M292 108l2 5l5 2l-5 2l-2 5l-2-5l-5-2l5-2z"/></g>
+<image href="assets/grammar/desk.webp" width="320" height="230" preserveAspectRatio="xMidYMid slice"/>
+${tile(65, 49, -7, 'der', 'nom', 'nom-s')}${tile(252, 48, 7, 'dem', 'dat', 'dat-s')}${tile(160, 34, 0, 'den', 'akk', 'akk-s')}
 </svg>`;
   }
 };
@@ -903,6 +958,16 @@ ${o.beard ? `<path d="M-19 -158Q-20 -132 0 -130Q20 -132 19 -158Q14 -146 0 -144Q-
   bananas: (x, y) => [0, 1, 2].map(i => `<path d="M${x - 24 + i * 6} ${y - 6 - i * 7}q24 14 46 -10q-20 8 -46 4z" fill="var(--sun)" stroke="var(--nom)" stroke-width="1.5"/>`).join(''),
   oranges: (x, y) => [[-14, -9], [6, -9], [26, -9], [-4, -26], [16, -26]].map(([dx, dy]) => `<circle cx="${x + dx}" cy="${y + dy}" r="10" fill="var(--nom)"/>`).join('')
 };
+
+// The still kit is scoped to grammar pages. Other consumers keep K.
+const PAGE = window.GRAM_ART?.lessonKit?.(K) || K;
+const still = scene => window.GRAM_ART.lesson(PAGE, scene);
+function chapterStill(c) {
+  if (c.scene && typeof c.art!=='function') return still(c.scene);
+  const reference = isRef(c.n) && window.GRAM_ART?.reference?.(c.n);
+  if (reference) return reference;
+  return typeof c.art==='function' ? c.art(c.vocab ? K : PAGE) : ART[c.art]?.() || '';
+}
 
 /* ---------- text helpers ---------- */
 // {n:…} Nominativ, {d:…} Dativ, {a:…} Akkusativ, {e:…} Endung/wichtiger Teil, {v:…} Verb (Position 2), {t:…} Verbteil am Ende
@@ -1145,7 +1210,7 @@ async function pullPlace() {
     if (local && !local.uid && (!placeOk(placeRemote) || local.at > placeRemote.at)) { placeSave({ ...local, uid: user.id }); placeDirty = true; pushPlace(); }
   } catch {}
 }
-const PLACE_SECTIONS = { 'grs-v': 'Verstehen', 'grs-b': 'Beispiele', 'grs-u': 'Üben', 'grs-s': 'Sprechen', 'grs-l': 'Wortliste', 'grs-t': 'Tipps', 'grs-m': 'Mehr üben' };
+const PLACE_SECTIONS = { 'grs-v': 'Verstehen', 'grs-b': 'Beispiele', 'grs-u': 'Üben', 'grs-s': 'Sprechen', 'grs-l': 'Wortliste', 'grs-k': 'Lernkarten', 'grs-t': 'Tipps', 'grs-m': 'Mehr üben' };
 function placeCard(m) {
   const p = place(), info = p && chInfo(p.ch);
   if (!info || !READY[p.ch] || isRef(p.ch) || isV(p.ch) !== (m === 'v')) return '';
@@ -1224,10 +1289,10 @@ function chapterSummary(n) {
 }
 function contents(n) {
   const c = chapterSummary(n); if (!c) return `<p class="gr-clw">Inhalt wird geladen …</p>`;
-  const h = hashOf(n), parts = c.vocab ? [['grs-l', 'Wortliste', 'list'], ['grs-t', 'Tipps', 'lightbulb']] : [['grs-v', 'Verstehen', 'lightbulb'], ['grs-b', 'Beispiele', 'quote']];
+  const h = hashOf(n), parts = c.vocab ? [['grs-l', 'Wortliste', 'list'], ...(practiceLevel(n) ? [['grs-k','Lernkarten','layers']] : []), ['grs-u', 'Übungen', 'pencil']] : [['grs-v', 'Verstehen', 'lightbulb'], ['grs-b', 'Beispiele', 'quote']];
   const ex = c.exercises.map(x => { const b = best(n, x.id), ok = b && b.score / b.total >= PASS;
     return `<a href="${h}/ue-${x.id}"><span class="k">${exLabel(c, x)}</span><span class="t">${H(x.title)}</span>${x.graded === false ? '<span class="pc">ohne Note</span>' : ok ? `<span class="ok">${icn('circle-check')}</span>` : b ? `<span class="pc">${pct(b.score, b.total)} %</span>` : ''}</a>`; }).join('');
-  return `<div class="gr-cl">${parts.map(p => `<a href="${h}/${p[0]}">${icn(p[2])}<span class="t">${p[1]}</span></a>`).join('')}${ex}<a href="${h}/grs-s">${icn('mic')}<span class="t">Sprechen</span></a></div>`;
+  return `<div class="gr-cl">${parts.map(p => `<a href="${h}/${p[0]}">${icn(p[2])}<span class="t">${p[1]}</span></a>`).join('')}${ex}${c.vocab ? '' : `<a href="${h}/grs-s">${icn('mic')}<span class="t">Sprechen</span></a>`}</div>`;
 }
 function list() {
   const m = mode, F = filt[m], f = t => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''), q = f(F.q.trim()), st = tocState(), searching = !!q || !!F.lv;
@@ -1301,6 +1366,8 @@ async function progressView(m) {
 
 /* ---------- chapter ---------- */
 let lessonEpoch = 0;
+const b2PracticeVersion = '86f8435d47ae';
+const b2Practice = n => n >= 281 && n <= 293;
 /* Private film visual overlays arrive inside the protected lesson response (appended by tools/build-lesson-bundle.cjs).
    Without one, a film keeps its classic pictures. */
 const filmVisuals = new Map();
@@ -1365,6 +1432,17 @@ async function loadChapter(n) {
   if (lessonLoads.has(n)) return lessonLoads.get(n);
   const current = () => epoch === lessonEpoch && acct()?.id === user?.id && allowed(n);
   const loading = (async () => {
+    // These newly authored open practice sets also supply the native B2 word
+    // list and drills. Do not send account credentials to the static host.
+    if (open && b2Practice(n)) {
+      const response = await fetch('grammatik/wortlabor/b2/sets/' + n + '.json?v=' + b2PracticeVersion, {cache:'no-cache', credentials:'omit'});
+      if (!current()) throw new Error('account changed');
+      if (!response.ok) { delete CH[n]; throw new Error('Practice unavailable'); }
+      const data = await response.json();
+      if (!current()) throw new Error('account changed');
+      if (data.id !== n || !Array.isArray(data.words) || data.words.length < 4) throw new Error('Invalid topic');
+      return CH[n] = b2Topic(data);
+    }
     const token = user ? await ACCT.token() : null;
     if (!current()) throw new Error('account changed');
     const response = await fetch(lessonsUrl() + '?chapter=' + encodeURIComponent(n), {
@@ -1418,7 +1496,7 @@ const watchBtn = c => (hasWatch(c) ? `<button class="btn sm" data-watch="${c.n}"
 const WERKSTATT = {
   // inline: opens in the page under its card (sized to fit a phone), not over the whole screen. audio: the scene's
   // lines and recordings come through the private film-audio route of the chapter (signed in, enrolled).
-  1: { dorf: ['grammatik/dorf/index.html?v=3', 'Im Dorf – Personalpronomen'], inline: true, audio: true,
+  1: { dorf: ['grammatik/dorf/index.html?v=4', 'Im Dorf – Personalpronomen'], inline: true, audio: true,
     btn: ['dorf', 'users', 'Im Dorf'], card: ['Im Dorf: ich, du, Sie …', 'Liv und ihre Nachbarn stellen sich vor – mit Ton. Danach fragt Liv dich.', [['dorf', 'Animation starten', 'play']]] },
   // the shared animation stage (grammatik/buehne/, docs/buehne.md): lines, boards and recordings come through the
   // chapter's private film-audio route, like Im Dorf
@@ -1549,7 +1627,7 @@ for (const [n, title] of [
   [167, 'Elternabend in der 7b'],
   [169, 'Die Insel mit dem Leuchtturm'],
   [170, 'Im Synchronstudio'],
-]) WERKSTATT[n] = { ...WERKSTATT[n], film: [`grammatik/filme/index.html?v=1874&film=${n}`, title], inline: true, audio: true, hero: true, langs: ['en'],
+]) WERKSTATT[n] = { ...WERKSTATT[n], film: [`grammatik/filme/index.html?v=1875&film=${n}`, title], inline: true, audio: true, hero: true, langs: ['en'],
   btn: ['film', 'users', title], card: [title, '', [['film', 'Animation starten', 'play']]], ...(WERKSTATT[n] ? { extra: WERKSTATT[n].btn } : {}) };   // extra: the chapter's earlier scene keeps its button
 for (const n of [127, 156, 166, 167]) WERKSTATT[n].fix = true;      // the film's cues bring corrections of the lesson's text (fixLesson)
 /* end of the B2 films */
@@ -1681,9 +1759,10 @@ const openingOf = c => (!c.vocab && WERKSTATT[c.n]?.opening) || null;
 const partHead = (no, label, title, text) => `<div class="gr-parthead">${no ? `<span class="gr-partno" aria-hidden="true">${no}</span>` : ''}<div><p class="gr-eyebrow">${U(label)}</p><h2>${U(title)}</h2><p>${U(text)}</p></div></div>`;
 const openingHTML = c => { const o = openingOf(c); return !o ? '' : `<section class="gr-open" data-opening="${c.n}" aria-label="${H(U(o.title))}">${partHead(o.next ? 1 : 0, 'Zuerst ansehen', o.title, o.text)}
     <div class="gr-open-screen"><video tabindex="0" playsinline webkit-playsinline preload="none" poster="${o.poster}" controlslist="nodownload" aria-label="${H(U(o.title))}"></video>
+      <p class="gr-open-cap" lang="de" aria-hidden="true"></p>
       <button type="button" class="gr-open-play" data-open-play><span class="gr-open-disc">${icn('play')}</span><span class="gr-open-label">${U('Film ansehen')} · ${o.seconds} s</span></button>
       <div class="gr-open-end" hidden><button type="button" class="btn primary" data-open-next>${icn('arrow-down')} ${U(o.next ? 'Weiter zur Animation' : 'Weiter zum Kapitel')}</button><button type="button" class="btn" data-open-again>${icn('rotate-ccw')} ${U('Noch einmal')}</button></div></div>
-    <p class="gr-open-cap" lang="de" aria-hidden="true"></p></section>${o.next ? `
+    </section>${o.next ? `
    ${partHead(2, 'Danach: Animation mit Übungen', o.next, o.nextText)}` : ''}`; };
 // The recording is fetched whole and played from memory: the private route serves signed links to sound clips, and a phone
 // needs either byte ranges with the right type or the whole file. It starts loading with the page (not when the reader
@@ -1691,10 +1770,30 @@ const openingHTML = c => { const o = openingOf(c); return !o ? '' : `<section cl
 function mountOpening(c) {
   const box = document.querySelector(`[data-opening="${c.n}"]`); if (!box) return () => {};
   const video = box.querySelector('video'), start = box.querySelector('[data-open-play]'), label = start.querySelector('.gr-open-label'), end = box.querySelector('.gr-open-end'), cap = box.querySelector('.gr-open-cap');
-  const idle = label.textContent, tag = `k${c.n}-opening|`; let src = null, loading = null, wanted = false, gone = false, lines = [], shown = -1, from = 0, later = 0;
+  const idle = label.textContent, tag = `k${c.n}-opening|`;
+  let src = null, recording = null, loading = null, wanted = false, gone = false;
+  let lines = [], shown = -1, from = 0, later = 0, attempt = 0, cancelStart = null;
+  let source = null;
+  const attached = () => !!source || video.hasAttribute('src');
+  const detach = () => {
+    if (source) { source.onerror = null; source.remove(); source = null; }
+    video.removeAttribute('src');
+  };
   const say = t => { label.textContent = t; };
+  const busy = () => { wanted = true; start.classList.add('busy'); say(U('Lädt …')); };
+  const ready = () => { wanted = false; start.classList.remove('busy'); say(idle); };
+  const release = () => {
+    if (src && recording) URL.revokeObjectURL(src);
+    src = recording = null;
+  };
+  function failed() {
+    ready(); start.hidden = false;
+    say(U('Der Film lädt gerade nicht. Tippe, um es noch einmal zu versuchen.'));
+  }
   const load = () => loading || (loading = (async () => {
+    const generation = attempt;
     const cues = await filmAudio(c.n), film = cues && cues[tag + 'film|-']; if (!film) throw Error('no opening film');
+    if (gone) return;
     try { lines = JSON.parse(cues[tag + 'data|-'].say).lines || []; } catch (e) { lines = []; }
     const r = await fetch(film.url); if (!r.ok) throw Error('opening film ' + r.status);
     const total = +r.headers.get('Content-Length') || 0, parts = []; let got = 0;
@@ -1704,40 +1803,141 @@ function mountOpening(c) {
       parts.push(value); got += value.length; if (wanted && total) say(U('Lädt …') + ' ' + Math.min(99, Math.round(100 * got / total)) + ' %');
     }
     if (gone) return;
-    src = URL.createObjectURL(new Blob(parts, { type: 'video/mp4' })); video.src = src; if (wanted) play();
-  })().catch(() => { loading = null; if (!gone && wanted) { wanted = false; start.classList.remove('busy'); say(U('Der Film lädt gerade nicht. Tippe, um es noch einmal zu versuchen.')); } }));
-  // On an iPhone the lesson below had no voice once this film had played: the film kept the phone's sound, even after its
-  // end. So it lets go of its recording at its end and when the lesson starts; the next start takes it up again.
-  const letGo = () => {
-    clearTimeout(later); if (wanted) { wanted = false; start.classList.remove('busy'); say(idle); }
-    if (!video.getAttribute('src')) return;
-    from = video.ended ? 0 : video.currentTime; video.pause(); video.controls = false; video.removeAttribute('src'); video.load();
-    cap.classList.remove('on'); cap.innerHTML = ''; shown = -1; say(idle); start.hidden = !end.hidden;
-  };
-  function play() {                     // a browser that wants a fresh tap for sound shows the button again
-    clearTimeout(later); document.querySelector('iframe[data-hero]')?.contentWindow?.postMessage({ type: 'werkstatt-pause' }, location.origin);   // one film at a time
-    if (!video.getAttribute('src')) { const t = from; from = 0; if (t) video.addEventListener('loadedmetadata', () => { video.currentTime = t; }, { once: true }); video.src = src; }
-    wanted = false; end.hidden = true; start.classList.remove('busy');
-    Promise.resolve(video.play()).then(() => { start.hidden = true; cap.classList.toggle('on', lines.length > 0); }, () => { start.hidden = false; say(idle); });
+    if (!got || (total && got < total)) throw Error('Incomplete opening film');
+    recording = new Blob(parts, { type: 'video/mp4' });
+    src = URL.createObjectURL(recording);
+    if (generation === attempt && !wanted) video.src = src;
+  })().finally(() => { loading = null; }));
+  // A pending start must never take the sound back from the lesson.
+  function stopStarting() {
+    ++attempt;
+    cancelStart?.(); cancelStart = null; video.onerror = null;
+    clearTimeout(later); ready();
   }
+  const letGo = () => {
+    stopStarting();
+    if (attached()) from = video.ended ? 0 : video.currentTime;
+    video.pause(); video.controls = false; detach(); video.load();
+    cap.classList.remove('on'); cap.innerHTML = ''; shown = -1; start.hidden = !end.hidden;
+  };
+  // A local blob can fail in WebKit before the first frame. Retry once with
+  // the exact bytes inline. No second network request or re-encoding.
+  function inlineSource() {
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result);
+      reader.onerror = reader.onabort = () => reject(reader.error);
+      cancelStart = () => reader.abort();
+      reader.readAsDataURL(recording);
+    });
+  }
+  function startVideo(pending) {
+    // WebKit can signal "playing" and then fail to decode the first frame.
+    // Keep listening for errors until the playback clock actually advances.
+    return new Promise((resolve, reject) => {
+      const timer = setTimeout(() => finish(Error('Opening did not start')), 8000);
+      const begin = from || video.currentTime;
+      const progress = () => { if (!video.paused && video.currentTime > begin) finish(); };
+      const cancel = () => finish(Error('Opening cancelled'));
+      function finish(error) {
+        if (cancelStart !== cancel) return;
+        cancelStart = null; clearTimeout(timer); video.onerror = video.ontimeupdate = null;
+        if (source) source.onerror = null;
+        if (error) reject(error); else resolve();
+      }
+      cancelStart = cancel;
+      video.onerror = () => finish(video.error || Error('Opening media error'));
+      if (source) source.onerror = video.onerror;
+      video.ontimeupdate = progress;
+      try { Promise.resolve(pending || video.play()).then(progress, finish); }
+      catch (error) { finish(error); }
+    });
+  }
+  function play() {
+    clearTimeout(later);
+    document.querySelector('iframe[data-hero]')?.contentWindow?.postMessage({ type: 'werkstatt-pause' }, location.origin);
+    const id = ++attempt;
+    end.hidden = true; busy();
+    function attach() {
+      const t = from;
+      if (t) video.addEventListener('loadedmetadata', () => { if (id === attempt) video.currentTime = t; }, { once: true });
+      video.src = src;
+    }
+    async function begin(pending) {
+      try { await startVideo(pending); }
+      catch (error) { return recover(error); }
+      if (id !== attempt) return;
+      from = 0; ready(); start.hidden = true; cap.classList.toggle('on', lines.length > 0);
+      // Some decoders report the error just after playback begins.
+      video.onerror = () => recover(video.error);
+    }
+    async function recover(error) {
+      if (id !== attempt) return;
+      video.onerror = null;
+      start.hidden = false;
+      // Respect an explicit browser playback restriction even after a direct tap.
+      if (error?.name === 'NotAllowedError') { ready(); return; }
+      if (recording) {
+        busy();
+        from = video.currentTime || from;
+        try {
+          const inline = await inlineSource();
+          if (id !== attempt) return;
+          cancelStart = null;
+          detach(); release(); src = inline; attach();
+          return begin();
+        } catch { /* Show the retry button below. */ }
+      }
+      if (id !== attempt) return;
+      letGo(); release(); failed();
+    }
+    if (src) {
+      if (!attached()) attach();
+      return begin();
+    }
+    // Ask Safari to play this very element during the tap, even before the
+    // recording arrives. Appending a <source> keeps that request alive.
+    // Setting video.src or calling load() here would cancel the pending play.
+    video.preload = 'auto';
+    let pending;
+    try {
+      pending = video.play();
+      pending?.catch(() => { pending = null; });
+    } catch { /* Older players need a source before they accept play(). */ }
+    return load().then(() => {
+      if (id !== attempt) return;
+      if (!pending || video.paused) { attach(); return begin(); }
+      source = document.createElement('source');
+      source.type = 'video/mp4'; source.src = src;
+      video.appendChild(source);
+      return begin(pending);
+    }, () => {
+      if (id === attempt) { letGo(); failed(); }
+    });
+  }
+
   const rich2 = t => H(t).replace(/\{v:([^}]*)\}/g, '<b>$1</b>').replace(/\{t:([^}]*)\}/g, '<u>$1</u>');
   const step = () => {
-    if (!video.getAttribute('src')) return;
+    if (!attached()) return;
     const t = video.currentTime, i = lines.findIndex(l => t >= l.at && t < l.to); if (i === shown) return; shown = i; const l = lines[i];
     cap.innerHTML = l ? `${l.name ? `<small>${H(l.name)}</small>` : ''}<span${l.en ? '' : ' lang="en"'}>${rich2(l.text)}</span>${l.en ? `<i lang="en">${H(l.en)}</i>` : ''}` : '';
   };
-  start.onclick = () => { if (src) return play(); wanted = true; start.classList.add('busy'); say(U('Lädt …')); video.load(); load(); };
+  start.onclick = () => { if (!wanted && !gone) return play(); };
   // the browser's own controls would cover the subtitles: they come with the first tap on the picture (which also pauses), and go at the end
-  const touch = e => { if (video.controls || !video.getAttribute('src') || (e.key && e.key !== 'Enter' && e.key !== ' ')) return; e.preventDefault(); video.controls = true; video.pause(); };
+  const touch = e => { if (video.controls || !attached() || (e.key && e.key !== 'Enter' && e.key !== ' ')) return; e.preventDefault(); video.controls = true; video.pause(); };
   video.addEventListener('click', touch); video.addEventListener('keydown', touch);
-  box.querySelector('[data-open-again]').onclick = () => { if (video.getAttribute('src')) video.currentTime = 0; play(); };
+  box.querySelector('[data-open-again]').onclick = () => { if (wanted || gone) return; if (attached()) video.currentTime = 0; play(); };
   box.querySelector('[data-open-next]').onclick = () => { const f = document.querySelector('iframe[data-hero]') || document.querySelector('.gr-hero'); if (f) scrollTo({ top: scrollY + f.getBoundingClientRect().top - topBar() - 6, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); };
   video.addEventListener('timeupdate', step); video.addEventListener('seeked', step);
   video.addEventListener('play', () => { end.hidden = true; });
-  video.addEventListener('ended', () => { if (document.fullscreenElement === video) document.exitFullscreen(); video.webkitExitFullscreen?.(); video.controls = false; end.hidden = false; later = setTimeout(letGo, 600); });
-  if (!navigator.connection?.saveData) load();
+  // Native controls can stay enabled after the first tap. Track playback
+  // separately so that resuming also restores the readable phone caption.
+  video.addEventListener('pause', () => cap.classList.remove('on'));
+  video.addEventListener('playing', () => cap.classList.toggle('on', lines.length > 0));
+  video.addEventListener('ended', () => { stopStarting(); if (document.fullscreenElement === video) document.exitFullscreen(); video.webkitExitFullscreen?.(); video.controls = false; end.hidden = false; later = setTimeout(letGo, 600); });
+  if (!navigator.connection?.saveData) load().catch(() => {}); // A tap retries a failed preload.
   box.pauseOpening = letGo;
-  return () => { gone = true; clearTimeout(later); video.pause(); video.removeAttribute('src'); if (src) URL.revokeObjectURL(src); };
+  return () => { gone = true; stopStarting(); video.pause(); detach(); release(); };
 }
 let heroCleanup = null;
 function mountHero(c) {
@@ -1845,8 +2045,12 @@ function openWerkstatt(n, kind) {
   f.style.cssText = 'display:block;width:100%;height:100%;border:0';
   const send = () => f.contentWindow?.postMessage({ type: 'werkstatt-texts', texts: werkTexts(c) }, location.origin);
   const onMsg = e => { if (e.source !== f.contentWindow || e.origin !== location.origin) return; if (e.data?.type === 'werkstatt-ready') send(); else if (e.data?.type === 'werkstatt-close') close(); };
-  const close = () => { removeEventListener('message', onMsg); d.close(); d.remove(); document.body.style.overflow = scroll; previous?.focus?.(); };
-  addEventListener('message', onMsg); f.addEventListener('load', send);
+  // Once the main film replaces the inline card, an archived scene can
+  // open in this dialog. It still needs the same lines as the inline player.
+  const close = () => { disconnect(); d.close(); d.remove(); document.body.style.overflow = scroll; previous?.focus?.(); };
+  const recorded = W.audio && w === W[W.btn[0]];
+  const disconnect = recorded ? sceneFrameMessages(n, f, close, () => {}) : () => removeEventListener('message', onMsg);
+  if (!recorded) { addEventListener('message', onMsg); f.addEventListener('load', send); }
   d.addEventListener('cancel', e => { e.preventDefault(); close(); });
   d.append(f); document.body.append(d); d.showModal(); document.body.style.overflow = 'hidden'; f.focus();
 }
@@ -1878,15 +2082,35 @@ async function openWatch(n, archived=false) {
     return;
   }
   try { await window.loadWatch(); } catch (e) { if (typeof toast === 'function') toast('Das Video konnte nicht geladen werden. Bitte prüfe die Internetverbindung.'); return; }
-  const art = document.querySelector('.gr-art svg');
-  window.WATCH.open(c, { art: art ? art.outerHTML : '', draw: scene => window.GRAM_ART.draw(K, scene), number: gNo(c.n), onExercises: () => jump('grs-u') });
+  // The narrated title slide uses its original drawing, independently of
+  // the still the learner sees on the page.
+  const art = heroOf(c) ? '' : typeof c.art==='function' ? c.art(K) :
+    c.scene ? window.GRAM_ART.draw(K, c.scene) : ART[c.art]?.() || '';
+  window.WATCH.open(c, { art, draw: scene => window.GRAM_ART.draw(K, scene), number: gNo(c.n), onExercises: () => jump('grs-u') });
 }
 function jump(anchor) {
+  if (cur?.vocab) {
+    if (anchor === 'grs-t') anchor = 'grs-l';
+    if (anchor === 'grs-m') anchor = 'grs-u';
+    if (cur.vocabularyVersion === 2 && anchor?.startsWith('ue-')) {
+      const select = V().querySelector('[data-vexercise]');
+      if (!select) return;
+      const id = anchor.slice(3);
+      if ([...select.options].some(option => option.value === id)) select.value = id;
+      anchor = 'grs-u';
+    }
+  }
   const el = anchor && $(anchor); if (!el) return;
   // chapters that show one training round at a time: switch to the round that holds this exercise first
   const root = el.closest('.gr-ch'), round = el.hidden && root?.querySelector('[data-round-select]');
   if (round) { const i = [...root.querySelectorAll('.gr-ue')].indexOf(el); if (i >= 0) { round.value = String(i); round.onchange?.(); } }
   const sec = el.closest('.gr-sec'); if (sec) sec.classList.remove('closed');
+  if (el.tagName === 'DETAILS') el.open = true;
+  if (cur?.vocab) {
+    el.scrollIntoView?.({block:'start'});
+    activeVocabSection(anchor);
+    return;
+  }
   const go = () => { const y = el.getBoundingClientRect().top + window.scrollY - 118; window.scrollTo(0, Math.max(0, y)); };
   setTimeout(go, 60); setTimeout(go, 500);
 }
@@ -1911,18 +2135,23 @@ async function chapter(n, anchor) {
     prepareC1(CH[n], audio);
   }
   if (helpLang() !== 'de' && HL()?.eligible(CH[n])) { await loadHelp(CH[n], helpLang()); if (!onCh(n) || !CH[n]) return; }
-  if (cur !== CH[n] || !V().querySelector('.gr-ch')) render(CH[n]);
+  if (cur !== CH[n] || !V().querySelector(CH[n].vocabularyVersion === 2 ? '.vw-studio' : '.gr-ch')) render(CH[n], anchor);
   jump(anchor);
   notePlace(n, /^(ue-[\w-]+|grs-[a-z])$/.test(anchor || '') ? anchor : null);
   pull().then(() => { if (cur === CH[n] && onCh(n)) { refreshBadges(); sync(); } });
 }
-function render(c) {
+function render(c, anchor) {
   lessonFilm?.dispose();lessonFilm=null;
   window.C1_VOCAB?.leave();
   cur = c; curView = c;
   const helpOn = !!HL()?.eligible(c), hl = helpOn ? helpLang() : 'de', hmap = hl === 'de' ? null : helpMaps.get(c.n + ':' + hl);
   uiLang = hl;
-  if (c.vocabularyVersion === 2) { renderVocabularyStudio(c); return; }
+  const world = c.vocab && WELTEN[c.n];
+  if (world && new URLSearchParams(location.search).has(world.entry)) {
+    V().innerHTML = `<div class="row"><a class="btn sm" href="./${hashOf(c.n)}">${icn('arrow-left')} Wortliste und Übungen</a></div>${weltCard(c)}`;
+    icons(); return;
+  }
+  if (c.vocabularyVersion === 2) { renderVocabularyStudio(c, anchor); return; }
   if (c.vocab) { renderVocab(c); return; }
   for (const x of c.exercises) if (x.gen) x.items = x.gen();
   if (c.speak && c.speak.gen) c.speak.items = c.speak.gen(); const info = chInfo(c.n), pr = chapterProgress(c);
@@ -1943,7 +2172,7 @@ function render(c) {
      <h1>${H(c.title)}</h1>${ttl}`}<p class="gr-kick">${H(c.kicker)}</p><p class="gr-intro">${rich(v.intro)}</p>
      <div class="gr-prog" id="grprog">${progHTML(pr)}</div>
      <div class="row" style="margin-top:.8rem">${watchBtn(c)}${werkBtn(c)}<button class="btn sm" onclick="GRAM.practice('solo')">${icn('gamepad-2')} ${U('Im Spiel üben')}</button></div></div>
-     ${heroOf(c) ? '' : `<figure class="gr-art">${typeof c.art === 'function' ? c.art(K) : c.scene ? window.GRAM_ART.draw(K,c.scene) : ART[c.art] ? ART[c.art]() : ''}<figcaption><span>${fmt(c.hero)}</span>${sayBtn(c.hero)}</figcaption></figure>`}
+     ${heroOf(c) ? '' : `<figure class="gr-art">${chapterStill(c)}<figcaption><span>${fmt(c.hero)}</span>${sayBtn(c.hero)}</figcaption></figure>`}
    </div>
    <nav class="gr-toc"><a href="#grs-v" data-jump>${icn('lightbulb')} ${U('Verstehen')}</a>${hasExamples?`<a href="#grs-b" data-jump>${icn('quote')} ${U('Beispiele')}</a>`:''}<a href="#grs-u" data-jump>${icn('pencil')} ${U('Üben')}</a>${hasSpeak?`<a href="#grs-s" data-jump>${icn('mic')} ${U('Sprechen')}</a>`:''}${secAllBtn()}</nav>
    <section class="gr-sec" id="grs-v"><h2><span class="gr-sn">1</span>${U('Verstehen')}</h2>${c.film?'<div class="gf-inline" data-film-host></div>':''}${heroOf(c) ? '' : werkCard(c)}${blocks}</section>
@@ -1975,32 +2204,35 @@ function secToggleAll(btn) {
 }
 function progHTML(pr) {
   const p = pct(pr.passed, pr.total);
+  if (cur?.vocab) {
+    const scored = pr.total !== cur.exercises.length ? (pr.total === 1 ? ' gewerteter Übung' : ' gewerteten Übungen') : '';
+    return `<span>${pr.passed} von ${pr.total}${scored} bestanden</span><span class="gr-bar"><i style="width:${p}%"></i></span><span>ab ${Math.round(PASS * 100)} %</span>`;
+  }
   return `${ring(p)}<span>${U('<b>%1 von %2</b> Übungen bestanden', pr.passed, pr.total)}<br>${pr.passed === pr.total ? U('Kapitel geschafft! 🎉') : (acct() ? U('Ergebnisse werden in deinem Konto gespeichert.') : `<a href="#/g/fortschritt">${U('Wo werden meine Ergebnisse gespeichert?')}</a>`)}</span>`;
 }
 
 /* ---------- Wortschatz topics: word cards, dictionary sheet (DE/EN), forms, examples ---------- */
-function renderVocabularyStudio(c) {
+function renderVocabularyStudio(c, anchor) {
   const epoch=lessonEpoch, user=acct()?.id;
   const valid=()=>cur===c && epoch===lessonEpoch && acct()?.id===user && allowed(c.n);
   V().innerHTML='<div class="loading"><div class="spin"></div>Wortwelt wird geöffnet …</div>';
   window.loadVocabulary().then(()=>{
     if(!valid())return;
     window.C1_VOCAB.mount(V(),c,{
+      header:vocabHeader(c),listSummary:listSummary(c),filter:vocabFilter(),onHome:wireVocab,
+      worldCard:weltCard(c),
+      practice:panel => mountC1Practice(c, panel, valid),
       pass:PASS,best:id=>best(c.n,id),toast:t=>typeof toast==='function'&&toast(t),say:t=>talk(t),
       record:a=>{if(valid()){record(a);bestCache=null;}},
-      cards:entries=>{if(valid()&&typeof createVocabularyDeck==='function')return createVocabularyDeck(c,entries)},
-      game:ids=>{
-        if(!valid()||!ids.length)return;
-        const k='gd_gset_solo';let st={};try{st=JSON.parse(localStorage.getItem(k)||'{}')||{}}catch{}
-        Object.assign(st,{src:'gram',id:String(c.n),title:c.title,wordIds:ids,n:Math.min(20,ids.length)});
-        localStorage.setItem(k,JSON.stringify(st));location.hash='#/play/solo';
-      }
+      cards:entries=>{if(valid()&&typeof createVocabularyDeck==='function')return createVocabularyDeck(c,entries)}
     });
+    jump(anchor);
   }).catch(()=>{if(valid())V().innerHTML='<div class="empty"><p>Die Wortwelt konnte nicht geladen werden.</p><button class="btn" onclick="GRAM.refresh()">Erneut versuchen</button></div>'});
 }
-const VPOS = { n: 'Nomen', v: 'Verb', adj: 'Adjektiv', adv: 'Adverb', w: 'Fragewort', intj: 'Gruß', num: 'Zahl', prep: 'Präposition', pron: 'Pronomen', conj: 'Konjunktion' };
+const VPOS = { expr: 'Wendung', n: 'Nomen', v: 'Verb', adj: 'Adjektiv', adv: 'Adverb', w: 'Fragewort', intj: 'Gruß', num: 'Zahl', prep: 'Präposition', pron: 'Pronomen', conj: 'Konjunktion' };
 const vlabel = x => (x.ar ? x.ar + ' ' : '') + x.w;
 function vsub(x) {
+  if (x.formsText !== undefined) return x.formsText;
   if (x.ps === 'n') return x.pf ? 'nur Plural' : x.sg ? 'nur Singular' : x.pl ? (x.pl === x.w ? 'die ' + x.pl + ' (gleich)' : 'die ' + x.pl) : '';
   if (x.ps === 'v') return 'er/sie ' + x.pres[2];
   if (x.ps === 'adj' && x.comp) return x.comp + ' · ' + x.sup;
@@ -2022,20 +2254,9 @@ function vmark(x, sent) {
   let lastWord = -1; toks.forEach((t, k) => { if (/^[A-Za-zÄÖÜäöüß]+$/.test(t)) lastWord = k; });
   return toks.map((t, k) => !/^[A-Za-zÄÖÜäöüß]+$/.test(t) ? H(t) : (f.has(t.toLowerCase()) || (sep && hasVerb && k === lastWord && t === sep)) ? `<mark>${H(t)}</mark>` : H(t)).join('');
 }
-function vcard(c, x) {
-  return `<button class="vk-card ${x.ar && !x.pf ? x.ar : x.pf ? 'die' : 'x'}" data-vw="${H(x.w)}" data-g="${H(x.g)}">
-    <span class="vk-pic">${c.pic ? c.pic(x.w) : ''}</span>
-    <span class="vk-w">${x.ar ? `<span class="vk-ar">${H(x.ar)}</span> ` : ''}${H(vdisp(x))}</span>
-    <span class="vk-pl">${H(vsub(x))}</span><span class="vk-en">${H(x.en.slice(0, 2).join(', '))}</span></button>`;
-}
-let vgroup = '', vview = 'list';
-function vfilter(g) {
-  vgroup = g;
-  document.querySelectorAll('[data-vg]').forEach(b => b.classList.toggle('on', b.dataset.vg === g));
-  document.querySelectorAll('#vkwl .vk-card').forEach(b => { b.hidden = !!g && b.dataset.g !== g; });
-}
 // plural as in a learner's word list: -n, ¨-er, -s, Pl., Sg.
 function plNote(x) {
+  if (x.formsText !== undefined) return '';
   if (x.ps !== 'n') return '';
   if (x.pf) return 'Pl.'; if (x.sg || !x.pl) return 'Sg.'; if (x.pl === x.w) return '-';
   const uml = w => w.replace(/(au|a|o|u)(?=[^aouäöü]*$)/i, m => ({ au: 'äu', a: 'ä', o: 'ö', u: 'ü', Au: 'Äu', A: 'Ä', O: 'Ö', U: 'Ü' })[m] || m);
@@ -2047,39 +2268,129 @@ const VKKEY = 'gd_vknown';
 function known(n) { try { return new Set((JSON.parse(localStorage.getItem(VKKEY) || '{}') || {})[n] || []); } catch (e) { return new Set(); } }
 function setKnown(n, set) { try { const all = JSON.parse(localStorage.getItem(VKKEY) || '{}') || {}; all[n] = [...set]; localStorage.setItem(VKKEY, JSON.stringify(all)); } catch (e) {} }
 const vdisp = x => x.d || (x.refl ? 'sich ' + x.w : x.w);
-function wentry(c, x, kn) {
+function vocabHeader(c) {
+  const cards = practiceLevel(c.n);
+  return `<div class="vocab-meta"><a href="#/v">← Wortschatz</a><span>${H(c.level)} · Thema ${topicNo(c.n)}</span></div>
+   <h1 class="vocab-title">${H(c.title)}</h1>
+   <nav class="vocab-nav" aria-label="Im Thema">
+    <a href="#/v/${c.n}/grs-l" data-vjump="grs-l"${cards?'':' aria-current="location"'}>Wortliste <span>${c.words.length}</span></a>
+    ${cards ? `<a href="#/v/${c.n}/grs-k" data-vjump="grs-k" aria-current="location">Lernkarten</a>` : ''}
+    <a href="#/v/${c.n}/grs-u" data-vjump="grs-u">Übungen <span>${c.exercises.length}</span></a>
+   </nav>`;
+}
+function listSummary(c) {
+  return `<summary><strong>Wortliste</strong><span>${c.words.length} Wörter</span>
+    <span class="vk-disclose"><span>Aufklappen</span><span>Zuklappen</span>${icn('chevron-down')}</span></summary>`;
+}
+function vocabFilter() {
+  return `<label class="vocab-search">${icn('search')}<input type="search" placeholder="Wort suchen · DE / EN" aria-label="Wort auf Deutsch oder Englisch suchen" autocomplete="off" data-vfilter></label><span class="vocab-results" role="status"></span>`;
+}
+// The school header may wrap to several lines. Keep shortcuts just below it.
+let headerObserver;
+function sizeVocabNav() {
+  const header = document.querySelector('body > header');
+  if (!header || headerObserver) return;
+  const resize = () => document.documentElement.style.setProperty('--vocab-header', header.offsetHeight + 'px');
+  resize();
+  if (window.ResizeObserver) {
+    headerObserver = new ResizeObserver(resize);
+    headerObserver.observe(header);
+  }
+}
+function activeVocabSection(section) {
+  if (!cur?.vocab) return;
+  const nav = V().querySelector('.vocab-nav'), exercises = $('grs-u');
+  if (!nav || !exercises) return;
+  const cards = $('grs-k'), list = $('grs-l');
+  if (!section) {
+    const top = nav.getBoundingClientRect().bottom, bounds = exercises.getBoundingClientRect();
+    if (list.getBoundingClientRect().top >= top - 1 && bounds.bottom <= window.innerHeight) return;
+    const atEnd = window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+    // Changing rounds can shift the focused exercise down as the page shrinks.
+    const margin = exercises.contains(document.activeElement) ? Math.max(24, (window.innerHeight - top) / 3) : 24;
+    if (atEnd || bounds.top <= top + margin) section = 'grs-u';
+    else section = cards && (!list.open || cards.getBoundingClientRect().top <= top + 24) ? 'grs-k' : 'grs-l';
+  }
+  const current = section === 'grs-l' ? nav.firstElementChild : section === 'grs-k' ? nav.querySelector('[data-vjump="grs-k"]') : nav.lastElementChild;
+  if (!current.hasAttribute('aria-current')) {
+    nav.querySelector('[aria-current]')?.removeAttribute('aria-current');
+    current.setAttribute('aria-current', 'location');
+  }
+}
+function wireVocab() {
+  sizeVocabNav();
+  const root = V().querySelector('.vocab-chapter'), field = root.querySelector('[data-vfilter]');
+  const list = root.querySelector('#grs-l');
+  list.ontoggle = () => {
+    if (!list.isConnected || !cur?.vocab) return;
+    if (list.open) activeVocabSection('grs-l');
+    else {
+      activeVocabSection();
+      if (location.hash === hashOf(cur.n) + '/grs-l') history.replaceState(history.state, '', hashOf(cur.n));
+    }
+  };
+  // C1 restores focus here when its full-screen round closes.
+  root.querySelector('#grs-u').onfocus = () => activeVocabSection('grs-u');
+  const normalize = text => text.toLocaleLowerCase('de').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss');
+  const entries = [...root.querySelectorAll('.vk-we')].map(el => [el, normalize(el.querySelector('.vk-wt').textContent + ' ' + el.dataset.search)]);
+  field.oninput = () => {
+    activeVocabSection('grs-l');
+    const q = normalize(field.value.trim());
+    let count = 0;
+    for (const [el, text] of entries) {
+      el.hidden = !text.includes(q);
+      if (!el.hidden) count++;
+    }
+    root.querySelectorAll('.vk-wr,.vk-wg').forEach(el => el.hidden = !el.querySelector('.vk-we:not([hidden])'));
+    root.querySelector('.vocab-results').textContent = q ? (count ? count + ' Treffer' : 'Keine Treffer') : '';
+  };
+  icons();
+}
+function wentry(x, kn) {
   const pn = plNote(x), cls = x.ar && !x.pf ? x.ar : x.pf ? 'die' : 'x';
-  return `<span class="vk-we ${cls}${kn.has(x.w) ? ' known' : ''}" data-vw="${H(x.w)}"><button class="vk-mk" data-mk="${H(x.w)}" title="Kenne ich – markieren" aria-label="${H(x.w)} markieren">${icn('check')}</button><span class="vk-wt">${x.ar ? `<span class="vk-ar">${H(x.ar)}</span> ` : ''}<b>${H(vdisp(x))}</b>${pn ? `<span class="vk-pn">, ${H(pn)}</span>` : ''}</span></span>`;
+  return `<span class="vk-we ${cls}${kn.has(x.w) ? ' known' : ''}" data-vw="${H(x.w)}" data-search="${H([x.w, x.pl, ...x.en].join(' '))}">
+    <button type="button" class="vk-mk" data-mk="${H(x.w)}" title="Kenne ich" aria-label="${H(x.w)} kenne ich" aria-pressed="${kn.has(x.w)}"><span>${icn('check')}</span></button>
+    <button type="button" class="vk-open"><span class="vk-wt">${x.ar ? `<span class="vk-ar">${H(x.ar)}</span> ` : ''}<b>${H(vdisp(x))}</b>${pn ? `<span class="vk-pn">, ${H(pn)}</span>` : ''}</span><span lang="en">${H(x.en.slice(0,2).join(' · '))}</span></button>
+  </span>`;
 }
 function wordList(c) {
   const kn = known(c.n), byW = Object.fromEntries(c.words.map(x => [x.w, x]));
-  if (vview === 'cards') {
-    const groups = [...new Set(c.words.map(x => x.g))];
-    return `<div class="gr-filter vk-fil"><button class="gr-chip${vgroup ? '' : ' on'}" data-vg="">Alle</button>${groups.map(g => `<button class="gr-chip${vgroup === g ? ' on' : ''}" data-vg="${H(g)}">${H(g)}</button>`).join('')}</div>
-      <div class="vk-grid">${c.words.map(x => vcard(c, x).replace('<button class="vk-card', `<button${vgroup && x.g !== vgroup ? ' hidden' : ''} class="vk-card`)).join('')}</div>`;
-  }
-  return `<div class="vk-wl">${c.wordlist.map(g => `<div class="vk-wg"><h4>${H(g.h)}</h4><div class="vk-wrows">${g.rows.map(r => `<div class="vk-wr${r.length > 1 ? ' pair' : ''}">${r.map(w => (w = byW[w] ? w : w.replace(/^(der|die|das|sich) /, ''), byW[w] ? wentry(c, byW[w], kn) : '')).join('')}</div>`).join('')}</div>
-    ${g.box ? `<div class="vk-box">${g.box.map(t => `<p><span>${t.replace(/\{b:([^}]*)\}/g, '<b>$1</b>')}</span>${sayBtn(t.replace(/\{b:([^}]*)\}/g, '$1'))}</p>`).join('')}</div>` : ''}</div>`).join('')}</div>`;
+  return c.wordlist.map(g => `<div class="vk-wg"><h3>${H(g.h)}</h3>${g.rows.map(r => `<div class="vk-wr${r.length > 1 ? ' pair' : ''}">${r.map(w => {
+    const x = byW[w] || byW[w.replace(/^(der|die|das|sich) /, '')];
+    return x ? wentry(x, kn) : '';
+  }).join('')}</div>`).join('')}</div>`).join('');
 }
 function markBar(c) {
   const kn = known(c.n), n = c.words.filter(x => kn.has(x.w)).length;
-  return `<span>${icn('highlighter')} <b>${n}</b> von ${c.words.length} Wörtern markiert</span><span class="spacer"></span>
-    <button class="btn sm primary" data-lk="1">${icn('layers')} ${c.words.length - n} unbekannte Wörter als Lernkarten</button>`;
+  return `<span><b>${n}</b> von ${c.words.length} bekannt</span>
+    <button class="btn sm" data-lk="1"${n === c.words.length ? ' disabled' : ''}>${icn('layers')} Unbekannte als Lernkarten (${c.words.length - n})</button>`;
 }
 // selecting words for flashcards
 let vsel = new Set(), vselOn = false;
 function selBar(c) {
-  if (!vselOn) return `<button class="btn sm" data-vs="1">${icn('square-check')} Wörter für Lernkarten auswählen</button>`;
+  if (!vselOn) return `<button class="btn sm" data-vs="1">${icn('square-check')} Lernkarten auswählen</button>`;
   return `<span class="vk-seln"><b>${vsel.size}</b> ${vsel.size === 1 ? 'Wort' : 'Wörter'} ausgewählt</span><button class="btn sm" data-vsa="1">Alle</button><button class="btn sm" data-vsn="1">Keine</button>
     <button class="btn sm primary" data-vsc="1"${vsel.size ? '' : ' disabled'}>${icn('layers')} Als Lernkarten</button><button class="btn sm" data-vs="0">Fertig</button>`;
 }
 function selPaint() {
-  document.querySelectorAll('#vkwl [data-vw]').forEach(el => el.classList.toggle('picked', vsel.has(el.dataset.vw)));
+  document.querySelectorAll('#vkwl [data-vw]').forEach(el => {
+    const selected = vsel.has(el.dataset.vw), button = el.querySelector('.vk-open');
+    el.classList.toggle('picked', selected);
+    if (vselOn) button.setAttribute('aria-pressed', String(selected));
+    else button.removeAttribute('aria-pressed');
+  });
   const wl = $('vkwl'); if (wl) wl.classList.toggle('selmode', vselOn);
-  const b = $('vksel'); if (b) { b.innerHTML = selBar(cur); b.classList.toggle('on', vselOn); }
+  const bar = $('vksel');
+  if (bar) {
+    const focused = bar.contains(document.activeElement) && document.activeElement;
+    bar.innerHTML = selBar(cur);
+    bar.classList.toggle('on', vselOn);
+    if (focused) bar.querySelector(focused.hasAttribute('data-vsn') ? '[data-vsn]' : 'button')?.focus({preventScroll:true});
+  }
   icons();
 }
 async function deckFrom(c, words, label) {
+  if (c.practiceEntries) return createVocabularyDeck(c, b2Cards(c, words));
   if(typeof requireFeature==='function'&&!requireFeature('cards'))return;
   const user=acct()?.id, hash=location.hash;
   try{if(typeof ensureCore==='function')await ensureCore()}catch{if(typeof toast==='function')toast('Wörterbuch konnte nicht geladen werden. Bitte erneut versuchen.');return}
@@ -2105,76 +2416,297 @@ function vocabClick(t) {
   const vs = t.closest('[data-vs]'); if (vs) { vselOn = vs.dataset.vs === '1'; if (!vselOn) vsel.clear(); selPaint(); return true; }
   const vsa = t.closest('[data-vsa]'); if (vsa) { document.querySelectorAll('#vkwl [data-vw]').forEach(el => { if (!el.hidden) vsel.add(el.dataset.vw); }); selPaint(); return true; }
   const vsn = t.closest('[data-vsn]'); if (vsn) { vsel.clear(); selPaint(); return true; }
-  const vsc = t.closest('[data-vsc]'); if (vsc) { if (vsel.size) { const ws = [...vsel]; vsel.clear(); vselOn = false; deckFrom(cur, ws, 'Auswahl'); } return true; }
+  const vsc = t.closest('[data-vsc]'); if (vsc) { if (vsel.size) { const ws = [...vsel]; vsel.clear(); vselOn = false; selPaint(); deckFrom(cur, ws, 'Auswahl'); } return true; }
   const mk = t.closest('[data-mk]');
   if (mk) { const n = cur.n, kn = known(n), w = mk.dataset.mk; kn.has(w) ? kn.delete(w) : kn.add(w); setKnown(n, kn);
-    mk.closest('.vk-we').classList.toggle('known', kn.has(w)); const bar = $('vkbar'); if (bar) { bar.innerHTML = markBar(cur); icons(); } return true; }
+    document.querySelectorAll('#vkwl [data-mk]').forEach(button => {
+      if (button.dataset.mk !== w) return;
+      button.setAttribute('aria-pressed', String(kn.has(w)));
+      button.closest('.vk-we').classList.toggle('known', kn.has(w));
+    });
+    const bar = $('vkbar'); if (bar) { bar.innerHTML = markBar(cur); icons(); } return true; }
   const lk = t.closest('[data-lk]'); if (lk) { toCards(cur); return true; }
   const pw = vselOn && t.closest('#vkwl [data-vw]'); if (pw) { const w = pw.dataset.vw; vsel.has(w) ? vsel.delete(w) : vsel.add(w); selPaint(); return true; }
-  const vv = t.closest('[data-vv]'); if (vv) { vview = vv.dataset.vv; document.querySelectorAll('[data-vv]').forEach(b => b.classList.toggle('on', b === vv)); $('vkwl').innerHTML = wordList(cur); selPaint(); return true; }
   return false;
 }
-/* A topic's world: a street to walk through, where its words are acted out (grammatik/seedorf/). It opens over the whole
-   screen from a card at the top of the topic; the list, the tips and the exercises below stay as they are. Its words,
-   voices and people come with the topic's private files (film-audio route, the lesson's own rule), like a scene's lines. */
+/* Interactive worlds open over the whole screen from their chapters or dedicated links. */
 const WELTEN = {
-  201: { src: 'grammatik/seedorf/index.html?v=4029b2b2', bild: 'assets/seedorf/karte.webp', title: 'Willkommen in Seedorf',
-    text: ['Gehen Sie durch ein Dorf in Bayern und tippen Sie auf Menschen und Dinge: Alle 50 Wörter passieren vor Ihren Augen, mit Ton. Danach zünden Sie mit zehn Spielen die Laternen für das Dorffest an.',
-      'Walk through a village in Bavaria and tap people and things: all 50 words happen in front of you, with sound. Then ten games light the lanterns for the village party.'],
-    btn: ['Ins Dorf gehen', 'Enter the village'], note: ['Beim ersten Mal lädt das Dorf viele Bilder. Am besten geht das im WLAN.', 'The first visit loads many pictures, so Wi-Fi is best.'] },
+  201: { entry: 'seedorf', src: 'grammatik/seedorf/index.html?v=4029b2b2', bild: 'assets/seedorf/karte.webp', title: 'Willkommen in Seedorf',
+    text: ['Entdecken Sie im Dorf 50 Wörter mit Ton und üben Sie in zehn Spielen.', 'Explore 50 words with audio in the village and practise in ten games.'],
+    btn: ['Ins Dorf gehen', 'Enter the village'], note: ['Beim ersten Besuch empfehlen wir WLAN.', 'Wi-Fi is best for your first visit.'] },
+  261: { entry: 'haus-linde', preview: 'assets/haus-linde-preview.jpg', grantPath: '/worlds/alltag', title: 'Alltag im Haus Linde',
+    text: ['Entdecken Sie 85 Wörter an 13 Orten und lösen Sie den Fall in zehn Spielen.', 'Explore 85 words in 13 locations and solve the case in ten games.'],
+    btn: ['Haus Linde betreten', 'Enter Haus Linde'] },
 };
-const weltCard = c => { const w = WELTEN[c.n], i = en() ? 1 : 0; return !w ? '' : `<section class="gr-welt" aria-label="${H(w.title)}"${i ? ' lang="en"' : ''}>
-    <button type="button" class="gr-welt-pic" data-welt="${c.n}" tabindex="-1" aria-hidden="true"><img src="${w.bild}" alt="" width="1200" height="600" decoding="async"></button>
-    <div class="gr-welt-txt"><h2 lang="de">${H(w.title)}</h2><p>${H(w.text[i])}</p><button type="button" class="btn primary" data-welt="${c.n}">${icn('play')} ${H(w.btn[i])}</button><small>${H(w.note[i])}</small></div></section>`; };
-function openWelt(n) {
+const weltCard = c => { const w = WELTEN[c.n], i = en() ? 1 : 0, picture = w?.bild || w?.preview; return !w ? '' : `<section class="gr-welt" aria-label="${H(w.title)}"${i ? ' lang="en"' : ''}>
+    ${picture ? `<button type="button" class="gr-welt-pic" data-welt="${c.n}" tabindex="-1" aria-hidden="true"><img src="${picture}" alt="" width="1200" height="600" decoding="async"></button>` : ''}
+    <div class="gr-welt-txt"><h2 lang="de">${H(w.title)}</h2><p>${H(w.text[i])}</p><button type="button" class="btn primary" data-welt="${c.n}">${icn('play')} ${H(w.btn[i])}</button>${w.note ? `<small>${H(w.note[i])}</small>` : ''}${w.grantPath ? '<p role="status" data-welt-status></p>' : ''}</div></section>`; };
+async function openWelt(n) {
   const w = WELTEN[n]; if (!w || !cur || cur.n !== n || document.querySelector('dialog[data-welt-frame]')) return;
-  const previous = document.activeElement, scroll = document.body.style.overflow;
+  const chapter = cur, previous = document.activeElement, scroll = document.body.style.overflow;
+  let src = w.src;
+  if (w.grantPath) {
+    const button = V().querySelector(`button[data-welt="${n}"]`);
+    const status = V().querySelector('[data-welt-status]');
+    if (!button || !status || button.disabled) return;
+    button.disabled = true;
+    status.textContent = en() ? 'Opening Haus Linde …' : 'Haus Linde wird geöffnet …';
+    try {
+      const worker = new URL(APP_CONFIG.workerUrl);
+      const response = await fetch(new URL(w.grantPath, worker), {
+        credentials: 'omit', cache: 'no-store',
+      });
+      if (!response.ok) throw Error('Unavailable');
+      const url = new URL((await response.json()).url);
+      if (url.origin !== worker.origin || !url.pathname.startsWith(w.grantPath + '/')) throw Error('Invalid world URL');
+      src = url.href;
+    } catch {
+      status.textContent = en() ? 'Haus Linde could not be opened. Please try again.' : 'Haus Linde konnte nicht geöffnet werden. Bitte versuchen Sie es erneut.';
+      return;
+    } finally {
+      button.disabled = false;
+    }
+    if (cur !== chapter || !status.isConnected || document.querySelector('dialog[data-welt-frame]')) return;
+    status.textContent = '';
+  }
   const d = document.createElement('dialog'); d.dataset.weltFrame = n; d.setAttribute('aria-label', w.title);
   d.style.cssText = 'position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#a9c8dd';
-  const f = document.createElement('iframe'); f.title = w.title; f.src = w.src; f.allow = 'autoplay; fullscreen'; f.style.cssText = 'display:block;width:100%;height:100%;border:0';
+  const f = document.createElement('iframe'); f.title = w.title; f.src = src; f.allow = 'autoplay; fullscreen'; f.style.cssText = 'display:block;width:100%;height:100%;border:0';
   // going back in the browser leaves the world too, never the page behind it
   const close = () => { removeEventListener('hashchange', close); off(); if (d.open) d.close(); d.remove(); document.body.style.overflow = scroll; previous?.focus?.({ preventScroll: true }); };
   // a list that did not come is forgotten, so the frame's next question asks the Worker again
   const ask = e => { if (e.source === f.contentWindow && e.data?.type === 'werkstatt-ready') filmAudio(n).then(l => { if (!l) filmAudioLists.delete(n); }); };
   addEventListener('message', ask); const unhook = sceneFrameMessages(n, f, close), off = () => { removeEventListener('message', ask); unhook(); };
   addEventListener('hashchange', close); d.addEventListener('cancel', e => { e.preventDefault(); close(); });
+  if (w.grantPath) {
+    const bar = document.createElement('header');
+    bar.style.cssText = 'height:44px;display:flex;align-items:center;justify-content:flex-end;padding:0 .5rem;background:var(--card)';
+    const exit = document.createElement('button');
+    exit.type = 'button'; exit.className = 'btn sm'; exit.textContent = en() ? 'Close' : 'Schließen';
+    exit.addEventListener('click', close); bar.append(exit); d.append(bar);
+    f.style.height = 'calc(100% - 44px)';
+    f.referrerPolicy = 'no-referrer';
+  }
   d.append(f); document.body.append(d); d.showModal(); document.body.style.overflow = 'hidden'; f.focus();
+}
+// New B2 topics are constructed from the learner's Wortlabor set. The full
+// headword is the key, so variants such as der/die Angeklagte stay separate.
+function b2Audio(key) { return 'grammatik/wortlabor/b2/audio/' + key[0] + '/' + key + '.mp3'; }
+function b2Topic(topic) {
+  const {id:n, title, words:items, intro, hero, tips, kicker} = topic;
+  const unmark = s => s.replace(/[\[\]]/g, '');
+  const phrase = w => w.pair.slice(0, 2).join(' ');
+  const group = w => w.group || w.section;
+  const words = items.map(w => ({
+    w:w.h, d:w.ar ? w.w : w.h, ar:w.ar, ps:w.ps, formsText:w.forms, en:[w.en],
+    note:w.note, au:b2Audio(w.clips[0]), ex:[[phrase(w), w.pair[2]], [unmark(w.talk[2]), w.talk[3]]]
+  }));
+  const wordlist = [...new Set(items.map(group))].map(h => {
+    const subset = items.filter(w => group(w) === h);
+    return {h, rows:subset.map(w => [w.h]), box:subset.slice(0, 2).map(w => w.talk[2].replace(/\[([^\]]+)\]/g, '{b:$1}'))};
+  });
+  const draw = (arr, count = 6) => shuffle(arr).slice(0, count);
+  // Match only unique left/right strings, avoiding related terms in the same round.
+  const distinct = (left, right) => {
+    const seen = new Set(), group = [];
+    for (const w of shuffle(items)) {
+      const l = left(w), r = right(w);
+      if (seen.has(l) || seen.has(r) || group.some(v => w.avoid?.includes(items.indexOf(v)))) continue;
+      seen.add(l); seen.add(r); group.push(w);
+      if (group.length === 6) break;
+    }
+    return group.map(w => ({l:left(w), r:right(w)}));
+  };
+  const gap = s => s.replace(/\[([^\]]+)\]/g, '[[$1]]');
+  const answers = w => [...new Set(items.filter(v => v.en === w.en).flatMap(v => [v.h, ...(v.accepted || [])]))];
+  const exercises = [
+    {id:'1', type:'match', title:'Was bedeutet das?', instr:'Ordnen Sie den deutschen Ausdrücken die englischen Bedeutungen zu.',
+      gen:() => distinct(w => w.h, w => w.en)},
+    {id:'2', type:'match', title:'Wortverbindungen', instr:'Welche Wortgruppe passt zur englischen Übersetzung?',
+      gen:() => distinct(phrase, w => w.pair[2])},
+    {id:'3', type:'fill', title:'Die richtige Form', instr:'Ergänzen Sie den Ausdruck in der passenden Form. Achten Sie auf getrennte Verbteile.',
+      gen:() => draw(items.filter(w => w.ps === 'v')).map(w => '(' + w.h + ') ' + gap(w.story[0]))},
+    {id:'4', type:'choice', title:'Zwischen den Zeilen', instr:'Lesen Sie den kurzen Text und wählen Sie die passende Antwort.',
+      gen:() => draw(items.filter(w => !/[()]/.test(w.story.slice(2).join('')))).map(w => unmark(w.story[0]) + ' ' + w.story[1] + ' ((' + w.story.slice(2).join('|') + '))')},
+    {id:'5', type:'fill', title:'Im Gespräch', instr:'Ergänzen Sie die Antwort. Die englische Bedeutung steht in Klammern.',
+      gen:() => draw(items).map(w => '(' + w.en.replace(/[()]/g, '') + ') ' + w.talk[0] + '\n' + gap(w.talk[2]))},
+    {id:'6', type:'type', title:'Auf Deutsch, bitte!', instr:'Schreiben Sie den deutschen Ausdruck aus der Liste. Ergänzen Sie bei Nomen den Artikel, wenn er angegeben ist.',
+      gen:() => draw(items).map(w => ({q:'[' + w.en + ']', pre:'', end:'', ok:answers(w)}))},
+    {id:'m1', more:true, type:'choice', title:'Was passt zur Szene?', instr:'Lesen Sie den Hinweis zum Foto. Wählen Sie den passenden Ausdruck.',
+      gen:() => draw(items).map(w => {
+        const other = draw(items.filter((v,i) => v !== w && !w.avoid?.includes(i)), 2);
+        return '{p:' + w.h + '|' + w.en + '} ' + w.tip + ' ((' + [w,...other].map(v => v.h).join('|') + '))';
+      })},
+    {id:'m2', more:true, type:'match', title:'Mit eigenen Worten', instr:'Ordnen Sie jedem Ausdruck die passende Erklärung aus der Fotoszene zu.',
+      gen:() => distinct(w => w.h, w => w.note)},
+    {id:'m3', more:true, type:'fill', title:'Den Kontext nutzen', instr:'Ergänzen Sie den passenden Ausdruck in der richtigen Form.',
+      gen:() => draw(items.filter(w => w.ps !== 'v')).map(w => '(' + w.en.replace(/[()]/g, '') + ') ' + gap(w.story[0]))},
+    {id:'m4', more:true, type:'type', title:'Den Ausdruck vervollständigen', instr:'Schreiben Sie nur den fehlenden zweiten Teil der Wortverbindung.',
+      gen:() => draw(items).map(w => ({q:'[' + w.pair[2] + ']', pre:w.pair[0], end:'', ok:[w.pair[1]]}))}
+  ];
+  const speak = {intro:'Antworten Sie laut auf die Frage. Verwenden Sie den angegebenen Ausdruck und vergleichen Sie dann mit dem Vorschlag.',
+    gen:() => draw(items, 8).map(w => ({cue:[['n','message-circle',w.talk[0]],['arr'],['d','mic',w.h]], say:unmark(w.talk[2])}))};
+  return {n, level:'B2', group:'Wortschatz B2', vocab:true, title, kicker, intro, hero, tips, words, wordlist,
+    practiceEntries:items, exercises, speak, understand:[], examples:[]};
+}
+function b2Cards(c, keys) {
+  const wanted = new Set(keys);
+  return c.practiceEntries.filter(w => wanted.has(w.h)).map(w => ({
+    version:2, b2:true, id:c.n + '-' + w.clips[0], display:w.h, term:w.ar ? w.w : w.h, article:w.ar, pos:w.ps,
+    variants:w.accepted, en:[w.en], forms:w.forms ? [w.forms] : [], photo:w.photo, by:w.by, audio:w.clips[0],
+    examples:[{de:w.talk[2].replace(/[\[\]]/g,''), en:w.talk[3]}]
+  }));
+}
+function b2Sheet(c, k) {
+  const list = c.practiceEntries, w = list[k];
+  const link = i => {
+    const name = list[(k + i + list.length) % list.length].h;
+    return `<button class="btn sm" data-word="${H(name)}" onclick="GRAM.voc.open(${c.n},this.dataset.word)">${i < 0 ? icn('arrow-left') : ''}${H(name)}${i > 0 ? icn('arrow-right') : ''}</button>`;
+  };
+  const play = (j, label) => `<button class="gr-say sm" aria-label="${H(label)}" onclick="GRAM.voc.b2Play(${c.n},${k},${j},this)">${icn('volume-2')}</button>`;
+  const line = (s, en, j) => `<div class="vk-exr"><div class="de"><span>${H(s).replace(/\[([^\]]+)\]/g,'<mark>$1</mark>')}</span>${play(j,'Anhören')}</div><div class="en" lang="en">${H(en)}</div></div>`;
+  openSheet(`<div class="vk-sh" style="overflow-wrap:anywhere">
+    <div class="vk-shw ${H(w.ar || 'x')}" style="padding-right:2.6rem"><b>${H(w.h)}</b> ${play(0,'Aussprache anhören')}</div>
+    <div class="vk-meta">${H(VPOS[w.ps])} · ${H(w.group || w.section)}</div>
+    ${w.forms ? `<div class="vk-fm">${H(w.forms)}</div>` : ''}
+    <div class="vk-tr"><span class="lab">EN</span><b lang="en">${H(w.en)}</b></div>
+    <img src="grammatik/wortlabor/b2/photos/${Number(w.photo)}.jpeg" alt="${H(w.tip)}" style="width:100%;max-height:225px;object-fit:contain;border-radius:12px">
+    <p class="vk-note">${play(4,'Erklärung anhören')}<span>${H(w.note)}</span></p>
+    <div class="vk-exs">${line(w.pair.slice(0,2).join(' '),w.pair[2],1)}${line(w.talk[0],w.talk[1],2)}${line(w.talk[2],w.talk[3],3)}</div>
+    <div class="vk-shf">${link(-1)}${link(1)}<button class="btn sm primary" onclick="closeSheet()">Fertig</button></div>
+    <p class="vk-cred">Foto von <a href="https://www.pexels.com/photo/${Number(w.photo)}/" target="_blank" rel="noopener">${H(w.by)} · Pexels</a> · Stimme von Piper (Thorsten)</p>
+  </div>`);
+  icons();
+}
+
+// Only the authorised chapter supplies the headwords. The player has its own
+// local completion history and never records a grade in the main course.
+const practiceLevel = n => n >= 201 && n <= 216 ? 'a1' : n >= 221 && n <= 233 ? 'a2' : n >= 241 && n <= 250 ? 'b1' : n >= 261 && n <= 273 ? 'c1' : b2Practice(n) ? 'b2' : '';
+function c1PracticeAnswers(source, h) {
+  const answers = new Set(source.variants || []);
+  if (source.article === 'der/die') answers.add('die ' + source.term.split(' / ').pop());
+  if (h.includes('trinken/saufen')) ['trinken wie ein Loch','saufen wie ein Loch'].forEach(x=>answers.add(x));
+  if (h.includes('gelb/grün')) ['gelb vor Neid werden','grün vor Neid werden'].forEach(x=>answers.add(x));
+  if (h.includes('π')) ['die Kreiszahl Pi','die Kreiszahl'].forEach(x=>answers.add(x));
+  const expanded = text => text.replaceAll('jmdn.', 'jemanden').replaceAll('jmdm.', 'jemandem')
+    .replaceAll('jmds.', 'jemandes').replaceAll('jmd.', 'jemand').replaceAll('etw.', 'etwas')
+    .replaceAll('Etw.', 'Etwas').replace(/\s*\/\s*/g, ' oder ');
+  if (h.includes('etw.') || h.toLowerCase().includes('jmd')) {
+    answers.add(expanded(h));
+    for (const label of ['etw.', 'jmdn.']) {
+      const variant = h.replace(/etw\. ?\/ ?jmdn\./, label);
+      answers.add(variant); answers.add(expanded(variant));
+    }
+    if (source.pos === 'verb') answers.add(h.replace(/^(?:etw\.\s*\/\s*jmdn\.|etw\.|jmdn\.|jmdm\.)\s+/i, ''));
+  }
+  answers.delete(h);
+  return [...answers];
+}
+async function mountC1Practice(c, panel, valid) {
+  // Only the approved live chapter supplies headwords, articles and progress keys.
+  if (!panel || !valid() || practiceLevel(c.n) !== 'c1') return;
+  const version = '747d0bbf9bf8';
+  const current = () => valid() && panel.isConnected && V().contains(panel);
+  try {
+    const res = await fetch('grammatik/wortlabor/c1/sets/' + c.n + '.json?v=' + version);
+    if (!res.ok) throw Error('Missing C1 practice');
+    const data = await res.json();
+    const keys = JSON.stringify(c.words.map(w => [w.id, w.term, w.article]));
+    const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(keys));
+    const hash = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2,'0')).join('');
+    if (!current()) return;
+    if (data.fingerprint !== hash || data.words.length !== c.words.length) throw Error('Chapter changed');
+    const identity = {};
+    const words = c.words.map((source, i) => {
+      const {avoid, ...activity} = data.words[i];
+      const dual = source.article === 'der/die';
+      const ar = dual ? 'der' : source.article || (activity.ps === 'n' ? 'die' : '');
+      const h = ((ar ? ar + ' ' : '') + (dual ? source.term.split(' / ')[0] : source.term)).trim();
+      identity[c.n + '-' + i] = {key:source.id, answers:c1PracticeAnswers(source, h), avoid};
+      return {...activity, w:source.term, ar, h};
+    });
+    const chapter = {id:c.n, title:c.title, words};
+    const frame = document.createElement('iframe');
+    frame.id = 'vk-practice';
+    frame.title = 'Wortschatz üben · ' + c.title;
+    frame.allow = "microphone 'self'";
+    frame.style.cssText = 'display:block;width:100%;height:645px;border:0';
+    frame.practice = {
+      viewer: acct()?.id || 'guest', chapter, identity,
+      valid: () => frame.isConnected && valid() && V().querySelector('#vk-practice') === frame
+    };
+    frame.src = 'grammatik/wortlabor/c1/index.html?v=' + version;
+    panel.append(frame);
+  } catch {
+    if (!current()) return;
+    const retry = document.createElement('button');
+    retry.className = 'vw-button vw-secondary';
+    retry.textContent = 'Übungen erneut laden';
+    retry.onclick = () => { retry.remove(); mountC1Practice(c, panel, valid); };
+    panel.append(retry);
+  }
+}
+function mountPractice(c) {
+  const frame = V().querySelector('#vk-practice');
+  if (!frame || !practiceLevel(c.n) || practiceLevel(c.n) === 'c1') return;
+  frame.practice = {
+    id:c.n, title:c.title, viewer:acct()?.id || 'guest',
+    entries:c.practiceEntries,
+    words:c.words.map(({w,ps,ar}) => ({w,ps,ar:ar || ''}))
+  };
+  frame.addEventListener('practice-ready', () => {
+    if (cur !== c || !frame.isConnected) return;
+    V().querySelectorAll('[data-practice-image]').forEach(el => {
+      const i = Number(el.dataset.practiceImage);
+      if (c.words[i]) el.innerHTML = frame.drawWord(i);
+    });
+  });
+  frame.src = 'grammatik/wortlabor/' + practiceLevel(c.n) + '/index.html?v=' + (c.practiceEntries ? b2PracticeVersion : 'f3e0052504e2');
+}
+function practiceImage(c, word) {
+  const i = c?.words?.findIndex(w => w.w === word) ?? -1;
+  const frame = V().querySelector('#vk-practice');
+  // The chapter HTML is assembled before its iframe is attached.
+  const entry = c?.practiceEntries?.[i];
+  if (entry) return `<img src="grammatik/wortlabor/b2/photos/${Number(entry.photo)}.jpeg" alt="${H(entry.tip)}" decoding="async">`;
+  if (i < 0 || !frame) return c?.pic?.(word) || '';
+  return frame.drawWord ? frame.drawWord(i) : `<span data-practice-image="${i}">${c.pic?.(word) || ''}</span>`;
 }
 function renderVocab(c) {
   vsel = new Set(); vselOn = false;
   for (const x of c.exercises) if (x.gen) x.items = x.gen();
   if (c.speak && c.speak.gen) c.speak.items = c.speak.gen();
-  const pr = chapterProgress(c), main = c.exercises.filter(x => !x.more), more = c.exercises.filter(x => x.more);
-  V().innerHTML = `<div class="row" style="margin-bottom:.6rem"><a class="btn sm" href="#/v">${icn('arrow-left')} Wortschatz</a></div>
-  <article lang="de" class="gr-ch vk">
-   <div class="gr-hero"><div>
-     <div class="vk-chh"><span class="vk-chn">${topicNo(c.n)}</span><div><p class="gr-eyebrow">Wortschatz ${H(c.level)} · Thema ${topicNo(c.n)} · <span class="gr-lv ${c.level}">${c.level}</span></p><h1>${H(c.title)}</h1></div></div>
-     <p class="gr-kick">${H(c.kicker)}</p><p class="gr-intro">${rich(c.intro)}</p>
-     <div class="gr-prog" id="grprog">${progHTML(pr)}</div>
-     <div class="row" style="margin-top:.8rem"><button class="btn sm" onclick="GRAM.practice('solo')">${icn('gamepad-2')} Im Spiel üben</button></div></div>
-     <figure class="gr-art">${typeof c.art === 'function' ? c.art(K) : ''}<figcaption><span>${fmt(c.hero)}</span>${sayBtn(c.hero)}</figcaption></figure>
-   </div>
+  const pr = chapterProgress(c);
+  V().innerHTML = `<article lang="de" class="gr-ch vk vocab-chapter${c.practiceEntries ? ' vk-b2' : ''}">
+   ${vocabHeader(c)}
    ${weltCard(c)}
-   <nav class="gr-toc"><a href="#grs-l" data-jump>${icn('list')} Wortliste</a><a href="#grs-t" data-jump>${icn('lightbulb')} Tipps</a><a href="#grs-u" data-jump>${icn('pencil')} Übungen</a><a href="#grs-m" data-jump>${icn('plus')} Mehr üben</a><a href="#grs-s" data-jump>${icn('mic')} Sprechen</a>${secAllBtn()}</nav>
-   <section class="gr-sec" id="grs-l"><h2><span class="gr-sn">1</span>Wortliste <small class="vk-n">${c.words.length} Wörter</small></h2>
-     <div class="vk-lhead"><p class="sub">Tippen Sie auf ein Wort: Übersetzung, Formen, Aussprache und Beispielsätze. Mit ${icn('check')} markieren Sie Wörter, die Sie schon kennen. Mit „Wörter auswählen“ machen Sie aus beliebigen Wörtern schnell Lernkarten.</p>
-       <div class="vk-viewsw"><button data-vv="list" class="${vview === 'list' ? 'on' : ''}">${icn('list')} Liste</button><button data-vv="cards" class="${vview === 'cards' ? 'on' : ''}">${icn('image')} Bildkarten</button></div></div>
-     <div class="vk-selbar" id="vksel">${selBar(c)}</div>
+   <details id="grs-l" tabindex="-1">
+     ${listSummary(c)}
+     <div class="vocab-tools">${vocabFilter()}<div class="vk-selbar" id="vksel">${selBar(c)}</div></div>
      <div id="vkwl">${wordList(c)}</div>
-     ${c.info ? `<div class="vk-info"><span class="lab">Info</span><div>${c.info}</div></div>` : ''}
-     <div class="vk-ask"><b>Welche Wörter kennen Sie? Markieren Sie.</b> Lernen Sie die unbekannten Wörter mit Lernkarten.</div>
-     <div class="vk-markbar" id="vkbar">${markBar(c)}</div></section>
-   <section class="gr-sec" id="grs-t"><h2><span class="gr-sn">2</span>Tipps</h2>${(c.tips || []).map(tp => `<div class="vk-tip"><span class="lab">Tipp</span><p>${rich(tp.t)}</p>${tp.note ? `<span class="vk-hand">${H(tp.note)}</span>` : ''}</div>`).join('')}</section>
-   <section class="gr-sec" id="grs-u"><h2><span class="gr-sn">3</span>Übungen</h2>
-     <p class="sub" style="margin:-.3rem 0 1rem">Bestanden ab ${Math.round(PASS * 100)} % richtigen Antworten. Die Lösung können Sie nach dem ersten Prüfen ansehen.</p>
-     ${main.map(x => exHTML(x)).join('')}</section>
-   <section class="gr-sec" id="grs-m"><h2><span class="gr-sn">4</span>Mehr üben</h2>
-     <div class="gr-play"><span>${icn('gamepad-2')} Die Wörter auch im Spiel üben:</span><button class="btn sm primary" onclick="GRAM.practice('solo')">${icn('user-round')} Allein spielen</button><button class="btn sm" onclick="GRAM.practice('host')">${icn('users')} Live mit Gruppe</button></div>
-     ${more.map(x => exHTML(x)).join('')}</section>
-   <section class="gr-sec" id="grs-s"><h2><span class="gr-sn">5</span>Sprechen</h2>${(c.dialogs || []).map(block).join('')}${speakHTML(c.speak)}</section>
-   <p class="vk-src">Übersetzungen und Formen nach <a href="https://de.wiktionary.org" target="_blank" rel="noopener">Wiktionary</a> (CC BY-SA), Beispielsätze von <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> (CC BY 2.0 FR), Aussprache von <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>. Bilder, Wortliste, Tipps und Übungen: Wörterbuch.</p>
+     ${c.practiceEntries ? `<details class="vk-practice-fold" id="grs-t"><summary>Tipps</summary><p>${H(c.intro)}</p><p><strong>${H(c.hero)}</strong></p>
+       ${c.tips.map(t=>`<p>${H(t.t)}<br><em>${H(t.note)}</em></p>`).join('')}</details>` : ''}
+     <div class="vk-markbar" id="vkbar">${markBar(c)}</div>
+     ${c.practiceEntries ? '<details class="vocab-sources"><summary>Quellen</summary><p>Wortauswahl nach Deutsch intensiv – Wortschatz B2. Das Training (Klett), Teil B. Beispiele und Übungen von Deutschklinik. Fotos von Pexels. Deutsche Sprachausgabe mit Piper (Thorsten).</p></details>' :
+      `<details class="vocab-sources"><summary>Quellen</summary><p>Übersetzungen und Formen nach <a href="https://de.wiktionary.org" target="_blank" rel="noopener">Wiktionary</a> (CC BY-SA), Beispielsätze von <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> (CC BY 2.0 FR), Aussprache von <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>.</p></details>`}
+   </details>
+   ${practiceLevel(c.n) ? `<section id="grs-k" tabindex="-1" aria-label="Lernkarten"><iframe id="vk-practice" title="Wortschatz üben · ${H(c.title)}" allow="microphone 'self'" style="display:block;width:100%;height:645px;border:0"></iframe></section>` : ''}
+   <section id="grs-u" tabindex="-1" aria-labelledby="vocab-exercises">
+     <h2 id="vocab-exercises">Übungen</h2>
+     <div class="gr-prog" id="grprog">${progHTML(pr)}</div>
+     ${c.exercises.length ? `<div class="gr-round-nav">
+       <label><span data-round-status aria-live="polite"></span><select data-round-select aria-label="Übungsrunde">${c.exercises.map((x,i)=>`<option value="${i}">${exLabel(c, x)} · ${H(x.title)}</option>`).join('')}</select></label>
+       <button class="btn" data-round-step="-1" aria-label="Vorherige Runde">←</button>
+       <button class="btn" data-round-step="1" aria-label="Nächste Runde">→</button>
+     </div>` : ''}
+     ${c.exercises.map(x => exHTML(x)).join('')}
+     ${c.practiceEntries ? `<div class="gr-play" id="grs-m"><span>${icn('gamepad-2')} Im Spiel üben</span>
+        <button class="btn sm" onclick="GRAM.practice('solo')">Allein spielen</button>
+        <button class="btn sm" onclick="GRAM.practice('host')">Mit anderen spielen</button></div>` : ''}
+     ${c.speak?.items?.length ? `<details class="vk-practice-fold" id="grs-s"><summary>Sprechübungen</summary>${(c.dialogs || []).map(block).join('')}${speakHTML(c.speak)}</details>` : ''}
+   </section>
   </article>`;
-  wire(c); icons();
+  mountPractice(c); wire(c); wireVocab();
 }
 function vplay(x, btn) {
   const fallback = () => talk(vlabel(x));
@@ -2183,8 +2715,9 @@ function vplay(x, btn) {
 }
 function vocabSheet(c, w) {
   if (typeof openSheet !== 'function') return;
-  const list = c.words.filter(x => !vgroup || x.g === vgroup), k = Math.max(0, list.findIndex(x => x.w === w)), x = list[k] || c.words[0];
+  const list = c.words, k = Math.max(0, list.findIndex(x => x.w === w)), x = list[k] || c.words[0];
   const prev = list[(k - 1 + list.length) % list.length], next = list[(k + 1) % list.length];
+  if (c.practiceEntries) return b2Sheet(c, k);
   let forms = '';
   if (x.ps === 'n') forms = x.pf ? `<span>${H(vlabel(x))}</span> <small>nur Plural</small>` : x.sg ? `<span>${H(vlabel(x))}</span> <small>meist nur Singular</small>` : `<span>${H(vlabel(x))}</span>${x.pl ? ` · <span>die ${H(x.pl)}</span> <small>Plural</small>` : ''}`;
   if (x.ps === 'adj' && x.comp) forms = `${H(x.w)} · ${H(x.comp)} · ${H(x.sup)}`;
@@ -2192,7 +2725,7 @@ function vocabSheet(c, w) {
     <div class="vk-tense"><p><small>Präteritum</small>er/sie ${H(x.prt)}</p><p><small>Perfekt</small>er/sie ${x.aux === 'sein' ? 'ist' : 'hat'}${x.refl ? ' sich' : ''} ${H(x.pp)}</p></div></div>` : '';
   const big = typeof WIDX !== 'undefined' && (WIDX.has(x.w) ? x.w : WIDX.has(x.w + '¹') ? x.w + '¹' : null);
   openSheet(`<div class="vk-sh">
-    <div class="vk-shh"><span class="vk-shp">${c.pic ? c.pic(x.w) : ''}</span><div class="vk-sht">
+    <div class="vk-shh"><div class="vk-sht">
       <div class="vk-shw ${x.ar && !x.pf ? x.ar : x.pf ? 'die' : 'x'}">${x.ar ? `<span class="vk-ar">${H(x.ar)}</span> ` : ''}<b>${H(vdisp(x))}</b>
         <button class="gr-say" title="Aussprache anhören" onclick="GRAM.voc.play(${c.n},${H(JSON.stringify(x.w))},this)">${icn('volume-2')}</button></div>
       <div class="vk-meta">${H(VPOS[x.ps] || '')}${x.ipa ? ` · <span class="ipa">${H(x.ipa)}</span>` : ''}</div>
@@ -2214,8 +2747,8 @@ function vocabSheet(c, w) {
 
 /* explanation blocks */
 function block(b) {
-  if (b.type === 'scenes') return `<div class="gr-cream"><h3>${H(b.title)}</h3><div class="gr-scene-grid">${b.items.map(item => `<figure class="gr-scene">${window.GRAM_ART.draw(K,item.scene)}<figcaption><b>${H(item.title)}</b><p>${fmt(item.example)}</p><p class="gr-foot">${rich(item.explain || '')}</p></figcaption></figure>`).join('')}</div></div>`;
-  if (b.scene) { const rest = {...b}; delete rest.scene; return `<div class="gr-concept"><figure>${window.GRAM_ART.draw(K,b.scene)}</figure>${block(rest)}</div>`; }
+  if (b.type === 'scenes') return `<div class="gr-cream"><h3>${H(b.title)}</h3><div class="gr-scene-grid">${b.items.map(item => `<figure class="gr-scene">${still(item.scene)}<figcaption><b>${H(item.title)}</b><p>${fmt(item.example)}</p><p class="gr-foot">${rich(item.explain || '')}</p></figcaption></figure>`).join('')}</div></div>`;
+  if (b.scene) { const rest = {...b}; delete rest.scene; return `<div class="gr-concept"><figure>${still(b.scene)}</figure>${block(rest)}</div>`; }
 
   if (b.type === 'q3') return `<div class="gr-cream"><h3>${H(b.title)}</h3><div class="gr-q3">${b.items.map(i =>
     `<div class="gr-qc ${i.k}"><span class="gr-qi">${icn(i.icon)}</span><b class="gr-qq">${H(i.q)}</b><span class="gr-qk">${H(i.c)}</span><p>${H(i.t)}</p><p class="gr-qex">${fmt(i.ex)}</p></div>`).join('')}</div></div>`;
@@ -2247,7 +2780,7 @@ function block(b) {
     return `<div class="gr-cream gr-ref"><h3>${H(b.title)}</h3>${b.intro ? `<p class="gr-foot" style="margin:-.3rem 0 .7rem">${rich(b.intro)}</p>` : ''}<input class="gr-refq" data-list="${id}" placeholder="${H(U('Suchen …'))}" autocomplete="off">
       <div class="gr-tblw gr-refw"><table class="gr-tbl gr-grid" id="${id}"><thead><tr>${b.head.map(h => `<th>${H(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r =>
       `<tr data-s="${H(r.map(plain).join(' ').toLowerCase())}">${r.map((c, i) => `<td${i === 0 ? ' class="gr-ref0"' : ''}>${i === 0 ? `<span class="gw">${H(plain(c))}</span>` : fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="gr-foot gr-refn" style="margin-top:.5rem">${U('%1 Einträge', b.rows.length)}</p></div>`; }
-  if (b.type === 'html') return `<div class="gr-cream">${b.title ? `<h3>${H(b.title)}</h3>` : ''}${typeof b.html === 'function' ? b.html(K) : b.html}${b.foot ? `<p class="gr-foot">${rich(b.foot)}</p>` : ''}</div>`;
+  if (b.type === 'html') return `<div class="gr-cream">${b.title ? `<h3>${H(b.title)}</h3>` : ''}${typeof b.html === 'function' ? b.html(cur?.vocab ? K : PAGE) : b.html}${b.foot ? `<p class="gr-foot">${rich(b.foot)}</p>` : ''}</div>`;
   if (b.type === 'dialog') return `<div class="gr-cream"><h3>${H(b.title)}</h3><div class="vk-dlg">${b.lines.map((l, k) => `<div class="vk-ln ${k % 2 ? 'r' : ''}"><span class="vk-who">${H(l[0])}</span><span class="vk-bub">${fmt(l[1])}</span>${sayBtn(l[1])}</div>`).join('')}</div>${b.foot ? `<p class="gr-foot">${rich(b.foot)}</p>` : ''}</div>`;
   if (b.type === 'note') return `<div class="gr-note">${icn('triangle-alert')}<p><b class="t">${H(b.title)}</b>${fmt(b.text)}</p></div>`;
   return '';
@@ -2298,7 +2831,7 @@ function machine(el) {
 /* ---------- exercises ---------- */
 const LET = 'abcdefghijklmnop';
 function matchOpts(x) { x._opts = shuffle(x.items.map(it => it.r)); return `<div class="gr-mopts">${x._opts.map((r, k) => `<span><b>${LET[k]})</b> ${H(r)}</span>`).join('')}</div>`; }
-const itemBody = (x,it,i) => `${it.scene ? `<figure class="gr-scene">${window.GRAM_ART.draw(K,it.scene)}</figure>` : ''}${itemHTML(x,it,i)}<div class="gr-sol" hidden></div>`;
+const itemBody = (x,it,i) => `${it.scene ? `<figure class="gr-scene">${still(it.scene)}</figure>` : ''}${itemHTML(x,it,i)}<div class="gr-sol" hidden></div>`;
 const itemsHTML = x => (x.type === 'match' ? matchOpts(x) : '') + x.items.map((it, i) => `<div class="gr-it" data-i="${i}"><span class="gr-in">${i + 1}</span><div class="gr-ib">${itemBody(x,it,i)}</div></div>`).join('');
 // `see: [n, …]` on an exercise group: lessons to look at first (e.g. a form this exercise uses before its own chapter)
 function seeHTML(x) {
@@ -2329,7 +2862,7 @@ function itemHTML(x, it, i) {
   if (x.type === 'select') return `<fieldset class="gr-select"><legend>${H(it.q)}</legend>${it.options.map((option,k)=>`<label><input type="checkbox" value="${k}" aria-label="${H(option)}"><span>${H(option)}</span></label>`).join('')}</fieldset>`;
   if (x.type === 'cases') return it.replace(/\{([nda]):([^}]*)\}|([^{]+)/g, (m, k, t, p) => p != null ? H(p) : `<button class="gr-tag" data-k="${k}" data-st="" data-lb="">${H(t)}</button>`);
   if ((x.type === 'choice' || x.type === 'fill') && typeof it === 'string' && /^\{p:/.test(it)) { const m = /^\{p:([^|}]+)[^}]*\}\s*/.exec(it);
-    return `<span class="vk-qpic">${cur && cur.pic ? cur.pic(m[1]) : ''}</span><span class="vk-qt">${itemHTML(x, it.slice(m[0].length), i)}</span>`; }
+    return `<span class="vk-qpic">${practiceImage(cur, m[1])}</span><span class="vk-qt">${itemHTML(x, it.slice(m[0].length), i)}</span>`; }
   if (x.type === 'choice') return it.replace(/\(\(([^)]*)\)\)|([^(]+|\()/g, (m, opts, p) => {
     if (p != null) return H(p); const o = opts.split('|');
     return `<span class="gr-gap" data-ok="${H(o[0])}">${shuffle(o).map(v => `<button>${H(v)}</button>`).join('')}</span>`; });
@@ -2371,11 +2904,20 @@ function onClick(ev) {
   const we = t.closest('[data-welt]'); if (we) { openWelt(+we.dataset.welt); return; }
   const sa = t.closest('[data-secall]'); if (sa) { secToggleAll(sa); return; }
   const sh2 = t.closest('.gr-ch .gr-sec>h2'); if (sh2) { sh2.parentNode.classList.toggle('closed'); return; }
+  const link = t.closest('[data-vjump]');
+  if (link && cur?.vocab && !ev.ctrlKey && !ev.metaKey && !ev.shiftKey && !ev.altKey && !ev.button) {
+    ev.preventDefault();
+    const id = link.dataset.vjump;
+    history.replaceState(history.state, '', link.href);
+    jump(id);
+    $(id)?.focus({preventScroll:true});
+    notePlace(cur.n, id);
+    return;
+  }
   const ch = t.closest('.gr-ch'); if (!ch || !cur) return;
   if (cur.vocab && vocabClick(t)) return;
   const sb = t.closest('[data-say]'); if (sb) { talk(sb.dataset.say); if (sb.dataset.cap != null) { const box = sb.closest('.gr-cream'), cp = box && box.querySelector('.vk-cap'); if (cp) cp.innerHTML = fmt(sb.dataset.cap); box.querySelectorAll('[data-cap]').forEach(g => g.classList.toggle('on', g === sb)); } return; }
   const vc = t.closest('[data-vw]'); if (vc && cur && cur.vocab) { vocabSheet(cur, vc.dataset.vw); return; }
-  const vf = t.closest('[data-vg]'); if (vf && cur && cur.vocab) { vfilter(vf.dataset.vg); return; }
   const j = t.closest('[data-jump]'); if (j) { ev.preventDefault(); const el = document.querySelector(j.getAttribute('href')); if (el) el.scrollIntoView({ behavior: 'smooth' }); return; }
   const gw = t.closest('.gw'); if (gw && !t.closest('button')) { pop(gw); return; }
   const ue = t.closest('.gr-ue'); if (!ue) { spk(t); return; }
@@ -2537,7 +3079,7 @@ function leave() { window.C1_VOCAB?.leave();closePop(); cur = null; }
 document.addEventListener('click', onClick);
 document.addEventListener('toggle', e => { const d = e.target; if (d && d.classList && d.classList.contains('gr-acc')) { const st = tocState(); st[d.dataset.k] = d.open ? 1 : 0; tocSave(st); } }, true);
 document.addEventListener('input', e => { const t = e.target; if (!t.closest || !t.closest('.gr-ue')) return; const S = cur && exState[t.closest('.gr-ue').dataset.ex]; if (S && S.shown) return; if (t.classList.contains('gr-fill')) t.classList.remove('right', 'wrong'); const it = t.closest('.gr-it'); if (it) clearMark(t); });
-window.addEventListener('scroll', () => { if ($('grpop')) closePop(); }, { passive: true });
+window.addEventListener('scroll', () => { if ($('grpop')) closePop(); activeVocabSection(); }, { passive: true });
 window.addEventListener('resize', closePop);
 
 const base = (document.currentScript && document.currentScript.src.replace(/[^/]*$/, '')) || 'grammatik/';
@@ -2578,7 +3120,16 @@ async function quiz(n, count, wordIds) {
   const user=acct()?.id,epoch=lessonEpoch;
   const c = await loadChapter(n), pool = [];
   if(c.vocabularyVersion===2){await window.loadVocabulary();if(!allowed(n)||acct()?.id!==user||epoch!==lessonEpoch)return [];return window.C1_VOCAB.questions(c,wordIds,count||10);}
-  for (const x of c.exercises) { if (x.type === 'free' || x.quiz === false) continue; for (const it of (x.gen ? x.gen() : x.items)) { const q = toQuestions(x, it); if (q && q.o !== undefined ? q.c >= 0 || q.t === 'order' : q) pool.push(q); } }
+  for (const x of c.exercises) {
+    if (x.type === 'free' || x.quiz === false) continue;
+    // Matching questions need the alternatives from this exact draw, even
+    // when a game starts directly from the menu and no lesson was rendered.
+    const round = x.gen ? {...x, items:x.gen()} : x;
+    for (const it of round.items) {
+      const q = toQuestions(round, it);
+      if (q && (q.o === undefined || q.c >= 0 || q.t === 'order')) pool.push(q);
+    }
+  }
   // a fair mix: shuffle, but spread the exercise types
   return shuffle(pool).slice(0, count || 10);
 }
@@ -2636,19 +3187,25 @@ const VKIT = {
 };
 window.GRAM = { kit: VKIT, view, leave, base, quiz, list: chapterList, practice, homePlace, lessonEpoch: () => lessonEpoch, add(c) { CH[c.n] = c; }, filmVisual(n, v) { if (Number.isInteger(n) && v && typeof v === 'object') filmVisuals.set(n, v); }, allowed, chLevel,
   chapters: () => GROUPS.flatMap(g => g.ch.filter(c => READY[c[0]]).map(c => ({ n: c[0], title: c[1], kick: c[2], level: c[3], vocab: !!g.vocab, ref: !!g.ref, group: g.t, no: g.vocab ? topicNo(c[0]) : gNo(c[0]) })))
-    .sort((a, b) => (a.vocab === b.vocab ? 0 : a.vocab ? -1 : 1) || (a.vocab ? a.n - b.n : 0)),   // grammar keeps the table-of-contents (learning) order
+    .sort((a, b) => (a.vocab === b.vocab ? 0 : a.vocab ? -1 : 1) || (a.vocab ? LVS.indexOf(a.level) - LVS.indexOf(b.level) || a.n - b.n : 0)),   // grammar keeps the table-of-contents (learning) order
   requiredExercises: n => (LESSON_EXERCISES[n] || []).filter(row => !(row[2] & 2)).map(row => row[0]),
   async results() { await pull(); return attempts(); },
   setPass(p) { PASS = p > 1 ? p / 100 : p; if (cur) render(cur); }, pass: () => PASS, refresh() { if (window.KONTO && KONTO.can && !KONTO.can(mode === 'v' ? 'vocab' : 'grammar')) return; if (mode && location.hash.match(/^#\/[gv](\/|$)/)) view(decodeURIComponent(location.hash.split('/').slice(2).join('/')), mode); },
-  voc: { open: (n, w) => CH[n] && vocabSheet(CH[n], w), play: (n, w, b) => { const x = CH[n] && CH[n].words.find(v => v.w === w); if (x) vplay(x, b); }, say: t => talk(t) }, _test: { findWord, norm, sentenceNorm, render, answers, attempts, best, help: (n, l, map) => helpMaps.set(n + ':' + l, map), store, PASS, CH,
+  voc: {
+    b2Play(n, k, j, button) {
+      const w = CH[n]?.practiceEntries?.[k]; if (!w || !w.clips[j]) return;
+      const text = [w.h, w.pair.slice(0,2).join(' '), w.talk[0], plain(w.talk[2]), w.note][j];
+      vplay({w:text, au:b2Audio(w.clips[j])}, button);
+    },
+    open: (n, w) => CH[n] && vocabSheet(CH[n], w), play: (n, w, b) => { const x = CH[n] && CH[n].words.find(v => v.w === w); if (x) vplay(x, b); }, say: t => talk(t) }, _test: { b2Topic, b2Cards, findWord, norm, sentenceNorm, render, answers, attempts, best, help: (n, l, map) => helpMaps.set(n + ':' + l, map), store, PASS, CH,
   // answers every exercise with its own key; used to check new chapters ("ok" = all 100 %)
   async check(list) {
     const sl = ms => new Promise(r => setTimeout(r, ms)), report = {};
     for (const n of list) {
       location.hash = hashOf(n); for (let k = 0; k < 40 && !(CH[n] && cur === CH[n]); k++) await sl(120); await sl(150);
       const c = CH[n]; if (!c) { report[n] = 'NOT LOADED'; continue; }
-      const r = []; if (!document.querySelector('.gr-art svg')) r.push('no art');
-      if (c.vocab && c.wordlist) { const inRows = new Set(c.wordlist.flatMap(g => g.rows.flat()).map(w => w.replace(/^(der|die|das|sich) /, '')));
+      const r = []; if (!c.vocab && !heroOf(c) && !document.querySelector('.gr-art svg, .gr-art .gr-still')) r.push('no art');
+      if (c.vocab && c.wordlist) { const inRows = new Set(c.wordlist.flatMap(g => g.rows.flat()).map(w => c.practiceEntries ? w : w.replace(/^(der|die|das|sich) /, '')));
         inRows.forEach(w => { if (!c.words.some(x => x.w === w)) r.push('row word missing: ' + w); }); c.words.forEach(x => { if (!inRows.has(x.w)) r.push('not in word list: ' + x.w); }); }
       for (const x of c.exercises) {
         const ue = $('ue-' + x.id); if (!ue) { r.push(x.id + ' missing'); continue; } if (x.type === 'free') continue;
