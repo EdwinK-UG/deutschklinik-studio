@@ -23,7 +23,34 @@ self.addEventListener('activate', event => event.waitUntil((async()=>{
   await self.clients.claim();
 })()));
 
-const fileOf = url => new URL(url).pathname.split('/').pop();
+// Hand the response stream to the page immediately. The worker stays alive for
+// the offline copy, but a full disk must not cause a second download.
+function saveInBackground(event, work) {
+  event.waitUntil(work.catch(() => {}));
+}
+
+async function cacheFirst(event, name, replaceOlder = false) {
+  const req = event.request;
+  const cache = await caches.open(name).catch(() => null);
+  if (!cache) return fetch(req);
+  const hit = await cache.match(req).catch(() => null);
+  if (hit) return hit;
+  const response = await fetch(req);
+  if (response.ok) {
+    saveInBackground(event, cache.put(req, response.clone()).then(async () => {
+      if (!replaceOlder) return;
+      // A dictionary download can include 256 shards. Only look up versions of this path.
+      const path = new URL(req.url).pathname;
+      const versions = await cache.keys(req, { ignoreSearch: true });
+      const old = versions.filter(k => k.url !== req.url && new URL(k.url).pathname === path);
+      await Promise.all(old.map(k => cache.delete(k)));
+      if (/\/(core|defs)\.bin$/.test(path)) {
+        await cache.delete(new URL('data.bin', SCOPE).href, { ignoreSearch: true });
+      }
+    }));
+  }
+  return response;
+}
 
 async function trimPics(c) {
   const keys = await c.keys();
@@ -31,12 +58,12 @@ async function trimPics(c) {
 }
 
 async function picture(e, u) {
-  const c = await caches.open(PICS), key = u.href;
-  const hit = await c.match(key);
-  const refresh = () => fetch(key, { mode: 'cors', credentials: 'omit' }).then(async r => {
-    if (r.ok && /^image\//.test(r.headers.get('content-type') || '')) {
-      const copy = new Response(await r.clone().blob(), { headers: { 'Content-Type': r.headers.get('content-type'), 'X-Saved': String(Date.now()) } });
-      await c.put(key, copy); trimPics(c);
+  const c = await caches.open(PICS).catch(() => null), key = u.href;
+  const hit = c && await c.match(key).catch(() => null);
+  const refresh = () => fetch(key, { mode: 'cors', credentials: 'omit' }).then(r => {
+    if (c && r.ok && /^image\//.test(r.headers.get('content-type') || '')) {
+      const copy = new Response(hit ? r.body : r.clone().body, { headers: { 'Content-Type': r.headers.get('content-type'), 'X-Saved': String(Date.now()) } });
+      saveInBackground(e, c.put(key, copy).then(() => trimPics(c)));
     }
     return r;
   });
@@ -57,60 +84,40 @@ self.addEventListener('fetch', e => {
   // Retire public lesson URLs and remove their legacy offline copies on activation.
   if (/\/grammatik\/k\d+\.js$/.test(u.pathname)) { e.respondWith(Promise.resolve(new Response('Lesson access requires enrolment.', {status:410,headers:{'Cache-Control':'no-store'}}))); return; }
 
-  if (/\/(core|defs|data)\.bin$/.test(u.pathname)) {
-    e.respondWith(caches.open(DATA).then(async c => {
-      const hit = await c.match(req);
-      if (hit) return hit;
-      const r = await fetch(req);
-      if (r.ok) {
-        await c.put(req, r.clone());
-        const name = fileOf(req.url);       // remove older versions of this file and the old single data.bin
-        (await c.keys()).forEach(k => { const f = fileOf(k.url); if ((f === name || f === 'data.bin') && k.url !== req.url) c.delete(k); });
-      }
-      return r;
-    }).catch(() => fetch(req)));
-    return;
-  }
-
-  // Pre-translated English (content/english/xx.json?v=…): kept like the dictionary data, one copy per file.
-  if (/\/content\/english\/[0-9a-f]{2}\.json$/.test(u.pathname)) {
-    e.respondWith(caches.open(DATA).then(async c => {
-      const hit = await c.match(req);
-      if (hit) return hit;
-      const r = await fetch(req);
-      if (r.ok) {
-        await c.put(req, r.clone());
-        const path = new URL(req.url).pathname;
-        (await c.keys()).forEach(k => { if (new URL(k.url).pathname === path && k.url !== req.url) c.delete(k); });
-      }
-      return r;
-    }).catch(() => fetch(req)));
+  if (/\/(core|defs|data)\.bin$/.test(u.pathname) || /\/content\/english\/[0-9a-f]{2}\.json$/.test(u.pathname)) {
+    e.respondWith(cacheFirst(e, DATA, true));
     return;
   }
 
   if (/\/(?:konto\.js|js\/[^/]+\.js|content\/dictionary-english\.json|grammatik\/[^/]+\.js|icon-[^/]+\.png|favicon\.(?:ico|svg)|site\.webmanifest|assets\/brand\/[^/]+\.(?:css|svg))$/.test(u.pathname)) {
-    e.respondWith((async()=>{
-      const cache=await caches.open(SHELL),hit=await cache.match(req);
-      if(hit)return hit;
-      const response=await fetch(req);
-      if(response.ok)await cache.put(req,response.clone());
-      return response;
-    })());return;
+    e.respondWith(cacheFirst(e, SHELL));
+    return;
   }
 
   // Only the app's own start page is the offline shell; other pages (such as the course pages in
   // lernen/) load normally and must never replace the saved shell.
   const start = new URL(SCOPE).pathname;
   if (req.mode === 'navigate' && (u.pathname === start || u.pathname === start + 'index.html')) {
+    // Start the network request without waiting for storage. A slow-network fallback
+    // can win the race before the download finishes, so register the cache work now.
+    const net = fetch(req);
+    const cache = caches.open(SHELL).catch(() => null);
+    saveInBackground(e, net.then(r => {
+      if (!r.ok) return;
+      const copy = r.clone();
+      return cache.then(c => c?.put(SCOPE, copy));
+    }));
     e.respondWith((async () => {
-      const c = await caches.open(SHELL);
-      const net = fetch(req).then(r => { if (r.ok) e.waitUntil(c.put(SCOPE, r.clone())); return r; });
-      const slow = new Promise(res => setTimeout(res, 4000)).then(() => c.match(SCOPE));
+      const saved = async () => (await cache)?.match(SCOPE).catch(() => null);
+      let timer;
+      const slow = new Promise(resolve => { timer = setTimeout(() => resolve(saved()), 4000); });
       try {
         const r = await Promise.race([net, slow]);
         return r || await net;
       } catch (err) {
-        return (await c.match(SCOPE)) || Response.error();
+        return (await saved()) || Response.error();
+      } finally {
+        clearTimeout(timer);
       }
     })());
   }
