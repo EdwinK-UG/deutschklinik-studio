@@ -72,7 +72,19 @@ const files = [
   "grammatik/vocabulary-art.js",
   "grammatik/vocabulary.css",
 ];
-let index = read("index.html");
+// The story player propagates this version to its catalog, drawing code
+// and per-character frame packs. None are needed in the offline shell.
+const storyRoot = "grammatik/verstehen/stories";
+const storyVersion = hash(
+  fs.readdirSync(path.join(root, storyRoot), { recursive: true })
+    .filter(name => /\.(mjs|json|css)$/.test(name))
+    .map(name => name.split(path.sep).join("/")).sort()
+    .map(name => name + hash(read(storyRoot + "/" + name))).join("")
+);
+let index = read("index.html").replace(
+  /(grammatik\/verstehen\/stories\/player\.(?:mjs|css)\?v=)[a-z0-9]+/g,
+  (_, prefix) => prefix + storyVersion,
+);
 for (const file of ["core.bin", "defs.bin"]) {
   index = index.replace(new RegExp(file.replace(".", "\\.") + "\\?v=[a-zA-Z0-9]+", "g"),
     file + "?v=" + hash(fs.readFileSync(path.join(root, file))));

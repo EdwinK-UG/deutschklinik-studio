@@ -668,21 +668,32 @@ async function loadGrammarInteraction(n,level) {
     return (page,ctx)=>{
       lesson.enhance(page,{...ctx,activity});
       if(level==='ref')return;
-      Promise.all([
-        n===1?import('./grammatik/verstehen/roles.mjs?v=5bb2920f7d26'):import('./grammatik/verstehen/course.mjs?v=f7dec6820e67'),
-        activityStyle('grammatik/verstehen/roles.css?v=d9a42892c5d3')
-      ]).then(async ([lesson])=>{
-        if(!page.isConnected)return;
-        const lab=await lesson.mount(page,n===1?ctx.lang:{n,level,lang:ctx.lang});
-        // Enable live reports only after the separate feedback service is deployed.
+      const feedback=async host=>{
         const config=window.APP_CONFIG||{};
-        if(!lab?.host.isConnected||!(config.grammarFeedback||config.readOnly))return;
-        const feedback=await import('./grammatik/verstehen/feedback.mjs?v=e66184ca6e6e');
-        if(lab.host.isConnected)feedback.attach(lab.host,{
+        if(!host?.isConnected||!(config.grammarFeedback||config.readOnly))return;
+        const notes=await import('./grammatik/verstehen/feedback.mjs?v=e66184ca6e6e');
+        if(host.isConnected)notes.attach(host,{
           lang:ctx.lang,chapter:ctx.chapter,number:ctx.number,
           build:new URL(document.querySelector('script[src*="grammatik/grammatik.js"]')?.src||location.href).searchParams.get('v')||'preview'
         },config);
-      }).catch(()=>{}); // The illustrated lesson always remains available.
+      };
+      // Keep the full example lab as the fallback, and only initialize its 3D
+      // renderer if the learner opens it. Films and practice remain independent.
+      let labPromise;
+      const openLab=()=>labPromise??=Promise.all([
+        n===1?import('./grammatik/verstehen/roles.mjs?v=5bb2920f7d26'):import('./grammatik/verstehen/course.mjs?v=f7dec6820e67'),
+        activityStyle('grammatik/verstehen/roles.css?v=d9a42892c5d3')
+      ]).then(async ([lab])=>{
+        if(!page.isConnected)return;
+        const view=await lab.mount(page,n===1?ctx.lang:{n,level,lang:ctx.lang});
+        return feedback(view?.host);
+      }).catch(()=>{}); // The native illustrated controls work without WebGL.
+      Promise.all([
+        import('./grammatik/verstehen/stories/player.mjs?v=9b2c45ec7898'),
+        activityStyle('grammatik/verstehen/stories/player.css?v=9b2c45ec7898')
+      ]).then(([stories])=>page.isConnected&&stories.mount(page,{
+        n,level,lang:ctx.lang,openLab,feedback:host=>feedback(host).catch(()=>{})
+      })).catch(openLab);
     };
   } catch { return null; }
 }

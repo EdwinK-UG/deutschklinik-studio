@@ -1,0 +1,207 @@
+/* Scoped to the story. Keep the lesson's own colors, sound and word lookup. */
+#grs-v .vs-away,
+.vs-shell [hidden] {
+  display: none !important;
+}
+.vs-shell {
+  --sea: #09635c;
+  max-width: 48rem;
+  margin: 1.1rem auto;
+  scroll-margin-top: 8rem;
+  color: var(--fg);
+}
+.vs-shell .vs-tabs,
+.vs-shell .vs-steps,
+.vs-shell .vs-tools,
+.vs-shell .vs-options {
+  display: flex;
+  align-items: stretch;
+  gap: 0.45rem;
+}
+.vs-shell .vs-tabs {
+  margin-bottom: 0.55rem;
+}
+.vs-shell button:not(.lv-note *) {
+  background: var(--card);
+  color: var(--fg);
+  border: 1px solid color-mix(in srgb, var(--fg) 24%, var(--card));
+  border-radius: 0.9rem;
+  padding: 0.48rem 0.68rem;
+  min-height: 44px;
+  line-height: 1.26;
+  font-size: 0.97rem;
+  font-weight: 600;
+  touch-action: manipulation;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  overflow-wrap: anywhere;
+}
+.vs-shell svg {
+  width: 1.22rem;
+  height: 1.22rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.vs-shell .vs-tabs button,
+.vs-shell .vs-steps button {
+  flex: 1;
+}
+.vs-shell button[aria-pressed='true'],
+.vs-shell .vs-target {
+  background: var(--sea);
+  color: white;
+  border-color: var(--sea);
+}
+.vs-shell button:hover {
+  border-color: var(--fg);
+}
+.vs-shell button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+.vs-shell :is(button, input):focus-visible {
+  outline: 3px solid var(--ac);
+  outline-offset: 2px;
+}
+.vs-shell .vs-content {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 1.15rem;
+  box-shadow: var(--shadow);
+}
+.vs-shell .vs-stage {
+  position: relative;
+}
+.vs-shell canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2;
+  border-radius: 1.1rem 1.1rem 0 0;
+}
+.vs-shell .vs-target {
+  position: absolute;
+  left: 66%;
+  top: 48%;
+  transform: translate(-50%, -50%);
+  border: 2px solid white;
+  box-shadow: 0 2px 9px #16383660;
+}
+.vs-shell .vs-sentence {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.78rem;
+  min-height: 4.6rem;
+  text-align: center;
+}
+.vs-shell .vs-sentence span {
+  font:
+    500 clamp(1.12rem, 3vw, 1.66rem) / 1.52 Inter,
+    system-ui,
+    sans-serif;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.vs-shell .vs-sentence :is(mark, b, .vs-when) {
+  background: #d5f0e5;
+  color: #065f57;
+  font: inherit;
+  font-weight: 700;
+  border-radius: 0.26em;
+  padding: 0.05em 0.09em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.vs-shell .vs-sentence b {
+  background: #ffe4d1;
+  color: #923b21;
+  display: inline-block;
+}
+.vs-shell .vs-sentence .vs-when {
+  border: 2px dashed #09635c;
+  padding: 0 0.23em;
+}
+.vs-shell .vs-tools {
+  align-items: center;
+  padding: 0 0.78rem 0.65rem;
+  border-bottom: 1px solid var(--line);
+}
+.vs-shell .vs-play,
+.vs-shell button.gr-say {
+  min-width: 44px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  flex-shrink: 0;
+}
+.vs-shell input[type='range'] {
+  min-width: 26px;
+  flex: 1;
+  height: 44px;
+  accent-color: var(--sea);
+  cursor: pointer;
+  margin: 0;
+  padding: 0;
+}
+.vs-shell .vs-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(8rem, 100%), 1fr));
+  padding: 0.75rem 0.78rem 0;
+}
+.vs-shell .vs-options button:only-child {
+  grid-column: 1/-1;
+}
+.vs-shell .vs-options:has(> button[hidden]) {
+  grid-template-columns: 1fr;
+}
+.vs-shell p.vs-tip {
+  margin: 0;
+  padding: 0.78rem 1rem 1rem;
+  color: var(--fg);
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.vs-shell .vs-steps {
+  display: none;
+  padding: 0.6rem 0.7rem 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .vs-shell .vs-steps {
+    display: flex;
+  }
+}
+@media (max-width: 480px) {
+  .vs-shell .vs-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0.6rem 0.55rem 0;
+  }
+  .vs-shell .vs-options button:nth-child(odd):last-child {
+    grid-column: 1/-1;
+  }
+  .vs-shell button:not(.lv-note *) {
+    padding: 0.42rem;
+    font-size: 0.9rem;
+  }
+  .vs-shell .vs-sentence {
+    padding: 0.6rem;
+    gap: 0.3rem;
+  }
+  .vs-shell .vs-tools {
+    padding: 0 0.55rem 0.55rem;
+    gap: 0.32rem;
+  }
+  .vs-shell p.vs-tip {
+    font-size: 0.94rem;
+  }
+}
