@@ -51,6 +51,7 @@ test('Every A1 teaching clip has a reading and each listening prompt and model h
         assert.ok(item.lines.every(line=>line.trim() && !/[<>]/.test(line)),key);
         assert.equal(script[key].join(' '),item.lines.join(' '),key);
         assert.ok(item.tip && item.title,key);
+        assert.match(item.shot,/^[a-z+]+ \| /,key+' needs a picture');
         const times=w.LivLineTimes[key];
         assert.equal(times.length,item.lines.length);
         assert.equal(times[0],0);
@@ -61,10 +62,17 @@ test('Every A1 teaching clip has a reading and each listening prompt and model h
           assert.equal(item.check.length,4);
           assert.equal(new Set(item.check.slice(1)).size,3);
           assert.ok(item.check[item.right+1]);
+          // Every wrong choice explains itself in its own words. The right one needs no hint.
+          assert.equal(item.why.length,3,key);
+          assert.equal(item.why[item.right],'',key);
+          assert.equal(new Set(item.why.filter(Boolean)).size,2,key);
         } else {
           assert.ok(Number.isInteger(item.art) && chapter.readings[item.art-1],key);
           assert.equal(item.questions.length,2);
+          assert.equal(item.clue.length,2,key);
           item.questions.forEach((q,j)=>{
+            const [from,to]=item.clue[j];
+            assert.ok(from>=0 && from<=to && to<item.lines.length,key);
             assert.equal(new Set(q.slice(1)).size,3);
             assert.deepEqual(Array.from(script[key+'q'+j]),[q[0]]);
             assert.deepEqual(Array.from(script[key+'a'+j]),[q[1]]);
@@ -124,10 +132,17 @@ for(const n of [1,2,3,11,30]) {
         assert.equal(node('.lr-choice'),null);
         assert.equal(node('.lr-correct'),null);
         tap('question');assert.ok(players.at(-1).src.endsWith('q'+j+'.mp3'));
+        assert.match(node('[data-read="reveal"]').textContent,/Show choices/);
         tap('reveal');
-        const right=(n+i+1+j)%3;
+        const right=[...w.document.querySelectorAll('.lr-choice')].findIndex(b=>b.textContent===answer);
         tap('pick:'+((right+1)%3));
         assert.equal(node('.lr-correct'),null);
+        // The hint plays the very sentence that holds the answer. The second time it can be read, too.
+        const [from,to]=item.clue[j];
+        assert.equal(node('.lr-feedback q'),null);
+        tap('clue');assert.equal(players.at(-2).currentTime,w.LivLineTimes[n+'-l'+(i+1)][from]);
+        tap('pick:'+((right+2)%3));
+        assert.equal(node('.lr-feedback q').textContent,item.lines.slice(from,to+1).join(' '));
         tap('pick:'+right);
         assert.equal(node('.lr-correct [lang]').textContent,answer);
         tap('answer');assert.ok(players.at(-1).src.endsWith('a'+j+'.mp3'));
@@ -153,4 +168,69 @@ test('Reading and listening layouts load in both Liv players',()=>{
     assert.match(html,/href="reader\.css/);
   }
   w.close();
+});
+
+test('The place of the right answer follows no pattern',()=>{
+  const {w}=fixture(1);
+  const spots=[];
+  for(let n=3;n<=30;n++)w.eval(fs.readFileSync('grammatik/mit-liv/readings/'+n+'.js','utf8'));
+  for(let n=1;n<=30;n++){
+    const root=w.document.querySelector('main'),data=w.LivStories[n];
+    data.listening.forEach((item,i)=>item.questions.forEach((q,j)=>{
+      const state={reader:{active:'l'+(i+1),['l'+(i+1)]:{heard:true,second:!!j,first:!!j}}};
+      w.LivReader.mount(n,root,state,()=>{},()=>{});
+      root.querySelector('[data-read="reveal"]').click();
+      spots.push([...root.querySelectorAll('.lr-choice')].findIndex(b=>b.textContent===q[1]));
+    }));
+  }
+  assert.equal(spots.length,180);
+  for(const at of [0,1,2])assert.ok(spots.filter(x=>x===at).length>40,'place '+at);
+  assert.ok(spots.slice(1).filter((x,i)=>x===(spots[i]+1)%3).length<90,'not simply one further each time');
+  const texts=Object.values(w.LivStories).flatMap(s=>s.readings.map(r=>r.right));
+  for(const at of [0,1,2])assert.ok(texts.filter(x=>x===at).length>50,'text place '+at);
+  w.LivReader.leave();
+});
+
+test('Without sound the story can be read and the questions can be answered',()=>{
+  const {w,node,state,mount,players}=fixture(4);
+  w.LivReader.select(4,state,'listen');mount();
+  assert.equal(node('.lr-question'),null);
+  players[0].emit('error');
+  assert.ok(node('details .lr-line'));
+  assert.ok(node('.lr-question h2'));
+  assert.match(node('.lr-notice').textContent,/read the story/);
+  assert.ok(!state.reader.l1.heard,'the story still counts as not heard');
+  w.LivReader.leave();
+});
+
+test('Leaving a text returns to its own scene and English choices are not read as German',()=>{
+  const {w,node,state,tap}=fixture(3),back=[];
+  const root=w.document.querySelector('main');
+  state.reader={active:'r5'};
+  w.LivReader.mount(3,root,state,()=>{},k=>back.push(k));
+  assert.equal(node('.lr-choice').lang,'');
+  tap('exit');assert.deepEqual(back,[5]);
+  state.reader.active='r3';
+  w.LivReader.mount(3,root,state,()=>{},k=>back.push(k));
+  assert.equal(node('.lr-choice').lang,'de');
+  w.LivReader.leave();
+});
+
+test('A tutor sees where the learner is, never the solution of an open question',()=>{
+  const {w,state,tap,mount,data}=fixture(3);
+  w.eval(fs.readFileSync('grammatik/mit-liv/tutor.js','utf8'));
+  const seen=[],asked=[];
+  const leave=w.LivTutor.attach({name:'Liv',ask:at=>asked.push(at),onEvent:e=>seen.push(e)});
+  w.LivReader.select(3,state,'read');mount();
+  const at=w.LivTutor.here,item=data.readings[0];
+  assert.equal(at.practice,'r1');assert.deepEqual([...at.choices],[...item.check.slice(1)]);
+  assert.ok(!('right' in at));assert.equal(at.solved,false);
+  tap('ask');assert.equal(asked.length,1);
+  tap('pick:'+((item.right+1)%3));tap('pick:'+item.right);
+  assert.deepEqual(seen.map(e=>e.type),['mistake','solved']);
+  assert.equal(seen[1].first,false);
+  w.LivTutor.next();assert.equal(state.reader.active,'r2');
+  w.LivReader.select(3,state,'l1');mount();
+  assert.equal(w.LivTutor.here.german,null,'the story stays hidden until it was heard');
+  leave();w.LivReader.leave();
 });

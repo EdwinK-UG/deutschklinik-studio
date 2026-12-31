@@ -48,6 +48,11 @@ canvas{letter-spacing:0} /* the page's tight spacing used to flip small canvas l
 .st-q{font:680 clamp(23px,3.6vw,30px)/1.2 var(--serif);letter-spacing:-.015em}
 .st-gap{display:inline-block;min-width:2.6em;border-bottom:4px solid #b9c6e6;line-height:1.05;color:var(--good)}
 .st-gap.st-full{border-color:transparent;min-width:0}
+.st-line{display:flex;flex-wrap:wrap;justify-content:center;gap:4px .3em}
+.st-slot{display:inline-block;min-width:2.2em;border-bottom:4px solid #b9c6e6;line-height:1.08}
+.st-slot.st-full{min-width:0;color:var(--navy)}
+.st-word.st-used{opacity:.18!important}
+.st-forward{display:flex;gap:10px;align-items:center}
 .st-words{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:18px 0 4px}
 .st-word{min-width:112px;min-height:56px;padding:9px 22px;border-radius:18px;background:#fff;border:2px solid #cfd9ee;font-size:22px;font-weight:700}
 .st-word:hover:enabled{border-color:var(--blue)}
@@ -67,6 +72,8 @@ canvas{letter-spacing:0} /* the page's tight spacing used to flip small canvas l
 .st-own input{font:inherit;width:5em;color:var(--good);background:none;border:0;border-bottom:4px solid #b9c6e6;border-radius:0;padding:0 .1em;text-align:center}
 .st-table{display:grid;gap:8px;max-width:500px;margin:18px auto 0}
 .st-row{display:grid;grid-template-columns:3.2em auto 1fr auto;gap:.5em;align-items:baseline;text-align:left;width:100%;background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 18px;font-size:21px}
+.st-lead{grid-template-columns:auto 1fr auto}.st-lead span:first-child{display:none}
+.st-row small{color:var(--muted);font-size:16px;font-weight:400;margin-left:.4em}
 .st-row b{color:var(--blue);font-weight:780}
 .st-row .ic{width:20px;color:#7f90b8;align-self:center}
 .st-row.st-on,button.st-row:hover{background:var(--mist);border-color:#a9bdf5}
@@ -75,7 +82,7 @@ canvas{letter-spacing:0} /* the page's tight spacing used to flip small canvas l
 .st-more summary{cursor:pointer;color:#2446b4;font-weight:680;padding:11px 0}
 .st-more .st-table{margin-top:12px}
 .st-foot{display:flex;justify-content:space-between;align-items:center;min-height:56px;margin-top:14px}
-@media(max-height:960px) and (min-width:700px){.st-play{max-width:clamp(520px,calc((100vh - 474px)*1.78),820px)}.st-body{padding-top:12px}}
+@media(max-height:960px) and (min-width:700px){.st-play{max-width:760px}.st-picture{max-width:clamp(480px,calc((100vh - 478px)*1.78),760px);margin-left:auto;margin-right:auto}.st-body{padding-top:10px}.st-table{gap:7px}.st-table .st-row{padding-top:9px;padding-bottom:9px}.st-rule{margin-top:12px}}
 @media(min-width:700px){.st-play:has(.st-picks){max-width:820px!important}}
 @media(max-width:620px){
   .st-hello{margin-bottom:22px}.st-hello p{font-size:17px}
@@ -83,6 +90,7 @@ canvas{letter-spacing:0} /* the page's tight spacing used to flip small canvas l
   .st-picture{border-radius:18px;margin:0 -6px;width:calc(100% + 12px)}
   .st-n3{grid-template-columns:1fr;max-width:clamp(160px,calc((100svh - 340px)*.6),270px);margin:12px auto 0;gap:6px}.st-body:has(.st-n3) .st-say{min-height:44px;padding-top:6px}
   .st-word{min-width:92px;padding:9px 16px}
+  .st-say,.st-you,.st-you span{scroll-margin-bottom:100px}
   .st-foot{position:sticky;bottom:0;background:linear-gradient(#f8faff00,#f8faff 22%);padding:16px 0 10px}
 }
 @media(prefers-reduced-motion:reduce){.st-you .ic{animation:none!important}.st-card canvas{transition:none}}

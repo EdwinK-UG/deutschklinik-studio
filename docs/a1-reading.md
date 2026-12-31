@@ -4,7 +4,7 @@ All 30 guided A1 chapters have one reading per teaching clip. Chapter 2 has six 
 
 ## Content and sound
 
-The original German texts follow the order of the teaching clips. Chapters 1 and 2 use `grammatik/mit-liv/readings.js`. Chapters 3–30 each load their own `grammatik/mit-liv/readings/<chapter>.js`, numbered in course order. The browser draws the same scene as the corresponding clip. Reading checks use a zero-based `right` index. Each listening question lists the prompt, model answer and two distractors. The player rotates the choices.
+The original German texts follow the order of the teaching clips. Chapters 1 and 2 use `grammatik/mit-liv/readings.js`. Chapters 3–30 each load their own `grammatik/mit-liv/readings/<chapter>.js`, numbered in course order. Each item has its own `shot`, a picture line for `steps-scenes.js`. Reading checks use a zero-based `right` index and `why`, one hint per wrong choice. `en: true` marks English choices. Each listening question lists the prompt, model answer and two distractors. `clue` holds the first and last line that contain each answer: a wrong choice offers that part again, and from the second miss also as text. The player spreads the choices by a fixed hash of the item.
 
 Practice uses static MP3s in `assets/lesen-a1/`. Chapters 1–2 retain their 43 original recordings by Sarah – Storyteller (Eleven Multilingual v2, German, speed 0.87).
 
@@ -22,7 +22,7 @@ Chapters 3–30 have 616 temporary recordings. Piper rendered these locally with
 
 ## Progress and privacy
 
-The chapter's existing per-learner state stores progress under `reader`. Listening questions and transcripts unlock when the track ends. Correct checks count only in this activity. No attempt is sent to course grading.
+The chapter's existing per-learner state stores progress under `reader`. Listening questions and transcripts unlock when the track ends, or when the recording cannot be played. Correct checks count only in this activity. No attempt is sent to course grading.
 
 Microphone capture is optional, starts only on request and stops after 20 seconds at most. A temporary local audio URL allows comparison with the model. The recording is discarded on deletion, re-recording, changing questions or leaving the activity. Browsers without a usable microphone still offer oral prompts, answer choices and recorded models. Speech is not scored automatically.
 

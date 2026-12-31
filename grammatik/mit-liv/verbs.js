@@ -105,6 +105,7 @@ window.startLiv = async opts => {
     try { await import('./readings/'+chapter+'.js?v=1'); }
     catch { console.warn('Reading activities unavailable for chapter',chapter); }
   }
+  await window.LivStep?.load(chapter);
   if (chapter===2) stageKitchen(film);
   clips=unit?lessonSequence(unit, chapter, film, lines):sequence();
   const select=$('chapters');

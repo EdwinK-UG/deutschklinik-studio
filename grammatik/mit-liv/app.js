@@ -7,7 +7,7 @@ const next=(a,h,cls='')=>btn(a,h+icon('ArrowRight'),'primary '+cls);
 const ib=(a,n,h,cls='')=>btn(a,icon(n),'ib '+cls,'aria-label="'+h+'" title="'+h+'"');
 const closeButton=ib('close','X','Close');
 const {lesson,trans}=COURSE;
-const blank=()=>({name:Garden.firstName(journey.firstName)||'',part:0,watched:{},clipTime:{},fixed:[],misses:[],redo:null,path:'cinema',backToPart:null,intro:0,lessonStep:0,readWords:{},triedYard:{},start:false,current:'cinema',mini:0,tries:[],done:[],filmAt:0,round:0,game:[],pack:0,index:0,practice:{},card:0,say:0,mute:false,cc:true,checked:[],seen:[],album:false});
+const blank=()=>({name:Garden.firstName(journey.firstName)||'',part:0,watched:{},clipTime:{},fixed:[],misses:[],redo:null,path:'cinema',backToPart:null,intro:0,lessonStep:0,readWords:{},triedYard:{},start:false,current:'steps',mini:0,tries:[],done:[],filmAt:0,round:0,game:[],pack:0,index:0,practice:{},card:0,say:0,mute:false,cc:true,checked:[],seen:[],album:false});
 let s=blank(),view='home',toastTime,busy=false;
 if(journey.state)Object.assign(s,journey.state);
 if(journey.firstName&&!s.customName)s.name=Garden.firstName(journey.firstName)||'';
@@ -30,15 +30,21 @@ function go(to,autoplay=false){
  if(to==='play'&&!readyFor(8))return routeToClip(8);
  if(to==='cinema'){s.current='cinema';s.path='cinema';s.inIntro=false}
  if(to!=='first'&&view==='first')s.backToPart=null;
- LivReader.leave();
+ LivReader.leave();LivStep.leave();
  stopSequence();
  if(dialog.open)returnFromFilm();if(book.open)book.close();if(settings.open)settings.close();
  clearIntro();unmount();Stage.pause();view=to;$('toast').hidden=true;let i=routes.indexOf(to);
  if(i>=0){s.path=to;s.current=to;s.start=true;s.inIntro=false}
  s.readerOpen=to==='reader';
  save();renderHeader();root.innerHTML='';document.title='Deutschklinik · A1 · '+(labels[i]||'Photo day');
- ({home,reader:()=>LivReader.mount(1,root,s,save,routeToClip),cinema:()=>cinema(autoplay),first:showIntro,learn,review,film:()=>watch(autoplay),play,practice,packs,speaking,examples,finish,guide,report}[to])();
+ ({home,steps,reader:()=>LivReader.mount(1,root,s,save,k=>s.fromFilm?routeToClip(k):go('steps'),window.LivStep?.has(1)?LivStep.artwork:null),cinema:()=>cinema(autoplay),first:showIntro,learn,review,film:()=>watch(autoplay),play,practice,packs,speaking,examples,finish,guide,report}[to])();
  root.focus({preventScroll:true});scrollTo(0,0);callPanel?.refresh()
+}
+// The chapter in small steps comes first. The clips, games and film stay one tap away.
+LivStep.has(1);
+function steps(){
+ s.current='steps';save();
+ LivStep.mount({root,state:s,save,chapter:1,lines:Object.fromEntries(Object.entries(SOUND).map(([id,url])=>[id,{url}])),icon,esc,notice:toast,scene(){},more:[['home','Camera','Photo games and clips']]})
 }
 function head(i,title,lead=''){
  return '<div class="between crumbs"><div class="row">'+btn('home',icon('ChevronLeft')+'My journey','link')+icon('ChevronRight')+'<span>Chapter 1</span>'+icon('ChevronRight')+'<span>'+(labels[i]||'Explore')+'</span></div><div class="ticks">'+routes.map((r,j)=>btn(r,'',i===j?'now':s.done.includes(r)?'done':'','title="'+labels[j]+'" aria-label="'+labels[j]+'"')).join('')+'</div></div><div class="pageTitle"><h1>'+title+'</h1>'+(lead?'<p>'+lead+'</p>':'')+'</div>'
@@ -53,11 +59,11 @@ function photoTiles(){
  return '<div class="tiles">'+routes.map((r,i)=>btn(r,'<span class="tileIcon c'+i+'">'+icon(symbols[i])+'</span><span><strong>'+labels[i]+'</strong><small>'+details[i]+'</small></span><span class="number">'+(done.includes(r)?icon('Check'):i+1)+'</span>','tile '+(r===s.current?'current ':'')+(done.includes(r)?'complete':''))).join('')+'</div>'
 }
 function home(){
- const cta=s.inIntro?'Continue with Liv':{cinema:!s.part?'Meet Liv':'Back to clip '+s.part,learn:'Back to my question',review:'See my answers',film:'Continue the story',play:'Play round '+(s.round+1),practice:'Continue Üben',finish:'My photo album'}[s.current];
- const lead={cinema:'Watch one little scene at a time. Then try the game that goes with it.',learn:'You’re on question '+(s.mini+1)+' of 16. You can always replay the clue.',review:'Your photos are ready. Try changing who’s talking.',film:'One coin and two photo booths. Will the family get their picture?',play:'Help the family earn ten photo prints.',practice:'Your last answer is waiting.',finish:'You finished Chapter 1!'};
+ const cta=s.inIntro?'Continue with Liv':{steps:s.steps?.at&&Object.keys(s.steps.at).length?'Continue step by step':'Start step by step',cinema:!s.part?'Meet Liv':'Back to clip '+s.part,learn:'Back to my question',review:'See my answers',film:'Continue the story',play:'Play round '+(s.round+1),practice:'Continue Üben',finish:'My photo album'}[s.current];
+ const lead={steps:'Small steps at your own pace: see it, hear it, say it, use it.',cinema:'Watch one little scene at a time. Then try the game that goes with it.',learn:'You’re on question '+(s.mini+1)+' of 16. You can always replay the clue.',review:'Your photos are ready. Try changing who’s talking.',film:'One coin and two photo booths. Will the family get their picture?',play:'Help the family earn ten photo prints.',practice:'Your last answer is waiting.',finish:'You finished Chapter 1!'};
  root.innerHTML='<div class="welcome between"><h1>'+(s.start?'Welcome back':'Hallo')+(s.name?', '+esc(s.name):'')+'! <span class="sunny">✳</span></h1>'+btn('contents','<strong>Chapter 1 <span>of 30</span></strong><progress max="30" value="'+(s.done.length===5?1:0)+'" aria-label="Chapters complete"></progress>','progress')+'</div>'+
  '<section class="hero"><div class="copy"><div class="tag">'+icon('Camera')+' Chapter 1 &nbsp;·&nbsp; Personalpronomen</div><h2>Who’s in<br><em>the photo?</em></h2><p>'+lead[s.current]+'</p>'+next('continuePath',cta)+'<div class="quiet">'+icon('Clock')+(s.start?'Pick up where you left off':'Start with one minute of German')+'</div></div><div class="world">'+scene('home','Mia, Opa and Lena at the photo booth',ib('greet','Volume2','Hear Mia say hello','greet')+'<div id="welcomeCC" hidden>Hallo, ich bin Mia. Machst du mit?</div>')+'</div></section>'+
- '<div class="between stripTitle"><h2>Today’s adventure</h2><span>'+s.done.length+' of 5 steps complete</span></div>'+photoTiles()+LivReader.links(1,0)+'<div class="mapExtras">'+btn('watchPath',icon('Clapperboard')+'Short clips','link')+btn('introResume',icon('Sun')+(s.introDone?'Revisit first words':'Keep learning with Liv'),'link')+btn('shelf',icon('BookOpen')+'My words','link')+'</div>'+
+ '<div class="between stripTitle"><h2>Today’s adventure</h2><span>'+s.done.length+' of 5 steps complete</span></div>'+photoTiles()+LivReader.links(1,0)+'<div class="mapExtras">'+btn('steps',icon('Route')+'Step by step','link')+btn('watchPath',icon('Clapperboard')+'Short clips','link')+btn('introResume',icon('Sun')+(s.introDone?'Revisit first words':'Keep learning with Liv'),'link')+btn('shelf',icon('BookOpen')+'My words','link')+'</div>'+
  '<div class="extras">'+btn('guide',icon('BookOpen')+'Word guide','link')+btn('examples',icon('Quote')+'Examples','link')+btn('speaking',icon('Mic')+'Sprechen','link')+'</div>';
  mount('home')
 }
@@ -313,14 +319,14 @@ function finish(){
 function pauseMenu(){LivReader.pause();pauseIntro();if(video?.run)toggle();else stopVoice();Stage.pause();save()}
 function profile(){
  pauseMenu();settings.innerHTML='<div class="between"><h2>My settings</h2>'+closeButton+'</div><p>This device remembers your place. Your name here only changes Liv’s greeting.</p><p class="voiceNote">Liv · '+tone('w0')+'<br>Film · '+(TIMES.e01.cloud?'Google Chirp 3 HD':availableVoice('en-us')&&availableVoice('de')?'Google browser voices':'Offline preview')+'</p><form id="setName"><label>First name<input id="name" type="text" maxlength="18" value="'+esc(s.name)+'" required></label><div class="between foot">'+btn('reset','Restart chapter','link')+'<button class="primary">Save</button></div></form>';
- settings.showModal();$('setName').onsubmit=e=>{e.preventDefault();s.name=Garden.firstName($('name').value)||'';s.customName=true;save();settings.close();renderHeader();if(['home','finish','first','cinema'].includes(view))go(view)}
+ settings.showModal();$('setName').onsubmit=e=>{e.preventDefault();s.name=Garden.firstName($('name').value)||'';s.customName=true;save();settings.close();renderHeader();if(['home','finish','first','cinema','steps'].includes(view))go(view)}
 }
 document.addEventListener('click',e=>{
  let el=e.target.closest('[data-act]');if(!el||el.disabled)return;
  const [key,arg]=el.dataset.act.split(':'),i=+arg;
- if(['home','learn','review','play','film','practice','packs','guide','examples','speaking','finish'].includes(key)){go(key);return}
+ if(['home','steps','learn','review','play','film','practice','packs','guide','examples','speaking','finish'].includes(key)){go(key);return}
  switch(key){
- case 'study': LivReader.select(1,s,arg);s.start=true;go('reader');break;
+ case 'study': LivReader.select(1,s,arg);s.fromFilm=['cinema','learn'].includes(s.current);s.start=true;go('reader');break;
  case 'contents':pauseMenu();journey.content();break;
  case 'level':pauseMenu();journey.level();break;
  case 'profile':profile();break;
@@ -378,7 +384,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden){save();if(
 window.addEventListener('pagehide',save);
 let callPanel=null;
 if(journey.practice) LivReader.select(1,s,journey.practice);
-go(journey.practice||s.readerOpen?'reader':s.inIntro?'first':[...routes,'cinema'].includes(s.current)?s.current:'home');
+go(journey.practice||s.readerOpen?'reader':s.inIntro?'first':[...routes,'cinema','steps'].includes(s.current)?s.current:'home');
 window.livReady();
 
 // Only the Chapter 1 adult test link loads live voice. The lesson and all
