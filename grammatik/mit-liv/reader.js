@@ -53,7 +53,7 @@ window.LivReader = (() => {
     const events=new AbortController(), opt={signal:events.signal};
     const track=new Audio(), example=new Audio();
     let reveal=false, wrong=-1, disposed=false, requesting=false, recorder, stopTimer, recordingURL;
-    let question=record.second?1:0, recordingSession=0;
+    let question=record.second?1:0, recordingSession=0, stopAt=Infinity, again=false;
     const canRecord=window.isSecureContext && window.MediaRecorder && navigator.mediaDevices?.getUserMedia;
     const title=listening?'Listen & speak':'Read & listen';
     const index=order.indexOf(id);
@@ -193,7 +193,7 @@ window.LivReader = (() => {
       const [prompt,...answers]=listening?item.questions[question]:item.check;
       const right=correctIndex();
       if(listening) answers.splice(right,0,answers.shift());
-      const solved=record.done || (listening && !question && record.first);
+      const solved=(record.done && !again) || (listening && !question && record.first);
       const heading=listening?'Say your answer · '+(question+1)+' of 2':'Quick check';
       const offered=!listening||reveal||solved;
       box.innerHTML=`<div class="lr-eyebrow">${symbol(listening?'Mic':'PencilLine')}${heading}</div>
@@ -265,13 +265,14 @@ window.LivReader = (() => {
       if(cmd==='discard') {stopCapture(true);q('.lr-voice').innerHTML=speakTools();return}
       if(['mine','question','answer'].includes(cmd)) {
         example.src=cmd==='mine'?recordingURL:src(file+(cmd==='answer'?'a':'q')+question);
-        example.playbackRate=progress.slow ? .8 : 1;
+        example.playbackRate=progress.slow && cmd!=='mine' ? .8 : 1;
         return play(example);
       }
       if(['play','replay','line'].includes(cmd)) {
         if(cmd==='play' && running) {updateTrack();return}
         if(track.error)track.load();
         if(cmd!=='play'||track.ended)track.currentTime=cmd==='line'?times[+arg]:0;
+        stopAt=cmd==='line'?times[+arg+1]??Infinity:Infinity;
         return play(track);
       }
       if(cmd==='next') {
@@ -284,16 +285,16 @@ window.LivReader = (() => {
       if(cmd==='reveal') reveal=true;
       if(cmd==='retry') {
         stopCapture(true);question=0;reveal=false;wrong=-1;
-        record.second=false;record.first=false;record.done=false;
+        record.second=false;record.first=false;again=true;
       }
       if(cmd==='pick') {
         const right=correctIndex();
         if(+arg!==right) wrong=+arg;
         else if(listening&&!question)record.first=true;
-        else record.done=true;
+        else {record.done=true;again=false}
       }
       save();list();drawCheck();
-      const focus=q('.lr-miss, .lr-correct button, .lr-next .lr-primary, .lr-choice, .lr-question button');
+      const focus=['.lr-miss','.lr-correct button','.lr-next .lr-primary','.lr-choice','.lr-question button'].map(q).find(Boolean);
       focus?.focus({preventScroll:true});
       q('.lr-check').scrollIntoView({block:'nearest'});
     }
@@ -304,6 +305,7 @@ window.LivReader = (() => {
       updateTrack();
     });
     on(track,'timeupdate',()=>{
+      if(!track.paused && track.currentTime>=stopAt-.12){stopAt=Infinity;track.pause()}
       updateTrack();
       if(!track.paused && Math.floor(track.currentTime)!==Math.floor(record.at||0))saveTime();
     });

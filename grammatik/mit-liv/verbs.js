@@ -611,6 +611,7 @@ function results() {
 
 function render() {
   window.LivReader?.leave();
+  window.LivStep?.leave();
   stopFilm();
   voice.pause();
   window.speechSynthesis?.cancel();
@@ -620,8 +621,10 @@ function render() {
   $('nav').innerHTML=button('home',icon('Route')+'My journey','nav'+(exercise?'':' picked'))+
     button('packs',icon('PencilLine')+'Üben','nav'+(exercise?' picked':''))+
     button('contents',icon('BookOpen')+'Course content','nav');
-  const reader=()=>LivReader.mount(chapter,root,state,save,part=>go('cinema',{part}),unit?{still,paintStills}:null);
-  const views={reader,cinema,game:task,results,packs,practice:task,examples:languageCards,speak:languageCards};
+  const reader=()=>LivReader.mount(chapter,root,state,save,part=>go('cinema',{part}),window.LivStep?.has(chapter)?LivStep.artwork:unit?{still,paintStills}:null);
+  const guided=window.LivStep?.has(chapter);
+  const home=()=>guided&&!state.film?LivStep.mount({root,state,save,chapter,lines,icon,esc,notice}):cinema();
+  const views={reader,cinema:home,game:task,results,packs,practice:task,examples:languageCards,speak:languageCards};
   views[state.view]();
   root.focus({preventScroll:true});
   scrollTo(0,0);
@@ -670,7 +673,8 @@ document.addEventListener('click',e=>{
     case 'contents': return host.content();
     case 'level': return host.level();
     case 'retry': if (replay.open) replay.close(); else render(); return;
-    case 'home': return go('cinema');
+    case 'home': if(state.steps)state.steps.open=null; return go('cinema',{film:false});
+    case 'film': return go('cinema',{film:true,part:0});
     case 'clip': return go('cinema',{part:n});
     case 'discover': {
       const poster=$('poster');

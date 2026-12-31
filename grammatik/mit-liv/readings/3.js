@@ -12,7 +12,7 @@ window.LivStories[3] = {
     { title:'An der Tür', focus:'das ist · das sind', tip:'Count the people in each introduction.',
       lines:['Wer ist da?', 'Das ist Paul, mein Bruder.', 'Und das sind Lena und Anton.', 'Das sind meine Freunde. Alle kommen zum Frühstück!'],
       right:2, check:['How does Sepp introduce both friends?', 'Das ist Paul.', 'Das ist Lena.', 'Das sind Lena und Anton.'] },
-    { title:'Heute lieber Tee', focus:'mag · möchte', tip:'Compare what Sepp usually likes with his order today.',
+    { title:'Sepp bestellt', focus:'mag · möchte', tip:'Compare what Sepp usually likes with his order today.',
       lines:['Sepp, du magst doch Kaffee!', 'Ja, ich mag Kaffee.', 'Heute möchte ich aber Tee.', 'Einen Tee mit Milch, bitte!'],
       right:0, check:['What is Sepp asking for today?', 'Tee mit Milch', 'Kaffee mit Milch', 'Wasser'] },
     { title:'Was ist heute?', focus:'weißt · weiß · wissen', tip:'Notice how wissen changes when a whole group knows something.',
