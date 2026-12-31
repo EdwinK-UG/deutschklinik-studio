@@ -81,3 +81,12 @@ A chapter without a scene can have the film too (lesson 415 at first): its entry
 - **Where the film lies:** in the private bucket with the chapter's recordings, as `k<n>/<sha256 of the file>.mp3`. It is an MP4 (H.264, AAC, `+faststart`), but `/film-audio/clip` only serves names ending in `.mp3`, so it carries that ending. The page fetches it whole and plays it as `video/mp4` from memory, which also makes jumping work on an iPhone. Keep it to a few megabytes.
 - **Cues in `k<n>/manifest.json`:** `k<n>-opening|film|-` (the key, the length, and the spoken words in `say`) and `k<n>-opening|data|-`, whose `say` is JSON: `{ "lines": [{ "at", "to", "name"?, "text", "en"? }] }`, the subtitles a phone shows in readable size under the picture.
 - **Without the cues** the section stays, and its button says that the film cannot be loaded. The scene below works as usual.
+
+## A whole lesson as one film in parts
+
+Lesson 413 (`grammatik/uhrwerkstatt/`, since 31 Dec 2026) is a nine-minute film drawn in 3D with its ten practice rounds below it. Its `WERKSTATT` entry has `hero: true` and `fit: true`: the frame is as tall as the lesson and tells the page its height (`werkstatt-height`).
+
+- **Everything of the lesson is private.** The cues `k413-film|<file>|-` name the film parts (`film01.mp4` …), the pictures, sounds and voices, each stored as `k413/<sha256>.mp3` like an opening film. `k413-film|data|-` holds, as JSON, the boards, subtitles, chapters, rounds and answers (`format: "film-3d-v1"`). The repository has only the page's code and the poster `assets/film/k413/opening.webp`.
+- **The film lies in short parts**, cut where nobody speaks. The first one is short (22 seconds, about 3 MB), so that the picture moves soon after the tap; the next ones load while it plays. `film.js` plays them with two video elements that take turns and wakes both inside the first tap, because a phone lets only such an element sound later.
+- **The rounds** play through one audio context (`klang.js`), and the film lets go of its files before they start.
+
