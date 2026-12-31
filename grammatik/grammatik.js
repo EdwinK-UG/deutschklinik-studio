@@ -1555,6 +1555,10 @@ const WERKSTATT = {
     opening: { poster: 'assets/film/k412/opening.webp', title: 'Der große Schirm', text: 'Lena kommt zu spät, Herr Berger denkt an Regen, und Frau Huber grillt weiter. Achte auf die Sätze mit „selbst wenn“ und „auch wenn“.', seconds: 35,
       next: 'Frau Huber bleibt dabei', nextText: 'Derselbe Garten, jetzt Schritt für Schritt: Wie du mit „selbst wenn“ und „auch wenn“ widersprichst. Danach übst du selbst.' },
     btn: ['grillfest', 'users', 'Frau Huber bleibt dabei'], card: ['Frau Huber bleibt dabei', 'Beim Grillen hat Herr Berger viele gute Ideen, und Frau Huber bleibt bei ihrer Meinung. Dabei siehst du, wie „selbst wenn“ und „auch wenn“ funktionieren. Erklärt auf Englisch, mit Ton. Danach übst du selbst.', [['grillfest', 'Animation starten', 'play']]] },
+  // a whole lesson as one film in 3D, drawn in Blender (31 Dec 2026), with its ten rounds below it. Film, pictures, voices and
+  // words are the chapter's private recordings (cues "k413-film|…"); fit: the frame is as tall as the lesson
+  413: { uhrwerkstatt: ['grammatik/uhrwerkstatt/index.html?v=2', 'Die Uhrenwerkstatt – als dass und beinahe'], inline: true, audio: true, hero: true, fit: true, langs: ['en'],
+    btn: ['uhrwerkstatt', 'users', 'Die Uhrenwerkstatt'], card: ['Die Uhrenwerkstatt', 'Opa Sepp bringt Meister Anton eine alte Standuhr, und beinahe geht etwas kaputt. Dabei siehst du, wie „als dass“, „fast“ und „beinahe“ funktionieren. Erklärt auf Englisch, mit Ton. Danach übst du selbst.', [['uhrwerkstatt', 'Animation starten', 'play']]] },
   // the 3D cast (30 Dec 2026): no opening film, the storm's story starts in the scene itself
   414: { dorfwelle: ['grammatik/dorfwelle/index.html?v=1', 'Radio Dorfwelle – Passiv: früher, nur gedacht, berichtet'], inline: true, audio: true, hero: true, langs: ['en'],
     btn: ['dorfwelle', 'users', 'Radio Dorfwelle'], card: ['Radio Dorfwelle', 'Der Morgen nach dem Sturm: Frau Adler fragt Opa Sepp und Anton, was passiert ist. Dabei siehst du, wann „war“, „wäre“ und „sei“ vor „worden“ gehört. Erklärt auf Englisch, mit Ton. Danach übst du selbst.', [['dorfwelle', 'Animation starten', 'play']]] },
@@ -2032,7 +2036,7 @@ function mountHero(c) {
     f.style.height = Math.round(contentHeight || room) + 'px';
   };
   const queueSize = () => { cancelAnimationFrame(resizeFrame); resizeFrame = requestAnimationFrame(size); };
-  const fitHeight = c1Players.has(c) ? h => { contentHeight = Math.min(4000, Math.max(0, h)); queueSize(); } : null;
+  const fitHeight = c1Players.has(c) || W.fit ? h => { contentHeight = Math.min(4000, Math.max(0, h)); queueSize(); } : null;
   if (c1Twice.has(c)) f.loading = 'lazy';      // the second film of the page loads when the reader comes near it
   host.append(f); size(); queueSize();
   const off3d = mount3d(c, f);
