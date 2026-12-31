@@ -2334,7 +2334,7 @@ async function openLiv(n=1) {
     frame.title = livTitle(n,en());
     frame.allow = 'fullscreen; autoplay; microphone';
     frame.referrerPolicy = 'no-referrer';
-    frame.src = 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=9' : 'verbs.html?v=7');
+    frame.src = 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=10' : 'verbs.html?v=8');
     frame.style.visibility='hidden';
     frame.onload = async () => {
       if (!active()) return;
@@ -2392,7 +2392,7 @@ function openPractice(n, anchor) {
   frame.title=title+(en()?' · Read and listen':' · Lesen und Hören');
   frame.allow='autoplay; microphone';
   frame.referrerPolicy='no-referrer';
-  frame.src='grammatik/leseraum/index.html?v=3';
+  frame.src='grammatik/leseraum/index.html?v=4';
   frame.onerror=fallback;
   frame.onload=async()=>{
     if(!active())return;

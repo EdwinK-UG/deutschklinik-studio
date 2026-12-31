@@ -1,11 +1,16 @@
-import {liveTransport} from './live-transport.mjs';
-import {conversation} from './live-speech.mjs?v=5';
-import {teachingBoard} from './live-board.mjs?v=2';
-import {filmContext,buildLesson} from './live-scenes.mjs?v=2';
+import {liveTransport} from './live-transport.mjs?v=2';
+import {conversation} from './live-speech.mjs?v=8';
+import {teachingBoard} from './live-board.mjs?v=4';
+import {filmContext,buildLesson} from './live-scenes.mjs?v=3';
+import {screenOf,lessonIndex} from './live-context.mjs?v=1';
 
 // Only authored lesson content. Exclude personalised greetings, answer fields,
 // grades and the user's profile from Liv's context.
+// Pages with "Ask Liv" say themselves what the learner is looking at (tutor.js).
+const withAsk=()=>['steps','reader','learn','play','practice','speaking','home'].includes(view);
 function lessonExample(){
+  const own=withAsk()&&screenOf(window.LivTutor?.here);
+  if(own)return own;
   if(view==='first'){
     const i=s.intro;
     if(i===0)return 'Hallo!';
@@ -37,7 +42,7 @@ export function install(config){
   const host=el('aside');
   host.setAttribute('aria-label','Ask Liv');
   const panel=host.attachShadow({mode:'open'});
-  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=3';
+  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=5';
   const launch=makeButton('Talk to Liv',show,'launch');
   const shell=el('section',null,'call');
   const picture=el('div',null,'stage');
@@ -50,7 +55,6 @@ export function install(config){
   document.body.append(host);
   let channel,chat,actor,loading,connected=false,code='',attempt=0,example='';
   const current=()=>view==='first'&&$('field')&&live?live:actor;
-  const inQuiz=()=>['learn','play','practice'].includes(view);
   const mark=(word='')=>{
     root.querySelectorAll('.modelLine .syllable').forEach(n=>{
       const k=n.textContent.toLowerCase().replace(/[^a-zäöüß]/g,'');
@@ -64,17 +68,24 @@ export function install(config){
     else actor?.act('nod',null,'');
   }
   function pause(){
-    pauseExamples();stopSequence();pauseMenu();
+    pauseExamples();stopSequence();pauseMenu();window.LivStep?.quiet();
     root.querySelectorAll('.syllable.lit').forEach(n=>n.classList.remove('lit'));
   }
-  const guide=buildLesson(CLIPS,shots,frames,COURSE.lesson.examples);
+  const steps=window.LivTutor?.lesson()??window.LivStep?.script();
+  const guide=lessonIndex(steps,buildLesson(CLIPS,shots,frames,COURSE.lesson.examples),window.LivTutor?.here?.title||'Chapter 1');
   const board=teachingBoard(shell,el,makeButton,(keys,stop)=>chat?.explainView(keys,stop),guide.cards);
   const api={
     lesson:guide.rows,cards:guide.cards,
+    // An answer that would solve the open exercise is stopped before it is heard. The example takes its place.
+    leaks:text=>window.LivTutor?.leaks(text)??false,
+    rescue(reply){if(guide.cards.has('example'))board.present('example',reply)},
+    exercise:on=>shell.classList.toggle('exercise',on),
+    lessonSounding:()=>!!(window.LivStep?.sounding||window.LivHelp?.sounding),
     present(id,reply){
       if(view==='first'&&['solo','friend','team'].includes(id))return;
       board.present(id,reply);
     },
+    presentWords(text,reply){if(view!=='first')board.words(text,reply)},
     el,makeButton,mouthAt:Garden.mouthAt,restore,
     silence:()=>current()?.stop(),wake:ms=>current()?.wake(ms),
     beforeCall(){
@@ -96,11 +107,10 @@ export function install(config){
     board.hide();++attempt;
     chat?.dispose();chat=null;connected=false;
     channel?.close();channel=null;
-    body.replaceChildren();shell.hidden=true;launch.hidden=inQuiz();
+    body.replaceChildren();shell.hidden=true;launch.hidden=withAsk();
     document.body.classList.remove('with-live-tutor');
   }
   function show(){
-    if(inQuiz())return;
     launch.hidden=true;shell.hidden=false;document.body.classList.add('with-live-tutor');
     if(!loading){
       loading=Garden.init(canvas,()=>picture.hidden=true).then(rig=>{
@@ -150,8 +160,10 @@ export function install(config){
     }
   }
   function refresh(){
-    if(inQuiz()){if(!shell.hidden)collapse();launch.hidden=true;return}
-    if(shell.hidden){launch.hidden=false;return}
+    const similar=window.LivTutor?.here?.exercise?.example;
+    if(similar?.picture)guide.cards.set('example',['',null,similar.picture,similar.german,similar.english,'An example like it']);
+    else guide.cards.delete('example');
+    if(shell.hidden){launch.hidden=withAsk();return}
     picture.hidden=!!($('field')&&live);
     if(!chat)return;
     if(connected)pause();
@@ -173,7 +185,7 @@ export function install(config){
   root.addEventListener('click',e=>{
     if(!chat)return;
     const line=e.target.closest('.lr-line,.modelLine,#roleWords,.sentence');
-    if(line && !inQuiz()){
+    if(line && !withAsk()){
       if(connected)pause();
       const text=view==='first'?lessonExample():line.querySelector('span')?.textContent||line.textContent;
       if(text)chat.focusOn(text);
@@ -185,6 +197,9 @@ export function install(config){
     if(e.composedPath().includes(host)&&e.key!=='Escape')e.stopPropagation();
   },true);
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!shell.hidden&&!document.querySelector('dialog[open]'))collapse()});
+  // "Ask Liv" offers the call; every new step or answer is news for Liv.
+  window.LivTutor?.attach({name:'Liv',talk:show});
+  window.LivTutor?.on(e=>{if(e.type!=='help')queueMicrotask(refresh)});
   shell.hidden=true;show();refresh();
   return {refresh,get running(){return connected}};
 }

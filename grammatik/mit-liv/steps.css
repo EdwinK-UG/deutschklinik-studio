@@ -94,3 +94,13 @@ canvas{letter-spacing:0} /* the page's tight spacing used to flip small canvas l
   .st-foot{position:sticky;bottom:0;background:linear-gradient(#f8faff00,#f8faff 22%);padding:16px 0 10px}
 }
 @media(prefers-reduced-motion:reduce){.st-you .ic{animation:none!important}.st-card canvas{transition:none}}
+/* A tablet held sideways or a low laptop window: picture on the left, words on the right, nothing below the fold. */
+@media(min-width:760px) and (max-height:740px){
+  .st-play:has(.st-picture){max-width:1080px;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);column-gap:30px;align-items:center}
+  .st-play:has(.st-picture)>.st-top,.st-play:has(.st-picture)>.st-foot{grid-column:1/-1}
+  .st-play .st-picture{max-width:none;margin:0}
+  .st-play:has(.st-picture) .st-de{font-size:clamp(27px,3.3vw,40px)}
+  .st-n2{max-width:620px;margin-left:auto;margin-right:auto}
+  .st-say,.st-you,.st-you span{scroll-margin-bottom:90px}
+  .st-foot{position:sticky;bottom:0;z-index:1;min-height:52px;margin-top:8px;padding:8px 0;background:linear-gradient(#f8faff00,#f8faff 22%)}
+}
