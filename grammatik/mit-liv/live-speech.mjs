@@ -154,7 +154,11 @@ export function conversation(host,api,cue,back){
     mic.title=stream?'Turn the microphone off':'Turn the microphone on';
     balance.textContent=remaining==null?'Free lesson':timeLeft(remaining)+' left this month';
   }
-  choice.onchange=provider.onchange=layout;
+  choice.onchange=layout;
+  provider.onchange=()=>{
+    company=/^Azure /.test(provider.selectedOptions[0]?.text||'')?'Microsoft':'ElevenLabs';
+    voiceInfo.textContent=company+' receives Liv’s reply text.';layout();
+  };
   function write(text,reply=false){
     spoken=reply;sub.hidden=spoken&&!subs&&!muted&&!unheard;
     sub.replaceChildren();nodes=[];activeIndex=-1;

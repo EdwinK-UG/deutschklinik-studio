@@ -1,6 +1,6 @@
 import {liveTransport} from './live-transport.mjs?v=2';
 import {directTransport,redeemCode} from './live-direct.mjs?v=2';
-import {conversation} from './live-speech.mjs?v=10';
+import {conversation} from './live-speech.mjs?v=11';
 import {teachingBoard} from './live-board.mjs?v=4';
 import {filmContext,buildLesson} from './live-scenes.mjs?v=3';
 import {screenOf,lessonIndex} from './live-context.mjs?v=1';
