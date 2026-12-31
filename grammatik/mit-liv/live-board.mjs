@@ -23,7 +23,11 @@ export function teachingBoard(shell,el,button,notify,available){
     const meta=el('div',null,'tileMeta');
     const frame=el('div',null,'framePicture');
     let sec=line;
-    if(i){
+    if(typeof shot==='string'){
+      const canvas=el('canvas');canvas.width=1040;canvas.height=585;
+      canvas.setAttribute('role','img');canvas.setAttribute('aria-label',LivStage.words(shot));
+      frame.append(canvas);LivStep.picture(canvas,shot,{hold:1.35});
+    }else if(i){
       const cue=CLIPS[i].lines.find(x=>x.id===line);
       const [offset,pose,heading]=shots[line][shot];
       const end=shots[line][shot+1]?.[0]??(cue.end-cue.start);
@@ -42,7 +46,8 @@ export function teachingBoard(shell,el,button,notify,available){
       still.src=CLIPS[0].src;
       frame.append(still);
     }
-    meta.append(el('span',i===0?'Welcome':CLIPS[i].bonus?'Challenge':'Clip '+i),el('span',fmt(sec)));
+    if(typeof shot==='string')meta.append(el('span',i?'Scene '+i:'Example'));
+    else meta.append(el('span',i===0?'Welcome':CLIPS[i].bonus?'Challenge':'Clip '+i),el('span',fmt(sec)));
     const de=el('strong',example);de.lang='de';
     tile.append(meta,frame,el('small',label),de,el('span',meaning));
     return tile;

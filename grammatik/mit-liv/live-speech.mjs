@@ -111,8 +111,13 @@ export function conversation(host,api,cue,back){
   function focusOn(value){
     const next=(value||'Chapter 1 · Personal pronouns').slice(0,235);
     if(next===example)return;
-    example=next;topic.textContent=example.split(' · ')[0]||example;
-    if(ready){cut(true);send({type:'focus',example});}
+    example=next;
+    // An open exercise stays readable in the panel, which covers the page on a phone. What Liv said before may
+    // hold its answer, so it leaves the screen.
+    const parts=example.split(' · '),exercise=/^Exercise/.test(example);
+    topic.textContent=exercise?[parts[1],parts.find(p=>p.startsWith('Choices: '))?.slice(9)].filter(p=>p&&!/^(Task|Example)/.test(p)).join('  ·  ')||parts[0]:parts[0]||example;
+    host.classList.toggle('exercise',exercise);api.exercise?.(exercise);
+    if(ready){cut(true);send({type:'focus',example});if(exercise)write('Ask me how it works.');}
   }
   host.append(meter,topic,sub,note,speedRow,form);
   if(live?.comparison)host.append(choice,providerRow,voiceInfo);
@@ -297,7 +302,7 @@ export function conversation(host,api,cue,back){
           gain.setTargetAtTime(.18,now,.012);
           gain.setTargetAtTime(1,now+.25,.045);
         }
-        send({type:'pcm',data:btoa(String.fromCharCode(...new Uint8Array(e.data)))});
+        if(!api.lessonSounding?.())send({type:'pcm',data:btoa(String.fromCharCode(...new Uint8Array(e.data)))});
       };
       source.connect(proc);proc.connect(ctx.destination);
       s.getAudioTracks()[0].onended=()=>{if(stream===s)disableMic();};
@@ -345,7 +350,12 @@ export function conversation(host,api,cue,back){
         break;
       case 'thinking':thinking=true;layout();note.textContent='Thinking…';break;
       case 'reply':cut(false);reply++;response=true;caption='';write('…');note.textContent='Liv is answering';layout();break;
-      case 'caption':if(response){caption+=d.text;write(caption);}break;
+      case 'caption':if(response){
+        caption+=d.text;
+        // Liv may explain an open exercise, never solve it. The text arrives before its sound.
+        if(api.leaks?.(caption)){cut(true);write('I won’t give that one away. Let’s look at one like it.');api.rescue?.(reply);idle();break;}
+        write(caption);
+      }break;
       case 'phrase':if(response){playOpening();phrase=d;collect=collectPhrase(d.ms);}break;
       case 'audio':if(response)audio(d.data);break;
       case 'done':playOpening();response=false;collect=null;phrase=null;idle();break;
