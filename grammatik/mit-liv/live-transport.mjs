@@ -1,4 +1,4 @@
-import {invitation,joinRoom} from './live-channel.mjs';
+import {invitation,joinRoom} from './live-channel.mjs?v=2';
 
 export async function liveTransport(code,config){
   const invite=await invitation(code);

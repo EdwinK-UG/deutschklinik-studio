@@ -16,7 +16,7 @@ export async function invitation(code){
 export async function joinRoom({invite,config,open,role,receive,closed}){
   const {room,key}=invite;
   const endpoint=new URL('/realtime/v1/websocket',config.supabaseUrl);
-  endpoint.protocol='wss:';
+  endpoint.protocol=/^(?:localhost|127\.0\.0\.1)$/.test(endpoint.hostname)?'ws:':'wss:';
   endpoint.searchParams.set('apikey',config.supabaseKey);
   endpoint.searchParams.set('vsn','1.0.0');
   const topic='realtime:dk-liv-v1-'+room;
