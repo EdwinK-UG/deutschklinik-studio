@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Die Uhrenwerkstatt – als dass und Beinahe-Ereignisse</title>
+<link rel="icon" href="../../favicon.svg?v=7">
+<meta name="robots" content="noindex">
+<link rel="preload" href="../../assets/film/k413/opening.webp" as="image">
+<link rel="stylesheet" href="style.css?v=1">
+<link rel="modulepreload" href="main.js?v=1">
+<link rel="modulepreload" href="film.js?v=1">
+</head>
+<body>
+<main id="app">
+  <section id="film" aria-label="The film">
+    <div id="pan"><div class="tt"></div></div>
+    <div id="stage">
+      <button id="start" type="button"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#1f6b52" stroke="#fff" stroke-width="3"/><path d="M32 24v32l26-16z" fill="#fff"/></svg><span id="load" role="status">Start, with sound</span></button>
+      <div id="wait" role="status" hidden></div>
+    </div>
+    <div id="cap"><div></div></div>
+    <div class="bar"><button id="pp" type="button">Play</button><button id="bk" type="button" aria-label="Back 5 seconds">−5 s</button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Place in the film"><span id="tm">0:00</span></div>
+    <div id="parts"></div>
+  </section>
+  <section id="play"><h2>Play along</h2><p>Things keep going wrong in the workshop. The ghost picture shows what nearly happened. Your right answer saves the day.</p>
+    <div id="rounds"><div><button id="go" class="btn go" type="button">Start the ten rounds</button></div></div></section>
+</main>
+<script type="module" src="main.js?v=1"></script>
+</body>
+</html>
