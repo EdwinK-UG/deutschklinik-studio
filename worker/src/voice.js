@@ -49,7 +49,7 @@ export async function voiceChoice(req, env, h, deps = {}) {
 // One German sentence as an mp3, for the speaking trainer.
 export async function azureSpeech(env, text, f) {
   if (!azure(env)) return null;
-  const voice = /^[a-z]{2}-[A-Z]{2}-\w{3,60}$/.test(env.AZURE_SPEECH_VOICE || "") ? env.AZURE_SPEECH_VOICE : "de-DE-SeraphinaMultilingualNeural";
+  const voice = /^[a-z]{2}-[A-Z]{2}-\w{3,60}$/.test(env.AZURE_SPEECH_VOICE || "") ? env.AZURE_SPEECH_VOICE : "en-US-EmmaMultilingualNeural";
   const clean = text.replace(/[<>&'"]/g, (c) => `&#${c.charCodeAt(0)};`);
   const r = await f(`https://${region(env)}.tts.speech.microsoft.com/cognitiveservices/v1`, {
     method: "POST", signal: AbortSignal.timeout(15000),
