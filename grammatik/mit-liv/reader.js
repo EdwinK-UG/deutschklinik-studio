@@ -1,8 +1,7 @@
-// Shared by Liv’s first two guided chapters. This practice is separate from
+// Shared by Liv’s guided A1 chapters. This practice is separate from
 // course credit. Only the small progress record goes through the chapter host.
 window.LivReader = (() => {
   const catalog=window.LivStories;
-  const artwork=(n,i)=>'short/'+(n===1?'card':'kitchen')+i+'.webp?v=2';
   const src=key=>'../../assets/lesen-a1/'+key+'.mp3';
   const time=t=>'0:'+String(Math.floor(t||0)).padStart(2,'0');
   const symbol=name=>`<svg aria-hidden="true" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[name]}</svg>`;
@@ -36,7 +35,12 @@ window.LivReader = (() => {
     current=null;
   }
 
-  function mount(n,root,state,save,returnToClip) {
+  function mount(n,root,state,save,returnToClip,artwork) {
+    function picture(i,mini=false) {
+      if (artwork) return artwork.still(i,mini);
+      const name=n===1?'card'+i:n===2?'kitchen'+i:'journey'+n;
+      return '<img alt="" src="short/'+name+'.webp?v=2">';
+    }
     leave();
     const data=catalog[n], progress=state.reader??={};
     const order=[...data.readings.map((_,i)=>'r'+(i+1)),...data.listening.map((_,i)=>'l'+(i+1))];
@@ -93,19 +97,32 @@ window.LivReader = (() => {
       saveTime();
       select(n,state,target);
       save();
-      mount(n,root,state,save,returnToClip);
+      mount(n,root,state,save,returnToClip,artwork);
       root.focus({preventScroll:true});scrollTo(0,0);
     }
     function notice(message) {q('.lr-notice').textContent=message}
     function list() {
+      // Only the current activity changes on an answer. Keep the painted scenes.
+      const currentRow=q('.lr-row[aria-current]');
+      if (currentRow) {
+        q('.lr-count small').textContent=progressLabel();
+        q('.lr-rail progress').value=count();
+        currentRow.classList.toggle('lr-done',!!record.done);
+        currentRow.querySelector('.lr-state').innerHTML=indicator(listening,record.done);
+        return;
+      }
+      function indicator(listen,done) {
+        return symbol(done?'CircleCheck':listen?'Headphones':'BookOpen')+
+          (done?'<span class="lr-sr">Completed</span>':'');
+      }
       function row(key,i) {
         const listen=key[0]==='l';
         const part=(listen?data.listening:data.readings)[i];
         const art=listen?part.art:i+1;
         const done=progress[key]?.done;
-        return action('open:'+key,`<img src="${artwork(n,art)}" width="68" height="44" alt="">
+        return action('open:'+key,`${picture(art,true)}
           <span><strong lang="de">${part.title}</strong><small>${listen?'Audio '+(i+1):'Clip '+(i+1)+' · '+part.focus}</small></span>
-          ${symbol(done?'CircleCheck':listen?'Headphones':'BookOpen')}${done?'<span class="lr-sr">Completed</span>':''}`,
+          <span class="lr-state">${indicator(listen,done)}</span>`,
           'lr-row'+(done?' lr-done':''),id===key?'aria-current="step"':'');
       }
       q('.lr-rail').innerHTML=`<div class="lr-count"><strong>Chapter ${n}</strong><small>${progressLabel()}</small></div>
@@ -141,7 +158,7 @@ window.LivReader = (() => {
               <div class="lr-eyebrow">${symbol(listening?'Headphones':'BookOpen')}${title} · ${listening?'Audio':'Clip'} ${number}</div>
               <h1 lang="de">${item.title}</h1>
               <div class="lr-focus">${listening?'Listen first. Then answer aloud.':item.focus}</div></div>
-              <div class="lr-photo"><img alt="" src="${artwork(n,listening?item.art:number)}"></div>
+              <div class="lr-photo">${picture(listening?item.art:number)}</div>
             </div>
             <div class="lr-body">
               <p class="lr-tip">${symbol('Lightbulb')}${item.tip}</p>
@@ -158,6 +175,7 @@ window.LivReader = (() => {
           <section class="lr-check" aria-label="Practice"></section>
         </section><aside class="lr-rail" tabindex="-1" aria-label="Activities"></aside></div></div>`;
       showTranscript();list();drawCheck();updateTrack();
+      artwork?.paintStills(root);
     }
     function speakTools() {
       if (!canRecord) return '<p>Say your answer aloud, then check it below.</p>';

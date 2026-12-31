@@ -2,6 +2,7 @@ const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const {JSDOM}=require('jsdom');
+const {recordingScript}=require('../tools/a1-reader-audio.cjs');
 
 function fixture(n) {
   const {window:w}=new JSDOM('<main tabindex="-1"></main>',{runScripts:'outside-only',url:'https://example.test/grammatik/mit-liv/'});
@@ -17,6 +18,7 @@ function fixture(n) {
     load(){}
   };
   w.eval(['art','readings','line-times','reader'].map(f=>fs.readFileSync('grammatik/mit-liv/'+f+'.js','utf8')).join('\n'));
+  if(n>2)w.eval(fs.readFileSync('grammatik/mit-liv/readings/'+n+'.js','utf8'));
   const root=w.document.querySelector('main');
   const node=selector=>root.querySelector(selector);
   const state={part:1,reported:{u1:true},practice:{old:1},watched:{0:true}};
@@ -28,41 +30,58 @@ function fixture(n) {
   return {w,node,state,tap,mount,players,data:w.LivStories[n]};
 }
 
-test('Only the first two chapters offer a reading for each teaching clip and an audio for each speaking prompt',()=>{
+test('Every A1 teaching clip has a reading and each listening prompt and model has a recording',()=>{
   const {w}=fixture(1);
-  assert.deepEqual(Object.keys(w.LivStories),['1','2']);
-  assert.equal(w.LivReader.links(3,1),'');
+  const units=w.eval(fs.readFileSync('grammatik/mit-liv/units.js','utf8')+'\nLIV_UNITS');
+  const chapters=Array.from({length:30},(_,i)=>i+1);
+  const script=recordingScript(chapters);
+  for (const n of chapters.slice(2)) w.eval(fs.readFileSync('grammatik/mit-liv/readings/'+n+'.js','utf8'));
+  assert.deepEqual(Object.keys(w.LivStories),chapters.map(String));
+  assert.equal(w.LivReader.links(31,1),'');
   const files=[];
   for(const [n,chapter] of Object.entries(w.LivStories)){
-    assert.equal(chapter.readings.length,n==='1'?7:6);
+    assert.equal(chapter.readings.length,n==='1'?7:n==='2'?6:units[n].clips.length);
+    assert.equal(new Set([...chapter.readings,...chapter.listening].map(x=>x.title)).size,chapter.readings.length+3);
     assert.equal(chapter.listening.length,3);
     for(const [type,list] of Object.entries(chapter)){
       list.forEach((item,i)=>{
         const key=n+'-'+type[0]+(i+1);
         files.push(key);
+        assert.equal(item.lines.length,4,key);
+        assert.ok(item.lines.every(line=>line.trim() && !/[<>]/.test(line)),key);
+        assert.equal(script[key].join(' '),item.lines.join(' '),key);
+        assert.ok(item.tip && item.title,key);
         const times=w.LivLineTimes[key];
         assert.equal(times.length,item.lines.length);
         assert.equal(times[0],0);
         assert.ok(times.every((t,j)=>!j||t>times[j-1]));
         if(type==='readings') {
           assert.ok(w.LivReader.links(n,i+1).includes(item.title));
+          assert.ok(item.focus && Number.isInteger(item.right) && item.right>=0 && item.right<3);
+          assert.equal(item.check.length,4);
+          assert.equal(new Set(item.check.slice(1)).size,3);
           assert.ok(item.check[item.right+1]);
         } else {
+          assert.ok(Number.isInteger(item.art) && chapter.readings[item.art-1],key);
           assert.equal(item.questions.length,2);
           item.questions.forEach((q,j)=>{
             assert.equal(new Set(q.slice(1)).size,3);
+            assert.deepEqual(Array.from(script[key+'q'+j]),[q[0]]);
+            assert.deepEqual(Array.from(script[key+'a'+j]),[q[1]]);
             files.push(key+'q'+j,key+'a'+j);
           });
         }
       });
     }
   }
+  assert.deepEqual(Object.keys(script).sort(),files.sort());
+  assert.deepEqual(Object.keys(w.LivLineTimes).sort(),files.filter(k=>script[k].length>1).sort());
   const folder='assets/lesen-a1/';
   assert.deepEqual(fs.readdirSync(folder).sort(),files.map(k=>k+'.mp3').sort());
   for(const k of files)assert.ok(fs.statSync(folder+k+'.mp3').size>5000);
 });
 
-for(const n of [1,2]) {
+for(const n of [1,2,3,11,30]) {
   test('Chapter '+n+' supports reading at both speeds, line replay, progress and teardown',()=>{
     const {w,node,tap,mount,state,players,data}=fixture(n);
     w.LivReader.select(n,state,'read');
