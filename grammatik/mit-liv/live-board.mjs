@@ -57,6 +57,7 @@ export function teachingBoard(shell,el,button,notify,available){
     if(reply!==turn){
       turn=reply;keys=[];cards.replaceChildren();
     }
+    if(!keys.length)cards.replaceChildren();
     if(!keys.includes(id)){
       if(keys.length===2){cards.firstElementChild.remove();keys.shift()}
       keys.push(id);cards.append(card(id));
@@ -67,5 +68,14 @@ export function teachingBoard(shell,el,button,notify,available){
     box.hidden=false;shell.classList.add('showing');
     notify(keys.join(' / '),false);
   }
-  return {present,hide};
+  // Only when this reply has no picture: a picture always says more.
+  function words(text,reply){
+    if(reply===turn&&keys.length)return;
+    if(reply!==turn){turn=reply;keys=[];}
+    const tile=el('article',null,'boardTile words current'),de=el('strong',text);de.lang='de';tile.append(de);
+    cards.replaceChildren(tile);
+    title.textContent='Look with Liv';close.textContent=video?'Back to clip':'Back to lesson';
+    box.hidden=false;shell.classList.add('showing');notify('',false);
+  }
+  return {present,words,hide};
 }

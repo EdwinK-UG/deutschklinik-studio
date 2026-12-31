@@ -81,7 +81,11 @@ export function conversation(host,api,cue,back){
   const beginMic=button('Talk to Liv',()=>start(true));
   const beginText=button('Type instead',()=>start(false),'soft');
   const mic=button('Mic off',()=>stream?disableMic():startMic(),'microphone');
-  const mute=button('Mute Liv',()=>{muted=!muted;if(volume)volume.gain.setTargetAtTime(muted?0:1,ctx.currentTime,.004);mute.textContent=muted?'Unmute Liv':'Mute Liv';mute.setAttribute('aria-pressed',String(muted));},'soft');
+  const mute=button('Mute Liv',()=>{muted=!muted;if(volume)volume.gain.setTargetAtTime(muted?0:1,ctx.currentTime,.004);mute.textContent=muted?'Unmute Liv':'Mute Liv';mute.setAttribute('aria-pressed',String(muted));layout();},'soft');
+  // The slides come first. What Liv says is written along only for those who want it, or who cannot hear her.
+  let subs=false,spoken=false,unheard=false;
+  try{subs=localStorage.getItem('liv-subtitles')==='on'}catch{}
+  const subtitles=button('',()=>{subs=!subs;try{localStorage.setItem('liv-subtitles',subs?'on':'off')}catch{}layout();},'soft');
   const interrupt=button('Stop reply',()=>cut(true),'soft');
   const end=button('End chat',()=>stop(),'hangup');
   const leave=button('×',back,'closeChat');
@@ -89,7 +93,7 @@ export function conversation(host,api,cue,back){
   meter.append(leave);
   const disclaimer=el('p','Adult test · Uses live minutes. Relevant lesson excerpts and your voice or text go to OpenAI. Liv can make mistakes. Leave out personal details.');
   disclaimer.className='privacy';
-  controls.append(beginMic,beginText,mic,mute,interrupt,end);
+  controls.append(beginMic,beginText,mic,mute,subtitles,interrupt,end);
   const usage=el('small','');usage.className='apiUsage';usage.hidden=true;
   const speedRow=el('label','Liv’s pace','speedRow');
   const speed=el('select');speed.setAttribute('aria-label','Pace for Liv’s next reply');
@@ -133,7 +137,10 @@ export function conversation(host,api,cue,back){
   focusOn(api.example);
   function layout(){
     for(const b of [beginText,beginMic])b.hidden=running||!remaining;
-    for(const b of [mic,mute,interrupt])b.hidden=!ready;
+    for(const b of [mic,mute,subtitles,interrupt])b.hidden=!ready;
+    if(muted)subtitles.hidden=true;
+    subtitles.textContent=subs?'Hide subtitles':'Show subtitles';
+    sub.hidden=spoken&&!subs&&!muted&&!unheard;
     const hybrid=/^(hybrid|chat|practice)\//.test(choice.value);
     speedRow.hidden=!ready||!hybrid;
     providerRow.hidden=running||!hybrid;
@@ -146,7 +153,8 @@ export function conversation(host,api,cue,back){
     balance.textContent=remaining==null?'Free lesson':timeLeft(remaining)+' left this month';
   }
   choice.onchange=provider.onchange=layout;
-  function write(text){
+  function write(text,reply=false){
+    spoken=reply;sub.hidden=spoken&&!subs&&!muted&&!unheard;
     sub.replaceChildren();nodes=[];activeIndex=-1;
     for(const word of text.split(/(\s+)/)){
       if(!word)continue;
@@ -164,7 +172,7 @@ export function conversation(host,api,cue,back){
     if(!ctx||!talking)return;
     const t=ctx.currentTime;
     while(pictures.length&&pictures[0].at<=t){
-      const event=pictures.shift();api.present?.(event.key,reply);
+      const event=pictures.shift();event.words?api.presentWords?.(event.words,reply):api.present?.(event.key,reply);
     }
     if(t>=first&&nodes.length){
       while(cursor+1<words.length&&words[cursor+1].at<=t)cursor++;
@@ -262,6 +270,8 @@ export function conversation(host,api,cue,back){
     if(phrase){
       phrase={...phrase,gap:phrase.gap-skip/24,ms:phrase.ms-skip/24};
       const key=pictureFor(phrase,api.cards);if(key)pictures.push({key,at:at+phrase.gap/1000});
+      // A German sentence without a picture of its own gets a slide with its words. Beside an exercise only the example may appear.
+      else if(phrase.lang==='de'&&/\S\s+\S/.test(phrase.text.trim())&&!/^Exercise/.test(example))pictures.push({words:phrase.text,at:at+phrase.gap/1000});
       const aligned=timedWords(clean,(words.at(-1)?.i??-1)+1,phrase,at);
       for(const w of aligned)if(w.lang==='de')nodes[w.i].classList.add('german');
       words.push(...aligned);phrase=null;
@@ -335,6 +345,7 @@ export function conversation(host,api,cue,back){
       case 'voiceUsage':
         if(Number.isSafeInteger(d.characters))characters+=d.characters;
         voiceUsage.hidden=false;
+        if(d.fallback){unheard=true;layout();}
         voiceUsage.textContent='ElevenLabs · '+characters+' characters returned'+(d.fallback?' · One sentence had no sound':'');
         break;
       case 'testUsage':
@@ -343,12 +354,12 @@ export function conversation(host,api,cue,back){
         }
         break;
       case 'thinking':thinking=true;layout();note.textContent='Thinking…';break;
-      case 'reply':cut(false);reply++;response=true;caption='';write('…');note.textContent='Liv is answering';layout();break;
+      case 'reply':cut(false);reply++;response=true;caption='';unheard=false;write('…',true);note.textContent='Liv is answering';layout();break;
       case 'caption':if(response){
         caption+=d.text;
         // Liv may explain an open exercise, never solve it. The text arrives before its sound.
         if(api.leaks?.(caption)){cut(true);write('I won’t give that one away. Let’s look at one like it.');api.rescue?.(reply);idle();break;}
-        write(caption);
+        write(caption,true);
       }break;
       case 'phrase':if(response){playOpening();phrase=d;collect=collectPhrase(d.ms);}break;
       case 'audio':if(response)audio(d.data);break;

@@ -70,3 +70,5 @@ p{margin:8px 0}
 .speedRow select{width:auto;max-width:75%;min-width:128px;padding:6px 8px;border-radius:10px;background:#f6f9fe;font-weight:650;color:#194977}
 /* On a small screen Liv makes room, so the exercise behind the panel can still be read. */
 @media(max-width:1059px){.call.exercise .stage{display:none}}
+.boardTile.words{min-height:clamp(120px,24vh,260px);padding:16px;justify-content:center;text-align:center}
+.boardTile.words strong{font-size:clamp(26px,3.4vw,46px)}

@@ -1,6 +1,6 @@
 import {liveTransport} from './live-transport.mjs';
-import {conversation} from './live-speech.mjs?v=6';
-import {teachingBoard} from './live-board.mjs?v=3';
+import {conversation} from './live-speech.mjs?v=7';
+import {teachingBoard} from './live-board.mjs?v=4';
 import {filmContext,buildLesson} from './live-scenes.mjs?v=3';
 import {screenOf,lessonIndex} from './live-context.mjs?v=1';
 
@@ -42,7 +42,7 @@ export function install(config){
   const host=el('aside');
   host.setAttribute('aria-label','Ask Liv');
   const panel=host.attachShadow({mode:'open'});
-  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=4';
+  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=5';
   const launch=makeButton('Talk to Liv',show,'launch');
   const shell=el('section',null,'call');
   const picture=el('div',null,'stage');
@@ -85,6 +85,7 @@ export function install(config){
       if(view==='first'&&['solo','friend','team'].includes(id))return;
       board.present(id,reply);
     },
+    presentWords(text,reply){if(view!=='first')board.words(text,reply)},
     el,makeButton,mouthAt:Garden.mouthAt,restore,
     silence:()=>current()?.stop(),wake:ms=>current()?.wake(ms),
     beforeCall(){
