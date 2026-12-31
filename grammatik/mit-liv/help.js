@@ -27,10 +27,12 @@ window.LivHelp=(()=>{
 
   // ---- an example of the same kind
   const KIND={gap:'gap',type:'gap',select:'gap',build:'order',ear:'ear',earText:'means',read:'means',listen:'means',speak:'speak',who:'pick',you:'you'};
-  // An exercise outside the lesson steps: the scene that shares the most words with it.
+  const sortOf=(chapter,line,right)=>bank(chapter)?.sort?.(bare(line),right)||'person';
+  // An exercise outside the lesson steps: the scene that practises the same thing, or shares the most words with it.
   function sceneFor(task){
-    const given=task.scenes?.[0]||bank(task.chapter)?.scenes[task.sort]?.[0];
-    if(given)return given;
+    if(task.scenes?.[0])return task.scenes[0];
+    const same=bank(task.chapter)?.sort?lesson(task.chapter)?.clips.findIndex(C=>C.steps.some(s=>s.kind==='gap'&&sortOf(task.chapter,s.de,s.right)===task.sort))??-1:-1;
+    if(same>=0)return same+1;
     const mine=new Set(words(task.line||task.sentence||''));let best=1,top=0;
     lesson(task.chapter)?.clips.forEach((C,c)=>{
       const n=new Set(C.steps.flatMap(s=>s.kind==='say'?words(s.de):[]).filter(w=>mine.has(w))).size;
@@ -55,6 +57,8 @@ window.LivHelp=(()=>{
     if(!form)return [];
     const made=(bank(task.chapter)?.examples||[]).filter(e=>e.form===form&&(!task.sort||e.sort===task.sort||form!=='gap'&&form!=='pick')&&
       !gives(task,{de:bare(e.de),mark:form==='gap'?marks(e.de):[],answer:e.answer,also:e.same}));
+    // an exercise that says who is talking gets examples that say it too
+    if(task.sentence?.startsWith('('))made.sort((x,y)=>!!y.in-!!x.in);
     if(made.length)return made.map(e=>({...e,chapter:task.chapter}));
     if(form==='pick')return [];
     const S=says(task),out=[],seen=new Set(),note=s=>safeNote(task,s.with);
@@ -129,9 +133,10 @@ window.LivHelp=(()=>{
     const gap=e.form==='gap', full=bare(e.de), base={chapter:e.chapter,shot:e.shot,shots:e.shots,tag:'Here’s one like it',example:true};
     const line=gap?e.de.replace(/\*([^*]+?)([.,!?:;…]*)\*/,'___$2').replace(/\*/g,''):e.form==='pick'||e.form==='means'?e.de:'';
     const p=e.form==='order'?e.de.split(' / '):null;
-    const open={...base,de:p?p.map(()=>'___').join(' '):line,en:gap||p?e.en:'',q:e.q||e.task,opts:p?e.order.map(k=>p[k]):e.opts,
+    const q=e.q||e.task||(e.in&&task.sentence?.startsWith('(')?`*(${e.in})*`:undefined);
+    const open={...base,de:p?p.map(()=>'___').join(' '):line,en:gap||p?e.en:'',q,opts:p?e.order.map(k=>p[k]):e.opts,
       answer:p?null:gap?marks(e.de)[0]:e.answer,au:e.form==='means'||e.form==='ear'?e.au:null,autoplay:e.form==='ear',right:e.right};
-    const done={...base,de:e.de.replace(/ \/ /g,' '),en:e.en,q:e.q||e.task,opts:p?null:e.opts,answer:open.answer,right:e.right,solved:true,au:e.au,autoplay:true,note:e.why};
+    const done={...base,de:e.de.replace(/ \/ /g,' '),en:e.en,q,opts:p?null:e.opts,answer:open.answer,right:e.right,solved:true,au:e.au,autoplay:true,note:e.why};
     return e.form==='you'?[{...done,opts:null}]:e.clue?[open,{...open,autoplay:false,note:e.clue},done]:[open,done];
   }
   function scene(n,task){
@@ -177,8 +182,8 @@ window.LivHelp=(()=>{
       if(audio.dataset.id!==au[0]){audio.src=url;audio.dataset.id=au[0]}
       if(audio.readyState<1)await new Promise((ok,no)=>{audio.addEventListener('loadedmetadata',ok,{once:true});audio.addEventListener('error',no,{once:true});audio.load()});
       if(mine!==turn)return;
-      audio.currentTime=au[1];audio.playbackRate=slow?.72:1;audio.preservesPitch=true;await audio.play();
-      while(mine===turn&&!audio.paused&&!audio.ended&&audio.currentTime<au[2])await new Promise(r=>setTimeout(r,14));
+      audio.currentTime=au[1]||0;audio.playbackRate=slow?.72:1;audio.preservesPitch=true;await audio.play();
+      while(mine===turn&&!audio.paused&&!audio.ended&&audio.currentTime<(au[2]??Infinity))await new Promise(r=>setTimeout(r,14));
       if(mine===turn)audio.pause();
     }catch{}
     el?.classList.remove('lh-on');
@@ -213,14 +218,15 @@ window.LivHelp=(()=>{
     const row=(act,strong,small,lang='')=>go(act,`<span><strong${lang}>${E(strong)}</strong><small>${E(small||'')}</small></span>${icon('ChevronRight')}`);
     const pills=deck.kind==='menu'?'':asks.map(([,act,sign,label])=>go(act,icon(sign)+label,'lh-pill')).join('');
     const guest=LivTutor?.guest, name=E(guest?.name||'Liv');
+    const talk=guest?.talk?go('talk',icon('Mic')+'Talk to '+name,'lh-pill'):'';
     box.innerHTML=`<div class="lh-head"><h2 id="lhTitle" tabindex="-1">${E(deck.title)}</h2>${go('close',icon('X'),'lh-x').replace('type="button"','type="button" aria-label="Close"')}</div>
       <div class="lh-body">${deck.lead?`<p class="lh-lead">${rich(deck.lead)}</p>`:''}
       ${deck.kind==='menu'?`<div class="lh-topics">${asks.map(([,act,,label,small])=>row(act,label,small)).join('')}</div>`:''}
       ${deck.kind==='topics'?`<div class="lh-topics">${lesson(set.chapter).clips.map((C,k)=>row('scene:'+(k+1),C.de,C.en,' lang="de"')).join('')}</div>`:''}
       ${s?`${s.tag?`<p class="lh-tag">${E(s.tag)}</p>`:''}${card(s)}`:''}
-      ${deck.kind==='menu'?'':`<div class="lh-go">${at?go('back','Back','link'):''}${more?go('other','Another example','lh-pill'):''}${primary}</div>`}
-      <div class="lh-ask">${pills?`<div class="lh-pills">${pills}</div>`:''}
-      <form class="lh-form"><label class="lh-sr" for="lhAsk">${guest?.ask?'Ask '+name:'Look up a word or a topic'}</label><input id="lhAsk" maxlength="240" autocomplete="off" placeholder="${guest?.ask?'Ask '+name+' about this chapter…':'Look up a word, for example: wir'}"><button type="submit" class="lh-pill">${guest?.ask?'Ask':'Look up'}</button></form></div></div>`;
+      ${deck.kind==='menu'?'':`<div class="lh-go">${at?go('back','Back','link'):''}${more?go('other','One more','lh-pill'):''}${primary}</div>`}
+      <div class="lh-ask">${pills||talk?`<div class="lh-pills">${pills}${talk}</div>`:''}
+      <form class="lh-form"><label class="lh-sr" for="lhAsk">${guest?.ask?'Ask '+name:'Look up a word or a topic'}</label><input id="lhAsk" maxlength="240" autocomplete="off" placeholder="${guest?.ask?'Ask '+name+' about this chapter…':'Type a word, like wir'}"><button type="submit" class="lh-pill">${guest?.ask?'Ask':'Look up'}</button></form></div></div>`;
     const size=box.querySelectorAll('.lh-pic canvas');
     size.forEach((cv,k)=>{const shot=picture(s.chapter,s.shots?s.shots[k]:s.shot);if(shot)set.picture?.(cv,shot,{hold:1.35,quiet:!!s.shots||s.example&&!s.solved})});
     box.scrollTop=0;
@@ -292,6 +298,7 @@ window.LivHelp=(()=>{
     const el=e.target.closest('[data-help]');if(!el||el.disabled)return;
     const [act,arg]=el.dataset.help.split(':'),s=deck.slides[at],n=+arg;
     if(act==='close')return box.close();
+    if(act==='talk'){box.close();return LivTutor.guest?.talk?.()}
     if(act==='on'){at=Math.min(at+1,deck.slides.length-1);return draw()}
     if(act==='back'){at--;return draw()}
     if(act==='hear')return play(s.au,false,el);
@@ -321,14 +328,17 @@ window.LivHelp=(()=>{
     // "Ask Liv" is always there. An open exercise also has its own button that asks the first question for the learner.
     button:(css='')=>`<button type="button" class="lh-open ${css}" data-ask-liv>${set?.icon('MessageCircle')??''}Ask Liv</button>`,
     how:(css='')=>`<button type="button" class="lh-open ${css}" data-ask-liv="how">${set?.icon('CircleHelp')??''}How does this work?</button>`,
+    sortOf,
     open,lookup:text=>lookup(text,source()),answer,close:()=>box?.open&&box.close(),
     get showing(){return !!box?.open},
+    get sounding(){return !audio.paused},
     // for a tutor: what the exercise asks, with a safe example, and never the answer
     get exercise(){
       const task=source();if(!task||!how(task)||task.kind==='look')return null;
       const e=examples(task)[0];
+      const shot=e&&(e.shot||e.shots?.[e.right]);
       return {kind:task.kind,task:bare(how(task)),sentence:task.sentence||null,question:task.question||null,choices:task.choices||null,solved:!!task.solved,
-        example:e?{german:bare(e.de),english:e.en,missing:e.form==='gap'?marks(e.de)[0]:null,clue:e.clue?bare(e.clue):null,why:e.why?bare(e.why):null}:null};
+        example:e?{german:bare(e.de),english:e.en,picture:shot?picture(e.chapter,shot):null,missing:e.form==='gap'?marks(e.de)[0]:null,clue:e.clue?bare(e.clue):null,why:e.why?bare(e.why):null}:null};
     },
     // only for LivGuard: never send this to a model
     get secret(){return secret(source())},

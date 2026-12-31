@@ -5,15 +5,17 @@
   const places=(all,part)=>part.length?all.flatMap((_,i)=>part.every((w,k)=>all[i+k]===w)?[i]:[]):[];
   const POINTERS=new Set(('answer answers correct right choose pick tap take select type write fill put gap blank goes belongs fits solution need '+
     'antwort lösung richtig richtige wähle nimm tippe schreib lücke passt').split(' '));
+  const LIST=/\p{L}+(?:, \p{L}+)+,? (?:or|oder) \p{L}+/gu;
   function leaks(text,secret){
     if(!secret)return false;
     const all=words(text);
     if((secret.sentences||[]).some(s=>words(s).length>1&&places(all,words(s)).length))return true;
+    // naming every choice ("er, sie or es") gives nothing away
+    const rest=words(String(text).replace(/\*/g,'').replace(LIST,' … '));
     return (secret.answers||[]).some(a=>{
-      const w=words(a),at=places(all,w);
-      if(!at.length)return false;
-      if(w.length>2||all.length<=w.length+2)return true;
-      return at.some(i=>all.slice(Math.max(0,i-5),i).concat(all.slice(i+w.length,i+w.length+4)).some(x=>POINTERS.has(x)));
+      const w=words(a);
+      if(w.length>2||all.length<=w.length+2)return places(all,w).length>0;
+      return places(rest,w).some(i=>rest.slice(Math.max(0,i-5),i).concat(rest.slice(i+w.length,i+w.length+4)).some(x=>POINTERS.has(x)));
     });
   }
   // The solved line and every pair of neighbouring words that contains the answer.

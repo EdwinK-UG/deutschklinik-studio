@@ -48,6 +48,9 @@ export function pictureFor(phrase,cards){
   // Preserve the capital in Sie and avoid guessing from just a pronoun.
   if(cards&&t.includes(' ')){
     const hits=[...cards].filter(([,card])=>normal(card[3])===t);
+    // the scene of the step lesson comes before the same words in the film
+    const own=hits.find(([,card])=>typeof card[2]==='string');
+    if(own)return own[0];
     if(hits.length===1)return hits[0][0];
   }
   if(t==='Wie heißen Sie')return 'name';

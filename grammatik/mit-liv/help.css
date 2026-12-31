@@ -7,6 +7,7 @@
 .lr-eyebrow .lh-open{margin-left:auto}
 .lr-lead .lh-open{margin-left:auto}.lr-lead .lh-open+.lr-menu{margin-left:0}
 .task .lh-open{font-size:15px;min-height:40px}
+.task .lh-open+.dots{display:none}
 #livBoard{width:min(94vw,640px);max-height:min(94dvh,900px);padding:0;border:0;border-radius:26px;background:#fff;color:var(--navy);overflow:auto}
 #livBoard p{margin:0}
 .lh-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 16px 10px 26px;background:#fff}
@@ -45,7 +46,7 @@ div.lh-pic{border-radius:18px;overflow:hidden}
 .lh-pill .ic{width:19px;flex:none}.lh-pill:hover,.lh-pill.lh-on{background:var(--mist)}
 .lh-ask{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
 .lh-pills{display:flex;flex-wrap:wrap;gap:9px}
-.lh-form{display:flex;gap:9px;margin-top:11px}
+.lh-form{display:flex;align-items:center;gap:9px;margin-top:11px}.lh-form button{margin:0}.lh-go button{white-space:nowrap}
 .lh-form input{flex:1;min-width:0;min-height:46px;padding:9px 16px;border:1px solid #c6d1e8;border-radius:24px;background:#fff;font-size:16px}
 .lh-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .lh-topics{display:grid;margin-top:10px}
@@ -64,4 +65,5 @@ div.lh-pic{border-radius:18px;overflow:hidden}
   .lh-go{position:sticky;bottom:0;background:linear-gradient(#fff0,#fff 20%);padding:14px 0 8px;margin-top:4px}
   .lh-go .primary{padding-left:18px;padding-right:18px}
   .st-top .lh-open{font-size:15px}
+  .lr-lead span{display:none}.lr-lead button{white-space:nowrap}
 }

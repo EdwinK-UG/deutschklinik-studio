@@ -57,7 +57,7 @@ function helpTask(){
   const n=s.round,q=MOVIE.games[n],task={...at,answers:[q.answer],solved:!!s.game[n]?.ok,question:q.prompt,choices:q.choices.length?q.choices:null};
   if(q.kind==='order')return {...task,kind:'build',how:bank.how.play.order,line:q.answer,choices:q.choices};
   if(!q.sentence.includes('___'))return {...task,kind:'who',sort:'who',how:bank.how.names,line:q.sentence};
-  return {...task,kind:'gap',sort:['person','address','address','person','thing','thing','thing','address'][n],how:bank.how.play[q.kind],line:gap(q.sentence,q.answer),sentence:q.sentence};
+  return {...task,kind:'gap',sort:LivHelp.sortOf(1,q.sentence,q.answer),how:bank.how.play[q.kind],line:gap(q.sentence,q.answer),sentence:q.sentence};
  }
  if(view==='practice'){
   const p=lesson.exercises[s.pack],text=p.items[s.index],answers=[],plain=text.replace(/\[\[(.*?)\]\]|\(\((.*?)\)\)/g,(_,a,b)=>{answers.push(a||b.split('|')[0]);return a||b.split('|')[0]});
@@ -421,7 +421,7 @@ window.livReady();
 // Only the Chapter 1 adult test link loads live voice. The lesson and all
 // course checks are independent of the optional call service.
 if(parent!==window && new URLSearchParams(parent.location.search).get('liv')==='call'){
-  import('./live-call.mjs?v=5').then(({install})=>{
+  import('./live-call.mjs?v=6').then(({install})=>{
     const {supabaseUrl,supabaseKey}=parent.APP_CONFIG;
     callPanel=install({supabaseUrl,supabaseKey});
   }).catch(()=>toast('Voice chat could not load. Reload the chapter to try again.'));

@@ -14,7 +14,7 @@ const plain=x=>JSON.parse(JSON.stringify(x??null));
 function stepTasks(n){
   return box.LivSteps[n].clips.flatMap((C,c)=>C.steps.map((s,i)=>{
     const at={chapter:n,scene:c+1,step:i,solved:false,shots:s.shot?[s.shot]:s.kind==='ear'&&s.opts?s.opts:[],name:`${n}: ${c+1}-${i+1}`};
-    if(s.kind==='gap')return {...at,kind:'gap',sort:box.LivBank[n]?.steps[`${c+1}-${i+1}`]||'person',answers:[s.right],line:s.de.replace('___',s.right),sentence:s.de};
+    if(s.kind==='gap')return {...at,kind:'gap',sort:box.LivHelp.sortOf(n,s.de,s.right),answers:[s.right],line:s.de.replace('___',s.right),sentence:s.de};
     if(s.kind==='build')return {...at,kind:'build',answers:[bare(s.de)],line:bare(s.de)};
     if(s.kind==='ear')return {...at,kind:s.opts?'ear':'earText',answers:[s.say,...(s.text?[s.text[s.right]]:[])],line:s.say};
   }).filter(Boolean));
@@ -61,12 +61,27 @@ test('Help for every lesson step, reading and listening question explains withou
   assert.ok(steps>=600&&questions>=300,steps+' '+questions);
 });
 
+test('The help follows a lesson that was changed: other order, other sentences, a new chapter',()=>{
+  const old=box.LivSteps[1], next=plain(old);
+  next.clips.reverse();
+  const chair=next.clips.flatMap(C=>C.steps).find(s=>s.kind==='gap'&&/Der Stuhl/.test(s.de));
+  chair.de='Der Hund. ___ schläft.';chair.en='The dog. It’s asleep.';
+  box.LivSteps[1]=next;box.LivSteps[31]={...plain(old),title:'Neu'};
+  try{
+    H.setup({chapter:1,esc:s=>s,icon:()=>'',lines:{}});
+    assert.equal(H.sortOf(1,chair.de,chair.right),'thing');
+    const at=H.test.sceneFor({chapter:1,sort:'thing',line:'Das Foto. Es ist klein.'});
+    assert.ok(next.clips[at-1].steps.some(s=>/Fenster/.test(s.de||'')),'the scene about things is found in its new place');
+    for(const n of [1,31])for(const t of stepTasks(n))check(t);
+  }finally{box.LivSteps[1]=old;delete box.LivSteps[31]}
+});
+
 test('The made-up examples of Chapter 1 can be drawn, played and solved',()=>{
   const seen=new Set();
   for(const e of box.LivBank[1].examples){
     assert.ok(!seen.has(e.id),e.id);seen.add(e.id);
     box.LivStage.compile(e.shot);
-    assert.ok(e.au[2]>e.au[1]&&e.en&&e.clue,e.id);
+    assert.ok(e.au.length===1&&e.en&&e.clue,e.id);
     if(e.form==='gap'){const w=e.de.match(/\*([^*]+)\*/)[1];assert.ok(e.opts.some(o=>o.toLowerCase()===w.toLowerCase()),e.id)}
     if(e.form==='pick')assert.ok(e.opts.includes(e.answer),e.id);
     if(e.form==='order')assert.deepEqual(plain(e.order).sort(),e.de.split(' / ').map((_,i)=>i));
@@ -75,8 +90,8 @@ test('The made-up examples of Chapter 1 can be drawn, played and solved',()=>{
 
 test('The guard hears an answer in a reply, and lets normal teaching pass',()=>{
   const s=G.secretOf('Der Stuhl. ___ wackelt.',['Er']);
-  for(const t of ['Er wackelt.','The answer is er.','Take “Er”!','Er!','Der Stuhl. Er wackelt.','It’s er, so pick that.'])assert.ok(G.leaks(t,s),t);
-  for(const t of ['Look at the little word in front: der.','Die Lampe ist neu. Sie ist sehr hell.','Der, die and das decide which word comes next.','For a man you can say: Er ist hier.'])assert.ok(!G.leaks(t,s),t);
+  for(const t of ['Er wackelt.','The answer is er.','Take “Er”!','Er!','Der Stuhl. Er wackelt.','It’s er, so pick that.','Pick er, or you will miss it.','Choose er, sie or es. The answer is er.'])assert.ok(G.leaks(t,s),t);
+  for(const t of ['Look at the little word in front: der.','Die Lampe ist neu. Sie ist sehr hell.','Der, die and das decide which word comes next.','For a man you can say: Er ist hier.','Choose er, sie or es.'])assert.ok(!G.leaks(t,s),t);
   assert.ok(!G.leaks('anything at all',null));
 });
 

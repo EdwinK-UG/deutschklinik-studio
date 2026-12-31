@@ -5,6 +5,7 @@
 //     name: 'Liv',
 //     async ask(at, question) {},    // the learner typed a question; at = LivTutor.here
 //                                    // return {say, boards}: one or two sentences, and up to six boards (see below)
+//     talk() {},                     // optional: "Talk to Liv" in the Ask Liv board starts a voice call
 //     async listen(at) {},           // the learner speaks now; return {ok, note}. note is shown under the sentence
 //     onEvent(event) {},             // step · solved · mistake · spoken · scene · help
 //   });

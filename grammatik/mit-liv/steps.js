@@ -213,7 +213,7 @@ window.LivStep=(()=>{
     if(!env)return null;
     if(!S)return {chapter:number,kind:'home'};
     const s=lesson().clips[S.clip].steps[S.i], at={chapter:number,scene:S.clip+1,step:S.i,solved:!!S.solved,shots:s.shot?[s.shot]:s.kind==='ear'&&s.opts?s.opts:[]};
-    if(s.kind==='gap')return {...at,kind:'gap',sort:window.LivBank?.[number]?.steps[`${S.clip+1}-${S.i+1}`]||'person',answers:[s.right],line:s.de.replace('___',s.right),sentence:s.de,choices:s.opts};
+    if(s.kind==='gap')return {...at,kind:'gap',sort:LivHelp.sortOf(number,s.de,s.right),answers:[s.right],line:s.de.replace('___',s.right),sentence:s.de,choices:s.opts};
     if(s.kind==='build')return {...at,kind:'build',answers:[bare(s.de)],line:bare(s.de),sentence:null,choices:s.order.map(k=>pieces(s)[k])};
     if(s.kind==='ear')return {...at,kind:s.opts?'ear':'earText',answers:[s.say,...(s.text?[s.text[s.right]]:[])],line:s.say,question:s.q,choices:s.text||null};
     if(s.kind==='you')return {...at,kind:'you',line:bare(s.de)};
@@ -251,7 +251,7 @@ window.LivStep=(()=>{
     has:chapter=>{number=chapter;return !!window.LivSteps?.[chapter]},
     task,script:()=>env&&lesson()?script():null,
     // a moving picture on any page
-    picture:show,quiet:()=>{stop()},
+    picture:show,quiet:()=>{stop()},get sounding(){return !audio.paused},
     mount(e){env=e;LivHelp.from(task);tutor?.connect(desk);const p=store();if(p.open!=null&&lesson().clips[p.open])open(p.open);else overview()},
     leave(){stop();live=[];S=null},
     // Readings and listening stories show the scene that fits their text.
