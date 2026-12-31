@@ -8,6 +8,7 @@ const hash = (text) =>
 const files = [
   "config.js",
   "konto.js",
+  "js/icons.js",
   "js/course-mail.js",
   "js/course-counts.js",
   "js/film-feedback-inbox.mjs",
@@ -110,8 +111,13 @@ const brandFiles = [
   "site.webmanifest", "assets/brand/brand.css", "assets/brand/logo-horizontal-mixed.svg",
   "assets/brand/logo-horizontal-mixed-dark.svg", "assets/brand/logo-mark.svg",
 ];
+// The lesson player's files are kept on the device per release (sw.js), so a change in any of them has to make a new one.
+const git = (...args) => require("node:child_process").execFileSync("git", args, { cwd: root, encoding: "utf8", maxBuffer: 1e8 });
+const player = git("ls-files", "-co", "--exclude-standard", "grammatik/mit-liv")
+  .split("\n").filter((file) => /\.(m?js|css|svg|html)$/.test(file)).sort()
+  .map((file) => file + hash(fs.existsSync(path.join(root, file)) ? read(file) : git("show", ":" + file)));   // left out of a partial checkout
 const version = hash(
-  index +
+  index + player.join("") +
     files.map((file) => hash(read(file))).join("") +
     brandFiles.map((file) => hash(fs.readFileSync(path.join(root, file)))).join(""),
 );

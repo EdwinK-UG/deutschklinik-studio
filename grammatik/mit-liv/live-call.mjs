@@ -44,7 +44,7 @@ export function install(config){
   const host=el('aside');
   host.setAttribute('aria-label','Ask Liv');
   const panel=host.attachShadow({mode:'open'});
-  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=6';
+  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=7';
   const launch=makeButton('Talk to Liv',show,'launch');
   const shell=el('section',null,'call');
   const picture=el('div',null,'stage');

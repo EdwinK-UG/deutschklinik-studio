@@ -17,7 +17,7 @@ function toast(msg){clearTimeout(toastTime);$('toast').hidden=false;$('toast').t
 function mark(key){if(!s.done.includes(key))s.done.push(key);save()}
 const routes=['learn','review','film','play','practice'],labels=['Photo game','My answers','Full story','Play along','Üben'],symbols=['Camera','Images','Clapperboard','Gamepad2','PencilLine'];
 function renderHeader(){
- $('nav').innerHTML=btn('home',icon('Route')+'My journey','nav picked')+btn('contents',icon('BookOpen')+'Course content','nav')+(view==='cinema'?btn('shelf',icon('BookOpen')+'My words','nav'):'');
+ $('nav').innerHTML=(view==='steps'?btn('level',icon('ChevronLeft')+'Chapters','nav out'):btn('steps',icon('ChevronLeft')+'Chapter 1','nav out'))+btn('home',icon('Route')+'My journey','nav picked')+btn('contents',icon('BookOpen')+'Course content','nav')+(view==='cinema'?btn('shelf',icon('BookOpen')+'My words','nav'):'');
  $('user').innerHTML=btn('level','A1 Grammar','level')+btn('profile','<span class="avatar">'+(s.name?esc(Array.from(s.name)[0].toUpperCase()):icon('PencilLine'))+'</span>'+icon('ChevronDown'),'profile','aria-label="My settings"')
 }
 function stageCanvas(id,alt){return '<canvas id="'+id+'" width="1248" height="702" role="img" aria-label="'+esc(alt)+'"></canvas>'}
@@ -75,7 +75,7 @@ const SOUNDS=Object.fromEntries(Object.entries(SOUND).map(([id,url])=>[id,{url}]
 LivHelp.setup({chapter:1,esc,icon,lines:SOUNDS,picture:LivStep.picture,quiet:()=>{LivStep.quiet();LivReader.pause();stopVoice()},notice:toast});
 function steps(){
  s.current='steps';save();
- LivStep.mount({root,state:s,save,chapter:1,lines:SOUNDS,icon,esc,notice:toast,scene(){},more:[['home','Camera','Photo games and clips']]})
+ LivStep.mount({root,state:s,save,chapter:1,lines:SOUNDS,icon,esc,notice:toast,scene(){},more:[['home','Camera','Photo games and clips']],following:journey.chapters?.find(c=>c.number===2)})
 }
 function head(i,title,lead=''){
  return '<div class="between crumbs"><div class="row">'+btn('home',icon('ChevronLeft')+'My journey','link')+icon('ChevronRight')+'<span>Chapter 1</span>'+icon('ChevronRight')+'<span>'+(labels[i]||'Explore')+'</span></div><div class="ticks">'+routes.map((r,j)=>btn(r,'',i===j?'now':s.done.includes(r)?'done':'','title="'+labels[j]+'" aria-label="'+labels[j]+'"')).join('')+'</div></div><div class="pageTitle"><h1>'+title+'</h1>'+(lead?'<p>'+lead+'</p>':'')+'</div>'
@@ -360,6 +360,7 @@ document.addEventListener('click',e=>{
  case 'study': LivReader.select(1,s,arg);s.fromFilm=['cinema','learn'].includes(s.current);s.start=true;go('reader');break;
  case 'contents':pauseMenu();journey.content();break;
  case 'level':pauseMenu();journey.level();break;
+ case 'following':pauseMenu();journey.openChapter(2);break;
  case 'profile':profile();break;
  case 'resume':continuePath();break;
  case 'reset':if(!el.dataset.sure){el.dataset.sure=true;el.textContent='Confirm restart';return}s={...blank(),name:s.name};go('cinema');break;
@@ -421,7 +422,7 @@ window.livReady();
 // Only the Chapter 1 adult test link loads live voice. The lesson and all
 // course checks are independent of the optional call service.
 if(parent!==window && new URLSearchParams(parent.location.search).get('liv')==='call'){
-  import('./live-call.mjs?v=10').then(({install})=>{
+  import('./live-call.mjs?v=11').then(({install})=>{
     const {supabaseUrl,supabaseKey,livUrl,workerUrl}=parent.APP_CONFIG;
     callPanel=install({supabaseUrl,supabaseKey,livUrl,workerUrl,account:parent.ACCT});
   }).catch(()=>toast('Voice chat could not load. Reload the chapter to try again.'));
