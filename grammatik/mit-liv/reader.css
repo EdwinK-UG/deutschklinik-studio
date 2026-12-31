@@ -49,7 +49,7 @@
 .lr-bar,.lr-rail progress{display:block;width:100%;height:7px;min-width:0;accent-color:#2e56d9}
 .lr-bar::-webkit-progress-value{background:#2e56d9}
 .lr-time{font-size:12px;font-weight:630;font-variant-numeric:tabular-nums;color:#43577a;white-space:nowrap}
-.lr-notice:not(:empty),.lr-feedback:not(:empty){margin:12px 0 0;color:#995000;font-weight:600}
+.lr-notice:not(:empty),.lr-mic-error:not(:empty),.lr-feedback:not(:empty){margin:12px 0 0;color:#995000;font-weight:600}
 .lr-feedback:not(:empty){display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:16px;line-height:1.45}
 .lr-feedback b,.lr-tip b,.lr-question b{font-weight:760}
 .lr-feedback q{flex-basis:100%;color:#493212;font-weight:560;quotes:'„' '“'}
