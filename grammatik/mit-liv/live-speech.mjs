@@ -1,4 +1,4 @@
-import {pictureFor} from "./live-scenes.mjs?v=1";
+import {pictureFor} from "./live-scenes.mjs?v=2";
 import {collectPhrase,openingWait,schedule,micSource} from './live-audio.mjs?v=1';
 export function timeLeft(ms){
   const n=Math.max(0,Math.ceil(ms/1000));
@@ -81,7 +81,7 @@ export function conversation(host,api,cue,back){
   const leave=button('×',back,'closeChat');
   leave.setAttribute('aria-label','Back to lesson');leave.title='Back to lesson';
   meter.append(leave);
-  const disclaimer=el('p','Adult test · Uses live minutes. Your lesson example and voice or text go to OpenAI. Liv can make mistakes. Leave out personal details.');
+  const disclaimer=el('p','Adult test · Uses live minutes. Relevant lesson excerpts and your voice or text go to OpenAI. Liv can make mistakes. Leave out personal details.');
   disclaimer.className='privacy';
   controls.append(beginMic,beginText,mic,mute,interrupt,end);
   const usage=el('small','');usage.className='apiUsage';usage.hidden=true;
@@ -228,7 +228,7 @@ export function conversation(host,api,cue,back){
     if(first===null)first=at;
     if(phrase){
       phrase={...phrase,gap:phrase.gap-skip/24,ms:phrase.ms-skip/24};
-      const key=pictureFor(phrase);if(key)pictures.push({key,at:at+phrase.gap/1000});
+      const key=pictureFor(phrase,api.cards);if(key)pictures.push({key,at:at+phrase.gap/1000});
       const aligned=timedWords(clean,(words.at(-1)?.i??-1)+1,phrase,at);
       for(const w of aligned)if(w.lang==='de')nodes[w.i].classList.add('german');
       words.push(...aligned);phrase=null;
@@ -326,7 +326,7 @@ export function conversation(host,api,cue,back){
       if(id!==attempt)return;
       conn=live.connect(choice.value);
       const timeout=setTimeout(()=>{if(id===attempt&&!ready)stop('offline');},18000);
-      conn.onopen=()=>{if(id===attempt)send({type:'join',token:state.token,cue,example});};
+      conn.onopen=()=>{if(id===attempt)send({type:'join',token:state.token,cue,example,lesson:hybrid?api.lesson:undefined});};
       conn.onmessage=e=>{if(id===attempt)try{receive(JSON.parse(e.data));}catch{stop('offline');}};
       conn.onclose=()=>{clearTimeout(timeout);if(id===attempt)stop('offline');};
       conn.onerror=()=>{if(id===attempt)stop('offline');};

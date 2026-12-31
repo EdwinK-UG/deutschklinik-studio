@@ -1,7 +1,7 @@
 import {liveTransport} from './live-transport.mjs';
-import {conversation} from './live-speech.mjs?v=3';
-import {teachingBoard} from './live-board.mjs?v=1';
-import {filmContext} from './live-scenes.mjs?v=1';
+import {conversation} from './live-speech.mjs?v=4';
+import {teachingBoard} from './live-board.mjs?v=2';
+import {filmContext,buildLesson} from './live-scenes.mjs?v=2';
 
 // Only authored lesson content. Exclude personalised greetings, answer fields,
 // grades and the user's profile from Liv's context.
@@ -17,7 +17,7 @@ function lessonExample(){
   if(view==='reader')return root.querySelector('.lr-active span,.lr-passage .lr-line span')?.textContent || 'Chapter 1 · Reading';
   if(view==='speaking'||view==='examples'||view==='review')
     return root.querySelector('#roleWords,.sentence[lang=de],.sentence')?.textContent.trim() || 'Chapter 1 · Personal pronouns';
-  return 'Ich spiele mit dem Ball. · Liv and Minka are learning ich, du and wir.';
+  return [CLIPS[s.part]?.title,CLIPS[s.part]?.line].filter(Boolean).join(' · ')||'Chapter 1';
 }
 function el(name,text,cls){
   const node=document.createElement(name);
@@ -67,8 +67,10 @@ export function install(config){
     pauseExamples();stopSequence();pauseMenu();
     root.querySelectorAll('.syllable.lit').forEach(n=>n.classList.remove('lit'));
   }
-  const board=teachingBoard(shell,el,makeButton,(keys,stop)=>chat?.explainView(keys,stop));
+  const guide=buildLesson(CLIPS,shots,frames,COURSE.lesson.examples);
+  const board=teachingBoard(shell,el,makeButton,(keys,stop)=>chat?.explainView(keys,stop),guide.cards);
   const api={
+    lesson:guide.rows,cards:guide.cards,
     present(id,reply){
       if(view==='first'&&['solo','friend','team'].includes(id))return;
       board.present(id,reply);

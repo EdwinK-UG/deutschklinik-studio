@@ -1,6 +1,4 @@
-import {scenes,isScene} from './live-scenes.mjs?v=1';
-
-export function teachingBoard(shell,el,button,notify){
+export function teachingBoard(shell,el,button,notify,available){
   const box=el('section',null,'lessonBoard');
   box.setAttribute('aria-label','Liv’s examples');
   const top=el('div',null,'boardTop');
@@ -19,7 +17,7 @@ export function teachingBoard(shell,el,button,notify){
     cards.replaceChildren();keys=[];
   }
   function card(id){
-    const [i,line,shot,example,meaning,label]=scenes[id];
+    const [i,line,shot,example,meaning,label]=available.get(id);
     const tile=el('article',null,'boardTile');
     tile.dataset.scene=id;
     const meta=el('div',null,'tileMeta');
@@ -44,13 +42,13 @@ export function teachingBoard(shell,el,button,notify){
       still.src=CLIPS[0].src;
       frame.append(still);
     }
-    meta.append(el('span',i===0?'Welcome':i===8?'Challenge':'Clip '+i),el('span',fmt(sec)));
+    meta.append(el('span',i===0?'Welcome':CLIPS[i].bonus?'Challenge':'Clip '+i),el('span',fmt(sec)));
     const de=el('strong',example);de.lang='de';
     tile.append(meta,frame,el('small',label),de,el('span',meaning));
     return tile;
   }
   function present(id,reply){
-    if(!isScene(id))return;
+    if(!available.has(id))return;
     if(reply!==turn){
       turn=reply;keys=[];cards.replaceChildren();
     }

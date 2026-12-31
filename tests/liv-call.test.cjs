@@ -104,10 +104,13 @@ test('device-rate capture preserves the voice pitch and time, rejecting aliases'
 });
 
 test('the tutor resolves examples only to real Chapter 1 shots',async()=>{
- const {scenes,pictureFor,isScene}=await import('../grammatik/mit-liv/live-scenes.mjs');
+ const {buildLesson,pictureFor}=await import('../grammatik/mit-liv/live-scenes.mjs');
  const movie=require('node:fs').readFileSync('grammatik/mit-liv/movie.js','utf8').split('const lineById')[0];
  const shots=require('node:vm').runInNewContext(movie+';shots;');
- for(const [id,[clip,cue,n]] of Object.entries(scenes)){
+ const clips=[{duration:20,subs:[[3,'Ich spiele.','I play.']]},{title:'Story',lines:Object.keys(shots).map(id=>({id}))}];
+ const {cards}=buildLesson(clips,shots,[]);
+ for(const key of ['solo','du','ihr','chair','girl','mia','about','us'])assert.ok(cards.has(key),key);
+ for(const [id,[clip,cue,n]] of cards){
    if(clip)assert.ok(shots[cue]?.[n]?.[1],id);
    else assert.ok(cue>0&&cue<60);
  }
@@ -121,7 +124,7 @@ test('the tutor resolves examples only to real Chapter 1 shots',async()=>{
  assert.equal(shot('wir spielen'),'team');
  assert.equal(shot('sie'),undefined);
  assert.equal(pictureFor({lang:'en',text:'chair',board:'https://example.com'}),undefined);
- assert.equal(isScene('__proto__'),false);
+ assert.equal(cards.has('__proto__'),false);
  assert.equal(pictureFor({lang:'de',text:'sie',board:'she'}),'she');
 });
 test('the paused film supplies the current shot, even with subtitles off',async()=>{
@@ -131,4 +134,30 @@ test('the paused film supplies the current shot, even with subtitles off',async(
  const txt=filmContext({clip:1,frames:lines,t:4.5},[{}, {title:'Calling friends'}],shots,[]);
  assert.match(txt,/Clip 1 • Calling friends.*ihr kommt.*several.*one/);
  assert.doesNotMatch(txt,/future/);
+});
+
+test('the guide follows lesson edits, new cues and reordered or deleted clips on reload',async()=>{
+ const {buildLesson,pictureFor}=await import('../grammatik/mit-liv/live-scenes.mjs');
+ const welcome={title:'Welcome',duration:26,subs:[[1,'Ich spiele.','I play.']]};
+ const original={title:'A call',lines:[{id:'ask'}],answers:['private answer'],name:'private name'};
+ const shots={ask:[[0,'du','du kommst']],new:[[0,'handLena','Ich lese.']]};
+ const frames=[{id:'ask',caps:[[0,'Kommst du?','Are you coming?']]}];
+ const first=buildLesson([welcome,original],shots,frames);
+ assert.deepEqual(first.cards.get('du').slice(0,5),[1,'ask',0,'Kommst du?','Are you coming?']);
+ const added={title:'Reading',lines:[{id:'new'}],line:'lesen'};
+ frames[0].caps=[[0,'Look here.'],[1,'Und du, kommst du?','And you, are you coming?']];
+ shots.ask.unshift([0,'story']);
+ shots.ask[1][0]=1;
+ original.title='With my friends';
+ const next=buildLesson([welcome,added,original],shots,frames,['{e:Ich} lese gern.']);
+ assert.equal(next.rows[2][0],original.title);
+ assert.deepEqual(next.cards.get('du').slice(0,5),[2,'ask',1,'Und du, kommst du?','And you, are you coming?']);
+ assert.equal(next.cards.get(next.rows[1][2][0][0])[3],'Ich lese.');
+ assert.equal(pictureFor({lang:'de',text:'Ich lese!'},next.cards),next.rows[1][2][0][0]);
+ assert.equal(next.rows.at(-1)[3],'Ich lese gern.');
+ assert.doesNotMatch(JSON.stringify(next.rows),/private|A call/);
+ assert.ok(!buildLesson([welcome,added],shots,frames).cards.has('du'));
+ const long=buildLesson([welcome,...Array(14).fill(original)],shots,[{id:'ask',caps:[[0,'x'.repeat(20000)]]}]);
+ assert.equal(long.rows.length,15);
+ assert.ok(JSON.stringify(long.rows).length<=13500);
 });
