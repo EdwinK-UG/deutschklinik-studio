@@ -21,6 +21,8 @@
 .board.two{flex-direction:row;flex-wrap:wrap}.board.two .grid{width:100%}.board.two .label,.board.two .chip{align-self:center}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
 #app{padding:0 0 18px}
+/* in the page the frame is as tall as the lesson: a scroll bar of its own would only take room away */
+.framed{overflow:hidden;overflow:clip}
 h2{font:700 1.45rem/1.2 Fraunces,Georgia,serif;margin:0}
 #film{container-type:inline-size;width:min(100%,max(420px,(var(--room,760px) - 196px)*16/9));margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 #stage{position:relative;aspect-ratio:16/9;background:#1d1712;overflow:hidden;font-size:max(9px,1.62cqw)}

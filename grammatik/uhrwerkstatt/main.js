@@ -26,6 +26,7 @@ function bring(e, ms = 90) {
   }, ms);
 }
 const tell = () => post({ type: 'werkstatt-height', h: Math.ceil($('#app').getBoundingClientRect().height) });
+if (HERE) root.classList.add('framed');
 fit(); new ResizeObserver(tell).observe($('#app'));
 let width = innerWidth; try { HERE?.addEventListener('resize', () => { const typing = /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName || ''); if (!typing || innerWidth !== width) { width = innerWidth; fit(); } }); } catch { /* another origin */ }
 
