@@ -50,10 +50,10 @@ test("the chapter list marks finished chapters and shows only what the learner m
   const {context,local}=setup(2);
   assert.equal(vm.runInContext("livRoute(13)",context),null);
   assert.match(context.livCards(),/class="next" aria-current="step"/);
-  assert.match(context.livCards(),/<details class="gr-part" open><summary><b>Chapters 1–10/);
+  assert.match(context.livCards(),/<details class="gr-part" open><summary><b>[^<]+<\/b><small>Chapters 1–4</);
   assert.doesNotMatch(context.livCards(false),/ open>/);
   local.set(vm.runInContext("livKey(1)",context),JSON.stringify({steps:{done:{0:1,1:1,2:1,3:1,4:1,5:1,6:1}}}));
-  assert.match(context.livCards(),/<small>1 done<\/small>/);
+  assert.match(context.livCards(),/<small>Chapters 1–4 · 1 done<\/small>/);
   context.allowed=n=>n===1;
   assert.doesNotMatch(context.livCards(),/#\/g\/2/);
   context.allowed=()=>false;
@@ -66,7 +66,7 @@ test("chapter 2 checks access before opening Liv and keeps exercise links on cou
   Object.assign(context,{
     READY:{2:true},lessonFilm:null,isV:()=>false,allowed:()=>false,chLevel:()=>'A1',
     H:x=>x,lockBtn:()=>'',icons(){},c1Films:new Set(),onCh:()=>true,helpLang:()=>'de',
-    loadChapter:async n=>calls.push(['load',n]),openLiv:n=>calls.push(['liv',n]),warmLiv(){},
+    loadChapter:async n=>calls.push(['load',n]),openLiv:n=>calls.push(['liv',n]),warmLesson(){},
     render:(chapter,anchor)=>calls.push(['course',chapter.n,anchor]),jump(){},notePlace(){},pull:async()=>{}
   });
   await context.chapter(2,'liv');
@@ -150,7 +150,8 @@ function player() {
   const {window}=new JSDOM(fs.readFileSync(folder+'verbs.html','utf8'));
   const ctx=vm.createContext({
     window, document:window.document, Image:window.Image, Audio:class { pause(){} },
-    scrollTo(){}, ICONS:{}, MOVES:{}
+    scrollTo(){}, ICONS:{}, MOVES:{},
+    LivTutor:{voice:async()=>({refresh(){}}),connect(){},tell(){}}
   });
   vm.runInContext(fs.readFileSync(folder+'verbs.js','utf8'),ctx);
   return ctx;
@@ -227,7 +228,7 @@ test("no recording or private manifest ships with the browser player",()=>{
 });
 
 test("chapters 3–30 follow course order and keep progress by lesson and learner",async()=>{
-  const ids=[1,2,3,4,10,11,12,14,49,15,16,47,17,18,19,20,21,5,6,7,8,48,9,32,33,34,35,25,26,44];
+  const ids=[1,2,3,10,49,15,14,16,11,12,19,47,17,4,18,20,21,32,5,6,7,8,48,9,33,34,35,25,26,44];
   const {context,local}=setup(49);
   const html=context.livCards();
   const links=[...html.slice(html.indexOf('<ol>')).matchAll(/href="#\/g\/(\d+)\/liv"/g)].map(match=>+match[1]);
@@ -287,4 +288,36 @@ test("each guided chapter starts with a goal and example, keeps scene setup and 
     assert.throws(()=>ctx.lessonSequence({...unit,opening:'missing'},n,edition,lines));
     assert.ok(!edition.practice[0].cue);
   }
+});
+
+test("a scene that waits for its topic is done in the later chapter, and a chapter is finished without it",()=>{
+  const {context,local}=setup();
+  const run=code=>vm.runInContext(code,context), key=n=>run('livKey('+n+')');
+  const done=(...scenes)=>({steps:{at:{},done:Object.fromEntries(scenes.map(s=>[s-1,true]))}});
+  const waits=run('Object.entries(livLater).flatMap(([from,s])=>Object.entries(s).map(([scene,to])=>[+from,+scene,to]))');
+  assert.equal(waits.length,11);
+  const place=no=>run('livPlace('+no+')'), id=no=>run('livIds.find(n=>fileNo(n)==='+no+')');
+  for(const [from,scene,to] of waits){
+    assert.ok(place(to)>place(from),from+'.'+scene+' comes back later');
+    assert.ok(run('livWay('+id(to)+')').back.some(b=>b.number===from&&b.scene===scene),to+' brings back '+from+'.'+scene);
+    assert.equal(run('livWay('+id(from)+')').later[scene].place,place(to));
+  }
+  // Questions (file 6) has scenes 3 and 4 waiting: the other five finish it.
+  assert.equal(run('livFull('+id(6)+')'),false);
+  local.set(key(id(6)),JSON.stringify(done(1,2,5,6,7)));
+  assert.equal(run('livFull('+id(6)+')'),true);
+  assert.equal(run('livWay('+id(18)+')').back.find(b=>b.number===6).done,false);
+});
+
+test("the live voice is only for the owner and people with a code, in every chapter",async()=>{
+  const source=engine.slice(engine.indexOf('async function livVoice()'),engine.indexOf('async function mountSpeak('));
+  const ask=(config,access,search='')=>vm.runInNewContext(source+';livVoice()',
+    {window:{APP_CONFIG:config,ACCT:{}},location:{search},URLSearchParams,canSpeak:async()=>access});
+  const online={livUrl:'https://voice.example',workerUrl:'w',supabaseUrl:'s',supabaseKey:'k'};
+  assert.equal(await ask(online,{access:false}),null);
+  assert.equal(await ask(online,null),null);
+  assert.equal(await ask({...online,livUrl:''},{access:true}),null);
+  const mine=await ask(online,{access:true});
+  assert.equal(mine.livUrl,online.livUrl);assert.equal(mine.open,false);
+  assert.equal((await ask(online,null,'?liv=call')).open,true);
 });

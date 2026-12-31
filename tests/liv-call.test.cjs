@@ -124,11 +124,13 @@ test('the tutor resolves examples only to real Chapter 1 shots',async()=>{
 test('Liv learns what every picture shows, and only pictures of the step lesson are offered',async()=>{
  const {lessonIndex,describe}=await import('../grammatik/mit-liv/live-context.mjs');
  assert.equal(describe(['strasse','lena walk','adler idle','kamera']),'strasse, Lena walking, Frau Adler, kamera');
- const steps={cards:new Map([['c1s1',[1,'','strasse | opa:walk','Er kommt.','He’s coming.','Liv']]]),rows:[['He','Er kommt.',[['c1s1','Er kommt.']],'er is he','scene']]};
+ const steps={cards:new Map([['c1s1',[1,'','strasse | opa:walk','Er kommt.','He’s coming.','Liv','Opa is a man: er.']]]),rows:[['He','Er kommt.',[['c1s1','Er kommt.']],'er is he','scene','For a man you say [er].']]};
  const film={cards:new Map([['he',[1,'x',0,'Er kommt.','','']]]),rows:[['Clip','x',[['he','Er kommt.']],'what they say','clip']]};
  const {cards,rows}=lessonIndex(steps,film,'Title',shot=>shot);
  assert.deepEqual([...cards.keys()],['c1s1']);
- assert.deepEqual(rows[1][2],[['c1s1','Er kommt.','He’s coming.','strasse | opa:walk']]);
+ // Each sentence brings its picture and the lesson's own reason, each scene its rule.
+ assert.deepEqual(rows[1][2],[['c1s1','Er kommt.','He’s coming.','strasse | opa:walk','Opa is a man: er.']]);
+ assert.equal(rows[1][5],'For a man you say [er].');
  assert.deepEqual(rows[2].slice(2,4),[[],'what they say']);
  assert.deepEqual([...lessonIndex(null,film).cards.keys()],['he']);
 });

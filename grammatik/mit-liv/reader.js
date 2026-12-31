@@ -47,7 +47,7 @@ window.LivReader = (() => {
     const t=(english,german)=>course?.lang==='de'?german:english;
     const src=key=>'../../assets/'+(course?'lesen-kurs':'lesen-a1')+'/'+key+'.mp3'+(course?.audioVersion?'?v='+course.audioVersion:'');
     const back=course?t('Back to chapter','Zum Kapitel'):'Back to the lesson';
-    const level=course?.level || 'A1', chapterNumber=course?.number || n;
+    const level=course?.level || 'A1', chapterNumber=course?.number || window.LivPlace || n;
     const partLabel=course?t('Reading','Lesetext')+' ':'';
     function picture(i,mini=false,key='') {
       const own=key&&(key[0]==='l'?data.listening:data.readings)[key.slice(1)-1];
@@ -342,7 +342,7 @@ window.LivReader = (() => {
     // For a tutor, see tutor.js. An open question gives its choices, never the solution.
     function context() {
       const [prompt,...answers]=listening?item.questions[question]:item.check;
-      return {chapter:n,practice:id,title:item.title,scene:null,step:{n:listening?question+1:1,of:listening?2:1,kind:listening?'listening':'reading'},
+      return {chapter:n,number:chapterNumber,practice:id,title:item.title,scene:null,step:{n:listening?question+1:1,of:listening?2:1,kind:listening?'listening':'reading'},
         german:!listening||ready()?item.lines.join(' '):null,question:listening&&!ready()?null:plain(prompt),
         choices:!listening||reveal?(listening?order3().map(i=>answers[i]):answers):null,focus:item.focus||null,solved:!!record.done&&!again};
     }

@@ -34,7 +34,7 @@ window.LivSteps={...window.LivSteps,7:{"title":"Um drei kommen wir!","lead":"A p
 {"kind":"build","shot":"beginnt","who":"Liv","de":"Wann / beginnt / das Konzert?","order":[1,0,2],"en":"When does the concert begin?","au":["e12",11.94,13.48],"say":"Wann beginnt das Konzert?","fb":"Question word, verb, then the rest."},
 {"kind":"keep","rows":[["Wo","steht","es?",["e19",18.07,18.87]],["Wann","beginnt","das Konzert?",["e12",11.94,13.48]]],"rule":"With a question word, the verb is second as well."}]},
 {"de":"Ist die Schule heute zu?","en":"When the verb comes first","art":"zu","steps":[{"kind":"say","shot":"zu","who":"Anton","de":"*Ist* die Schule heute zu?","en":"Is the school closed today?","au":["a03",0.02,1.32],"with":"*Zu* means closed. A yes-or-no question: verb first."},
-{"kind":"say","shot":"koennen","who":"Lena","de":"*Können* wir hier spielen?","en":"Can we play here?","au":["l05",1.55,2.74],"with":"Ask it nicely. You want to hear yes!"},
+{"kind":"say","one":1,"shot":"koennen","who":"Lena","de":"*Können* wir hier spielen?","en":"Can we play here?","au":["l05",1.55,2.74],"with":"Ask it nicely. You want to hear yes!"},
 {"kind":"say","shot":"rampe","who":"Lena","de":"*Nehmen* Sie bitte die Rampe!","en":"Please take the ramp!","au":["l06",0.04,1.39],"with":"Telling someone what to do? Verb first. *Sie* is polite."},
 {"kind":"say","shot":"nimm","who":"Mia","de":"*Nimm* die Rampe!","en":"Take the ramp!","au":["mi07",0.24,1.2],"with":"To a friend it’s shorter: *Nimm*."},
 {"kind":"ear","q":"Listen. Polite or to a friend?","au":["l06",0.04,1.39],"opts":["nimm","rampe"],"right":1,"say":"Nehmen Sie bitte die Rampe!","fb":{"0":"That’s how you talk to a friend: *Nimm*."}},

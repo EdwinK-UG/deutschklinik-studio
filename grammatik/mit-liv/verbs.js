@@ -8,7 +8,7 @@ const icon = name => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fil
 const button = (act, label, cls='link', attrs='') => `<button type="button" class="${cls}" data-act="${act}" ${attrs}>${label}</button>`;
 const next = (act,label) => button(act,label+icon('ArrowRight'),'primary');
 const plain = t => t.replace(/\{\w+:([^}]+)\}/g,'$1');
-let lessonId=2, chapter=2, tag, dataKey, unit;
+let lessonId=2, chapter=2, place=2, tag, dataKey, unit;
 let host, lesson, film, lines, clips, state, player;
 const fresh = () => ({
   part:0, view:'cinema', watched:{}, positions:{}, games:{}, practice:{}, reported:{},
@@ -91,7 +91,9 @@ window.startLiv = async opts => {
   film=JSON.parse(host.cues[dataKey].say);
   lines=Object.fromEntries(Object.entries(host.cues).filter(([id])=>id.startsWith(tag+'|') && id!==dataKey)
     .map(([id,line])=>[id.split('|')[1],line]));
-  chapter=film.appChapter;
+  chapter=film.appChapter;                       // names the files; learners see its place in the course
+  place=host.chapters.find(c=>c.number===chapter)?.place??chapter;
+  if(film.start?.text)film.start.text=film.start.text.replace(/Chapter \d+/,'Chapter '+place);
   unit=LIV_UNITS[chapter];
   if (film.world!==(chapter===2?'kitchen':unit?.world) || film.practice.length!==(unit?unit.review.split(' ').length:10) ||
       film.acts.some(a=>a.beats.some(b=>cueOf(b) && !lines[cueOf(b)]?.url))) throw Error('Incomplete A1 film');
@@ -105,14 +107,14 @@ window.startLiv = async opts => {
     try { await import('./readings/'+chapter+'.js?v=1'); }
     catch { console.warn('Reading activities unavailable for chapter',chapter); }
   }
-  await window.LivStep?.load(chapter);
+  await Promise.all([chapter,...(host.back||[]).map(b=>b.number)].map(n=>window.LivStep?.load(n)));
   if (chapter===2) stageKitchen(film);
   clips=unit?lessonSequence(unit, chapter, film, lines):sequence();
   const select=$('chapters');
-  select.innerHTML=host.chapters.map(({number,title})=>
-    `<option value="${number}">${number} · ${esc(title)}</option>`).join('');
+  select.innerHTML=host.chapters.map(({number,place,title})=>
+    `<option value="${number}">${place??number} · ${esc(title)}</option>`).join('');
   select.value=chapter;
-  $('current').textContent='A1 · '+chapter;
+  $('current').textContent='A1 · '+place;
   select.onchange=()=>host.openChapter(+select.value);
   state={...fresh(),name:opts.firstName,...opts.state};
   if (!window.LivStories[chapter] && state.view==='reader') state.view='cinema';
@@ -120,8 +122,22 @@ window.startLiv = async opts => {
     LivReader.select(chapter,state,opts.practice);
     state.view='reader';
   }
+  window.LivPlace=place;
   render();
+  // Liv's live voice (live-call.mjs), for people who may use it. The lesson never waits for it.
+  tutor=null;
+  LivTutor.voice(host,{
+    root,notice,title:'Chapter '+place+' · '+(host.chapters.find(c=>c.number===chapter)?.title??film.start?.title??''),garden:loadGarden,
+    pause(){LivReader.pause();voice.pause();window.speechSynthesis?.cancel();if(player?.api?.S.mode==='watch')player.api.B.setPaused(true)}
+  }).then(panel=>{tutor=panel;panel.refresh()});
 };
+let tutor=null;                                   // Liv's call window; it is told about every new page
+// The picture of Liv in the call window. Chapter 1 has it on its page.
+let garden=null;
+const loadGarden=()=>garden??=new Promise((done,no)=>{
+  window.LIVMODEL=new URL('../liv/liv.vrm',document.baseURI).href;
+  const s=document.createElement('script');s.src='liv/garden.js';s.onload=()=>done(Garden);s.onerror=no;document.head.append(s);
+});
 
 // Let the regular A1 player render the selected beats, including its native
 // audio unlock, captions and fullscreen controls. Never change the cached edition.
@@ -270,7 +286,7 @@ function clipList() {
   }).join('');
   return `<aside class="reelList"><div class="between reelHead"><h2>Your clips</h2>
     <span>${clips.slice(1).filter((_,i)=>complete(i+1)).length} / ${clips.length-1} games</span></div>${list}
-    <div class="reelFoot">${button('full',icon('Clapperboard')+'Full story')}${button('packs',icon('PencilLine')+'Üben')}</div></aside>`;
+    <div class="reelFoot">${button('full',icon('Clapperboard')+'Full story')}${button('packs',icon('PencilLine')+'Practise')}</div></aside>`;
 }
 // A child can explore the dialogue without first passing a game. Use the
 // signed German takes and translations from the very same film as the clip.
@@ -305,14 +321,14 @@ function discovery() {
 function cinema() {
   const k=state.part, c=clips[k], name=state.name?', '+state.name:'';
   root.innerHTML=`<div class="cinema"><div class="twoReels"><section class="watchColumn">
-    <div class="reelTitle"><div class="tag">${icon('Clapperboard')}A1 · Chapter ${chapter} · ${k?'Clip '+k+' of '+(clips.length-1):'Learn with Liv'}</div>
+    <div class="reelTitle"><div class="tag">${icon('Clapperboard')}A1 · Chapter ${place} · ${k?'Clip '+k+' of '+(clips.length-1):'Learn with Liv'}</div>
     <h1>${esc(c.title)}</h1>
     ${unit?`<p class="target"${k?'':' lang="de"'}>${esc(k?c.sub:unit.example)}</p>`:''}</div>
     <div class="filmBox"><div id="screen"></div>
     <button id="poster" aria-busy="true" data-act="watch" aria-label="Play ${esc(c.title)}" disabled>
       ${still(k)}${icon('Play')}</button></div>${discovery()}<div class="clipFoot" id="prompt"></div>
     ${phrases(k)}<div class="between belowReel">${button('examples',icon('BookOpen')+'Examples')}
-    ${button('speak',icon('Mic')+'Sprechen')}</div>${LivReader.links(chapter,k)}</section>${clipList()}</div></div>`;
+    ${button('speak',icon('Mic')+'Speaking')}</div>${LivReader.links(chapter,k)}</section>${clipList()}</div></div>`;
   function prompt() {
     const seen=state.watched[k];
     const action=!k?next('clip:1','Start clip 1'):next('game',complete(k)?'Play again':k===clips.length-1?'Play along':'Your turn');
@@ -357,8 +373,8 @@ function packs() {
       <span class="total">${count}/${p.items.length}</span>${icon('ChevronRight')}`,'pack');
   }).join('');
   const done=lesson.exercises.every(p=>state.reported[p.id]);
-  root.innerHTML=`<div class="reelTitle"><div class="tag">Chapter ${chapter} · Üben</div><h1>${done?'Geschafft!':'Pick a challenge'}</h1></div>
-    <div class="packlist">${sets}</div><div class="extras">${button('speak',icon('Mic')+'Sprechen')}${button('examples',icon('BookOpen')+'Examples')}</div>${LivReader.links(chapter,0)}`;
+  root.innerHTML=`<div class="reelTitle"><div class="tag">Chapter ${place} · Practise</div><h1>${done?'Geschafft!':'Pick a challenge'}</h1></div>
+    <div class="packlist">${sets}</div><div class="extras">${button('speak',icon('Mic')+'Speaking')}${button('examples',icon('BookOpen')+'Examples')}</div>${LivReader.links(chapter,0)}`;
 }
 
 function speakingPrompt(item) {
@@ -373,10 +389,10 @@ function languageCards() {
   const body=speak?`<details><summary>Check your answer</summary>${esc(plain(item.say))} ${item.alt?`<p>${esc(plain(item.alt))}</p>`:''} ${button('hearAnswer',icon('Volume2'),'ib','aria-label="Hear the answer"')}</details>`
     :esc(item).replace(/\{\w+:([^}]+)\}/g,'<mark>$1</mark>');
   root.innerHTML=`<div class="exerciseWrap"><section class="panel task">
-    <div class="tag">${speak?'Sprechen':'Examples'} · ${i+1} of ${list.length}</div>
+    <div class="tag">${speak?'Speaking':'Examples'} · ${i+1} of ${list.length}</div>
     ${guide(title,speak?'Say your answer aloud, then check it.':(unit?.goal||'Say the sentence with Liv. Which person does the ending fit?'))}
     <div class="exercise" lang="de">${speak?esc(text):body} ${button('hear',icon('Volume2'),'ib','aria-label="Hear the sentence"')}</div>
-    ${speak?body:''}${speak&&guided()?LivHelp.how():''}<div class="between foot">${button(i?'prevCard':'home','Previous')}${i+1<list.length?next('nextCard','Next'):next('packs','Üben')}</div></section></div>`;
+    ${speak?body:''}${speak&&guided()?LivHelp.how():''}<div class="between foot">${button(i?'prevCard':'home','Previous')}${i+1<list.length?next('nextCard','Next'):next('packs','Practise')}</div></section></div>`;
   animateLiv();
 }
 function pronounce(answer) {
@@ -535,18 +551,17 @@ function task() {
   const feedback=rec.ok?`<div class="answerBox yes" role="status"><strong>${firstRight?'Richtig! First try!':'Richtig!'}</strong><p>${esc(answerText(ctx))}</p></div>
      ${button('advance',(i+1<items.length?'Next question':game?'See results':'Finish this set')+icon('ArrowRight'),'primary full')}`:
     `${rec.wrong?`<div class="answerBox again" role="status"><strong>Try again.</strong>
-       <details><summary>Show answer</summary>${esc(answerText(ctx))}</details></div>`:''}
+       <details><summary>Show answer</summary>${esc(answerText(ctx))}</details>${hint?button('hint',icon('Volume2')+'Hear hint'):''}</div>`:''}
      <button class="primary full">Check answer</button>`;
   root.innerHTML=`<div class="${game?'verbGame':'exerciseWrap'}">
     ${game?`<div class="gameScene"><canvas width="1040" height="585" aria-label="Liv · ${esc(film.start.title)}" role="img"></canvas></div>`:''}
     <section class="panel task">
-    <div class="between"><div class="tag">${game?'Game':'Üben'} · ${i+1} of ${items.length}</div>
+    <div class="between"><div class="tag">${game?'Game':'Practise'} · ${i+1} of ${items.length}</div>
     ${button(game?'home':'packs',icon('ListChecks')+(game?'Your clips':'All exercises'))}</div>
     ${game?`<h2>${esc(title)}</h2><p>${esc(tip)}</p>`:guide(title,tip,rec.ok?'thumb':rec.wrong?'explain':'your')}
-    ${rec.ok||!guided()?'':LivHelp.how()}
+    <div class="taskHelp">${rec.ok||!guided()?'':LivHelp.how()}${guided()?LivHelp.button():''}${button('replay:'+cue,icon('RotateCcw')+'Replay the rule')}</div>
     <form id="answer" class="${kind}">${answerForm(ctx)}${feedback}</form>
-    <div class="between foot">${button('replay:'+cue,icon('RotateCcw')+'Replay the rule')}
-    ${hint && rec.wrong?button('hint',icon('Volume2')+'Hear hint'):button('back',icon('ChevronLeft')+'Previous')}</div>
+    <div class="between foot">${button('back',icon('ChevronLeft')+'Previous')}${rec.ok?'':button('advance','Skip for now'+icon('ChevronRight'))}</div>
   </section></div>`;
   if (game) gameScene(root.querySelector('.gameScene canvas'),state.part,rec);
   else animateLiv();
@@ -581,7 +596,7 @@ function helpTask() {
     return {...at,kind,answers:pairs.map(p=>p.join(' ')),pairs,line:'',sentence:text,pool:[text]};
   }
   if (kind==='select') return {...at,kind,how:'More than one answer can fit. Look at each one, then tap all that are right.',answers:item.ok,choices:item.options};
-  return {...at,kind:'type',answers:item.ok,line:answerText(ctx),sentence:((item.pre||'')+' ___'+(item.end||'')).trim()};
+  return {...at,kind:'type',answers:item.ok,line:answerText(ctx),sentence:/\p{L}/u.test((item.pre||'')+(item.end||''))?((item.pre||'')+' ___'+(item.end||'')).trim():null};
 }
 let noticeTimer;
 function notice(text) {
@@ -600,7 +615,7 @@ function check({game,kind,pack,items,item,i,rec}) {
   if (kind==='fill' || kind==='type') row=Array.from(root.querySelectorAll('[data-field]'),el=>el.value.trim());
   if (kind==='cases') row=Array.from(root.querySelectorAll('[data-field]'),el=>el.value);
   if (!game && kind==='choice') row=Array.from(item.matchAll(/\(\((.*?)\)\)/g),(_,j)=>rec.values[j]);
-  if (!row.length || Array.from(row).some(v=>!v)) return notice('Complete your answer first.');
+  if (!row.length || Array.from(row).some(v=>!v)) return notice('Answer first, or tap “Skip for now”.');
   voice.pause();
   if (game) {
     const clean=s=>s.normalize('NFC').toLowerCase().replace(/[.,!?;:„“"'»«]/g,' ').replace(/\s+/g,' ').trim();
@@ -634,11 +649,17 @@ function results() {
     <div class="tag">${esc(c.title)}</div>
     ${guide('Gut gemacht!',`You got ${c.tasks.length-misses.length} of ${c.tasks.length} right on your first try.`,'thumb')}
     ${misses.length?button('replay:'+misses[0].cue,icon('RotateCcw')+'Review a tricky part'):''}
-    <div class="between foot">${button('game','Play again')}${more?next('clip:'+(k+1),'Next clip'):next('packs','Start Üben')}</div>
+    <div class="between foot">${button('game','Play again')}${more?next('clip:'+(k+1),'Next clip'):next('packs','Practise')}</div>
   </section>${LivReader.links(chapter,k)}</div>`;
   animateLiv();
 }
 
+const following=()=>host.following??host.chapters[host.chapters.findIndex(c=>c.number===chapter)+1];
+// The recordings of an earlier chapter, for its scene that comes back here.
+async function recordings(number) {
+  const cues=await host.recordings?.(number);
+  return cues && Object.fromEntries(Object.entries(cues).filter(([id])=>/^a1-k\d+-en-long\|/.test(id)).map(([id,line])=>[id.split('|')[1],line]));
+}
 function render() {
   window.LivReader?.leave();
   window.LivStep?.leave();
@@ -649,21 +670,22 @@ function render() {
   $('avatar').innerHTML=state.name?esc(Array.from(state.name)[0].toUpperCase()):icon('PencilLine');
   const exercise=['packs','practice'].includes(state.view);
   const front=state.view==='cinema'&&!(window.LivStep?.has(chapter)&&state.film);
-  $('nav').innerHTML=button(front?'level':'home',icon('ChevronLeft')+(front?'Chapters':'Chapter '+chapter),'nav out')+button('home',icon('Route')+'My journey','nav'+(exercise?'':' picked'))+
-    button('packs',icon('PencilLine')+'Üben','nav'+(exercise?' picked':''))+
+  $('nav').innerHTML=button(front?'level':'home',icon('ChevronLeft')+(front?'Chapters':'Chapter '+place),'nav out')+button('home',icon('Route')+'My journey','nav'+(exercise?'':' picked'))+
+    button('packs',icon('PencilLine')+'Practise','nav'+(exercise?' picked':''))+
     button('contents',icon('BookOpen')+'Course content','nav');
   const reader=()=>LivReader.mount(chapter,root,state,save,part=>go('cinema',{part}),window.LivStep?.has(chapter)?LivStep.artwork:unit?{still,paintStills}:null);
   const guided=window.LivStep?.has(chapter);
-  const home=()=>guided&&!state.film?LivStep.mount({root,state,save,chapter,lines,icon,esc,notice,following:host.chapters.find(c=>c.number===chapter+1)}):cinema();
+  const home=()=>guided&&!state.film?LivStep.mount({root,state,save,chapter,lines,icon,esc,notice,place,following:following(),later:host.later,back:host.back,recordings}):cinema();
   const views={reader,cinema:home,game:task,results,packs,practice:task,examples:languageCards,speak:languageCards};
   if (guided) {
-    LivHelp.setup({chapter,esc,icon,lines,picture:LivStep.picture,quiet:()=>{LivStep.quiet();LivReader.pause();voice.pause();window.speechSynthesis?.cancel()},notice});
+    LivHelp.setup({chapter,number:place,esc,icon,lines,picture:LivStep.picture,quiet:()=>{LivStep.quiet();LivReader.pause();voice.pause();window.speechSynthesis?.cancel()},notice});
     LivHelp.from(helpTask);
     LivTutor.connect(LivHelp.desk(state.view,{home:()=>go('cinema',{film:false})}));
   }
   views[state.view]();
   root.focus({preventScroll:true});
   scrollTo(0,0);
+  tutor?.refresh();
 }
 function go(view, update={}) {
   Object.assign(state,update,{view,start:true});
@@ -708,7 +730,7 @@ document.addEventListener('click',e=>{
       return render();
     case 'contents': return host.content();
     case 'level': return host.level();
-    case 'following': return host.openChapter(chapter+1);
+    case 'following': return host.openChapter(following().number);
     case 'retry': if (replay.open) replay.close(); else render(); return;
     case 'home': if(state.steps)state.steps.open=null; return go('cinema',{film:false});
     case 'film': return go('cinema',{film:true,part:0});

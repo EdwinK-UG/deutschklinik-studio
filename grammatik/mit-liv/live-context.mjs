@@ -13,7 +13,7 @@ export function screenOf(here){
       x.example&&'Example to use instead: '+cut(x.example.german,56),'Task: '+x.task];
     return cut(parts.filter(Boolean).join(' · '),LIMIT);
   }
-  const place=here.scene?'Scene '+here.scene.n+' · '+cut(here.scene.english,30):here.title?'Chapter '+here.chapter+' · '+cut(here.title,50):'';
+  const place=here.scene?'Scene '+here.scene.n+' · '+cut(here.scene.english,30):here.title?'Chapter '+(here.number??here.chapter)+' · '+cut(here.title,50):'';
   return cut([place,here.german&&'„'+cut(here.german,80)+'“',here.english&&cut(here.english,60),here.picture&&'Picture: '+cut(here.picture,60)].filter(Boolean).join(' · '),LIMIT);
 }
 
@@ -23,13 +23,14 @@ export const describe=parts=>parts.map(p=>{const [who,pose]=p.split(' ');return 
 
 // The step lesson comes first, then what is said in the film. Scene numbers and clip numbers mean the same topic. Only
 // the pictures of the step lesson are shown: each belongs to one sentence. "shows" says in words what is in a picture, so
-// that Liv never asks about something the learner cannot see.
+// that Liv never asks about something the learner cannot see. The reason the lesson gives for a sentence and the rule of
+// a scene go with it, so that she explains things the way the lesson does.
 export function lessonIndex(steps,film,title='',shows=()=>''){
   if(!steps?.rows?.length)return {cards:new Map(film.cards),rows:film.rows};
   const cards=new Map();
   for(const [key,card] of steps.cards)cards.set(key,card);
-  const scenes=steps.rows.map(([topic,name,pairs,rule])=>[cut(topic,64),cut(name,64),pairs.slice(0,24).map(([k,t])=>[k,cut(t,62),cut(steps.cards.get(k)?.[4],70),cut(shows(steps.cards.get(k)?.[2]),90)]),
-    cut([rule,...pairs.map(([k])=>steps.cards.get(k)).map(c=>c[3]+' '+c[4])].join(' '),900),'scene']);
+  const scenes=steps.rows.map(([topic,name,pairs,rule,,reason])=>[cut(topic,64),cut(name,64),pairs.slice(0,24).map(([k,t])=>[k,cut(t,62),cut(steps.cards.get(k)?.[4],70),cut(shows(steps.cards.get(k)?.[2]),90),cut(steps.cards.get(k)?.[6],120)]),
+    cut([rule,...pairs.map(([k])=>steps.cards.get(k)).map(c=>c[3]+' '+c[4])].join(' '),900),'scene',cut(reason,150)]);
   const first=[cut(title,64),'All scenes',[['example','An example like the open exercise']],cut(scenes.map(r=>r[1]).join(' '),400),'scene'];
   for(const characters of [1400,900,500,260,0]){
     const clips=film.rows.map(([a,b,,script,kind])=>['Film: '+cut(a,56),b,[],script.slice(0,characters),kind]);

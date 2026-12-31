@@ -70,7 +70,7 @@ export function conversation(host,api,cue,back){
     b.set(icon,text);return b;
   };
   const meter=el('div','');meter.className='meter';
-  const badge=el('strong','Ask Liv · AI'),balance=el('span','');
+  const badge=el('strong','Liv · AI tutor'),balance=el('span','');
   meter.append(badge);
   const choice=el('select','');choice.className='voiceChoice';choice.setAttribute('aria-label','Compare tutors');
   if(live?.comparison)for(const [value,name] of Object.entries(live.comparison))choice.add(new Option(name,value));
@@ -124,7 +124,7 @@ export function conversation(host,api,cue,back){
     send({type:'focus',example:(board+example).slice(0,235)});
   }
   function focusOn(value){
-    const next=(value||'Chapter 1 · Personal pronouns').slice(0,235);
+    const next=(value||api.title||'A1').slice(0,235);
     if(next===example)return;
     example=next;
     // What Liv said before may hold the answer of an exercise that has just opened, so it leaves the screen.

@@ -27,7 +27,7 @@ window.LivSteps={...window.LivSteps,1:{"title":"Wer ist auf dem Foto?","lead":"Y
 {"kind":"keep","rows":[["","Du","bist hier.",["d27",0,0.95]],["","Ihr","seid da.",["d19",0,0.92]]],"rule":"One friend: *du*. Two or more friends: *ihr*."}]},
 {"de":"Kommen Sie, Herr Berger?","en":"Polite","art":"kommensie","steps":[{"kind":"say","shot":"kommensie","who":"Mia","de":"*Kommen Sie,* Herr Berger?","en":"Are you coming, Herr Berger?","au":["d4",0,1.34],"with":"*Sie* with a big S: for grown-ups you don’t know well. Stand up straight!"},
 {"kind":"say","shot":"beide","who":"Liv","de":"*Kommen Sie* beide?","en":"Are you both coming?","au":["d5",0,1.1],"with":"*Beide* means both. *Sie* stays the same for one or for two."},
-{"kind":"say","shot":"wieheissensie","who":"Liv","de":"Wie heißen *Sie?*","en":"What’s your name?","au":["d14",0,1.09],"with":"Very useful when you meet someone new."},
+{"kind":"say","one":1,"shot":"wieheissensie","who":"Liv","de":"Wie heißen *Sie?*","en":"What’s your name?","au":["d14",0,1.09],"with":"Very useful when you meet someone new."},
 {"kind":"ear","q":"Listen. Herr Berger or Max?","au":["d4",0,1.34],"opts":["kommstmax","kommensie"],"right":1,"say":"Kommen Sie, Herr Berger?","fb":{"0":"That’s Max, a friend: *Kommst du?*"}},
 {"kind":"gap","shot":"kommensie","who":"Mia","de":"Kommen ___, Herr Berger?","opts":["Sie","du","ihr"],"right":"Sie","en":"Are you coming, Herr Berger?","au":["d4",0,1.34],"fb":{"du":"*Du* is for friends and children. *Herr Berger* tells you: be polite.","ihr":"*Ihr* is for a few friends."}},
 {"kind":"build","shot":"wieheissensie","who":"Liv","de":"Wie / heißen / Sie?","order":[1,0,2],"en":"What’s your name?","au":["d14",0,1.09],"say":"Wie heißen Sie?","fb":"*Wie* first, then *heißen*, then *Sie*."},

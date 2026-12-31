@@ -1,5 +1,7 @@
-/* "Ask Liv": the button on every page and the board it opens. */
+/* "How does this work?" and "Talk to Liv": the buttons, and the board with the example. */
+.lh-talk{display:none}.may-talk .lh-talk{display:inline-flex}.with-live-tutor .lh-talk{visibility:hidden}
 .lh-open{flex:none;gap:7px;min-height:44px;padding:0 4px;color:#2446b4;font-weight:680;font-size:16px}
+.taskHelp{display:flex;flex-wrap:wrap;gap:2px 18px;align-items:center}
 .lh-open .ic{width:20px;flex:none}
 .lh-open:hover{color:var(--blue)}
 .lh-open.st-pill{padding:9px 17px}
@@ -47,15 +49,7 @@ div.lh-pic{border-radius:18px;overflow:hidden}
 .lh-pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:24px;background:#fff;border:1px solid var(--line);font-weight:650;font-size:16px;color:#2446b4}
 .lh-pill .ic{width:19px;flex:none}.lh-pill:hover,.lh-pill.lh-on{background:var(--mist)}
 .lh-ask{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
-.lh-pills{display:flex;flex-wrap:wrap;gap:9px}
-.lh-form{display:flex;align-items:center;gap:9px;margin-top:11px}.lh-form button{margin:0}.lh-go button{white-space:nowrap}
-.lh-form input{flex:1;min-width:0;min-height:46px;padding:9px 16px;border:1px solid #c6d1e8;border-radius:24px;background:#fff;font-size:16px}
-.lh-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.lh-topics{display:grid;margin-top:10px}
-.lh-topics button{display:flex;justify-content:space-between;text-align:left;width:100%;min-height:58px;padding:9px 6px;border-bottom:1px solid var(--line)}
-.lh-topics button:last-child{border:0}.lh-topics button:hover{background:var(--mist)}
-.lh-topics strong,.lh-topics small{display:block}.lh-topics strong{font-size:18px}.lh-topics small{font-size:15px;color:var(--muted)}
-.lh-topics .ic{width:19px;color:#7f90b8;flex:none}
+.lh-go button{white-space:nowrap}
 .lh-table{display:grid;gap:8px;max-width:440px;margin:6px auto 0}
 .lh-table button{display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:baseline;gap:.32em;text-align:left;font-size:20px;padding:11px 16px;border:1px solid var(--line);border-radius:14px}
 .lh-table b{color:var(--blue)}.lh-table small{color:var(--muted);font-size:15px}.lh-table .ic{width:19px;margin-left:auto;align-self:center;color:#7f90b8}

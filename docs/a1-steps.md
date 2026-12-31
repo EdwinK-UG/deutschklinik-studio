@@ -23,26 +23,38 @@ Sound is a cut `[recording, from, to]` in seconds from the existing narration, s
 
 A picture is one line: `place+weather | person movement@x | thing@x,y,height | !tag@person`. `steps-scenes.js` draws it, `steps-props.js` holds the things and `spiel/` the rendered movements of the cast. Things held in a hand sit at y 440 to 450. Water covers `see` and the left part of `fest`, so nobody stands there.
 
-## Help: "Ask Liv" and "How does this work?"
+## The order of the chapters
+
+An A1 chapter has two numbers. The file number (`fileNo` in `grammatik.js`: `schritte/6.js`, `short/journey6.webp`, `LivSteps[6]`, the film) never changes. Its place in the course is what learners see (`gNo`, from `A1_WAY`). To move a chapter, change `A1_WAY` and `GROUPS` together, then run `npm run assets` for the public pages. Addresses and saved progress use the lesson id, so both survive a move.
+
+- **Scenes that wait.** A scene that needs a later topic is listed in `livLater` as `{file:{scene:file of the later chapter}}`. In its own chapter it shows "Later, in Chapter …" and is not needed to finish. In the later chapter it comes back at the end, with its own recording.
+- **Fixed phrases.** `"one":1` on a step says "Learn this as one piece." for everyday sentences that use grammar from later chapters.
+
+## Always a way on
+
+An open exercise shows a pale "Next", a practice task shows "Skip for now". Neither counts the exercise as solved.
+
+## Help: "How does this work?"
 
 `help.js` works without a tutor, a key or an account. It reads the open exercise from the page each time, so a changed sentence, another order or a new chapter needs no change in the help.
 
-- **How does this work?** says what to do and shows a made-up example of the same kind. The example never uses the learner's own answer.
-- **Explain it with pictures** shows the scene of the lesson that practises the same thing. **All scenes** opens any part of the chapter. **Look up** finds a word in the lesson.
+- The button says what to do and shows a made-up example of the same kind. The example never uses the learner's own answer.
 - Chapter 1 has its own examples in `schritte/hilfe-1.js`. The other chapters take theirs from another scene of the same lesson. Matching and case-marking exercises have theirs in `schritte/hilfe-mehr.js`: they name a sentence of the lesson and borrow its picture and its sound. An example that repeats a question, an answer or a marked group of the open exercise is left out.
 - An example: `{id, form, sort, de, en, au, shot, opts, clue, why}`. `*word*` is the missing word. `au` names a recording by its id and plays it whole. `in` says who is talking when the exercise shows that in brackets. `sort(line, right)` finds out from the sentence itself what an exercise teaches.
 - `guard.js` decides whether a text gives the answer away. `tests/a1-help.test.cjs` checks every step exercise of every chapter, and that the help follows a lesson that was changed.
 
 ## The place for a tutor
 
-`grammatik/mit-liv/tutor.js` is the only connection. `LivTutor.attach({name, ask, talk, listen, onEvent})` adds the tutor to the same "Ask Liv" board.
+`grammatik/mit-liv/tutor.js` is the only connection. `LivTutor.attach({name, talk, onEvent})` brings the tutor in: every "Talk to Liv" button appears and calls `talk`. Without a tutor there is no such button.
 
 - `LivTutor.here`: chapter, scene, step, sentence, speaker, what the picture shows, rule. `here.exercise` is the open exercise with its choices and a safe example, never with the solution. A listening story stays hidden until it was heard.
 - `LivTutor.lesson()`: the chapter as `{cards, rows}`, read from the lesson when it is asked for.
 - `LivTutor.board([...])` shows slides with picture and sound. `show('c2s1')`, `play()`, `slowly()`, `next()`, `back()`, `scene(3)`, `hint('…')` steer the lesson.
 - `LivTutor.leaks(text)` tells whether a reply would solve the open exercise. `LivTutor.secret` is only for that check and never belongs in a prompt.
 
-## The voice call (Chapter 1, invited adult testers only)
+## The voice call (all 30 chapters)
+
+`livVoice()` in `grammatik.js` decides who may talk: the owner and people with a code. `LivTutor.voice(host, page)` then loads `live-call.mjs`. The voice service checks every call again itself. Codes are for adults only until consent for children is ready.
 
 `live-context.mjs` turns the open lesson into what the call may know: one line about the screen (at most 235 characters) and an index of all scenes, then the film clips. Scene 3 and clip 3 mean the same topic. A reply that would solve the open exercise is stopped before it is heard, and the example appears on the board instead. While a lesson recording plays, the microphone sends nothing.
 

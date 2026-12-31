@@ -951,17 +951,17 @@ async function workerGet(path) {
 }
 const speakLink = c => location.origin + location.pathname + '?sprechen=' + c;
 async function redeemSpeak(code) {
-  if (!me()) { LSs('dk_speak_code', String(code).trim()); toastM(T('Sign in to unlock the speaking trainer.', 'Melde dich an, um den Sprechtrainer freizuschalten.')); if (A() && A().sheet) A().sheet('in'); return; }
+  if (!me()) { LSs('dk_speak_code', String(code).trim()); toastM(T('Sign in to unlock Liv.', 'Melde dich an, um Liv freizuschalten.')); if (A() && A().sheet) A().sheet('in'); return; }
   try {
     await workerPost('/speak/redeem', { code }); LSs('dk_speak_code', null); window.closeSheet && closeSheet();
     window.dispatchEvent(new Event('speak:access'));
-    toastM(T('Speaking trainer unlocked – find “Talk with Liv” under “Sprechen” in A1 · Kapitel 18.', 'Sprechtrainer freigeschaltet – „Mit Liv sprechen“ findest du in A1 · Kapitel 18 unter „Sprechen“.'));
+    toastM(T('Liv is unlocked. Open any A1 chapter and tap “Talk to Liv”.', 'Liv ist freigeschaltet. Öffne ein A1-Kapitel und tippe auf „Talk to Liv“.'));
   } catch (e) { if (e.status === 400) LSs('dk_speak_code', null); toastM(e.message); }   // kept for later when the account is not confirmed yet
 }
 function pendingSpeak() { const c = LSg('dk_speak_code', null); if (c && me()) redeemSpeak(c); }
 function speakCodes() {
   if (!isFounder()) return;
-  openSheet(`<h3>${icn('mic')} ${T('Liv’s voice and codes', 'Livs Stimme und Codes')}</h3><div id="sp_voice"></div><h4 class="sp-h">${T('Codes for ElevenLabs', 'Codes für ElevenLabs')}</h4><p class="ks-tip">${T('For now, Liv talks only with people who have a code. Give codes to adults only. You can withdraw a code at any time.', 'Vorerst spricht Liv nur mit Personen, die einen Code haben. Geben Sie Codes nur Erwachsenen. Sie können einen Code jederzeit zurückziehen.')}</p>
+  openSheet(`<h3>${icn('mic')} ${T('Liv’s voice and codes', 'Livs Stimme und Codes')}</h3><div id="sp_voice"></div><h4 class="sp-h">${T('Codes for Liv', 'Codes für Liv')}</h4><p class="ks-tip">${T('For now, Liv talks only with people who have a code. Create one, copy the link and send it. They sign in, open any A1 chapter and tap “Talk to Liv”. Give codes to adults only. You can withdraw a code at any time.', 'Vorerst spricht Liv nur mit Personen, die einen Code haben. Erstellen Sie einen, kopieren Sie den Link und verschicken Sie ihn. Die Person meldet sich an, öffnet ein A1-Kapitel und tippt auf „Talk to Liv“. Geben Sie Codes nur Erwachsenen. Sie können einen Code jederzeit zurückziehen.')}</p>
     <div class="row" style="gap:.5rem;align-items:flex-end;flex-wrap:wrap"><label class="ks-l" style="flex:1;min-width:10rem">${T('For', 'Für')}<input class="input" id="sp_label" maxlength="80" placeholder="${T('Name or group (optional)', 'Name oder Gruppe (optional)')}"></label><label class="ks-l">${T('People', 'Personen')}<select class="input" id="sp_uses"><option>1</option><option>5</option><option>20</option><option>50</option></select></label><button class="btn primary" id="sp_make" onclick="KONTO.makeSpeakCode()">${T('Create code', 'Code erstellen')}</button></div>
     <div id="sp_list" style="margin-top:1rem"><p role="status" class="ks-tip">${T('Loading…', 'Wird geladen…')}</p></div>`);
   icons(); loadSpeakCodes(); loadVoice();
@@ -1002,7 +1002,7 @@ async function makeSpeakCode() {
   catch (e) { toastM(err(e)); } finally { btn.disabled = false; }
 }
 async function revokeSpeakCode(code) {
-  if (!confirm(T('Withdraw this code? Everyone who used it loses ElevenLabs and the speaking trainer.', 'Code zurückziehen? Alle, die ihn benutzt haben, verlieren ElevenLabs und den Sprechtrainer.'))) return;
+  if (!confirm(T('Withdraw this code? Everyone who used it can no longer talk to Liv.', 'Code zurückziehen? Alle, die ihn benutzt haben, können nicht mehr mit Liv sprechen.'))) return;
   try { await workerPost('/speak/codes/revoke', { code }); loadSpeakCodes(); } catch (e) { toastM(err(e)); }
 }
 

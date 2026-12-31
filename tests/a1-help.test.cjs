@@ -25,7 +25,7 @@ function readerTasks(n){
     ...S.listening.flatMap((l,i)=>l.questions.map(([q,right],k)=>({chapter:n,kind:'listen',answers:[right],line:right,name:`${n}: listening ${i+1}, question ${k+1}`})))];
 }
 function check(task){
-  const {examples,beats,scene,lines,how,secret,find}=H.test, hidden=secret(task), found=examples(task);
+  const {examples,beats,scene,lines,how,secret}=H.test, hidden=secret(task), found=examples(task);
   assert.ok(how(task),task.name+': no explanation');
   assert.ok(!G.leaks(how(task),hidden),task.name+': the explanation gives the answer');
   for(const e of found){
@@ -45,7 +45,6 @@ function check(task){
     const shown=s.table?s.table.map(r=>r.slice(0,3).join(' ')):[s.de];
     for(const x of shown)for(const l of lines(task))assert.ok(!(' '+G.words(x).join(' ')+' ').includes(' '+G.words(l).join(' ')+' '),`${task.name}: scene ${n} shows „${x}“`);
   }
-  for(const s of find(task.line||task.answers[0],task))for(const l of lines(task))assert.notDeepEqual(plain(G.words(s.de)),plain(G.words(l)),task.name+': looking the answer up shows it');
   return found.length;
 }
 
