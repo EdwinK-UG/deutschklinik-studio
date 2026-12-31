@@ -100,6 +100,12 @@ window.startLiv = async opts => {
     journeyScene.exhibit=art.exhibit;
     journeyScene.discoveries=art.discoveries;
   }
+  // A missing reading must not make the chapter's film and games unavailable.
+  if (unit) {
+    try { await import('./readings/'+chapter+'.js?v=1'); }
+    catch { console.warn('Reading activities unavailable for chapter',chapter); }
+  }
+  await window.LivStep?.load(chapter);
   if (chapter===2) stageKitchen(film);
   clips=unit?lessonSequence(unit, chapter, film, lines):sequence();
   const select=$('chapters');
@@ -109,8 +115,9 @@ window.startLiv = async opts => {
   $('current').textContent='A1 · '+chapter;
   select.onchange=()=>host.openChapter(+select.value);
   state={...fresh(),name:opts.firstName,...opts.state};
-  if (chapter===2 && opts.practice) {
-    LivReader.select(2,state,opts.practice);
+  if (!window.LivStories[chapter] && state.view==='reader') state.view='cinema';
+  if (window.LivStories[chapter] && opts.practice) {
+    LivReader.select(chapter,state,opts.practice);
     state.view='reader';
   }
   render();
@@ -305,7 +312,7 @@ function cinema() {
     <button id="poster" aria-busy="true" data-act="watch" aria-label="Play ${esc(c.title)}" disabled>
       ${still(k)}${icon('Play')}</button></div>${discovery()}<div class="clipFoot" id="prompt"></div>
     ${phrases(k)}<div class="between belowReel">${button('examples',icon('BookOpen')+'Examples')}
-    ${button('speak',icon('Mic')+'Sprechen')}</div>${chapter===2?LivReader.links(2,k):''}</section>${clipList()}</div></div>`;
+    ${button('speak',icon('Mic')+'Sprechen')}</div>${LivReader.links(chapter,k)}</section>${clipList()}</div></div>`;
   function prompt() {
     const seen=state.watched[k];
     const action=!k?next('clip:1','Start clip 1'):next('game',complete(k)?'Play again':k===clips.length-1?'Play along':'Your turn');
@@ -351,7 +358,7 @@ function packs() {
   }).join('');
   const done=lesson.exercises.every(p=>state.reported[p.id]);
   root.innerHTML=`<div class="reelTitle"><div class="tag">Chapter ${chapter} · Üben</div><h1>${done?'Geschafft!':'Pick a challenge'}</h1></div>
-    <div class="packlist">${sets}</div><div class="extras">${button('speak',icon('Mic')+'Sprechen')}${button('examples',icon('BookOpen')+'Examples')}</div>${chapter===2?LivReader.links(2,7):''}`;
+    <div class="packlist">${sets}</div><div class="extras">${button('speak',icon('Mic')+'Sprechen')}${button('examples',icon('BookOpen')+'Examples')}</div>${LivReader.links(chapter,0)}`;
 }
 
 function speakingPrompt(item) {
@@ -599,12 +606,13 @@ function results() {
     ${guide('Gut gemacht!',`You got ${c.tasks.length-misses.length} of ${c.tasks.length} right on your first try.`,'thumb')}
     ${misses.length?button('replay:'+misses[0].cue,icon('RotateCcw')+'Review a tricky part'):''}
     <div class="between foot">${button('game','Play again')}${more?next('clip:'+(k+1),'Next clip'):next('packs','Start Üben')}</div>
-  </section>${chapter===2?LivReader.links(2,k):''}</div>`;
+  </section>${LivReader.links(chapter,k)}</div>`;
   animateLiv();
 }
 
 function render() {
   window.LivReader?.leave();
+  window.LivStep?.leave();
   stopFilm();
   voice.pause();
   window.speechSynthesis?.cancel();
@@ -614,7 +622,10 @@ function render() {
   $('nav').innerHTML=button('home',icon('Route')+'My journey','nav'+(exercise?'':' picked'))+
     button('packs',icon('PencilLine')+'Üben','nav'+(exercise?' picked':''))+
     button('contents',icon('BookOpen')+'Course content','nav');
-  const views={reader:()=>LivReader.mount(2,root,state,save,part=>go('cinema',{part})),cinema,game:task,results,packs,practice:task,examples:languageCards,speak:languageCards};
+  const reader=()=>LivReader.mount(chapter,root,state,save,part=>go('cinema',{part}),window.LivStep?.has(chapter)?LivStep.artwork:unit?{still,paintStills}:null);
+  const guided=window.LivStep?.has(chapter);
+  const home=()=>guided&&!state.film?LivStep.mount({root,state,save,chapter,lines,icon,esc,notice}):cinema();
+  const views={reader,cinema:home,game:task,results,packs,practice:task,examples:languageCards,speak:languageCards};
   views[state.view]();
   root.focus({preventScroll:true});
   scrollTo(0,0);
@@ -638,8 +649,8 @@ document.addEventListener('click',e=>{
   const [act,arg]=el.dataset.act.split(':'), n=+arg;
   switch (act) {
     case 'study':
-      if(chapter!==2)return;
-      LivReader.select(2,state,arg);
+      if(!window.LivStories[chapter])return;
+      LivReader.select(chapter,state,arg);
       return go('reader');
     case 'settings':
       window.LivReader?.pause();
@@ -663,7 +674,8 @@ document.addEventListener('click',e=>{
     case 'contents': return host.content();
     case 'level': return host.level();
     case 'retry': if (replay.open) replay.close(); else render(); return;
-    case 'home': return go('cinema');
+    case 'home': if(state.steps)state.steps.open=null; return go('cinema',{film:false});
+    case 'film': return go('cinema',{film:true,part:0});
     case 'clip': return go('cinema',{part:n});
     case 'discover': {
       const poster=$('poster');

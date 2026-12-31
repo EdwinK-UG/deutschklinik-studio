@@ -9,6 +9,12 @@ window.LivReader = (() => {
   const symbol=name=>`<svg aria-hidden="true" class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[name]}</svg>`;
   const action=(id,label,css='',attrs='')=>`<button type="button" class="${css}" data-read="${id}" ${attrs}>${label}</button>`;
   const control=(id,image,label)=>action(id,symbol(image),'lr-icon',`title="${label}" aria-label="${label}"`);
+  // *word* and „Wort“ are German inside an English line.
+  const rich=text=>text.replace(/\*([^*]+)\*/g,'<b lang="de">$1</b>').replace(/„[^“]+“/g,'<span lang="de">$&</span>');
+  const plain=text=>text.replace(/\*/g,'');
+  // Where the right answer stands: fixed for each question, without a pattern a learner could follow.
+  const ORDERS=[[0,1,2],[1,2,0],[2,0,1],[0,2,1],[2,1,0],[1,0,2]];
+  const mixed=(n,number,question)=>{let h=n*2654435761+number*40503+question*9973;h^=h>>>13;h=Math.imul(h,1274126177);h^=h>>>16;return ORDERS[(h>>>0)%6]};
   let current;
 
   function links(n,part) {
@@ -40,15 +46,17 @@ window.LivReader = (() => {
   function mount(n,root,state,save,returnToClip,artwork,course) {
     const t=(english,german)=>course?.lang==='de'?german:english;
     const src=key=>'../../assets/'+(course?'lesen-kurs':'lesen-a1')+'/'+key+'.mp3'+(course?.audioVersion?'?v='+course.audioVersion:'');
-    const back=course?t('Back to chapter','Zum Kapitel'):'Back to clips';
+    const back=course?t('Back to chapter','Zum Kapitel'):'Back to the lesson';
     const level=course?.level || 'A1', chapterNumber=course?.number || n;
-    const partLabel=course?t('Reading','Lesetext'):'Clip';
-    function picture(i,mini=false) {
-      if (artwork) return artwork.still(i,mini);
+    const partLabel=course?t('Reading','Lesetext')+' ':'';
+    function picture(i,mini=false,key='') {
+      const own=key&&(key[0]==='l'?data.listening:data.readings)[key.slice(1)-1];
+      if (artwork) return artwork.still(i,mini,own?.shot);
       const name=n===1?'card'+i:n===2?'kitchen'+i:'journey'+n;
       return '<img alt="" src="short/'+name+'.webp?v=2">';
     }
     leave();
+    const tutor=window.LivTutor;
     const data=catalog[n], progress=state.reader??={};
     const order=[...data.readings.map((_,i)=>'r'+(i+1)),...data.listening.map((_,i)=>'l'+(i+1))];
     const id=order.includes(progress.active)?progress.active:'r1';
@@ -59,15 +67,17 @@ window.LivReader = (() => {
     const q=sel=>root.querySelector(sel);
     const events=new AbortController(), opt={signal:events.signal};
     const track=new Audio(), example=new Audio();
-    let reveal=false, wrong=-1, disposed=false, requesting=false, recorder, stopTimer, recordingURL;
-    let question=record.second?1:0, recordingSession=0, micError='', sounding;
+    let reveal=false, wrong=-1, misses=0, silent=false, disposed=false, requesting=false, recorder, stopTimer, recordingURL;
+    let question=record.second?1:0, recordingSession=0, stopAt=Infinity, again=false, micError='', sounding;
     const canRecord=window.isSecureContext && window.MediaRecorder && navigator.mediaDevices?.getUserMedia;
     const readLabel=t('Read & listen','Lesen & hören'), listenLabel=t('Listen & speak','Hören & sprechen');
     const title=listening?listenLabel:readLabel;
     const chapterLabel=t('Chapter','Kapitel')+' '+chapterNumber;
     const index=order.indexOf(id);
     const last=index===order.length-1;
-    const correctIndex=()=>listening?(number+question+n)%3:item.right;
+    const order3=()=>mixed(n,number,question);
+    const correctIndex=()=>!listening?item.right:course?(number+question+n)%3:order3().indexOf(0);
+    const ready=()=>record.heard||silent;
     const count=()=>order.filter(k=>progress[k]?.done).length;
     const progressLabel=()=>count()+t(' of ',' von ')+order.length+t(' complete',' erledigt');
     const on=(el,ev,fn)=>el.addEventListener(ev,fn,opt);
@@ -129,8 +139,8 @@ window.LivReader = (() => {
         const part=(listen?data.listening:data.readings)[i];
         const art=part.art || i+1;
         const done=progress[key]?.done;
-        return action('open:'+key,`${picture(art,true)}
-          <span><strong lang="de">${part.title}</strong><small>${listen?'Audio '+(i+1):partLabel+' '+(i+1)+' · <span lang="de">'+part.focus+'</span>'}</small></span>
+        return action('open:'+key,`${picture(art,true,key)}
+          <span><strong lang="de">${part.title}</strong><small>${listen?'Audio '+(i+1):course?partLabel+(i+1)+' · <span lang="de">'+part.focus+'</span>':part.focus}</small></span>
           <span class="lr-state">${indicator(listen,done)}</span>`,
           'lr-row'+(done?' lr-done':''),id===key?'aria-current="step"':'');
       }
@@ -154,23 +164,23 @@ window.LivReader = (() => {
       root.querySelectorAll('.lr-line').forEach((line,i)=>line.classList.toggle('lr-active',i===active && !track.ended && (playing||track.currentTime>0)));
     }
     function showTranscript() {
-      if(!listening || !record.heard || q('.lr-copy details'))return;
+      if(!listening || !ready() || q('.lr-copy details'))return;
       q('.lr-copy').innerHTML=`<details><summary>${symbol('BookText')}${t('Show transcript','Hörtext anzeigen')}</summary>${passage()}</details>`;
     }
     function render() {
       root.innerHTML=`<div class="lr-page">
         <div class="lr-lead">${action('exit',symbol('ChevronLeft')+back,'lr-exit')}
-          <span>${level} · ${chapterLabel}</span>${action('menu',symbol('ListChecks')+t('Activities','Aufgaben'),'lr-menu')}</div>
+          <span>${level} · ${chapterLabel}</span>${tutor?.guest?.ask?action('ask','Ask '+(tutor.guest.name||'Liv').replace(/[<>&"]/g,''),'lr-exit'):''}${action('menu',symbol('ListChecks')+t('Activities','Aufgaben'),'lr-menu')}</div>
         <div class="lr-columns"><section class="lr-main" aria-label="${title}">
           <div class="lr-book">
             <div class="lr-cover ${listening?'lr-aqua':''}"><div>
-              <div class="lr-eyebrow">${symbol(listening?'Headphones':'BookOpen')}${title} · ${listening?'Audio':partLabel} ${number}</div>
+              <div class="lr-eyebrow">${symbol(listening?'Headphones':'BookOpen')}${title} · ${course&&listening?'Audio ':partLabel}${number}</div>
               <h1 lang="de">${item.title}</h1>
               <div class="lr-focus"${!listening&&course?' lang="de"':''}>${listening?t('Listen first. Then answer aloud.','Hör zuerst zu. Antworte dann laut.'):item.focus}</div></div>
-              <div class="lr-photo">${picture(item.art || number)}</div>
+              <div class="lr-photo">${picture(item.art || number,false,id)}</div>
             </div>
             <div class="lr-body">
-              <p class="lr-tip">${symbol('Lightbulb')}${item.tip}</p>
+              <p class="lr-tip">${symbol('Lightbulb')}<span>${rich(item.tip)}</span></p>
               <div class="lr-controls">
                 ${action('play',symbol('Play')+t('Listen','Hören'),'lr-primary')}
                 ${control('replay','RotateCcw',t('Replay from the beginning','Von vorn abspielen'))}
@@ -187,7 +197,7 @@ window.LivReader = (() => {
       artwork?.paintStills?.(root);
     }
     function speakTools() {
-      if (!canRecord) return `<p>${t('Say your answer aloud, then check it below.','Antworte laut und überprüfe dann deine Antwort.')}</p>`;
+      if (!canRecord) return `<p>${course?t('Say your answer aloud, then check it below.','Antworte laut und überprüfe dann deine Antwort.'):'Say your answer aloud. Then look at the choices.'}</p>`;
       return `<div class="lr-recorder">
         ${action('record',symbol('Mic')+(requesting?t('Starting…','Startet …'):recorder?t('Stop recording','Aufnahme stoppen'):recordingURL?t('Try again','Noch einmal'):t('Record my answer','Antwort aufnehmen')),'lr-mic',requesting?'disabled':'')}
         ${recordingURL && !recorder?action('mine',symbol('CirclePlay')+t('Hear myself','Mich anhören'),'lr-exit')+control('discard','X',t('Delete my recording','Aufnahme löschen')):''}
@@ -199,28 +209,37 @@ window.LivReader = (() => {
       area.querySelector('.lr-tools').innerHTML=speakTools();
       area.querySelector('.lr-mic-error').textContent=micError;
     }
+    // Every wrong choice has its own explanation. A spoken question plays the sentence that holds the answer.
+    function hint() {
+      if(course) return listening?t('Try again. Listen for the clue in the story.','Hör noch einmal genau hin.'):t('Try again. Look for the clue in the text.','Lies die passende Stelle im Text noch einmal.');
+      if(!listening) return `<span>${rich(item.why?.[wrong]||'Read the text once more.')} Try again.</span>`;
+      const [from,to]=item.clue?.[question]??[0,item.lines.length-1];
+      return `<span>Not quite. The answer is in this part.</span>${action('clue',symbol('Volume2')+'Hear it again','lr-mic')}${misses>1?`<q lang="de">${item.lines.slice(from,to+1).join(' ')}</q>`:''}`;
+    }
     function drawCheck() {
       const box=q('.lr-check');
-      if (listening&&!record.heard) {
+      if (listening&&!ready()) {
         box.innerHTML=`<div class="lr-wait">${symbol('Ear')}<div><h2>${t('Listen to the whole story','Hör dir die ganze Geschichte an')}</h2><p>${t('Two spoken questions and an optional transcript will appear here.','Danach kannst du zwei Fragen beantworten und den Hörtext einblenden.')}</p></div></div>`;
         return;
       }
       const [prompt,...answers]=listening?item.questions[question]:item.check;
       const right=correctIndex();
-      if(listening) answers.splice(right,0,answers.shift());
-      const solved=record.done || (listening && !question && record.first);
+      if(listening&&course) answers.splice(right,0,answers.shift());
+      else if(listening) answers.splice(0,3,...order3().map(i=>answers[i]));
+      const inGerman=listening||course||!item.en;
+      const solved=(record.done && !again) || (listening && !question && record.first);
       const heading=listening?t('Say your answer · ','Antworte laut · ')+(question+1)+t(' of 2',' von 2'):t('Quick check','Textverständnis');
       const offered=!listening||reveal||solved;
       box.innerHTML=`<div class="lr-eyebrow">${symbol(listening?'Mic':'PencilLine')}${heading}</div>
-        <div class="lr-question"><h2${listening||course?' lang="de"':''}>${prompt}</h2>
+        <div class="lr-question"><h2${listening||course?' lang="de"':''}>${listening||course?prompt:rich(prompt)}</h2>
         ${listening?control('question','Volume2',t('Hear the question','Frage anhören')):''}</div>
         ${listening?`<div class="lr-voice"><div class="lr-tools">${speakTools()}</div><div class="lr-mic-error" role="status">${micError}</div></div>`:''}
-        ${solved?`<div class="lr-correct" role="status">${symbol('CircleCheck')}<span><b>${course?t('Correct!','Richtig!'):'Richtig!'}</b> <span lang="${listening||course?'de':'en'}">${answers[right]}</span></span>
+        ${solved?`<div class="lr-correct" role="status">${symbol('CircleCheck')}<span><b>${course?t('Correct!','Richtig!'):'Richtig!'}</b> <span lang="${inGerman?'de':'en'}">${answers[right]}</span></span>
           ${listening?control('answer','Volume2',t('Hear the model answer','Beispielantwort anhören')):''}</div>`:
           offered?`${listening?`<p>${t('Which answer matches what you heard?','Welche Antwort passt zum Hörtext?')}</p>`:''}<div class="lr-options">
-            ${answers.map((answer,i)=>action('pick:'+i,answer,'lr-choice'+(wrong===i?' lr-miss':''),listening||course?'lang="de"':'')).join('')}</div>
-            <div class="lr-feedback" role="status">${wrong<0?'':listening?t('Try again. Listen for the clue in the story.','Hör noch einmal genau hin.'):t('Try again. Look for the clue in the text.','Lies die passende Stelle im Text noch einmal.')}</div>`:
-          action('reveal',t('Check my answer','Antwort prüfen')+symbol('ArrowRight'),'lr-primary')}
+            ${answers.map((answer,i)=>action('pick:'+i,answer,'lr-choice'+(wrong===i?' lr-miss':''),inGerman?'lang="de"':'')).join('')}</div>
+            <div class="lr-feedback" role="status">${wrong<0?'':hint()}</div>`:
+          action('reveal',(course?t('Check my answer','Antwort prüfen'):'Show choices')+symbol('ArrowRight'),'lr-primary')}
         ${solved?`<div class="lr-next">${action('retry',symbol('RotateCcw')+t('Practise again','Noch einmal üben'),'lr-exit')}
           ${action('next',(listening&&!question?t('Next question','Nächste Frage'):last?back:index+1===data.readings.length?t('Start listening','Weiter zum Hören'):listening?t('Next audio','Nächster Hörtext'):t('Next reading','Nächster Lesetext'))+symbol('ArrowRight'),'lr-primary')}</div>`:''}`;
     }
@@ -250,7 +269,7 @@ window.LivReader = (() => {
         stopTimer=setTimeout(()=>stopCapture(false),20000);
       } catch {
         stream?.getTracks().forEach(t=>t.stop());recorder=null;
-        if(!disposed && recordingSession===session)micError=t('Microphone unavailable. Say your answer aloud, then check it.','Mikrofon nicht verfügbar. Antworte laut und überprüfe dann deine Antwort.');
+        if(!disposed && recordingSession===session)micError=course?t('Microphone unavailable. Say your answer aloud, then check it.','Mikrofon nicht verfügbar. Antworte laut und überprüfe dann deine Antwort.'):'Microphone unavailable. Say your answer aloud. Then look at the choices.';
       } finally {
         requesting=false;
         if(!disposed)refreshVoice();
@@ -266,7 +285,8 @@ window.LivReader = (() => {
       const button=e.target.closest('[data-read]');
       if(!button || button.disabled)return;
       const [cmd,arg]=button.dataset.read.split(':');
-      if(cmd==='exit') {saveTime();return returnToClip(course?(listening?0:number):state.part)}
+      if(cmd==='exit') {saveTime();return returnToClip(course?(listening?0:number):clip)}
+      if(cmd==='ask') return tutor?.guest?.ask?.(context());
       if(cmd==='menu') {q('.lr-rail').focus();q('.lr-rail').scrollIntoView({block:'start'});return}
       if(cmd==='open') {if(arg!==id)move(arg);return}
       if(cmd==='record') return recordVoice();
@@ -286,10 +306,12 @@ window.LivReader = (() => {
         example.playbackRate=cmd!=='mine' && progress.slow ? .8 : 1;
         return play(example);
       }
-      if(['play','replay','line'].includes(cmd)) {
+      if(['play','replay','line','clue'].includes(cmd)) {
         if(cmd==='play' && running) {updateTrack();return}
         if(track.error)track.load();
-        if(cmd!=='play'||track.ended)track.currentTime=cmd==='line'?times[+arg]:0;
+        const [from,to]=cmd==='line'?[+arg,+arg]:cmd==='clue'?item.clue?.[question]??[0,times.length]:[0,times.length];
+        if(cmd!=='play'||track.ended)track.currentTime=times[from];
+        stopAt=times[to+1]??Infinity;
         return play(track);
       }
       if(cmd==='next') {
@@ -297,24 +319,37 @@ window.LivReader = (() => {
           if(last)return returnToClip(course?0:clip);
           return move(order[index+1]);
         }
-        stopCapture(true);question=1;record.second=true;reveal=false;wrong=-1;
+        stopCapture(true);question=1;record.second=true;reveal=false;wrong=-1;misses=0;
       }
       if(cmd==='reveal') reveal=true;
       if(cmd==='retry') {
-        stopCapture(true);question=0;reveal=false;wrong=-1;
-        record.second=false;record.first=false;record.done=false;
+        stopCapture(true);question=0;reveal=false;wrong=-1;misses=0;
+        record.second=false;record.first=false;again=true;
       }
       if(cmd==='pick') {
         const right=correctIndex();
-        if(+arg!==right) wrong=+arg;
-        else if(listening&&!question)record.first=true;
-        else record.done=true;
+        if(+arg!==right) {wrong=+arg;misses++;tutor?.tell('mistake',{at:context(),chose:button.textContent})}
+        else {
+          if(listening&&!question)record.first=true;
+          else {record.done=true;again=false}
+          tutor?.tell('solved',{at:context(),first:!misses});
+        }
       }
       save();list();drawCheck();
-      const focus=q('.lr-miss, .lr-correct button, .lr-next .lr-primary, .lr-choice, .lr-question button');
+      const focus=['.lr-miss','.lr-correct button','.lr-next .lr-primary','.lr-choice','.lr-question button'].map(q).find(Boolean);
       focus?.focus({preventScroll:true});
       q('.lr-check').scrollIntoView({block:'nearest'});
     }
+    // For a tutor, see tutor.js. An open question gives its choices, never the solution.
+    function context() {
+      const [prompt,...answers]=listening?item.questions[question]:item.check;
+      return {chapter:n,practice:id,title:item.title,scene:null,step:{n:listening?question+1:1,of:listening?2:1,kind:listening?'listening':'reading'},
+        german:!listening||ready()?item.lines.join(' '):null,question:listening&&!ready()?null:plain(prompt),
+        choices:!listening||reveal?(listening?order3().map(i=>answers[i]):answers):null,focus:item.focus||null,solved:!!record.done&&!again};
+    }
+    const press=name=>()=>q('[data-read="'+name+'"]')?.click();
+    tutor?.connect({context,script:()=>null,show:key=>{if(order.includes(key))move(key)},play:press('play'),slowly:press('speed'),next:press('next'),
+      back:()=>{if(index)move(order[index-1])},scene:()=>{},home:press('exit'),hint:notice,refresh:render});
     render();
     on(root,'click',dispatch);
     on(track,'loadedmetadata',()=>{
@@ -322,6 +357,7 @@ window.LivReader = (() => {
       updateTrack();
     });
     on(track,'timeupdate',()=>{
+      if(!track.paused && track.currentTime>=stopAt-.12){stopAt=Infinity;track.pause()}
       updateTrack();
       if(!track.paused && Math.floor(track.currentTime)!==Math.floor(record.at||0))saveTime();
     });
@@ -336,7 +372,12 @@ window.LivReader = (() => {
       record.heard=true;record.at=0;save();updateTrack();showTranscript();
       if(listening&&first)drawCheck();
     });
-    on(track,'error',()=>notice(t('Audio unavailable. Tap Listen to retry.','Ton nicht verfügbar. Tippe erneut auf Hören.')));
+    on(track,'error',()=>{
+      if(course)return notice(t('Audio unavailable. Tap Listen to retry.','Ton nicht verfügbar. Tippe erneut auf Hören.'));
+      // Without sound the story can still be read, and the questions stay open until this page is left.
+      silent=true;notice('No sound right now. Tap Listen to try again'+(listening?', or read the story below.':'.'));
+      if(listening){showTranscript();if(!q('.lr-question'))drawCheck()}
+    });
     on(document,'visibilitychange',()=>{if(document.hidden)pause()});
     on(window,'pagehide',()=>{pause();stopCapture(true);saveTime()});
     // Static preview hosts can return whole files even for range requests.

@@ -21,7 +21,7 @@ window.startLiv = async function(opts) {
   CLIPS[0].src='./short/meet-liv.mp4';
   CLIPS.forEach((clip,i)=>clip.poster='./short/card'+i+'.webp');
   const art=fetch('textbook.svg').then(r=>{if(!r.ok)throw Error('Missing picture');return r.text()});
-  const scripts=['stage','movie','liv/garden','voice-player','first-words','shorts','app'];
+  const scripts=['stage','movie','liv/garden','voice-player','first-words','shorts','steps-props','steps-scenes','tutor','steps','schritte/1','app'];
   const ready=new Promise((resolve,reject)=>{
     window.addEventListener('error',()=>reject(Error('Player error')),{once:true});
     window.livReady=resolve;

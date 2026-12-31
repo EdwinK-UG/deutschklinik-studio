@@ -30,6 +30,7 @@
 .lr-aqua .lr-eyebrow,.lr-aqua .lr-focus{color:#096451}
 .lr-focus{color:#315193;font-size:17px;font-weight:600}
 .lr-photo{flex:none;width:34%;transform:rotate(4deg);border:6px solid white;border-bottom-width:12px;border-radius:12px;background:white;box-shadow:1px 6px 14px #17275326}
+.lr-page canvas{letter-spacing:0}
 .lr-photo:before{content:'';position:absolute;top:-15px;left:32%;width:36%;height:18px;transform:rotate(-10deg);background:#ffce6ee6}
 .lr-photo img,.lr-photo canvas{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:6px}
 .lr-body,.lr-check{padding:20px 26px}
@@ -49,6 +50,9 @@
 .lr-bar::-webkit-progress-value{background:#2e56d9}
 .lr-time{font-size:12px;font-weight:630;font-variant-numeric:tabular-nums;color:#43577a;white-space:nowrap}
 .lr-notice:not(:empty),.lr-mic-error:not(:empty),.lr-feedback:not(:empty){margin:12px 0 0;color:#995000;font-weight:600}
+.lr-feedback:not(:empty){display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:16px;line-height:1.45}
+.lr-feedback b,.lr-tip b,.lr-question b{font-weight:760}
+.lr-feedback q{flex-basis:100%;color:#493212;font-weight:560;quotes:'„' '“'}
 .lr-copy:not(:empty){border-top:1px solid #e3eaf5;margin-top:21px;padding-top:12px}
 .lr-copy summary{font-weight:650;color:#244ac0;cursor:pointer;padding:7px 0;font-size:16px}
 .lr-copy summary .ic{margin-right:7px;vertical-align:middle}
