@@ -12,6 +12,7 @@ const reasons={
   restricted:'Live chat isn’t enabled for this account.',
   provider:'Liv could not reach OpenAI. Check the project key, model access and billing.',
   offline:'Live chat is offline. You can keep playing for free.',
+  full:'Many people are talking to Liv right now. Try again in a few minutes.',budget:'Liv has talked enough for today. Come back tomorrow. The lesson is still free.',
   pace:'Let’s take a short break before trying again.',wait:'Please wait a moment and try again.',
   mic:'No microphone found. Check your audio input or type instead.',
   denied:'Allow microphone access for this site in your browser and in Mac System Settings → Privacy & Security → Microphone. Then try again.',

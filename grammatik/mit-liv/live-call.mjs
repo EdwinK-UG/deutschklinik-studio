@@ -1,5 +1,6 @@
 import {liveTransport} from './live-transport.mjs?v=2';
-import {conversation} from './live-speech.mjs?v=8';
+import {directTransport} from './live-direct.mjs?v=1';
+import {conversation} from './live-speech.mjs?v=9';
 import {teachingBoard} from './live-board.mjs?v=4';
 import {filmContext,buildLesson} from './live-scenes.mjs?v=3';
 import {screenOf,lessonIndex} from './live-context.mjs?v=1';
@@ -142,7 +143,7 @@ export function install(config){
     body.replaceChildren(el('p','Connecting to Liv…','status'),makeButton('Cancel',collapse,'soft'));
     let pending;
     try{
-      pending=await liveTransport(value,config);
+      pending=await (config.livUrl?directTransport(value,config.livUrl):liveTransport(value,config));
       const state=await pending.access(false);
       if(attempt!==id){pending.close();return}
       code=value;channel=pending;body.replaceChildren();
@@ -156,7 +157,7 @@ export function install(config){
       pending?.close();
       if(attempt!==id)return;
       code='';
-      unlock(e.message==='code'?'Check the test code. Never enter an API key.':'Liv could not connect. Check the invitation or try again in a moment.');
+      unlock(e.message==='code'||e.message==='restricted'?'Check the test code. Never enter an API key.':'Liv could not connect. Check the invitation or try again in a moment.');
     }
   }
   function refresh(){
