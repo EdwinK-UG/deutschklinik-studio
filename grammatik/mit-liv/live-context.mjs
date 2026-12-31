@@ -17,16 +17,22 @@ export function screenOf(here){
   return cut([place,here.german&&'„'+cut(here.german,80)+'“',here.english&&cut(here.english,60),here.picture&&'Picture: '+cut(here.picture,60)].filter(Boolean).join(' · '),LIMIT);
 }
 
-// The step lesson comes first, then the clips of the film. Scene numbers and clip numbers mean the same topic.
-export function lessonIndex(steps,film,title=''){
-  const cards=new Map(film.cards);
-  if(!steps?.rows?.length)return {cards,rows:film.rows};
+// "strasse, opa walk" -> "strasse, Opa walking": how a picture is described to somebody who cannot see it.
+const poses={walk:'walking',run:'running',wave:'waving',joy:'happy',ask:'asking',hold:'holding something',there:'pointing',me:'pointing at themselves',idle:''},titles={berger:'Herr Berger',adler:'Frau Adler',huber:'Frau Huber'};
+export const describe=parts=>parts.map(p=>{const [who,pose]=p.split(' ');return pose in poses?((titles[who]||who[0].toUpperCase()+who.slice(1))+' '+poses[pose]).trim():p.replace(/\(\?\)/,'')}).join(', ');
+
+// The step lesson comes first, then what is said in the film. Scene numbers and clip numbers mean the same topic. Only
+// the pictures of the step lesson are shown: each belongs to one sentence. "shows" says in words what is in a picture, so
+// that Liv never asks about something the learner cannot see.
+export function lessonIndex(steps,film,title='',shows=()=>''){
+  if(!steps?.rows?.length)return {cards:new Map(film.cards),rows:film.rows};
+  const cards=new Map();
   for(const [key,card] of steps.cards)cards.set(key,card);
-  const scenes=steps.rows.map(([topic,name,pairs,rule])=>[cut(topic,64),cut(name,64),pairs.slice(0,24).map(([k,t])=>[k,cut(t,62)]),
+  const scenes=steps.rows.map(([topic,name,pairs,rule])=>[cut(topic,64),cut(name,64),pairs.slice(0,24).map(([k,t])=>[k,cut(t,62),cut(steps.cards.get(k)?.[4],70),cut(shows(steps.cards.get(k)?.[2]),90)]),
     cut([rule,...pairs.map(([k])=>steps.cards.get(k)).map(c=>c[3]+' '+c[4])].join(' '),900),'scene']);
   const first=[cut(title,64),'All scenes',[['example','An example like the open exercise']],cut(scenes.map(r=>r[1]).join(' '),400),'scene'];
-  for(const [characters,limit] of [[1400,24],[500,10],[260,6],[0,3],[0,0]]){
-    const clips=film.rows.map(([a,b,pairs,script,kind])=>['Film: '+cut(a,56),b,pairs.slice(0,limit),script.slice(0,characters),kind]);
+  for(const characters of [1400,900,500,260,0]){
+    const clips=film.rows.map(([a,b,,script,kind])=>['Film: '+cut(a,56),b,[],script.slice(0,characters),kind]);
     const rows=[first,...scenes,...clips.filter(r=>r[2].length||r[3])];
     if(rows.length<=48&&JSON.stringify(rows).length<=13500)return {cards,rows};
   }

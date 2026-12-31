@@ -1,9 +1,9 @@
 import {liveTransport} from './live-transport.mjs?v=2';
-import {directTransport,redeemCode} from './live-direct.mjs?v=2';
-import {conversation} from './live-speech.mjs?v=11';
-import {teachingBoard} from './live-board.mjs?v=4';
-import {filmContext,buildLesson} from './live-scenes.mjs?v=3';
-import {screenOf,lessonIndex} from './live-context.mjs?v=1';
+import {directTransport,redeemCode} from './live-direct.mjs?v=3';
+import {conversation} from './live-speech.mjs?v=12';
+import {teachingBoard} from './live-board.mjs?v=5';
+import {filmContext,buildLesson} from './live-scenes.mjs?v=4';
+import {screenOf,lessonIndex,describe} from './live-context.mjs?v=2';
 
 // Only authored lesson content. Exclude personalised greetings, answer fields,
 // grades and the user's profile from Liv's context.
@@ -37,13 +37,14 @@ function makeButton(text,action,cls){
 export function install(config){
   const siteStyle=el('style',`
     @media(min-width:1060px){body.with-live-tutor{padding-right:376px}}
+    @media(max-width:1059px){body.with-live-tutor{padding-bottom:calc(var(--live-tutor,90px) + 16px)}body.with-live-tutor .st-foot{bottom:var(--live-bar,80px)}}
     .modelLine .tutor-word{background:#ffe187;color:#57370d;border-radius:.25em}
   `);
   document.head.append(siteStyle);
   const host=el('aside');
   host.setAttribute('aria-label','Ask Liv');
   const panel=host.attachShadow({mode:'open'});
-  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=5';
+  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=6';
   const launch=makeButton('Talk to Liv',show,'launch');
   const shell=el('section',null,'call');
   const picture=el('div',null,'stage');
@@ -53,6 +54,11 @@ export function install(config){
   picture.append(canvas,tag);
   const body=el('div',null,'content');
   shell.append(picture,body);panel.append(style,launch,shell);
+  // On a small screen Liv is a bar at the bottom. The page keeps room for it, so everything can still be reached.
+  const room=new ResizeObserver(()=>{
+    const all=shell.offsetHeight,slide=shell.querySelector('.lessonBoard')?.offsetHeight||0;
+    document.body.style.setProperty('--live-tutor',all+'px');document.body.style.setProperty('--live-bar',all-slide+'px');
+  });room.observe(shell);
   document.body.append(host);
   // Online the learner's own account opens the call. On the owner's Mac it is still the private test code.
   const online=!!config.livUrl,account=config.account;
@@ -75,19 +81,18 @@ export function install(config){
     root.querySelectorAll('.syllable.lit').forEach(n=>n.classList.remove('lit'));
   }
   const steps=window.LivTutor?.lesson()??window.LivStep?.script();
-  const guide=lessonIndex(steps,buildLesson(CLIPS,shots,frames,COURSE.lesson.examples),window.LivTutor?.here?.title||'Chapter 1');
-  const board=teachingBoard(shell,el,makeButton,(keys,stop)=>chat?.explainView(keys,stop),guide.cards);
+  const guide=lessonIndex(steps,buildLesson(CLIPS,shots,frames,COURSE.lesson.examples),window.LivTutor?.here?.title||'Chapter 1',
+    shot=>typeof shot==='string'?describe(LivStage.words(shot)):'');
+  const board=teachingBoard(shell,el,makeButton,(keys,stop)=>chat?.explainView(keys,stop),guide.cards,
+    line=>{const here=window.LivTutor?.here;return !!here?.picture&&!here.exercise&&here.german===line});
   const api={
     lesson:guide.rows,cards:guide.cards,
     // An answer that would solve the open exercise is stopped before it is heard. The example takes its place.
     leaks:text=>window.LivTutor?.leaks(text)??false,
     rescue(reply){if(guide.cards.has('example'))board.present('example',reply)},
-    exercise:on=>shell.classList.toggle('exercise',on),
     lessonSounding:()=>!!(window.LivStep?.sounding||window.LivHelp?.sounding),
-    present(id,reply){
-      if(view==='first'&&['solo','friend','team'].includes(id))return;
-      board.present(id,reply);
-    },
+    present:board.present,
+    inCall:on=>shell.classList.toggle('live',on),
     presentWords(text,reply){if(view!=='first')board.words(text,reply)},
     el,makeButton,mouthAt:Garden.mouthAt,restore,
     silence:()=>current()?.stop(),wake:ms=>current()?.wake(ms),
