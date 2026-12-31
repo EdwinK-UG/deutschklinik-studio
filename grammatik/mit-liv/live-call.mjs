@@ -1,0 +1,176 @@
+import {liveTransport} from './live-transport.mjs';
+import {conversation} from './live-speech.mjs';
+
+// Only authored lesson content. Exclude personalised greetings, answer fields,
+// grades and the user's profile from Liv's context.
+function lessonExample(){
+  if(view==='first'){
+    const i=s.intro;
+    if(i===0)return 'Hallo!';
+    if(i===5)return 'Du bist …';
+    const item=i<8?(i===3&&s.tired?PATH.feel:PATH.welcome[i]):null;
+    return item?item[0].replace('@','…'):currentIntro().de;
+  }
+  if(view==='cinema'){
+    const caption=root.querySelector('#cc:not([hidden]) span')?.textContent.trim();
+    return caption || (s.part?CLIPS[s.part].line:'Hallo! · Liv and Minka. Ich, du and wir.');
+  }
+  if(view==='reader')return root.querySelector('.lr-active span,.lr-passage .lr-line span')?.textContent || 'Chapter 1 · Reading';
+  if(view==='speaking'||view==='examples'||view==='review')
+    return root.querySelector('#roleWords,.sentence[lang=de],.sentence')?.textContent.trim() || 'Chapter 1 · Personal pronouns';
+  return 'Ich spiele mit dem Ball. · Liv and Minka are learning ich, du and wir.';
+}
+function el(name,text,cls){
+  const node=document.createElement(name);
+  if(text)node.textContent=text;
+  if(cls)node.className=cls;
+  return node;
+}
+function makeButton(text,action,cls){
+  const b=el('button',text,cls);b.type='button';b.onclick=action;return b;
+}
+export function install(config){
+  const siteStyle=el('style',`
+    @media(min-width:1060px){body.with-live-tutor{padding-right:376px}}
+    .modelLine .tutor-word{background:#ffe187;color:#57370d;border-radius:.25em}
+  `);
+  document.head.append(siteStyle);
+  const host=el('aside');
+  host.setAttribute('aria-label','Ask Liv');
+  const panel=host.attachShadow({mode:'open'});
+  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=1';
+  const launch=makeButton('Talk to Liv',show,'launch');
+  const shell=el('section',null,'call');
+  const picture=el('div',null,'stage');
+  picture.innerHTML=Garden.hills;
+  const canvas=el('canvas');
+  const tag=el('strong',null,'tag');tag.hidden=true;
+  picture.append(canvas,tag);
+  const body=el('div',null,'content');
+  shell.append(picture,body);panel.append(style,launch,shell);
+  document.body.append(host);
+  let channel,chat,actor,loading,connected=false,code='',attempt=0,example='';
+  const current=()=>view==='first'&&$('field')&&live?live:actor;
+  const inQuiz=()=>['learn','play','practice'].includes(view);
+  const mark=(word='')=>{
+    root.querySelectorAll('.modelLine .syllable').forEach(n=>{
+      const k=n.textContent.toLowerCase().replace(/[^a-zäöüß]/g,'');
+      n.classList.toggle('tutor-word',!!k&&word.toLowerCase().split(' ').includes(k));
+    });
+    tag.hidden=!word;tag.textContent=word;
+  };
+  function restore(){
+    mark();
+    if(current()===live&&live&&latest)live.act(latest.gesture,null,latest.mode||'');
+    else actor?.act('nod',null,'');
+  }
+  function pause(){
+    pauseExamples();stopSequence();pauseMenu();
+    root.querySelectorAll('.syllable.lit').forEach(n=>n.classList.remove('lit'));
+  }
+  const api={
+    el,makeButton,mouthAt:Garden.mouthAt,restore,
+    silence:()=>current()?.stop(),wake:ms=>current()?.wake(ms),
+    beforeCall(){
+      pause();connected=true;
+      if(view==='cinema'||view==='film'||view==='reader')chat.focusOn(lessonExample());
+    },
+    afterCall(){connected=false},
+    speaking:draw=>current()?.act('explain',draw,current()===live?latest?.mode||'':''),
+    demonstrate(mode,word,draw,changed){
+      mark(word);
+      if(!changed)return;
+      const gesture=mode==='self'?'self':mode==='team'||mode==='solo'?'kick':'present';
+      const rig=current();
+      rig?.act(gesture,draw,mode==='self'?'':mode);
+      if(mode==='cat'||mode==='ball')rig?.touch(mode);
+    }
+  };
+  function collapse(){
+    ++attempt;
+    chat?.dispose();chat=null;connected=false;
+    channel?.close();channel=null;
+    body.replaceChildren();shell.hidden=true;launch.hidden=inQuiz();
+    document.body.classList.remove('with-live-tutor');
+  }
+  function show(){
+    if(inQuiz())return;
+    launch.hidden=true;shell.hidden=false;document.body.classList.add('with-live-tutor');
+    if(!loading){
+      loading=Garden.init(canvas,()=>picture.hidden=true).then(rig=>{
+        actor=rig;actor.act('wave',null,'');refresh();
+      }).catch(()=>{picture.hidden=true});
+    }
+    if(code)activate(code);
+    else unlock();
+    refresh();
+  }
+  function unlock(message=''){
+    body.replaceChildren();
+    const top=el('div',null,'meter');
+    const close=makeButton('×',collapse,'closeChat');close.setAttribute('aria-label','Close');
+    top.append(el('strong','Chapter 1 · Voice test'),close);
+    const form=el('form',null,'unlock');
+    const label=el('label','Your private test code');label.htmlFor='invite';
+    const input=el('input');input.id='invite';input.type='password';input.required=true;
+    input.autocomplete='off';input.placeholder='Paste the code from your file';
+    input.maxLength=70;input.spellcheck=false;input.autocapitalize='off';
+    const button=el('button','Connect to Liv');button.type='submit';
+    const status=el('p',message,'status');status.setAttribute('role','status');
+    form.append(label,input,button,status);
+    form.onsubmit=e=>{e.preventDefault();const value=input.value.trim();input.value='';activate(value)};
+    body.append(top,el('h2','Talk to Liv'),form,el('p','For the invited adult tester only. Your microphone stays off until you choose to speak.','privacy'));
+  }
+  async function activate(value){
+    const id=++attempt;
+    body.replaceChildren(el('p','Connecting to Liv…','status'),makeButton('Cancel',collapse,'soft'));
+    let pending;
+    try{
+      pending=await liveTransport(value,config);
+      const state=await pending.access(false);
+      if(attempt!==id){pending.close();return}
+      code=value;channel=pending;body.replaceChildren();
+      pending.onDisconnect=()=>{
+        if(channel!==pending)return;
+        collapse();toast('Voice disconnected. Tap Talk to Liv to reconnect.');
+      };
+      example=lessonExample();
+      chat=conversation(body,{...api,live:{...channel,access:(start,signal)=>start?channel.access(true,signal):Promise.resolve(state)},example},5,collapse);
+    }catch(e){
+      pending?.close();
+      if(attempt!==id)return;
+      code='';
+      unlock(e.message==='code'?'Check the test code. Never enter an API key.':'Liv could not connect. Check the invitation or try again in a moment.');
+    }
+  }
+  function refresh(){
+    if(inQuiz()){if(!shell.hidden)collapse();launch.hidden=true;return}
+    if(shell.hidden){launch.hidden=false;return}
+    picture.hidden=!!($('field')&&live);
+    if(!chat)return;
+    if(connected)pause();
+    example=lessonExample();chat.focusOn(example);
+  }
+  // An explicit request to play a clip or record a practice answer takes
+  // priority over the live microphone. No recording goes to both features.
+  root.addEventListener('click',e=>{
+    if(connected&&e.target.closest('[data-act="toggle"],[data-act="hear"],[data-act="introAgain"],[data-read="record"],[data-read="play"],[data-read="replay"],[data-read="mine"]'))chat?.end();
+  },true);
+  root.addEventListener('click',e=>{
+    if(!chat)return;
+    const line=e.target.closest('.lr-line,.modelLine,#roleWords,.sentence');
+    if(line && !inQuiz()){
+      if(connected)pause();
+      const text=view==='first'?lessonExample():line.querySelector('span')?.textContent||line.textContent;
+      if(text)chat.focusOn(text);
+    }
+  });
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)chat?.hide()});
+  window.addEventListener('pagehide',collapse);
+  document.addEventListener('keydown',e=>{
+    if(e.composedPath().includes(host)&&e.key!=='Escape')e.stopPropagation();
+  },true);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!shell.hidden&&!document.querySelector('dialog[open]'))collapse()});
+  shell.hidden=true;show();refresh();
+  return {refresh,get running(){return connected}};
+}

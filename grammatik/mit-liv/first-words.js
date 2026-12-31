@@ -102,7 +102,7 @@ function voicePose(text,token){
 }
 function readAlong(line,read=true){
  const stamp=performance.now();cancelAnimationFrame(voiceFrame);pose=null;root.querySelectorAll('.lit').forEach(x=>x.classList.remove('lit'));
- if(read)sayGerman(line.de);
+ if(read&&!callPanel?.running)sayGerman(line.de);
  const nodes=[...root.querySelectorAll('.syllable')],token=read?talk:null;
  const timing=TIMES[voiceKey.get(line.de)];
  const natural=timing?.words?.length===nodes.length;
@@ -140,7 +140,7 @@ function animateGarden(line){
  const holder2=$('renderBox');holder2.append(gardenCanvas);
  const ready=()=>{if(!live||!holder.isConnected)return;
    live.act(line.gesture,()=>pose,line.mode||'',false);
-   holder2.classList.add('litRig')
+   holder2.classList.add('litRig');callPanel?.refresh()
  };
  if(live){ready();return}
  motionStrip(line);if(trouble)return;

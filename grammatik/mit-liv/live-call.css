@@ -1,0 +1,39 @@
+:host{font:500 16px/1.4 "Avenir Next",system-ui,sans-serif;color:#182f54;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+.call,.launch{position:fixed;right:16px;bottom:18px;z-index:80}
+.call{width:min(350px,94vw);border-radius:26px;background:white;overflow:auto;max-height:calc(100dvh - 36px);box-shadow:0 16px 55px #172d5e27,0 0 0 1px #16295512;text-align:center}
+.stage{position:relative;background:linear-gradient(#82d5ff,#ffffd4);height:clamp(135px,22vh,215px);overflow:hidden}
+.stage svg,.stage canvas{width:100%;height:100%;position:absolute;inset:0}
+.tag{position:absolute;top:10px;left:12px;background:#ffdf7a;padding:5px 10px;border-radius:11px;color:#5e3810}
+.content{padding:15px 17px 17px}
+h2{font-size:24px;margin:10px 0}
+label{display:block;text-align:left;font-weight:660;margin:15px 0 4px;font-size:15px}
+button,select,input{font:inherit;letter-spacing:inherit;color:inherit}
+button{border:0;border-radius:14px;min-height:44px;padding:9px 14px;background:#1668db;color:white;cursor:pointer;font-weight:700}
+button:hover{filter:brightness(.95)}
+button:disabled{opacity:.52;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #9966e2;outline-offset:2px}
+input,select{background:white;border:1.5px solid #bbcee2;border-radius:12px;padding:11px;min-width:0;width:100%}
+.unlock button{margin-top:10px;width:100%}
+.launch{padding-inline:23px;box-shadow:0 6px 20px #254e873a;border-radius:50px}
+.soft,.microphone,.closeChat{background:#ebf2fe;color:#164ea0}
+.closeChat{border-radius:50%;font-size:23px;font-weight:500;line-height:1;min-height:32px;width:32px;padding:2px}
+.microphone[aria-pressed=true]{background:#09764e;color:white}
+.hangup{color:#9e3527;background:#ffe3dd}
+.meter,.actions,.askForm{display:flex;align-items:center;justify-content:center;gap:7px}
+.meter{font-size:14px;color:#173f76;justify-content:space-between}
+.meter span{color:#326253;background:#e2f5e9;padding:4px 8px;border-radius:15px;font-size:12px;font-variant-numeric:tabular-nums}
+.actions{flex-wrap:wrap}
+.actions .soft,.actions .microphone,.actions .hangup{font-size:14px;padding-inline:11px}
+.askForm{margin:8px 0}
+p{margin:8px 0}
+.topic{font-weight:700;background:#fff0c2;color:#67430b;border-radius:12px;padding:8px;max-height:10vh;overflow:auto}
+.speech{max-height:18vh;overflow:auto;overflow-wrap:anywhere;font-size:18px;font-weight:650;line-height:1.48;margin:12px 0}
+.speech .german{color:#006b60;font-weight:800}
+.lit{background:#ffe08b;color:#523208;border-radius:4px}
+.status{font-size:14px;color:#445e78}
+.privacy,.apiUsage{font-size:12px;color:#556984;display:block;margin:10px 0 0}
+.voiceChoice{font-size:14px;margin-top:12px;padding:7px 9px}
+@media(min-width:1060px){.call{bottom:auto;top:clamp(16px,calc(100dvh - 790px),90px);max-height:calc(100dvh - clamp(16px,calc(100dvh - 790px),90px) - 15px)}}
+@media(max-width:1059px){.call{right:3vw;max-height:78dvh}.stage{height:132px}}

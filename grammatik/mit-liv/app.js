@@ -38,7 +38,7 @@ function go(to,autoplay=false){
  s.readerOpen=to==='reader';
  save();renderHeader();root.innerHTML='';document.title='Deutschklinik · A1 · '+(labels[i]||'Photo day');
  ({home,reader:()=>LivReader.mount(1,root,s,save,routeToClip),cinema:()=>cinema(autoplay),first:showIntro,learn,review,film:()=>watch(autoplay),play,practice,packs,speaking,examples,finish,guide,report}[to])();
- root.focus({preventScroll:true});scrollTo(0,0)
+ root.focus({preventScroll:true});scrollTo(0,0);callPanel?.refresh()
 }
 function head(i,title,lead=''){
  return '<div class="between crumbs"><div class="row">'+btn('home',icon('ChevronLeft')+'My journey','link')+icon('ChevronRight')+'<span>Chapter 1</span>'+icon('ChevronRight')+'<span>'+(labels[i]||'Explore')+'</span></div><div class="ticks">'+routes.map((r,j)=>btn(r,'',i===j?'now':s.done.includes(r)?'done':'','title="'+labels[j]+'" aria-label="'+labels[j]+'"')).join('')+'</div></div><div class="pageTitle"><h1>'+title+'</h1>'+(lead?'<p>'+lead+'</p>':'')+'</div>'
@@ -376,6 +376,16 @@ document.addEventListener('keydown',e=>{
 });
 document.addEventListener('visibilitychange',()=>{if(document.hidden){save();if(video?.run)toggle();stopVoice()}});
 window.addEventListener('pagehide',save);
+let callPanel=null;
 if(journey.practice) LivReader.select(1,s,journey.practice);
 go(journey.practice||s.readerOpen?'reader':s.inIntro?'first':[...routes,'cinema'].includes(s.current)?s.current:'home');
 window.livReady();
+
+// Only the Chapter 1 adult test link loads live voice. The lesson and all
+// course checks are independent of the optional call service.
+if(parent!==window && new URLSearchParams(parent.location.search).get('liv')==='call'){
+  import('./live-call.mjs?v=1').then(({install})=>{
+    const {supabaseUrl,supabaseKey}=parent.APP_CONFIG;
+    callPanel=install({supabaseUrl,supabaseKey});
+  }).catch(()=>toast('Voice chat could not load. Reload the chapter to try again.'));
+}
