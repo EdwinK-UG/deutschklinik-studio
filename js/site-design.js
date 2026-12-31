@@ -173,6 +173,55 @@
     #view .gr-cl a{min-height:42px}
   }
   `;
+  // Small screens, last word: one slim header, one slim row of links that makes room while reading, and nothing but the
+  // lesson during a lesson.
+  style.textContent += `
+  .tab-more{display:none}
+  @media(max-width:640px){
+    html body>header{top:0;transition:top .22s}
+    html header .bar{grid-template-columns:auto minmax(0,1fr) auto;gap:.6rem;padding-block:.35rem;min-height:54px}
+    html header .header-tools,html[data-school=true] header .header-tools{grid-column:3;border-color:transparent;box-shadow:none;background:none;padding:0}
+    html header .header-tools #theme{width:40px;height:40px}html header .header-tools #acct.in{height:40px}
+    html #orgbrand{grid-column:2;grid-row:1;border:0;padding:0;justify-content:flex-end;white-space:nowrap;font-size:.75rem;overflow:hidden}
+    html #orgbrand span{overflow:hidden;text-overflow:ellipsis;overflow-wrap:normal}html #orgbrand>.lic{display:none}
+    html header nav#tabs.tabs,html[data-audience=member] header nav#tabs.tabs,html[data-school=true] header nav#tabs.tabs{
+      grid-template-columns:repeat(5,minmax(0,1fr));gap:0;padding:.15rem .4rem calc(.15rem + env(safe-area-inset-bottom));
+      background:var(--card);backdrop-filter:none;-webkit-backdrop-filter:none;transition:transform .22s,visibility .22s}
+    html header nav#tabs.tabs :is(a,button){min-height:48px;padding:.3rem .1rem;gap:.15rem;font-size:.6875rem;line-height:1.1;border-radius:.7rem}
+    html header nav#tabs.tabs :is(a,button) .lic{width:21px;height:21px;font-size:21px}
+    html[data-audience=visitor] header nav#tabs.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+    html[data-audience=member] .tab-more{display:flex;flex-direction:column;align-items:center;justify-content:center;border:0;background:none;color:var(--mut);font-family:inherit;font-weight:600;cursor:pointer}
+    html[data-audience=member] .tab-more.on{color:var(--ac)}
+    html[data-audience=member] nav#tabs.tabs a:is([data-t=lists],[data-t=decks],[data-t=play]){order:-1;display:none}
+    html[data-audience=member] nav#tabs.tabs.more a:is([data-t=lists],[data-t=decks],[data-t=play]):not([hidden]){display:flex}
+    html[data-audience=member] nav#tabs.tabs.more a[data-t=lists]{grid-column:1/3}
+    html[data-audience=member] nav#tabs.tabs a[data-t=start]{grid-column:1}
+    html.tabs-away body>header{top:-9rem}
+    html.tabs-away header nav#tabs.tabs:not(:focus-within),html:has(:is(input:not([type=checkbox],[type=radio],[type=range],[type=button]),textarea,select):focus) header nav#tabs.tabs{transform:translateY(105%);visibility:hidden}
+    html.tabs-away{--dk-header:0px!important;--dk-tabs:0px!important}
+    html .site-footer,html[data-audience] .site-footer{padding-bottom:calc(4.6rem + env(safe-area-inset-bottom))}
+    #main .wrap,header .wrap{padding-inline:1rem}
+    #main{padding-top:.9rem}
+    #view .ks-page .kd-hero .row,.ks-page .kd-hero .row{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .ks-page .kd-hero .row>:first-child:nth-last-child(odd){grid-column:1/-1}
+    .ks-page .kd-hero .row:empty{display:none}.ks-page .kd-hero .btn{min-height:44px;padding-inline:.6rem;text-decoration:none}
+    #view .gr-top{display:block;padding:0;margin-bottom:.6rem}#view .gr-top h1{font-size:2rem;margin:.1rem 0 .3rem}#view .gr-topart,#view .gr-top .gr-eyebrow{display:none}
+    #view .gr-top p{font-size:.95rem;margin:.2rem 0 .6rem}
+  }
+  @media(max-width:1100px),(max-height:500px){
+    html:has(#view>.gr-liv-frame) :is(body>header,.site-footer){display:none}
+    html:has(#view>.gr-liv-frame){--dk-header:0px!important;--dk-tabs:0px!important}
+    html body:has(#view>.gr-liv-frame) main{padding:0}
+    html #view>.gr-liv-frame{height:100vh;height:100dvh;min-height:0}
+  }
+  @media(max-width:640px){
+    #view :is(.gr-row .gr-ct small,.gr-lv,.gr-eyebrow,.gr-stat,.gr-uen,.gr-row th,table th,p>small,.topic-art small,.cc,.src,.eyebrow,.kd-eye,.tag,.tile-meta,.play-eyebrow,.vk-more>span,.wm-heading>span,.wmleg span,.wm-about,.wm-about summary,.pos,.sn,.imgai,.imgnext,figcaption a,.btn,.dictionary-foot summary,.dictionary-extra summary){font-size:max(.75rem,12px)}
+    #view .btn{font-size:.85rem}
+    #view .kd-lvtabs a{min-height:42px;padding-inline:.9rem}#view .dashboard-extra>summary{min-height:44px;display:flex;align-items:center}
+  }
+  @media(max-width:350px){html header nav#tabs.tabs :is(a,button){font-size:.6rem;letter-spacing:-.01em}}
+  @media(max-width:640px) and (prefers-reduced-motion:reduce){html body>header,html header nav#tabs.tabs{transition:none!important}}
+  `;
   document.head.appendChild(style);
   if (window.ResizeObserver) {
     const header = document.querySelector('body > header'), tabs = document.getElementById('tabs');
@@ -187,4 +236,17 @@
     if (header) bars.observe(header, {box:'border-box'});
     if (tabs) bars.observe(tabs, {box:'border-box'});
   }
+  // The bars slide away while someone reads downwards and come back with the first movement up.
+  const root = document.documentElement;
+  let last = 0, turn = 0;
+  const bars = away => root.classList.toggle('tabs-away', away);
+  addEventListener('scroll', () => {
+    const y = Math.max(0, scrollY), down = y > last;
+    if (down !== (last > turn)) turn = last;   // where the finger changed direction
+    last = y;
+    if (y < 60) bars(false);
+    else if (down && y - turn > 24) { bars(true); document.getElementById('tabs')?.classList.remove('more'); }
+    else if (!down && turn - y > 24) bars(false);
+  }, {passive: true});
+  addEventListener('hashchange', () => { last = turn = 0; bars(false); });
 })();

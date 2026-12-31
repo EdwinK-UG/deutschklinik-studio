@@ -648,12 +648,13 @@ function render() {
   $('toast').hidden=true;
   $('avatar').innerHTML=state.name?esc(Array.from(state.name)[0].toUpperCase()):icon('PencilLine');
   const exercise=['packs','practice'].includes(state.view);
-  $('nav').innerHTML=button('home',icon('Route')+'My journey','nav'+(exercise?'':' picked'))+
+  const front=state.view==='cinema'&&!(window.LivStep?.has(chapter)&&state.film);
+  $('nav').innerHTML=button(front?'level':'home',icon('ChevronLeft')+(front?'Chapters':'Chapter '+chapter),'nav out')+button('home',icon('Route')+'My journey','nav'+(exercise?'':' picked'))+
     button('packs',icon('PencilLine')+'Üben','nav'+(exercise?' picked':''))+
     button('contents',icon('BookOpen')+'Course content','nav');
   const reader=()=>LivReader.mount(chapter,root,state,save,part=>go('cinema',{part}),window.LivStep?.has(chapter)?LivStep.artwork:unit?{still,paintStills}:null);
   const guided=window.LivStep?.has(chapter);
-  const home=()=>guided&&!state.film?LivStep.mount({root,state,save,chapter,lines,icon,esc,notice}):cinema();
+  const home=()=>guided&&!state.film?LivStep.mount({root,state,save,chapter,lines,icon,esc,notice,following:host.chapters.find(c=>c.number===chapter+1)}):cinema();
   const views={reader,cinema:home,game:task,results,packs,practice:task,examples:languageCards,speak:languageCards};
   if (guided) {
     LivHelp.setup({chapter,esc,icon,lines,picture:LivStep.picture,quiet:()=>{LivStep.quiet();LivReader.pause();voice.pause();window.speechSynthesis?.cancel()},notice});
@@ -707,6 +708,7 @@ document.addEventListener('click',e=>{
       return render();
     case 'contents': return host.content();
     case 'level': return host.level();
+    case 'following': return host.openChapter(chapter+1);
     case 'retry': if (replay.open) replay.close(); else render(); return;
     case 'home': if(state.steps)state.steps.open=null; return go('cinema',{film:false});
     case 'film': return go('cinema',{film:true,part:0});

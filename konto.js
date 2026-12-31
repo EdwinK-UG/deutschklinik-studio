@@ -96,7 +96,7 @@ async function load() {
     }
     if (!current()) return;
     if (!profile) throw new Error('Profile unavailable');
-    if (fresh) LSs('gd_signup', null);
+    if (fresh) { LSs('gd_signup', null); keepLessons(u.id); }
     // Opens the teaching workspace once the email is confirmed; until then the request simply stays open.
     if (profile.requested_role) { try { await rpc('complete_teacher_onboarding'); rows = await q('/rest/v1/profiles?select=*&user_id=eq.' + u.id); profile = rows[0] || profile; } catch (e) {} }
     if (!Array.isArray(profile.unlocked)) throw new Error('Enrollment schema unavailable');
@@ -226,6 +226,19 @@ function applyNav() {
     let k = a.querySelector('.ks-lki'); if (lk && !k) a.insertAdjacentHTML('beforeend', LOCK); if (!lk && k) k.remove();
     a.title = t[en ? 0 : 1] + (lk ? ' – ' + T('locked', 'gesperrt') : '');
   });
+  // On a phone the row has room for four places and "More", which opens a second row with the other three (site-design.js).
+  let more = tabs.querySelector('.tab-more');
+  if (!more) {
+    more = document.createElement('button'); more.type = 'button'; more.className = 'tab-more'; more.innerHTML = icn('ellipsis') + '<span></span>';
+    const open = on => { tabs.classList.toggle('more', on); more.setAttribute('aria-expanded', on); };
+    open(false); more.onclick = () => open(!tabs.classList.contains('more'));
+    document.addEventListener('click', e => { if (!more.contains(e.target)) open(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') open(false); });
+    const here = () => more.classList.toggle('on', /^#\/(lists?|decks|study|play)\b/.test(location.hash));
+    addEventListener('hashchange', here); here();
+    tabs.append(more);
+  }
+  more.querySelector('span').textContent = T('More', 'Mehr');
   const b = document.querySelector('header .brand'); if (b) b.setAttribute('href', '#/start');
   if(st)st.href=!me()&&brand()?.kind==='school'?'#/schule/'+brand().id:'#/start';
   const ab = $('acct'); if (ab && !me()) { const sp = ab.querySelector('span'); if (sp) sp.textContent = T('Sign in', 'Anmelden'); ab.title = T('Sign in or create a free account', 'Anmelden oder kostenloses Konto erstellen'); }
@@ -368,6 +381,16 @@ async function pendingLogo() {
 /* ---------- sign-up form (role, name, level, details) and invitations ---------- */
 let SU = { role: 'learner', logo: null };
 const INV = () => LSg('gd_inv', null);
+// Someone who tried lessons first and then signed up on this device goes on where they were.
+function keepLessons(id) {
+  try {
+    for (const key of Object.keys(localStorage).filter(k => /^gd_a1_liv_(?:\d+_)?v1:guest$/.test(k))) {
+      const own = key.replace(/guest$/, id);
+      if (localStorage.getItem(own) === null) localStorage.setItem(own, localStorage.getItem(key));
+      localStorage.removeItem(key);
+    }
+  } catch (e) {}
+}
 function signupFields() {
   const f = document.querySelector('.acct-f'); if (!f || $('su_box')) return;
   const I = INV(), pv = I && I.pv || null, fixed = pv && (pv.type === 'org' ? (pv.role === 'teacher' ? 'teacher' : 'learner') : pv.role);
@@ -578,7 +601,7 @@ async function viewLearner() {
     return `<div class="kd-lv ${st}${l === cur ? ' cur' : ''}"><div class="h"><span class="gr-lv ${l}">${l}</span><b>${esc(lvName(l))}</b>${st !== 'open' ? `<span class="lk">${icn(st === 'pending' ? 'hourglass' : 'lock')}</span>` : l === cur ? `<span class="tag">${T('my course', 'mein Kurs')}</span>` : ''}</div>
       ${has ? `<p class="m">${s.voc ? s.voc + ' ' + T('vocabulary topics', 'Wortschatz-Themen') : ''}${s.voc && s.gram ? ' · ' : ''}${s.gram ? s.gram + ' ' + T('grammar chapters', 'Grammatik-Kapitel') : ''}</p>` : `<p class="m">${T('Topics for this level are being written.', 'Die Themen für dieses Niveau sind in Arbeit.')}</p>`}
       ${st === 'open' && has ? `<div class="kd-bar"><i style="width:${pct(s.tried, s.cs.length)}%"></i></div><p class="m">${T(`${s.tried} of ${s.cs.length} practised · ${s.passed} exercises passed`, `${s.tried} von ${s.cs.length} geübt · ${s.passed} Übungen bestanden`)}${s.avg != null ? ` · Ø ${s.avg} %` : ''}</p>
-        <div class="row"><a class="btn sm primary" href="#/kurs/${l}">${T('Open course', 'Kurs öffnen')}</a>${s.nextV ? `<a class="btn sm" href="${chHash(s.nextV.n)}">${T('Continue', 'Weiter')}: ${esc(s.nextV.title)}</a>` : ''}</div>`
+        <div class="row"><a class="btn sm primary" href="#/kurs/${l}">${T('Open course', 'Kurs öffnen')}</a>${s.nextV ? `<a class="btn sm" href="${chHash(s.nextV.n)}">${T('Vocabulary', 'Wortschatz')}: ${esc(s.nextV.title)}</a>` : ''}</div>`
       : st === 'pending' ? `<p class="m">${T('Waiting for your teacher to unlock it.', 'Wartet auf Freischaltung durch deine Lehrkraft.')}</p>`
       : st === 'locked' ? `<div class="row"><button class="btn sm" onclick="KONTO.lockSheet('${l}')">${icn(P.org_id ? 'hand' : 'lock-open')} ${P.org_id ? T('Ask my teacher', 'Lehrkraft fragen') : T('Enroll', 'Einschreiben')}</button></div>` : ''}</div>`;
   };
@@ -587,13 +610,15 @@ async function viewLearner() {
     return `<li class="${ok ? 'ok' : late ? 'late' : ''}"><span class="ic">${icn(ok ? 'circle-check' : late ? 'alarm-clock' : 'clipboard-list')}</span><span><b>${esc(t.title)}</b><small>${its.map(it => `<a href="${chHash(it.ch)}">${esc(chTitle(it.ch))}</a>`).join(' · ')}</small></span><span class="d">${ok ? T('done', 'erledigt') : (t.due_at ? T('due ', 'bis ') + dt(t.due_at) : '') + ` · ${done}/${its.length}`}</span></li>`; }).join('');
   const open = mineL.length ? mineL : lvs.filter(x => x.st === 'open' && x.s.cs.length);
   const rest = lvs.filter(x => !open.includes(x));
+  const liv = cur === 'A1' && window.GRAM?.livCard ? GRAM.livCard() : '';   // the one chapter to start or go on with
   page('', `${hero(ORG, `${ORG ? `<p class="kd-eye">${esc(ORG.org_type || (ORG.kind === 'school' ? T('Your school', 'Deine Schule') : T('Your teacher', 'Deine Lehrkraft')))}${ORG.class ? ' · ' + esc(ORG.class.name) : ''}</p><h1>${esc(ORG.name)}</h1>` : `<p class="kd-eye">${T('Welcome back', 'Willkommen zurück')}</p>`}
       <p class="kd-hi">${name ? T(`Hello ${name}!`, `Hallo ${name}!`) : T('Hello!', 'Hallo!')} ${cur ? T(`You are learning German at level ${cur}.`, `Du lernst Deutsch auf Niveau ${cur}.`) : P.org_id ? T('Your teacher will unlock your level soon.', 'Deine Lehrkraft schaltet dein Niveau bald frei.') : T('Choose a level to start your course.', 'Wähle ein Niveau, um mit deinem Kurs zu beginnen.')}</p>
       ${ORG && ORG.welcome ? `<p class="kd-wel">${esc(ORG.welcome)}</p>` : ''}
-      <div class="row">${cur === 'A1' && window.GRAM?.livCard ? `<a class="btn kd-cta" href="#/g/1/liv">${icn('play')} ${T('Learn with Liv','Mit Liv lernen')} · 1</a><a class="btn kd-ghost" href="#/g/2/liv">${icn('play')} ${T('Learn with Liv','Mit Liv lernen')} · 2</a>${GRAM.livMenu()}<a class="btn kd-ghost" href="#/kurs/A1">${icn('book-open')} ${T('Course content','Kursinhalt')}</a>` : cur ? `<a class="btn kd-cta" href="#/kurs/${cur}">${icn('play')} ${T('Go to my course', 'Zu meinem Kurs')}</a>` : !P.org_id ? `<button class="btn kd-cta" onclick="KONTO.askLevel()">${T('Choose my level', 'Niveau wählen')}</button>` : ''}${ORG ? `<a class="btn kd-ghost" href="#/schule/${ORG.id}">${icn('school')} ${ORG.kind === 'school' ? T('School page', 'Schulseite') : T('Teacher page', 'Seite der Lehrkraft')}</a>` : ''}</div>`)}
+      <div class="row">${liv ? '' : cur ? `<a class="btn kd-cta" href="#/kurs/${cur}">${icn('play')} ${T('Go to my course', 'Zu meinem Kurs')}</a>` : !P.org_id ? `<button class="btn kd-cta" onclick="KONTO.askLevel()">${T('Choose my level', 'Niveau wählen')}</button>` : ''}${ORG ? `<a class="btn kd-ghost" href="#/schule/${ORG.id}">${icn('school')} ${ORG.kind === 'school' ? T('School page', 'Schulseite') : T('Teacher page', 'Seite der Lehrkraft')}</a>` : ''}</div>`)}
+    ${liv ? `${liv}<p class="kd-all"><a href="#/kurs/A1">${T('All 30 chapters', 'Alle 30 Kapitel')} ${icn('arrow-right')}</a></p>` : ''}
     ${ORG?.class?.term_name?`<section class="kd-card learner-term"><span class="play-eyebrow">${esc(ORG.class.term_name)}</span><h2>${esc(ORG.class.name)}</h2><p>${dt(ORG.class.starts_on)} – ${dt(ORG.class.ends_on)}</p><p>${esc(ORG.class.schedule||'')}</p>${ORG.class.meeting_details?`<details><summary>${T('Joining details','Teilnahmeinformationen')}</summary><p style="white-space:pre-line">${esc(ORG.class.meeting_details)}</p></details>`:''}</section>`:''}
     ${P.requested_role ? `<p class="kd-note">${icn('hourglass')} ${T('Confirm your email to open your teaching space. It opens by itself as soon as you have confirmed.','Bestätigen Sie Ihre E-Mail, um Ihren Unterrichtsbereich zu öffnen. Er öffnet sich von selbst, sobald Sie bestätigt haben.')}</p>` : ''}
-    ${kpis([['flame', streak, T('day streak', 'Tage am Stück')], ['dumbbell', week, T('exercises this week', 'Übungen diese Woche')], ['history', lastR ? ago(lastR.at) : '–', T('last practice', 'zuletzt geübt'), lastR ? chTitle(lastR.ch) : ''], ['trophy', Object.values(b).filter(v => v * 100 >= pm).length, T('exercises passed', 'Übungen bestanden'), T(`from ${pm} %`, `ab ${pm} %`)]])}
+    ${!res.length ? '' : kpis([['flame', streak, T('day streak', 'Tage am Stück')], ['dumbbell', week, T('exercises this week', 'Übungen diese Woche')], ['history', lastR ? ago(lastR.at) : '–', T('last practice', 'zuletzt geübt'), lastR ? chTitle(lastR.ch) : ''], ['trophy', Object.values(b).filter(v => v * 100 >= pm).length, T('exercises passed', 'Übungen bestanden'), T(`from ${pm} %`, `ab ${pm} %`)]])}
     ${tasks.length ? `<h2 class="kd-h">${icn('clipboard-list')} ${T('Assignments', 'Aufgaben')}</h2><ul class="kd-tasks">${taskRows}</ul>` : ''}
     <h2 class="kd-h">${icn('graduation-cap')} ${T('My courses', 'Meine Kurse')}</h2><div class="kd-lvs">${open.map(card).join('') || `<p class="sub">${T('No level unlocked yet.', 'Noch kein Niveau freigeschaltet.')}</p>`}</div>
     ${rest.length ? `<details class="dashboard-extra"><summary>${T('Explore more levels', 'Weitere Niveaus entdecken')}</summary><div class="kd-lvs">${rest.map(card).join('')}</div></details>` : ''}
@@ -1169,11 +1194,12 @@ const LVDESC = { A1: ['First words, first conversations', 'Erste Wörter, erste 
 function viewWelcome() {
   const w = SITE.welcome || {}, h = w.headline || T('Your German starts here.', 'Hier beginnt dein Deutsch.'),
     msg = w.message || T('Words, pictures and practice. A little more German, every day.', 'Wörter, Bilder und Übungen. Jeden Tag ein bisschen mehr Deutsch.');
-  const free = ['dict', 'games'].filter(f => mode(f) === 'everyone');
+  const free = ['dict', 'games'].filter(f => mode(f) === 'everyone'), lesson = !!window.APP_CONFIG?.openAccess;
   page('', `<section class="kd-home-hero"><div class="kd-home-intro"><p class="kd-eye">${T('A new language. New possibilities.', 'Eine neue Sprache. Neue Möglichkeiten.')}</p><h1>${esc(h)}</h1><p>${esc(msg)}</p>
       <button class="btn primary" onclick="ACCT.sheet('up')">${T('Start learning for free', 'Kostenlos loslegen')} ${icn('arrow-right')}</button></div>
       <div class="kd-home-art" aria-hidden="true">${welcomeArt('learn')}</div></section>
-    ${free.length ? `<section class="kd-home-try" aria-labelledby="home-try"><div><h2 id="home-try">${T('Try a little German.', 'Probiere ein bisschen Deutsch.')}</h2><p>${T('No account needed.', 'Ohne Konto.')}</p></div><div class="kd-home-tools">
+    ${free.length || lesson ? `<section class="kd-home-try" aria-labelledby="home-try"><div><h2 id="home-try">${T('Try a little German.', 'Probiere ein bisschen Deutsch.')}</h2><p>${T('No account needed.', 'Ohne Konto.')}</p></div><div class="kd-home-tools">
+      ${lesson ? `<a class="btn kd-home-lesson" href="#/g/1/liv">${icn('play')} ${T('Your first lesson', 'Deine erste Lektion')}</a>` : ''}
       ${free.includes('dict') ? `<form class="kd-look" role="search" onsubmit="event.preventDefault();KONTO.lookup(this.q.value)"><label class="sr-only" for="home-word">${T('Look up a German word', 'Deutsches Wort nachschlagen')}</label><input id="home-word" name="q" class="input" role="combobox" aria-autocomplete="list" aria-controls="home-suggestions" aria-expanded="false" placeholder="${T('Look up a word …', 'Ein Wort nachschlagen …')}" autocomplete="off" lang="de" required><button class="btn primary" aria-label="${T('Search dictionary', 'Wörterbuch durchsuchen')}">${icn('search')}</button><div id="home-suggestions" role="listbox" aria-label="${T('Search results','Suchergebnisse')}" hidden></div></form>` : ''}
       ${free.includes('games') ? `<a class="kd-home-game" href="#/play">${icn('gamepad-2')} ${T('Play a game', 'Ein Spiel spielen')} ${icn('arrow-up-right')}</a>` : ''}</div></section>` : ''}
     <section class="kd-home-live" aria-labelledby="home-live"><div class="kd-home-class-art" aria-hidden="true">${welcomeArt('class')}</div><div><p class="kd-eye">${T('Learn together', 'Gemeinsam lernen')}</p><h2 id="home-live">${T('A teacher. A class. Your next step.', 'Eine Lehrkraft. Eine Klasse. Dein nächster Schritt.')}</h2><p>${T('Find a live German class that fits your level and schedule.', 'Finde einen Deutsch-Live-Kurs, der zu deinem Niveau und Zeitplan passt.')}</p><a class="kd-home-link" href="#/live-classes">${T('Explore live classes', 'Live-Kurse entdecken')} ${icn('arrow-right')}</a></div></section>
@@ -1271,7 +1297,7 @@ header .brand{flex-shrink:0}@media(min-width:1100px){header .wrap{max-width:1220
 .kd-home h2{font-family:Fraunces,serif;font-weight:600;font-size:1.55rem;line-height:1.2;letter-spacing:-.02em;margin:0 0 .4rem;color:var(--fg)}
 .kd-home-try p{font-size:.82rem;color:var(--mut);margin:0}.kd-home-tools{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;justify-content:flex-end;flex:1;min-width:0}
 .kd-look{display:flex;gap:.35rem;flex:1;min-width:12rem;max-width:23rem;margin:0}.kd-look .input{flex:1;min-width:0;width:100%;padding:.65rem .8rem;background:var(--card);color:var(--fg)}.kd-look .btn{padding:.6rem .8rem}
-.kd-home-game,.kd-home-link{display:inline-flex;gap:.45rem;align-items:center;color:var(--ac);font-weight:600;font-size:.85rem;text-decoration:none;min-height:44px}.kd-home-game:hover,.kd-home-link:hover{text-decoration:underline;text-underline-offset:4px}
+.kd-home-lesson{min-height:46px;text-decoration:none;font-weight:600}.kd-home-game,.kd-home-link{display:inline-flex;gap:.45rem;align-items:center;color:var(--ac);font-weight:600;font-size:.85rem;text-decoration:none;min-height:44px}.kd-home-game:hover,.kd-home-link:hover{text-decoration:underline;text-underline-offset:4px}
 .kd-home-live{display:grid;grid-template-columns:230px 1fr;gap:2.5rem;align-items:center;padding:2.5rem 1rem}.kd-home-live h2{max-width:24ch;margin:.6rem 0}.kd-home-live p:not(.kd-eye){color:var(--mut);font-size:.9rem;max-width:44ch;margin:.6rem 0}.kd-home-class-art{width:100%;max-width:250px}
 .kd-home-more{border-top:1px solid var(--line)}.kd-home-more>details{border-bottom:1px solid var(--line)}.kd-home-more summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;list-style:none;cursor:pointer;font-weight:600;font-size:.9rem;padding:1.2rem 0}.kd-home-more summary::-webkit-details-marker{display:none}.kd-home-more summary .lic{color:var(--mut);transition:transform .15s}.kd-home-more details[open]>summary .lic{transform:rotate(45deg)}
 .kd-home-levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.3rem;padding:.2rem 0 1.5rem}.kd-home-levels>div{display:flex;gap:.7rem;align-items:flex-start}.kd-home-levels .gr-lv{font-size:.85rem;padding:.3rem .5rem;min-width:2.3rem;text-align:center}.kd-home-levels b{font-size:.85rem}.kd-home-levels p{color:var(--mut);font-size:.8rem;margin:.15rem 0}.kd-home-levels small{color:var(--mut);font-size:.72rem}.kd-home-teachers{padding:0 0 1.4rem}.kd-home-teachers p{color:var(--mut);font-size:.88rem;margin:0 0 .7rem}.kd-home-teachers .row{display:flex;flex-wrap:wrap;gap:.5rem}
@@ -1345,7 +1371,7 @@ header .brand{flex-shrink:0}@media(min-width:1100px){header .wrap{max-width:1220
 .kd-about{line-height:1.6;margin:0 0 .6rem}.kd-meta{display:flex;gap:.4rem;align-items:center;color:var(--mut);font-size:.86rem;margin:.3rem 0}
 .kd-lvchips{display:flex;flex-wrap:wrap;gap:.4rem .8rem;font-size:.88rem}.kd-mini{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.8rem;color:var(--mut);margin-top:.8rem}
 .kd-tools.static>span{cursor:default}
-.kd-course{display:grid;gap:.4rem;margin:.4rem 0 1rem}.kd-course .page{margin:0}.kd-lvtabs{display:flex;flex-wrap:wrap;gap:.3rem}.kd-lvtabs a{display:inline-flex;gap:.25rem;align-items:center;padding:.3rem .7rem;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--mut);font-weight:700;font-size:.82rem}
+.kd-course{display:grid;gap:.4rem;margin:.4rem 0 1rem}.kd-course .page{margin:0}.kd-course>.gr-lv{justify-self:start}.kd-course .kd-lvtabs{margin-top:.3rem}.kd-lvtabs{display:flex;flex-wrap:wrap;gap:.3rem}.kd-lvtabs a{display:inline-flex;gap:.25rem;align-items:center;padding:.3rem .7rem;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--mut);font-weight:700;font-size:.82rem}
 .kd-lvtabs a.on{background:var(--ac);border-color:var(--ac);color:#fff}.kd-lvtabs a.locked,.kd-lvtabs a.pending{opacity:.65}
 .kd-locked{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;padding:.9rem 1rem;border-radius:1rem;border:1px dashed var(--line);background:var(--panel);margin:0 0 1rem}.kd-locked>.lic{font-size:1.5rem;color:var(--mut)}.kd-locked p{margin:.2rem 0 0;color:var(--mut);font-size:.86rem}.kd-locked>div{flex:1;min-width:12rem}
 .kd-cols2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:1rem}.kd-cols2.dim{opacity:.5;pointer-events:none}
@@ -1353,6 +1379,7 @@ header .brand{flex-shrink:0}@media(min-width:1100px){header .wrap{max-width:1220
 .kd-ch .no{width:28px;height:28px;border-radius:.5rem;display:grid;place-items:center;background:var(--panel);font-weight:700;font-size:.8rem;flex:0 0 auto}.kd-ch.tried .no{background:var(--ac-salt);color:var(--ac)}
 .kd-ch .t{flex:1;min-width:0}.kd-ch .t b{display:block;font-size:.9rem}.kd-ch .t small{font-size:.76rem;color:var(--mut)}.kd-ch .s{font-size:.78rem;color:var(--mut);white-space:nowrap;display:flex;gap:.2rem;align-items:center}
 .kd-set h3{font-size:1rem}.kd-lvset{display:grid;gap:.4rem}.kd-lvset>div{display:flex;gap:.6rem;align-items:center;padding:.5rem .6rem;border:1px solid var(--line);border-radius:.7rem;flex-wrap:wrap}.kd-lvset .t{flex:1;font-weight:600;font-size:.9rem;min-width:8rem}.kd-lvset small{display:block;font-weight:500;color:var(--mut);font-size:.76rem}.kd-lvset .locked{background:var(--panel)}
+.kd-all{margin:-.2rem 0 1.4rem}.kd-all a{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;color:var(--ac);font-weight:600;text-decoration:none}
 @media(max-width:560px){.kd-hero{flex-direction:column;align-items:flex-start;padding:1.2rem 1rem}.kd-logo{width:64px;height:64px}.ks-2{grid-template-columns:1fr}.kd-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kd-kpi b{font-size:1.2rem}}`;
 document.head.appendChild(st);
 

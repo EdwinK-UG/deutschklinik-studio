@@ -25,31 +25,39 @@ function setup(n=1) {
   return {context,attempts,events,local};
 }
 
-test("the first chapter has distinct course and journey links and resumes by learner",()=>{
+test("a learner sees one chapter to start or go on with, kept apart per learner",()=>{
   const {context,local}=setup();
-  const html=context.livCard();
-  assert.match(html,/href="#\/g\/1\/liv"/);
-  assert.match(html,/href="#\/g\/1">.*Course content/);
-  local.set(vm.runInContext("livKey()",context),JSON.stringify({clipTime:{0:22}}));
+  const key=n=>vm.runInContext('livKey('+n+')',context);
+  const done=count=>JSON.stringify({steps:{at:{},done:Object.fromEntries(Array.from({length:count},(_,i)=>[i,true]))}});
+  const next=()=>context.livCard().match(/href="#\/g\/(\d+)\/liv"/)[1];
+  assert.equal(next(),'1');
+  assert.match(context.livCard(),/Start with Liv/);
+  local.set(key(1),JSON.stringify({clipTime:{0:22}}));
+  assert.equal(next(),'1');
   assert.match(context.livCard(),/Continue with Liv/);
+  local.set(key(1),done(3));
+  assert.match(context.livCard(),/3 of 7 scenes done/);
+  local.set(key(1),done(7));
+  assert.equal(next(),'2');                        // finished: the next one
+  local.set(key(2),done(2));
+  assert.equal(next(),'2');
   context.account={id:"second"};
+  assert.equal(next(),'1');
   assert.match(context.livCard(),/Start with Liv/);
 });
 
-test("chapter 2 offers both routes and isolates progress from chapter 1 and other learners",()=>{
+test("the chapter list marks finished chapters and shows only what the learner may open",()=>{
   const {context,local}=setup(2);
-  const html=context.livCards();
-  assert.match(html,/href="#\/g\/1\/liv"/);
-  assert.match(html,/href="#\/g\/2\/liv"/);
-  assert.match(html,/href="#\/g\/2">.*Course content/);
   assert.equal(vm.runInContext("livRoute(13)",context),null);
-  local.set(vm.runInContext("livKey(2)",context),JSON.stringify({start:true}));
-  assert.match(context.livCard(2),/Continue with Liv/);
-  assert.match(context.livCard(1),/Start with Liv/);
-  context.account={id:'new'};
-  assert.match(context.livCard(2),/Start with Liv/);
+  assert.match(context.livCards(),/class="next" aria-current="step"/);
+  assert.match(context.livCards(),/<details class="gr-part" open><summary><b>Chapters 1–10/);
+  assert.doesNotMatch(context.livCards(false),/ open>/);
+  local.set(vm.runInContext("livKey(1)",context),JSON.stringify({steps:{done:{0:1,1:1,2:1,3:1,4:1,5:1,6:1}}}));
+  assert.match(context.livCards(),/<small>1 done<\/small>/);
   context.allowed=n=>n===1;
   assert.doesNotMatch(context.livCards(),/#\/g\/2/);
+  context.allowed=()=>false;
+  assert.equal(context.livCards(),'');
 });
 
 test("chapter 2 checks access before opening Liv and keeps exercise links on course content",async()=>{
@@ -58,7 +66,7 @@ test("chapter 2 checks access before opening Liv and keeps exercise links on cou
   Object.assign(context,{
     READY:{2:true},lessonFilm:null,isV:()=>false,allowed:()=>false,chLevel:()=>'A1',
     H:x=>x,lockBtn:()=>'',icons(){},c1Films:new Set(),onCh:()=>true,helpLang:()=>'de',
-    loadChapter:async n=>calls.push(['load',n]),openLiv:n=>calls.push(['liv',n]),
+    loadChapter:async n=>calls.push(['load',n]),openLiv:n=>calls.push(['liv',n]),warmLiv(){},
     render:(chapter,anchor)=>calls.push(['course',chapter.n,anchor]),jump(){},notePlace(){},pull:async()=>{}
   });
   await context.chapter(2,'liv');
@@ -222,7 +230,7 @@ test("chapters 3–30 follow course order and keep progress by lesson and learne
   const ids=[1,2,3,4,10,11,12,14,49,15,16,47,17,18,19,20,21,5,6,7,8,48,9,32,33,34,35,25,26,44];
   const {context,local}=setup(49);
   const html=context.livCards();
-  const links=[...html.matchAll(/href="#\/g\/(\d+)\/liv"/g)].map(match=>+match[1]);
+  const links=[...html.slice(html.indexOf('<ol>')).matchAll(/href="#\/g\/(\d+)\/liv"/g)].map(match=>+match[1]);
   assert.deepEqual(links,ids);
   for(const n of ids) local.set(vm.runInContext('livKey('+n+')',context),JSON.stringify({id:n}));
   assert.equal(local.size,30);

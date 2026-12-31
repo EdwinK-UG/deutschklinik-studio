@@ -22,12 +22,26 @@
 <meta property="og:image:alt" content="Deutschklinik">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Deutschklinik","url":"https://deutschklinik.com/","inLanguage":["en","de"]},{"@type":"Organization","name":"Deutschklinik","url":"https://deutschklinik.com/","logo":"https://deutschklinik.com/icon-512.png","email":"support@deutschklinik.com"}]}</script>
-<link rel="preconnect" href="https://woerterbuch-bilder.edwin1kitaka.workers.dev">
-<link rel="preconnect" href="https://upload.wikimedia.org">
+<link rel="preload" as="script" href="konto.js?v=b5d0ee5f513e">
+<script>
+// Files the address needs start travelling at once, not after everything before them has run.
+(h=>{
+  const early=(rel,href,as)=>{const l=document.createElement('link');l.rel=rel;l.href=href;if(as)l.as=as;else l.crossOrigin='';document.head.append(l)};
+  let member=false;try{member=!!localStorage.getItem('gd_session')}catch{}
+  if(/^#\/(g|v|kurs)\b/.test(h)||member&&/^(#\/?|#\/start)?$/.test(h))
+    ['grammatik/catalog.js?v=8e9405630fc3','grammatik/illustrations.js?v=fd38d95aa169','grammatik/grammatik.js?v=23a5c78da840'].forEach(f=>early('preload',f,'script'));
+  if(/^#\/(w\/.*|cats?\b.*)?$/.test(h)){const l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='';l.href='core.bin?v=2a6842e1378a';document.head.append(l)}   // word search needs the dictionary
+  if(member||/^#\/g\//.test(h)){early('preconnect','https://vnnhyhicppkexdibuqyu.supabase.co');early('preconnect','https://woerterbuch-bilder.edwin1kitaka.workers.dev')}
+})(location.hash);
+// A lesson with Liv fills the whole phone and brings its own fonts. The page's fonts wait until they are needed.
+function siteFonts(link){
+  const lesson=()=>innerWidth<=1100&&/^#\/g\/\d+\/liv$/.test(location.hash),ready=()=>{if(!lesson()){link.media='all';removeEventListener('hashchange',ready)}};
+  addEventListener('hashchange',ready);ready();
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<script src="https://unpkg.com/lucide@0.454.0/dist/umd/lucide.min.js" defer></script>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" media="print" onload="siteFonts(this)">
 <style>
 :root{
   --bg:#f6f4ef; --panel:#fffdf8; --card:#ffffff; --fg:#20242b; --mut:#6b7482; --faint:#9aa3b0;
@@ -421,6 +435,7 @@ kbd{font:600 .66rem Inter,system-ui,sans-serif;padding:.1rem .35rem;border-radiu
 <div id="toast" role="status" aria-live="polite"></div>
 <div class="modal" id="modal" aria-hidden="true"><div class="sheet" id="sheet" role="dialog" aria-modal="true" tabindex="-1"></div></div>
 
+<script src="js/icons.js?v=a30bf8cabe3d"></script>
 <script src="config.js?v=36d88b49965a"></script>
 <script src="js/email-verification.js?v=78508355d0ab"></script>
 <script src="js/pages.js?v=f620e015c1b5"></script>
@@ -430,7 +445,7 @@ kbd{font:600 .66rem Inter,system-ui,sans-serif;padding:.1rem .35rem;border-radiu
 <script src="js/game-messages.js?v=f0e0633452ab"></script>
 <script src="js/render-safety.js?v=cbceea56a80a"></script>
 <script src="js/dictionary-english.js?v=28771e7e1e26" data-curated="content/dictionary-english.json?v=422a7563148c" data-shards="content/english/{xx}.json?v=1497a4840e8b"></script>
-<script src="js/site-design.js?v=200423bb73ff"></script>
+<script src="js/site-design.js?v=8bdabe28df73"></script>
 <script src="js/lesson-help.js?v=30cd19dce3be"></script>
 <script id="data" type="application/octet-stream" data-src="core.bin?v=2a6842e1378a" data-defs="defs.bin?v=e5dfed095d11"></script>
 <script>
@@ -574,9 +589,16 @@ function route(){
   const needCore=['','cats','cat','w','list','study'].includes(p)||gameSetup;
   const needDefinitions=['w','study'].includes(p);
   if((needCore&&!coreLength)||(needDefinitions&&!FULL)){
-    V().innerHTML='<div class="loading"><div class="spin"></div>'+KONTO.T('Loading dictionary …','Wörterbuch wird geladen …')+'</div>';
+    const wait='<div class="loading"><div class="spin"></div>'+KONTO.T('Loading dictionary …','Wörterbuch wird geladen …')+'</div>';
+    // The search page is there at once. What someone types meanwhile is looked up as soon as the words have arrived.
+    V().innerHTML=p===''?homeHead()+wait+'</div>':wait;
+    const early=p===''&&V().querySelector('input');
+    if(early){early.value=searchText||'';early.oninput=()=>{searchText=early.value};drawIcons()}
     (needDefinitions?ensureDefinitions():ensureCore()).then(()=>{
-      if(request===routeGeneration&&location.hash.slice(2)===h)route();
+      if(request!==routeGeneration||location.hash.slice(2)!==h)return;
+      const typing=early&&document.activeElement===early;
+      route();
+      if(typing){const q=V().querySelector('input');q?.focus();q?.setSelectionRange(q.value.length,q.value.length)}
     }).catch(()=>{
       if(request===routeGeneration&&location.hash.slice(2)===h)V().innerHTML='<div class="empty">'+KONTO.T('The dictionary download failed.','Der Wörterbuch-Download ist fehlgeschlagen.')+
         ' <button class="btn" onclick="route()">'+KONTO.T('Retry','Erneut versuchen')+'</button></div>';
@@ -605,20 +627,21 @@ function route(){
 window.addEventListener('hashchange',route);
 /* grammar: its code and chapters load only when the tab is opened, so the dictionary is not slowed down */
 let gramP=null;
-function scriptFile(src){
+function scriptFile(src,inOrder=false){
   return new Promise((resolve,reject)=>{
-    const script=document.createElement('script');script.src=src;script.onload=resolve;
+    const script=document.createElement('script');script.src=src;script.async=!inOrder;script.onload=resolve;
     script.onerror=()=>{script.remove();reject(new Error('Could not load '+src))};document.head.appendChild(script);
   });
 }
 function loadGram(){
-  if(!gramP)gramP=(async()=>{
-    if(typeof LESSON_EXERCISES==='undefined')await scriptFile('grammatik/catalog.js?v=8e9405630fc3');
-    if(!window.GRAM_ART)await scriptFile('grammatik/illustrations.js?v=fd38d95aa169');
-    // Illustrations stay static. Authored films opt in per private lesson;
-    // the old picture-type motion wrapper is retained only in its review prototype.
-    if(!window.GRAM)await scriptFile('grammatik/grammatik.js?v=d376a4734dbf');
-  })().catch(e=>{gramP=null;throw e});
+  // Illustrations stay static. Authored films opt in per private lesson;
+  // the old picture-type motion wrapper is retained only in its review prototype.
+  // The three files travel together and run in this order.
+  if(!gramP)gramP=Promise.all([
+    typeof LESSON_EXERCISES==='undefined'&&scriptFile('grammatik/catalog.js?v=8e9405630fc3',true),
+    !window.GRAM_ART&&scriptFile('grammatik/illustrations.js?v=fd38d95aa169',true),
+    !window.GRAM&&scriptFile('grammatik/grammatik.js?v=23a5c78da840',true),
+  ]).catch(e=>{gramP=null;throw e});
   return gramP;
 }
 /* Load only the current level's examples. The fully rendered lesson is the fallback. */
@@ -795,12 +818,12 @@ function bindSearchBox(){
   sug.addEventListener('click',ev=>{const li=ev.target.closest('li');if(!li)return; if(li.dataset.create)createAI(q.value.trim()); else openWord(cur[+li.dataset.k].w)});
   return {q,render,close};
 }
-function viewHome(){
-  V().innerHTML=`
+const homeHead=()=>`
    <div class="dictionary-home"><div class="hero"><h1>${ui('A word opens<br>a <em>world.</em>','Ein Wort.<br>Eine <em>neue Welt.</em>')}</h1>
      <p>${ui('German words. English meanings. New connections.','Deutsche Wörter. Englische Bedeutungen. Neue Verbindungen.')}</p></div>
-   ${searchBoxHTML()}
-   <div id="hres"></div></div>`;
+   ${searchBoxHTML()}`;
+function viewHome(){
+  V().innerHTML=homeHead()+'<div id="hres"></div></div>';
   const {q,render}=bindSearchBox();
   // home: recent words, word of the day, topics
   const recent=(LS.get('gd_recent',[])||[]).filter(w=>WIDX.has(w)).slice(0,8);
@@ -1457,7 +1480,7 @@ function cardCat(c){
   const n=catCounts()[c.id]||0, hue=catHue(c.id);
   return `<a class="ccard" href="#/cat/${c.id}" style="--h:${hue}">
     <span class="badge">${ic(CICON[c.id]||'tag')}</span>
-    <span class="ctx"><span class="cl">${c.label}</span><span class="cc">${n.toLocaleString('de')} Wörter</span></span>
+    <span class="ctx"><span class="cl">${c.label}</span><span class="cc">${n.toLocaleString('de')} ${ui('words','Wörter')}</span></span>
     <span class="chev">${ic('chevron-right')}</span></a>`;
 }
 function topicScene(id){return ({essen:'food',natur:'nature',reisen:'travel',arbeit:'work',gefuehle:'heart',tiere:'animal'})[id]||'words'}
@@ -1492,7 +1515,7 @@ function viewLists(){
     <div class="row" style="margin-bottom:1rem"><button class="btn primary" onclick="newList()">${ui('＋ New list','＋ Neue Liste')}</button></div>
     ${ids.length?ids.map(id=>{const l=lists[id];return `<a class="panelcard" href="#/list/${encodeURIComponent(id)}">
        <span class="ic">${ic('list')}</span><div><div class="big">${esc(l.name)}</div>
-       <div class="meta">${l.words.length} Wörter</div></div></a>`}).join(''):
+       <div class="meta">${l.words.length} ${ui('words','Wörter')}</div></div></a>`}).join(''):
       `<div class="quiet-empty">${SiteDesign.art('words')}<h2>${ui('Your words, collected.','Deine Wörter, gesammelt.')}</h2><p>${ui('Save a word from its dictionary entry.','Speichere ein Wort direkt aus dem Wörterbuch.')}</p><a class="btn" href="#/">${ui('Find a word','Ein Wort entdecken')}</a></div>`}`;
 }
 function viewList(id){
@@ -3429,5 +3452,5 @@ if(tabs&&!tabs.querySelector('[data-t="play"]')){const a=document.createElement(
 </script>
 <!-- ===== /Spiele ===== -->
 <script src="js/course-mail.js"></script>
-<script src="konto.js?v=13e542058ea2"></script>
+<script src="konto.js?v=b5d0ee5f513e"></script>
 </body></html>

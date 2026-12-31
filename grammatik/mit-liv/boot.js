@@ -3,6 +3,10 @@
 const LIVMODEL=new URL('../liv/liv.vrm',document.baseURI).href;
 let MOVIE, CLIPS, COURSE, PATH, TIMES, SOUND, stops, tiny, moments, gameScenes, gameKeys,
     gameAudio, gameTips, exampleEN, speakCue, askCue, journey;
+// The page's head lists the player's scripts, so the browser fetches them all at once. They run here, in that order.
+const PARTS=[...document.querySelectorAll('link[data-part]')].map(link=>link.href);
+const ART_FILE=fetch('textbook.svg').then(r=>{if(!r.ok)throw Error('Missing picture');return r.text()});
+ART_FILE.catch(()=>{});
 window.startLiv = async function(opts) {
   if (window === parent || journey) throw Error('Open the lesson from the course');
   journey = opts;
@@ -20,17 +24,15 @@ window.startLiv = async function(opts) {
   }));
   CLIPS[0].src='./short/meet-liv.mp4';
   CLIPS.forEach((clip,i)=>clip.poster='./short/card'+i+'.webp');
-  const art=fetch('textbook.svg').then(r=>{if(!r.ok)throw Error('Missing picture');return r.text()});
-  const scripts=['stage','movie','liv/garden','voice-player','first-words','shorts','steps-props','steps-scenes','tutor','guard','help','steps','schritte/1','schritte/hilfe-1','app'];
   const ready=new Promise((resolve,reject)=>{
     window.addEventListener('error',()=>reject(Error('Player error')),{once:true});
     window.livReady=resolve;
   });
-  document.getElementById('original').innerHTML=await art;
-  await Promise.all([ready,...scripts.map(name=>new Promise((resolve,reject)=>{
+  document.getElementById('original').innerHTML=await ART_FILE;
+  await Promise.all([ready,...PARTS.map(file=>new Promise((resolve,reject)=>{
     const script=document.createElement('script');
     script.async=false;script.onload=resolve;script.onerror=reject;
-    script.src='./'+name+'.js'+location.search;
+    script.src=file;
     document.body.append(script)
   }))]);
 };

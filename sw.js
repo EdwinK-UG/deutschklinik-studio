@@ -13,6 +13,8 @@ const cacheable = response => response.ok &&
   !/(?:^|,)\s*(?:private|no-store)\s*(?:=|,|$)/i.test(response.headers.get('Cache-Control') || '');
 const SCOPE = self.registration.scope;
 const SHELL = 'wb-shell-' + new URL(SCOPE).pathname + '-' + SHELL_RELEASE;
+// The player of the lessons with Liv: scripts, styles, fonts and pictures that were opened once. Every release starts a fresh set.
+const PARTS = 'wb-parts-' + new URL(SCOPE).pathname + '-' + SHELL_RELEASE;
 self.addEventListener('install', event => event.waitUntil((async()=>{
   const cache=await caches.open(SHELL);
   const assets = await Promise.all(SHELL_ASSETS.map(async file => {
@@ -28,7 +30,7 @@ self.addEventListener('activate', event => event.waitUntil((async()=>{
   const prefix='wb-shell-'+new URL(SCOPE).pathname+'-';
   const releases=(await caches.keys()).filter(name=>name.startsWith(prefix));
   for(const name of releases.slice(0,-2))if(name!==SHELL)await caches.delete(name);
-  for(const name of await caches.keys())if(name.startsWith('wb-lessons-'))await caches.delete(name);
+  for(const name of await caches.keys())if(name.startsWith('wb-lessons-')||name.startsWith('wb-parts-'+new URL(SCOPE).pathname+'-')&&name!==PARTS)await caches.delete(name);
   await self.clients.claim();
 })()));
 
@@ -101,6 +103,11 @@ self.addEventListener('fetch', e => {
 
   if (/\/(?:konto\.js|js\/[^/]+\.js|content\/dictionary-english\.json|grammatik\/[^/]+\.js|icon-[^/]+\.png|favicon\.(?:ico|svg)|site\.webmanifest|assets\/brand\/[^/]+\.(?:css|svg))$/.test(u.pathname)) {
     e.respondWith(cacheFirst(e, SHELL));
+    return;
+  }
+
+  if (/\/grammatik\/mit-liv\/.+\.(?:m?js|css|svg|webp|woff2)$/.test(u.pathname) && !req.headers.has('Range')) {
+    e.respondWith(cacheFirst(e, PARTS));
     return;
   }
 

@@ -71,13 +71,15 @@ label{display:block;text-align:left;font-weight:650;font-size:15px}
 /* Phones and tablets: a bar at the bottom, the slide above it, the lesson stays in sight. */
 @media(max-width:1059px){
   .call{left:50%;right:auto;bottom:0;transform:translateX(-50%);width:min(100vw,640px);max-height:100dvh;border-radius:22px 22px 0 0;box-shadow:0 -8px 34px #172d5e2e;padding-bottom:env(safe-area-inset-bottom)}
-  .stage{position:absolute;left:12px;bottom:14px;width:48px;height:48px;border-radius:50%;border:2px solid #cfe6ff}
+  .stage{position:absolute;left:12px;bottom:12px;width:68px;height:68px;border-radius:50%;border:2px solid #cfe6ff}
   .stage svg,.tag{display:none}
-  .call:not(.live) .stage{display:none}
+  .call:not(.live) .stage{bottom:auto;top:12px;left:14px;width:76px;height:76px}
+  .call:not(.live) .meter{min-height:72px;padding-left:92px;font-size:18px;text-align:left}
+  .call:not(.live) h2{display:none}
   .content{padding:12px 14px;gap:10px}
   .live .content{padding:10px 12px}
   .bar{flex-wrap:nowrap;align-items:center;gap:8px;order:9}
-  .live .bar{min-height:52px;padding-left:58px}
+  .live .bar{min-height:68px;padding-left:76px}
   .bar .status{flex:1;text-align:left}
   .live .bar .status{font-size:15px;line-height:1.25}
   .round{width:48px;flex:none;min-height:48px}.round span{display:none}.round svg{width:48px;height:48px}
@@ -92,4 +94,5 @@ label{display:block;text-align:left;font-weight:650;font-size:15px}
 @media(max-width:1059px) and (max-height:430px){
   .slide{flex-direction:row;align-items:center}.framePicture{height:min(46dvh,200px);aspect-ratio:16/9;flex:none}.slideText{flex:1;padding:8px 52px 8px 14px}
 }
-@media(max-width:349px){.stage{display:none}.live .bar{padding-left:0}}
+@media(max-width:349px){.live .stage{display:none}.live .bar{padding-left:0}}
+@media(max-width:1059px) and (max-height:430px){.live .stage{width:48px;height:48px}.live .bar{min-height:52px;padding-left:58px}.call:not(.live) .stage{width:56px;height:56px}.call:not(.live) .meter{min-height:54px;padding-left:72px}}

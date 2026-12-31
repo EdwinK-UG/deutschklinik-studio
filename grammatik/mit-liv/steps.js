@@ -75,15 +75,19 @@ window.LivStep=(()=>{
   // ---- the chapter: seven different places
   function overview(){
     const L=lesson(), p=store(), at=L.clips.findIndex((_,i)=>!p.done[i]);
+    const all=at<0, practised=Object.keys(env.state.practice||{}).length>0, next=env.following;
+    const onward=next?`<button type="button" class="${practised?'primary':'st-pill'}" data-act="following">Chapter ${next.number}: ${env.esc(next.title)}${icon('ArrowRight')}</button>`:'';
     const nextClip=at<0?0:at, begun=Object.keys(p.done).length||Object.values(p.at).some(Boolean);
     env.root.innerHTML=`<div class="st-home">
-      <div class="st-hello"><p class="st-tag">A1 · Chapter ${env.chapter}</p><h1 lang="de">${env.esc(L.title)}</h1><p>${env.esc(L.lead)}</p>
-      <div class="st-begin">${btn('clip:'+nextClip,(at<0?'Play again':begun?'Continue':'Start')+icon('ArrowRight'),'primary')}${LivHelp.button('st-pill')}</div></div>
+      <div class="st-hello"><p class="st-tag">A1 · Chapter ${env.chapter}</p><h1 lang="de">${env.esc(L.title)}</h1><p>${all?(practised?'You know all seven scenes and you have practised them.':'You know all seven scenes. Now use them yourself.'):env.esc(L.lead)}</p>
+      <div class="st-begin">${all?(practised?onward:`<button type="button" class="primary" data-act="packs">Practise${icon('ArrowRight')}</button>`+onward)
+        :btn('clip:'+nextClip,(begun?'Continue':'Start')+icon('ArrowRight'),'primary')}${LivHelp.button('st-pill')}</div></div>
       <div class="st-cards">${L.clips.map((c,i)=>btn('clip:'+i,`<canvas data-art="${c.art}" aria-hidden="true"></canvas>
         <span><strong lang="de">${env.esc(c.de)}</strong><small>${env.esc(c.en)}</small></span>${p.done[i]?`<i class="st-check">${icon('Check')}<span class="st-sr">Done</span></i>`:''}`,'st-card'+(i===nextClip&&at>=0?' st-next':''))).join('')}</div>
-      <div class="st-also"><h2>More practice</h2><div class="st-links">
+      <div class="st-also"><h2>After the scenes</h2><div class="st-links">
         <button type="button" data-act="study:read">${icon('BookOpen')}Read</button><button type="button" data-act="study:listen">${icon('Headphones')}Listen</button>
-        <button type="button" data-act="packs">${icon('PencilLine')}Üben</button><button type="button" data-act="film">${icon(env.more?'Clapperboard':'Film')}The whole film</button>${(env.more||[]).map(([a,n,t])=>`<button type="button" data-act="${a}">${icon(n)}${t}</button>`).join('')}</div></div></div>`;
+        <button type="button" data-act="packs">${icon('PencilLine')}Practise</button></div>
+        <h2>If you want more</h2><div class="st-links"><button type="button" data-act="film">${icon(env.more?'Clapperboard':'Film')}The whole film</button>${(env.more||[]).map(([a,n,t])=>`<button type="button" data-act="${a}">${icon(n)}${t}</button>`).join('')}<button type="button" data-act="contents">${icon('BookOpen')}Grammar page</button></div></div></div>`;
     env.root.querySelectorAll('[data-art]').forEach(cv=>show(cv,shotOf(cv.dataset.art),{still:true,pose:1.35,quiet:true}));
   }
 
