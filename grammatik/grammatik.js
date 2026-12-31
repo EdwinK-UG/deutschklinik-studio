@@ -1557,7 +1557,7 @@ const WERKSTATT = {
     btn: ['grillfest', 'users', 'Frau Huber bleibt dabei'], card: ['Frau Huber bleibt dabei', 'Beim Grillen hat Herr Berger viele gute Ideen, und Frau Huber bleibt bei ihrer Meinung. Dabei siehst du, wie „selbst wenn“ und „auch wenn“ funktionieren. Erklärt auf Englisch, mit Ton. Danach übst du selbst.', [['grillfest', 'Animation starten', 'play']]] },
   // a whole lesson as one film in 3D, drawn in Blender (31 Dec 2026), with its ten rounds below it. Film, pictures, voices and
   // words are the chapter's private recordings (cues "k413-film|…"); fit: the frame is as tall as the lesson
-  413: { uhrwerkstatt: ['grammatik/uhrwerkstatt/index.html?v=1', 'Die Uhrenwerkstatt – als dass und beinahe'], inline: true, audio: true, hero: true, fit: true, langs: ['en'],
+  413: { uhrwerkstatt: ['grammatik/uhrwerkstatt/index.html?v=2', 'Die Uhrenwerkstatt – als dass und beinahe'], inline: true, audio: true, hero: true, fit: true, langs: ['en'],
     btn: ['uhrwerkstatt', 'users', 'Die Uhrenwerkstatt'], card: ['Die Uhrenwerkstatt', 'Opa Sepp bringt Meister Anton eine alte Standuhr, und beinahe geht etwas kaputt. Dabei siehst du, wie „als dass“, „fast“ und „beinahe“ funktionieren. Erklärt auf Englisch, mit Ton. Danach übst du selbst.', [['uhrwerkstatt', 'Animation starten', 'play']]] },
   // the 3D cast (30 Dec 2026): no opening film, the storm's story starts in the scene itself
   414: { dorfwelle: ['grammatik/dorfwelle/index.html?v=1', 'Radio Dorfwelle – Passiv: früher, nur gedacht, berichtet'], inline: true, audio: true, hero: true, langs: ['en'],
