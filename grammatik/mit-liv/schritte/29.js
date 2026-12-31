@@ -36,7 +36,7 @@ window.LivSteps={...window.LivSteps,29:{"title":"Gestern habe ich gelesen","lead
 {"kind":"say","shot":"getrunken","who":"Liv","de":"Trinken, *getrunken.*","en":"To drink, drunk.","au":["e13",6.75,8.3],"with":"*i* turns into *u*. English does it too: drink, drunk!"},
 {"kind":"say","shot":"bezahlt","who":"Liv","de":"Ich habe *bezahlt.*","en":"I paid.","au":["e14",15.98,17.02],"with":"*Be-* sticks on, so there’s no *ge-*."},
 {"kind":"say","shot":"verstanden","who":"Liv","de":"Ich habe *verstanden.*","en":"I understood.","au":["e14",17.57,18.73],"with":"*Ver-* also comes without *ge-*. Very useful!"},
-{"kind":"ear","q":"Listen. Eating or drinking?","au":["r06",3.39,4.15],"opts":["pizza","getrunken"],"right":0,"say":"getrunken","fb":{"1":"That’s *gegessen*."}},
+{"kind":"ear","q":"Listen. Eating or drinking?","au":["r06",3.39,4.15],"opts":["getrunken","pizza"],"right":0,"say":"getrunken","fb":{"1":"That’s *gegessen*."}},
 {"kind":"gap","shot":"pizza","who":"Max","de":"Gestern habe ich Pizza ___.","opts":["essen","gegessen","geesst"],"right":"gegessen","en":"Yesterday I ate pizza.","au":["mx04",0.26,1.97],"fb":{"geesst":"*Essen* is one of the special ones: *gegessen*.","essen":"*Essen* is the plain verb. After *habe*: *gegessen*."}},
 {"kind":"gap","shot":"bezahlt","who":"Liv","de":"Ich habe ___.","opts":["bezahlt","gebezahlt"],"right":"bezahlt","en":"I paid.","au":["e14",15.98,17.02],"fb":{"gebezahlt":"With *be-* there’s no room for *ge-*: *bezahlt*."}},
 {"kind":"keep","rows":[["Lesen,","gelesen.","",["e13",3.07,4.55]],["Essen,","gegessen.","",["e13",4.95,6.3]],["Trinken,","getrunken.","",["e13",6.75,8.3]],["Ich habe","bezahlt.","",["e14",15.98,17.02]]],"rule":"Learn these in pairs, like a rhyme."}]},

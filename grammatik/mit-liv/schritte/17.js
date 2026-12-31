@@ -49,7 +49,7 @@ window.LivSteps={...window.LivSteps,17:{"title":"Ich rufe ihn an","lead":"The ch
 {"kind":"say","shot":"dir","who":"Liv","de":"Wie geht es *dir?*","en":"How are you?","au":["e17",1.92,2.81],"with":"For a friend: *dir*."},
 {"kind":"say","shot":"singen","who":"Lena","de":"Er hilft *ihnen* beim Singen.","en":"He helps them sing.","au":["l05",0.04,1.47],"with":"*Ihnen* with a small i means them."},
 {"kind":"say","shot":"danke2","who":"Liv","de":"Mir geht es *gut.*","en":"I’m fine.","au":["e22",3.29,4.2],"with":"Literally: it goes well to me. That’s why it’s *mir*."},
-{"kind":"ear","q":"Listen. Polite or to a friend?","au":["e17",1.92,2.81],"opts":["dir","ihnen"],"right":1,"say":"Wie geht es dir?","fb":{"0":"That’s polite: *Wie geht es Ihnen?*"}},
+{"kind":"ear","q":"Listen. Polite or to a friend?","au":["e17",1.92,2.81],"opts":["ihnen","dir"],"right":1,"say":"Wie geht es dir?","fb":{"0":"That’s polite: *Wie geht es Ihnen?*"}},
 {"kind":"gap","shot":"ihnen","who":"Anton","de":"Wie geht es ___, Frau Huber?","opts":["Ihnen","dir","Sie"],"right":"Ihnen","en":"How are you, Frau Huber?","au":["a07",0.02,1.37],"fb":{"dir":"*Dir* is for friends. Anton is polite.","Sie":"*Sie* turns into *Ihnen* here, just as *du* turns into *dir*."}},
 {"kind":"gap","shot":"dir","who":"Liv","de":"Wie geht es ___?","opts":["dich","dir"],"right":"dir","en":"How are you?","au":["e17",1.92,2.81],"fb":{"dich":"It goes well *to* you. So *dir*."}},
 {"kind":"you","shot":"danke2","de":"Mir geht es *gut.*","ask":"How are you today? Say it out loud.","en":"I’m fine."},

@@ -13,7 +13,7 @@ window.LivSteps={...window.LivSteps,1:{"title":"Wer ist auf dem Foto?","lead":"Y
 {"de":"Wir machen das Foto.","en":"Me and others","art":"wirfoto","steps":[{"kind":"say","shot":"lenafoto","who":"Lena","de":"*Ich* mache das Foto.","en":"I’ll take the photo.","au":["d0",0,1.49],"with":"*Das Foto* sounds nearly like photo. Lena does it alone."},
 {"kind":"say","shot":"wirfoto","who":"Liv","de":"*Wir* machen das Foto.","en":"We’ll take the photo.","au":["d1",0,1.36],"with":"*Wir* means we. Now there are two! Put an arm around someone."},
 {"kind":"say","shot":"wirhier","who":"Liv","de":"*Wir* sind hier.","en":"We’re here.","au":["d46",1.11,1.96],"with":"*Hier* means here. Jump: we’re here!"},
-{"kind":"ear","q":"Listen. One person or more?","au":["d1",0,1.36],"opts":["lenafoto","wirfoto"],"right":0,"say":"Wir machen das Foto.","fb":{"1":"Lena is alone. She says *ich*."}},
+{"kind":"ear","q":"Listen. One person or more?","au":["d1",0,1.36],"opts":["wirfoto","lenafoto"],"right":0,"say":"Wir machen das Foto.","fb":{"1":"Lena is alone. She says *ich*."}},
 {"kind":"gap","shot":"wirfoto","who":"Liv","de":"___ machen das Foto.","opts":["Wir","Ich","Du"],"right":"Wir","en":"We’ll take the photo.","au":["d1",0,1.36],"fb":{"Ich":"*Ich* is only one person. Look, there are two!","Du":"*Du* is the friend you’re talking to."}},
 {"kind":"build","shot":"wirlernen","who":"Liv","de":"Wir / lernen / Deutsch.","order":[1,0,2],"en":"We’re learning German.","au":["say5",0,1.33],"say":"Wir lernen Deutsch.","fb":"*Wir* first, then what you do."},
 {"kind":"keep","rows":[["","Ich","mache das Foto.",["d0",0,1.49]],["","Wir","machen das Foto.",["d1",0,1.36]]],"rule":"Me alone: *ich*. Me and others: *wir*."}]},

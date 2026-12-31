@@ -53,3 +53,19 @@ test('Sounds are short cuts and every wrong answer has its own hint',()=>{
     }
   }));
 });
+
+test('A listening step accepts the picture of the sentence it plays',()=>{
+  let compared=0;
+  for(let n=1;n<=30;n++){
+    const steps=box.LivSteps[n].clips.flatMap(C=>C.steps),said=steps.filter(s=>s.shot&&s.au&&s.kind!=='ear');
+    for(const s of steps){
+      if(s.kind!=='ear'||!s.opts)continue;
+      const [id,a,b]=s.au;
+      const pictures=said.filter(x=>x.au[0]===id&&Math.min(x.au[2],b)-Math.max(x.au[1],a)>.6*(b-a)).map(x=>x.shot);
+      if(!pictures.some(p=>s.opts.includes(p)))continue;
+      compared++;
+      assert.ok(pictures.includes(s.opts[s.right]),`${n}: „${s.say}“ accepts ${s.opts[s.right]}`);
+    }
+  }
+  assert.ok(compared>=118,'only '+compared+' compared');
+});

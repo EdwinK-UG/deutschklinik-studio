@@ -49,7 +49,7 @@ window.LivSteps={...window.LivSteps,11:{"title":"Nicht müde, kein Koffer","lead
 {"de":"Hier nicht. Da drüben, bitte!","en":"Say no kindly","art":"hiernicht","steps":[{"kind":"say","shot":"hiernicht","who":"Frau Huber","de":"*Hier nicht.*","en":"Not here.","au":["h07",0.62,1.31],"with":"Short, but add a smile."},
 {"kind":"say","shot":"drueben","who":"Frau Huber","de":"*Da drüben,* bitte!","en":"Over there, please!","au":["h07",1.89,2.93],"with":"Say where it’s fine. That makes your no friendly."},
 {"kind":"say","shot":"machenicht","who":"Liv","de":"Das mache ich *nicht.*","en":"I’m not doing that.","au":["e22",8.55,9.61],"with":"Fold your arms and say it."},
-{"kind":"ear","q":"Listen. Here or over there?","au":["h07",1.89,2.93],"opts":["hiernicht","drueben"],"right":0,"say":"Da drüben, bitte!","fb":{"1":"That’s the place where you can’t: *hier nicht*."}},
+{"kind":"ear","q":"Listen. Here or over there?","au":["h07",1.89,2.93],"opts":["drueben","hiernicht"],"right":0,"say":"Da drüben, bitte!","fb":{"1":"That’s the place where you can’t: *hier nicht*."}},
 {"kind":"gap","shot":"machenicht","who":"Liv","de":"Das mache ich ___.","opts":["kein","nicht"],"right":"nicht","en":"I’m not doing that.","au":["e22",8.55,9.61],"fb":{"kein":"*Kein* needs a thing after it. Here nothing follows."}},
 {"kind":"ear","q":"Listen. When will it happen?","au":["e15",2,3.72],"text":["today","never","tomorrow"],"shot":"morgen","right":2,"say":"Nicht heute, morgen!","fb":{"0":"Careful: *nicht heute* means not today.","1":"You’d hear *nie* for never."}},
 {"kind":"keep","rows":[["","nicht","müde",["e03",2.94,3.83]],["","kein","Koffer",["e04",6.11,7]],["geht","nicht","zu",["e20",15,15.9]]],"rule":"With a thing you’d count or have: *kein*. For everything else: *nicht*."}]}]}};
