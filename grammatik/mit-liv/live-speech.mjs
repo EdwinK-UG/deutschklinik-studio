@@ -1,5 +1,5 @@
 import {pictureFor} from "./live-scenes.mjs?v=2";
-import {collectPhrase,openingWait,schedule,micSource,micActivity} from './live-audio.mjs?v=2';
+import {collectPhrase,openingWait,schedule,micSource} from './live-audio.mjs?v=2';
 export function timeLeft(ms){
   const n=Math.max(0,Math.ceil(ms/1000));
   return Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
@@ -293,15 +293,9 @@ export function conversation(host,api,cue,back){
       const s=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
       if(id!==attempt){s.getTracks().forEach(t=>t.stop());return;}
       stream=s;source=ctx.createMediaStreamSource(s);proc=new AudioWorkletNode(ctx,'liv-mic');
-      const detectsSpeech=micActivity();
       proc.port.onmessage=e=>{
         if(!ready||id!==attempt||!stream||conn.bufferedAmount>100000)return;
-        if(detectsSpeech(new Int16Array(e.data),playing.size>0)&&turnGain){
-          const gain=turnGain.gain,now=ctx.currentTime;
-          gain.cancelScheduledValues(now);
-          gain.setTargetAtTime(.18,now,.012);
-          gain.setTargetAtTime(1,now+.25,.045);
-        }
+        // Liv keeps her volume: the microphone also hears her own voice from the speakers.
         if(!api.lessonSounding?.())send({type:'pcm',data:btoa(String.fromCharCode(...new Uint8Array(e.data)))});
       };
       source.connect(proc);proc.connect(ctx.destination);
@@ -341,7 +335,7 @@ export function conversation(host,api,cue,back){
       case 'voiceUsage':
         if(Number.isSafeInteger(d.characters))characters+=d.characters;
         voiceUsage.hidden=false;
-        voiceUsage.textContent='ElevenLabs · '+characters+' characters returned'+(d.fallback?' · Switched to Liv’s hybrid voice':'');
+        voiceUsage.textContent='ElevenLabs · '+characters+' characters returned'+(d.fallback?' · One sentence had no sound':'');
         break;
       case 'testUsage':
         if(live?.comparison && Number.isFinite(d.usd)){
@@ -424,7 +418,8 @@ export function conversation(host,api,cue,back){
     abort=new AbortController();
     live.access(false,AbortSignal.any([abort.signal,AbortSignal.timeout(10000)])).then(state=>{
       if(!alive)return;
-      if(Array.isArray(state.voices))state.voices.forEach((label,i)=>provider.add(new Option('ElevenLabs · '+label,String(i))));
+      if(Array.isArray(state.voices))state.voices.forEach((label,i)=>provider.add(new Option(label,String(i))));
+      if(state.voices?.length)provider.remove(0);
       if(provider.length===1){
         const off=new Option('ElevenLabs · setup needed','');off.disabled=true;provider.add(off);
       }
