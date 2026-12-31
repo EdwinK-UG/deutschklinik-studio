@@ -1,23 +1,8 @@
+import {collectPhrase,openingWait,schedule,micSource} from './live-audio.mjs?v=1';
 export function timeLeft(ms){
   const n=Math.max(0,Math.ceil(ms/1000));
   return Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
 }
-const micSource=`
-class LivMic extends AudioWorkletProcessor {
-  constructor(){super();this.chunk=new Int16Array(1440);this.n=0;}
-  process(inputs){
-    const a=inputs[0]?.[0];
-    if(a)for(const x of a){
-      this.chunk[this.n++]=Math.round(Math.max(-1,Math.min(1,x))*32767);
-      if(this.n===this.chunk.length){
-        this.port.postMessage(this.chunk.buffer,[this.chunk.buffer]);
-        this.chunk=new Int16Array(1440);this.n=0;
-      }
-    }
-    return true;
-  }
-}
-registerProcessor('liv-mic',LivMic);`;
 const reasons={
   ended:'The conversation has ended.',idle:'Liv paused after a quiet minute.',
   busy:'Liv is open on another device. Finish there first.',
@@ -89,7 +74,7 @@ export function conversation(host,api,cue,back){
   const beginMic=button('Talk to Liv',()=>start(true));
   const beginText=button('Type instead',()=>start(false),'soft');
   const mic=button('Mic off',()=>stream?disableMic():startMic(),'microphone');
-  const mute=button('Mute Liv',()=>{muted=!muted;if(volume)volume.gain.value=muted?0:1;mute.textContent=muted?'Unmute Liv':'Mute Liv';mute.setAttribute('aria-pressed',String(muted));},'soft');
+  const mute=button('Mute Liv',()=>{muted=!muted;if(volume)volume.gain.setTargetAtTime(muted?0:1,ctx.currentTime,.004);mute.textContent=muted?'Unmute Liv':'Mute Liv';mute.setAttribute('aria-pressed',String(muted));},'soft');
   const interrupt=button('Stop reply',()=>cut(true),'soft');
   const end=button('End chat',()=>stop(),'hangup');
   const leave=button('×',back,'closeChat');
@@ -114,7 +99,7 @@ export function conversation(host,api,cue,back){
   let conn,ctx,volume,stream,source,proc,worklet=false,micPending=false,timer,abort;
   let next=0,first=null,response=false,talking=false,caption='',nodes=[],activeIndex=-1;
   const playing=new Map();
-  let phrase=null,words=[],cursor=-1;
+  let phrase=null,collect=null,opening=null,turnGain=null,words=[],cursor=-1;
   focusOn(api.example);
   function layout(){
     for(const b of [beginText,beginMic])b.hidden=running||!remaining;
@@ -188,20 +173,50 @@ export function conversation(host,api,cue,back){
   }
   function cut(tell){
     if(tell&&ready&&(response||playing.size||first!==null))send({type:'interrupt',ms:first===null?0:Math.max(0,Math.floor((ctx.currentTime-first)*1000))});
-    for(const x of playing.keys()){x.onended=null;try{x.stop();}catch{}}
+    const now=ctx?.currentTime||0;
+    if(turnGain){
+      turnGain.gain.setValueAtTime(1,now);
+      turnGain.gain.linearRampToValueAtTime(0,now+.008);
+      turnGain=null;
+    }
+    for(const x of playing.keys()){x.onended=null;try{x.stop(now+.009);}catch{}}
+    clearTimeout(opening?.timer);opening=null;collect=null;
     cancelAnimationFrame(frame);mode='';lastWord=-1;api.restore();
     playing.clear();phrase=null;words=[];cursor=-1;first=null;next=0;response=false;talking=false;api.silence();
     if(ready)idle();
   }
+  function playOpening(){
+    if(!opening)return;
+    const {samples,timer}=opening;
+    clearTimeout(timer);opening=null;
+    play(samples);
+  }
   function audio(data){
     const bytes=Uint8Array.from(atob(data),c=>c.charCodeAt(0));
-    const samples=new Int16Array(bytes.buffer);
-    const buf=ctx.createBuffer(1,samples.length,24000),pcm=buf.getChannelData(0);
-    for(let i=0;i<samples.length;i++)pcm[i]=samples[i]/32768;
-    const src=ctx.createBufferSource();src.buffer=buf;src.connect(volume);
-    const at=Math.max(next,ctx.currentTime+.025);
+    const packet=new Int16Array(bytes.buffer);
+    const samples=collect?collect(packet):packet;
+    if(!samples)return;
+    collect=null;
+    const hold=phrase&&first===null ? openingWait(samples.length/24000) : 0;
+    if(hold){
+      opening={samples,timer:setTimeout(playOpening,hold)};
+      return;
+    }
+    play(samples);
+  }
+  function play(samples){
+    // Native realtime comparisons have no phrase headers. Their audio stays
+    // on its continuous 24 kHz clock, with a small initial jitter buffer.
+    const {at,skip}=phrase?
+      schedule(ctx.currentTime,next,first===null,phrase.gap):
+      {at:Math.max(next,ctx.currentTime+(first===null ? .085 : .012)),skip:0};
+    const buf=ctx.createBuffer(1,samples.length-skip,24000),pcm=buf.getChannelData(0);
+    for(let i=0;i<pcm.length;i++)pcm[i]=samples[i+skip]/32768;
+    if(!turnGain){turnGain=ctx.createGain();turnGain.connect(volume);}
+    const src=ctx.createBufferSource();src.buffer=buf;src.connect(turnGain);
     if(first===null)first=at;
     if(phrase){
+      phrase={...phrase,gap:phrase.gap-skip/24,ms:phrase.ms-skip/24};
       const aligned=timedWords(clean,(words.at(-1)?.i??-1)+1,phrase,at);
       for(const w of aligned)if(w.lang==='de')nodes[w.i].classList.add('german');
       words.push(...aligned);phrase=null;
@@ -252,7 +267,9 @@ export function conversation(host,api,cue,back){
     if(ready)remaining=left??Math.max(0,deadline-performance.now());
     ready=running=false;api.afterCall?.();
     send({type:'end'});conn?.close();conn=null;
-    cut(false);disableMic();ctx?.close().catch(()=>{});ctx=null;volume=null;worklet=micPending=false;
+    const previous=ctx;
+    cut(false);disableMic();ctx=null;volume=null;worklet=micPending=false;
+    if(previous)setTimeout(()=>previous.close().catch(()=>{}),30);
     input.value='';caption='';write(reasons[reason]||reasons.offline);note.textContent='Mic off';layout();
   }
   function receive(d){
@@ -272,9 +289,9 @@ export function conversation(host,api,cue,back){
       case 'thinking':note.textContent='Thinking…';break;
       case 'reply':cut(false);response=true;caption='';write('…');note.textContent='Liv is answering';layout();break;
       case 'caption':if(response){caption+=d.text;write(caption);}break;
-      case 'phrase':if(response)phrase=d;break;
+      case 'phrase':if(response){playOpening();phrase=d;collect=collectPhrase(d.ms);}break;
       case 'audio':if(response)audio(d.data);break;
-      case 'done':response=false;idle();break;
+      case 'done':playOpening();response=false;collect=null;phrase=null;idle();break;
       case 'wait':note.textContent=reasons.wait;break;
       case 'private':note.textContent='Please leave out private details.';break;
     }
@@ -286,7 +303,8 @@ export function conversation(host,api,cue,back){
     try{
       api.beforeCall?.();
       usage.hidden=true;
-      ctx=new AudioContext({sampleRate:24000});
+      const hybrid=/^(hybrid|chat|practice)\//.test(choice.value);
+      ctx=new AudioContext(hybrid?{latencyHint:'balanced'}:{sampleRate:24000});
       volume=ctx.createGain();volume.gain.value=muted?0:1;volume.connect(ctx.destination);
       await ctx.resume();if(id!==attempt)return;
       if(withMic)await startMic(true);

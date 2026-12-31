@@ -50,3 +50,55 @@ test('Chapter 1 animates the correct roles on the spoken timeline',async()=>{
   assert.equal(times[0].at,1.1);
   assert.ok(times[4].at<3.8);
 });
+
+test('a delayed packet inside a word cannot break the phrase into separate sounds',async()=>{
+  const {collectPhrase,openingWait,schedule}=await import('../grammatik/mit-liv/live-audio.mjs');
+  const first=collectPhrase(742),piece=new Int16Array(6000).fill(12);
+  assert.equal(first(piece),null);
+  assert.equal(first(piece),null);
+  const pcm=first(new Int16Array(5808).fill(23));
+  assert.equal(pcm.length,17808);
+  assert.equal(pcm[11999],12);
+  assert.equal(pcm[12000],23);
+  assert.throws(()=>collectPhrase(Infinity));
+  assert.throws(()=>collectPhrase(1)(piece));
+  // A short opening followed by a slower explanation, with measured
+  // packet arrival times from a synthetic Chapter 1 call.
+  assert.equal(openingWait(1.6),0);
+  assert.equal(openingWait(.742),600);
+  const opening=schedule(1.717+openingWait(.742)/1000,0,true,0);
+  const next=opening.at+.742;
+  assert.deepEqual(schedule(2.581,next,false,100),{at:next,skip:0});
+  // Under higher jitter, reclaim only known server silence.
+  assert.equal(schedule(next+.3,next,false,100).skip,2400);
+  assert.equal(schedule(next+.3,next,false,0).skip,0);
+});
+
+test('device-rate capture preserves the voice pitch and time, rejecting aliases',async()=>{
+  const {micSource}=await import('../grammatik/mit-liv/live-audio.mjs');
+  const vm=require('node:vm');
+  function record(sampleRate,hz){
+    let Mic;
+    const chunks=[];
+    vm.runInNewContext(micSource,{
+      sampleRate,registerProcessor:(_,m)=>{Mic=m;},
+      AudioWorkletProcessor:class{port={postMessage:buf=>chunks.push(new Int16Array(buf))}}
+    });
+    const mic=new Mic();
+    const count=sampleRate*.3;
+    for(let off=0;off<count;off+=128){
+      const a=Float32Array.from({length:Math.min(count-off,128)},(_,j)=>.5*Math.sin(2*Math.PI*hz*(off+j)/sampleRate));
+      mic.process([[a]]);
+    }
+    assert.equal(chunks.length,5);
+    assert.ok(chunks.every(x=>x.length===1440));
+    return chunks.flatMap(c=>[...c]).slice(1200);
+  }
+  for(const rate of [24000,44100,48000,96000]){
+    const y=record(rate,1000);
+    const crossings=y.filter((v,i)=>v>=0&&y[i-1]<0);
+    assert.ok(Math.abs(crossings.length-250)<=1);
+    assert.ok(Math.max(...y)>15500);
+    if(rate!==24000)assert.ok(Math.max(...record(rate,18000))<100);
+  }
+});

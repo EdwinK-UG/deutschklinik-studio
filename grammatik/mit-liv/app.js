@@ -384,7 +384,7 @@ window.livReady();
 // Only the Chapter 1 adult test link loads live voice. The lesson and all
 // course checks are independent of the optional call service.
 if(parent!==window && new URLSearchParams(parent.location.search).get('liv')==='call'){
-  import('./live-call.mjs?v=1').then(({install})=>{
+  import('./live-call.mjs?v=2').then(({install})=>{
     const {supabaseUrl,supabaseKey}=parent.APP_CONFIG;
     callPanel=install({supabaseUrl,supabaseKey});
   }).catch(()=>toast('Voice chat could not load. Reload the chapter to try again.'));

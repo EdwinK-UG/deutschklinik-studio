@@ -2325,7 +2325,7 @@ async function openLiv(n=1) {
     frame.title = livTitle(n,en());
     frame.allow = n<=2 ? 'fullscreen; autoplay; microphone' : 'fullscreen; autoplay';
     frame.referrerPolicy = 'no-referrer';
-    frame.src = 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=3' : 'verbs.html?v=4');
+    frame.src = 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=4' : 'verbs.html?v=4');
     frame.style.visibility='hidden';
     frame.onload = async () => {
       if (!active()) return;

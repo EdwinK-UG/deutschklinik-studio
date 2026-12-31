@@ -1,5 +1,5 @@
 import {liveTransport} from './live-transport.mjs';
-import {conversation} from './live-speech.mjs';
+import {conversation} from './live-speech.mjs?v=2';
 
 // Only authored lesson content. Exclude personalised greetings, answer fields,
 // grades and the user's profile from Liv's context.
