@@ -1,4 +1,4 @@
-import {pictureFor} from "./live-scenes.mjs?v=2";
+import {pictureFor} from "./live-scenes.mjs?v=3";
 import {collectPhrase,openingWait,schedule,micSource} from './live-audio.mjs?v=2';
 export function timeLeft(ms){
   const n=Math.max(0,Math.ceil(ms/1000));
@@ -249,7 +249,8 @@ export function conversation(host,api,cue,back){
     const samples=collect?collect(packet):packet;
     if(!samples)return;
     collect=null;
-    const hold=phrase&&first===null ? openingWait(samples.length/24000,Number.isInteger(phrase.pace)) : 0;
+    // The rest of this sentence is already on its way: no need to wait for it.
+    const hold=phrase&&first===null&&!phrase.flow ? openingWait(samples.length/24000,Number.isInteger(phrase.pace)) : 0;
     if(hold){
       opening={samples,timer:setTimeout(playOpening,hold)};
       return;

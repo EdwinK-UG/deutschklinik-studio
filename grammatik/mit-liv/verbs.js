@@ -574,8 +574,12 @@ function helpTask() {
     return {...at,kind:kind==='fill'?'type':'select',answers,line:answerText(ctx),sentence:item.replace(gap,'___'),choices:groups.length===1?groups[0]:null};
   }
   if (kind==='order') return {...at,kind:'build',answers:item.ok,line:item.ok[0],choices:item.tiles};
-  if (kind==='match') return {...at,kind,answers:[item.r],line:item.r};
-  if (kind==='cases') return {...at,kind,answers:Array.from(item.matchAll(/\{([nda]):/g),m=>caseNames[m[1]]),line:item.replace(/\{[nda]:([^}]*)\}/g,'$1')};
+  // pool and pairs only keep the made-up example away from this page's own questions and answers (help.js).
+  if (kind==='match') return {...at,kind,answers:[item.r],line:item.r,pool:ctx.pack.items.flatMap(it=>[it.l,it.r])};
+  if (kind==='cases') {
+    const text=item.replace(/\{[nda]:([^}]*)\}/g,'$1'), pairs=Array.from(item.matchAll(/\{([nda]):([^}]*)\}/g),m=>[m[2],caseNames[m[1]]]);
+    return {...at,kind,answers:pairs.map(p=>p.join(' ')),pairs,line:'',sentence:text,pool:[text]};
+  }
   if (kind==='select') return {...at,kind,how:'More than one answer can fit. Look at each one, then tap all that are right.',answers:item.ok,choices:item.options};
   return {...at,kind:'type',answers:item.ok,line:answerText(ctx),sentence:((item.pre||'')+' ___'+(item.end||'')).trim()};
 }

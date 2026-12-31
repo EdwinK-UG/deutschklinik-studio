@@ -29,6 +29,8 @@ div.lh-pic{border-radius:18px;overflow:hidden}
 .lh-q{font-size:18px;font-weight:680;margin-bottom:6px!important}
 .lh-de{font:680 clamp(25px,4.4vw,32px)/1.24 var(--serif);letter-spacing:-.015em;overflow-wrap:anywhere}
 .lh-de mark{background:none;color:var(--blue)}
+/* Two marked groups side by side must not look like one. */
+.lh-groups .lh-de mark{padding:.02em .22em .06em;border-radius:.24em;background:#e6edff;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .lh-gap{display:inline-block;min-width:2.4em;border-bottom:4px solid #b9c6e6;line-height:1}
 .lh-ear{display:inline-grid;place-items:center;width:44px;height:44px;margin:-8px 0 -8px 4px;border-radius:50%;color:#2446b4;vertical-align:middle}
 .lh-ear .ic{width:22px}.lh-ear:hover,.lh-ear.lh-on{background:var(--mist)}
@@ -66,4 +68,14 @@ div.lh-pic{border-radius:18px;overflow:hidden}
   .lh-go .primary{padding-left:18px;padding-right:18px}
   .st-top .lh-open{font-size:15px}
   .lr-lead span{display:none}.lr-lead button{white-space:nowrap}
+}
+/* A tablet held sideways: picture and words side by side, so that the choices and the next step stay in sight. */
+@media(min-width:760px) and (max-height:760px){
+  #livBoard{width:min(94vw,940px)}
+  .lh-head{padding-top:10px;padding-bottom:4px}.lh-body{padding-bottom:0}
+  .lh-card:has(.lh-pic){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:center}
+  .lh-words{padding-top:0}.lh-de{font-size:27px}
+  .lh-go{position:sticky;bottom:0;background:linear-gradient(#fff0,#fff 20%);padding:12px 0 14px;margin-top:4px}
+  .lh-ask{margin-top:4px;padding-bottom:18px}
+  .lh-table button{font-size:18px;padding:7px 14px}
 }

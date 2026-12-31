@@ -6,7 +6,7 @@ const box=vm.createContext({console,matchMedia:()=>({matches:false}),Image:class
 box.window=box;
 const run=f=>vm.runInContext(fs.readFileSync(path.join(dir,f),'utf8'),box);
 run('steps-props.js');run('steps-scenes.js');vm.runInContext('window.LivStage=LivStage',box);
-for(const f of ['tutor.js','guard.js','help.js','readings.js','schritte/hilfe-1.js'])run(f);
+for(const f of ['tutor.js','guard.js','help.js','readings.js','schritte/hilfe-1.js','schritte/hilfe-mehr.js'])run(f);
 for(let n=1;n<=30;n++){run('schritte/'+n+'.js');if(n>2)run('readings/'+n+'.js')}
 const H=box.LivHelp,G=box.LivGuard,bare=s=>s.replace(/<[^>]*>|\*/g,'').replace(/ \/ /g,' ').trim();
 const plain=x=>JSON.parse(JSON.stringify(x??null));
@@ -105,4 +105,25 @@ test('A tutor sees the exercise without its solution, and its boards leave the s
   assert.equal(box.LivTutor.leaks('Er wackelt.'),true);
   H.from(()=>({...open,solved:true}));
   assert.equal(box.LivTutor.leaks('Er wackelt.'),false);
+});
+
+test('Matching and case exercises get an example with a picture, and never one of their own lines',()=>{
+  const open=n=>H.setup({chapter:n,esc:s=>s,icon:()=>'',lines:{}}), {examples,beats,secret}=H.test;
+  const pack=(n,rows)=>rows.map(([,r])=>({chapter:n,kind:'match',name:n+': '+r,answers:[r],line:r,pool:rows.flat()}));
+  const sets={2:[['Wie heißt dein Hund?','Er heißt Bello.'],['Kocht ihr?','Ja, wir kochen.']],5:[['Wann kommt ihr?','Am Montag.'],['Wo ist Opa?','Im Garten.']],6:[['Hast du Zeit?','Nein, heute nicht.'],['Kommst du nicht?','Doch, gleich.']],
+    12:[['Damit gehst du in den Regen.','der Regenschirm']],16:[['Welcher Tisch?','Dieser.'],['Welche Lampe?','Diese.'],['Welches Bett?','Dieses.'],['Mit welcher Katze?','Mit Minka.']],17:[['Siehst du Lena?','Ja, ich sehe sie.'],['Rufst du mich an?','Ja, ich rufe dich an.']],20:[['Ein Ball, durchgestrichen','Hier darf man nicht Ball spielen.']]};
+  for(const n in sets){open(+n);for(const t of pack(+n,sets[n])){
+    assert.ok(check(t),t.name+': no example');
+    for(const e of examples(t)){assert.ok(!t.pool.some(x=>bare(x)===bare(e.de)),t.name+' shows a question of the same page');assert.ok(e.opts.includes(e.answer),e.id);assert.equal(beats(t,e).length,3)}
+  }}
+  open(5);assert.deepEqual(plain(examples({chapter:5,kind:'match',answers:['Im Garten.'],line:'Im Garten.',pool:['Wann kommt ihr?','Am Montag.']}).map(e=>e.id)),['wo']);
+  assert.ok(examples({chapter:5,kind:'match',answers:['Im Garten.'],pool:[]}).every(e=>e.shot&&e.au),'the lesson lends its picture and its sound');
+  for(const n of [13,14,17]){open(n);
+    const t={chapter:n,kind:'cases',name:n+': cases',answers:['Mia Nominativ','den Ball Akkusativ'],pairs:[['Mia','Nominativ'],['den Ball','Akkusativ']],line:'',sentence:'Mia sucht den Ball.',pool:['Mia sucht den Ball.']};
+    assert.equal(check(t),2);
+    for(const e of examples(t)){assert.equal(e.parts.length,e.de.match(/\*[^*]+\*/g).length,e.id);assert.equal(beats(t,e).at(-1).table.length,e.parts.length)}
+    assert.ok(examples({...t,pairs:[['Lena','Nominativ'],['Opa','Nominativ'],['Anton','Nominativ'],['der Maler','Nominativ']]}).length<2);
+    const hidden=secret(t);
+    for(const [x,want] of [['Mia is the Nominativ.',true],['Den Ball is the accusative here.',true],['Is Mia Nominativ or Akkusativ?',false],['Look at den Ball. Is something done to it?',false],['The Nominativ is who does something.',false],['Mia sucht den Ball.',false]])assert.equal(G.leaks(x,hidden),want,x);
+  }
 });

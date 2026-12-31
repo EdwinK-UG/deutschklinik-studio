@@ -29,7 +29,7 @@ A picture is one line: `place+weather | person movement@x | thing@x,y,height | !
 
 - **How does this work?** says what to do and shows a made-up example of the same kind. The example never uses the learner's own answer.
 - **Explain it with pictures** shows the scene of the lesson that practises the same thing. **All scenes** opens any part of the chapter. **Look up** finds a word in the lesson.
-- Chapter 1 has its own examples in `schritte/hilfe-1.js`. The other chapters take theirs from another scene of the same lesson. Matching and case-marking exercises have the instructions but no example yet.
+- Chapter 1 has its own examples in `schritte/hilfe-1.js`. The other chapters take theirs from another scene of the same lesson. Matching and case-marking exercises have theirs in `schritte/hilfe-mehr.js`: they name a sentence of the lesson and borrow its picture and its sound. An example that repeats a question, an answer or a marked group of the open exercise is left out.
 - An example: `{id, form, sort, de, en, au, shot, opts, clue, why}`. `*word*` is the missing word. `au` names a recording by its id and plays it whole. `in` says who is talking when the exercise shows that in brackets. `sort(line, right)` finds out from the sentence itself what an exercise teaches.
 - `guard.js` decides whether a text gives the answer away. `tests/a1-help.test.cjs` checks every step exercise of every chapter, and that the help follows a lesson that was changed.
 

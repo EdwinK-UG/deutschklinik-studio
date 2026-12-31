@@ -5,10 +5,16 @@
   const places=(all,part)=>part.length?all.flatMap((_,i)=>part.every((w,k)=>all[i+k]===w)?[i]:[]):[];
   const POINTERS=new Set(('answer answers correct right choose pick tap take select type write fill put gap blank goes belongs fits solution need '+
     'antwort lösung richtig richtige wähle nimm tippe schreib lücke passt').split(' '));
+  const CASES=[['nominativ','nominative','subject','subjekt'],['akkusativ','accusative'],['dativ','dative']];
   const LIST=/\p{L}+(?:, \p{L}+)+,? (?:or|oder) \p{L}+/gu;
   function leaks(text,secret){
     if(!secret)return false;
     const all=words(text);
+    // Marked words and their case: the pair is the answer, not the name of a case. Naming two cases asks, it does not tell.
+    for(const part of secret.pairs?String(text).split(/(?<=[.!?;])\s+/):[]){
+      const said=words(part),named=CASES.filter(c=>c.some(x=>said.includes(x)));
+      if(named.length===1&&secret.pairs.some(([w,name])=>named[0].includes(name.toLowerCase())&&places(said,words(w)).length))return true;
+    }
     if((secret.sentences||[]).some(s=>words(s).length>1&&places(all,words(s)).length))return true;
     // naming every choice ("er, sie or es") gives nothing away
     const rest=words(String(text).replace(/\*/g,'').replace(LIST,' … '));
