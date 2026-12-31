@@ -1,6 +1,6 @@
 import {liveTransport} from './live-transport.mjs?v=2';
-import {directTransport} from './live-direct.mjs?v=1';
-import {conversation} from './live-speech.mjs?v=9';
+import {directTransport,redeemCode} from './live-direct.mjs?v=2';
+import {conversation} from './live-speech.mjs?v=10';
 import {teachingBoard} from './live-board.mjs?v=4';
 import {filmContext,buildLesson} from './live-scenes.mjs?v=3';
 import {screenOf,lessonIndex} from './live-context.mjs?v=1';
@@ -54,7 +54,9 @@ export function install(config){
   const body=el('div',null,'content');
   shell.append(picture,body);panel.append(style,launch,shell);
   document.body.append(host);
-  let channel,chat,actor,loading,connected=false,code='',attempt=0,example='';
+  // Online the learner's own account opens the call. On the owner's Mac it is still the private test code.
+  const online=!!config.livUrl,account=config.account;
+  let channel,chat,actor,loading,connected=false,waiting=false,code='',attempt=0,example='';
   const current=()=>view==='first'&&$('field')&&live?live:actor;
   const mark=(word='')=>{
     root.querySelectorAll('.modelLine .syllable').forEach(n=>{
@@ -118,9 +120,36 @@ export function install(config){
         actor=rig;actor.act('wave',null,'');refresh();
       }).catch(()=>{picture.hidden=true});
     }
-    if(code)activate(code);
+    if(online||code)activate(code);
     else unlock();
     refresh();
+  }
+  function heading(...rest){
+    const top=el('div',null,'meter');
+    const close=makeButton('×',collapse,'closeChat');close.setAttribute('aria-label','Close');
+    top.append(el('strong','Ask Liv · AI'),close);
+    body.replaceChildren(top,el('h2','Talk to Liv'),...rest);
+  }
+  // After signing in, or after a code was accepted elsewhere on the site, the panel goes on by itself.
+  function signIn(message='Sign in to talk to Liv. Your lessons stay free without it.'){
+    waiting=true;
+    heading(el('p',message,'status'),makeButton('Sign in',()=>account.open()));
+  }
+  function needsCode(message=''){
+    waiting=true;
+    const form=el('form',null,'unlock');
+    const label=el('label','Your code');label.htmlFor='livcode';
+    const input=el('input');input.id='livcode';input.required=true;input.maxLength=20;input.placeholder='LIV-XXXX-XXXX';
+    input.autocomplete='off';input.spellcheck=false;input.autocapitalize='characters';
+    const button=el('button','Continue');button.type='submit';
+    const status=el('p',message,'status');status.setAttribute('role','status');
+    form.append(label,input,button,status);
+    form.onsubmit=async e=>{
+      e.preventDefault();button.disabled=true;status.textContent='Checking…';
+      try{await redeemCode(account,config.workerUrl,input.value.trim());if(form.isConnected)activate('')}
+      catch(e){status.textContent=e.message;button.disabled=false}
+    };
+    heading(el('p','You need a code to talk to Liv for now.','status'),form);
   }
   function unlock(message=''){
     body.replaceChildren();
@@ -139,11 +168,12 @@ export function install(config){
     body.append(top,el('h2','Talk to Liv'),form,el('p','For the invited adult tester only. Your microphone stays off until you choose to speak.','privacy'));
   }
   async function activate(value){
-    const id=++attempt;
+    const id=++attempt;waiting=false;
+    if(online&&!account?.user())return signIn();
     body.replaceChildren(el('p','Connecting to Liv…','status'),makeButton('Cancel',collapse,'soft'));
     let pending;
     try{
-      pending=await (config.livUrl?directTransport(value,config.livUrl):liveTransport(value,config));
+      pending=await (online?directTransport(account,config.livUrl):liveTransport(value,config));
       const state=await pending.access(false);
       if(attempt!==id){pending.close();return}
       code=value;channel=pending;body.replaceChildren();
@@ -157,6 +187,11 @@ export function install(config){
       pending?.close();
       if(attempt!==id)return;
       code='';
+      if(online){
+        if(e.message==='signin')return signIn('Please sign in again.');
+        if(e.message==='restricted')return needsCode();
+        return heading(el('p',e.message==='confirm'?'Confirm your account first. The link is in your e-mail.':'Liv could not connect. Your lesson works without her.','status'),makeButton('Try again',()=>activate('')));
+      }
       unlock(e.message==='code'||e.message==='restricted'?'Check the test code. Never enter an API key.':'Liv could not connect. Check the invitation or try again in a moment.');
     }
   }
@@ -194,6 +229,14 @@ export function install(config){
   });
   document.addEventListener('visibilitychange',()=>{if(document.hidden)chat?.hide()});
   window.addEventListener('pagehide',collapse);
+  if(online){
+    const again=()=>{if(waiting&&!shell.hidden)activate('')};
+    const out=()=>{if(!shell.hidden)collapse()};
+    const site=window.parent;
+    for(const [name,act] of [['acct:in',again],['speak:access',again],['acct:out',out]]){
+      site.addEventListener(name,act);window.addEventListener('pagehide',()=>site.removeEventListener(name,act),{once:true});
+    }
+  }
   document.addEventListener('keydown',e=>{
     if(e.composedPath().includes(host)&&e.key!=='Escape')e.stopPropagation();
   },true);
