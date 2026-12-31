@@ -7,8 +7,9 @@ const source = grammar.slice(grammar.indexOf("const PKEY = 'gd_place'"), grammar
 
 function fixture() {
   const memory = new Map(), calls = [], timers = [];
-  let user = null; const servers = new Map(); let now = Date.parse("2026-11-25T10:00:00Z");
+  let user = null, english = false; const servers = new Map(); let now = Date.parse("2026-11-25T10:00:00Z");
   const context = {
+    en: () => english,
     Date: class extends Date { static now() { return now; } },
     setTimeout: (fn) => (timers.push(fn), timers.length), clearTimeout() {},
     localStorage: { getItem: (k) => memory.get(k) ?? null, setItem: (k, v) => memory.set(k, v) },
@@ -31,6 +32,7 @@ function fixture() {
   context.acct = () => user;
   vm.runInNewContext(source + "\nthis.t={notePlace,place,placeCard,pushPlace,pullPlace,placeLocal}", context);
   return { ...context.t, calls, timers, memory,
+    speakEnglish: () => (english = true),
     signIn: (id) => (user = { id }), signOut: () => (user = null),
     later: (ms) => (now += ms), setServer: (p, at) => servers.set(user.id, { place: p, at: new Date(at).toISOString() }), server: () => servers.get(user.id),
     flush: async () => { const t = timers.splice(0); for (const f of t) await f(); } };
@@ -44,6 +46,8 @@ test("the place follows the learner and the card says where to continue", async 
   assert.equal(f.place().part, "ue-b");
   const card = f.placeCard("g");
   assert.match(card, /href="#\/g\/12\/ue-b"/); assert.match(card, /Weitermachen/); assert.match(card, /Kapitel 12: Perfekt/); assert.match(card, /Übung 2 · Mit sein/);
+  f.speakEnglish();                                         // the card speaks the language of the menus
+  assert.match(f.placeCard("g"), /Continue<.*Chapter 12: Perfekt/s);
   assert.equal(f.placeCard("v"), "");                       // a grammar place isn't shown in Wortschatz
   assert.equal(f.calls.length, 0);                          // guests stay on the device
 });
