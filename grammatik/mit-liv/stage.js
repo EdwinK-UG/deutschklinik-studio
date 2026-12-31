@@ -428,6 +428,17 @@ return {
  pause(){if(active){time=(performance.now()-stamp)/1e3;active=false}},
  resume(){if(!active){active=true;stamp=performance.now()-time*1e3}},
  react(ok,id){if(id){scene.id=id;stamp=performance.now()}reply={good:ok,at:performance.now()}},
+ // Paint a paused teaching example without taking over the movie canvas.
+ still(canvas,id,t,words){
+  const paint=()=>{
+   const oldCanvas=cv,oldContext=c;
+   try{cv=canvas;c=canvas.getContext('2d');draw(id,t,null,words,true)}
+   finally{cv=oldCanvas;c=oldContext}
+  };
+  paint();
+  const pending=[...images.values()].filter(a=>!a.complete);
+  if(pending.length)Promise.allSettled(pending.map(a=>a.decode())).then(()=>{if(canvas.isConnected)paint()});
+ },
  movie(id,t,words){draw(id,t,null,words,true)},
  get clock(){return time}
 }

@@ -1,3 +1,4 @@
+import {pictureFor} from "./live-scenes.mjs?v=1";
 import {collectPhrase,openingWait,schedule,micSource} from './live-audio.mjs?v=1';
 export function timeLeft(ms){
   const n=Math.max(0,Math.ceil(ms/1000));
@@ -86,6 +87,13 @@ export function conversation(host,api,cue,back){
   const usage=el('small','');usage.className='apiUsage';usage.hidden=true;
   const topic=el('p','');topic.className='topic';
   let example='';
+  let reply=0,pictures=[];
+  function explainView(keys,stop){
+    if(!ready)return;
+    if(stop)cut(true);
+    const board=keys?'Visible board, left to right: '+keys+'. ':'';
+    send({type:'focus',example:(board+example).slice(0,235)});
+  }
   function focusOn(value){
     const next=(value||'Chapter 1 · Personal pronouns').slice(0,235);
     if(next===example)return;
@@ -128,6 +136,9 @@ export function conversation(host,api,cue,back){
   function direct(){
     if(!ctx||!talking)return;
     const t=ctx.currentTime;
+    while(pictures.length&&pictures[0].at<=t){
+      const event=pictures.shift();api.present?.(event.key,reply);
+    }
     if(t>=first&&nodes.length){
       while(cursor+1<words.length&&words[cursor+1].at<=t)cursor++;
       const i=words.length?(words[cursor]?.i??0):
@@ -180,7 +191,7 @@ export function conversation(host,api,cue,back){
       turnGain=null;
     }
     for(const x of playing.keys()){x.onended=null;try{x.stop(now+.009);}catch{}}
-    clearTimeout(opening?.timer);opening=null;collect=null;
+    clearTimeout(opening?.timer);opening=null;collect=null;pictures=[];
     cancelAnimationFrame(frame);mode='';lastWord=-1;api.restore();
     playing.clear();phrase=null;words=[];cursor=-1;first=null;next=0;response=false;talking=false;api.silence();
     if(ready)idle();
@@ -217,6 +228,7 @@ export function conversation(host,api,cue,back){
     if(first===null)first=at;
     if(phrase){
       phrase={...phrase,gap:phrase.gap-skip/24,ms:phrase.ms-skip/24};
+      const key=pictureFor(phrase);if(key)pictures.push({key,at:at+phrase.gap/1000});
       const aligned=timedWords(clean,(words.at(-1)?.i??-1)+1,phrase,at);
       for(const w of aligned)if(w.lang==='de')nodes[w.i].classList.add('german');
       words.push(...aligned);phrase=null;
@@ -287,7 +299,7 @@ export function conversation(host,api,cue,back){
         }
         break;
       case 'thinking':note.textContent='Thinking…';break;
-      case 'reply':cut(false);response=true;caption='';write('…');note.textContent='Liv is answering';layout();break;
+      case 'reply':cut(false);reply++;response=true;caption='';write('…');note.textContent='Liv is answering';layout();break;
       case 'caption':if(response){caption+=d.text;write(caption);}break;
       case 'phrase':if(response){playOpening();phrase=d;collect=collectPhrase(d.ms);}break;
       case 'audio':if(response)audio(d.data);break;
@@ -339,5 +351,5 @@ export function conversation(host,api,cue,back){
   }else{
     write('Live chat is offline.');note.textContent='You can keep learning for free.';disclaimer.hidden=true;
   }
-  return {hide,focusOn,end:()=>stop(),dispose(){alive=false;stop();api.restore();abort?.abort();window.removeEventListener('pagehide',hide);}};
+  return {hide,focusOn,explainView,end:()=>stop(),dispose(){alive=false;stop();api.restore();abort?.abort();window.removeEventListener('pagehide',hide);}};
 }

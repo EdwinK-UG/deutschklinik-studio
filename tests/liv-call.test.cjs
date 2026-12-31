@@ -102,3 +102,33 @@ test('device-rate capture preserves the voice pitch and time, rejecting aliases'
     if(rate!==24000)assert.ok(Math.max(...record(rate,18000))<100);
   }
 });
+
+test('the tutor resolves examples only to real Chapter 1 shots',async()=>{
+ const {scenes,pictureFor,isScene}=await import('../grammatik/mit-liv/live-scenes.mjs');
+ const movie=require('node:fs').readFileSync('grammatik/mit-liv/movie.js','utf8').split('const lineById')[0];
+ const shots=require('node:vm').runInNewContext(movie+';shots;');
+ for(const [id,[clip,cue,n]] of Object.entries(scenes)){
+   if(clip)assert.ok(shots[cue]?.[n]?.[1],id);
+   else assert.ok(cue>0&&cue<60);
+ }
+ const shot=text=>pictureFor({lang:'de',text});
+ assert.equal(shot('Du kommst!'),'du');
+ assert.equal(shot('Ihr kommt.'),'ihr');
+ assert.equal(shot('Wie heißen sie?'),'names');
+ assert.equal(shot('Wie heißen Sie?'),'name');
+ assert.equal(shot('das Mädchen'),'girl');
+ assert.equal(shot('Sie lacht.'),'mia');
+ assert.equal(shot('wir spielen'),'team');
+ assert.equal(shot('sie'),undefined);
+ assert.equal(pictureFor({lang:'en',text:'chair',board:'https://example.com'}),undefined);
+ assert.equal(isScene('__proto__'),false);
+ assert.equal(pictureFor({lang:'de',text:'sie',board:'she'}),'she');
+});
+test('the paused film supplies the current shot, even with subtitles off',async()=>{
+ const {filmContext}=await import('../grammatik/mit-liv/live-scenes.mjs');
+ const lines=[{start:1,end:15,id:'e05',caps:[[0,'one'],[3,'several'],[8,'future']]}];
+ const shots={e05:[[0,'du','du kommst'],[3,'ihr','ihr kommt']]};
+ const txt=filmContext({clip:1,frames:lines,t:4.5},[{}, {title:'Calling friends'}],shots,[]);
+ assert.match(txt,/Clip 1 • Calling friends.*ihr kommt.*several.*one/);
+ assert.doesNotMatch(txt,/future/);
+});

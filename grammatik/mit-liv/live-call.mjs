@@ -1,5 +1,7 @@
 import {liveTransport} from './live-transport.mjs';
-import {conversation} from './live-speech.mjs?v=2';
+import {conversation} from './live-speech.mjs?v=3';
+import {teachingBoard} from './live-board.mjs?v=1';
+import {filmContext} from './live-scenes.mjs?v=1';
 
 // Only authored lesson content. Exclude personalised greetings, answer fields,
 // grades and the user's profile from Liv's context.
@@ -11,10 +13,7 @@ function lessonExample(){
     const item=i<8?(i===3&&s.tired?PATH.feel:PATH.welcome[i]):null;
     return item?item[0].replace('@','…'):currentIntro().de;
   }
-  if(view==='cinema'){
-    const caption=root.querySelector('#cc:not([hidden]) span')?.textContent.trim();
-    return caption || (s.part?CLIPS[s.part].line:'Hallo! · Liv and Minka. Ich, du and wir.');
-  }
+  if((view==='film'||view==='cinema')&&video)return filmContext(video,CLIPS,shots,frames);
   if(view==='reader')return root.querySelector('.lr-active span,.lr-passage .lr-line span')?.textContent || 'Chapter 1 · Reading';
   if(view==='speaking'||view==='examples'||view==='review')
     return root.querySelector('#roleWords,.sentence[lang=de],.sentence')?.textContent.trim() || 'Chapter 1 · Personal pronouns';
@@ -38,7 +37,7 @@ export function install(config){
   const host=el('aside');
   host.setAttribute('aria-label','Ask Liv');
   const panel=host.attachShadow({mode:'open'});
-  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=1';
+  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=2';
   const launch=makeButton('Talk to Liv',show,'launch');
   const shell=el('section',null,'call');
   const picture=el('div',null,'stage');
@@ -68,14 +67,19 @@ export function install(config){
     pauseExamples();stopSequence();pauseMenu();
     root.querySelectorAll('.syllable.lit').forEach(n=>n.classList.remove('lit'));
   }
+  const board=teachingBoard(shell,el,makeButton,(keys,stop)=>chat?.explainView(keys,stop));
   const api={
+    present(id,reply){
+      if(view==='first'&&['solo','friend','team'].includes(id))return;
+      board.present(id,reply);
+    },
     el,makeButton,mouthAt:Garden.mouthAt,restore,
     silence:()=>current()?.stop(),wake:ms=>current()?.wake(ms),
     beforeCall(){
       pause();connected=true;
       if(view==='cinema'||view==='film'||view==='reader')chat.focusOn(lessonExample());
     },
-    afterCall(){connected=false},
+    afterCall(){connected=false;board.hide()},
     speaking:draw=>current()?.act('explain',draw,current()===live?latest?.mode||'':''),
     demonstrate(mode,word,draw,changed){
       mark(word);
@@ -87,7 +91,7 @@ export function install(config){
     }
   };
   function collapse(){
-    ++attempt;
+    board.hide();++attempt;
     chat?.dispose();chat=null;connected=false;
     channel?.close();channel=null;
     body.replaceChildren();shell.hidden=true;launch.hidden=inQuiz();
@@ -149,8 +153,16 @@ export function install(config){
     picture.hidden=!!($('field')&&live);
     if(!chat)return;
     if(connected)pause();
-    example=lessonExample();chat.focusOn(example);
+    const next=lessonExample();
+    if(example!==next)board.hide();
+    example=next;chat.focusOn(example);
   }
+  root.addEventListener('input',e=>{
+    if(e.target.id==='timeline'&&chat){
+      if(connected)pause();
+      board.hide();example=lessonExample();chat.focusOn(example);
+    }
+  });
   // An explicit request to play a clip or record a practice answer takes
   // priority over the live microphone. No recording goes to both features.
   root.addEventListener('click',e=>{
