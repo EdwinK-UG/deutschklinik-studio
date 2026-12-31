@@ -376,7 +376,7 @@ function languageCards() {
     <div class="tag">${speak?'Sprechen':'Examples'} · ${i+1} of ${list.length}</div>
     ${guide(title,speak?'Say your answer aloud, then check it.':(unit?.goal||'Say the sentence with Liv. Which person does the ending fit?'))}
     <div class="exercise" lang="de">${speak?esc(text):body} ${button('hear',icon('Volume2'),'ib','aria-label="Hear the sentence"')}</div>
-    ${speak?body:''}<div class="between foot">${button(i?'prevCard':'home','Previous')}${i+1<list.length?next('nextCard','Next'):next('packs','Üben')}</div></section></div>`;
+    ${speak?body:''}${speak&&guided()?LivHelp.how():''}<div class="between foot">${button(i?'prevCard':'home','Previous')}${i+1<list.length?next('nextCard','Next'):next('packs','Üben')}</div></section></div>`;
   animateLiv();
 }
 function pronounce(answer) {
@@ -543,6 +543,7 @@ function task() {
     <div class="between"><div class="tag">${game?'Game':'Üben'} · ${i+1} of ${items.length}</div>
     ${button(game?'home':'packs',icon('ListChecks')+(game?'Your clips':'All exercises'))}</div>
     ${game?`<h2>${esc(title)}</h2><p>${esc(tip)}</p>`:guide(title,tip,rec.ok?'thumb':rec.wrong?'explain':'your')}
+    ${rec.ok||!guided()?'':LivHelp.how()}
     <form id="answer" class="${kind}">${answerForm(ctx)}${feedback}</form>
     <div class="between foot">${button('replay:'+cue,icon('RotateCcw')+'Replay the rule')}
     ${hint && rec.wrong?button('hint',icon('Volume2')+'Hear hint'):button('back',icon('ChevronLeft')+'Previous')}</div>
@@ -554,6 +555,29 @@ function task() {
     save();
   });
   $('answer').onsubmit=e=>{e.preventDefault();check(ctx)};
+}
+// What "How does this work?" needs to know about the open exercise. The solution stays on this page (help.js).
+const guided=()=>!!window.LivStep?.has(chapter);
+function helpTask() {
+  if (state.view==='speak') {
+    const item=lesson.speak.items[state.say], said=[item.say,item.alt].filter(Boolean).map(plain);
+    return {chapter,kind:'speak',answers:said,line:said.join(' '),question:speakingPrompt(item)};
+  }
+  if (!['game','practice'].includes(state.view)) return {chapter,kind:'home'};
+  const ctx=currentTask(), {item,kind,rec}=ctx, at={chapter,solved:!!rec.ok,question:item.q||item.l||ctx.pack.title};
+  const text=typeof item==='string'?item:item.q||'', gap=/\[\[(.*?)\]\]|\(\((.*?)\)\)/g;
+  if (kind==='fill' || kind==='choice') {
+    if (typeof item!=='string') return {...at,kind:'select',answers:[item.options[item.right]],line:answerText(ctx),sentence:text.includes('___')?text:null,choices:item.options};
+    // An ending belongs to its word: arbeit + et.
+    const answers=Array.from(item.matchAll(/([\p{L}]*)(?:\[\[(.*?)\]\]|\(\((.*?)\)\))/gu),([,stem,a,b])=>(a?a.split('|'):[b.split('|')[0]]).flatMap(x=>stem?[stem+x,x]:[x])).flat();
+    const groups=Array.from(item.matchAll(/\(\((.*?)\)\)/g),m=>m[1].split('|').sort((a,b)=>a.localeCompare(b,'de')));
+    return {...at,kind:kind==='fill'?'type':'select',answers,line:answerText(ctx),sentence:item.replace(gap,'___'),choices:groups.length===1?groups[0]:null};
+  }
+  if (kind==='order') return {...at,kind:'build',answers:item.ok,line:item.ok[0],choices:item.tiles};
+  if (kind==='match') return {...at,kind,answers:[item.r],line:item.r};
+  if (kind==='cases') return {...at,kind,answers:Array.from(item.matchAll(/\{([nda]):/g),m=>caseNames[m[1]]),line:item.replace(/\{[nda]:([^}]*)\}/g,'$1')};
+  if (kind==='select') return {...at,kind,how:'More than one answer can fit. Look at each one, then tap all that are right.',answers:item.ok,choices:item.options};
+  return {...at,kind:'type',answers:item.ok,line:answerText(ctx),sentence:((item.pre||'')+' ___'+(item.end||'')).trim()};
 }
 let noticeTimer;
 function notice(text) {
@@ -594,6 +618,7 @@ function check({game,kind,pack,items,item,i,rec}) {
   if (rec.wrong) rec.missed=true;
   save();
   task();
+  LivTutor.tell(rec.ok?'solved':'mistake',rec.ok?{at:LivTutor.here,first:!rec.missed}:{at:LivTutor.here,chose:row.join(' · ')});
   root.querySelector('[data-act="advance"], [data-field], .choices button')?.focus({preventScroll:true});
 }
 
@@ -626,6 +651,11 @@ function render() {
   const guided=window.LivStep?.has(chapter);
   const home=()=>guided&&!state.film?LivStep.mount({root,state,save,chapter,lines,icon,esc,notice}):cinema();
   const views={reader,cinema:home,game:task,results,packs,practice:task,examples:languageCards,speak:languageCards};
+  if (guided) {
+    LivHelp.setup({chapter,esc,icon,lines,picture:LivStep.picture,quiet:()=>{LivStep.quiet();LivReader.pause();voice.pause();window.speechSynthesis?.cancel()},notice});
+    LivHelp.from(helpTask);
+    LivTutor.connect(LivHelp.desk(state.view,{home:()=>go('cinema',{film:false})}));
+  }
   views[state.view]();
   root.focus({preventScroll:true});
   scrollTo(0,0);

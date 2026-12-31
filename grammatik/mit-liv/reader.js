@@ -161,7 +161,7 @@ window.LivReader = (() => {
     function render() {
       root.innerHTML=`<div class="lr-page">
         <div class="lr-lead">${action('exit',symbol('ChevronLeft')+'Back to the lesson','lr-exit')}
-          <span>A1 · Chapter ${n}</span>${tutor?.guest?.ask?action('ask','Ask '+(tutor.guest.name||'Liv').replace(/[<>&"]/g,''),'lr-exit'):''}${action('menu',symbol('ListChecks')+'Activities','lr-menu')}</div>
+          <span>A1 · Chapter ${n}</span>${window.LivHelp?.button('lr-exit')??''}${action('menu',symbol('ListChecks')+'Activities','lr-menu')}</div>
         <div class="lr-columns"><section class="lr-main" aria-label="${title}">
           <div class="lr-book">
             <div class="lr-cover ${listening?'lr-aqua':''}"><div>
@@ -213,7 +213,7 @@ window.LivReader = (() => {
       const solved=(record.done && !again) || (listening && !question && record.first);
       const heading=listening?'Say your answer · '+(question+1)+' of 2':'Quick check';
       const offered=!listening||reveal||solved;
-      box.innerHTML=`<div class="lr-eyebrow">${symbol(listening?'Mic':'PencilLine')}${heading}</div>
+      box.innerHTML=`<div class="lr-eyebrow">${symbol(listening?'Mic':'PencilLine')}${heading}${solved?'':window.LivHelp?.how('lr-exit')??''}</div>
         <div class="lr-question"><h2${listening?' lang="de"':''}>${listening?prompt:rich(prompt)}</h2>
         ${listening?control('question','Volume2','Hear the question'):''}</div>
         ${listening?'<div class="lr-voice">'+speakTools()+'</div>':''}
@@ -268,7 +268,6 @@ window.LivReader = (() => {
       if(!button || button.disabled)return;
       const [cmd,arg]=button.dataset.read.split(':');
       if(cmd==='exit') {saveTime();return returnToClip(clip)}
-      if(cmd==='ask') return tutor?.guest?.ask?.(context());
       if(cmd==='menu') {q('.lr-rail').focus();q('.lr-rail').scrollIntoView({block:'start'});return}
       if(cmd==='open') return move(arg);
       if(cmd==='record') return recordVoice();
@@ -327,6 +326,15 @@ window.LivReader = (() => {
         german:!listening||ready()?item.lines.join(' '):null,question:listening&&!ready()?null:plain(prompt),
         choices:!listening||reveal?(listening?order3().map(i=>answers[i]):answers):null,focus:item.focus||null,solved:!!record.done&&!again};
     }
+    // the same for help.js: with the solution, which stays on this page
+    function task() {
+      const [prompt,...answers]=listening?item.questions[question]:item.check;
+      const answer=answers[listening?0:item.right], solved=(record.done&&!again)||(listening&&!question&&record.first);
+      if(listening&&!ready())return {chapter:n,kind:'story',how:'Tap “Listen” and hear the whole story first. After that you get two questions and the text. You can play it as often as you like, also slowly.'};
+      return {chapter:n,kind:listening?'listen':'read',scenes:listening?null:[Math.min(number,7)],answers:[plain(answer)],line:listening?answer:'',sentence:/___/.test(prompt)?plain(prompt):null,
+        question:plain(prompt),choices:!listening||reveal?answers.map(plain).sort():null,solved:!!solved};
+    }
+    window.LivHelp?.from(task);
     const press=name=>()=>q('[data-read="'+name+'"]')?.click();
     tutor?.connect({context,script:()=>null,show:key=>{if(order.includes(key))move(key)},play:press('play'),slowly:press('speed'),next:press('next'),
       back:()=>{if(index)move(order[index-1])},scene:()=>{},home:press('exit'),hint:notice,refresh:render});

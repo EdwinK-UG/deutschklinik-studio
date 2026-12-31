@@ -78,7 +78,7 @@ window.LivStep=(()=>{
     const nextClip=at<0?0:at, begun=Object.keys(p.done).length||Object.values(p.at).some(Boolean);
     env.root.innerHTML=`<div class="st-home">
       <div class="st-hello"><p class="st-tag">A1 · Chapter ${env.chapter}</p><h1 lang="de">${env.esc(L.title)}</h1><p>${env.esc(L.lead)}</p>
-      ${btn('clip:'+nextClip,(at<0?'Play again':begun?'Continue':'Start')+icon('ArrowRight'),'primary')}</div>
+      <div class="st-begin">${btn('clip:'+nextClip,(at<0?'Play again':begun?'Continue':'Start')+icon('ArrowRight'),'primary')}${LivHelp.button('st-pill')}</div></div>
       <div class="st-cards">${L.clips.map((c,i)=>btn('clip:'+i,`<canvas data-art="${c.art}" aria-hidden="true"></canvas>
         <span><strong lang="de">${env.esc(c.de)}</strong><small>${env.esc(c.en)}</small></span>${p.done[i]?`<i class="st-check">${icon('Check')}<span class="st-sr">Done</span></i>`:''}`,'st-card'+(i===nextClip&&at>=0?' st-next':''))).join('')}</div>
       <div class="st-also"><h2>More practice</h2><div class="st-links">
@@ -93,7 +93,7 @@ window.LivStep=(()=>{
     const wide=s.shot&&s.kind!=='ear';
     env.root.innerHTML=`<div class="st-play">
       <div class="st-top">${btn('home',icon('ChevronLeft')+'<span class="st-sr">All scenes</span>','st-round')}
-        <div class="st-dots" role="progressbar" aria-label="Step ${i+1} of ${total}" aria-valuemin="1" aria-valuemax="${total}" aria-valuenow="${i+1}">${C.steps.map((_,k)=>`<i class="${k<i?'st-past':k===i?'st-now':''}"></i>`).join('')}</div></div>
+        <div class="st-dots" role="progressbar" aria-label="Step ${i+1} of ${total}" aria-valuemin="1" aria-valuemax="${total}" aria-valuenow="${i+1}">${C.steps.map((_,k)=>`<i class="${k<i?'st-past':k===i?'st-now':''}"></i>`).join('')}</div>${LivHelp.button()}</div>
       ${wide?`<button type="button" class="st-picture" data-go="again" aria-label="Hear the sentence again"><canvas></canvas></button>`:''}
       <div class="st-body">${({say,gap,ear,you,keep,build})[s.kind](s)}</div>
       <div class="st-foot">${i?btn('prev','Back','link'):'<span></span>'}<div class="st-forward"></div></div></div>`;
@@ -102,6 +102,7 @@ window.LivStep=(()=>{
     tutor?.tell('step',{at:context()});
     if(s.kind==='ear'&&s.opts)env.root.querySelectorAll('.st-pick canvas').forEach((cv,k)=>show(cv,s.opts[k],{hold:1.35,quiet:true}));
     if(['say','keep','you'].includes(s.kind))forward();
+    else env.root.querySelector('.st-forward').innerHTML=LivHelp.how('st-pill');
     const following=C.steps[i+1];
     if(following?.shot)LivStage.preload(LivStage.sheetsOf(pic(following.shot)));
     if(s.kind==='say')hear(false,true);
@@ -127,8 +128,8 @@ window.LivStep=(()=>{
     const C=lesson().clips[S.clip], s=C.steps[S.i], last=S.i===C.steps.length-1;
     const more=S.clip+1<lesson().clips.length;
     const label=s.kind==='say'||s.kind==='you'?'I said it':last?(more?'Next scene':'Finish'):'Next';
-    const mic=s.kind==='say'&&tutor?.guest?.listen?btn('listen',icon('Mic')+'Say it','st-pill'):'', ask=tutor?.guest?.ask?btn('ask','Ask '+env.esc(tutor.guest.name||'Liv'),'st-pill'):'';
-    env.root.querySelector('.st-forward').innerHTML=ask+mic+btn('next',label+icon('ArrowRight'),'primary');
+    const mic=s.kind==='say'&&tutor?.guest?.listen?btn('listen',icon('Mic')+'Say it','st-pill'):'';
+    env.root.querySelector('.st-forward').innerHTML=mic+btn('next',label+icon('ArrowRight'),'primary');
   }
   function hear(slow,intro){
     const s=lesson().clips[S.clip].steps[S.i];if(!s.au)return;
@@ -187,7 +188,6 @@ window.LivStep=(()=>{
     if(act==='word')return answer(s.opts[n]===s.right,el,s,s.opts[n]);
     if(act==='piece')return piece1(n,el,s);
     if(act==='listen')return listen(el,s);
-    if(act==='ask')return tutor.guest?.ask?.(context());
     if(act==='pick')return answer(n===s.right,el,s,n);
     if(act==='next'){
       if(s.kind==='you')env.state.name=env.root.querySelector('#ownName').value.trim().split(/\s+/)[0]||env.state.name;
@@ -207,6 +207,17 @@ window.LivStep=(()=>{
       german:s.kind==='ear'?null:s.kind==='build'?null:s.de?bare(s.de):null,english:s.en||s.q||null,
       choices:s.kind==='gap'?s.opts:s.text||(s.kind==='build'?s.order.map(k=>pieces(s)[k]):null),
       picture:s.shot?LivStage.words(pic(s.shot)):null,rule:rule?bare(rule):null,solved:!!S.solved};
+  }
+  // the same place for help.js: with the solution, which stays on this page
+  function task(){
+    if(!env)return null;
+    if(!S)return {chapter:number,kind:'home'};
+    const s=lesson().clips[S.clip].steps[S.i], at={chapter:number,scene:S.clip+1,step:S.i,solved:!!S.solved,shots:s.shot?[s.shot]:s.kind==='ear'&&s.opts?s.opts:[]};
+    if(s.kind==='gap')return {...at,kind:'gap',sort:window.LivBank?.[number]?.steps[`${S.clip+1}-${S.i+1}`]||'person',answers:[s.right],line:s.de.replace('___',s.right),sentence:s.de,choices:s.opts};
+    if(s.kind==='build')return {...at,kind:'build',answers:[bare(s.de)],line:bare(s.de),sentence:null,choices:s.order.map(k=>pieces(s)[k])};
+    if(s.kind==='ear')return {...at,kind:s.opts?'ear':'earText',answers:[s.say,...(s.text?[s.text[s.right]]:[])],line:s.say,question:s.q,choices:s.text||null};
+    if(s.kind==='you')return {...at,kind:'you',line:bare(s.de)};
+    return {...at,kind:'look',said:s};
   }
   async function listen(el,s){
     stop();el.classList.add('st-on');const mine=token, at=context();
@@ -238,7 +249,10 @@ window.LivStep=(()=>{
     // Every chapter is its own small file and is only fetched when it is opened.
     load:chapter=>window.LivSteps?.[chapter]?Promise.resolve(true):new Promise(done=>{const s=document.createElement('script');s.src='schritte/'+chapter+'.js?v=1';s.onload=()=>done(!!window.LivSteps?.[chapter]);s.onerror=()=>done(false);document.head.append(s)}),
     has:chapter=>{number=chapter;return !!window.LivSteps?.[chapter]},
-    mount(e){env=e;tutor?.connect(desk);const p=store();if(p.open!=null&&lesson().clips[p.open])open(p.open);else overview()},
+    task,script:()=>env&&lesson()?script():null,
+    // a moving picture on any page
+    picture:show,quiet:()=>{stop()},
+    mount(e){env=e;LivHelp.from(task);tutor?.connect(desk);const p=store();if(p.open!=null&&lesson().clips[p.open])open(p.open);else overview()},
     leave(){stop();live=[];S=null},
     // Readings and listening stories show the scene that fits their text.
     artwork:{

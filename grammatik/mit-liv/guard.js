@@ -1,0 +1,35 @@
+// Does a text give away the answer of an open exercise? Used by the page and by a tutor service.
+// The secret {answers, sentences} is only for this check. Never hand it to a model.
+(root=>{
+  const words=s=>String(s??'').replace(/[*_{}[\]|]/g,' ').toLowerCase().match(/[\p{L}\p{N}]+/gu)||[];
+  const places=(all,part)=>part.length?all.flatMap((_,i)=>part.every((w,k)=>all[i+k]===w)?[i]:[]):[];
+  const POINTERS=new Set(('answer answers correct right choose pick tap take select type write fill put gap blank goes belongs fits solution need '+
+    'antwort lösung richtig richtige wähle nimm tippe schreib lücke passt').split(' '));
+  function leaks(text,secret){
+    if(!secret)return false;
+    const all=words(text);
+    if((secret.sentences||[]).some(s=>words(s).length>1&&places(all,words(s)).length))return true;
+    return (secret.answers||[]).some(a=>{
+      const w=words(a),at=places(all,w);
+      if(!at.length)return false;
+      if(w.length>2||all.length<=w.length+2)return true;
+      return at.some(i=>all.slice(Math.max(0,i-5),i).concat(all.slice(i+w.length,i+w.length+4)).some(x=>POINTERS.has(x)));
+    });
+  }
+  // The solved line and every pair of neighbouring words that contains the answer.
+  function secretOf(line,answers){
+    const sentences=[];let k=0;
+    const parts=String(line).split('___');
+    const full=parts.reduce((t,p)=>t+(answers[k++]??'')+p);
+    parts.slice(0,-1).forEach((before,i)=>{
+      const b=words(before).at(-1),a=words(parts[i+1])[0];
+      if(b&&!/[.!?–)]\s*$/.test(before))sentences.push(b+' '+answers[i]);
+      if(a&&!/^\s*[.!?–(]/.test(parts[i+1]))sentences.push(answers[i]+' '+a);
+      sentences.push((before.split(/[.!?–)]\s/).at(-1)+answers[i]+parts[i+1].split(/[.!?–(]/)[0]).trim());
+    });
+    if(parts.length<2)sentences.push(full);
+    return {answers:[...new Set(answers.filter(Boolean))],sentences:[...new Set(sentences.filter(s=>words(s).length>1))]};
+  }
+  const api={words,leaks,secretOf};
+  if(typeof module==='object'&&module.exports)module.exports=api;else root.LivGuard=api;
+})(typeof window==='object'?window:globalThis);
