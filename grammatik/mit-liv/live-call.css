@@ -65,3 +65,6 @@ p{margin:8px 0}
  .boardTile small,.tileMeta{font-size:12px}.boardTile strong{font-size:17px}.boardTile>span{font-size:14px}
  .showing .content{padding:9px 12px}.showing .speech{max-height:12dvh;margin:6px 0}
 }
+
+.speedRow{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;margin:7px 0;color:#355276}
+.speedRow select{width:auto;max-width:75%;min-width:128px;padding:6px 8px;border-radius:10px;background:#f6f9fe;font-weight:650;color:#194977}

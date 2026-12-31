@@ -161,3 +161,19 @@ test('the guide follows lesson edits, new cues and reordered or deleted clips on
  assert.equal(long.rows.length,15);
  assert.ok(JSON.stringify(long.rows).length<=13500);
 });
+
+test('a brief noise leaves Liv alone and sustained speech softens the current reply',async()=>{
+ const {micActivity,openingWait}=await import('../grammatik/mit-liv/live-audio.mjs');
+ const hear=micActivity();
+ const quiet=new Int16Array(1440).fill(80),loud=new Int16Array(1440).fill(3600);
+ assert.equal(hear(quiet,false),false);
+ assert.equal(hear(loud,true),false);
+ assert.equal(hear(quiet,true),false);
+ assert.equal(hear(loud,true),false);
+ assert.equal(hear(loud,true),true);
+ assert.equal(hear(quiet,true),false);
+ assert.equal(hear(loud,false),false);
+ assert.equal(hear(loud,true),false);
+ assert.equal(openingWait(.42,true),220);
+ assert.equal(openingWait(1,true),0);
+});

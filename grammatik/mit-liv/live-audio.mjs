@@ -16,8 +16,10 @@ export function collectPhrase(ms){
 
 // A short opening like "du" may end before the explanation is ready.
 // Wait only until the next phrase header or end of reply, with a hard cap.
-export function openingWait(duration){
-  return Math.max(0,Math.min(600,1350-Math.round(duration*1000)));
+export function openingWait(duration,paced=false){
+  // The slower voice gives the next phrase more time to arrive.
+  const target=paced?980:1350;
+  return Math.max(0,Math.min(paced?220:600,target-Math.round(duration*1000)));
 }
 
 // Absorb lateness in the injected silence only. Never advance past speech.
@@ -79,3 +81,19 @@ class LivMic extends AudioWorkletProcessor {
   }
 }
 registerProcessor('liv-mic',LivMic);`;
+
+// Each packet represents 60 ms of echo-cancelled microphone input. Two
+// sustained packets soften Liv while we wait for server speech detection.
+// A click or a cough must never discard the response or clear the board.
+export function micActivity(){
+  let floor=.003,streak=0;
+  return (pcm,playing)=>{
+    let power=0;
+    for(const sample of pcm)power+=sample*sample;
+    const rms=Math.sqrt(power/pcm.length)/32768;
+    const active=rms>Math.max(.021,floor*4);
+    if(!active&&!playing)floor=.88*floor+.12*rms;
+    streak=playing&&active?streak+1:0;
+    return streak>=2;
+  };
+}

@@ -1,5 +1,5 @@
 import {pictureFor} from "./live-scenes.mjs?v=2";
-import {collectPhrase,openingWait,schedule,micSource} from './live-audio.mjs?v=1';
+import {collectPhrase,openingWait,schedule,micSource,micActivity} from './live-audio.mjs?v=2';
 export function timeLeft(ms){
   const n=Math.max(0,Math.ceil(ms/1000));
   return Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
@@ -65,6 +65,12 @@ export function conversation(host,api,cue,back){
   meter.append(badge,balance);
   const choice=el('select','');choice.className='voiceChoice';choice.setAttribute('aria-label','Compare tutors');
   if(live?.comparison)for(const [value,name] of Object.entries(live.comparison))choice.add(new Option(name,value));
+  const providerRow=el('label','Voice','speedRow');
+  const provider=el('select');provider.setAttribute('aria-label','Liv’s voice');
+  provider.add(new Option('Liv · Hybrid',''));providerRow.append(provider);
+  const voiceInfo=el('small','ElevenLabs receives Liv’s reply text. Additional charges may apply.','privacy');
+  const voiceUsage=el('small','','apiUsage');voiceUsage.hidden=true;
+  let characters=0;
   const sub=el('div','');sub.className='speech';sub.setAttribute('aria-live','polite');
   const note=el('p','');note.className='status';note.setAttribute('role','status');
   const form=el('form','');form.className='askForm';
@@ -85,6 +91,14 @@ export function conversation(host,api,cue,back){
   disclaimer.className='privacy';
   controls.append(beginMic,beginText,mic,mute,interrupt,end);
   const usage=el('small','');usage.className='apiUsage';usage.hidden=true;
+  const speedRow=el('label','Liv’s pace','speedRow');
+  const speed=el('select');speed.setAttribute('aria-label','Pace for Liv’s next reply');
+  for(const [index,label] of ['Gentle','Slower','Extra slow'].entries())speed.add(new Option(label,String(index)));
+  speedRow.append(speed);speedRow.hidden=true;
+  speed.onchange=()=>{
+    if(ready)send({type:'pace',level:Number(speed.value)});
+    if(playing.size||response)note.textContent='New pace from my next reply';
+  };
   const topic=el('p','');topic.className='topic';
   let example='';
   let reply=0,pictures=[];
@@ -100,11 +114,14 @@ export function conversation(host,api,cue,back){
     example=next;topic.textContent=example.split(' · ')[0]||example;
     if(ready){cut(true);send({type:'focus',example});}
   }
-  host.append(meter,topic,sub,note,form,controls);
-  if(live?.comparison)host.append(choice,usage);
+  host.append(meter,topic,sub,note,speedRow,form);
+  if(live?.comparison)host.append(choice,providerRow,voiceInfo);
+  host.append(controls);
+  if(live?.comparison)host.append(usage,voiceUsage);
   host.append(disclaimer);
   let alive=true,running=false,ready=false,muted=false,remaining=null,deadline=0,attempt=0;
   let conn,ctx,volume,stream,source,proc,worklet=false,micPending=false,timer,abort;
+  let pendingText=null,lastQuestion=-Infinity,thinking=false,epoch=0;
   let next=0,first=null,response=false,talking=false,caption='',nodes=[],activeIndex=-1;
   const playing=new Map();
   let phrase=null,collect=null,opening=null,turnGain=null,words=[],cursor=-1;
@@ -112,13 +129,18 @@ export function conversation(host,api,cue,back){
   function layout(){
     for(const b of [beginText,beginMic])b.hidden=running||!remaining;
     for(const b of [mic,mute,interrupt])b.hidden=!ready;
-    mic.disabled=micPending;interrupt.disabled=!response&&!playing.size;
+    const hybrid=/^(hybrid|chat|practice)\//.test(choice.value);
+    speedRow.hidden=!ready||!hybrid;
+    providerRow.hidden=running||!hybrid;
+    voiceInfo.hidden=providerRow.hidden||provider.value==='';
+    mic.disabled=micPending;interrupt.disabled=!thinking&&!pendingText&&!response&&!playing.size;
     end.hidden=!running;choice.hidden=running;form.hidden=!ready;disclaimer.hidden=running||!live;
     mic.textContent=stream?'Mic on':'Mic off';
     mic.setAttribute('aria-pressed',String(!!stream));
     mic.title=stream?'Turn the microphone off':'Turn the microphone on';
     balance.textContent=remaining==null?'Free lesson':timeLeft(remaining)+' left this month';
   }
+  choice.onchange=provider.onchange=layout;
   function write(text){
     sub.replaceChildren();nodes=[];activeIndex=-1;
     for(const word of text.split(/(\s+)/)){
@@ -175,18 +197,24 @@ export function conversation(host,api,cue,back){
   }
   function send(obj){if(conn?.readyState===1)conn.send(JSON.stringify(obj));}
   function idle(){
-    if(!response&&!playing.size){
+    if(!thinking&&!pendingText&&!response&&!playing.size){
       const spoken=talking;
       cancelAnimationFrame(frame);talking=false;api.silence();nodes[activeIndex]?.classList.remove('lit');layout();
       if(spoken){first=null;api.onReplyEnd?.();}
       note.textContent=stream?'Listening · you can interrupt':'Your turn · type or turn on the mic';
     }
   }
+  function cancelPending(){
+    if(pendingText)clearTimeout(pendingText.timer);
+    pendingText=null;thinking=false;
+  }
   function cut(tell){
-    if(tell&&ready&&(response||playing.size||first!==null))send({type:'interrupt',ms:first===null?0:Math.max(0,Math.floor((ctx.currentTime-first)*1000))});
+    if(tell&&ready&&(thinking||response||playing.size||first!==null))send({type:'interrupt',epoch:++epoch,ms:first===null?0:Math.max(0,Math.floor((ctx.currentTime-first)*1000))});
+    cancelPending();
     const now=ctx?.currentTime||0;
     if(turnGain){
-      turnGain.gain.setValueAtTime(1,now);
+      turnGain.gain.cancelScheduledValues(now);
+      turnGain.gain.setValueAtTime(turnGain.gain.value,now);
       turnGain.gain.linearRampToValueAtTime(0,now+.008);
       turnGain=null;
     }
@@ -208,7 +236,7 @@ export function conversation(host,api,cue,back){
     const samples=collect?collect(packet):packet;
     if(!samples)return;
     collect=null;
-    const hold=phrase&&first===null ? openingWait(samples.length/24000) : 0;
+    const hold=phrase&&first===null ? openingWait(samples.length/24000,Number.isInteger(phrase.pace)) : 0;
     if(hold){
       opening={samples,timer:setTimeout(playOpening,hold)};
       return;
@@ -260,8 +288,15 @@ export function conversation(host,api,cue,back){
       const s=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
       if(id!==attempt){s.getTracks().forEach(t=>t.stop());return;}
       stream=s;source=ctx.createMediaStreamSource(s);proc=new AudioWorkletNode(ctx,'liv-mic');
+      const detectsSpeech=micActivity();
       proc.port.onmessage=e=>{
         if(!ready||id!==attempt||!stream||conn.bufferedAmount>100000)return;
+        if(detectsSpeech(new Int16Array(e.data),playing.size>0)&&turnGain){
+          const gain=turnGain.gain,now=ctx.currentTime;
+          gain.cancelScheduledValues(now);
+          gain.setTargetAtTime(.18,now,.012);
+          gain.setTargetAtTime(1,now+.25,.045);
+        }
         send({type:'pcm',data:btoa(String.fromCharCode(...new Uint8Array(e.data)))});
       };
       source.connect(proc);proc.connect(ctx.destination);
@@ -285,37 +320,60 @@ export function conversation(host,api,cue,back){
     input.value='';caption='';write(reasons[reason]||reasons.offline);note.textContent='Mic off';layout();
   }
   function receive(d){
+    // A manual stop wins even if the old reply is still crossing the network.
+    if(d.type!=='end'&&Number.isInteger(d.epoch)&&d.epoch<epoch)return;
     switch(d.type){
       case 'ready':
-        remaining=d.remaining;ready=true;deadline=performance.now()+remaining;
+        epoch=0;lastQuestion=-Infinity;speed.value='0';remaining=d.remaining;ready=true;deadline=performance.now()+remaining;
         write('What would you like to know?');idle();layout();if(!stream)input.focus();
         timer=setInterval(()=>{remaining=Math.max(0,deadline-performance.now());layout();if(!remaining)stop('limit');},500);
         break;
       case 'end':stop(d.reason,d.remaining);break;
       case 'interrupt':cut(!/^(hybrid|chat|practice)\//.test(choice.value));note.textContent='I’m listening…';break;
+      case 'pace':
+        if([0,1,2].includes(d.level))speed.value=String(d.level);
+        break;
+      case 'voiceUsage':
+        if(Number.isSafeInteger(d.characters))characters+=d.characters;
+        voiceUsage.hidden=false;
+        voiceUsage.textContent='ElevenLabs · '+characters+' characters returned'+(d.fallback?' · Switched to Liv’s hybrid voice':'');
+        break;
       case 'testUsage':
         if(live?.comparison && Number.isFinite(d.usd)){
-          usage.textContent='Estimated API cost $'+d.usd.toFixed(4)+' · excludes hosting';usage.hidden=false;
+          usage.textContent='Estimated API cost $'+d.usd.toFixed(4)+' · excludes hosting'+(provider.value!==''&&!speedRow.hidden?' and ElevenLabs':'');usage.hidden=false;
         }
         break;
-      case 'thinking':note.textContent='Thinking…';break;
+      case 'thinking':thinking=true;layout();note.textContent='Thinking…';break;
       case 'reply':cut(false);reply++;response=true;caption='';write('…');note.textContent='Liv is answering';layout();break;
       case 'caption':if(response){caption+=d.text;write(caption);}break;
       case 'phrase':if(response){playOpening();phrase=d;collect=collectPhrase(d.ms);}break;
       case 'audio':if(response)audio(d.data);break;
       case 'done':playOpening();response=false;collect=null;phrase=null;idle();break;
-      case 'wait':note.textContent=reasons.wait;break;
-      case 'private':note.textContent='Please leave out private details.';break;
+      case 'wait':{
+        // A second submission can reach the relay inside its one-second
+        // interval. Queue only the newest unsent question. A new interruption
+        // or a hang-up cancels it, and an accepted question is never retried.
+        if(pendingText&&!pendingText.retried){
+          pendingText.retried=true;
+          pendingText.timer=setTimeout(submitPending,1100);
+        }else{
+          if(pendingText&&!input.value)input.value=pendingText.text;
+          cancelPending();layout();note.textContent=reasons.wait;
+        }
+        break;
+      }
+      case 'private':cancelPending();layout();note.textContent='Please leave out private details.';break;
     }
   }
   async function start(withMic){
     if(running||!alive)return;
-    running=true;const id=++attempt;
+    running=true;epoch=0;const id=++attempt;
     abort=new AbortController();layout();note.textContent=withMic?'Allow the microphone to speak.':'Connecting…';
     try{
       api.beforeCall?.();
-      usage.hidden=true;
+      usage.hidden=voiceUsage.hidden=true;characters=0;
       const hybrid=/^(hybrid|chat|practice)\//.test(choice.value);
+      const voice=hybrid&&provider.value!==''?Number(provider.value):undefined;
       ctx=new AudioContext(hybrid?{latencyHint:'balanced'}:{sampleRate:24000});
       volume=ctx.createGain();volume.gain.value=muted?0:1;volume.connect(ctx.destination);
       await ctx.resume();if(id!==attempt)return;
@@ -326,18 +384,28 @@ export function conversation(host,api,cue,back){
       if(id!==attempt)return;
       conn=live.connect(choice.value);
       const timeout=setTimeout(()=>{if(id===attempt&&!ready)stop('offline');},18000);
-      conn.onopen=()=>{if(id===attempt)send({type:'join',token:state.token,cue,example,lesson:hybrid?api.lesson:undefined});};
+      conn.onopen=()=>{if(id===attempt)send({type:'join',token:state.token,cue,example,voice,lesson:hybrid?api.lesson:undefined});};
       conn.onmessage=e=>{if(id===attempt)try{receive(JSON.parse(e.data));}catch{stop('offline');}};
       conn.onclose=()=>{clearTimeout(timeout);if(id===attempt)stop('offline');};
       conn.onerror=()=>{if(id===attempt)stop('offline');};
     }catch(e){if(id===attempt)stop(e.message);}
   }
+  function submitPending(){
+    if(!ready||!pendingText)return;
+    thinking=true;lastQuestion=performance.now();
+    send({type:'question',text:pendingText.text});
+  }
   form.onsubmit=e=>{
     e.preventDefault();const text=input.value.trim();
     if(!text||!ready)return;
-    cut(true);send({type:'question',text});note.textContent='Thinking…';input.value='';
+    cut(true);
+    pendingText={text,retried:false};
+    const delay=lastQuestion+1100-performance.now();
+    if(delay>0)pendingText.timer=setTimeout(submitPending,delay);
+    else submitPending();
+    note.textContent='Thinking…';input.value='';layout();
   };
-  input.oninput=()=>{if(response||playing.size)cut(true);};
+  input.oninput=()=>{if(pendingText||thinking||response||playing.size)cut(true);};
   function hide(){stop('hidden');}
   window.addEventListener('pagehide',hide);
   layout();
@@ -346,6 +414,10 @@ export function conversation(host,api,cue,back){
     abort=new AbortController();
     live.access(false,AbortSignal.any([abort.signal,AbortSignal.timeout(10000)])).then(state=>{
       if(!alive)return;
+      if(Array.isArray(state.voices))state.voices.forEach((label,i)=>provider.add(new Option('ElevenLabs · '+label,String(i))));
+      if(provider.length===1){
+        const off=new Option('ElevenLabs · setup needed','');off.disabled=true;provider.add(off);
+      }
       remaining=state.remaining;note.textContent=state.busy?reasons.busy:remaining?'Up to 60 minutes per month · Mic off':reasons.empty;layout();
     }).catch(e=>{if(alive){write(reasons[e.message]||reasons.offline);note.textContent='No minutes used.';}});
   }else{

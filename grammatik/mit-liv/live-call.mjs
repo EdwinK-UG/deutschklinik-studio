@@ -1,5 +1,5 @@
 import {liveTransport} from './live-transport.mjs';
-import {conversation} from './live-speech.mjs?v=4';
+import {conversation} from './live-speech.mjs?v=5';
 import {teachingBoard} from './live-board.mjs?v=2';
 import {filmContext,buildLesson} from './live-scenes.mjs?v=2';
 
@@ -37,7 +37,7 @@ export function install(config){
   const host=el('aside');
   host.setAttribute('aria-label','Ask Liv');
   const panel=host.attachShadow({mode:'open'});
-  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=2';
+  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=3';
   const launch=makeButton('Talk to Liv',show,'launch');
   const shell=el('section',null,'call');
   const picture=el('div',null,'stage');
