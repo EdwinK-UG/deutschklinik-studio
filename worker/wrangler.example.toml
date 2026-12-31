@@ -11,6 +11,8 @@ GLOBAL_DAILY_JOBS = "25"
 USER_DAILY_JOBS = "3"
 IMAGE_TRANSFORM_ENABLED = "false"
 WELCOME_FROM = ""
+# who hears which voice (src/voice.js): secrets AZURE_SPEECH_KEY and AZURE_SPEECH_REGION; AZURE_SPEECH_VOICE is optional.
+# Needs migrations/0014_platform_settings.sql for the owner's switch.
 # the grammar speaking trainer (src/speak.js): secrets ANTHROPIC_API_KEY, ELEVENLABS_API_KEY and SPEAK_VOICE_ID (Liv's
 # voice) are set with `npx wrangler secret put`, never here
 SPEAK_ENABLED = "false"

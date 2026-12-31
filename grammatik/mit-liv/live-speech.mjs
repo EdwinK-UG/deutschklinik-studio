@@ -12,6 +12,7 @@ const reasons={
   restricted:'Live chat isn’t enabled for this account.',
   provider:'Liv could not reach OpenAI. Check the project key, model access and billing.',
   offline:'Live chat is offline. You can keep playing for free.',
+  full:'Many people are talking to Liv right now. Try again in a few minutes.',budget:'Liv has talked enough for today. Come back tomorrow. The lesson is still free.',
   pace:'Let’s take a short break before trying again.',wait:'Please wait a moment and try again.',
   mic:'No microphone found. Check your audio input or type instead.',
   denied:'Allow microphone access for this site in your browser and in Mac System Settings → Privacy & Security → Microphone. Then try again.',
@@ -68,7 +69,8 @@ export function conversation(host,api,cue,back){
   const providerRow=el('label','Voice','speedRow');
   const provider=el('select');provider.setAttribute('aria-label','Liv’s voice');
   provider.add(new Option('Liv · Hybrid',''));providerRow.append(provider);
-  const voiceInfo=el('small','ElevenLabs receives Liv’s reply text. Additional charges may apply.','privacy');
+  let company='ElevenLabs';
+  const voiceInfo=el('small',company+' receives Liv’s reply text.','privacy');
   const voiceUsage=el('small','','apiUsage');voiceUsage.hidden=true;
   let characters=0;
   const sub=el('div','');sub.className='speech';sub.setAttribute('aria-live','polite');
@@ -143,8 +145,8 @@ export function conversation(host,api,cue,back){
     sub.hidden=spoken&&!subs&&!muted&&!unheard;
     const hybrid=/^(hybrid|chat|practice)\//.test(choice.value);
     speedRow.hidden=!ready||!hybrid;
-    providerRow.hidden=running||!hybrid;
-    voiceInfo.hidden=providerRow.hidden||provider.value==='';
+    providerRow.hidden=running||!hybrid||provider.length<2; // one voice: nothing to choose
+    voiceInfo.hidden=running||!hybrid||provider.value==='';
     mic.disabled=micPending;interrupt.disabled=!thinking&&!pendingText&&!response&&!playing.size;
     end.hidden=!running;choice.hidden=running;form.hidden=!ready;disclaimer.hidden=running||!live;
     mic.textContent=stream?'Mic on':'Mic off';
@@ -152,7 +154,11 @@ export function conversation(host,api,cue,back){
     mic.title=stream?'Turn the microphone off':'Turn the microphone on';
     balance.textContent=remaining==null?'Free lesson':timeLeft(remaining)+' left this month';
   }
-  choice.onchange=provider.onchange=layout;
+  choice.onchange=layout;
+  provider.onchange=()=>{
+    company=/^Azure /.test(provider.selectedOptions[0]?.text||'')?'Microsoft':'ElevenLabs';
+    voiceInfo.textContent=company+' receives Liv’s reply text.';layout();
+  };
   function write(text,reply=false){
     spoken=reply;sub.hidden=spoken&&!subs&&!muted&&!unheard;
     sub.replaceChildren();nodes=[];activeIndex=-1;
@@ -345,13 +351,13 @@ export function conversation(host,api,cue,back){
         break;
       case 'voiceUsage':
         if(Number.isSafeInteger(d.characters))characters+=d.characters;
-        voiceUsage.hidden=false;
         if(d.fallback){unheard=true;layout();}
-        voiceUsage.textContent='ElevenLabs · '+characters+' characters returned'+(d.fallback?' · One sentence had no sound':'');
+        voiceUsage.textContent=[characters?company+' · '+characters+' characters returned':'',d.fallback?'One sentence had no sound':''].filter(Boolean).join(' · ');
+        voiceUsage.hidden=!voiceUsage.textContent;
         break;
       case 'testUsage':
         if(live?.comparison && Number.isFinite(d.usd)){
-          usage.textContent='Estimated API cost $'+d.usd.toFixed(4)+' · excludes hosting'+(provider.value!==''&&!speedRow.hidden?' and ElevenLabs':'');usage.hidden=false;
+          usage.textContent='Estimated API cost $'+d.usd.toFixed(4)+' · excludes hosting'+(provider.value!==''&&!speedRow.hidden?' and '+company:'');usage.hidden=false;
         }
         break;
       case 'thinking':thinking=true;layout();note.textContent='Thinking…';break;
@@ -432,7 +438,8 @@ export function conversation(host,api,cue,back){
       if(!alive)return;
       if(Array.isArray(state.voices))state.voices.forEach((label,i)=>provider.add(new Option(label,String(i))));
       if(state.voices?.length)provider.remove(0);
-      if(provider.length===1){
+      if(state.voice==='azure'){company='Microsoft';voiceInfo.textContent=company+' receives Liv’s reply text.';}
+      if(!state.voices?.length){
         const off=new Option('ElevenLabs · setup needed','');off.disabled=true;provider.add(off);
       }
       remaining=state.remaining;note.textContent=state.busy?reasons.busy:remaining?'Up to 60 minutes per month · Mic off':reasons.empty;layout();

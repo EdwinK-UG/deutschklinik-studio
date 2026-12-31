@@ -9,12 +9,14 @@
 //   POST /speak/codes/revoke    founder, { code } -> { revoked: true }
 //   POST /speak/turn            multipart: chapter, history (JSON [{ r: "liv" | "you", t }]), text | audio
 //                               -> { heard, say, verdict, fix, why, done, audio (base64 mp3) | null, left }
-// One turn = speech to text (ElevenLabs Scribe) -> Liv's answer (Claude) -> Liv's voice (ElevenLabs Flash).
+// One turn = speech to text (ElevenLabs Scribe) -> Liv's answer (Claude) -> Liv's voice (ElevenLabs Flash, or Azure
+// when the owner has switched everybody to Azure, voice.js).
 // Limits: SPEAK_USER_DAILY turns per account per day (founder: SPEAK_FOUNDER_DAILY), SPEAK_GLOBAL_DAILY for the
 // whole site, turns at least 1.5 s apart; SPEAK_ENABLED="true" switches it on. A turn is counted before the calls.
 import Anthropic from "@anthropic-ai/sdk";
 import { authenticated } from "./control.js";
 import { BRIEFS } from "./speak-briefs.js";
+import { elevenlabsOn, azureSpeech } from "./voice.js";
 
 const reply = (status, data, h) => new Response(JSON.stringify(data), { status, headers: { ...h, "Content-Type": "application/json", "Cache-Control": "no-store" } });
 const day = () => new Date().toISOString().slice(0, 10);
@@ -34,14 +36,14 @@ export function cleanCode(s) {
 }
 
 /* ---------- who may use it ---------- */
-async function founder(req, env, deps) {
+export async function founder(req, env, deps) {
   try {
     const r = await (deps.fetch || fetch)(new URL("/rest/v1/rpc/is_founder", env.SUPABASE_URL), { method: "POST", body: "{}",
       headers: { apikey: env.SUPABASE_PUBLISHABLE_KEY, Authorization: req.headers.get("Authorization"), "Content-Type": "application/json" }, signal: AbortSignal.timeout(7000), redirect: "manual" });
     return r.ok && (await r.json()) === true;
   } catch { return false; }
 }
-async function redeemed(env, uid) {
+export async function redeemed(env, uid) {
   return !!(await env.DB.prepare("SELECT a.code FROM speak_access a JOIN speak_codes c ON c.code=a.code WHERE a.user_id=?1 AND c.revoked IS NULL").bind(uid).first());
 }
 // { user, access, founder } or the Response that refuses the caller
@@ -184,6 +186,7 @@ function base64(buf) {
   return btoa(s);
 }
 async function voice(env, text, f) {
+  if (!(await elevenlabsOn(env))) { const mp3 = await azureSpeech(env, text, f); return mp3 && base64(mp3); }
   if (!env.SPEAK_VOICE_ID) return null;
   const r = await f(`${ELEVEN}/v1/text-to-speech/${encodeURIComponent(env.SPEAK_VOICE_ID)}?output_format=mp3_22050_32`, {
     method: "POST", headers: { "xi-api-key": env.ELEVENLABS_API_KEY, "Content-Type": "application/json", Accept: "audio/mpeg" }, signal: AbortSignal.timeout(15000),

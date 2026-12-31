@@ -8,6 +8,7 @@ import { alltagAsset, alltagGrant } from "./alltag-world.js";
 import { sceneFeedback } from "./scene-feedback.js";
 import { sceneFeedbackOwner } from "./scene-feedback-owner.js";
 import { speakAccess, speakRedeem, speakCodes, speakRevoke, speakTurn } from "./speak.js";
+import { voiceMine, voiceChoice } from "./voice.js";
 import { sendMessage, messageDesigns } from "./messages.js";
 import {
   authenticated,
@@ -109,6 +110,11 @@ async function route(req, env, ctx) {
     const routes = { "/speak/access": speakAccess, "/speak/redeem": speakRedeem, "/speak/codes": speakCodes, "/speak/codes/revoke": speakRevoke, "/speak/turn": speakTurn };
     const handler = routes[url.pathname];
     return handler ? handler(req, env, h) : json({ error: "Not found" }, 404, h);
+  }
+  // who hears which voice, and the owner's switch (voice.js)
+  if (url.pathname === "/voice/mine" || url.pathname === "/voice/choice") {
+    if (!permitted) return json({ error: "Forbidden" }, 403, h);
+    return url.pathname === "/voice/mine" ? voiceMine(req, env, h) : voiceChoice(req, env, h);
   }
   if (url.pathname === "/grammar-feedback" || url.pathname === "/grammar-feedback/owner") {
     if (!permitted) return json({ error: "Forbidden" }, 403, h);

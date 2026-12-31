@@ -936,10 +936,32 @@ async function redeemSpeak(code) {
 function pendingSpeak() { const c = LSg('dk_speak_code', null); if (c && me()) redeemSpeak(c); }
 function speakCodes() {
   if (!isFounder()) return;
-  openSheet(`<h3>${icn('mic')} ${T('Speaking trainer codes', 'Sprechtrainer-Codes')}</h3><p class="ks-tip">${T('Only you and people with a code can talk with Liv. Share the link; you can withdraw a code at any time.', 'Nur Sie und Personen mit Code können mit Liv sprechen. Teilen Sie den Link; einen Code können Sie jederzeit zurückziehen.')}</p>
+  openSheet(`<h3>${icn('mic')} ${T('Liv’s voice and codes', 'Livs Stimme und Codes')}</h3><div id="sp_voice"></div><h4 class="sp-h">${T('Codes for ElevenLabs', 'Codes für ElevenLabs')}</h4><p class="ks-tip">${T('For now, Liv talks only with people who have a code. Give codes to adults only. You can withdraw a code at any time.', 'Vorerst spricht Liv nur mit Personen, die einen Code haben. Geben Sie Codes nur Erwachsenen. Sie können einen Code jederzeit zurückziehen.')}</p>
     <div class="row" style="gap:.5rem;align-items:flex-end;flex-wrap:wrap"><label class="ks-l" style="flex:1;min-width:10rem">${T('For', 'Für')}<input class="input" id="sp_label" maxlength="80" placeholder="${T('Name or group (optional)', 'Name oder Gruppe (optional)')}"></label><label class="ks-l">${T('People', 'Personen')}<select class="input" id="sp_uses"><option>1</option><option>5</option><option>20</option><option>50</option></select></label><button class="btn primary" id="sp_make" onclick="KONTO.makeSpeakCode()">${T('Create code', 'Code erstellen')}</button></div>
     <div id="sp_list" style="margin-top:1rem"><p role="status" class="ks-tip">${T('Loading…', 'Wird geladen…')}</p></div>`);
-  icons(); loadSpeakCodes();
+  icons(); loadSpeakCodes(); loadVoice();
+}
+// The owner's switch for the whole platform (worker/src/voice.js): ElevenLabs for people with a code, or Azure for all.
+let voiceNow = null;
+function drawVoice(busy) {
+  const el = $('sp_voice'); if (!el || !voiceNow) return;
+  const { elevenlabs, ready } = voiceNow, off = [!ready.elevenlabs && 'ElevenLabs', !ready.azure && 'Azure'].filter(Boolean);
+  const row = (on, title, text, blocked) => `<button type="button" role="radio" aria-checked="${elevenlabs === on}" ${busy || (blocked && elevenlabs !== on) ? 'disabled' : ''} onclick="KONTO.setVoice(${on})"><i></i><span><b>${title}</b><small>${text}</small></span></button>`;
+  el.innerHTML = `<div class="sp-voice" role="radiogroup" aria-label="${T('Voice for the whole platform', 'Stimme für die ganze Plattform')}">${row(true, T('ElevenLabs with a code', 'ElevenLabs mit Code'), T('People with one of your codes hear ElevenLabs, everyone else Azure.', 'Wer einen Ihrer Codes hat, hört ElevenLabs, alle anderen Azure.'))}${row(false, T('Azure for everyone', 'Azure für alle'), T('ElevenLabs is paused. Your codes stay valid.', 'ElevenLabs macht Pause. Ihre Codes bleiben gültig.'), !ready.azure)}</div>
+    <p class="ks-tip" role="status">${off.length ? T(`${off.join(' and ')} is not connected yet.`, `${off.join(' und ')} ist noch nicht verbunden.`) : ''}</p>`;
+}
+async function loadVoice() {
+  const el = $('sp_voice'); if (!el) return;
+  el.innerHTML = `<p class="ks-tip" role="status">${T('Loading…', 'Wird geladen…')}</p>`;
+  try { voiceNow = await workerGet('/voice/choice'); drawVoice(); }
+  catch (e) { voiceNow = null; if (el.isConnected) el.textContent = e.status === 404 || e.status === 405 ? '' : err(e); }
+}
+async function setVoice(on) {
+  if (!voiceNow || voiceNow.elevenlabs === on) return;
+  const before = voiceNow.elevenlabs; voiceNow.elevenlabs = on; drawVoice(true);
+  try { await workerPost('/voice/choice', { elevenlabs: on }); toastM(on ? T('People with a code now hear ElevenLabs.', 'Personen mit Code hören jetzt ElevenLabs.') : T('Everyone now hears Azure.', 'Alle hören jetzt Azure.')); }
+  catch (e) { voiceNow.elevenlabs = before; toastM(err(e)); }
+  drawVoice(); $('sp_voice')?.querySelector('[aria-checked="true"]')?.focus();
 }
 async function loadSpeakCodes() {
   const el = $('sp_list'); if (!el) return;
@@ -955,7 +977,7 @@ async function makeSpeakCode() {
   catch (e) { toastM(err(e)); } finally { btn.disabled = false; }
 }
 async function revokeSpeakCode(code) {
-  if (!confirm(T('Withdraw this code? Everyone who used it loses the speaking trainer.', 'Code zurückziehen? Alle, die ihn benutzt haben, verlieren den Sprechtrainer.'))) return;
+  if (!confirm(T('Withdraw this code? Everyone who used it loses ElevenLabs and the speaking trainer.', 'Code zurückziehen? Alle, die ihn benutzt haben, verlieren ElevenLabs und den Sprechtrainer.'))) return;
   try { await workerPost('/speak/codes/revoke', { code }); loadSpeakCodes(); } catch (e) { toastM(err(e)); }
 }
 
@@ -971,7 +993,7 @@ async function viewAdmin() {
   const link = c => location.origin + location.pathname + '?invite=' + c;
   page('', `<section class="kd-hero cv-grid"><div><p class="kd-eye">${T('Site owner', 'Betreiber/in')}</p><h1>${T('What is happening on Deutschklinik', 'Was auf Deutschklinik passiert')}</h1>
       <p class="kd-hi">${T(`${s.users || 0} accounts · ${s.new7 || 0} new this week`, `${s.users || 0} Konten · ${s.new7 || 0} neu diese Woche`)}</p>
-      <div class="row"><button class="btn kd-cta" onclick="KONTO.inviteLearner()">${icn('send')} ${T('Invite a learner', 'Lernende einladen')}</button><a class="btn kd-ghost" href="#/klasse">${icn('calendar-plus')} ${T('My teaching terms', 'Meine Kursdurchgänge')}</a><button class="btn kd-ghost" onclick="KONTO.emailUsers()">${icn('mail')} ${T('Email users','Nutzern schreiben')}</button><a class="btn kd-ghost" href="#owner-accounts" onclick="event.preventDefault();document.getElementById('owner-accounts').open=true;document.getElementById('owner-accounts').scrollIntoView({behavior:'smooth'});KONTO.loadOwnerUsers()">${icn('users')} ${T('Manage accounts','Konten verwalten')}</a><button class="btn kd-ghost" onclick="KONTO.inviteSheet()">${icn('send')} ${T('Invite someone', 'Jemanden einladen')}</button><button class="btn kd-ghost" onclick="KONTO.speakCodes()">${icn('mic')} ${T('Speaking trainer codes', 'Sprechtrainer-Codes')}</button></div></div></section>
+      <div class="row"><button class="btn kd-cta" onclick="KONTO.inviteLearner()">${icn('send')} ${T('Invite a learner', 'Lernende einladen')}</button><a class="btn kd-ghost" href="#/klasse">${icn('calendar-plus')} ${T('My teaching terms', 'Meine Kursdurchgänge')}</a><button class="btn kd-ghost" onclick="KONTO.emailUsers()">${icn('mail')} ${T('Email users','Nutzern schreiben')}</button><a class="btn kd-ghost" href="#owner-accounts" onclick="event.preventDefault();document.getElementById('owner-accounts').open=true;document.getElementById('owner-accounts').scrollIntoView({behavior:'smooth'});KONTO.loadOwnerUsers()">${icn('users')} ${T('Manage accounts','Konten verwalten')}</a><button class="btn kd-ghost" onclick="KONTO.inviteSheet()">${icn('send')} ${T('Invite someone', 'Jemanden einladen')}</button><button class="btn kd-ghost" onclick="KONTO.speakCodes()">${icn('mic')} ${T('Liv’s voice and codes', 'Livs Stimme und Codes')}</button></div></div></section>
     ${APP_CONFIG.grammarFeedback ? '<section class="kd-card" id="owner-grammar-feedback"></section>' : ''}
     <section class="kd-card" id="owner-film-feedback" aria-label="${T('Film feedback','Filmfeedback')}"></section>
     ${kpis([['users', s.users || 0, T('accounts', 'Konten'), `${s.confirmed || 0} ${T('confirmed', 'bestätigt')}`], ['user-plus', s.new7 || 0, T('new this week', 'neu diese Woche'), `${s.new30 || 0} ${T('in 30 days', 'in 30 Tagen')}`], ['log-in', s.signin7 || 0, T('signed in this week', 'angemeldet diese Woche')],
@@ -1261,6 +1283,7 @@ header .brand{flex-shrink:0}@media(min-width:1100px){header .wrap{max-width:1220
 .ks-2{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.ks-dt{display:grid;gap:.55rem}textarea.input{resize:vertical;min-height:4.2rem;font:inherit}
 .ks-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:.3rem}.ks-seg button{display:flex;flex-direction:column;align-items:center;gap:.2rem;padding:.55rem .3rem;border:1px solid var(--line);background:var(--panel);border-radius:.7rem;font-weight:600;font-size:.8rem;color:var(--mut);cursor:pointer}
 .ks-seg button[aria-checked="true"]{border-color:var(--ac);background:var(--ac-salt);color:var(--ac)}
+.sp-h{margin:1.4rem 0 .2rem;font-size:1rem}.sp-voice{display:grid;gap:.5rem;margin-top:.8rem}.sp-voice button{display:flex;gap:.7rem;align-items:flex-start;text-align:left;padding:.75rem .85rem;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:inherit;font:inherit;cursor:pointer;min-height:44px}.sp-voice button:disabled{opacity:.6;cursor:default}.sp-voice b,.sp-voice small{display:block}.sp-voice small{color:var(--mut);margin-top:.1rem;line-height:1.35}.sp-voice i{flex:none;width:18px;height:18px;margin-top:.15rem;border:2px solid var(--mut);border-radius:50%}.sp-voice [aria-checked="true"]{border-color:var(--ac);background:var(--ac-salt)}.sp-voice [aria-checked="true"] i{border:6px solid var(--ac)}.sp-voice button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
 .ks-invite{display:flex;gap:.7rem;align-items:center;padding:.7rem .8rem;border-radius:.8rem;background:color-mix(in srgb,var(--org) 12%,var(--card));border:1px solid color-mix(in srgb,var(--org) 40%,var(--line))}
 .ks-invite img{height:40px;max-width:70px;object-fit:contain;border-radius:6px}.ks-invite .ic{width:40px;height:40px;display:grid;place-items:center;border-radius:.6rem;background:var(--org);color:#fff}.ks-invite b{display:block}.ks-invite small{color:var(--mut)}
 .ks-card{border:1px solid var(--line);background:var(--card);border-radius:.8rem;padding:.8rem .9rem;margin:0 0 .9rem}
@@ -1337,7 +1360,7 @@ document.head.appendChild(st);
 window.KONTO = { emailUsers, emailLearners, level, lang, helpLang, setHelpLang, passMark, canOpen, lvState, unlock, lockSheet, unlocked: unlockedSet, profile: () => P, org: () => ORG, brand, applyBrand, view, routes: ROUTES, fillMe, saveLevel, askLevel,
   signupFields, signupCheck, signupData, request, reqFields, sendRequest, join, decide, inviteSheet, makeSiteInvite, delSiteInvite, codeSheet,
   saveOrg, dropLogo, orgPass, addClass, classPass, invite, delInvite, moveMember, removeMember, addTask, delTask, copy, reload, refresh, liveClassSheet, saveLiveClass, sendClassInvite, sendClassInviteNow, inviteLearner, previewInvite, loadOwnerUsers, deleteAccountSheet, deleteAccount, decideLiveRequest, applyLiveClass,
-  student, unlockFor, saveSettings, setCourse, unenroll, leave, T, can, mode, ready, gate, featureOf, saveSite, lookup, signupAs, checkInvitationMail, speakCodes, makeSpeakCode, revokeSpeakCode, previewWelcome: () => { location.hash = '#/start/besucher'; } };
+  student, unlockFor, saveSettings, setCourse, unenroll, leave, T, can, mode, ready, gate, featureOf, saveSite, lookup, signupAs, checkInvitationMail, speakCodes, makeSpeakCode, revokeSpeakCode, setVoice, previewWelcome: () => { location.hash = '#/start/besucher'; } };
 window.addEventListener('acct:in', e => { reload().then(() => {
   pendingSpeak();
   if(e.detail&&e.detail.fresh&&/^#?\/?$/.test(location.hash))location.hash='#/start';
