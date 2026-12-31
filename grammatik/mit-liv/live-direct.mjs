@@ -19,7 +19,7 @@ export async function directTransport(account,base){
   function hangUp(){clearInterval(watch);socket?.close();socket=null}
   return {
     access,
-    comparison:{'hybrid/3':'Liv · Explain','chat/3':'Liv · Quick chat','practice/1':'Liv · Practise with Minka'},
+    comparison:{'hybrid/3':'Liv · Explain'},
     connect(choice){
       hangUp();
       const address=new URL('/liv/live/'+choice,service);

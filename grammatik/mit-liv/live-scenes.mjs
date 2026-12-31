@@ -37,34 +37,11 @@ export function filmContext(v,clips,shots,frames){
     .filter(Boolean).join(' · ').slice(0,200);
 }
 
-// A German example still points to its shot if the model omits its key.
-// Avoid guessing with ambiguous single words such as "sie".
-const normal=s=>s.replace(/[.!?,“”‘’\x22'…]/g,'').trim().replace(/\s+/g,' ');
+// The tutor names the picture of the sentence it is saying. Nothing is guessed from single words: a picture that only
+// nearly fits confuses more than it helps.
 export function pictureFor(phrase,cards){
-  if(/^[a-z][a-z0-9]{0,17}$/.test(phrase.board||"")&&phrase.board!=="constructor")return phrase.board;
-  if(phrase.lang!=='de')return;
-  const t=normal(phrase.text);
-  // An exact, unique phrase in a newly published scene needs no new rule.
-  // Preserve the capital in Sie and avoid guessing from just a pronoun.
-  if(cards&&t.includes(' ')){
-    const hits=[...cards].filter(([,card])=>normal(card[3])===t);
-    // the scene of the step lesson comes before the same words in the film
-    const own=hits.find(([,card])=>typeof card[2]==='string');
-    if(own)return own[0];
-    if(hits.length===1)return hits[0][0];
-  }
-  if(t==='Wie heißen Sie')return 'name';
-  if(t==='Wie heißen sie')return 'names';
-  const s=t.toLowerCase();
-  for(const [key,re] of [
-    ['solo',/^ich spiele$/],['friend',/^du spielst$/],['team',/^wir spielen( mit dem ball)?$/],
-    ['girl',/das mädchen|es lacht/],['mia',/mia spielt|sie lacht/],
-    ['chair',/\bstuhl\b/],['camera',/\bkamera\b/],['shoes',/\bschuhe\b/],['photo',/^das foto$/],
-    ['ich',/^ich mache/],['wir',/^wir machen/],
-    ['du',/du kommst|kommst du/],['ihr',/ihr kommt|kommt ihr/],
-    ['polite',/^kommen sie/],['her',/wie heißt sie/],['he',/^er kommt/],['she',/^sie kommt/],
-    ['about',/^sie sind da/],['you',/^ihr seid/],['us',/^wir sind da/]
-  ])if(re.test(s))return key;
+  const key=phrase.board;
+  return typeof key==='string'&&/^[a-z][a-z0-9]{0,17}$/.test(key)&&cards?.has(key)?key:undefined;
 }
 
 // Build a new index from the lesson that actually loaded, including new

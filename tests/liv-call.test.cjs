@@ -114,18 +114,23 @@ test('the tutor resolves examples only to real Chapter 1 shots',async()=>{
    if(clip)assert.ok(shots[cue]?.[n]?.[1],id);
    else assert.ok(cue>0&&cue<60);
  }
- const shot=text=>pictureFor({lang:'de',text});
- assert.equal(shot('Du kommst!'),'du');
- assert.equal(shot('Ihr kommt.'),'ihr');
- assert.equal(shot('Wie heißen sie?'),'names');
- assert.equal(shot('Wie heißen Sie?'),'name');
- assert.equal(shot('das Mädchen'),'girl');
- assert.equal(shot('Sie lacht.'),'mia');
- assert.equal(shot('wir spielen'),'team');
- assert.equal(shot('sie'),undefined);
- assert.equal(pictureFor({lang:'en',text:'chair',board:'https://example.com'}),undefined);
- assert.equal(cards.has('__proto__'),false);
- assert.equal(pictureFor({lang:'de',text:'sie',board:'she'}),'she');
+ // Nothing is guessed from single words: only the picture the tutor names, and only if the lesson has it.
+ assert.equal(pictureFor({lang:'de',text:'der Stuhl'},cards),undefined);
+ assert.equal(pictureFor({lang:'de',text:'sie',board:'she'},cards),'she');
+ assert.equal(pictureFor({lang:'de',text:'sie',board:'nothere'},cards),undefined);
+ assert.equal(pictureFor({lang:'en',text:'chair',board:'https://example.com'},cards),undefined);
+ assert.equal(pictureFor({lang:'en',text:'x',board:'__proto__'},cards),undefined);
+});
+test('Liv learns what every picture shows, and only pictures of the step lesson are offered',async()=>{
+ const {lessonIndex,describe}=await import('../grammatik/mit-liv/live-context.mjs');
+ assert.equal(describe(['strasse','lena walk','adler idle','kamera']),'strasse, Lena walking, Frau Adler, kamera');
+ const steps={cards:new Map([['c1s1',[1,'','strasse | opa:walk','Er kommt.','He’s coming.','Liv']]]),rows:[['He','Er kommt.',[['c1s1','Er kommt.']],'er is he','scene']]};
+ const film={cards:new Map([['he',[1,'x',0,'Er kommt.','','']]]),rows:[['Clip','x',[['he','Er kommt.']],'what they say','clip']]};
+ const {cards,rows}=lessonIndex(steps,film,'Title',shot=>shot);
+ assert.deepEqual([...cards.keys()],['c1s1']);
+ assert.deepEqual(rows[1][2],[['c1s1','Er kommt.','He’s coming.','strasse | opa:walk']]);
+ assert.deepEqual(rows[2].slice(2,4),[[],'what they say']);
+ assert.deepEqual([...lessonIndex(null,film).cards.keys()],['he']);
 });
 test('the paused film supplies the current shot, even with subtitles off',async()=>{
  const {filmContext}=await import('../grammatik/mit-liv/live-scenes.mjs');
@@ -137,7 +142,7 @@ test('the paused film supplies the current shot, even with subtitles off',async(
 });
 
 test('the guide follows lesson edits, new cues and reordered or deleted clips on reload',async()=>{
- const {buildLesson,pictureFor}=await import('../grammatik/mit-liv/live-scenes.mjs');
+ const {buildLesson}=await import('../grammatik/mit-liv/live-scenes.mjs');
  const welcome={title:'Welcome',duration:26,subs:[[1,'Ich spiele.','I play.']]};
  const original={title:'A call',lines:[{id:'ask'}],answers:['private answer'],name:'private name'};
  const shots={ask:[[0,'du','du kommst']],new:[[0,'handLena','Ich lese.']]};
@@ -153,7 +158,6 @@ test('the guide follows lesson edits, new cues and reordered or deleted clips on
  assert.equal(next.rows[2][0],original.title);
  assert.deepEqual(next.cards.get('du').slice(0,5),[2,'ask',1,'Und du, kommst du?','And you, are you coming?']);
  assert.equal(next.cards.get(next.rows[1][2][0][0])[3],'Ich lese.');
- assert.equal(pictureFor({lang:'de',text:'Ich lese!'},next.cards),next.rows[1][2][0][0]);
  assert.equal(next.rows.at(-1)[3],'Ich lese gern.');
  assert.doesNotMatch(JSON.stringify(next.rows),/private|A call/);
  assert.ok(!buildLesson([welcome,added],shots,frames).cards.has('du'));
