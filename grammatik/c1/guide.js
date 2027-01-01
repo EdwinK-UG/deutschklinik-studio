@@ -190,6 +190,7 @@ function mount(o) {
   // the chapter's private film: sentences and exercises at once, the picture as soon as it can be drawn
   const loaded=o.audio().then(a=>{story=script(c.n,a);}).catch(()=>{story=null;});
   if(c.n===413){main.style.setProperty('--below','465px');main.style.setProperty('--least','740px');}   // its words stand below the picture
+  else if(!/(^|\/)c1\//.test(o.film)){main.style.setProperty('--below','440px');main.style.setProperty('--least','524px');}   // a character scene has its caption and buttons below
   const sentences=k=>story&&scenes[k].question?(window.C1Steps[c.n]?.e[k-1]||[]).map(story.sentence).filter(Boolean):[];
 
   const NAMES={watch:T('Watch','Ansehen'),keep:T('Remember','Merken'),say:T('Listen and say it','Hören und sprechen'),ask:T('Your turn','Du bist dran'),round:T('Practise','Üben'),task:T('Exercise','Übung'),end:T('Done','Geschafft')};
@@ -314,9 +315,10 @@ function mount(o) {
     round(step){
       const r=story?.rounds[step.k]; if(!r){body.innerHTML=kicker(NAMES.round)+`<p class="cg-note">${T('This exercise comes with the film, which can’t load right now.','Diese Übung gehört zum Film, der gerade nicht geladen werden kann.')}</p>`;return;}
       const sibs=steps[i].filter(x=>x.kind==='round'), explain=(at,value)=>{
-        const own=r.why(at,value), lines=r.react.map(story.line).filter(Boolean), told=lines.filter(l=>l.who==='narrator');
-        const heard=lines.filter(l=>l.who!=='narrator').map(l=>`<span class="cg-reply"><b>${H(who(l.who))}:</b> <span lang="de">${rich(l.text)}</span></span>`).join('');
-        return rich(own||told.map(l=>l.text).join(' ')||'')+heard;
+        // the film's two voices keep their order: "So there's a comma there" follows the sentence it is about
+        const own=r.why(at,value), lines=r.react.map(story.line).filter(l=>l&&!(own&&l.who==='narrator'));
+        return rich(own||'')+lines.map((l,k)=>l.who==='narrator'?(k?`<span class="cg-reply">${rich(l.text)}</span>`:rich(l.text))
+          :`<span class="cg-reply"><b>${H(who(l.who))}:</b> <span lang="de">${rich(l.text)}</span></span>`).join('');
       };
       exercise({...r,label:NAMES.round+(sibs.length>1?` · ${sibs.indexOf(step)+1} ${T('of','von')} ${sibs.length}`:''),check:v=>window.C1Rounds.grade(r,v),why:explain,
         note:r.spare?T('You don’t need every part.','Du brauchst nicht alle Teile.'):'',

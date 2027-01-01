@@ -61,7 +61,7 @@ function scenePlayer(win, sound, done, texts) {
   }
   const player = {
     bare(on) { root.classList.toggle('bare', on); },
-    async part(i) { k = i; await moment({ ms: 1500 }); root.classList.add('poster'); box.hidden = false; box.style.display = ''; },
+    async part(i) { k = i; await moment({ ms: 3200 }); /* everyone is on stage by then */ root.classList.add('poster'); box.hidden = false; box.style.display = ''; },
     ahead() {},
     play() {
       calm(); shown = ''; root.classList.remove('bare', 'poster'); box.style.display = 'none'; S.scenes = [all[k]]; S.scene = 0;

@@ -130,6 +130,9 @@
 /* Liv's window stands beside the lesson and takes its room from the right */
 @media(min-width:1060px){body.with-live-tutor .gr-ch.c1-guide{--wide:min(1160px,100vw - 440px)}}
 @media(min-width:1060px) and (max-width:1399px){body.with-live-tutor .cg-main:is([data-kind=keep],[data-kind=say],[data-kind=ask],[data-kind=round]){grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}}
+/* the way on stays in sight on every screen */
+.cg-nav{position:sticky;bottom:0;z-index:5;padding:.55rem 0 calc(.55rem + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 22%)}
+@media(max-width:1059px){body.with-live-tutor .cg-nav{bottom:var(--live-bar,80px)}}
 @media(max-width:800px){.gr-ch.c1-guide{--wide:100%}}
 @media(max-width:620px){
   .c1-guide .cg-tools{gap:5px}
@@ -141,8 +144,7 @@
   .cg-film{border-radius:0;width:100vw!important;margin-left:calc(50% - 50vw)}
   .cg-body{padding-top:.75rem}
   .cg-rule{font-size:1.12rem}
-  .cg-nav{position:sticky;bottom:0;z-index:5;margin:.9rem 0 .8rem;padding:.55rem 0 calc(.55rem + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 22%);flex-wrap:nowrap}
-  body.with-live-tutor .cg-nav{bottom:var(--live-bar,80px)}
+  .cg-nav{margin:.9rem 0 .8rem;flex-wrap:nowrap}
   body.with-live-tutor .cg-main:not([data-kind=watch]) .cg-film{width:58vw!important;margin-inline:auto;border-radius:18px}
   .cg-nav [data-focus-next]{flex:1}
   .cg-links a.btn{width:100%}
