@@ -1680,11 +1680,16 @@ export async function mount(film, listen) {
       duration += dur + linger;
       return { id, start, end: duration, act };
     });
+  const starts = titleList.map((_, i) => seq.find((s) => s.act === i + 1).start);
+  if (film.part != null) {
+    seq = seq.filter(s => s.act === film.part + 1);
+    duration = seq.at(-1).end;
+  }
+  const beginning = seq[0].start;
   const viewed = viewingTime(
     seq,
     seq.map((s) => L[s.id]),
   );
-  const starts = titleList.map((_, i) => seq.find((s) => s.act === i + 1).start);
   const icons = {
     prev: 'M5 5v14M19 5 8 12l11 7Z',
     next: 'M19 5v14M5 5l11 7-11 7Z',
@@ -1703,7 +1708,7 @@ export async function mount(film, listen) {
     return escapeText(s).replace(/\{(\w+):([^}]+)\}/g, '<mark class="$1">$2</mark>');
   }
   let clockDt = 1 / 30,
-    pos = 0,
+    pos = beginning,
     run = false,
     mode = 'film',
     prev = 0,
@@ -1790,7 +1795,7 @@ export async function mount(film, listen) {
       if (at < duration) caption(id, t);
       cue(id, t, run);
     } else {
-      filmScene('b01', 0, 0);
+      filmScene(film.part == null ? 'b01' : seq[0].id, 0, beginning);
     }
     const board = boardData[id];
     $('read').hidden = poster || !board;
@@ -1828,12 +1833,12 @@ export async function mount(film, listen) {
     $('toggle').innerHTML = svg(run ? 'pause' : 'play');
     $('toggle').ariaLabel = run ? 'Pause' : 'Play';
     $('hero').hidden = run || (!poster && pos < duration);
-    $('hero').innerHTML = svg('play') + (poster ? 'Play film' : pos >= duration ? 'Replay' : 'Resume');
+    $('hero').innerHTML = svg('play') + (poster ? (film.part == null ? 'Play film' : 'Play clip') : pos >= duration ? 'Replay' : 'Resume');
   }
   function seek(at, go = run) {
     stopVoice();
     poster = false;
-    pos = Math.min(Math.max(at, 0), duration);
+    pos = Math.min(Math.max(at, beginning), duration);
     run = go;
     prev = performance.now();
     lastFrame = prev;
@@ -2068,6 +2073,7 @@ export async function mount(film, listen) {
     const { id, start } = locate(pos);
     pos = Math.min(duration, start + sound.step(L[id], pos - start, elapsed));
     if (pos >= duration) {
+      window.frameElement?.dkClip?.done();
       run = false;
       hero();
       stopVoice();
@@ -2082,6 +2088,7 @@ export async function mount(film, listen) {
       if (mode === 'game') gameFrame();
       else frame(pos, true);
     };
+    $('scrub').min = beginning;
     $('scrub').max = duration;
     $('chapters').innerHTML = titleList
       .map((s, i) => '<option value="' + i + '">' + (i + 1) + ' · ' + escapeText(s) + '</option>')
@@ -2180,7 +2187,7 @@ export async function mount(film, listen) {
     controls();
     for (let i = 0; i < 5; i++) {
       await new Promise(requestAnimationFrame);
-      frame(0);
+      frame(beginning);
     }
     $('transport').hidden = false;
     $('loading').hidden = true;

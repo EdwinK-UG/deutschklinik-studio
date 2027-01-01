@@ -150,7 +150,7 @@ test('Timed-out chapter frames offer recovery and cannot replace a newer page',a
   let timer,cancelled;
   const ctx=vm.createContext({
     window:{GRAM_PRACTICE:catalog},document:w.document,location:w.location,
-    acct:()=>({id:1}),lessonEpoch:0,allowed:()=>true,lessonFilm:null,
+    acct:()=>({id:1}),lessonEpoch:0,allowed:()=>true,lessonFilm:null,restartKey:()=>"",chLevel:()=>"A2",
     V:()=>main,$:id=>w.document.getElementById(id),en:()=>true,hashOf:n=>'#/g/'+n,
     cur:null,curView:null,livSession:null,
     setTimeout:fn=>(timer=fn),clearTimeout:token=>{cancelled=token}

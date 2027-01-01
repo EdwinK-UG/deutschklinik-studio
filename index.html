@@ -22,14 +22,14 @@
 <meta property="og:image:alt" content="Deutschklinik">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Deutschklinik","url":"https://deutschklinik.com/","inLanguage":["en","de"]},{"@type":"Organization","name":"Deutschklinik","url":"https://deutschklinik.com/","logo":"https://deutschklinik.com/icon-512.png","email":"support@deutschklinik.com"}]}</script>
-<link rel="preload" as="script" href="konto.js?v=9ac50d99f1ce">
+<link rel="preload" as="script" href="konto.js?v=5aa5462bee07">
 <script>
 // Files the address needs start travelling at once, not after everything before them has run.
 (h=>{
   const early=(rel,href,as)=>{const l=document.createElement('link');l.rel=rel;l.href=href;if(as)l.as=as;else l.crossOrigin='';document.head.append(l)};
   let member=false;try{member=!!localStorage.getItem('gd_session')}catch{}
   if(/^#\/(g|v|kurs)\b/.test(h)||member&&/^(#\/?|#\/start)?$/.test(h))
-    ['grammatik/catalog.js?v=8e9405630fc3','grammatik/illustrations.js?v=fd38d95aa169','grammatik/grammatik.js?v=58d8b9f67e8e'].forEach(f=>early('preload',f,'script'));
+    ['grammatik/catalog.js?v=8e9405630fc3','grammatik/illustrations.js?v=fd38d95aa169','grammatik/grammatik.js?v=95ac979d2cd0'].forEach(f=>early('preload',f,'script'));
   if(/^#\/(w\/.*|cats?\b.*)?$/.test(h)){const l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='';l.href='core.bin?v=2a6842e1378a';document.head.append(l)}   // word search needs the dictionary
   if(member||/^#\/g\//.test(h)){early('preconnect','https://vnnhyhicppkexdibuqyu.supabase.co');early('preconnect','https://woerterbuch-bilder.edwin1kitaka.workers.dev')}
 })(location.hash);
@@ -657,7 +657,7 @@ function loadGram(){
   if(!gramP)gramP=Promise.all([
     typeof LESSON_EXERCISES==='undefined'&&scriptFile('grammatik/catalog.js?v=8e9405630fc3',true),
     !window.GRAM_ART&&scriptFile('grammatik/illustrations.js?v=fd38d95aa169',true),
-    !window.GRAM&&scriptFile('grammatik/grammatik.js?v=58d8b9f67e8e',true),
+    !window.GRAM&&scriptFile('grammatik/grammatik.js?v=95ac979d2cd0',true),
   ]).catch(e=>{gramP=null;throw e});
   return gramP;
 }
@@ -672,6 +672,17 @@ function activityStyle(url) {
     document.head.appendChild(link);
   }));
   return activityStyles.get(url);
+}
+// Load the C1 guide on the C1 dashboard or on a direct lesson link.
+// Learners can still reach the regular exercises if an asset is offline.
+let guideP;
+function loadC1Guide(){
+  return guideP??=Promise.all([
+    !window.C1Concepts&&scriptFile('grammatik/c1/concepts.js?v=4b37db703953',true),
+    !window.LivGuard&&scriptFile('grammatik/mit-liv/guard.js?v=f498d07ed2ba',true),
+    !window.C1Guide&&scriptFile('grammatik/c1/guide.js?v=052ad9c4f5aa',true),
+    activityStyle('grammatik/c1/guide.css?v=ae76851e1d82')
+  ]).catch(()=>{guideP=null;});
 }
 const grammarActivities = {
   A2:()=>import('./grammatik/activities/a2.mjs?v=d434a64b7e2e'),
@@ -3482,6 +3493,6 @@ if(tabs&&!tabs.querySelector('[data-t="play"]')){const a=document.createElement(
 </script>
 <!-- ===== /Spiele ===== -->
 <script src="js/course-mail.js"></script>
-<script src="js/learner-journey.js?v=d08bc6c074fe" data-styles="assets/journey/learner.css?v=74e51a561828"></script>
-<script src="konto.js?v=9ac50d99f1ce"></script>
+<script src="js/learner-journey.js?v=6805d0e6d8ff" data-styles="assets/journey/learner.css?v=23b6b991136d"></script>
+<script src="konto.js?v=5aa5462bee07"></script>
 </body></html>

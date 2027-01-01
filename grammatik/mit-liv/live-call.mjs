@@ -26,8 +26,12 @@ function makeButton(text,action,cls){
   const b=el('button',text,cls);b.type='button';b.onclick=action;return b;
 }
 export function install(config,page){
-  const {root,notice}=page;
-  const lessonExample=()=>page.example?.()||screenOf(window.LivTutor?.here)||page.title;
+  const {root,notice,signal}=page;
+  // A1 owns a document. A C1 concept lives on a route and releases its
+  // microphone, call, keyboard shortcuts and layout when that route closes.
+  const tutor=page.tutor??window.LivTutor;
+  const listen=(target,name,fn,capture=false)=>target.addEventListener(name,fn,{capture,signal});
+  const lessonExample=()=>page.example?.()||screenOf(tutor?.here)||page.title;
   const siteStyle=el('style',`
     @media(min-width:1060px){body.with-live-tutor{padding-right:376px}}
     @media(max-width:1059px){body.with-live-tutor{padding-bottom:calc(var(--live-tutor,90px) + 16px)}body.with-live-tutor .st-foot{bottom:var(--live-bar,80px)}}
@@ -37,7 +41,7 @@ export function install(config,page){
   const host=el('aside');
   host.setAttribute('aria-label','Talk to Liv');
   const panel=host.attachShadow({mode:'open'});
-  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=11';
+  const style=el('link');style.rel='stylesheet';style.href=new URL('./live-call.css?v=11',import.meta.url).href;
   const launch=makeButton('Talk to Liv',show,'launch');
   const shell=el('section',null,'call');
   const picture=el('div',null,'stage');
@@ -74,8 +78,8 @@ export function install(config,page){
   }
   const shows=shot=>typeof shot==='string'&&shot?describe(LivStage.words(shot)):'';
   // An answer that would solve the open exercise is stopped before it is heard. The example takes its place.
-  const leaks=text=>window.LivTutor?.leaks(text)??false;
-  const onPage=line=>{const here=window.LivTutor?.here;return !!here?.picture&&!here.exercise&&here.german===line};
+  const leaks=text=>tutor?.leaks(text)??false;
+  const onPage=line=>{const here=tutor?.here;return !!here?.picture&&!here.exercise&&here.german===line};
   const explain=(keys,stop)=>chat?.explainView(keys,stop);
   let touched=0;for(const t of ['pointerdown','keydown','wheel','touchmove'])root.addEventListener(t,()=>{touched=Date.now()},{passive:true});
   // Two Livs, each with her own way of talking and her own boards. kit is the one of the open call.
@@ -91,7 +95,7 @@ export function install(config,page){
           calm:()=>Date.now()-touched>8000&&!document.hidden}};
     },
     earlier(){
-      const guide=lessonIndex(window.LivTutor?.lesson()??window.LivStep?.script(),page.film?.()??{cards:[],rows:[]},page.title,shows);
+      const guide=lessonIndex(tutor?.lesson()??window.LivStep?.script(),page.film?.()??{cards:[],rows:[]},page.title,shows);
       const board=teachingBoard(shell,el,makeButton,explain,guide.cards,onPage);
       return {talk:conversation,hide:board.hide,
         example(x){if(x?.picture)guide.cards.set('example',['',null,x.picture,x.german,x.english,'An example like it']);else guide.cards.delete('example')},
@@ -100,7 +104,7 @@ export function install(config,page){
     }
   };
   let kit=null;const made={};
-  function use(name){const next=made[name]??=kits[name]();if(kit&&kit!==next)kit.hide();kit=next;kit.example(window.LivTutor?.here?.exercise?.example);return kit}
+  function use(name){const next=made[name]??=kits[name]();if(kit&&kit!==next)kit.hide();kit=next;kit.example(tutor?.here?.exercise?.example);return kit}
   const hideBoard=()=>kit?.hide();
   const api={
     leaks,
@@ -137,6 +141,7 @@ export function install(config,page){
         drawing=g;const land=el('div');land.innerHTML=g.hills;picture.prepend(...land.childNodes);
         return g.init(canvas,()=>picture.hidden=true);
       }).then(rig=>{
+        if(signal?.aborted){rig.dispose?.();return}
         actor=rig;actor.act('wave',null,'');refresh();
       }).catch(()=>{picture.hidden=true});
     }
@@ -251,7 +256,7 @@ export function install(config,page){
     }
   }
   function refresh(){
-    kit?.example(window.LivTutor?.here?.exercise?.example);
+    kit?.example(tutor?.here?.exercise?.example);
     if(shell.hidden){corner();return}
     picture.hidden=!!page.rig?.();
     if(!chat)return;
@@ -280,26 +285,30 @@ export function install(config,page){
       if(text)chat.focusOn(text);
     }
   });
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)chat?.hide()});
-  window.addEventListener('pagehide',collapse);
+  listen(document,'visibilitychange',()=>{if(document.hidden)chat?.hide()});
+  listen(window,'pagehide',collapse);
   if(online){
     const again=()=>{if(waiting&&!shell.hidden)activate('')};
     const out=()=>{if(!shell.hidden)collapse()};
     const site=window.parent;
     for(const [name,act] of [['acct:in',again],['speak:access',again],['acct:out',out]]){
-      site.addEventListener(name,act);window.addEventListener('pagehide',()=>site.removeEventListener(name,act),{once:true});
+      listen(site,name,act);window.addEventListener('pagehide',()=>site.removeEventListener(name,act),{once:true,signal});
     }
   }
-  document.addEventListener('keydown',e=>{
+  listen(document,'keydown',e=>{
     if(e.composedPath().includes(host)&&e.key!=='Escape')e.stopPropagation();
   },true);
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!shell.hidden&&!document.querySelector('dialog[open]'))collapse()});
+  listen(document,'keydown',e=>{if(e.key==='Escape'&&!shell.hidden&&!document.querySelector('dialog[open]'))collapse()});
   // Pages without a button of their own get one in the corner.
   function corner(){launch.hidden=!!root.querySelector('.lh-talk')}
   // Every new step or answer is news for Liv.
-  window.LivTutor?.attach({name:'Liv',talk:show});
-  window.LivTutor?.on(e=>{if(e.type!=='help')queueMicrotask(refresh)});
+  tutor?.attach?.({name:'Liv',talk:show});
+  tutor?.on?.(e=>{if(e.type!=='help')queueMicrotask(refresh)});
   // An invitation opens her at once. Everybody else taps the button.
   shell.hidden=true;if(config.open)show();refresh();
-  return {refresh,get running(){return connected}};
+  signal?.addEventListener('abort',()=>{
+    collapse();room.disconnect();actor?.dispose?.();siteStyle.remove();host.remove();
+    for(const key of ['--live-tutor','--live-bar'])document.body.style.removeProperty(key);
+  },{once:true});
+  return {refresh,show,stop:()=>chat?.end(),get running(){return connected}};
 }

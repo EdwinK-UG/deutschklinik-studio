@@ -114,13 +114,16 @@ window.LivStep=(()=>{
   // ---- one step
   function step(){
     const {clip}=S, C=lesson().clips[clip], total=C.steps.length, i=S.i, s=C.steps[i];
+    const kind={say:'Listen',ear:'Listen and choose',gap:'Fill the gap',you:'Your turn',build:'Build a sentence',keep:'Review'};
     const wide=s.shot&&s.kind!=='ear';
     env.root.innerHTML=`<div class="st-play">
-      <div class="st-top">${btn('home',icon('ChevronLeft')+'<span class="st-sr">All scenes</span>','st-round')}
-        <div class="st-dots" role="progressbar" aria-label="Step ${i+1} of ${total}" aria-valuemin="1" aria-valuemax="${total}" aria-valuenow="${i+1}">${C.steps.map((_,k)=>`<i class="${k<i?'st-past':k===i?'st-now':''}"></i>`).join('')}</div>${LivHelp.button()}</div>
+      <div class="st-top">${btn('home',icon('ChevronLeft')+'All scenes','st-scenes')}
+        <div class="st-jump"><select aria-label="Jump to a step">${C.steps.map((x,k)=>`<option value="${k}" ${k===i?'selected':''}>${k+1} · ${kind[x.kind]}</option>`).join('')}</select>
+        <div class="st-dots" role="progressbar" aria-label="Step ${i+1} of ${total}" aria-valuemin="1" aria-valuemax="${total}" aria-valuenow="${i+1}">${C.steps.map((_,k)=>`<i class="${k<i?'st-past':k===i?'st-now':''}"></i>`).join('')}</div></div>${LivHelp.button()}</div>
       ${wide?`<button type="button" class="st-picture" data-go="again" aria-label="Hear the sentence again"><canvas></canvas></button>`:''}
       <div class="st-body">${({say,gap,ear,you,keep,build})[s.kind](s)}</div>
       <div class="st-foot">${i?btn('prev','Back','link'):'<span></span>'}<div class="st-forward"></div></div></div>`;
+    env.root.querySelector('.st-jump select').onchange=e=>open(clip,Number(e.target.value),S.from);
     S.view=wide?show(env.root.querySelector('.st-picture canvas'),s.shot,{hold:s.kind==='gap'||s.kind==='build'?1.35:undefined}):null;
     S.solved=false;S.missed=false;S.shown=false;S.built=0;
     tutor?.tell('step',{at:context()});
@@ -222,7 +225,13 @@ window.LivStep=(()=>{
   function open(clip,i,from){
     const p=store();S={clip,from,i:0};
     const last=lesson().clips[clip].steps.length-1;S.i=i??(from||p.done[clip]?0:Math.min(p.at[clip]||0,last));
-    if(from)p.open=null;else{p.at[clip]=S.i;p.open=clip}
+    if(from)p.open=null;else{
+      // Older saves advanced in order. Remember the first unfinished step
+      // separately from the step currently being viewed.
+      p.through??={};
+      p.through[clip]??=p.at[clip]||0;
+      p.at[clip]=S.i;p.open=clip;
+    }
     LivHelp.setup({chapter:here(),lines:lines()});
     env.save();stop();step();env.root.focus({preventScroll:true});scrollTo(0,0);
   }
@@ -246,11 +255,13 @@ window.LivStep=(()=>{
     if(act==='pick')return answer(n===s.right,el,s,n);
     if(act==='next'){
       if(s.kind==='you')env.state.name=env.root.querySelector('#ownName').value.trim().split(/\s+/)[0]||env.state.name;
+      if(!S.from && S.i===p.through[S.clip])p.through[S.clip]++;
       if(S.i+1<C.steps.length)return open(S.clip,S.i+1,S.from);
       const then=onwards();
       if(S.from)(p.back??={})[S.from+'.'+(S.clip+1)]=true;
+      else if(p.through[S.clip]<C.steps.length){p.at[S.clip]=p.through[S.clip]}
       else{p.done[S.clip]=true;p.at[S.clip]=0;env.scene?env.scene(S.clip+1):env.state.watched[S.clip+1]=true}
-      tutor?.tell('scene',{chapter:here(),scene:S.clip+1});
+      if(S.from||p.done[S.clip])tutor?.tell('scene',{chapter:here(),scene:S.clip+1});
       if(then)return enter(then);
       home();
     }

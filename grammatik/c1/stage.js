@@ -5143,8 +5143,9 @@ export async function mount(film, listen) {
     return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + icons[name] + '"/></svg>';
   }
   const fmt = (t) => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
-  const seq = Object.values(L).filter((l) => l.start !== undefined),
-    duration = film.duration,
+  const seq = Object.values(L).filter((l) => l.start !== undefined && (film.part == null || l.act === film.part)),
+    beginning = seq[0].start,
+    duration = film.part == null ? film.duration : seq.at(-1).end,
     viewed = viewingTime(seq, seq);
   // the recording leads and the picture follows it (voice.js)
   const sound = createVoice({
@@ -5154,7 +5155,7 @@ export async function mount(film, listen) {
     }),
     voice = sound.element,
     stop = sound.stop;
-  let pos = 0,
+  let pos = beginning,
     run = false,
     poster = true,
     mode = 'film',
@@ -5165,12 +5166,12 @@ export async function mount(film, listen) {
     $('play').innerHTML = svg(run ? 'pause' : 'play');
     $('play').ariaLabel = run ? 'Pause' : 'Play';
     $('splash').hidden = run || (!poster && pos < duration);
-    $('splash').innerHTML = svg('play') + (poster ? 'Play film' : 'Replay');
+    $('splash').innerHTML = svg('play') + (poster ? (film.part == null ? 'Play film' : 'Play clip') : 'Replay');
   }
   function drawAt(time) {
     let l = find(time),
       t = time - l.start;
-    if (poster) filmScene(seq[0], 2.35, 2.35);
+    if (poster) filmScene(seq[0], 2.35, beginning + 2.35);
     else {
       filmScene(l, t, time);
       if (time < duration) caption(l, t);
@@ -5211,7 +5212,7 @@ export async function mount(film, listen) {
   function seek(t, playing = run) {
     stop();
     poster = false;
-    pos = Math.max(0, Math.min(duration, t));
+    pos = Math.max(beginning, Math.min(duration, t));
     run = playing;
     last = performance.now();
     if (run) $('board').open = false;
@@ -5526,6 +5527,7 @@ export async function mount(film, listen) {
     $('chapter').textContent = 'C1 · Grammatik · ' + film.no;
     $('title').textContent = film.title;
     for (let id of ['prev', 'next', 'wide']) $(id).innerHTML = svg(id);
+    $('scrub').min = beginning;
     $('scrub').max = duration;
     for (let [i, section] of film.sections.entries())
       $('section').add(new Option(i + 1 + ' · ' + heading(section), String(i)));
@@ -5633,6 +5635,7 @@ export async function mount(film, listen) {
     const l = find(pos);
     pos = Math.min(l.start + sound.step(l, pos - l.start, delta), duration);
     if (pos >= duration) {
+      window.frameElement?.dkClip?.done();
       run = false;
       stop();
       playButton();
@@ -5644,7 +5647,7 @@ export async function mount(film, listen) {
     await warmup();
     for (let j = 0; j < 4; j++) {
       await new Promise(requestAnimationFrame);
-      drawAt(0);
+      drawAt(beginning);
     }
     playButton();
     $('transport').hidden = false;

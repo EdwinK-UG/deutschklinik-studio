@@ -54,7 +54,13 @@ async function cast(film) {
 // Stage the small, individually signed clips so that seeking, replay and exercise feedback
 // do not depend on network round trips. Object URLs are released with the iframe.
 async function loadRecordings(film, cues) {
-  const queue = Object.entries(film.lines);
+  // In the guided player keep all timing/illustration data, but fetch only the
+  // voices in the chosen act. The chapter's original player still loads everything.
+  const queue = Object.entries(film.lines).filter(([id, line]) => {
+    if (film.part == null) return true;
+    line.text = cues[prefix + id + '|' + line.who]?.say || '';
+    return chapter === 417 ? line.act === film.part + 1 : line.start !== undefined && line.act === film.part;
+  });
   const total = queue.length;
   let done = 0;
   async function next() {
@@ -97,12 +103,21 @@ async function start() {
   const audio = await requestLesson();
   const film = JSON.parse(audio?.[prefix + 'data|-']?.say || 'null');
   if (film?.id !== chapter || film.format !== 'c1-rive-v1') throw Error('Wrong lesson');
+  const part = window.frameElement?.dkClip?.index;
+  if (Number.isInteger(part) && part >= 0 && part < (film.sections || film.titleList).length) {
+    film.part = part;
+    for (const id of ['prev','next','section','chapters','practice','playAlong']) {
+      const node = document.getElementById(id);
+      if (node && node.tagName !== 'SECTION') node.hidden = true;
+    }
+  }
   const [{ mount }] = await Promise.all([
-    chapter === 417 ? import('./repair.js?v=4') : import('./stage.js?v=4'),
+    chapter === 417 ? import('./repair.js?v=5') : import('./stage.js?v=5'),
     cast(film),
     loadRecordings(film, audio),
   ]);
   await mount(film, listen);
+  window.frameElement?.dkClip?.ready();
   status.hidden = true;
   wrap.hidden = false;
   // On a portrait phone the lesson should start just below the controls. Let the
@@ -118,6 +133,7 @@ async function start() {
 
 start().catch(() => {
   loading.abort();
+  window.frameElement?.dkClip?.failed();
   status.textContent = 'The film couldn’t load. You can still use the lesson below. ';
   const retry = document.createElement('button');
   retry.textContent = 'Try again';

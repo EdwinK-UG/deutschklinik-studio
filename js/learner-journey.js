@@ -65,6 +65,21 @@ function learning(uid,update) {
   if (update) sandbox=update(sandbox);
   return sandbox;
 }
+// A reset starts a new course run. Historical attempts still belong to
+// the learner, including results a teacher needs for assignments.
+function resetAt(level){
+  const user=window.ACCT?.user()?.id;
+  return user && level ? Number(learning(user)?.resets?.[level])||0 : 0;
+}
+function restart(user,level,chapters){
+  learning(user,data=>{
+    const places={...data.places}, scenes={...data.scenes};
+    delete places[level];
+    for(const c of chapters)if(c.level===level)delete scenes[c.n];
+    return {...data,places,scenes,resets:{...data.resets,[level]:Date.now()},skip:{...data.skip,[level]:true}};
+  });
+  GRAM.journey.invalidate();
+}
 function slot(uid,field,key,value) {
   learning(uid,data=>({...data,[field]:{...data[field],[key]:value}}));
 }
@@ -124,7 +139,7 @@ function enter(n,level,part,frame) {
 function remember(n,level,part){
   const uid=window.ACCT?.user()?.id;
   if(!uid || !level || KONTO.profile()?.role!=='learner')return;
-  const prev=ACCT.learning?.(uid)?.places?.[level];
+  const prev=learning(uid)?.places?.[level];
   const anchor=allowedPart(part)?part:prev?.n===n && allowedPart(prev.part)?prev.part:null;
   if(prev?.n===n && prev.part===anchor && Date.now()-prev.at<15000)return;
   slot(uid,'places',level,{n,part:anchor,at:Date.now()});
@@ -136,8 +151,9 @@ window.addEventListener('acct:out',stop);
 // IDs from the current catalog count, at the class's current pass mark.
 function model(chapters,level,results,data,place) {
   const byId=new Map(), scores=new Map(), latest=new Map();
+  const since=Number(data.resets?.[level])||0;
   for (const r of results) {
-    if (!(r.total>0))continue;
+    if (r.at<=since || !(r.total>0))continue;
     const key=r.ch+'/'+r.ex;
     scores.set(key,Math.max(scores.get(key)||0,r.score/r.total));
     if (r.at>(latest.get(r.ch)?.at||0))latest.set(r.ch,r);
@@ -154,7 +170,7 @@ function model(chapters,level,results,data,place) {
     let resume=r?{at:r.at,part:'ue-'+r.ex}:null;
     if(live?.begun && (!resume || live.seen>resume.at))resume={at:live.seen,part:'liv'};
     for(const saved of [data.places?.[level],place?.ch===c.n?{...place,n:c.n}:null]){
-      if(saved?.n===c.n && Number.isFinite(saved.at) && (!resume || saved.at>=resume.at))
+      if(saved?.n===c.n && saved.at>since && Number.isFinite(saved.at) && (!resume || saved.at>=resume.at))
         resume={at:saved.at,part:allowedPart(saved.part)?saved.part:null};
     }
     // Move on from a passed exercise. Leave an unfinished exercise at the exact saved position.
@@ -187,6 +203,7 @@ function link(c,full=false){
   if (c.live)return base+'/liv';
   if (c.vocab)return base+(allowedPart(part)&&/^(ue-|grs-)/.test(part)?'/'+part:'/grs-u');
   if (allowedPart(part)&&/^(lesen|hoeren|grs-)/.test(part))return base+'/'+part;
+  if(c.level==='C1' && (/^learn-clip-\d+$/.test(part) || (part?.startsWith('learn-try-') && c.required.includes(part.slice(10)))))return base+'/'+part;
   const id=part?.replace(/^(ue-|learn-)/,'');
   return base+'/learn'+(c.required.includes(id)&&/^[\w-]{1,40}$/.test(id)?'-'+id:'');
 }
@@ -309,6 +326,15 @@ function mount(host,options) {
       ['#/live-classes','users',T('Live classes','Live-Kurse')]
     ].filter(x=>!x[3]||KONTO.mode(x[3])!=='off').map(([url,img,text])=>`<a href="${url}">${icon(img)}${text}${icon('chevron-right')}</a>`).join('')}</div>`;
   }
+  const resetButton=()=>current?button('reset',icon('rotate-ccw')+T('Reset '+level+' progress','Fortschritt in '+level+' zurücksetzen'),'link reset-level'):'';
+  function confirmReset(){
+    show(`<div class="reset-confirm"><h2 id="modal-title">${T('Reset '+level+' progress?','Fortschritt in '+level+' zurücksetzen?')}</h2>
+      <p>${T('Start grammar and vocabulary again from the first topic in your plan. This clears your place and completion marks for '+level+' only.',
+        'Du beginnst mit dem ersten Thema deines Plans. Dein Lernstand und deine Markierungen für Grammatik und Wortschatz in '+level+' werden zurückgesetzt.')}</p>
+      <p>${T('Your goals, study time, past results and other levels stay as they are.','Deine Ziele, Lernzeit, bisherigen Ergebnisse und anderen Niveaus bleiben erhalten.')}</p>
+      ${preview?`<p>${T('This reset only affects your learner preview.','Das Zurücksetzen gilt nur für deine Lernvorschau.')}</p>`:''}
+      <div class="topic-actions">${button('close',T('Cancel','Abbrechen'),'outline')}${button('confirm',T('Reset '+level,level+' zurücksetzen'),'primary')}</div></div>`);
+  }
   function profilePanel(){
     return `<div class="profile-panel">${avatar}<h2 id="modal-title">${H(profile.display_name||T('My profile','Mein Profil'))}</h2>
       <div class="profile-choices">
@@ -316,6 +342,7 @@ function mount(host,options) {
        <a href="#/settings">${icon('settings')}${T('Settings','Einstellungen')}${icon('chevron-right')}</a>
        ${button('theme',icon('sun')+T('Switch appearance','Farbschema wechseln')+icon('chevron-right'))}
        ${button('account',icon('user')+T('Account & sign out','Konto und Abmeldung')+icon('chevron-right'))}
+       ${resetButton()}
       </div>${tools()}</div>`;
   }
   function dashboard(){
@@ -340,7 +367,7 @@ function mount(host,options) {
             <progress aria-label="${category(list[0].vocab)}" max="${list.length}" value="${num}"></progress></div>`;
           }).join('')}
           <p>${T('Complete the required exercises or finish the guided scenes with Liv.','Bestehe die Pflichtübungen oder schließe die geführten Szenen mit Liv ab.')}</p>
-          ${goal?button('goal-topics',T('See my goal topics','Meine Zielthemen ansehen')+arrow,'link'):''}</section>`;
+          ${goal?button('goal-topics',T('See my goal topics','Meine Zielthemen ansehen')+arrow,'link'):''}${resetButton()}</section>`;
       }
     }
     return `<div class="wrap dashboard">${body}</div>`;
@@ -348,7 +375,7 @@ function mount(host,options) {
 
   // The shadow root keeps lesson typography and account controls independent.
   // Preserve open forms through background refreshes of the same account.
-  const signature=JSON.stringify([user,location.hash,level,profile.display_name,en,first,profile.org_id,profile.requested_role,org?.logo_url,org?.name,levels.map(l=>KONTO.lvState(l)),goal,data.skip?.[level],data.time,current?.n,all.map(c=>[c.n,c.done,c.passed,c.resume?.at,c.resume?.part,c.live?.done])]);
+  const signature=JSON.stringify([user,location.hash,level,profile.display_name,en,first,profile.org_id,profile.requested_role,org?.logo_url,org?.name,levels.map(l=>KONTO.lvState(l)),goal,data.skip?.[level],data.resets?.[level],data.time,current?.n,all.map(c=>[c.n,c.done,c.passed,c.resume?.at,c.resume?.part,c.live?.done])]);
   if(host.journeyKey===signature)return;
   host.journeyKey=signature;
   root.innerHTML=`<link rel="stylesheet" href="${H(stylesheet)}"><div id="journey-screen">${header}${dashboard()}</div><dialog aria-labelledby="modal-title"></dialog>`;
@@ -379,6 +406,20 @@ function mount(host,options) {
     }).catch(()=>{});
   }
   let item=current,groups=[],index=0;
+  function sectionJump(c){
+    const base=link(c,true).split('/grs-l')[0]+'/';
+    const entry=(part,name)=>`<option value="${H(base+part)}">${H(name)}</option>`;
+    const scenes=!c.vocab&&window.C1Guide&&window.C1Concepts?.[c.n]?C1Guide.sequence(c.n,[],en):[];
+    const lessons=scenes.length?scenes.map((s,i)=>entry('learn-clip-'+i,(i+1)+' · '+s.title)).join(''):
+      c.live?entry('liv',T('Scenes with Liv','Szenen mit Liv')):c.vocab?entry('grs-l',T('Word list','Wortliste')):'';
+    const activities=!c.vocab&&!c.live?entry('lesen',T('Reading','Lesen'))+entry('hoeren',T('Listening','Hören')):'';
+    const tasks=GRAM.journey.exercises(c.n).map(({id,title},i)=>entry((c.live||c.vocab?'ue-':'learn-')+id,(i+1)+' · '+title)).join('');
+    return `<select class="jump-section" aria-label="${T('Jump to a section','Zum Abschnitt springen')}">
+      <option selected value="">${T('Jump to a section…','Zum Abschnitt springen…')}</option>
+      ${lessons}${activities}
+      ${tasks?`<optgroup label="${T('Exercises','Übungen')}">${tasks}</optgroup>`:''}
+    </select>`;
+  }
   function content(c){
     item=c;
     groups=[];
@@ -402,9 +443,13 @@ function mount(host,options) {
       </div>
       <div class="topic-info" aria-live="polite"><div class="eyebrow">${label(c)} ${c.done?T(' · Complete',' · Erledigt'):c.activity?T(' · In progress',' · Begonnen'):''}</div>
         <h3 lang="de">${H(c.title)}</h3><p>${H(en?descriptions?.[c.n]||teaser(c):c.kick||c.group)}</p></div>
+      ${sectionJump(c)}
       <div class="topic-actions">${launch(c)}<a class="outline" href="${link(c,true)}">${icon(c.vocab?'book-open':'film')}${c.vocab?T('Word list','Wortliste'):T('Full chapter','Ganzes Kapitel')}</a></div>
       </div></div>`);
-    dialog.querySelector('select').onchange=e=>content(groups[+e.target.value][0]);
+    dialog.querySelector('.route-select select').onchange=e=>content(groups[+e.target.value][0]);
+    dialog.querySelector('.jump-section').onchange=e=>{
+      if(active()&&e.target.value){close();location.hash=e.target.value;}
+    };
     search(q=>{
       const box=dialog.querySelector('.results');
       box.hidden=!q.trim();dialog.querySelector('.explore').hidden=!box.hidden;
@@ -495,6 +540,12 @@ function mount(host,options) {
     switch(action){
       case 'theme': document.getElementById('theme')?.click();break;
       case 'account': close();document.getElementById('acct')?.click();break;
+      case 'reset':if(current)confirmReset();break;
+      case 'confirm':
+        if(current&&dialog.querySelector('.reset-confirm')){
+          restart(user,level,chapters);close();KONTO.refresh();
+        }
+        break;
       case 'profile': show(profilePanel());break;
       case 'levels': show(levelGrid());break;
       case 'level':
@@ -530,5 +581,5 @@ function mount(host,options) {
     automatic=true;edit();
   }
 }
-window.LearnerJourney={mount,enter,remember,stop,resetPreview(){sandbox={};}};
+window.LearnerJourney={mount,enter,remember,stop,resetAt,resetPreview(){sandbox={};window.GRAM?.journey?.invalidate();}};
 })();

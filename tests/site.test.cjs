@@ -1017,8 +1017,97 @@ test('the owner can preview the learner view without changing the account', asyn
     await until(() => journey(s)?.querySelector('.hero.B2'));
     assert.equal(writes.length, 0);
     assert.equal(s.window.KONTO.profile().role, 'founder');
+    journeyAction(s,'close');
+    journeyAction(s,'profile');
+    journeyAction(s,'reset');
+    assert.match(journey(s).querySelector('.reset-confirm').textContent,/preview/);
+    journeyAction(s,'confirm');
+    assert.ok(s.window.LearnerJourney.resetAt('B2'));
+    assert.equal(s.window.ACCT.learning('fixture').resets, undefined);
     s.window.KONTO.endPreview();
+    assert.equal(s.window.LearnerJourney.resetAt('B2'),0);
     await until(() => !s.document.querySelector('#learner-journey'));
     assert.equal(s.window.sessionStorage.getItem('dk_learner_preview'), null);
   } finally { await s.close(); }
+});
+
+test('learner journey jumps from a saved exercise to a C1 concept, checks a contrast and resumes it', async ()=>{
+  const lesson={n:408,level:'C1',title:'Bekannt und neu',intro:'Information',understand:[],examples:[],
+    exercises:[1,2,3].map(i=>({id:'ga8-u'+i,type:'choice',title:'Satz '+i,instr:'Wähle.',items:['Der Zug ((hält|halten)).']}))};
+  const s=await site('#/start',{
+    account:true,profile:()=>Response.json([{user_id:'fixture',role:'learner',level:'C1',unlocked:['C1'],ui_lang:'en'}]),
+    request(u){
+      if(u.pathname.endsWith('/learner_places'))return Response.json([{place:{ch:408,part:'ue-ga8-u1'},at:'2025-01-01T12:00:00Z'}]);
+      if(u.pathname.endsWith('/lessons')){s.window.GRAM.add(lesson);return new Response('');}
+    }
+  });
+  try{
+    await until(()=>journey(s)?.querySelector('.hero.C1'));
+    journeyAction(s,'content');
+    const pick=journey(s).querySelector('.jump-section');
+    assert.ok(pick.querySelector('option[value="#/g/408/learn-ga8-u3"]'));
+    pick.value='#/g/408/learn-clip-2';
+    pick.dispatchEvent(new s.window.Event('change'));
+    const q=selector=>s.document.querySelector('.c1-guide '+selector);
+    await until(()=>q('iframe'));
+    assert.equal(q('iframe').dkClip.index,2);
+    assert.equal(q('h1').textContent,'Zwei Objekte');
+    assert.equal(q('details').open,false);
+    q('iframe').dkClip.done();
+    assert.equal(q('details').open,true);
+    const choices=[...s.document.querySelectorAll('[data-choice]')];
+    choices.find(b=>b.textContent==='ihr es').click();
+    assert.match(q('.cg-result').textContent,/Akkusativ/);
+    choices.find(b=>b.textContent==='es ihr').click();
+    assert.match(q('.cg-result').textContent,/Richtig/);
+    assert.ok(q('.lh-talk'));
+    q('[data-sections]').click();
+    assert.equal(q('dialog [data-chapter]').options.length,48);
+    assert.ok(q('dialog a[href="#/g/408/learn-try-ga8-u1"]'));
+    assert.equal(q('[data-focus-next]').hash,'#/g/408/learn-try-ga8-u3');
+    q('[data-close]').click();
+    s.window.location.hash='#/start';
+    await until(()=>journey(s)?.querySelector('.hero.C1'));
+    assert.equal(journey(s).querySelector('.hero a.primary').hash,'#/g/408/learn-clip-2');
+    assert.equal((await s.window.GRAM.results()).length,0);
+    assert.deepEqual(s.errors,[]);
+  }finally{await s.close();}
+});
+
+test('learner journey resets one level only after confirmation and retains historical attempts',async()=>{
+  const s=await site('#/start',{
+    account:true,profile:()=>Response.json([{user_id:'fixture',role:'learner',level:'C1',unlocked:['A1','C1'],ui_lang:'en'}]),
+    results:u=>Response.json(u.searchParams.get('id')==='gt.0'?
+      [{id:1,chapter:408,exercise:'ga8-u1',score:10,total:10,created_at:'2025-09-01T08:00:00Z'}]:[]),
+    request:u=>u.pathname.endsWith('/learner_places')?Response.json([{place:{ch:408,part:'ue-ga8-u3'},at:'2025-09-02T12:00:00Z'}]):undefined
+  });
+  try{
+    await until(()=>journey(s)?.querySelector('.hero.C1'));
+    const w=s.window;
+    w.ACCT.learning('fixture',d=>({...d,goals:{C1:{ids:[408],due:'2030-10-01',start:'2025-12-18',at:1}},
+      time:{'2025-09-01':{phone:180}},scenes:{1:true},places:{C1:{n:408,at:10},A1:{n:1,part:'liv',at:15}}}));
+    assert.match(journey(s).querySelector('.estimate').textContent,/^1\//);
+    journeyAction(s,'profile');
+    journeyAction(s,'reset');
+    journeyAction(s,'close');
+    assert.equal(w.LearnerJourney.resetAt('C1'),0);
+    w.location.hash='#/start/progress';
+    await until(()=>journey(s)?.querySelector('.detail .reset-level'));
+    journeyAction(s,'reset');
+    journeyAction(s,'confirm');
+    await until(()=>w.LearnerJourney.resetAt('C1')>0);
+    w.location.hash='#/start';
+    await until(()=>journey(s)?.querySelector('.hero.C1'));
+    assert.equal(journey(s).querySelector('.hero a.primary').hash,'#/g/408/learn');
+    assert.match(journey(s).querySelector('.estimate').textContent,/^0\//);
+    const saved=w.ACCT.learning('fixture');
+    assert.equal(saved.goals.C1.ids[0],408);
+    assert.equal(saved.time['2025-09-01'].phone,180);
+    assert.equal(saved.places.A1.part,'liv');
+    assert.equal(saved.scenes[1],true);
+    assert.equal(saved.places.C1,undefined);
+    assert.equal((await w.GRAM.results()).length,1);
+    assert.equal(w.LearnerJourney.resetAt('A1'),0);
+    assert.deepEqual(s.errors,[]);
+  }finally{await s.close();}
 });

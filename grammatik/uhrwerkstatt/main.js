@@ -78,27 +78,35 @@ function lesson(D) {
   // a full board on a narrow phone gets smaller letters rather than a cut last line
   function fitBoards() { if (!small.matches) return; for (const { d, its } of B2) { const was = its.map((e) => e.className); its.forEach((e) => { e.className = e.className.replace(/ ?\b(on|off)\b/g, '') + ' on'; }); d.style.fontSize = ''; let s = 1; while (s > 0.7 && d.scrollHeight > d.clientHeight + 1) { s -= 0.04; d.style.fontSize = s + 'em'; } its.forEach((e, i) => { e.className = was[i]; }); } }
   secs.forEach((s) => { const b = el('button', '', s.t); b.type = 'button'; b.onclick = () => go(s.at + 0.02); parts.append(b); s.el = b; });
+  const clip = window.frameElement?.dkClip;
+  const from = secs[clip?.index]?.at ?? 0, to = clip ? (secs[clip.index+1]?.at ?? T) : T;
+  if (clip) {
+    parts.style.display = 'none';
+    $('#play').style.display = 'none';
+    v.currentTime = from;
+    clip.ready();
+  }
   const go = (t) => { v.currentTime = t; show(true); if (!start.hidden) start.click(); else v.play(); };
   let lc = null, ls = -1, lseg = null, dragging = false, frame = 0;
   function put(L, t) { let any = false; for (const { b, d, its } of L) { const on = t >= b.a && t < b.b; let some = false; its.forEach((e, i) => { const o = on && t >= b.items[i].at; if (o) some = true; e.classList.toggle('on', o); e.classList.toggle('off', !o); }); d.style.opacity = on && some ? 1 : 0; d.style.visibility = on && some ? '' : 'hidden'; if (on && some) any = true; } return any; }
   // a narrow stage shows a part of the wide picture: the important point goes to its middle
   const pos = (x) => { const a = stage.clientWidth / Math.max(1, stage.clientHeight), s = Math.min(1, a / (16 / 9)); return s > 0.995 ? 0.5 : Math.min(1, Math.max(0, (x - s / 2) / (1 - s))); };
   function show(force) {
-    const t = v.currentTime; if (small.matches) { put(B, -1); tt.hidden = put(B2, t); } else put(B, t);
+    const t = Math.max(from, Math.min(v.currentTime, to)); if (small.matches) { put(B, -1); tt.hidden = put(B2, t); } else put(B, t);
     const q = F.caps.find((c) => t >= c.a && t < c.b); if (q !== lc || force) { lc = q; cap.innerHTML = q ? `<span class="cap">${capHTML(q)}</span>` : ''; }
     let k = 0; secs.forEach((s, i) => { if (t >= s.at - 0.01) k = i; }); if (k !== ls) { ls = k; secs.forEach((s, i) => s.el.setAttribute('aria-current', i === k)); tt.textContent = secs[k].t; const e = secs[k].el; parts.scrollTo({ left: e.offsetLeft - parts.offsetLeft - 20, behavior: calm.matches ? 'instant' : 'smooth' }); }
     const f = t * F.fps, g = F.seg.find((s) => f >= s.at && f < s.at + s.n) || F.seg[F.seg.length - 1]; if (g !== lseg || force) { lseg = g; v.place(100 * pos(g.fx ?? 0.5) + '% 50%'); stage.classList.toggle('full', Boolean(g.full)); }
-    if (!dragging) $('#seek').value = 1000 * t / T; $('#tm').textContent = mm(t) + ' / ' + mm(T);
+    if (!dragging) $('#seek').value = 1000 * (t-from) / (to-from); $('#tm').textContent = mm(t-from) + ' / ' + mm(to-from);
   }
-  const seek = $('#seek'); seek.oninput = () => { dragging = true; v.currentTime = seek.value / 1000 * T; show(true); }; seek.onchange = () => { dragging = false; };
+  const seek = $('#seek'); seek.oninput = () => { dragging = true; v.currentTime = from + seek.value / 1000 * (to-from); show(true); }; seek.onchange = () => { dragging = false; };
   const pb = $('#pp'), lab = () => { pb.textContent = v.paused ? 'Play' : 'Pause'; };
   pb.onclick = () => { if (!start.hidden) return start.click(); if (v.paused) play(); else v.pause(); };
-  function play() { klang.hush(); ++run; post({ type: 'werkstatt-focus' }); v.play(); lab(); tick(); }
+  function play() { if (clip && v.currentTime >= to - 0.12) v.currentTime = from; klang.hush(); ++run; post({ type: 'werkstatt-focus' }); v.play(); lab(); tick(); }
   start.onclick = () => { start.hidden = true; play(); };
-  $('#bk').onclick = () => { v.currentTime = v.currentTime - 5; show(true); };
-  function tick() { cancelAnimationFrame(frame); show(); if (!v.paused) frame = requestAnimationFrame(tick); }
+  $('#bk').onclick = () => { v.currentTime = Math.max(from, v.currentTime - 5); show(true); };
+  function tick() { cancelAnimationFrame(frame); if (clip && v.currentTime >= to - 0.04) { v.pause(); clip.done(); } show(); if (!v.paused) frame = requestAnimationFrame(tick); }
   v.addEventListener('tap', () => pb.click()); v.addEventListener('play', () => { lab(); tick(); }); v.addEventListener('pause', () => { lab(); show(); }); v.addEventListener('seeked', () => show(true));
-  v.addEventListener('ended', () => bring($('#play')));
+  v.addEventListener('ended', () => clip ? clip.done() : bring($('#play')));
   v.addEventListener('blocked', () => { start.hidden = false; }); v.addEventListener('failed', () => failed('The film can’t load right now. Tap to try again.'));
   addEventListener('message', (e) => { if (fromHost(e) && e.data?.type === 'werkstatt-pause') { v.pause(); klang.hush(); } });
   new ResizeObserver(() => { fitBoards(); lseg = null; show(true); }).observe(stage); fitBoards(); show(true); document.fonts?.ready.then(fitBoards);
