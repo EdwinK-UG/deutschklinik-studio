@@ -222,8 +222,8 @@ test('A tutor sees where the learner is, never the solution of an open question'
   w.HTMLDialogElement.prototype.showModal=function(){this.open=true};
   w.HTMLDialogElement.prototype.close=function(){this.open=false};
   w.LivHelp.setup({chapter:3,esc:s=>String(s),icon:()=>'',lines:{}});
-  const seen=[],asked=[];
-  const leave=w.LivTutor.attach({name:'Liv',ask:async(at,question)=>{asked.push([at,question]);return {say:'Look at the first line again.'}},onEvent:e=>seen.push(e)});
+  const seen=[];let talked=0;
+  const leave=w.LivTutor.attach({name:'Liv',talk:()=>talked++,onEvent:e=>seen.push(e)});
   w.LivReader.select(3,state,'read');mount();
   const at=w.LivTutor.here,item=data.readings[0];
   assert.equal(at.practice,'r1');assert.deepEqual([...at.choices],[...item.check.slice(1)]);
@@ -232,16 +232,16 @@ test('A tutor sees where the learner is, never the solution of an open question'
   w.document.querySelector('[data-ask-liv="how"]').click();
   assert.ok(board().open);assert.match(board().textContent,/How it works/);
   assert.ok(!w.LivGuard.leaks(board().querySelector('.lh-lead').textContent,w.LivHelp.secret));
-  w.LivHelp.close();w.document.querySelector('[data-ask-liv]').click();
-  board().querySelector('#lhAsk').value='Who is it about?';
-  board().querySelector('form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
-  assert.equal(asked.length,1);assert.equal(asked[0][1],'Who is it about?');assert.ok(!('right' in asked[0][0]));
   w.LivHelp.close();
+  // "Talk to Liv" opens the tutor's own window. It is only there for people who may use it.
+  assert.ok(w.document.body.classList.contains('may-talk'));
+  w.document.querySelector('.lh-talk').click();
+  assert.equal(talked,1);assert.ok(!board().open);
   tap('pick:'+((item.right+1)%3));tap('pick:'+item.right);
   assert.deepEqual(seen.map(e=>e.type),['help','mistake','solved']);
   assert.equal(seen[2].first,false);
   w.LivTutor.next();assert.equal(state.reader.active,'r2');
   w.LivReader.select(3,state,'l1');mount();
   assert.equal(w.LivTutor.here.german,null,'the story stays hidden until it was heard');
-  leave();w.LivReader.leave();
+  leave();assert.ok(!w.document.body.classList.contains('may-talk'));w.LivReader.leave();
 });

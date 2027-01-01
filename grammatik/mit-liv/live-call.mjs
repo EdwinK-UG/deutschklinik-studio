@@ -1,30 +1,16 @@
 import {liveTransport} from './live-transport.mjs?v=2';
 import {directTransport,redeemCode} from './live-direct.mjs?v=3';
-import {conversation} from './live-speech.mjs?v=12';
+import {conversation} from './live-speech.mjs?v=13';
 import {teachingBoard} from './live-board.mjs?v=5';
-import {filmContext,buildLesson} from './live-scenes.mjs?v=4';
-import {screenOf,lessonIndex,describe} from './live-context.mjs?v=2';
+import {screenOf,lessonIndex,describe} from './live-context.mjs?v=3';
 
-// Only authored lesson content. Exclude personalised greetings, answer fields,
-// grades and the user's profile from Liv's context.
-// Pages with "Ask Liv" say themselves what the learner is looking at (tutor.js).
-const withAsk=()=>['steps','reader','learn','play','practice','speaking','home'].includes(view);
-function lessonExample(){
-  const own=withAsk()&&screenOf(window.LivTutor?.here);
-  if(own)return own;
-  if(view==='first'){
-    const i=s.intro;
-    if(i===0)return 'Hallo!';
-    if(i===5)return 'Du bist …';
-    const item=i<8?(i===3&&s.tired?PATH.feel:PATH.welcome[i]):null;
-    return item?item[0].replace('@','…'):currentIntro().de;
-  }
-  if((view==='film'||view==='cinema')&&video)return filmContext(video,CLIPS,shots,frames);
-  if(view==='reader')return root.querySelector('.lr-active span,.lr-passage .lr-line span')?.textContent || 'Chapter 1 · Reading';
-  if(view==='speaking'||view==='examples'||view==='review')
-    return root.querySelector('#roleWords,.sentence[lang=de],.sentence')?.textContent.trim() || 'Chapter 1 · Personal pronouns';
-  return [CLIPS[s.part]?.title,CLIPS[s.part]?.line].filter(Boolean).join(' · ')||'Chapter 1';
-}
+// Works on every A1 lesson page. page is what the call needs from it (app.js for Chapter 1, verbs.js for the others):
+//   root, notice(text), pause()      its element, a short message, stop everything that sounds
+//   garden()                         loads the picture of Liv (liv/garden.js)
+//   title                            what to say when nothing on the page is open
+//   optional: example() what the learner looks at when tutor.js does not know · film() the film's lines and pictures ·
+//   rig() and mode() Liv when she already stands on the page herself
+// Only authored lesson content goes to Liv. Personalised greetings, answer fields, grades and the profile never do.
 function el(name,text,cls){
   const node=document.createElement(name);
   if(text)node.textContent=text;
@@ -34,7 +20,9 @@ function el(name,text,cls){
 function makeButton(text,action,cls){
   const b=el('button',text,cls);b.type='button';b.onclick=action;return b;
 }
-export function install(config){
+export function install(config,page){
+  const {root,notice}=page;
+  const lessonExample=()=>page.example?.()||screenOf(window.LivTutor?.here)||page.title;
   const siteStyle=el('style',`
     @media(min-width:1060px){body.with-live-tutor{padding-right:376px}}
     @media(max-width:1059px){body.with-live-tutor{padding-bottom:calc(var(--live-tutor,90px) + 16px)}body.with-live-tutor .st-foot{bottom:var(--live-bar,80px)}}
@@ -42,13 +30,12 @@ export function install(config){
   `);
   document.head.append(siteStyle);
   const host=el('aside');
-  host.setAttribute('aria-label','Ask Liv');
+  host.setAttribute('aria-label','Talk to Liv');
   const panel=host.attachShadow({mode:'open'});
-  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=7';
+  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=8';
   const launch=makeButton('Talk to Liv',show,'launch');
   const shell=el('section',null,'call');
   const picture=el('div',null,'stage');
-  picture.innerHTML=Garden.hills;
   const canvas=el('canvas');
   const tag=el('strong',null,'tag');tag.hidden=true;
   picture.append(canvas,tag);
@@ -62,8 +49,8 @@ export function install(config){
   document.body.append(host);
   // Online the learner's own account opens the call. On the owner's Mac it is still the private test code.
   const online=!!config.livUrl,account=config.account;
-  let channel,chat,actor,loading,connected=false,waiting=false,code='',attempt=0,example='';
-  const current=()=>view==='first'&&$('field')&&live?live:actor;
+  let channel,chat,actor,drawing,loading,connected=false,waiting=false,code='',attempt=0,example='';
+  const current=()=>page.rig?.()??actor;
   const mark=(word='')=>{
     root.querySelectorAll('.modelLine .syllable').forEach(n=>{
       const k=n.textContent.toLowerCase().replace(/[^a-zäöüß]/g,'');
@@ -73,15 +60,15 @@ export function install(config){
   };
   function restore(){
     mark();
-    if(current()===live&&live&&latest)live.act(latest.gesture,null,latest.mode||'');
-    else actor?.act('nod',null,'');
+    const own=page.rig?.();
+    if(own)own.act(page.gesture(),null,page.mode?.()||'');else actor?.act('nod',null,'');
   }
   function pause(){
-    pauseExamples();stopSequence();pauseMenu();window.LivStep?.quiet();
+    page.pause();window.LivStep?.quiet();
     root.querySelectorAll('.syllable.lit').forEach(n=>n.classList.remove('lit'));
   }
   const steps=window.LivTutor?.lesson()??window.LivStep?.script();
-  const guide=lessonIndex(steps,buildLesson(CLIPS,shots,frames,COURSE.lesson.examples),window.LivTutor?.here?.title||'Chapter 1',
+  const guide=lessonIndex(steps,page.film?.()??{cards:[],rows:[]},page.title,
     shot=>typeof shot==='string'?describe(LivStage.words(shot)):'');
   const board=teachingBoard(shell,el,makeButton,(keys,stop)=>chat?.explainView(keys,stop),guide.cards,
     line=>{const here=window.LivTutor?.here;return !!here?.picture&&!here.exercise&&here.german===line});
@@ -93,15 +80,14 @@ export function install(config){
     lessonSounding:()=>!!(window.LivStep?.sounding||window.LivHelp?.sounding),
     present:board.present,
     inCall:on=>shell.classList.toggle('live',on),
-    presentWords(text,reply){if(view!=='first')board.words(text,reply)},
-    el,makeButton,mouthAt:Garden.mouthAt,restore,
+    presentWords(text,reply){if(!page.rig?.())board.words(text,reply)},
+    el,makeButton,mouthAt:(...a)=>drawing?.mouthAt(...a),restore,title:page.title,
     silence:()=>current()?.stop(),wake:ms=>current()?.wake(ms),
     beforeCall(){
-      pause();connected=true;
-      if(view==='cinema'||view==='film'||view==='reader')chat.focusOn(lessonExample());
+      pause();connected=true;chat.focusOn(lessonExample());
     },
     afterCall(){connected=false;board.hide()},
-    speaking:draw=>current()?.act('explain',draw,current()===live?latest?.mode||'':''),
+    speaking:draw=>current()?.act('explain',draw,page.rig?.()?page.mode?.()||'':''),
     demonstrate(mode,word,draw,changed){
       mark(word);
       if(!changed)return;
@@ -115,13 +101,17 @@ export function install(config){
     board.hide();++attempt;
     chat?.dispose();chat=null;connected=false;
     channel?.close();channel=null;
-    body.replaceChildren();shell.hidden=true;launch.hidden=withAsk();
+    body.replaceChildren();shell.hidden=true;corner();
     document.body.classList.remove('with-live-tutor');
   }
   function show(){
+    if(!shell.hidden)return;
     launch.hidden=true;shell.hidden=false;document.body.classList.add('with-live-tutor');
     if(!loading){
-      loading=Garden.init(canvas,()=>picture.hidden=true).then(rig=>{
+      loading=page.garden().then(g=>{
+        drawing=g;const land=el('div');land.innerHTML=g.hills;picture.prepend(...land.childNodes);
+        return g.init(canvas,()=>picture.hidden=true);
+      }).then(rig=>{
         actor=rig;actor.act('wave',null,'');refresh();
       }).catch(()=>{picture.hidden=true});
     }
@@ -132,7 +122,7 @@ export function install(config){
   function heading(...rest){
     const top=el('div',null,'meter');
     const close=makeButton('×',collapse,'closeChat');close.setAttribute('aria-label','Close');
-    top.append(el('strong','Ask Liv · AI'),close);
+    top.append(el('strong','Liv · AI tutor'),close);
     body.replaceChildren(top,el('h2','Talk to Liv'),...rest);
   }
   // After signing in, or after a code was accepted elsewhere on the site, the panel goes on by itself.
@@ -160,7 +150,7 @@ export function install(config){
     body.replaceChildren();
     const top=el('div',null,'meter');
     const close=makeButton('×',collapse,'closeChat');close.setAttribute('aria-label','Close');
-    top.append(el('strong','Chapter 1 · Voice test'),close);
+    top.append(el('strong','Voice test on this Mac'),close);
     const form=el('form',null,'unlock');
     const label=el('label','Your private test code');label.htmlFor='invite';
     const input=el('input');input.id='invite';input.type='password';input.required=true;
@@ -184,7 +174,7 @@ export function install(config){
       code=value;channel=pending;body.replaceChildren();
       pending.onDisconnect=()=>{
         if(channel!==pending)return;
-        collapse();toast('Voice disconnected. Tap Talk to Liv to reconnect.');
+        collapse();notice('Voice disconnected. Tap Talk to Liv to reconnect.');
       };
       example=lessonExample();
       chat=conversation(body,{...api,live:{...channel,access:(start,signal)=>start?channel.access(true,signal):Promise.resolve(state)},example},5,collapse);
@@ -204,8 +194,8 @@ export function install(config){
     const similar=window.LivTutor?.here?.exercise?.example;
     if(similar?.picture)guide.cards.set('example',['',null,similar.picture,similar.german,similar.english,'An example like it']);
     else guide.cards.delete('example');
-    if(shell.hidden){launch.hidden=withAsk();return}
-    picture.hidden=!!($('field')&&live);
+    if(shell.hidden){corner();return}
+    picture.hidden=!!page.rig?.();
     if(!chat)return;
     if(connected)pause();
     const next=lessonExample();
@@ -221,14 +211,14 @@ export function install(config){
   // An explicit request to play a clip or record a practice answer takes
   // priority over the live microphone. No recording goes to both features.
   root.addEventListener('click',e=>{
-    if(connected&&e.target.closest('[data-act="toggle"],[data-act="hear"],[data-act="introAgain"],[data-read="record"],[data-read="play"],[data-read="replay"],[data-read="mine"]'))chat?.end();
+    if(connected&&e.target.closest('[data-act="toggle"],[data-act="hear"],[data-act="introAgain"],[data-act="watch"],[data-act="full"],[data-act^="phrase"],[data-act^="listen"],[data-act="record"],[data-read="record"],[data-read="play"],[data-read="replay"],[data-read="mine"]'))chat?.end();
   },true);
   root.addEventListener('click',e=>{
     if(!chat)return;
     const line=e.target.closest('.lr-line,.modelLine,#roleWords,.sentence');
-    if(line && !withAsk()){
+    if(line && page.example?.()){
       if(connected)pause();
-      const text=view==='first'?lessonExample():line.querySelector('span')?.textContent||line.textContent;
+      const text=page.rig?.()?lessonExample():line.querySelector('span')?.textContent||line.textContent;
       if(text)chat.focusOn(text);
     }
   });
@@ -246,9 +236,12 @@ export function install(config){
     if(e.composedPath().includes(host)&&e.key!=='Escape')e.stopPropagation();
   },true);
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!shell.hidden&&!document.querySelector('dialog[open]'))collapse()});
-  // "Ask Liv" offers the call; every new step or answer is news for Liv.
+  // Pages without a button of their own get one in the corner.
+  function corner(){launch.hidden=!!root.querySelector('.lh-talk')}
+  // Every new step or answer is news for Liv.
   window.LivTutor?.attach({name:'Liv',talk:show});
   window.LivTutor?.on(e=>{if(e.type!=='help')queueMicrotask(refresh)});
-  shell.hidden=true;show();refresh();
+  // An invitation opens her at once. Everybody else taps the button.
+  shell.hidden=true;if(config.open)show();refresh();
   return {refresh,get running(){return connected}};
 }

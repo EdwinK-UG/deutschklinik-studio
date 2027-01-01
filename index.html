@@ -22,14 +22,14 @@
 <meta property="og:image:alt" content="Deutschklinik">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Deutschklinik","url":"https://deutschklinik.com/","inLanguage":["en","de"]},{"@type":"Organization","name":"Deutschklinik","url":"https://deutschklinik.com/","logo":"https://deutschklinik.com/icon-512.png","email":"support@deutschklinik.com"}]}</script>
-<link rel="preload" as="script" href="konto.js?v=b5d0ee5f513e">
+<link rel="preload" as="script" href="konto.js?v=95aad1a37409">
 <script>
 // Files the address needs start travelling at once, not after everything before them has run.
 (h=>{
   const early=(rel,href,as)=>{const l=document.createElement('link');l.rel=rel;l.href=href;if(as)l.as=as;else l.crossOrigin='';document.head.append(l)};
   let member=false;try{member=!!localStorage.getItem('gd_session')}catch{}
   if(/^#\/(g|v|kurs)\b/.test(h)||member&&/^(#\/?|#\/start)?$/.test(h))
-    ['grammatik/catalog.js?v=8e9405630fc3','grammatik/illustrations.js?v=fd38d95aa169','grammatik/grammatik.js?v=23a5c78da840'].forEach(f=>early('preload',f,'script'));
+    ['grammatik/catalog.js?v=8e9405630fc3','grammatik/illustrations.js?v=fd38d95aa169','grammatik/grammatik.js?v=83480422c341'].forEach(f=>early('preload',f,'script'));
   if(/^#\/(w\/.*|cats?\b.*)?$/.test(h)){const l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='';l.href='core.bin?v=2a6842e1378a';document.head.append(l)}   // word search needs the dictionary
   if(member||/^#\/g\//.test(h)){early('preconnect','https://vnnhyhicppkexdibuqyu.supabase.co');early('preconnect','https://woerterbuch-bilder.edwin1kitaka.workers.dev')}
 })(location.hash);
@@ -436,7 +436,7 @@ kbd{font:600 .66rem Inter,system-ui,sans-serif;padding:.1rem .35rem;border-radiu
 <div class="modal" id="modal" aria-hidden="true"><div class="sheet" id="sheet" role="dialog" aria-modal="true" tabindex="-1"></div></div>
 
 <script src="js/icons.js?v=a30bf8cabe3d"></script>
-<script src="config.js?v=36d88b49965a"></script>
+<script src="config.js?v=56c6f59cb21b"></script>
 <script src="js/email-verification.js?v=78508355d0ab"></script>
 <script src="js/pages.js?v=f620e015c1b5"></script>
 <script src="js/course-counts.js?v=c692b4d3b9a3"></script>
@@ -445,7 +445,7 @@ kbd{font:600 .66rem Inter,system-ui,sans-serif;padding:.1rem .35rem;border-radiu
 <script src="js/game-messages.js?v=f0e0633452ab"></script>
 <script src="js/render-safety.js?v=cbceea56a80a"></script>
 <script src="js/dictionary-english.js?v=28771e7e1e26" data-curated="content/dictionary-english.json?v=422a7563148c" data-shards="content/english/{xx}.json?v=1497a4840e8b"></script>
-<script src="js/site-design.js?v=8bdabe28df73"></script>
+<script src="js/site-design.js?v=7bd493db543c"></script>
 <script src="js/lesson-help.js?v=30cd19dce3be"></script>
 <script id="data" type="application/octet-stream" data-src="core.bin?v=2a6842e1378a" data-defs="defs.bin?v=e5dfed095d11"></script>
 <script>
@@ -640,7 +640,7 @@ function loadGram(){
   if(!gramP)gramP=Promise.all([
     typeof LESSON_EXERCISES==='undefined'&&scriptFile('grammatik/catalog.js?v=8e9405630fc3',true),
     !window.GRAM_ART&&scriptFile('grammatik/illustrations.js?v=fd38d95aa169',true),
-    !window.GRAM&&scriptFile('grammatik/grammatik.js?v=23a5c78da840',true),
+    !window.GRAM&&scriptFile('grammatik/grammatik.js?v=83480422c341',true),
   ]).catch(e=>{gramP=null;throw e});
   return gramP;
 }
@@ -3452,5 +3452,5 @@ if(tabs&&!tabs.querySelector('[data-t="play"]')){const a=document.createElement(
 </script>
 <!-- ===== /Spiele ===== -->
 <script src="js/course-mail.js"></script>
-<script src="konto.js?v=b5d0ee5f513e"></script>
+<script src="konto.js?v=95aad1a37409"></script>
 </body></html>

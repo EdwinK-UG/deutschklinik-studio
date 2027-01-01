@@ -3,13 +3,12 @@
 // A tutor registers once:
 //   const leave = LivTutor.attach({
 //     name: 'Liv',
-//     async ask(at, question) {},    // the learner typed a question; at = LivTutor.here
-//                                    // return {say, boards}: one or two sentences, and up to six boards (see below)
-//     talk() {},                     // optional: "Talk to Liv" in the Ask Liv board starts a voice call
+//     talk() {},                     // opens the conversation; "Talk to Liv" is on every page while a tutor with talk is there
 //     async listen(at) {},           // the learner speaks now; return {ok, note}. note is shown under the sentence
 //     onEvent(event) {},             // step · solved · mistake · spoken · scene · help
 //   });
-// Without a tutor "Ask Liv" still works: help.js explains every exercise, shows every scene and looks up words.
+// Without a tutor nothing is missing: "How does this work?" (help.js) explains every exercise.
+// LivTutor.voice(host, page) brings the live voice (live-call.mjs). The course page says who may use it.
 //
 // LivTutor.here says where the learner is: chapter, scene, step, the German sentence, its English, who speaks,
 // what the picture shows and the rule of the scene. It never holds the learner's name or saved results.
@@ -39,7 +38,25 @@ window.LivTutor=(()=>{
     board:(items,title)=>window.LivHelp?.board(items,title)??0,
     help:()=>window.LivHelp?.open(),
     on(f){ears.add(f);return ()=>ears.delete(f)},
-    attach(t){guest=t;page?.refresh();return ()=>{if(guest===t){guest=null;page?.refresh()}}},
+    attach(t){
+      const marks=()=>document.body?.classList.toggle('may-talk',!!guest?.talk);
+      guest=t;marks();page?.refresh();return ()=>{if(guest===t){guest=null;marks();page?.refresh()}};
+    },
+    // host.voice() answers with the addresses of the voice service for people who may talk to Liv, and null for the others.
+    // page is what the call needs from the lesson page (live-call.mjs).
+    async voice(host,desk){
+      let panel=null;
+      const start=async()=>{
+        const config=panel?null:await host.voice?.().catch(()=>null);
+        if(!config||panel)return;
+        try{panel=(await import(new URL('live-call.mjs?v=12',document.baseURI))).install(config,desk)}
+        catch(e){console.warn('voice',e);if(config.open)desk.notice('Voice chat could not load. Reload the chapter to try again.')}
+      };
+      // a code that was accepted while the lesson is open
+      if(parent!==window){parent.addEventListener('speak:access',start);addEventListener('pagehide',()=>parent.removeEventListener('speak:access',start),{once:true})}
+      await start();
+      return {refresh:()=>panel?.refresh(),get running(){return !!panel?.running}};
+    },
     show:does('show'),play:does('play'),slowly:does('slowly'),next:does('next'),back:does('back'),scene:does('scene'),home:does('home'),hint:does('hint'),
   };
 })();

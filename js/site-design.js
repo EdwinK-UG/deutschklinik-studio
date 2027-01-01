@@ -208,11 +208,16 @@
     #view .gr-top{display:block;padding:0;margin-bottom:.6rem}#view .gr-top h1{font-size:2rem;margin:.1rem 0 .3rem}#view .gr-topart,#view .gr-top .gr-eyebrow{display:none}
     #view .gr-top p{font-size:.95rem;margin:.2rem 0 .6rem}
   }
+  /* A lesson fills the window under the site header, whatever its height. The page around it never scrolls: it used to
+     push the lesson's own bar under the header. */
+  html:has(#view>.gr-liv-frame) .site-footer{display:none}
+  html body:has(#view>.gr-liv-frame){display:flex;flex-direction:column;height:100vh;height:100dvh;min-height:0;overflow:hidden}
+  html body:has(#view>.gr-liv-frame)>main{flex:1 1 0;min-height:0;width:100%;max-width:none;padding:0}
+  html body:has(#view>.gr-liv-frame) #view{height:100%}
+  html #view>.gr-liv-frame{height:100%;min-height:0}
   @media(max-width:1100px),(max-height:500px){
     html:has(#view>.gr-liv-frame) :is(body>header,.site-footer){display:none}
     html:has(#view>.gr-liv-frame){--dk-header:0px!important;--dk-tabs:0px!important}
-    html body:has(#view>.gr-liv-frame) main{padding:0}
-    html #view>.gr-liv-frame{height:100vh;height:100dvh;min-height:0}
   }
   @media(max-width:640px){
     #view :is(.gr-row .gr-ct small,.gr-lv,.gr-eyebrow,.gr-stat,.gr-uen,.gr-row th,table th,p>small,.topic-art small,.cc,.src,.eyebrow,.kd-eye,.tag,.tile-meta,.play-eyebrow,.vk-more>span,.wm-heading>span,.wmleg span,.wm-about,.wm-about summary,.pos,.sn,.imgai,.imgnext,figcaption a,.btn,.dictionary-foot summary,.dictionary-extra summary){font-size:max(.75rem,12px)}

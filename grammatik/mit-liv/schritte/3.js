@@ -74,7 +74,7 @@ reading:['duMuede','graz','ichHunger','freunde','magst','weiss','alles'],clips:[
     more:{t:'What else can I have?',p:'Thirst works the same way: *Durst*. With a group, the b comes back: *haben*, *habt*.',rows:[['wir','haben','Durst.',['e07',2.08,3.32]],['ihr','habt','Habt ihr Durst?',['e07',4.54,5.72]],['sie','haben','Durst.',['e07',9.28,10.35]]]}},
 ]},
 {de:'Das ist mein Bruder.',en:'Introduce someone',art:'bruder',steps:[
-  {kind:'say',shot:S.bruder,who:'Opa',de:'Das *ist* mein Bruder.',en:'This is my brother.',au:['o04',0,1.24],with:'One person: *das ist*. Point and say it.'},
+  {kind:'say',one:1,shot:S.bruder,who:'Opa',de:'Das *ist* mein Bruder.',en:'This is my brother.',au:['o04',0,1.24],with:'One person: *das ist*. Point and say it.'},
   {kind:'say',shot:S.freunde,who:'Opa',de:'Und das *sind* meine Freunde!',en:'And these are my friends!',au:['o04',1.82,3.55],with:'More than one: *das sind*. Point to all of them.'},
   {kind:'ear',q:'Listen. One person or more?',au:['e09',8.02,9.1],opts:[quiet(S.freunde),quiet(S.bruder)],right:0,say:'Das sind meine Freunde.',fb:{1:'Here you see one person: *das ist*.'}},
   {kind:'gap',shot:S.bruder,who:'Opa',de:'Das ___ mein Bruder.',opts:['sind','ist'],right:'ist',en:'This is my brother.',au:['o04',0,1.24],fb:{sind:'Count the people at the door. One person: *das ist*.'}},
@@ -84,7 +84,7 @@ reading:['duMuede','graz','ichHunger','freunde','magst','weiss','alles'],clips:[
 {de:'Ich mag Kaffee.',en:'Say what you like',art:'mag',steps:[
   {kind:'say',shot:S.magst,who:'Frau Huber',de:'Du *magst* Kaffee, oder?',en:'You like coffee, don’t you?',au:['h02',.15,1.42],with:'Ask Opa. *Oder?* at the end means “right?”'},
   {kind:'say',shot:S.mag,who:'Opa',de:'Ja, ich *mag* Kaffee.',en:'Yes, I like coffee.',au:['o05',.64,1.86],with:'He likes it. Say it like Opa.'},
-  {kind:'say',shot:S.moechte,who:'Opa',de:'Ich *möchte* einen Kaffee, bitte.',en:'I’d like a coffee, please.',au:['o06',0,1.9],with:'Now he orders one. *Bitte* means please.'},
+  {kind:'say',one:1,shot:S.moechte,who:'Opa',de:'Ich *möchte* einen Kaffee, bitte.',en:'I’d like a coffee, please.',au:['o06',0,1.9],with:'Now he orders one. *Bitte* means please.'},
   {kind:'ear',q:'Listen. Does Opa like coffee, or is he ordering one?',au:['o06',0,1.9],opts:[S.mag,S.moechte],right:1,say:'Ich möchte einen Kaffee, bitte.',fb:{0:'Here he just likes it: *Ich mag Kaffee*. Listen for *bitte*.'}},
   {kind:'gap',shot:S.moechte,who:'Opa',de:'Ich ___ einen Kaffee, bitte.',opts:['mag','möchte'],right:'möchte',en:'I’d like a coffee, please.',au:['o06',0,1.9],fb:{mag:'*Mag* says what you like. To order something, say *möchte*.'}},
   {kind:'gap',shot:S.magst,who:'Frau Huber',de:'Du ___ Kaffee, oder?',opts:['magst','mag'],right:'magst',en:'You like coffee, don’t you?',au:['h02',.15,1.42],fb:{mag:'*Mag* goes with *ich*. Frau Huber says *du*.'}},
@@ -100,12 +100,12 @@ reading:['duMuede','graz','ichHunger','freunde','magst','weiss','alles'],clips:[
     more:{t:'And a group?',p:'With a group the vowel changes: *wissen*. Liv says all three in a row.',rows:[['wir','wissen','· ihr wisst · sie wissen',['e13',8.44,10.1]]]}},
 ]},
 {de:'Was tust du da?',en:'Ask what’s going on',art:'alles',steps:[
-  {kind:'say',shot:S.tust,who:'Opa',de:'Was *tust* du da?',en:'What are you doing there?',au:['o08',0,1.06],with:'Mia is up to something. Ask her.'},
-  {kind:'say',shot:S.tut,who:'Opa',de:'Was *tut* ihr da?',en:'What are you all doing there?',au:['o09',1.8,3.0],with:'Now there are three of them. *Ihr* means all of you.'},
+  {kind:'say',one:1,shot:S.tust,who:'Opa',de:'Was *tust* du da?',en:'What are you doing there?',au:['o08',0,1.06],with:'Mia is up to something. Ask her.'},
+  {kind:'say',one:1,shot:S.tut,who:'Opa',de:'Was *tut* ihr da?',en:'What are you all doing there?',au:['o09',1.8,3.0],with:'Now there are three of them. *Ihr* means all of you.'},
   {kind:'ear',q:'Listen. Is Opa asking one person or more?',au:['o09',1.8,3.0],opts:[quiet(S.tust),quiet(S.tut)],right:1,say:'Was tut ihr da?',fb:{0:'Here he asks only Mia: *Was tust du da?*'}},
   {kind:'gap',shot:S.tust,who:'Opa',de:'Was ___ du da?',opts:['tut','tust'],right:'tust',en:'What are you doing there?',au:['o08',0,1.06],fb:{tut:'*Tut* goes with *ihr*. Mia is alone: *du*.'}},
   {kind:'gap',shot:S.tut,who:'Opa',de:'Was ___ ihr da?',opts:['tut','tust'],right:'tut',en:'What are you all doing there?',au:['o09',1.8,3.0],fb:{tust:'*Tust* goes with *du*. There are three of them: *ihr*.'}},
-  {kind:'say',shot:S.alles,who:'Frau Huber',de:'Alles Gute zum Geburtstag, Sepp!',en:'Happy birthday, Sepp!',au:['h04',0,1.95],with:'So that was the secret. Say it for Sepp!'},
+  {kind:'say',one:1,shot:S.alles,who:'Frau Huber',de:'Alles Gute zum Geburtstag, Sepp!',en:'Happy birthday, Sepp!',au:['h04',0,1.95],with:'So that was the secret. Say it for Sepp!'},
   {kind:'keep',rows:[['du','tust','Was tust du da?',['o08',0,1.06]],['ihr','tut','Was tut ihr da?',['o09',1.8,3.0]]],rule:'*Tust* for one friend, *tut* for the whole group.'},
 ]},
 ]}};

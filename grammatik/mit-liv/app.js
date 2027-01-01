@@ -15,7 +15,7 @@ const save=()=>journey.save(s);
 const audio=new Audio();
 function toast(msg){clearTimeout(toastTime);$('toast').hidden=false;$('toast').textContent=msg;toastTime=setTimeout(()=>$('toast').hidden=true,2300)}
 function mark(key){if(!s.done.includes(key))s.done.push(key);save()}
-const routes=['learn','review','film','play','practice'],labels=['Photo game','My answers','Full story','Play along','Üben'],symbols=['Camera','Images','Clapperboard','Gamepad2','PencilLine'];
+const routes=['learn','review','film','play','practice'],labels=['Photo game','My answers','Full story','Play along','Practise'],symbols=['Camera','Images','Clapperboard','Gamepad2','PencilLine'];
 function renderHeader(){
  $('nav').innerHTML=(view==='steps'?btn('level',icon('ChevronLeft')+'Chapters','nav out'):btn('steps',icon('ChevronLeft')+'Chapter 1','nav out'))+btn('home',icon('Route')+'My journey','nav picked')+btn('contents',icon('BookOpen')+'Course content','nav')+(view==='cinema'?btn('shelf',icon('BookOpen')+'My words','nav'):'');
  $('user').innerHTML=btn('level','A1 Grammar','level')+btn('profile','<span class="avatar">'+(s.name?esc(Array.from(s.name)[0].toUpperCase()):icon('PencilLine'))+'</span>'+icon('ChevronDown'),'profile','aria-label="My settings"')
@@ -75,7 +75,7 @@ const SOUNDS=Object.fromEntries(Object.entries(SOUND).map(([id,url])=>[id,{url}]
 LivHelp.setup({chapter:1,esc,icon,lines:SOUNDS,picture:LivStep.picture,quiet:()=>{LivStep.quiet();LivReader.pause();stopVoice()},notice:toast});
 function steps(){
  s.current='steps';save();
- LivStep.mount({root,state:s,save,chapter:1,lines:SOUNDS,icon,esc,notice:toast,scene(){},more:[['home','Camera','Photo games and clips']],following:journey.chapters?.find(c=>c.number===2)})
+ LivStep.mount({root,state:s,save,chapter:1,lines:SOUNDS,icon,esc,notice:toast,scene(){},more:[['home','Camera','Photo games and clips']],following:next2()})
 }
 function head(i,title,lead=''){
  return '<div class="between crumbs"><div class="row">'+btn('home',icon('ChevronLeft')+'My journey','link')+icon('ChevronRight')+'<span>Chapter 1</span>'+icon('ChevronRight')+'<span>'+(labels[i]||'Explore')+'</span></div><div class="ticks">'+routes.map((r,j)=>btn(r,'',i===j?'now':s.done.includes(r)?'done':'','title="'+labels[j]+'" aria-label="'+labels[j]+'"')).join('')+'</div></div><div class="pageTitle"><h1>'+title+'</h1>'+(lead?'<p>'+lead+'</p>':'')+'</div>'
@@ -90,12 +90,12 @@ function photoTiles(){
  return '<div class="tiles">'+routes.map((r,i)=>btn(r,'<span class="tileIcon c'+i+'">'+icon(symbols[i])+'</span><span><strong>'+labels[i]+'</strong><small>'+details[i]+'</small></span><span class="number">'+(done.includes(r)?icon('Check'):i+1)+'</span>','tile '+(r===s.current?'current ':'')+(done.includes(r)?'complete':''))).join('')+'</div>'
 }
 function home(){
- const cta=s.inIntro?'Continue with Liv':{steps:s.steps?.at&&Object.keys(s.steps.at).length?'Continue step by step':'Start step by step',cinema:!s.part?'Meet Liv':'Back to clip '+s.part,learn:'Back to my question',review:'See my answers',film:'Continue the story',play:'Play round '+(s.round+1),practice:'Continue Üben',finish:'My photo album'}[s.current];
+ const cta=s.inIntro?'Continue with Liv':{steps:s.steps?.at&&Object.keys(s.steps.at).length?'Continue step by step':'Start step by step',cinema:!s.part?'Meet Liv':'Back to clip '+s.part,learn:'Back to my question',review:'See my answers',film:'Continue the story',play:'Play round '+(s.round+1),practice:'Continue practising',finish:'My photo album'}[s.current];
  const lead={steps:'Small steps at your own pace: see it, hear it, say it, use it.',cinema:'Watch one little scene at a time. Then try the game that goes with it.',learn:'You’re on question '+(s.mini+1)+' of 16. You can always replay the clue.',review:'Your photos are ready. Try changing who’s talking.',film:'One coin and two photo booths. Will the family get their picture?',play:'Help the family earn ten photo prints.',practice:'Your last answer is waiting.',finish:'You finished Chapter 1!'};
  root.innerHTML='<div class="welcome between"><h1>'+(s.start?'Welcome back':'Hallo')+(s.name?', '+esc(s.name):'')+'! <span class="sunny">✳</span></h1>'+btn('contents','<strong>Chapter 1 <span>of 30</span></strong><progress max="30" value="'+(s.done.length===5?1:0)+'" aria-label="Chapters complete"></progress>','progress')+'</div>'+
  '<section class="hero"><div class="copy"><div class="tag">'+icon('Camera')+' Chapter 1 &nbsp;·&nbsp; Personalpronomen</div><h2>Who’s in<br><em>the photo?</em></h2><p>'+lead[s.current]+'</p>'+next('continuePath',cta)+'<div class="quiet">'+icon('Clock')+(s.start?'Pick up where you left off':'Start with one minute of German')+'</div></div><div class="world">'+scene('home','Mia, Opa and Lena at the photo booth',ib('greet','Volume2','Hear Mia say hello','greet')+'<div id="welcomeCC" hidden>Hallo, ich bin Mia. Machst du mit?</div>')+'</div></section>'+
  '<div class="between stripTitle"><h2>Today’s adventure</h2><span>'+s.done.length+' of 5 steps complete</span></div>'+photoTiles()+LivReader.links(1,0)+'<div class="mapExtras">'+btn('steps',icon('Route')+'Step by step','link')+btn('watchPath',icon('Clapperboard')+'Short clips','link')+btn('introResume',icon('Sun')+(s.introDone?'Revisit first words':'Keep learning with Liv'),'link')+btn('shelf',icon('BookOpen')+'My words','link')+'</div>'+
- '<div class="extras">'+btn('guide',icon('BookOpen')+'Word guide','link')+btn('examples',icon('Quote')+'Examples','link')+btn('speaking',icon('Mic')+'Sprechen','link')+'</div>';
+ '<div class="extras">'+btn('guide',icon('BookOpen')+'Word guide','link')+btn('examples',icon('Quote')+'Examples','link')+btn('speaking',icon('Mic')+'Speaking','link')+'</div>';
  mount('home')
 }
 function choices(opts,answer,selected,act='pick',more=''){
@@ -197,7 +197,7 @@ function play(){
  let feed=r.ok?'<div class="answerBox yes"><strong>'+icon('Check')+'Foto '+(n+1)+'!</strong><p>'+gameTips[n]+'</p></div>'+next('nextGame',n===9?'See the family photo':'Next round','full'):r.bad?'<div class="answerBox again"><strong>Try this clue</strong><p>'+gameTips[n]+'</p></div>'+(q.kind==='choice'?btn('retryGame',icon('RotateCcw')+'Try again','primary full'):''):'';
  if(r.ok)display=display?display.replace('___',q.answer):q.answer;
  root.innerHTML=head(3,'Get everyone in the photo','Collect a print with every answer. You can try as often as you like.')+
- '<div class="split game"><div class="aside">'+scene(stage,q.prompt)+'<div class="printsBar">'+MOVIE.games.map((_,j)=>'<span class="'+(s.game[j]?.ok?'got':j===n?'now':'')+'">'+(s.game[j]?.ok?icon('Check'):j+1)+'</span>').join('')+'</div><div class="desk">'+help(key,r.miss)+'</div></div><div><section class="panel task"><div class="between"><div class="tag">Play along &nbsp;·&nbsp; '+(n+1)+' of 10</div>'+(r.ok?'':LivHelp.how())+'</div><h2>'+esc(q.prompt)+'</h2>'+(display?rowAudio(r.ok?gameAudio[n]:null,wrapped(display)):'')+field+'<div role="status" id="status">'+feed+'</div></section><div class="phone">'+help(key,r.miss)+'</div><div class="between foot">'+btn(n?'prevGame':'chooseClip:8',icon('ChevronLeft')+'Back','link')+btn('packs','Üben '+icon('ChevronRight'),'link')+'</div></div></div>';
+ '<div class="split game"><div class="aside">'+scene(stage,q.prompt)+'<div class="printsBar">'+MOVIE.games.map((_,j)=>'<span class="'+(s.game[j]?.ok?'got':j===n?'now':'')+'">'+(s.game[j]?.ok?icon('Check'):j+1)+'</span>').join('')+'</div><div class="desk">'+help(key,r.miss)+'</div></div><div><section class="panel task"><div class="between"><div class="tag">Play along &nbsp;·&nbsp; '+(n+1)+' of 10</div>'+(r.ok?'':LivHelp.how())+'</div><div class="taskHelp">'+LivHelp.button()+'</div><h2>'+esc(q.prompt)+'</h2>'+(display?rowAudio(r.ok?gameAudio[n]:null,wrapped(display)):'')+field+'<div role="status" id="status">'+feed+'</div></section><div class="phone">'+help(key,r.miss)+'</div><div class="between foot">'+btn(n?'prevGame':'chooseClip:8',icon('ChevronLeft')+'Back','link')+(r.ok?btn('packs','Practise '+icon('ChevronRight'),'link'):btn('nextGame','Skip for now'+icon('ChevronRight'),'link'))+'</div></div></div>';
  mount(stage);
  if($('typed')){$('answer').oninput=e=>{r.answer=e.target.value;save()};$('typed').onsubmit=e=>{e.preventDefault();checkGame()}}
  save()
@@ -221,7 +221,7 @@ function packs(){
  root.innerHTML=head(4,'Pick a challenge','The exercises from Chapter 1. Take them one at a time.')+'<div class="packlist">'+lesson.exercises.map((p,i)=>{
  let count=p.items.filter((_,j)=>s.practice[i+'-'+j]?.ok).length;
  return btn('pack:'+i,'<span class="sticker c'+(i%5)+'">'+(p.items.length===count?icon('Check'):i+1)+'</span><span><strong>'+esc(p.title)+'</strong><small>'+esc(trans[p.title])+'</small><progress max="'+p.items.length+'" value="'+count+'"></progress></span><span class="total">'+count+'/'+p.items.length+'</span>'+icon('ChevronRight'),'pack')
- }).join('')+'</div><div class="extras">'+btn('speaking',icon('Mic')+'Sprechen','link')+btn('examples',icon('Quote')+'Examples','link')+'</div>'+LivReader.links(1,8)
+ }).join('')+'</div><div class="extras">'+btn('speaking',icon('Mic')+'Speaking','link')+btn('examples',icon('Quote')+'Examples','link')+'</div>'+LivReader.links(1,8)
 }
 const practiceRec=()=>s.practice[s.pack+'-'+s.index]??={values:[],miss:0,ok:false,wrong:false};
 function promptParts(){
@@ -255,12 +255,12 @@ function practice(){
  if(prepBefore('practice',s.pack,s.index))return;
  const p=lesson.exercises[s.pack],r=practiceRec(),{body,gaps,key}=promptParts();
  const example=p.items[s.index].replace(/\[\[(.*?)\]\]|\(\((.*?)\)\)/g,(_,a,b)=>a||b.split('|')[0]);
- root.innerHTML=head(4,'Üben · '+esc(p.title))+'<div class="exerciseWrap"><section class="panel task"><div class="between"><div class="tag">Set '+(s.pack+1)+' · '+(s.index+1)+' of '+p.items.length+'</div>'+btn('againWords',icon('BookOpen')+'These words','link')+btn('packs',icon('ListChecks')+'All exercises','link')+'</div><h2>'+esc(trans[p.title])+'</h2><p>'+esc(trans[p.instr]||p.instr)+'</p>'+(r.ok?'':LivHelp.how())+'<form id="exercise"><div class="exercise" lang="de">'+body+'</div>'+
- (r.ok?'<div class="answerBox yes"><strong>Richtig!</strong><p>'+esc(example)+'</p></div>'+next('advancePractice',s.index===p.items.length-1?'Finish this set':'Next question','full'):(r.wrong?'<div class="answerBox again" role="status"><strong>Check the orange gaps.</strong><p>Look at who’s speaking and check the capital letters.</p><details><summary>Show answer</summary>'+esc(example)+'</details></div>':'')+'<button class="primary full">Check answer</button>')+'</form></section><div id="clue">'+(r.ok?'':btn('clue:'+key,icon('Sparkles')+'Show me a moving example','link full'))+'</div>'+help(key,r.miss)+'<div class="between foot">'+btn(s.index?'prevPractice':'packs',icon('ChevronLeft')+'Previous','link')+btn('home','Save & exit','link')+'</div></div>';
+ root.innerHTML=head(4,'Practise · '+esc(p.title))+'<div class="exerciseWrap"><section class="panel task"><div class="between"><div class="tag">Set '+(s.pack+1)+' · '+(s.index+1)+' of '+p.items.length+'</div>'+btn('againWords',icon('BookOpen')+'These words','link')+btn('packs',icon('ListChecks')+'All exercises','link')+'</div><h2>'+esc(trans[p.title])+'</h2><p>'+esc(trans[p.instr]||p.instr)+'</p>'+'<div class="taskHelp">'+(r.ok?'':LivHelp.how())+LivHelp.button()+'</div><form id="exercise"><div class="exercise" lang="de">'+body+'</div>'+
+ (r.ok?'<div class="answerBox yes"><strong>Richtig!</strong><p>'+esc(example)+'</p></div>'+next('advancePractice',s.index===p.items.length-1?'Finish this set':'Next question','full'):(r.wrong?'<div class="answerBox again" role="status"><strong>Check the orange gaps.</strong><p>Look at who’s speaking and check the capital letters.</p><details><summary>Show answer</summary>'+esc(example)+'</details></div>':'')+'<button class="primary full">Check answer</button>')+'</form></section><div id="clue">'+(r.ok?'':btn('clue:'+key,icon('Sparkles')+'Show me a moving example','link full'))+'</div>'+help(key,r.miss)+'<div class="between foot">'+btn(s.index?'prevPractice':'packs',icon('ChevronLeft')+'Previous','link')+(r.ok?btn('home','Save & exit','link'):btn('advancePractice','Skip for now'+icon('ChevronRight'),'link'))+'</div></div>';
  root.querySelectorAll('[data-field]').forEach(el=>el.oninput=()=>{r.values[+el.dataset.field]=el.value;el.className='';save()});
  $('exercise').onsubmit=e=>{e.preventDefault();if(r.ok)return;
  const given=gaps.map((_,i)=>(r.values[i]||'').trim());
- if(!given.some(Boolean)){toast('Try an answer first.');return}
+ if(!given.some(Boolean)){toast('Answer first, or tap “Skip for now”.');return}
  if(!r.first)r.first=given;
  r.ok=gaps.every((a,i)=>a===(r.values[i]||'').trim());r.wrong=!r.ok;if(r.wrong)r.miss++;
  // Send the first attempt at each prompt once per set. A retry is for learning.
@@ -340,7 +340,7 @@ function examples(){
 function speaking(){
  if(prepBefore('speaking','speaking',s.say))return;
  const i=s.say;
- root.innerHTML=head(5,'Sprechen · Your turn','Say it in German first, then check and listen. Nothing is recorded.')+
+ root.innerHTML=head(5,'Your turn to speak','Say it in German first, then check and listen. Nothing is recorded.')+
  '<div class="split game"><div class="panel bookArt" id="art"></div><div class="panel task"><div class="between"><div class="tag">Speak · '+(i+1)+' of 8</div>'+LivHelp.how()+'</div>'+['say','alt'].map((k,j)=>'<h3>'+esc((j?askCue:speakCue)[i])+'</h3><details><summary>Show me</summary>'+rowAudio(k+i,esc(COURSE.audios[k+i]))+'</details>').join('')+'<div class="between foot">'+btn('sayback',icon('ArrowLeft')+'Back','link')+btn('againWords','Words','link')+next(i===7?'resume':'saynext',i===7?'My journey':'Next')+'</div></div></div>';
  bookScene(['sheBook','heBook','theyBook','baby','mia','bookWe','lamp','example-formal2'][i])
 }
@@ -360,7 +360,7 @@ document.addEventListener('click',e=>{
  case 'study': LivReader.select(1,s,arg);s.fromFilm=['cinema','learn'].includes(s.current);s.start=true;go('reader');break;
  case 'contents':pauseMenu();journey.content();break;
  case 'level':pauseMenu();journey.level();break;
- case 'following':pauseMenu();journey.openChapter(2);break;
+ case 'following':pauseMenu();journey.openChapter(next2().number);break;
  case 'profile':profile();break;
  case 'resume':continuePath();break;
  case 'reset':if(!el.dataset.sure){el.dataset.sure=true;el.textContent='Confirm restart';return}s={...blank(),name:s.name};go('cinema');break;
@@ -414,16 +414,32 @@ document.addEventListener('keydown',e=>{
 });
 document.addEventListener('visibilitychange',()=>{if(document.hidden){save();if(video?.run)toggle();stopVoice()}});
 window.addEventListener('pagehide',save);
+const next2=()=>journey.following??journey.chapters?.find(c=>c.number===2);
 let callPanel=null;
 if(journey.practice) LivReader.select(1,s,journey.practice);
 go(journey.practice||s.readerOpen?'reader':s.inIntro?'first':[...routes,'cinema','steps'].includes(s.current)?s.current:'home');
 window.livReady();
 
-// Only the Chapter 1 adult test link loads live voice. The lesson and all
-// course checks are independent of the optional call service.
-if(parent!==window && new URLSearchParams(parent.location.search).get('liv')==='call'){
-  import('./live-call.mjs?v=11').then(({install})=>{
-    const {supabaseUrl,supabaseKey,livUrl,workerUrl}=parent.APP_CONFIG;
-    callPanel=install({supabaseUrl,supabaseKey,livUrl,workerUrl,account:parent.ACCT});
-  }).catch(()=>toast('Voice chat could not load. Reload the chapter to try again.'));
-}
+// Liv's live voice (live-call.mjs). The lesson and all course checks are independent of it.
+const callDesk={
+  root,notice:toast,title:'Chapter 1 · Personal pronouns',garden:async()=>Garden,
+  pause(){pauseExamples();stopSequence();pauseMenu()},
+  rig:()=>view==='first'&&$('field')&&live?live:null,gesture:()=>latest?.gesture||'nod',mode:()=>latest?.mode||'',
+  film:()=>callScenes?.buildLesson(CLIPS,shots,frames,COURSE.lesson.examples),
+  // the pages that tutor.js knows nothing about
+  example(){
+    if(['steps','reader','learn','play','practice','speaking','home'].includes(view))return '';
+    if(view==='first'){
+      const i=s.intro;
+      if(i===0)return 'Hallo!';
+      if(i===5)return 'Du bist …';
+      const item=i<8?(i===3&&s.tired?PATH.feel:PATH.welcome[i]):null;
+      return item?item[0].replace('@','…'):currentIntro().de;
+    }
+    if((view==='film'||view==='cinema')&&video&&callScenes)return callScenes.filmContext(video,CLIPS,shots,frames);
+    if(view==='examples'||view==='review')return root.querySelector('#roleWords,.sentence[lang=de],.sentence')?.textContent.trim()||callDesk.title;
+    return [CLIPS[s.part]?.title,CLIPS[s.part]?.line].filter(Boolean).join(' · ')||callDesk.title;
+  }
+};
+let callScenes=null;
+LivTutor.voice({voice:async()=>{const config=await journey.voice?.();if(config)callScenes=await import('./live-scenes.mjs?v=4');return config}},callDesk).then(panel=>{callPanel=panel});

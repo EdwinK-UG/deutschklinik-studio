@@ -1,4 +1,4 @@
-// "Ask Liv": what to do in an exercise, a made-up example of the same kind, and any scene of the chapter as slides.
+// "How does this work?": what to do in an exercise, and a made-up example of the same kind as slides. Free and without AI.
 // It works without a tutor. A tutor (tutor.js) can show its own slides on the same board.
 // An example never uses the answer of the exercise that is open. tests/a1-help.test.cjs checks this for every exercise.
 'use strict';
@@ -173,31 +173,6 @@ window.LivHelp=(()=>{
     if(K?.kind==='keep')list.push({chapter:set.chapter,table:K.rows.filter(r=>!(task&&!task.solved&&lines(task).some(l=>holds(r.slice(0,3).join(' '),l)))),note:K.rule});
     return list.map((s,i)=>({...s,tag:`${C.en} · ${i+1} of ${list.length}`}));
   }
-  // The learner's own words: find the sentences and scenes that show it.
-  const SMALL=new Set('a an the is are was do does did what whats which who how why when where say said tell me show explain about mean means meaning in on of to for and or i it its you please can could german english word words difference between use used with this that not my'.split(' '));
-  const fold=s=>s.replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss');
-  function find(query,task){
-    const all=words(query).map(fold), q=all.filter(w=>!SMALL.has(w)), use=q.length?q:all, L=lesson(set.chapter), hits=[];
-    if(!L||!use.length)return [];
-    const hit=(text,w)=>{const t=words(text).map(fold);return t.includes(w)?1:w.length>3&&t.some(x=>x.startsWith(w)||x.length>3&&w.startsWith(x))?.5:0};
-    L.clips.forEach((C,c)=>{
-      const title=C.steps.at(-1).rule||'';
-      C.steps.forEach((s,i)=>{
-        if(s.kind!=='say'||task&&!task.solved&&lines(task).some(l=>holds(s.de,l)))return;
-        let score=0;for(const w of use)score+=5*hit(marks(s.de).join(' '),w)+3*hit(s.de,w)+2.5*hit(s.en,w)+hit(s.with,w)+1.2*hit(C.en,w)+.8*hit(title,w);
-        if(score>=2)hits.push({score:score-i*.01-c*.001,s:{chapter:set.chapter,shot:s.shot,de:s.de,en:s.en,note:safeNote(task,s.with),au:s.au,autoplay:true,from:C.en}});
-      });
-    });
-    const R=window.LivStories?.[set.chapter]?.readings||[];
-    R.forEach((r,k)=>r.lines.forEach(line=>{
-      const plain=line.replace(/<[^>]*>/g,'');let score=0;for(const w of use)score+=2*hit(plain,w);
-      if(score>=2&&!gives(task,{de:plain}))hits.push({score:score-1,s:{chapter:set.chapter,shot:r.shot||L.reading?.[k],de:plain,en:'',from:'Reading '+(k+1)}});
-    }));
-    const seen=new Set();
-    const best=hits.sort((a,b)=>b.score-a.score).filter(h=>!seen.has(words(h.s.de).join())&&seen.add(words(h.s.de).join())).slice(0,4).map(h=>h.s);
-    return best.map((s,i)=>({...s,tag:`${s.from} · ${i+1} of ${best.length}`}));
-  }
-
   // ---- the board
   function hush(){turn++;audio.pause();box?.querySelectorAll('.lh-on').forEach(e=>e.classList.remove('lh-on'))}
   async function play(au,slow,el){
@@ -234,25 +209,14 @@ window.LivHelp=(()=>{
   function draw(){
     const s=deck.slides[at], last=at===deck.slides.length-1, task=deck.task, open=task&&!task.solved&&how(task)&&task.kind!=='look';
     hush();
-    const more=deck.kind==='exercise'?deck.list.length>1&&last:false;
+    const more=deck.kind==='exercise'&&deck.list.length>1&&last;
     const primary=deck.kind==='exercise'&&!last?go('on',at===deck.slides.length-2?'Show the answer':'Give me a clue','primary'):!last&&s?go('on','Next'+icon('ArrowRight'),'primary'):
       go('close',open?'Now my turn':'Back to my lesson','primary');
-    const asks=[
-      [deck.kind!=='exercise'&&open,'how','CircleHelp','How does this exercise work?','With an example, not with your answer'],
-      [deck.kind!=='scene'&&task?.kind!=='home'&&(deck.kind!=='topics'||open),'explain','Images','Explain it with pictures',lesson(set.chapter)?.clips[(task?.scene||sceneFor(task||{chapter:set.chapter}))-1]?.en],
-      [deck.kind!=='topics'&&lesson(set.chapter),'topics','ListChecks','All scenes','Look at any part of this chapter again']].filter(a=>a[0]);
-    const row=(act,strong,small,lang='')=>go(act,`<span><strong${lang}>${E(strong)}</strong><small>${E(small||'')}</small></span>${icon('ChevronRight')}`);
-    const pills=deck.kind==='menu'?'':asks.map(([,act,sign,label])=>go(act,icon(sign)+label,'lh-pill')).join('');
-    const guest=LivTutor?.guest, name=E(guest?.name||'Liv');
-    const talk=guest?.talk?go('talk',icon('Mic')+'Talk to '+name,'lh-pill'):'';
     box.innerHTML=`<div class="lh-head"><h2 id="lhTitle" tabindex="-1">${E(deck.title)}</h2>${go('close',icon('X'),'lh-x').replace('type="button"','type="button" aria-label="Close"')}</div>
       <div class="lh-body">${deck.lead?`<p class="lh-lead">${rich(deck.lead)}</p>`:''}
-      ${deck.kind==='menu'?`<div class="lh-topics">${asks.map(([,act,,label,small])=>row(act,label,small)).join('')}</div>`:''}
-      ${deck.kind==='topics'?`<div class="lh-topics">${lesson(set.chapter).clips.map((C,k)=>row('scene:'+(k+1),C.de,C.en,' lang="de"')).join('')}</div>`:''}
       ${s?`${s.tag?`<p class="lh-tag">${E(s.tag)}</p>`:''}${card(s)}`:''}
-      ${deck.kind==='menu'?'':`<div class="lh-go">${at?go('back','Back','link'):''}${more?go('other','One more','lh-pill'):''}${primary}</div>`}
-      <div class="lh-ask">${pills||talk?`<div class="lh-pills">${pills}${talk}</div>`:''}
-      <form class="lh-form"><label class="lh-sr" for="lhAsk">${guest?.ask?'Ask '+name:'Look up a word or a topic'}</label><input id="lhAsk" maxlength="240" autocomplete="off" placeholder="${guest?.ask?'Ask '+name+' about this chapter…':'Type a word, like wir'}"><button type="submit" class="lh-pill">${guest?.ask?'Ask':'Look up'}</button></form></div></div>`;
+      <div class="lh-go">${at?go('back','Back','link'):''}${more?go('other','One more','lh-pill'):''}${primary}</div>
+      ${LivTutor?.guest?.talk?`<div class="lh-ask">${go('talk',icon('Mic')+'Talk to Liv','lh-pill')}</div>`:''}</div>`;
     const size=box.querySelectorAll('.lh-pic canvas');
     size.forEach((cv,k)=>{const shot=picture(s.chapter,s.shots?s.shots[k]:s.shot);if(shot)set.picture?.(cv,shot,{hold:1.35,quiet:!!s.shots||s.example&&!s.solved})});
     box.scrollTop=0;
@@ -262,7 +226,7 @@ window.LivHelp=(()=>{
     deck=next;at=Math.max(0,Math.min(from,deck.slides.length-1));
     if(!box){
       box=document.createElement('dialog');box.id='livBoard';box.setAttribute('aria-labelledby','lhTitle');document.body.append(box);
-      box.addEventListener('click',click);box.addEventListener('submit',e=>{e.preventDefault();ask(box.querySelector('#lhAsk').value)});
+      box.addEventListener('click',click);
       box.addEventListener('close',()=>{hush();set.closed?.()});
     }
     if(!box.open){set.quiet?.();box.showModal()}
@@ -277,36 +241,9 @@ window.LivHelp=(()=>{
   function explain(task,n){
     if(!lesson(set.chapter))return;
     const target=n||(task&&(task.scene||sceneFor(task)));
-    if(!target)return topics(task);
+    if(!target)return;
     const slides=scene(target,task), from=task?.kind==='look'&&!n?Math.max(0,slides.findIndex(s=>s.key&&s.key===task.said)):0;
     show({kind:'scene',task,title:lesson(set.chapter).clips[target-1].en,slides},from);
-  }
-  const topics=task=>lesson(set.chapter)&&show({kind:'topics',task,title:lesson(set.chapter).title,lead:'Pick a scene. You’ll see it again in pictures.',slides:[]});
-  const HELP=/how (does|do|is|should)[^?]*(work|this|exercise|do)|what (do|should|am) i|supposed to|don'?t (understand|get)|stuck|help|example|was (muss|soll) ich|wie geht das|beispiel/i;
-  const ANSWER=/\b(answer|solution|solve|lösung|antwort)\b/i;
-  function lookup(text,task){
-    const open=task&&!task.solved&&how(task);
-    if(open&&(ANSWER.test(text)||HELP.test(text))){exercise(task);if(ANSWER.test(text)){deck.lead='I won’t give your answer away. Let’s do one like it together. '+how(task);draw()}return}
-    const slides=find(text,task);
-    if(slides.length)return show({kind:'find',task,title:`“${text}” in this chapter`,slides});
-    if(HELP.test(text))return explain(task);
-    show({kind:'topics',task,title:lesson(set.chapter).title,lead:`I can’t find “${text}” in this chapter. Try one German word, or pick a scene.`,slides:[]});
-  }
-  async function ask(text){
-    text=text.trim();if(!text)return;
-    const task=source(), guest=LivTutor?.guest;
-    if(!guest?.ask)return lookup(text,task);
-    const field=box?.querySelector('.lh-note')||box?.querySelector('.lh-lead');if(field)field.textContent='One moment…';
-    const mine=++turn;let r=null;
-    try{r=await guest.ask(LivTutor.here,text)}catch{}
-    if(!r||mine!==turn&&!box?.open)return;
-    answer(r,text,task);
-  }
-  // A tutor answers with {say, boards}. A reply that would give the exercise away is replaced by an example.
-  function answer(r,title,task=source()){
-    const hidden=secret(task), slides=boards(r.boards||[],task);
-    if(LivGuard.leaks(r.say,hidden)){exercise(task);deck.lead='Let’s do one like it together. '+how(task);return draw()}
-    show({kind:'tutor',task,title,lead:r.say||'',slides});
   }
   function boards(items,task=source()){
     const L=lesson(set.chapter);
@@ -330,10 +267,6 @@ window.LivHelp=(()=>{
     if(act==='hear')return play(s.au,false,el);
     if(act==='row')return play(s.table[n][3],false,el);
     if(act==='other')return exercise(deck.task,picks+1);
-    if(act==='how')return exercise(deck.task);
-    if(act==='explain')return explain(deck.task);
-    if(act==='topics')return topics(deck.task);
-    if(act==='scene')return explain(deck.task,n);
     if(act==='try'||act==='see'){
       const ok=act==='see'?n===s.right:s.opts[n]===s.answer;
       if(ok){at=deck.slides.length-1;return draw()}
@@ -341,21 +274,19 @@ window.LivHelp=(()=>{
       box.querySelector('.lh-note').innerHTML='Not that one. '+(clue?rich(clue):'Look again.');
     }
   }
-  document.addEventListener('click',e=>{const b=e.target.closest('[data-ask-liv]');if(b&&!box?.contains(b)&&set){e.preventDefault();b.dataset.askLiv==='how'?exercise(source()):open()}});
-  function open(){
-    const task=source();
-    if(task?.kind==='home')return topics(task);
-    show({kind:'menu',task,title:'Ask '+(LivTutor?.guest?.name||'Liv'),lead:'What would you like to know?',slides:[]});
-  }
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-ask-liv]');if(!b||box?.contains(b)||!set)return;
+    e.preventDefault();b.dataset.askLiv==='how'?exercise(source()):LivTutor?.guest?.talk?.();
+  });
   const api={
     // Every page says once how it draws and sounds, and what the learner is doing right now.
     setup(options,from){set={...set,...options};source=from||source},
     from(f){source=f},
-    // "Ask Liv" is always there. An open exercise also has its own button that asks the first question for the learner.
-    button:(css='')=>`<button type="button" class="lh-open ${css}" data-ask-liv>${set?.icon('MessageCircle')??''}Ask Liv</button>`,
-    how:(css='')=>`<button type="button" class="lh-open ${css}" data-ask-liv="how">${set?.icon('CircleHelp')??''}How does this work?</button>`,
+    // The way to the live voice. It only shows for people who may use it (tutor.js).
+    button:(css='')=>`<button type="button" class="lh-open lh-talk ${css}" data-ask-liv>${set?.icon('Mic')??''}Talk to Liv</button>`,
+    how:(css='',label='How does this work?')=>`<button type="button" class="lh-open ${css}" data-ask-liv="how" aria-label="How does this work?">${set?.icon('CircleHelp')??''}${label}</button>`,
     sortOf,
-    open,lookup:text=>lookup(text,source()),answer,close:()=>box?.open&&box.close(),
+    open(){const task=source();if(how(task))exercise(task)},close:()=>box?.open&&box.close(),
     get showing(){return !!box?.open},
     get sounding(){return !audio.paused},
     // for a tutor: what the exercise asks, with a safe example, and never the answer
@@ -369,10 +300,10 @@ window.LivHelp=(()=>{
     // only for LivGuard: never send this to a model
     get secret(){return secret(source())},
     // the exercises outside the step lessons connect a tutor with this
-    desk:(place,more={})=>({context:()=>({chapter:set.chapter,title:lesson(set.chapter)?.title??null,place,scene:null,step:null}),script:()=>null,
+    desk:(place,more={})=>({context:()=>({chapter:set.chapter,number:set.number??set.chapter,title:lesson(set.chapter)?.title??null,place,scene:null,step:null}),script:()=>null,
       show:key=>api.board([key]),hint:text=>set.notice?.(text),play(){},slowly(){},next(){},back(){},scene(n){explain(source(),n)},home(){},refresh(){},...more}),
     board:(items,title='Look with Liv')=>{const slides=boards(items);if(slides.length)show({kind:'tutor',task:source(),title,slides});return slides.length},
-    test:{examples,gives,beats,scene,find,lines,how,secret,sceneFor},
+    test:{examples,gives,beats,scene,lines,how,secret,sceneFor},
   };
   return api;
 })();
