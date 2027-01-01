@@ -1786,22 +1786,58 @@ function focusHero(f) {
   setTimeout(focus, 180);
 }
 function sceneFrameMessages(n, f, onClose, fitHeight) {   // the protocol of a scene frame: its lines, full screen, height, close
+  let preview, closePreview, disposed = false;
   const onMsg = async e => {
     if (e.source !== f.contentWindow || e.origin !== location.origin) return;
     const d = e.data || {};
     if (d.type === 'werkstatt-ready') {
       const edition = f.dataset.filmEdition || '', source = f.src;
       const audio = await Promise.race([filmAudio(n, edition), new Promise(r => setTimeout(() => r(null), edition ? 15000 : 6000))]);
-      if (f.isConnected && f.src === source) f.contentWindow?.postMessage({ type: 'werkstatt-audio', audio }, location.origin);
+      if (disposed || !f.isConnected || f.src !== source) return;
+      f.contentWindow?.postMessage({ type: 'werkstatt-audio', audio }, location.origin);
+      // Optional second film. Use the existing signed list and load the player only on a tap.
+      const cue = edition === 'a1' && f.dataset.hero && audio?.['k' + n + '-blender|film|-'];
+      if (!cue || preview || !Number.isFinite(cue.seconds) || cue.seconds <= 0) return;
+      let parts;
+      try {
+        const url = new URL(cue.url), info = JSON.parse(cue.say);
+        if (url.origin !== new URL(APP_CONFIG.workerUrl).origin || url.pathname !== '/film-audio/clip' ||
+            !url.searchParams.get('k')?.startsWith('k' + n + '/') || info.v !== 1 || !Array.isArray(info.parts) ||
+            !info.parts.length || !info.parts.every(([at, bytes], i) => Number.isFinite(at) && at < cue.seconds &&
+              (i ? at > info.parts[i - 1][0] : at === 0) && Number.isSafeInteger(bytes) && bytes > 0)) return;
+        parts = info.parts;
+      } catch { return; }
+      preview = document.createElement('button');
+      preview.type = 'button'; preview.className = 'btn sm'; preview.dataset.extraFilm = '3d';
+      preview.textContent = uiLang === 'en' ? 'Watch the 3D preview' : '3D-Vorschau ansehen';
+      preview.setAttribute('aria-haspopup', 'dialog');
+      preview.onclick = async () => {
+        preview.disabled = true;
+        try {
+          const { openPreview } = await import(new URL('grammatik/a1/extra-film.js?v=1', document.baseURI).href);
+          if (disposed || !preview.isConnected || f.src !== source) return;
+          for (const frame of f.parentNode.querySelectorAll('iframe')) pauseFrame(frame);
+          closePreview = openPreview(cue, parts, uiLang === 'en');
+        } catch {
+          preview.textContent = uiLang === 'en' ? 'Try the 3D preview again' : '3D-Vorschau erneut laden';
+        } finally { preview.disabled = false; }
+      };
+      f.after(preview);
     }
     else if (d.type === 'werkstatt-max') { f.classList.toggle('werk-max', !!d.on); document.documentElement.style.overflow = d.on ? 'hidden' : ''; }
     else if (d.type === 'werkstatt-height' && fitHeight && Number.isFinite(d.h)) fitHeight(d.h);
     else if (d.type === 'werkstatt-height' && d.h > 100 && !f.dataset.hero) f.style.height = Math.min(4000, Math.ceil(d.h)) + 'px';
     else if (d.type === 'werkstatt-focus' && f.dataset.hero) { document.querySelector('[data-opening]')?.pauseOpening?.(); focusHero(f); }   // one film at a time
-    else if (d.type === 'werkstatt-close' && onClose) { removeEventListener('message', onMsg); onClose(); }
+    else if (d.type === 'werkstatt-close' && onClose) { dispose(); onClose(); }
   };
   addEventListener('message', onMsg);
-  return () => removeEventListener('message', onMsg);
+  function dispose() {
+    disposed = true;
+    removeEventListener('message', onMsg);
+    closePreview?.();
+    preview?.remove();
+  }
+  return dispose;
 }
 /* ---------- the opening film: a short video before the hero scene, or alone before the chapter ---------- */
 const openingOf = c => (!c.vocab && WERKSTATT[c.n]?.opening) || null;
