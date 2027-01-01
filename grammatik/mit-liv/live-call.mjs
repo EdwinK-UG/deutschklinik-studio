@@ -1,10 +1,10 @@
 import {liveTransport} from './live-transport.mjs?v=2';
-import {directTransport,redeemCode} from './live-direct.mjs?v=5';
-import {conversation} from './live-speech.mjs?v=14';
+import {directTransport,redeemCode} from './live-direct.mjs?v=6';
+import {conversation} from './live-speech.mjs?v=15';
 import {teachingBoard} from './live-board.mjs?v=5';
 import {screenOf,lessonIndex,describe} from './live-context.mjs?v=3';
 // Liv as she teaches now. The voice service says in its answer whether a call gets her (teacher:'class').
-import {conversation as classTalk} from './live-class.mjs?v=1';
+import {conversation as classTalk} from './live-class.mjs?v=2';
 import {teachingBoard as slides} from './live-slides.mjs?v=1';
 import {lessonPack,packed} from './live-pack.mjs?v=1';
 
@@ -157,7 +157,9 @@ export function install(config,page){
   }
   // The first time: what happens with the voice, and how old the person is. The voice service remembers the answer.
   // Somebody under 18 needs a parent, and the service says from which age on that is possible (18: not at all).
-  const goes='Liv is an AI. What you say goes to OpenAI, and her answers go to Microsoft, which gives her a voice. OpenAI may keep the conversation for up to 30 days to prevent misuse. We don’t record it.';
+  // The service says which company gives her the voice.
+  let speaks='Microsoft';
+  const goes=()=>'Liv is an AI. What you say goes to OpenAI, and her answers go to '+speaks+', which gives her a voice. OpenAI may keep the conversation for up to 30 days to prevent misuse. We don’t record it.';
   function more(){
     const link=el('a','Privacy');link.href=new URL('../../#/privacy',document.baseURI);link.target='_blank';link.rel='noopener';
     const row=el('p',null,'links');row.append(link,makeButton('I have a code',()=>needsCode(),'plain'));return row;
@@ -166,7 +168,7 @@ export function install(config,page){
     if(young==='ask')return askParent();
     if(young==='no')return tooYoung(from);
     const choice=(text,next,how)=>makeButton(text,()=>{young=how;next(from)},'soft');
-    heading(el('p',goes,'notice'),el('p','Please don’t tell her private things, like your address.','notice'),
+    heading(el('p',goes(),'notice'),el('p','Please don’t tell her private things, like your address.','notice'),
       makeButton('I am 18 or older',()=>activate('','adult')),
       ...(from<18?[choice(from>16?'I am 17':from===16?'I am 16 or 17':from?`I am ${from} to 17`:'I am under 18',askParent,'ask')]:[]),
       ...(from?[choice('I am under '+from,tooYoung,'no')]:[]),more());
@@ -176,7 +178,7 @@ export function install(config,page){
   }
   function askParent(){
     heading(el('p','Please show this to your mother, father or guardian.','notice strong'),
-      el('p',goes.replace('What you say','What your child says'),'notice'),
+      el('p',goes().replace('What you say','What your child says'),'notice'),
       el('p','Liv only teaches German, but she can make mistakes. Your child should not tell her private things, like an address.','notice'),
       makeButton('I am the parent or guardian, and I agree',()=>activate('','parent')),makeButton('Not now',collapse,'soft'),more());
   }
@@ -200,7 +202,7 @@ export function install(config,page){
       try{await redeemCode(account,config.workerUrl,input.value.trim());if(form.isConnected)activate('')}
       catch(e){status.textContent=e.message;button.disabled=false}
     };
-    heading(el('p','With a code from Deutschklinik, Liv speaks with a different voice.','status'),form,makeButton('Back',()=>activate(''),'plain'));
+    heading(el('p','With a code from Deutschklinik, you can talk to Liv longer each day, and she has a different voice.','status'),form,makeButton('Back',()=>activate(''),'plain'));
   }
   function unlock(message=''){
     body.replaceChildren();
@@ -242,7 +244,7 @@ export function install(config,page){
       code='';
       if(online){
         if(e.message==='signin')return signIn('Please sign in again.');
-        if(e.message==='consent'||e.message==='restricted')return askAge(e.from??18);
+        if(e.message==='consent'||e.message==='restricted'){if(e.company)speaks=e.company;return askAge(e.from??18)}
         return heading(el('p',e.message==='confirm'?'Confirm your account first. The link is in your e-mail.':'Liv could not connect. Your lesson works without her.','status'),makeButton('Try again',()=>activate('')));
       }
       unlock(e.message==='code'||e.message==='restricted'?'Check the test code. Never enter an API key.':'Liv could not connect. Check the invitation or try again in a moment.');
