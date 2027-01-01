@@ -133,6 +133,31 @@ test('leaving the address inside a chapter keeps the lesson open; other addresse
   assert.match(read('c1/guide.js'),/learn\(\?:-\[\\w-\]\{1,40\}\)\?\$/);
 });
 
+test('an open C1 exercise reaches Liv whole, recognisable and without a sign of the right choice',async()=>{
+  const {screenOf,LONG}=await import('../grammatik/mit-liv/live-context.mjs');
+  const task='Der Antrag war so lückenhaft, dass die Behörde ihn, obwohl alle Fristen längst verstrichen waren, noch einmal ___ zurückgeschickt hat.';
+  const here=(choices,more={})=>({level:'C1',chapter:413,scene:'Irreale Folgen',step:'ask',exercise:{kind:'choice',task,choices,solved:false,example:{german:'Ein anderer Satz.',english:'A note about the rule.'},how:'Tap what fits the gap.',...more}});
+  const line=screenOf(here(['vollständig','unbearbeitet']));
+  assert.match(line,/^Exercise · Der Antrag/);
+  assert.ok(line.includes(task),'the gap and the end of the sentence are there');
+  assert.ok(line.includes('Choices: unbearbeitet / vollständig'));
+  assert.equal(line,screenOf(here(['unbearbeitet','vollständig'])),'the order says nothing about the answer');
+  assert.ok(line.includes('Section: Irreale Folgen')&&line.includes('Task: Tap what fits'));
+  assert.ok(screenOf(here([],{task:'x '.repeat(2000)})).length<=LONG);
+  assert.doesNotMatch(screenOf(here(['a','b'],{solved:true})),/^Exercise/);
+  // A1 keeps its own short line.
+  const a1=screenOf({scene:{n:2},exercise:{sentence:'Das ist ___ Koffer.',choices:['kein','nicht'],task:'Tap the word that fits.',example:{german:'Das ist kein Hund.'}}});
+  assert.equal(a1,'Exercise in scene 2 · Das ist ___ Koffer. · Choices: kein / nicht · Example to use instead: Das ist kein Hund. · Task: Tap the word that fits.');
+});
+
+test('the lesson names its level for Liv',async()=>{
+  const {lessonPack,packed}=await import('../grammatik/mit-liv/live-pack.mjs');
+  const steps={title:'T',clips:[]};
+  assert.equal(packed(lessonPack({chapter:408,level:'C1',steps})).level,'C1');
+  assert.equal(packed(lessonPack({chapter:2,steps})).level,'A1');
+  assert.match(read('c1/guide.js'),/level:'C1',steps:context\(\)\.steps/);
+});
+
 test('the opening adds a separate step without renumbering animation sections',()=>{
   for(const n of [401,407,408,410,412,415,439,482]){
     const scenes=sequence(n,[],true), steps=plain(plan(n,scenes,true));

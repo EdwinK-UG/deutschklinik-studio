@@ -10,7 +10,7 @@ const script=s=>tidy(String(s??'').replace(/^\w+:\s/,'').replace(/\{e:([^}]+)\}/
 // The last boards of a film say where to practise. They teach nothing.
 const notice=/▶|\bPractise\b|\bPlay along\b|\bCheck\b/;
 const text=row=>(row.c||[]).map(c=>tidy(typeof c==='string'?c.replace(/\{[a-z]+:([^}]+)\}/g,'$1'):c?.t??'')).filter(Boolean);
-export function lessonPack({chapter,title,steps,film,lines={},shows=()=>''}){
+export function lessonPack({chapter,level='A1',title,steps,film,lines={},shows=()=>''}){
  const scenes=[],boards=new Map();
  steps?.clips?.forEach((C,c)=>{
   const n=c+1,cards=[],seen=new Map();let rule=null;
@@ -35,13 +35,13 @@ export function lessonPack({chapter,title,steps,film,lines={},shows=()=>''}){
   const k='f'+id.replace(/\W/g,''),m={k,kind:'film',title:'From the film',rows,says:cut(script(lines[id]?.say),330),film:(b.items||[]).flatMap(x=>x.rows||[]).flatMap(r=>r.c||[]).map(c=>String(typeof c==='string'?c:c?.t??'')).filter(Boolean)};
   moments.push(m);boards.set(k,m);
  }
- return {chapter,title:tidy(title??steps?.title),scenes,film:moments,boards};
+ return {chapter,level,title:tidy(title??steps?.title),scenes,film:moments,boards};
 }
 // The words on a board, for everything that has to compare text with it.
 export const wordsOf=b=>b.kind==='picture'?b.de:b.rows.map(r=>r.join(' ')).join(' · ');
-// What goes over the line to the voice service: plain data, no drawings.
+// What goes over the line to the voice service: plain data, no drawings. The level decides how Liv teaches.
 export function packed(pack){
- return {chapter:pack.chapter,title:pack.title,
+ return {chapter:pack.chapter,level:pack.level,title:pack.title,
   scenes:pack.scenes.map(s=>({n:s.n,en:s.en,de:s.de,cards:s.cards.map(({k,de,en,shows,why})=>[k,de,en,shows,why]),...(s.rule?{rule:[s.rule.k,s.rule.rows.map(r=>r.join(' ')).join(' · '),s.rule.rule,s.rule.more||'',s.rule.extra?[s.rule.extra.k,s.rule.extra.rows.map(r=>r.join(' ')).join(' · ')]:0]}:{})})),
   film:pack.film.map(m=>[m.k,wordsOf(m),m.says])};
 }
