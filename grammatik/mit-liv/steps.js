@@ -289,6 +289,15 @@ window.LivStep=(()=>{
     if(s.kind==='you')return {...at,kind:'you',line:bare(s.de)};
     return {...at,kind:'look',said:s};
   }
+  // where the learner is, for feedback (../feedback.mjs): the open scene and step, never what was typed
+  function where(){
+    if(!env)return null;
+    if(!S)return {section:'Lesson overview',spot:'step',label:own().title};
+    const C=lesson().clips[S.clip], s=C.steps[S.i];
+    const kinds={say:'Listen',ear:'Listen and choose',gap:'Fill the gap',you:'Your turn',build:'Build a sentence',keep:'Review'};
+    return {section:'Step lesson',item:`Scene ${S.clip+1} · step ${S.i+1} (${kinds[s.kind]})`,label:C.de,
+      text:bare(s.de||s.say||s.ask||s.q||s.rule||''),spot:`step.${S.clip+1}.${S.i+1}`,from:S.from||0};
+  }
   async function listen(el,s){
     stop();el.classList.add('st-on');const mine=token, at=context();
     let r=null;try{r=await tutor.guest.listen(at)}catch{}
@@ -320,7 +329,7 @@ window.LivStep=(()=>{
     // Every chapter is its own small file and is only fetched when it is opened.
     load:chapter=>window.LivSteps?.[chapter]?Promise.resolve(true):new Promise(done=>{const s=document.createElement('script');s.src='schritte/'+chapter+'.js?v=2';s.onload=()=>done(!!window.LivSteps?.[chapter]);s.onerror=()=>done(false);document.head.append(s)}),
     has:chapter=>{number=chapter;return !!window.LivSteps?.[chapter]},
-    task,script:()=>env&&own()?script():null,
+    task,where,script:()=>env&&own()?script():null,
     // a moving picture on any page
     picture:show,quiet:()=>{stop()},get sounding(){return !audio.paused},
     // a scene from another chapter that arrived late: show its card, but never interrupt an open scene

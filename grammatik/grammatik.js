@@ -1831,15 +1831,23 @@ function sceneFrameMessages(n, f, onClose, fitHeight) {   // the protocol of a s
       preview.onclick = async () => {
         preview.disabled = true;
         try {
-          const { openPreview } = await import(new URL('grammatik/a1/extra-film.js?v=1', document.baseURI).href);
+          const { openPreview } = await import(new URL('grammatik/a1/extra-film.js?v=2', document.baseURI).href);
           if (disposed || !preview.isConnected || f.src !== source) return;
           for (const frame of f.parentNode.querySelectorAll('iframe')) pauseFrame(frame);
-          closePreview = openPreview(cue, parts, uiLang === 'en');
+          const from = /^preview\.(\d{1,4})$/.exec(new URLSearchParams(location.search).get('spot') || '')?.[1];
+          closePreview = openPreview(cue, parts, uiLang === 'en', { from: Number(from) || 0,
+            feedback: CH[n]?.level === 'A1' && (async time => {
+              const m = await feedbackModule();
+              m.openFeedback(document, { ...feedbackAt(n), build:appBuild(), area:'preview3d', section:'3D preview',
+                item:Math.floor(time / 60) + ':' + String(Math.floor(time % 60)).padStart(2, '0'), time,
+                spot:'preview.' + Math.floor(time), version:'a1-3d-preview' }, window.APP_CONFIG);
+            }) });
         } catch {
           preview.textContent = uiLang === 'en' ? 'Try the 3D preview again' : '3D-Vorschau erneut laden';
         } finally { preview.disabled = false; }
       };
       f.after(preview);
+      if (/^preview\./.test(new URLSearchParams(location.search).get('spot') || '')) preview.click();
     }
     else if (d.type === 'werkstatt-max') { f.classList.toggle('werk-max', !!d.on); document.documentElement.style.overflow = d.on ? 'hidden' : ''; }
     else if (d.type === 'werkstatt-height' && fitHeight && Number.isFinite(d.h)) fitHeight(d.h);
@@ -2319,7 +2327,7 @@ function livCards(unfold = true) {
   css();
   const next = livNext(), english = en();
   let at = 0;
-  return livCard(next) + livParts.map(([title, titel, count]) => {
+  const parts = livCard(next) + livParts.map(([title, titel, count]) => {
     const part = livIds.slice(at, at += count).filter(n => allowed(n));
     if (!part.length) return '';
     const ready = part.filter(livFull).length;
@@ -2327,6 +2335,7 @@ function livCards(unfold = true) {
       <ol>${part.map(n => { const done = livDone(n), all = livFull(n);
         return `<li><a href="${livRoute(n)}"${n === next ? ' class="next" aria-current="step"' : ''}><span class="no${all ? ' ok' : ''}">${all ? icn('check') : gNo(n)}</span><span>${livTopic(n, english)}</span>${done && !all ? `<small>${done}/${livScenes(n)}</small>` : ''}</a></li>`; }).join('')}</ol></details>`;
   }).join('');
+  return parts && parts + `<div style="display:flex;justify-content:flex-end;margin-top:.6rem"><button type="button" class="btn sm" onclick="GRAM.courseFeedback()">★ Feedback</button></div>`;
 }
 window.addEventListener('acct:in', closeLiv);
 window.addEventListener('acct:out', closeLiv);
@@ -2406,7 +2415,7 @@ function livWay(n) {
       return {number:w.from,scene:w.scene,place:gNo(id),done:!!livState(id)?.steps?.done?.[w.scene-1]}; })
   };
 }
-const livPage = n => 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=19' : 'verbs.html?v=16');
+const livPage = n => 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=20' : 'verbs.html?v=17');
 const livAudio = n => n===1 ? filmAudio(livFilm) : filmAudio(n,'a1');
 // While the lesson itself is fetched and checked, the player's public files and the recordings list are already on their way.
 function warmLesson(n) {
@@ -2449,13 +2458,19 @@ async function openLiv(n=1) {
     frame.referrerPolicy = 'no-referrer';
     frame.src = livPage(n);
     frame.style.visibility='hidden';
+    // A link from the feedback inbox (?spot=…) opens that very place. Looking there saves nothing.
+    let wanted = null, feedback = null;
+    try { wanted = new URLSearchParams(location.search).get('spot'); } catch {}
+    try { feedback = await feedbackModule(); } catch {}
+    if (!active()) return;
+    const visit = wanted && feedback?.spotState(wanted, livState(n), n===1);
     frame.onload = async () => {
       if (!active()) return;
       try {
         const profile = window.KONTO?.profile?.();
         const firstName = profile?.display_name?.trim().split(/\s+/)[0] || '';
         await frame.contentWindow.startLiv({
-          firstName, cues, state:livState(n), trans, lessonId:n,
+          firstName, cues, state:visit || livState(n), trans, lessonId:n,
           chapters:livIds.filter(id=>allowed(id)).map(livEntry),
           ...livWay(n), voice:() => active() ? livVoice() : null, boards:() => active() && n===1 ? livBoards(n) : null,
           recordings:number => { const id=livIds.find(id=>fileNo(id)===number); return active() && id && allowed(id) ? livAudio(id) : null; },
@@ -2466,7 +2481,7 @@ async function openLiv(n=1) {
           lesson:{examples:chapter.examples,exercises:chapter.exercises,speak:chapter.speak},
           check:(pack,i,row) => active() && gradeLivRow(chapter.exercises[pack],i,row),
           save(state) {
-            if (!active()) return;
+            if (!active() || visit) return;
             // Looking at a finished chapter again does not change where the learner goes on.
             const wasFull = livFull(n);
             const seen = wasFull ? livState(n)?.seen : Date.now();
@@ -2475,7 +2490,7 @@ async function openLiv(n=1) {
               window.ACCT?.learning?.(user, data => ({...data, scenes:{...data.scenes, [n]:true}}));
             }
           },
-          submit:(id,rows) => active() && recordLivSet(chapter,id,rows),
+          submit:(id,rows) => active() && !visit && recordLivSet(chapter,id,rows),
           content:() => { if (active()) location.hash='#/g/'+n; },
           level:() => { if (active()) location.hash=user?'#/kurs/A1':'#/g'; }
         });
@@ -2483,6 +2498,11 @@ async function openLiv(n=1) {
         clearTimeout(session.timer);
         V().querySelectorAll(':scope > :not(iframe)').forEach(el=>el.remove());
         frame.style.visibility='visible';
+        // The lesson's own spots; a scene that came back from an earlier chapter is reported under that chapter.
+        try { feedback?.decorateFrame(frame, en()?'en':'de', ({from,...spot}) => {
+          const id = from && livIds.find(x=>fileNo(x)===from) || n;
+          return { ...feedbackAt(id), lang:en()?'en':'de', build:appBuild(), ...spot, ...(id!==n && { label:spot.label+' (shown in Chapter '+gNo(n)+')' }) };
+        }); } catch {}
         window.LearnerJourney?.enter(n,'A1','liv',frame);
         document.title=frame.title+' · Deutschklinik';
       } catch { fallback(); }
@@ -2655,7 +2675,7 @@ function render(c, anchor) {
   </article>`;
   V().innerHTML = HL() ? HL().marks(html, uiLang) : html;
   const pick = V().querySelector('[data-help-lang]'); if (pick) pick.onchange = () => setHelpLang(pick.value);
-  wire(c); icons(); mountHero(c); mountSpeak(c);
+  wire(c); icons(); mountHero(c); mountSpeak(c); feedbackSpots(c);
   if (!c.vocab && typeof loadExerciseInteraction === 'function') {
     const section = V().querySelector('#grs-u');
     loadExerciseInteraction(c.n, isRef(c.n) ? 'ref' : c.level).then(enhance => {
@@ -2676,6 +2696,39 @@ function render(c, anchor) {
     filmWithAudio(c.n).then(audio=>{if(host.isConnected&&cur===c)lessonFilm=window.GRAM_FILM.mount(host,c.film,{...filmTheme(),...filmVisual(c),audio,onExercises:()=>jump('grs-u')});})
       .catch(()=>{if(host.isConnected)host.textContent=U('Die Animation konnte nicht geladen werden. Du kannst die Erklärungen und Übungen darunter weiter nutzen.');});
   }
+}
+
+// Every part of an A1 chapter takes feedback (feedback.mjs), with the exact spot it came from.
+const feedbackModule = () => import(new URL('grammatik/feedback.mjs?v=1', document.baseURI).href);
+const feedbackAt = n => ({ n, level:'A1', number:n>200 ? n-200 : gNo(n), chapter:CH[n]?.title || livTopic(n,true), lang:['en','fr','sw'].includes(uiLang) ? uiLang : en() ? 'en' : 'de' });
+const appBuild = () => { try { return new URL(document.querySelector('script[src*="grammatik/grammatik.js"]')?.src || location.href).searchParams.get('v') || 'web'; } catch { return 'web'; } };
+function feedbackSpots(c) {
+  if (c.level !== 'A1') return;
+  const page = V().querySelector('.gr-ch');
+  if (page) feedbackModule().then(m => { if (page.isConnected && cur === c) m.decorate(page, feedbackAt(c.n), appBuild()); }).catch(()=>{});
+}
+
+// Feedback on the A1 course as a whole (under the chapter list) and inside a game played from an A1 chapter.
+async function courseFeedback() {
+  const m = await feedbackModule(), lang = en() ? 'en' : 'de';
+  m.openFeedback(document, { level:'A1', n:0, number:0, chapter:'A1', lang, build:appBuild(), area:'course', section:lang==='en'?'A1 course':'A1-Kurs' }, window.APP_CONFIG);
+}
+let gameButton = null;
+async function gameFeedback(id, kind) {
+  gameButton?.remove();
+  const n = Number(id), route = location.hash, level = CH[n]?.level || GROUPS.flatMap(g=>g.ch).find(c=>c[0]===n)?.[3];
+  if (level !== 'A1') return;
+  const m = await feedbackModule(), lang = en() ? 'en' : 'de';
+  if (location.hash !== route) return;
+  const button = gameButton = m.link(document, lang, () => {
+    const vocab = isV(n), shown = (document.getElementById('gmin')?.innerText || '').replace(/\s+/g,' ').trim(), at = /^(\d+) ?\/ ?(\d+)/.exec(shown);
+    m.openFeedback(document, { ...feedbackAt(n), ...(vocab && { chapter:GROUPS.flatMap(g=>g.ch).find(c=>c[0]===n)[1] }), lang, build:appBuild(), area:'game',
+      section:'Game · '+kind, item:at ? 'Question '+at[1]+' of '+at[2] : '', text:shown.slice(0,600) }, window.APP_CONFIG);
+  });
+  button.style.cssText = 'position:fixed;left:.7rem;bottom:max(.7rem,env(safe-area-inset-bottom));z-index:90;background:var(--card)';
+  document.body.append(button);
+  const gone = () => { if (location.hash !== route) { button.remove(); removeEventListener('hashchange', gone); } };
+  addEventListener('hashchange', gone);
 }
 
 // A focused entry into the real course, using the chapter's own instructions,
@@ -3078,6 +3131,19 @@ async function openWelt(n) {
     f.referrerPolicy = 'no-referrer';
   }
   d.append(f); document.body.append(d); d.showModal(); document.body.style.overflow = 'hidden'; f.focus();
+  if (n === 201) villageFeedback(d, f, n);
+}
+// The A1 village covers the whole screen, so it gets a button of its own. It reports what was on screen in the village.
+async function villageFeedback(dialog, frame, n) {
+  const m = await feedbackModule().catch(() => null); if (!m || !dialog.isConnected) return;
+  const button = m.link(document, feedbackAt(n).lang, () => {
+    const w = frame.contentDocument, shown = s => { const el = w?.querySelector(s); return el && !el.closest('[hidden]') ? el.textContent.replace(/\s+/g, ' ').trim() : ''; };
+    m.openFeedback(document, { ...feedbackAt(n), build:appBuild(), area:'game', section:'Seedorf village', spot:'',
+      item:shown('#f-text') || shown('#w-de') || (shown('#dorfplan h2') && 'Dorfplan') || (shown('#b-hilfe') && 'Formular') || '',
+      label:w?.querySelector('#m-ueben')?.getAttribute('aria-pressed') === 'true' ? 'Üben' : 'Entdecken', text:shown('#w-satz') }, window.APP_CONFIG);
+  });
+  button.style.cssText = 'position:absolute;left:max(72px,calc(env(safe-area-inset-left) + 72px));top:max(14px,env(safe-area-inset-top));z-index:1;background:var(--card,#fff)';
+  dialog.append(button);
 }
 // New B2 topics are constructed from the learner's Wortlabor set. The full
 // headword is the key, so variants such as der/die Angeklagte stay separate.
@@ -3296,7 +3362,7 @@ function renderVocab(c) {
      ${c.speak?.items?.length ? `<details class="vk-practice-fold" id="grs-s"><summary>Sprechübungen</summary>${(c.dialogs || []).map(block).join('')}${speakHTML(c.speak)}</details>` : ''}
    </section>
   </article>`;
-  mountPractice(c); wire(c); wireVocab();
+  mountPractice(c); wire(c); wireVocab(); feedbackSpots(c);
 }
 function vplay(x, btn) {
   const fallback = () => talk(vlabel(x));
@@ -3793,6 +3859,7 @@ const VKIT = {
   }
 };
 window.GRAM = {
+  courseFeedback, gameFeedback,
   journey: {
     opening(n) { const o=openingOf({n}); return o && U(o.title); },
     invalidate() { bestCache=null; },

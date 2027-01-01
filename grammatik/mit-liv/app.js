@@ -41,6 +41,18 @@ function go(to,autoplay=false){
  if(!['steps','reader'].includes(to)){LivHelp.from(helpTask);LivTutor.connect(LivHelp.desk(labels[i]||to,{home:()=>go('steps')}))}
  root.focus({preventScroll:true});scrollTo(0,0);callPanel?.refresh()
 }
+// Where the learner is, for feedback (../feedback.mjs, added by the course page). spot reopens the same place.
+window.livPause=()=>{if(typeof video==='object'&&video?.run)toggle();stopVoice();pauseExamples();window.LivStep?.quiet();window.LivReader?.pause();};
+window.livSpot=()=>{
+ if(view==='steps'&&window.LivStep?.where())return LivStep.where();
+ const text=sel=>root.querySelector(sel)?.textContent.replace(/\s+/g,' ').trim()||'';
+ const names={home:'Chapter start',first:'Introduction',learn:'Photo game',review:'My answers',film:'Full story',cinema:'Clips',play:'Play along',practice:'Practise',packs:'Practise sets',speaking:'Speaking',examples:'Examples',finish:'Finish',guide:'Guide',report:'Play along results',reader:'Read and listen'};
+ const at={learn:[s.mini],play:[s.round],practice:[s.pack,s.index],speaking:[s.say],cinema:[s.part]}[view]||[];
+ const item={learn:`Question ${s.mini+1}`,play:`Round ${s.round+1}`,practice:`Set ${s.pack+1} · task ${s.index+1}`,speaking:`Card ${s.say+1}`,cinema:`Clip ${s.part+1}`}[view];
+ const film=['film','cinema'].includes(view)&&typeof video==='object'&&video;
+ return {section:names[view]||view,item,label:view==='practice'?lesson.exercises[s.pack]?.title:view==='cinema'?CLIPS[s.part]?.title:text('h1, h2'),
+  text:text('[lang=de]'),spot:[view,...at].join('.'),time:film?video.t:undefined};
+};
 // What "How does this work?" needs to know about the open exercise. The solution stays on this page (help.js).
 const bank=window.LivBank[1];
 function helpTask(){
@@ -417,7 +429,7 @@ window.addEventListener('pagehide',save);
 const next2=()=>journey.following??journey.chapters?.find(c=>c.number===2);
 let callPanel=null;
 if(journey.practice) LivReader.select(1,s,journey.practice);
-go(journey.practice||s.readerOpen?'reader':s.inIntro?'first':[...routes,'cinema','steps'].includes(s.current)?s.current:'home');
+go(journey.practice||s.readerOpen?'reader':s.inIntro?'first':[...routes,'cinema','steps','packs','speaking','examples'].includes(s.current)?s.current:'home');
 window.livReady();
 
 // Liv's live voice (live-call.mjs). The lesson and all course checks are independent of it.

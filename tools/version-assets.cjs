@@ -22,6 +22,7 @@ const files = [
   "js/course-counts.js",
   "js/film-feedback-inbox.mjs",
   "js/grammar-inbox.mjs",
+  "grammatik/feedback.mjs",
   "js/study-sync.js",
   "js/game-messages.js",
   "js/game-i18n.js",
