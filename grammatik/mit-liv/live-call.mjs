@@ -3,11 +3,16 @@ import {directTransport,redeemCode} from './live-direct.mjs?v=5';
 import {conversation} from './live-speech.mjs?v=14';
 import {teachingBoard} from './live-board.mjs?v=5';
 import {screenOf,lessonIndex,describe} from './live-context.mjs?v=3';
+// Liv as she teaches now. The voice service says in its answer whether a call gets her (teacher:'class').
+import {conversation as classTalk} from './live-class.mjs?v=1';
+import {teachingBoard as slides} from './live-slides.mjs?v=1';
+import {lessonPack,packed} from './live-pack.mjs?v=1';
 
 // Works on every A1 lesson page. page is what the call needs from it (app.js for Chapter 1, verbs.js for the others):
 //   root, notice(text), pause()      its element, a short message, stop everything that sounds
 //   garden()                         loads the picture of Liv (liv/garden.js)
 //   title                            what to say when nothing on the page is open
+//   boards()                         {chapter, steps, film, lines}: the step lesson and the film Liv may show boards from
 //   optional: example() what the learner looks at when tutor.js does not know · film() the film's lines and pictures ·
 //   rig() and mode() Liv when she already stands on the page herself
 // Only authored lesson content goes to Liv. Personalised greetings, answer fields, grades and the profile never do.
@@ -32,7 +37,7 @@ export function install(config,page){
   const host=el('aside');
   host.setAttribute('aria-label','Talk to Liv');
   const panel=host.attachShadow({mode:'open'});
-  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=10';
+  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=11';
   const launch=makeButton('Talk to Liv',show,'launch');
   const shell=el('section',null,'call');
   const picture=el('div',null,'stage');
@@ -67,26 +72,46 @@ export function install(config,page){
     page.pause();window.LivStep?.quiet();
     root.querySelectorAll('.syllable.lit').forEach(n=>n.classList.remove('lit'));
   }
-  const steps=window.LivTutor?.lesson()??window.LivStep?.script();
-  const guide=lessonIndex(steps,page.film?.()??{cards:[],rows:[]},page.title,
-    shot=>typeof shot==='string'?describe(LivStage.words(shot)):'');
-  const board=teachingBoard(shell,el,makeButton,(keys,stop)=>chat?.explainView(keys,stop),guide.cards,
-    line=>{const here=window.LivTutor?.here;return !!here?.picture&&!here.exercise&&here.german===line});
+  const shows=shot=>typeof shot==='string'&&shot?describe(LivStage.words(shot)):'';
+  // An answer that would solve the open exercise is stopped before it is heard. The example takes its place.
+  const leaks=text=>window.LivTutor?.leaks(text)??false;
+  const onPage=line=>{const here=window.LivTutor?.here;return !!here?.picture&&!here.exercise&&here.german===line};
+  const explain=(keys,stop)=>chat?.explainView(keys,stop);
+  let touched=0;for(const t of ['pointerdown','keydown','wheel','touchmove'])root.addEventListener(t,()=>{touched=Date.now()},{passive:true});
+  // Two Livs, each with her own way of talking and her own boards. kit is the one of the open call.
+  const kits={
+    class(){
+      const {chapter,steps,film,lines}=page.boards?.()??{},topic=film?.start?.text?.replace(/^.*?Chapter \d+ · /,'');
+      const pack=lessonPack({chapter,title:steps?.title?steps.title+(topic?' ('+topic+')':''):page.title,steps,film,lines,shows});
+      const board=slides(shell,el,makeButton,explain,pack,{leaks,onPage});
+      return {talk:classTalk,choice:{'class/1':'Liv'},hide:board.hide,
+        example(x){if(x?.picture)pack.boards.set('example',{k:'example',kind:'picture',shot:x.picture,de:x.german,en:x.english});else pack.boards.delete('example')},
+        api:{lesson:packed(pack),show:board.show,say:board.say,turn:board.turn,rescue(){if(pack.boards.has('example'))board.show(['example'])},
+          // Somebody who is busy with the page is not waiting for a hint.
+          calm:()=>Date.now()-touched>8000&&!document.hidden}};
+    },
+    earlier(){
+      const guide=lessonIndex(window.LivTutor?.lesson()??window.LivStep?.script(),page.film?.()??{cards:[],rows:[]},page.title,shows);
+      const board=teachingBoard(shell,el,makeButton,explain,guide.cards,onPage);
+      return {talk:conversation,hide:board.hide,
+        example(x){if(x?.picture)guide.cards.set('example',['',null,x.picture,x.german,x.english,'An example like it']);else guide.cards.delete('example')},
+        api:{lesson:guide.rows,cards:guide.cards,present:board.present,rescue(reply){if(guide.cards.has('example'))board.present('example',reply)},
+          presentWords(text,reply){if(!page.rig?.())board.words(text,reply)}}};
+    }
+  };
+  let kit=null;const made={};
+  function use(name){const next=made[name]??=kits[name]();if(kit&&kit!==next)kit.hide();kit=next;kit.example(window.LivTutor?.here?.exercise?.example);return kit}
+  const hideBoard=()=>kit?.hide();
   const api={
-    lesson:guide.rows,cards:guide.cards,
-    // An answer that would solve the open exercise is stopped before it is heard. The example takes its place.
-    leaks:text=>window.LivTutor?.leaks(text)??false,
-    rescue(reply){if(guide.cards.has('example'))board.present('example',reply)},
+    leaks,
     lessonSounding:()=>!!(window.LivStep?.sounding||window.LivHelp?.sounding),
-    present:board.present,
     inCall:on=>shell.classList.toggle('live',on),
-    presentWords(text,reply){if(!page.rig?.())board.words(text,reply)},
     el,makeButton,mouthAt:(...a)=>drawing?.mouthAt(...a),restore,title:page.title,
     silence:()=>current()?.stop(),wake:ms=>current()?.wake(ms),
     beforeCall(){
       pause();connected=true;chat.focusOn(lessonExample());
     },
-    afterCall(){connected=false;board.hide()},
+    afterCall(){connected=false;hideBoard()},
     speaking:draw=>current()?.act('explain',draw,page.rig?.()?page.mode?.()||'':''),
     demonstrate(mode,word,draw,changed){
       mark(word);
@@ -98,7 +123,7 @@ export function install(config,page){
     }
   };
   function collapse(){
-    board.hide();++attempt;
+    hideBoard();++attempt;
     chat?.dispose();chat=null;connected=false;
     channel?.close();channel=null;
     body.replaceChildren();shell.hidden=true;corner();
@@ -208,7 +233,8 @@ export function install(config,page){
         collapse();notice('Voice disconnected. Tap Talk to Liv to reconnect.');
       };
       example=lessonExample();
-      chat=conversation(body,{...api,live:{...channel,access:(start,signal)=>start?channel.access(true,signal):Promise.resolve(state)},example},5,collapse);
+      const liv=use(state.teacher==='class'?'class':'earlier');
+      chat=liv.talk(body,{...api,...liv.api,live:{...channel,...(liv.choice&&{comparison:liv.choice}),access:(start,signal)=>start?channel.access(true,signal):Promise.resolve(state)},example},5,collapse);
       if(state.parent){const row=el('p',null,'links agreed');row.append(makeButton('Parent’s agreement',takeBack,'plain'));body.append(row)}
     }catch(e){
       pending?.close();
@@ -223,21 +249,19 @@ export function install(config,page){
     }
   }
   function refresh(){
-    const similar=window.LivTutor?.here?.exercise?.example;
-    if(similar?.picture)guide.cards.set('example',['',null,similar.picture,similar.german,similar.english,'An example like it']);
-    else guide.cards.delete('example');
+    kit?.example(window.LivTutor?.here?.exercise?.example);
     if(shell.hidden){corner();return}
     picture.hidden=!!page.rig?.();
     if(!chat)return;
     if(connected)pause();
     const next=lessonExample();
-    if(example!==next)board.hide();
+    if(example!==next)hideBoard();
     example=next;chat.focusOn(example);
   }
   root.addEventListener('input',e=>{
     if(e.target.id==='timeline'&&chat){
       if(connected)pause();
-      board.hide();example=lessonExample();chat.focusOn(example);
+      hideBoard();example=lessonExample();chat.focusOn(example);
     }
   });
   // An explicit request to play a clip or record a practice answer takes

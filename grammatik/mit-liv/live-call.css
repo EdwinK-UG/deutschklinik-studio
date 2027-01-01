@@ -105,3 +105,36 @@ label{display:block;text-align:left;font-weight:650;font-size:15px}
 .links a{display:inline-flex;align-items:center;min-height:44px}
 .plain{background:none;padding:0 4px}
 .live .agreed{display:none}
+
+/* Liv's boards: one, or two next to each other. The row she speaks about lights up. */
+.slides{display:grid;background:white}
+.slides.two{grid-template-columns:1fr 1fr;gap:2px;background:#dfe8f4}
+.slides>*{background:white;margin:0;min-width:0}
+.ruled{padding:14px 18px 18px;gap:10px;justify-content:center}
+.ruled h3{margin:0 46px 0 2px;font-size:15px;line-height:1.35;font-weight:650;color:#556984;text-align:left}
+.rows{display:grid;gap:7px;text-align:left;font-weight:600;line-height:1.28;color:#192d50}
+.row{min-width:0;padding:.26em .5em;border-radius:12px;background:#f1f6fd;overflow-wrap:break-word;transition:background .15s}
+.row b,.row mark,.slideText mark{background:none;color:#1668db;font-weight:800}
+.row i{font-style:normal;font-weight:500;color:#7387a3}
+.row em{font-style:normal;font-weight:650;font-size:max(14px,.6em);color:#4f6685}
+.row.named{display:grid;grid-template-columns:minmax(0,max-content) 1fr;gap:.55em;align-items:baseline}
+.row small{display:block;font-size:max(14px,.56em);line-height:1.35;font-weight:500;color:#4f6685}
+.row.now,.slideText strong.now{background:#ffe08b;border-radius:12px}
+.slideText strong{padding:0 .2em;justify-self:center}
+.strip{margin:0;padding:10px 18px 12px;font-size:clamp(20px,5.2vw,28px);line-height:1.25;font-weight:750;color:#006357;background:#effaf6;text-align:center;overflow-wrap:break-word}
+.alone .strip{padding:34px 58px 30px;background:white}
+.two .slideText{padding:10px 12px 14px}.two .slideText span{font-size:15px;line-height:1.3}
+@media(max-width:1059px){
+  .two .framePicture{height:auto;aspect-ratio:16/9}
+  .ruled{padding:12px 14px 12px;gap:8px}.rows{gap:6px}
+  .slides.mixed{grid-template-columns:1fr}
+  .mixed .drawn{flex-direction:row;align-items:center}.mixed .drawn .framePicture{width:42%;flex:none}.mixed .drawn .slideText{flex:1;text-align:left;justify-items:start}.mixed .drawn:first-child .slideText{padding-right:54px}
+  .alone .strip{padding:26px 56px 18px}
+}
+@media(max-width:1059px) and (max-height:430px){.slides.mixed{grid-template-columns:1fr 1fr}.mixed .drawn{flex-direction:column}.mixed .drawn .framePicture{width:100%}}
+
+/* The prepared introduction: where it is, and back, pause, next. */
+.course{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
+.course .where{flex:1 0 100%;text-align:center;font-size:14px;font-weight:650;color:#4f6685}
+.course button{flex:1;padding:8px 12px;font-size:15px;white-space:nowrap}
+@media(max-width:1059px){.course{order:8}}

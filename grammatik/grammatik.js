@@ -1716,6 +1716,11 @@ async function livVoice() {
   if (!C?.livUrl) return null;
   return { open, livUrl: C.livUrl, workerUrl: C.workerUrl, supabaseUrl: C.supabaseUrl, supabaseKey: C.supabaseKey, account: window.ACCT };
 }
+// Chapter 1 has a player and recordings of its own. The boards of its film, which Liv may show, come from the film itself.
+async function livBoards(n) {
+  const tag = 'a1-k'+n+'-en-long|', cues = await filmAudio(n,'a1'), data = cues?.[tag+'data|-'];
+  return data ? { film:JSON.parse(data.say), lines:Object.fromEntries(Object.entries(cues).filter(([id]) => id.startsWith(tag)).map(([id,cue]) => [id.split('|')[1],cue])) } : null;
+}
 async function mountSpeak(c) {
   const host = document.querySelector(`[data-speak-host="${c.n}"]`); if (!host || !SPEAK[c.n]) return;
   const a = await canSpeak();
@@ -2381,7 +2386,7 @@ function livWay(n) {
       return {number:w.from,scene:w.scene,place:gNo(id),done:!!livState(id)?.steps?.done?.[w.scene-1]}; })
   };
 }
-const livPage = n => 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=16' : 'verbs.html?v=13');
+const livPage = n => 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=17' : 'verbs.html?v=14');
 const livAudio = n => n===1 ? filmAudio(livFilm) : filmAudio(n,'a1');
 // While the lesson itself is fetched and checked, the player's public files and the recordings list are already on their way.
 function warmLesson(n) {
@@ -2432,7 +2437,7 @@ async function openLiv(n=1) {
         await frame.contentWindow.startLiv({
           firstName, cues, state:livState(n), trans, lessonId:n,
           chapters:livIds.filter(id=>allowed(id)).map(livEntry),
-          ...livWay(n), voice:() => active() ? livVoice() : null,
+          ...livWay(n), voice:() => active() ? livVoice() : null, boards:() => active() && n===1 ? livBoards(n) : null,
           recordings:number => { const id=livIds.find(id=>fileNo(id)===number); return active() && id && allowed(id) ? livAudio(id) : null; },
           openChapter(number) {
             const id=livIds.find(id=>fileNo(id)===number);
