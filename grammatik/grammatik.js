@@ -5,7 +5,8 @@
    Attempts are kept in this browser and, for signed-in users, saved to Supabase (table grammar_results). */
 (function () {
 'use strict';
-let PASS = 0.7;                         // share of correct answers needed to pass an exercise (a teacher/school can change it)
+// The profile may have loaded before this lazy script. Later changes use setPass.
+let PASS = (window.KONTO?.passMark?.() || 70) / 100;
 const $ = id => document.getElementById(id);
 const H = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 const icn = n => (typeof ic === 'function' ? ic(n) : '');
@@ -540,6 +541,9 @@ iframe.werk-max{position:fixed!important;inset:0!important;width:100vw!important
 .gr-pop .hw{font-family:Fraunces,serif;font-weight:700;font-size:1.25rem;display:flex;align-items:center;gap:.5rem}
 .gr-pop .ps{font-size:.72rem;color:var(--faint);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
 .gr-pop p{margin:.35rem 0 .6rem;color:var(--mut)}
+.focused-lesson{max-width:740px;margin:0 auto}.focused-lesson>.gr-eyebrow{margin:2rem 0 .5rem}
+.focused-lesson>.gr-prog{margin:.8rem 0 1rem}.focus-hint{border-radius:1rem;background:var(--card);padding:1rem 1.2rem;margin:1rem 0}
+.focus-hint summary{font-weight:600;cursor:pointer;color:var(--ac)}.focus-nav{margin-top:1rem}
 /* progress page */
 .gr-ptab{width:100%;border-collapse:collapse;font-size:.9rem;background:var(--card);border-radius:1rem;overflow:hidden;border:1px solid var(--line)}
 .gr-ptab th,.gr-ptab td{padding:.55rem .7rem;border-bottom:1px solid var(--line2);text-align:left}
@@ -1212,6 +1216,7 @@ function notePlace(ch, part = null) {
   if (part == null && prev && prev.ch === ch) part = prev.part ?? null;          // reopening the chapter keeps the exercise
   if (prev && prev.ch === ch && (prev.part ?? null) === part && now - prev.at < 60000) return;
   placeSave({ ch, part, at: now, uid: user?.id || null });
+  window.LearnerJourney?.remember(ch, chLevel(ch), part);
   if (user) { placeDirty = true; clearTimeout(placeTimer); placeTimer = setTimeout(pushPlace, 2000); }
 }
 async function pushPlace() {
@@ -2377,7 +2382,11 @@ function recordLivSet(chapter, id, rows) {
 // What the player needs to know about the way through A1. number names the files, place is what the learner sees.
 const livEntry = id => ({number:fileNo(id),place:gNo(id),title:livTopic(id,true)});
 function livWay(n) {
-  const no = fileNo(n), open = livIds.filter(id=>allowed(id)), rest = open.slice(open.indexOf(n)+1), next = rest.find(id=>!livFull(id)) ?? rest[0];
+  const no = fileNo(n), open = livIds.filter(id=>allowed(id)), rest = open.slice(open.indexOf(n)+1);
+  const learning=window.ACCT?.learning?.(acct()?.id);
+  const goal=learning?.goals?.A1;
+  const chosen=Array.isArray(goal?.ids) && goal.ids.includes(n) ? open.filter(id=>goal.ids.includes(id)) : [];
+  const next = chosen.length ? chosen.find(id=>id!==n && !livFull(id) && learning.scenes?.[id]!==true) : rest.find(id=>!livFull(id)) ?? rest[0];
   const waits = Object.entries(livLater).flatMap(([from,scenes])=>Object.entries(scenes).map(([scene,to])=>({from:+from,scene:+scene,to})));
   return {
     following:next && livEntry(next),
@@ -2448,8 +2457,12 @@ async function openLiv(n=1) {
           save(state) {
             if (!active()) return;
             // Looking at a finished chapter again does not change where the learner goes on.
-            const seen = livFull(n) ? livState(n)?.seen : Date.now();
+            const wasFull = livFull(n);
+            const seen = wasFull ? livState(n)?.seen : Date.now();
             try { localStorage.setItem(key,JSON.stringify({...state,seen})); } catch {}
+            if (!wasFull && user && livFull(n) && window.KONTO?.profile?.()?.role === 'learner') {
+              window.ACCT?.learning?.(user, data => ({...data, scenes:{...data.scenes, [n]:true}}));
+            }
           },
           submit:(id,rows) => active() && recordLivSet(chapter,id,rows),
           content:() => { if (active()) location.hash='#/g/'+n; },
@@ -2459,6 +2472,7 @@ async function openLiv(n=1) {
         clearTimeout(session.timer);
         V().querySelectorAll(':scope > :not(iframe)').forEach(el=>el.remove());
         frame.style.visibility='visible';
+        window.LearnerJourney?.enter(n,'A1','liv',frame);
         document.title=frame.title+' · Deutschklinik';
       } catch { fallback(); }
     };
@@ -2505,6 +2519,7 @@ function openPractice(n, anchor) {
           if(active())location.hash=hashOf(n)+'/'+(part?'reading-'+part:'listening');
         }
       });
+      if(active())window.LearnerJourney?.enter(n,chLevel(n),anchor,frame);
       clearTimeout(session.timer);
     } catch { fallback(); }
   };
@@ -2523,7 +2538,8 @@ async function chapter(n, anchor) {
   if (READY[n] && !allowed(n)) { const l = chLevel(n); V().innerHTML = `${back}<div class="empty"><span class="em">${icn('lock')}</span><h1 class="page">${en() ? 'Level' : 'Niveau'} ${H(l)} ${en() ? 'is locked' : 'ist gesperrt'}</h1><p class="sub">${window.KONTO && KONTO.org() ? (en() ? 'Your teacher unlocks new levels for you.' : 'Neue Niveaus schaltet deine Lehrkraft für dich frei.') : (en() ? `Enroll in ${l} to open this ${isV(n) ? 'topic' : 'chapter'}.` : `Schreib dich für ${l} ein, um dieses ${isV(n) ? 'Thema' : 'Kapitel'} zu öffnen.`)}</p><p>${lockBtn(l)}</p></div>`; icons(); return; }
   if (!READY[n]) { V().innerHTML = `${back}<div class="empty"><span class="em">${icn('hourglass')}</span><h1 class="page">${isV(n) ? 'Dieses Thema' : 'Kapitel ' + n} kommt bald</h1><p class="sub">Daran wird gerade gearbeitet.</p></div>`; icons(); return; }
   V().innerHTML = `<div class="loading"><div class="spin"></div>${en() ? 'Loading lesson …' : 'Kapitel wird geladen …'}</div>`;
-  const c1 = !study && c1Films.has(n) && !WERKSTATT[n] && (acct() || window.APP_CONFIG?.openAccess)
+  const single = /^learn(?:-[\w-]{1,40})?$/.test(anchor || '') && !livRoute(n) && !isV(n) && !isRef(n);
+  const c1 = !single && !study && c1Films.has(n) && !WERKSTATT[n] && (acct() || window.APP_CONFIG?.openAccess)
     ? Promise.race([filmAudio(n), new Promise(resolve => setTimeout(() => resolve(null), 4000))]) : null;
   if (guided) warmLesson(n);
   try { await loadChapter(n); } catch (e) {
@@ -2535,7 +2551,7 @@ async function chapter(n, anchor) {
   }
   if (location.hash!==route || !onCh(n) || (livRoute(n) && guided!==(location.hash===livRoute(n)))) return;
   if (guided) return openLiv(n);
-  if (['A2','B1','B2','C1'].includes(CH[n].level) && !CH[n].vocab && !isRef(n)) {
+  if (!single && ['A2','B1','B2','C1'].includes(CH[n].level) && !CH[n].vocab && !isRef(n)) {
     if(!window.GRAM_PRACTICE) {
       try { await import('./leseraum/course.js?v=2'); }
       catch { console.warn('Reading activities are temporarily unavailable.'); }
@@ -2550,12 +2566,17 @@ async function chapter(n, anchor) {
   }
   if (helpLang() !== 'de' && HL()?.eligible(CH[n])) { await loadHelp(CH[n], helpLang()); if (!onCh(n) || !CH[n]) return; }
   if(location.hash!==route || location.hash===livRoute(n))return;
-  if (cur !== CH[n] || !V().querySelector(CH[n].vocabularyVersion === 2 ? '.vw-studio' : '.gr-ch')) render(CH[n], anchor);
-  jump(anchor);
-  notePlace(n, /^(ue-[\w-]+|grs-[a-z])$/.test(anchor || '') ? anchor : null);
+  const focused = single && focusMode(CH[n],anchor);
+  if (focused || cur !== CH[n] || V().querySelector('.focused-lesson') || !V().querySelector(CH[n].vocabularyVersion === 2 ? '.vw-studio' : '.gr-ch')) render(CH[n], anchor);
+  if(!focused){
+    jump(anchor);
+    notePlace(n, /^(ue-[\w-]+|grs-[a-z])$/.test(anchor || '') ? anchor : null);
+  }
+  if(window.LearnerJourney && !isRef(n))window.LearnerJourney.enter(n,chLevel(n),focused ? null : anchor);
   pull().then(() => { if (cur === CH[n] && onCh(n)) { refreshBadges(); sync(); } });
 }
 function render(c, anchor) {
+  if(anchor===undefined)anchor=location.hash.split('/')[3];
   lessonFilm?.dispose();lessonFilm=null;
   window.C1_VOCAB?.leave();
   cur = c; curView = c;
@@ -2573,6 +2594,7 @@ function render(c, anchor) {
   // v: the same chapter with its explanation texts in the chosen language (c itself in German). Exercises are drawn from
   // c's own exercise objects; v only supplies their titles and instructions.
   const v = hmap ? HL().view(c, hmap) : c; curView = v;
+  if (focusMode(c,anchor)) return focusLesson(c,v,anchor,hl);
   const practice=window.GRAM_PRACTICE?.[c.n];
   const studyLink=(part,label)=>`<a class="btn sm" href="${hashOf(c.n)}/${part}">${icn(part==='hoeren'?'headphones':'book-open')}${H(label)}</a>`;
   const practiceLinks=practice?studyLink('lesen',en()?'Read & listen':'Lesen & hören')+studyLink('hoeren',en()?'Listen & speak':'Hören & sprechen'):'';
@@ -2636,6 +2658,58 @@ function render(c, anchor) {
       .catch(()=>{if(host.isConnected)host.textContent=U('Die Animation konnte nicht geladen werden. Du kannst die Erklärungen und Übungen darunter weiter nutzen.');});
   }
 }
+
+// A focused entry into the real course, using the chapter's own instructions,
+// help language, grading, exercise interactions and account sync. The regular
+// chapter route remains intact for films, reference material and deep links.
+function focusMode(c, anchor) {
+  return c && !c.vocab && !isRef(c.n) && !livRoute(c.n) &&
+    /^learn(?:-[\w-]{1,40})?$/.test(anchor || '') && c.exercises.some(x=>x.graded!==false);
+}
+function focusLesson(c, v, anchor, hl) {
+  const practice = c.exercises.filter(x=>x.graded!==false);
+  const pending = x => {
+    const result=best(c.n,x.id);
+    return !result || result.score/result.total<PASS;
+  };
+  const candidate=practice.find(x=>'learn-'+x.id===anchor);
+  const ex=candidate || practice.find(pending) || practice[0];
+  const idx=practice.indexOf(ex), allIndex=c.exercises.indexOf(ex);
+  const next=practice[idx+1], prev=practice[idx-1];
+  const link=x=>hashOf(c.n)+'/learn-'+x.id;
+  const title=v.title||c.title;
+  const item=exHTML(ex,allIndex+1,v.exercises[allIndex]);
+  const home=window.KONTO?.level?.()===c.level?'#/start':'#/kurs/'+c.level;
+  const showIntro = idx === 0 && !best(c.n, ex.id);
+  const overview=`<details class="focus-hint" ${showIntro?'open':''}><summary>${en()?'Show explanation':'Erklärung anzeigen'}</summary>
+    <p>${rich(v.intro)}</p>${(c.examples||[]).slice(0,2).map(s=>`<p>${fmt(s)} ${sayBtn(s)}</p>`).join('')}</details>`;
+  const html=`<article class="gr-ch focused-lesson">
+    <div class="row"><a class="btn sm" href="${home}">${icn('arrow-left')} ${en()?'Back to Today':'Zur Startseite'}</a>
+      <span class="spacer"></span><a href="${hashOf(c.n)}" class="btn sm">${icn('book-open')} ${en()?'Course content':'Kursinhalt'}</a></div>
+    <p class="gr-eyebrow">${c.level} · ${en()?'Chapter':'Kapitel'} ${gNo(c.n)} · ${en()?'Exercise':'Übung'} ${idx+1} / ${practice.length}</p>
+    <h1 class="page">${H(title)}</h1>
+    <div id="grprog" class="gr-prog">${progHTML(chapterProgress(c))}</div>
+    ${overview}
+    <section id="grs-u" lang="de">${item}</section>
+    <div class="row focus-nav">
+      ${prev?`<a class="btn sm" href="${link(prev)}">${icn('arrow-left')} ${en()?'Previous':'Zurück'}</a>`:''}
+      <span class="spacer"></span>
+      <a class="btn primary" data-focus-next href="${next?link(next):home}">
+        ${next?(en()?'Next exercise':'Nächste Übung'):(en()?'Back to Today':'Zur Startseite')} ${icn('arrow-right')}
+      </a></div>
+  </article>`;
+  V().innerHTML=HL()?HL().marks(html,uiLang):html;
+  wire(c); icons();
+  const section=V().querySelector('#grs-u');
+  if(typeof loadExerciseInteraction==='function'){
+    loadExerciseInteraction(c.n,c.level).then(enhance=>{
+      if(section.isConnected && cur===c)enhance?.(section,hl,(row,i)=>inspectItem(ex,row,i));
+    });
+  }
+  notePlace(c.n,'ue-'+ex.id);
+  window.scrollTo(0,0);
+}
+
 const secAllBtn = () => `<button class="gr-secall" data-secall="1" title="${H(U('Alle Abschnitte zu- oder aufklappen'))}">${icn('chevrons-down-up')}<span>${U('Alles zuklappen')}</span></button>`;
 function secToggleAll(btn) {
   const secs = [...document.querySelectorAll('.gr-ch .gr-sec')], close = secs.some(x => !x.classList.contains('closed'));
@@ -3636,7 +3710,15 @@ const VKIT = {
     return out;
   }
 };
-window.GRAM = { livCard, livCards, kit: VKIT, view, leave, base, quiz, list: chapterList, practice, homePlace, lessonEpoch: () => lessonEpoch, add(c) { CH[c.n] = c; }, filmVisual(n, v) { if (Number.isInteger(n) && v && typeof v === 'object') filmVisuals.set(n, v); }, allowed, chLevel,
+window.GRAM = {
+  journey: {
+    async place() { await pullPlace(); return place(); },
+    liv(n) {
+      if (!livRoute(n) || !allowed(n)) return null;
+      return {done:livDone(n), total:livScenes(n), full:livFull(n), begun:livBegun(n), seen:Number(livState(n)?.seen)||0};
+    }
+  },
+  livCard, livCards, kit: VKIT, view, leave, base, quiz, list: chapterList, practice, homePlace, lessonEpoch: () => lessonEpoch, add(c) { CH[c.n] = c; }, filmVisual(n, v) { if (Number.isInteger(n) && v && typeof v === 'object') filmVisuals.set(n, v); }, allowed, chLevel,
   chapters: () => GROUPS.flatMap(g => g.ch.filter(c => READY[c[0]]).map(c => ({ n: c[0], title: c[1], kick: c[2], level: c[3], vocab: !!g.vocab, ref: !!g.ref, group: g.t, no: g.vocab ? topicNo(c[0]) : gNo(c[0]) })))
     .sort((a, b) => (a.vocab === b.vocab ? 0 : a.vocab ? -1 : 1) || (a.vocab ? LVS.indexOf(a.level) - LVS.indexOf(b.level) || a.n - b.n : 0)),   // grammar keeps the table-of-contents (learning) order
   requiredExercises: n => (LESSON_EXERCISES[n] || []).filter(row => !(row[2] & 2)).map(row => row[0]),

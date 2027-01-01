@@ -856,3 +856,146 @@ test("manual dictionary downloads skip private responses and keep public files f
     await s.close();
   }
 });
+
+const journey = s => s.document.querySelector('#learner-journey')?.shadowRoot;
+const journeyAction = (s, name) => journey(s).querySelector(`[data-action="${name}"]`).click();
+
+test('learner journey starts with illustrated levels, then saves chosen A1 topics and opens Liv', async () => {
+  const profile = {user_id:'fixture', role:'learner', level:null, unlocked:[], ui_lang:'en'};
+  let saved;
+  const s = await site('#/start', {
+    account: true,
+    request(u, r) {
+      if (u.pathname.endsWith('/profiles')) {
+        if (r.method === 'PATCH') Object.assign(profile, JSON.parse(r.body));
+        return Response.json([profile]);
+      }
+      if (u.pathname.endsWith('/user_data')) {
+        if (r.method === 'POST') saved = JSON.parse(r.body);
+        return Response.json(saved ? [saved] : []);
+      }
+    }
+  });
+  try {
+    await until(() => journey(s)?.querySelector('.level-card.A1'));
+    assert.equal(journey(s).querySelectorAll('.level-card img').length, 5);
+    assert.equal(s.document.querySelector('#kv_lv'), null);
+    journeyAction(s, 'level-A1');
+    await until(() => journey(s)?.querySelector('.goal-editor'));
+    assert.deepEqual(profile.unlocked, ['A1']);
+    journeyAction(s, 'due-2');
+    journeyAction(s, 'pick');
+    journeyAction(s, 'clear');
+    journey(s).querySelector('.choice-list input[value="2"]').click();
+    journeyAction(s, 'use');
+    journeyAction(s, 'save');
+    await until(() => journey(s)?.querySelector('.hero a.primary')?.hash === '#/g/2/liv');
+    await until(() => saved?.prefs.learning?.goals.A1);
+    const goal = saved.prefs.learning.goals.A1;
+    assert.deepEqual(goal.ids, [2]);
+    assert.equal(Date.parse(goal.due)-Date.parse(goal.start), 14*86400000);
+    assert.equal(s.window.ACCT.learning('another-account'), null);
+    assert.deepEqual(s.errors, []);
+  } finally { await s.close(); }
+});
+
+test('learner journey resumes the saved C1 exercise and keeps the full chapter one click away', async () => {
+  const profile = {user_id:'fixture', role:'learner', level:'C1', unlocked:['C1'], ui_lang:'en'};
+  const lesson = {n:408, level:'C1', title:'Bekannt und neu', examples:[], intro:'Information', understand:[],
+    exercises: [1,2,3].map(i=>({id:'ga8-u'+i, type:'choice', title:'Satz '+i, instr:'Wähle.', items:['Der Zug ((hält|halten)).']}))};
+  const s = await site('#/start', {
+    account: true, profile:()=>Response.json([profile]),
+    request(u) {
+      if (u.pathname.endsWith('/learner_places')) return Response.json([{place:{ch:408,part:'ue-ga8-u2'},at:'2025-01-01T12:00:00Z'}]);
+      if (u.pathname.endsWith('/lessons')) {
+        // jsdom cannot load a blob script. Register the fixture as that script would.
+        s.window.GRAM.add(lesson);
+        return new Response('');
+      }
+      if (u.pathname.endsWith('/public-pages.json')) return new Response(read('content/public-pages.json'));
+    }
+  });
+  try {
+    await until(() => journey(s)?.querySelector('.hero.C1'));
+    assert.equal(journey(s).querySelector('.hero a.primary').hash, '#/g/408/learn-ga8-u2');
+    assert.equal(journey(s).querySelector('.contents'), null);
+    assert.ok(!s.calls.includes('/functions/v1/lessons'));
+    journeyAction(s, 'content');
+    assert.equal(journey(s).querySelector('.topic-actions .outline').hash, '#/g/408');
+    const box = journey(s).querySelector('input[type=search]');
+    box.value = 'Passiv';
+    box.dispatchEvent(new s.window.Event('input'));
+    assert.match(journey(s).querySelector('.results').textContent, /Passiv/);
+    journeyAction(s, 'close');
+    journey(s).querySelector('.hero a.primary').click();
+    await until(() => s.document.querySelector('.focused-lesson #ue-ga8-u2'));
+    assert.equal(s.document.querySelectorAll('.gr-ue').length, 1);
+    s.document.querySelector('[data-focus-next]').click();
+    await until(() => s.document.querySelector('.focused-lesson #ue-ga8-u3'));
+    s.window.location.hash = '#/start';
+    await until(() => journey(s)?.querySelector('.hero a.primary'));
+    assert.equal(journey(s).querySelector('.hero a.primary').hash, '#/g/408/learn-ga8-u3');
+    assert.deepEqual(s.errors, []);
+  } finally { await s.close(); }
+});
+
+test('learner journey respects teacher locks even on a direct level link', async () => {
+  const profile = {user_id:'fixture', role:'learner', level:'A1', unlocked:['A1'], org_id:'school'};
+  const s = await site('#/kurs/C1', {account:true, profile:()=>Response.json([profile])});
+  try {
+    await until(() => journey(s)?.querySelector('.level-card.C1'));
+    assert.ok(!journey(s).querySelector('.hero'));
+    journeyAction(s,'level-C1');
+    assert.ok(s.document.querySelector('#sheet').textContent.includes('C1'));
+    assert.equal(s.window.KONTO.canOpen('C1'), false);
+    assert.ok(!s.calls.includes('/functions/v1/lessons'));
+    assert.deepEqual(s.errors, []);
+  } finally { await s.close(); }
+});
+
+test('learner journey uses the class pass mark and recommends the next unfinished exercise', async () => {
+  const org = {id:'school', name:'Example', kind:'school', pass_mark:90};
+  const s = await site('#/start', {
+    account:true,
+    profile:()=>Response.json([{user_id:'fixture', role:'learner', level:'C1', unlocked:['C1'], org_id:org.id}]),
+    results:u=>Response.json(u.searchParams.get('id')==='gt.0' ? [
+      {id:1,chapter:408,exercise:'ga8-u1',score:8,total:10,created_at:'2025-10-02T08:00:00Z'},
+      {id:2,chapter:408,exercise:'ga8-u2',score:9,total:10,created_at:'2025-10-02T09:00:00Z'}
+    ] : []),
+    request:u=>u.pathname==='/rest/v1/rpc/my_org'?Response.json(org):undefined
+  });
+  try {
+    await until(() => journey(s)?.querySelector('.hero.C1'));
+    assert.equal(s.window.GRAM.pass(), .9);
+    assert.match(journey(s).querySelector('.estimate').textContent, /^1\//);
+    assert.equal(journey(s).querySelector('.hero a.primary').hash, '#/g/408/learn-ga8-u3');
+    assert.deepEqual(s.errors, []);
+  } finally { await s.close(); }
+});
+
+test('learner journey counts visible lesson time once and stops after long pauses', async () => {
+  const s = await site('#/start', {account:true});
+  try {
+    await until(() => journey(s)?.querySelector('.hero.B1'));
+    const {window:w, document:d} = s;
+    let now = new w.Date(2025, 8, 1, 10).getTime();
+    w.Date.now = () => now;
+    const hidden = value => {
+      Object.defineProperty(d,'hidden',{value, configurable:true});
+      d.dispatchEvent(new w.Event('visibilitychange'));
+    };
+    hidden(false);
+    const chapter = w.GRAM.chapters().find(c=>c.level==='B1' && !c.vocab && !c.ref);
+    w.LearnerJourney.enter(chapter.n, 'B1', null);
+    now += 12000;
+    hidden(true);
+    now += 600000;
+    hidden(false);
+    now += 600000;
+    w.LearnerJourney.stop();
+    w.LearnerJourney.stop();
+    const {time} = w.ACCT.learning('fixture');
+    assert.deepEqual(Object.values(time['2025-09-01']), [312]);
+    assert.deepEqual(s.errors, []);
+  } finally { await s.close(); }
+});
