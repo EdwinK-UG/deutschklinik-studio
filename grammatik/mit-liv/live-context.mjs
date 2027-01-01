@@ -11,7 +11,7 @@ function advanced({scene,exercise:x}){
   // The choices come in alphabetical order: the lesson itself lists the right one, or the finished sentence, first.
   const choices=[...new Set((x.choices||[]).map(inside).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'de'));
   const task=inside(x.task),parts=['Exercise',/^(?:Choices|Task|Section|Example to use instead): /.test(task)?'„'+task+'“':task,choices.length&&'Choices: '+choices.join(' / '),
-    scene&&'Section: '+inside(scene),x.example&&'Task: '+inside(x.example.english)];
+    scene&&'Section: '+inside(scene),x.how&&'Task: '+inside(x.how)];
   return cut(parts.filter(Boolean).join(' · '),LONG);
 }
 

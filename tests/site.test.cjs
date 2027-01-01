@@ -1119,3 +1119,57 @@ test('learner journey resets one level only after confirmation and retains histo
     assert.deepEqual(s.errors,[]);
   }finally{await s.close();}
 });
+
+test('guided C1 offers the short film before animation and jumps directly to any clip or exercise',async()=>{
+  const lesson={n:407,level:'C1',title:'Auch',intro:'Fokuspartikeln',understand:[],examples:[],
+    exercises:[{id:'ga7-u1',type:'choice',title:'Auch im Satz',instr:'Wähle.',items:['Sie ((liest|lesen)) auch.']}]};
+  const film={practice:[{kind:'order',q:'Say the same.',tiles:['Ich','kann','auch','nicht','gut','tanzen']}]};
+  const s=await site('#/start',{
+    account:true,profile:()=>Response.json([{user_id:'fixture',role:'learner',level:'C1',unlocked:['C1'],ui_lang:'en'}]),
+    request(u){
+      if(u.pathname.endsWith('/lessons')){s.window.GRAM.add(lesson);return new Response('');}
+      if(u.pathname.endsWith('/film-audio'))return Response.json({cues:[{id:'k407-en-long|data|-',say:JSON.stringify(film)}]});
+    }
+  });
+  try{
+    await until(()=>journey(s)?.querySelector('.hero.C1'));
+    const w=s.window, q=selector=>s.document.querySelector('.c1-guide '+selector);
+    w.HTMLMediaElement.prototype.pause=w.HTMLMediaElement.prototype.load=()=>{};
+    const {opening}=w.GRAM.journey;
+    assert.deepEqual(Object.keys(w.C1Concepts).map(Number).filter(n=>opening(n)),[401,407,408,410,412,415,439,482]);
+    w.location.hash='#/g/407/learn';
+    await until(()=>q('[data-open-play]'));
+    assert.equal(q('.cg-main').dataset.kind,'intro');
+    assert.ok(q('[data-opening="407"] video'));
+    assert.equal(q('iframe'),null);
+    q('[data-open-next]').click();
+    assert.equal(w.location.hash,'#/g/407/learn-clip-0-watch');
+    const frame=q('iframe');
+    assert.ok(frame);
+    assert.equal(q('video'),null);
+    const jump=value=>{
+      const el=q('[data-clip]'); el.value=value;
+      el.dispatchEvent(new w.Event('change'));
+    };
+    jump('9.0');
+    assert.equal(q('h1').textContent,'Further practice');
+    assert.equal(q('.cg-main').dataset.kind,'watch');
+    q('[data-sections]').click();
+    for(const b of [3,4,5,6,7])assert.ok(q(`[data-go="1.${b}"]`));
+    q('[data-go="1.5"]').click();
+    await until(()=>q('.cg-bank'));
+    assert.equal(w.location.hash,'#/g/407/learn-clip-1-round-1');
+    assert.match(q('.cg-how').textContent,/auch nicht schwimmen/);
+    assert.doesNotMatch(q('.cg-how').textContent,/tanzen|Wien/);
+    jump('0.0');
+    assert.ok(q('video'));
+    w.location.hash='#/g/407/learn-clip-1-round-1';
+    await until(()=>q('.cg-bank'));
+    assert.equal(q('iframe'),frame);
+    jump('2.0');
+    assert.equal(q('.cg-main').dataset.kind,'watch');
+    assert.equal(w.location.hash,'#/g/407/learn-clip-2');
+    assert.equal((await w.GRAM.results()).length,0);
+    assert.deepEqual(s.errors.filter(leftFilm),[]);
+  }finally{await s.close();}
+});
