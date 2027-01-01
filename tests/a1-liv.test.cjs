@@ -371,6 +371,13 @@ test('the learner can revisit any A1 step without completing the skipped scene',
   root.querySelector('[data-go=home]').click();
   assert.ok(root.querySelector('.st-home'));
   assert.equal(state.steps.open,null);
+  root.querySelector('[data-go="clip:0"]').click();
+  pick().value='2';
+  pick().dispatchEvent(new w.Event('change'));
+  root.querySelector('[data-go=next]').click();
+  assert.ok(root.querySelector('.st-home'));
+  assert.deepEqual(state.steps.done,{});
+  assert.equal(state.steps.at[0],1);
 });
 
 test('starting A1 again separates older saved scenes by learner and reset time',()=>{
