@@ -209,9 +209,10 @@ function mount(o) {
       ()=>{ if(!ready())return; filmBox.classList.remove('busy'); filmBox.innerHTML=`<p class="cg-lost">${T('The film can’t load right now. You can go on with the exercises.','Der Film kann gerade nicht geladen werden. Du kannst mit den Übungen weitermachen.')} <button class="btn sm" type="button">${T('Try again','Noch einmal')}</button></p>`; filmBox.querySelector('button').onclick=()=>location.reload(); });
   }
   // brings the picture of the open step onto the stage
+  let drawn=0;
   async function picture(){
     const step=steps[i][j], me=++turn; if(!player||step.kind==='task'||step.kind==='end'){ player?.pause(); return; }
-    player.pause(); player.bare(step.kind!=='watch'); stage();
+    player.pause(); player.bare(step.kind!=='watch'); stage(); drawn=film.frame.clientWidth;
     const waiting=setTimeout(()=>{if(me===turn)filmBox.classList.add('busy');},200);
     try{
       if(step.kind==='round'){ await player.round(step.k); return; }
@@ -414,8 +415,13 @@ function mount(o) {
   };
   $('.cg-rail').onclick=e=>{const a=e.target.closest('a');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();if(j)show(i,0);}};
   $('[data-chapter]').onchange=e=>{const n=Number(e.target.value);if(o.chapters.some(x=>x.n===n))location.hash='#/g/'+n+'/learn';};
-  let wide=0; const fit=new ResizeObserver(()=>{if(filmBox.clientWidth!==wide){wide=filmBox.clientWidth;stage();}}); fit.observe(filmBox);
-  signal.addEventListener('abort',()=>fit.disconnect(),{once:true});
+  // a scene lays its boards out once: when its width changes (Liv's window opens, the phone is turned) the picture is made again
+  let wide=0, redo=0;
+  const fit=new ResizeObserver(()=>{
+    if(filmBox.clientWidth===wide)return; wide=filmBox.clientWidth; stage(); clearTimeout(redo);
+    redo=setTimeout(()=>{if(ready()&&player&&wide&&Math.abs(film.frame.clientWidth-drawn)>2&&/^(keep|say|ask|round)$/.test(main.dataset.kind))picture();},200);
+  }); fit.observe(filmBox);
+  signal.addEventListener('abort',()=>{fit.disconnect();clearTimeout(redo);},{once:true});
 
   tutor=attachTutor({root,signal,config:o.voice,notice,pause:()=>player?.pause(),secret:()=>open&&!open.solved?secret:null,
     failText:T('Liv can’t connect right now. Try again in a moment, or go on with the lesson.','Liv ist gerade nicht erreichbar. Versuch es gleich noch einmal oder lerne weiter.'),

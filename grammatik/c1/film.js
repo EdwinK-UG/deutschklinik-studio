@@ -53,7 +53,7 @@ function scenePlayer(win, sound, done, texts) {
   // the picture of a moment: the section runs silently and fast until then, and stops
   let shown = '';
   async function moment(where) {
-    const name = k + JSON.stringify(where); if (shown === name) return;
+    const name = win.innerWidth + '/' + k + JSON.stringify(where); if (shown === name) return;
     calm(); shown = ''; const me = turn; S.scenes = [all[k]]; S.scene = 0; S.onEnd = null;
     B.watch(0, { part: 'watch', index: 1, take: 1, ...where });
     const late = Date.now() + 15000; while (me === turn && S.feedbackSeeking && Date.now() < late) await wait(50);
@@ -95,7 +95,8 @@ function scenePlayer(win, sound, done, texts) {
       });
     },
     again() { hush(); turn++; bubble.hide(); },
-    pause() { hush(); if (S.mode === 'watch' && !S.paused) B.setPaused(true); }
+    // on its silent way to a picture the scene goes on: it stops there by itself
+    pause() { hush(); if (S.mode === 'watch' && !S.paused && !S.feedbackSeeking) B.setPaused(true); }
   };
   B.$('goWatch').onclick = () => player.play();
   return player;
@@ -129,7 +130,14 @@ function open(o) {
   });
   promise.then(() => { for (const n of ['pointerdown', 'keydown']) frame.contentDocument?.addEventListener(n, o.onTouch, { capture: true, signal: o.signal }); }, () => {});
   // a scene fills whatever height it gets: the picture is 16:9 (taller on a phone), with room for its caption while it plays
-  const size = bare => { if (scene) { const w = frame.clientWidth, pic = w < 520 ? w * 0.72 : w * 9 / 16; frame.style.height = Math.round(pic + (bare ? 0 : w < 520 ? 150 : 118)) + 'px'; } };
+  // Its words need about a phone's width: in a smaller place (next to Liv's window) the whole picture is scaled down instead.
+  const size = bare => {
+    if (!scene) return;
+    const room = o.holder.clientWidth, w = bare ? Math.max(room, Math.min(innerWidth, 420)) : room, k = room / w, pic = w < 520 ? w * 0.72 : w * 9 / 16;
+    const h = Math.round(pic + (bare ? 0 : w < 520 ? 150 : 118)), small = k < 1;
+    Object.assign(frame.style, { height: h + 'px', width: small ? w + 'px' : '', transform: small ? `scale(${k})` : '', transformOrigin: small ? '0 0' : '' });
+    o.holder.style.height = small ? Math.round(h * k) + 'px' : '';
+  };
   o.signal.addEventListener('abort', () => { if (frame.classList.contains('werk-max')) document.documentElement.style.overflow = ''; frame.remove(); }, { once: true });
   o.holder.append(frame);
   return { frame, ready: promise, size };
