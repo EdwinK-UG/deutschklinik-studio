@@ -1,7 +1,7 @@
 /* C1 chapter 6 as a film in 3D: Opa Sepp's grandfather clock in Meister Anton's workshop, then ten practice rounds.
    Everything of the lesson (words, boards, film parts, pictures, voices) is private: it comes with the chapter's signed
    cues from the page around this frame. The film was drawn in Blender; the boards and subtitles are laid over it here. */
-import { createFilm } from './film.js?v=1';
+import { createFilm } from './film.js?v=2';
 import { mk, buildBoards, capHTML } from './tafel.js?v=1';
 import * as klang from './klang.js?v=1';
 
@@ -70,7 +70,8 @@ function lesson(D) {
     const show = (x) => { const t = 'Loading … ' + Math.round(100 * (x || 0)) + ' %'; if (start.hidden) { w.hidden = false; w.textContent = t; } else label.textContent = t; };
     watching = { name: F.parts[i].file, show }; show(share[F.parts[i].file]);
   };
-  const v = createFilm({ parts: F.parts, duration: T, get: (i) => link(F.parts[i].file), stage, before: start, poster: '../../assets/film/k413/opening.webp', wait: waiting });
+  const clip = window.frameElement?.dkClip;
+  const v = createFilm({ parts: F.parts, duration: T, get: (i) => link(F.parts[i].file), stage, before: start, poster: '../../assets/film/k413/opening.webp', wait: waiting, at: clip ? F.sect[clip.index]?.at ?? 0 : 0, limit: clip ? () => to : null });
 
   // ---------- the film with its boards and lines
   const B = buildBoards(F, stage); for (const { b, d } of B) { d.style.left = b.x * 100 + '%'; d.style.top = b.y * 100 + '%'; d.style.width = b.w * 100 + '%'; }
@@ -78,14 +79,9 @@ function lesson(D) {
   // a full board on a narrow phone gets smaller letters rather than a cut last line
   function fitBoards() { if (!small.matches) return; for (const { d, its } of B2) { const was = its.map((e) => e.className); its.forEach((e) => { e.className = e.className.replace(/ ?\b(on|off)\b/g, '') + ' on'; }); d.style.fontSize = ''; let s = 1; while (s > 0.7 && d.scrollHeight > d.clientHeight + 1) { s -= 0.04; d.style.fontSize = s + 'em'; } its.forEach((e, i) => { e.className = was[i]; }); } }
   secs.forEach((s) => { const b = el('button', '', s.t); b.type = 'button'; b.onclick = () => go(s.at + 0.02); parts.append(b); s.el = b; });
-  const clip = window.frameElement?.dkClip;
-  const from = secs[clip?.index]?.at ?? 0, to = clip ? (secs[clip.index+1]?.at ?? T) : T;
-  if (clip) {
-    parts.style.display = 'none';
-    $('#play').style.display = 'none';
-    v.currentTime = from;
-    clip.ready();
-  }
+  // the guided lesson shows one section at a time, or a single sentence of it
+  let from = secs[clip?.index]?.at ?? 0, to = clip ? (secs[clip.index+1]?.at ?? T) : T, until = null;
+  if (clip) { root.classList.add('guided'); parts.style.display = 'none'; $('#play').style.display = 'none'; }
   const go = (t) => { v.currentTime = t; show(true); if (!start.hidden) start.click(); else v.play(); };
   let lc = null, ls = -1, lseg = null, dragging = false, frame = 0;
   function put(L, t) { let any = false; for (const { b, d, its } of L) { const on = t >= b.a && t < b.b; let some = false; its.forEach((e, i) => { const o = on && t >= b.items[i].at; if (o) some = true; e.classList.toggle('on', o); e.classList.toggle('off', !o); }); d.style.opacity = on && some ? 1 : 0; d.style.visibility = on && some ? '' : 'hidden'; if (on && some) any = true; } return any; }
@@ -104,11 +100,12 @@ function lesson(D) {
   function play() { if (clip && v.currentTime >= to - 0.12) v.currentTime = from; klang.hush(); ++run; post({ type: 'werkstatt-focus' }); v.play(); lab(); tick(); }
   start.onclick = () => { start.hidden = true; play(); };
   $('#bk').onclick = () => { v.currentTime = Math.max(from, v.currentTime - 5); show(true); };
-  function tick() { cancelAnimationFrame(frame); if (clip && v.currentTime >= to - 0.04) { v.pause(); clip.done(); } show(); if (!v.paused) frame = requestAnimationFrame(tick); }
+  const release = (whole) => { const u = until; until = null; u?.ok(whole); };
+  function tick() { cancelAnimationFrame(frame); if (until && v.currentTime >= until.at) { v.pause(); release(true); } else if (clip && !until && v.currentTime >= to - 0.04) { v.pause(); clip.done(); } show(); if (!v.paused) frame = requestAnimationFrame(tick); }
   v.addEventListener('tap', () => pb.click()); v.addEventListener('play', () => { lab(); tick(); }); v.addEventListener('pause', () => { lab(); show(); }); v.addEventListener('seeked', () => show(true));
   v.addEventListener('ended', () => clip ? clip.done() : bring($('#play')));
   v.addEventListener('blocked', () => { start.hidden = false; }); v.addEventListener('failed', () => failed('The film can’t load right now. Tap to try again.'));
-  addEventListener('message', (e) => { if (fromHost(e) && e.data?.type === 'werkstatt-pause') { v.pause(); klang.hush(); } });
+  addEventListener('message', (e) => { if (fromHost(e) && e.data?.type === 'werkstatt-pause') { v.pause(); klang.hush(); release(false); } });
   new ResizeObserver(() => { fitBoards(); lseg = null; show(true); }).observe(stage); fitBoards(); show(true); document.fonts?.ready.then(fitBoards);
 
   // ---------- the ten rounds
@@ -183,6 +180,32 @@ function lesson(D) {
   function finish() {
     const me = ++run, n = res.filter((x) => x === 'r').length, box = el('div', 'round'), p = el('div', 'pic in'), q = el('div', 'q'), s = el('div', 'say'), b = el('button', 'btn', 'Play again'); klang.hush(); P.textContent = ''; p.append(im('f', D.fin)); s.hidden = true; p.append(s);
     q.append(el('p', 'cue', `<b>${n} of ${R.length} saved.</b> Everything stands safely in its place again.`)); b.type = 'button'; b.onclick = () => { klang.wake(); at = 0; res = []; round(); }; q.append(b); box.append(p, q); P.append(box); sfx('six', 0.6); setTimeout(() => { if (me === run) voice('fin', s, me); }, 6700);
+  }
+  // ---------- what the guided lesson asks of a film (grammatik/c1/guide.js), the same as in grammatik/c1/stage.js.
+  // A sentence is a span [_, from, to] in seconds of the film.
+  if (clip) {
+    let pic = null; const bare = (on) => root.classList.toggle('bare', on), still = () => { for (const e of v.elements) e.playbackRate = 1; };
+    const leave = () => { if (!pic) return; ++run; klang.hush(); pic.remove(); pic = null; $('#film').style.display = ''; };
+    const settled = () => new Promise((ok, no) => { const late = setTimeout(() => end(no), 45000), bad = () => end(no), look = setInterval(() => { if (v.settled) end(ok); }, 60), end = (f) => { clearTimeout(late); clearInterval(look); f(); }; v.addEventListener('failed', bad); });
+    clip.player = {
+      bare,
+      async part(i) { leave(); v.pause(); release(false); still(); from = secs[i].at; to = secs[i + 1]?.at ?? T; v.currentTime = from + 0.02; start.hidden = false; show(true); await settled(); show(true); },
+      ahead(i) { const s = secs[i]; if (!s) return; let k = F.parts.length - 1; while (k && s.at < F.parts[k].at) k--; return link(F.parts[k].file).catch(() => {}); },
+      play() { leave(); still(); start.hidden = true; play(); },
+      still([, a, b]) { leave(); v.pause(); release(false); start.hidden = true; v.currentTime = Math.max(a, b - 0.1); show(true); },
+      line([, a, b], slow) { leave(); release(false); start.hidden = true; klang.hush(); v.currentTime = a; for (const e of v.elements) e.playbackRate = slow ? 0.75 : 1; return new Promise((ok) => { until = { at: b, ok: (w) => { still(); ok(w); } }; ++run; v.play(); lab(); tick(); }); },
+      async round(k) { leave(); v.pause(); release(false); const r = R[k], me = ++run, p = pic = scene(r); p.r = r; $('#film').style.display = 'none'; $('#app').prepend(p); await Promise.all([fetchRound(r), p.ready]); if (pic !== p) return; p.classList.add('in'); if (me === run) await enter(p, false); },   // the picture also comes when somebody has answered already
+      async answer(ok, value, order, i) {
+        const p = pic, r = p?.r, me = ++run; if (!p) return; klang.wake();
+        if (ok) { p.say.hidden = true; await rewind(p); if (me !== run) return; p.classList.add('done'); sfx(p.S.snd || 'catch', 0.9); if (p.c) { p.c.currentTime = 0; p.c.play().catch(() => {}); } return; }
+        p.classList.add('wrong'); if (r.kind === 'act' && i === 2) { p.b.style.opacity = 1; p.o.style.visibility = 'hidden'; p.classList.remove('froz'); sfx('break', 0.9); } else if (r.kind === 'act') { p.classList.add('wob'); sfx('wobble', 0.8); } else sfx('ghost', 0.8);
+        await wait(1500); for (const id of r.react) { if (me !== run) return; await voice(id, p.say, me); } if (me === run) p.say.hidden = true;
+      },
+      async again() { const p = pic, me = ++run; if (!p) return; klang.hush(); p.say.hidden = true; await rewind(p); if (me !== run) return; p.classList.remove('wob'); if (p.o) p.o.style.visibility = ''; await enter(p, false); },
+      pause() { v.pause(); release(false); klang.hush(); },
+      check: (k, x) => check(R[k], x),
+    };
+    settled().then(() => clip.ready(clip.player), () => clip.failed());
   }
   const first = () => { if (!played) { played = true; document.body.classList.add('playing'); $('#go').parentNode.remove(); } round(); };
   $('#go').onclick = () => { v.rest(); klang.wake(); first(); };

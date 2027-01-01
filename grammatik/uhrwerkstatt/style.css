@@ -65,3 +65,12 @@ h2{font:700 1.45rem/1.2 Fraunces,Georgia,serif;margin:0}
 #wait{position:absolute;z-index:7;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(20,13,8,.72);color:#fff;border-radius:9px;padding:8px 16px;font:600 1rem Inter,sans-serif}
 .pic .w,.pic .g{visibility:hidden}.pic.in .w,.pic.in .g{visibility:visible}.pic>.f{position:absolute;inset:0}
 @media(prefers-reduced-motion:reduce){.pic.froz .fl{animation:none}}
+
+/* ---------- the guided lesson (grammatik/c1/guide.js): only the picture, in the steps without the controls */
+.guided #app { padding: 0; margin: 0; max-width: none; }
+.guided #film, .guided #stage, .guided #app > .pic { border-radius: 0; margin: 0; box-shadow: none; max-width: none; }
+.guided.bare .bar, .guided.bare #cap, .guided.bare #start, .guided.bare #pan, .guided.bare #stage .board { display: none; }
+.guided.bare #stage, .guided #app > .pic { aspect-ratio: 16 / 9; height: auto; }
+.guided #film { width: 100%; border: 0; }
+.guided #cap { min-height: 4.1em; padding: 8px 14px; }
+.guided #start { background: linear-gradient(transparent 45%, rgba(20, 13, 8, .42)); }

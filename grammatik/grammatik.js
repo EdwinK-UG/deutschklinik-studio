@@ -2685,16 +2685,20 @@ function focusMode(c, anchor) {
   return c && !c.vocab && !isRef(c.n) && !livRoute(c.n) &&
     /^learn(?:-[\w-]{1,40})?$/.test(anchor || '') && c.exercises.some(x=>x.graded!==false);
 }
+const guideKey=n=>[n,en(),acct()?.id,lessonEpoch].join('|');
 function guidedC1(c,v,anchor,hl) {
   const n=c.n, w=WERKSTATT[n];
-  const film=w?w[w.btn[0]][0]:`grammatik/c1/${n===417?'repair':'index'}.html?v=5&chapter=${n}`;
+  const film=w?w[w.btn[0]][0]:`grammatik/c1/${n===417?'repair':'index'}.html?v=6&chapter=${n}`;
   const here=anchor==='learn'?'learn-clip-0':anchor;
-  lessonFilm=window.C1Guide.mount({
-    view:V(), c, anchor:here, chapter:gNo(n), en:en(), H, icon:icn,
+  let frame=null, part=here;
+  const enter=()=>window.LearnerJourney?.enter(n,c.level,part,frame);
+  const lesson=window.C1Guide.mount({
+    view:V(), c, anchor:here, chapter:gNo(n), en:en(), H, icon:icn, icons,
     home:window.KONTO?.level?.()===c.level?'#/start':'#/kurs/'+c.level,
     chapters:window.GRAM.chapters().filter(x=>x.level===c.level && !x.vocab && !x.ref && allowed(x.n)),
     film, voice:livVoice, audio:()=>filmAudio(n),
-    ready(frame){ window.LearnerJourney?.enter(n,c.level,here,frame); },
+    ready(f){ frame=f; enter(); },
+    enter(step){ if(step!==part){ part=step; enter(); } },
     passed(id){ const r=best(n,id); return !!r && r.score/r.total>=PASS; },
     secret(ex){
       const answers=[], sentences=[];
@@ -2719,6 +2723,7 @@ function guidedC1(c,v,anchor,hl) {
       notePlace(n,'ue-'+ex.id);
     }
   });
+  lessonFilm=Object.assign(lesson,{key:guideKey(n)});
   icons();
   window.scrollTo(0,0);
 }
@@ -3651,7 +3656,12 @@ function speakHTML(s, t = s) {
 
 /* ---------- entry point ---------- */
 function view(arg, m) {
-  if(V().querySelector('.c1-guide')){lessonFilm?.dispose();lessonFilm=null;}
+  if(V().querySelector('.c1-guide')){
+    // another step of the lesson that is open: the film and Liv stay, only the step changes
+    const [same,step]=String(arg||'').split('/');
+    if(m!=='v' && lessonFilm?.go && lessonFilm.key===guideKey(Number(same)) && allowed(Number(same)) && lessonFilm.go(step))return;
+    lessonFilm?.dispose();lessonFilm=null;
+  }
   closeLiv();
   css(); closePop(); m = m === 'v' ? 'v' : 'g'; mode = m;
   const [a0, anchor] = String(arg || '').split('/');

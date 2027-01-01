@@ -41,10 +41,12 @@ async function site(hash = "", options = {}) {
       if (!e.message.includes("HTMLCanvasElement")) errors.push(e.message);
     }),
     beforeParse(w) {
+      w.ResizeObserver ||= class { observe() {} unobserve() {} disconnect() {} };
       w.requestAnimationFrame = (callback) =>
         w.setTimeout(() => callback(Date.now()), 16);
       w.cancelAnimationFrame = w.clearTimeout;
       w.scrollTo = () => {};
+      w.Element.prototype.scrollIntoView ||= () => {};
       w.matchMedia = () => ({ matches: false });
       w.TextDecoder = TextDecoder;
       w.TextEncoder = TextEncoder;
@@ -899,6 +901,8 @@ test('learner journey starts with illustrated levels, then saves chosen A1 topic
   } finally { await s.close(); }
 });
 
+// Leaving a lesson ends the download of its film; jsdom reports that as an error.
+const leftFilm = message => !message.startsWith('Could not load iframe');
 test('learner journey resumes the saved C1 exercise and keeps the full chapter one click away', async () => {
   const profile = {user_id:'fixture', role:'learner', level:'C1', unlocked:['C1'], ui_lang:'en'};
   const lesson = {n:408, level:'C1', title:'Bekannt und neu', examples:[], intro:'Information', understand:[],
@@ -931,11 +935,13 @@ test('learner journey resumes the saved C1 exercise and keeps the full chapter o
     await until(() => s.document.querySelector('.focused-lesson #ue-ga8-u2'));
     assert.equal(s.document.querySelectorAll('.gr-ue').length, 1);
     s.document.querySelector('[data-focus-next]').click();
-    await until(() => s.document.querySelector('.focused-lesson #ue-ga8-u3'));
+    // the last exercise of a concept leads to the next concept, and its exercises come after its clip
+    await until(() => s.document.querySelector('.c1-guide h1').textContent === 'Zwei Objekte');
+    assert.equal(s.document.querySelector('.cg-main').dataset.kind, 'watch');
     s.window.location.hash = '#/start';
     await until(() => journey(s)?.querySelector('.hero a.primary'));
-    assert.equal(journey(s).querySelector('.hero a.primary').hash, '#/g/408/learn-ga8-u3');
-    assert.deepEqual(s.errors, []);
+    assert.equal(journey(s).querySelector('.hero a.primary').hash, '#/g/408/learn-clip-2');
+    assert.deepEqual(s.errors.filter(leftFilm), []);
   } finally { await s.close(); }
 });
 
@@ -1050,27 +1056,29 @@ test('learner journey jumps from a saved exercise to a C1 concept, checks a cont
     pick.dispatchEvent(new s.window.Event('change'));
     const q=selector=>s.document.querySelector('.c1-guide '+selector);
     await until(()=>q('iframe'));
-    assert.equal(q('iframe').dkClip.index,2);
+    const kind=()=>q('.cg-main').dataset.kind, steps=()=>[...s.document.querySelectorAll('.c1-guide dialog [data-go]')];
+    assert.equal(kind(),'watch');
     assert.equal(q('h1').textContent,'Zwei Objekte');
-    assert.equal(q('details').open,false);
-    q('iframe').dkClip.done();
-    assert.equal(q('details').open,true);
-    const choices=[...s.document.querySelectorAll('[data-choice]')];
-    choices.find(b=>b.textContent==='ihr es').click();
-    assert.match(q('.cg-result').textContent,/Akkusativ/);
-    choices.find(b=>b.textContent==='es ihr').click();
-    assert.match(q('.cg-result').textContent,/Richtig/);
     assert.ok(q('.lh-talk'));
+    // every step of the open section and every other section is one tap away
     q('[data-sections]').click();
     assert.equal(q('dialog [data-chapter]').options.length,48);
     assert.ok(q('dialog a[href="#/g/408/learn-try-ga8-u1"]'));
-    assert.equal(q('[data-focus-next]').hash,'#/g/408/learn-try-ga8-u3');
-    q('[data-close]').click();
+    steps().find(b=>b.dataset.go==='2.3').click();
+    await until(()=>kind()==='ask');
+    const pill=text=>[...s.document.querySelectorAll('.cg-pill')].find(b=>b.textContent===text);
+    assert.match(q('[data-focus-next]').textContent,/Skip for now/);
+    pill('ihr es').click();
+    assert.match(q('.cg-say').textContent,/Akkusativ/);
+    assert.doesNotMatch(q('.cg-say').textContent,/Right/);
+    pill('es ihr').click();
+    assert.match(q('.cg-say').textContent,/Right/);
+    assert.match(q('[data-focus-next]').textContent,/Next/);
     s.window.location.hash='#/start';
     await until(()=>journey(s)?.querySelector('.hero.C1'));
     assert.equal(journey(s).querySelector('.hero a.primary').hash,'#/g/408/learn-clip-2');
     assert.equal((await s.window.GRAM.results()).length,0);
-    assert.deepEqual(s.errors,[]);
+    assert.deepEqual(s.errors.filter(leftFilm),[]);
   }finally{await s.close();}
 });
 

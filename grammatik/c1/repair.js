@@ -1681,15 +1681,24 @@ export async function mount(film, listen) {
       return { id, start, end: duration, act };
     });
   const starts = titleList.map((_, i) => seq.find((s) => s.act === i + 1).start);
-  if (film.part != null) {
-    seq = seq.filter(s => s.act === film.part + 1);
-    duration = seq.at(-1).end;
+  const whole = seq,
+    length = duration;
+  let beginning, viewed, cover;
+  // the whole film, or only one of its sections (the guided lesson changes the section in place)
+  function choose(part) {
+    film.part = part;
+    seq = part == null ? whole : whole.filter((s) => s.act === part + 1);
+    duration = part == null ? length : seq.at(-1).end;
+    beginning = seq[0].start;
+    viewed = viewingTime(
+      seq,
+      seq.map((s) => L[s.id]),
+    );
+    // the picture before a section starts: its first finished board instead of an empty one
+    const full = part > 0 ? seq.find((s) => boardData[s.id]) : null;
+    cover = full ? [full.id, L[full.id].dur - 0.05, full.start] : [part == null ? 'b01' : seq[0].id, 0, beginning];
   }
-  const beginning = seq[0].start;
-  const viewed = viewingTime(
-    seq,
-    seq.map((s) => L[s.id]),
-  );
+  choose(film.part);
   const icons = {
     prev: 'M5 5v14M19 5 8 12l11 7Z',
     next: 'M19 5v14M5 5l11 7-11 7Z',
@@ -1715,6 +1724,7 @@ export async function mount(film, listen) {
     lastFrame = 0,
     silent = false,
     poster = true,
+    until = null, // the end of a single sentence
     lastCap = '',
     context;
   // the recording leads and the picture follows it (voice.js)
@@ -1772,6 +1782,7 @@ export async function mount(film, listen) {
     ['b03', 2.18, 'bell'],
   ];
   function caption(id, t) {
+    if (document.documentElement.classList.contains('bare')) return; // in a step the sentence stands beside the picture
     const q = currentSub(id, t);
     paintSubtitle(q);
     if (lastCap !== q) {
@@ -1795,7 +1806,7 @@ export async function mount(film, listen) {
       if (at < duration) caption(id, t);
       cue(id, t, run);
     } else {
-      filmScene(film.part == null ? 'b01' : seq[0].id, 0, beginning);
+      filmScene(...cover);
     }
     const board = boardData[id];
     $('read').hidden = poster || !board;
@@ -1835,8 +1846,14 @@ export async function mount(film, listen) {
     $('hero').hidden = run || (!poster && pos < duration);
     $('hero').innerHTML = svg('play') + (poster ? (film.part == null ? 'Play film' : 'Play clip') : pos >= duration ? 'Replay' : 'Resume');
   }
+  function release(whole) {
+    const u = until;
+    until = null;
+    u?.ok(whole);
+  }
   function seek(at, go = run) {
     stopVoice();
+    release(false);
     poster = false;
     pos = Math.min(Math.max(at, beginning), duration);
     run = go;
@@ -2072,6 +2089,15 @@ export async function mount(film, listen) {
     }
     const { id, start } = locate(pos);
     pos = Math.min(duration, start + sound.step(L[id], pos - start, elapsed));
+    if (until && pos >= until.at) {
+      pos = until.at;
+      run = false;
+      stopVoice();
+      hero();
+      frame(pos);
+      release(true);
+      return;
+    }
     if (pos >= duration) {
       window.frameElement?.dkClip?.done();
       run = false;
@@ -2203,8 +2229,83 @@ export async function mount(film, listen) {
     if (paused) {
       run = false;
       stopVoice();
+      release(false);
       hero();
     }
   });
   await init();
+  // What the guided lesson asks of a film (guide.js), the same as in stage.js.
+  const moment = (id, t) =>
+    whole.find((s) => s.id === id).start + Math.max(0, Math.min(t ?? L[id].dur, L[id].dur - 0.02));
+  const stand = (to) => {
+    stopVoice();
+    choice = to;
+    since = timeInGame;
+    lastCap = '';
+    $('spoken').textContent = '';
+    gameFrame();
+  };
+  return {
+    async part(i) {
+      await film.load(i);
+      seek(pos, false);
+      mode = 'film';
+      choose(i);
+      poster = true;
+      pos = beginning;
+      $('scrub').min = beginning;
+      $('scrub').max = duration;
+      hero();
+      frame(pos, true);
+    },
+    play() {
+      suspended = false;
+      mode = 'film';
+      enableSfx();
+      seek(pos >= duration ? beginning : pos, true);
+    },
+    still([id, , to]) {
+      mode = 'film';
+      seek(moment(id, to), false);
+    },
+    line([id, from, to], slow) {
+      suspended = false;
+      mode = 'film';
+      seek(moment(id, from || 0), false);
+      voice.defaultPlaybackRate = voice.playbackRate = slow ? 0.75 : 1;
+      return new Promise((ok) => {
+        until = { at: moment(id, to), ok(whole) { voice.defaultPlaybackRate = 1; ok(whole); } };
+        run = true;
+        prev = performance.now();
+        hero();
+        frame(pos, true); // the sound has to begin within the learner's tap
+      });
+    },
+    async round(k) {
+      await film.loadLines(rounds[k].react).catch(() => {});
+      seek(pos, false);
+      mode = 'game';
+      n = k;
+      tries = 0;
+      state = 'ask';
+      bell = false;
+      stand('');
+    },
+    answer(ok, value) {
+      suspended = false;
+      enableSfx();
+      state = ok ? 'good' : 'bad';
+      stand(value);
+    },
+    again() {
+      state = 'ask';
+      stand('');
+    },
+    pause() {
+      run = false;
+      stopVoice();
+      release(false);
+      hero();
+    },
+  };
 }

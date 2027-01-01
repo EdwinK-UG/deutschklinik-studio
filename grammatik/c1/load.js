@@ -54,16 +54,22 @@ async function cast(film) {
 // Stage the small, individually signed clips so that seeking, replay and exercise feedback
 // do not depend on network round trips. Object URLs are released with the iframe.
 async function loadRecordings(film, cues) {
-  // In the guided player keep all timing/illustration data, but fetch only the
-  // voices in the chosen act. The chapter's original player still loads everything.
-  const queue = Object.entries(film.lines).filter(([id, line]) => {
-    if (film.part == null) return true;
-    line.text = cues[prefix + id + '|' + line.who]?.say || '';
-    return chapter === 417 ? line.act === film.part + 1 : line.start !== undefined && line.act === film.part;
-  });
-  const total = queue.length;
-  let done = 0;
-  async function next() {
+  // The guided lesson has all timing and drawing data at once, but fetches only the voices of the section that is
+  // open (film.load) and of a round's explanation (film.loadLines). The chapter's whole film still loads everything.
+  const lines = Object.entries(film.lines);
+  const inPart = (line, part) =>
+    chapter === 417 ? line.act === part + 1 : line.start !== undefined && line.act === part;
+  if (film.part != null) {
+    for (const [id, line] of lines) line.text = cues[prefix + id + '|' + line.who]?.say || '';
+    film.load = (part) => fetchLines(lines.filter(([, line]) => inPart(line, part)));
+    film.loadLines = (ids) => fetchLines((ids || []).map((id) => [id, film.lines[id]]).filter(([, line]) => line));
+  }
+  const fetchLines = (queue) => {
+    queue = queue.filter(([, line]) => !line.sound);
+    const all = { total: queue.length, done: 0 };
+    return Promise.all(Array.from({ length: 5 }, () => next(queue, all)));
+  };
+  async function next(queue, all) {
     while (queue.length) {
       const [id, line] = queue.pop();
       const cue = cues[prefix + id + '|' + line.who];
@@ -75,10 +81,11 @@ async function loadRecordings(film, cues) {
       if (!blob.size || !blob.type.startsWith('audio/')) throw Error('Missing audio');
       line.text = cue.say;
       line.sound = URL.createObjectURL(blob);
-      status.textContent = 'Loading film… ' + Math.round((++done / total) * 100) + '%';
+      all.done++;
+      if (!status.hidden) status.textContent = 'Loading film… ' + Math.round((all.done / all.total) * 100) + '%';
     }
   }
-  await Promise.all(Array.from({ length: 5 }, next));
+  await (film.part == null ? fetchLines(lines) : film.load(film.part));
 }
 
 function listen(suspend) {
@@ -106,25 +113,32 @@ async function start() {
   const part = window.frameElement?.dkClip?.index;
   if (Number.isInteger(part) && part >= 0 && part < (film.sections || film.titleList).length) {
     film.part = part;
+    document.documentElement.classList.add('guided'); // only the picture and its timeline
     for (const id of ['prev','next','section','chapters','practice','playAlong']) {
       const node = document.getElementById(id);
       if (node && node.tagName !== 'SECTION') node.hidden = true;
     }
   }
   const [{ mount }] = await Promise.all([
-    chapter === 417 ? import('./repair.js?v=5') : import('./stage.js?v=5'),
+    chapter === 417 ? import('./repair.js?v=6') : import('./stage.js?v=6'),
     cast(film),
     loadRecordings(film, audio),
   ]);
-  await mount(film, listen);
-  window.frameElement?.dkClip?.ready();
+  const player = await mount(film, listen);
   status.hidden = true;
   wrap.hidden = false;
+  const clip = window.frameElement?.dkClip;
+  if (clip && player) {
+    player.bare = (on) => document.documentElement.classList.toggle('bare', on);
+    player.ahead = (i) => film.load(i).catch(() => {});
+    clip.player = player;
+    clip.ready(player);
+  }
   // On a portrait phone the lesson should start just below the controls. Let the
   // frame grow again for the answer form, feedback and expanded board.
   const fit = () => {
     if (document.fullscreenElement) return;
-    const h = innerWidth <= 670 ? Math.ceil(wrap.getBoundingClientRect().height) : 0;
+    const h = film.part != null || innerWidth <= 670 ? Math.ceil(wrap.getBoundingClientRect().height) : 0;
     parent.postMessage({ type: 'werkstatt-height', h }, location.origin);
   };
   new ResizeObserver(fit).observe(wrap);

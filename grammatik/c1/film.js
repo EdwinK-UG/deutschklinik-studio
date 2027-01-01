@@ -1,0 +1,138 @@
+// The film of a guided C1 lesson: one frame for the whole chapter. Every kind of film answers the same few wishes, so that
+// the lesson (guide.js) never has to know which one it shows:
+//   part(i)            the section i is ready to start        ahead(i)   fetch that section already
+//   play()             plays the section from its start        pause()
+//   still(span)        the picture of a sentence              line(span, slow)   plays just this sentence
+//   round(k)           the picture of the film's exercise k   answer(ok, text, order, index) · again()
+//   bare(on)           only the picture, without the film's own controls
+// A span is [line, from, to] in seconds. The board films and the 3D film bring these functions themselves (stage.js,
+// repair.js, uhrwerkstatt/main.js); for the character scenes (grammatik/buehne/) they are made here.
+(() => {
+'use strict';
+
+const GUIDED = `html.guided,html.guided body{background:transparent;margin:0}
+html.guided #app{max-width:none}html.guided #stage{border-radius:0}
+html.guided :is(#try,#prev,#next,#dots,#score,#start h2,#start p,#load,#goTry,#meta){display:none!important}
+html.guided #start{background:none}html.guided #start .box{background:none;box-shadow:none;padding:0;border:0}
+html.guided #goWatch{border:0;border-radius:30px;min-height:48px;padding:0 24px;font-size:16px;font-weight:650;background:#204b3e;color:#fff;box-shadow:0 3px 14px #0004;cursor:pointer}
+html.guided:is(.bare,.poster) #cap{visibility:hidden!important}
+html.guided.bare :is(#panel,#start,#corner){display:none!important}html.guided.bare #stage{flex:1 1 100%}`;
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+// ---------- a character scene
+function scenePlayer(win, sound, done, texts) {
+  const { B, S, A, D, bubble } = win.__szene, root = win.document.documentElement, all = [...S.scenes];
+  const style = win.document.createElement('style'); style.textContent = GUIDED; win.document.head.append(style); root.classList.add('guided');
+  B.$('goWatch').textContent = texts.play; B.$('goWatch').disabled = false;
+  const box = B.$('start'), voice = new Audio(); let turn = 0, k = 0, end = null;
+  voice.preservesPitch = true;
+  const hush = () => { voice.pause(); end?.(false); };
+  // in a still picture only the one who speaks moves
+  const talk = a => { for (const x of Object.values(A)) if (x.r) { B.setB(x, 'talking', x === a); if (S.paused) x === a ? x.r.play() : setTimeout(() => { if (S.paused && !x.talks) x.r.pause(); }, 350); x.talks = x === a; } };
+  const calm = () => { turn++; hush(); B.abortAll(); S.muted = false; talk(null); };
+  const quiet = steps => (steps || []).filter(s => !('say' in s) && !('wait' in s && s.wait > 1.5));
+  const clear = () => { for (const h of B.resetHooks) h('scene'); };
+  const safe = async f => { try { await f(); } catch (e) { if (!(e instanceof B.Abort)) console.warn('scene', e); } };
+  // one sentence: the recording plays here, in the learner's own tap, and the speaker moves the lips in the picture
+  function speak(id, from, to, slow) {
+    const q = sound(id); if (!q?.url) return Promise.resolve(false);
+    hush(); const who = A[q.who];
+    return new Promise(ok => {
+      let timer = 0;
+      const look = () => { if (voice.ended || (to && voice.currentTime >= to)) end?.(true); };
+      end = whole => { end = null; clearInterval(timer); voice.pause(); voice.onended = voice.onerror = null; talk(null); ok(whole); };
+      if (voice.dataset.url !== q.url) { voice.dataset.url = q.url; voice.src = q.url; }
+      voice.playbackRate = voice.defaultPlaybackRate = slow ? 0.75 : 1;
+      try { voice.currentTime = from || 0; } catch { /* not loaded yet */ }
+      voice.onloadedmetadata = () => { if (from && Math.abs(voice.currentTime - from) > 0.2) voice.currentTime = from; };
+      voice.onended = look; voice.onerror = () => end?.(false); timer = setInterval(look, 40);
+      if (who) talk(who);
+      voice.play().catch(() => end?.(false));
+    });
+  }
+  // the picture of a moment: the section runs silently and fast until then, and stops
+  let shown = '';
+  async function moment(where) {
+    const name = k + JSON.stringify(where); if (shown === name) return;
+    calm(); shown = ''; const me = turn; S.scenes = [all[k]]; S.scene = 0; S.onEnd = null;
+    B.watch(0, { part: 'watch', index: 1, take: 1, ...where });
+    const late = Date.now() + 15000; while (me === turn && S.feedbackSeeking && Date.now() < late) await wait(50);
+    if (me === turn) { shown = name; if (!S.paused) B.setPaused(true); }
+  }
+  const player = {
+    bare(on) { root.classList.toggle('bare', on); },
+    async part(i) { k = i; await moment({ ms: 1500 }); root.classList.add('poster'); box.hidden = false; box.style.display = ''; },
+    ahead() {},
+    play() {
+      calm(); shown = ''; root.classList.remove('bare', 'poster'); box.style.display = 'none'; S.scenes = [all[k]]; S.scene = 0;
+      S.onEnd = () => { S.onEnd = null; box.style.display = ''; B.$('goWatch').textContent = texts.again; done(); };
+      B.watch(0);
+    },
+    still([id, , to]) { box.style.display = 'none'; const s = Number(sound(id)?.seconds) || 0; return moment({ cue: id, cueMs: Math.round(1000 * Math.max(0.1, (to || s || 1) - 0.12)) }); },
+    line([id, from, to], slow) { box.style.display = 'none'; if (!S.paused) calm(); return speak(id, from, to, slow); },
+    async round(n) {
+      calm(); shown = ''; B.setPaused(false); box.style.display = 'none'; const me = turn, P = B.data('practiceStage') || {}, item = (B.data('practice') || [])[n]; if (!item) return;
+      await safe(async () => {
+        const cast = (P.cast || []).filter(x => A[x]); clear(); await B.need(...cast); if (me !== turn) return;
+        B.cast(...cast); await D.now(quiet(P.start)); if (me !== turn) return;
+        await D.now(quiet(P.parts?.[item.part]?.start)); if (me !== turn) return;
+        await D.now(quiet(item.stage?.start));
+      });
+      player.item = item;
+    },
+    async answer(ok, text, order, index) {
+      const item = player.item, me = ++turn, P = B.data('practiceStage') || {}; if (!item) return;
+      const say = async ids => { for (const id of ids) { if (me !== turn) return; await speak(id); } };
+      const lines = ok ? [] : [].concat(item.react || []);
+      if (lines.length) say(lines);                // at once, within the learner's tap
+      await safe(async () => {
+        if (!ok) { const m = item.stage?.miss; await D.now(quiet(m && (m[String(index)] || m['*']))); return; }
+        await D.now(quiet(item.stage?.right)); if (me !== turn) return;
+        const R = P.right?.[item.part] || P.right?.['*'] || {};
+        for (const x of R.laugh || []) if (A[x]) B.face(A[x], 'laugh');
+        if (item.pic || item.icon) bubble.show({ who: (R.laugh || [])[0], kind: 'say', pic: item.pic, icon: item.icon });
+        await wait(2600); if (me !== turn) return; bubble.hide(); for (const x of R.laugh || []) if (A[x]) B.face(A[x], 'happy');
+      });
+    },
+    again() { hush(); turn++; bubble.hide(); },
+    pause() { hush(); if (S.mode === 'watch' && !S.paused) B.setPaused(true); }
+  };
+  B.$('goWatch').onclick = () => player.play();
+  return player;
+}
+
+// ---------- the frame
+// o = {holder, src, title, signal, index, audio(), sound(id), onDone, onTouch, onSize(height), texts}
+// gives a promise of the player; it fails when the film cannot be shown
+function open(o) {
+  const frame = document.createElement('iframe'); let scene = false;
+  frame.title = o.title; frame.allow = 'fullscreen; autoplay'; frame.referrerPolicy = 'no-referrer';
+  frame.src = o.src + (o.src.includes('?') ? '&' : '?') + 'hero=1&lang=en';
+  const mine = e => e.source === frame.contentWindow && e.origin === location.origin && frame.isConnected && !o.signal.aborted;
+  const promise = new Promise((resolve, reject) => {
+    const late = setTimeout(() => reject(Error('film timed out')), 50000), ok = p => { clearTimeout(late); resolve(p); }, no = e => { clearTimeout(late); reject(e || Error('film unavailable')); };
+    frame.dkClip = { index: o.index, ready: ok, failed: no, done: () => { if (!o.signal.aborted) o.onDone(); } };
+    addEventListener('message', async e => {
+      if (!mine(e)) return; const m = e.data;
+      if (m?.type === 'werkstatt-max') { frame.classList.toggle('werk-max', !!m.on); document.documentElement.style.overflow = m.on ? 'hidden' : ''; }
+      if (m?.type === 'werkstatt-height' && m.h > 100 && !scene) frame.style.height = Math.min(1250, Math.ceil(m.h)) + 'px';
+      if (m?.type !== 'werkstatt-ready') return;
+      try {
+        const audio = await o.audio(); if (!audio) throw Error('no film'); if (!mine(e)) return;
+        frame.contentWindow.postMessage({ type: 'werkstatt-audio', audio }, location.origin);
+        const api = frame.contentWindow.__szene; if (!api) return;
+        scene = true; if (!await api.ready) throw Error('no scene'); if (o.signal.aborted) return;
+        const p = scenePlayer(frame.contentWindow, o.sound, () => o.onDone(), o.texts); await p.part(o.index); ok(p);
+      } catch (err) { no(err); }
+    }, { signal: o.signal });
+    o.signal.addEventListener('abort', () => no(Error('left')), { once: true });
+  });
+  promise.then(() => { for (const n of ['pointerdown', 'keydown']) frame.contentDocument?.addEventListener(n, o.onTouch, { capture: true, signal: o.signal }); }, () => {});
+  // a scene fills whatever height it gets: the picture is 16:9 (taller on a phone), with room for its caption while it plays
+  const size = bare => { if (scene) { const w = frame.clientWidth, pic = w < 520 ? w * 0.72 : w * 9 / 16; frame.style.height = Math.round(pic + (bare ? 0 : w < 520 ? 150 : 118)) + 'px'; } };
+  o.signal.addEventListener('abort', () => { if (frame.classList.contains('werk-max')) document.documentElement.style.overflow = ''; frame.remove(); }, { once: true });
+  o.holder.append(frame);
+  return { frame, ready: promise, size };
+}
+window.C1Film = { open };
+})();
