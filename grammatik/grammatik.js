@@ -1092,13 +1092,19 @@ function save(state) {
 const acct = () => window.ACCT && ACCT.user && ACCT.user();
 let remote = null, remoteUser = null, noTable = false, syncError = false;
 const attemptKey = a => a.aid || [a.ch,a.ex,a.at].join('|');
-function attempts() {
+function attempts(history=false) {
   const user = acct();
   const local = store().att.filter(a => !a.uid || a.uid === user?.id);
   const rows = user && remoteUser === user.id && remote || [];
   const keys = new Set(rows.map(attemptKey));
   const old = new Set(rows.map(a => [a.ch,a.ex,a.at].join('|')));
-  return rows.concat(local.filter(a => !keys.has(attemptKey(a)) && (a.aid || !old.has([a.ch,a.ex,a.at].join('|')))));
+  const combined = rows.concat(local.filter(a => !keys.has(attemptKey(a)) && (a.aid || !old.has([a.ch,a.ex,a.at].join('|')))));
+  if (history || !window.LearnerJourney?.resetAt) return combined;
+  const since=new Map();
+  return combined.filter(a=>{
+    if(!since.has(a.ch))since.set(a.ch,window.LearnerJourney.resetAt(chLevel(a.ch)));
+    return a.at>since.get(a.ch);
+  });
 }
 function best(ch, ex) {
   if (!bestCache) {
@@ -1208,7 +1214,7 @@ function place() {
   const user = acct(), local = placeLocal();
   const mine = local && (local.uid || null) === (user?.id || null) ? local : null;
   const remote = user && placeRemoteUser === user.id && placeOk(placeRemote) ? placeRemote : null;
-  return [mine, remote].filter(Boolean).sort((a, b) => b.at - a.at)[0] || null;
+  return [mine, remote].filter(p => p && p.at > (window.LearnerJourney?.resetAt?.(chLevel(p.ch)) || 0)).sort((a, b) => b.at - a.at)[0] || null;
 }
 function notePlace(ch, part = null) {
   if (!Number.isInteger(ch) || !READY[ch] || isRef(ch)) return;
@@ -1404,6 +1410,7 @@ const b2Practice = n => n >= 281 && n <= 293;
 const filmVisuals = new Map();
 const lessonLoads = new Map();
 function clearLessons() {
+  lessonFilm?.dispose();lessonFilm=null;
   window.C1_VOCAB?.leave();
   lessonEpoch++;
   filmVisuals.clear();
@@ -1569,7 +1576,7 @@ const WERKSTATT = {
     btn: ['grillfest', 'users', 'Frau Huber bleibt dabei'], card: ['Frau Huber bleibt dabei', 'Beim Grillen hat Herr Berger viele gute Ideen, und Frau Huber bleibt bei ihrer Meinung. Dabei siehst du, wie „selbst wenn“ und „auch wenn“ funktionieren. Erklärt auf Englisch, mit Ton. Danach übst du selbst.', [['grillfest', 'Animation starten', 'play']]] },
   // a whole lesson as one film in 3D, drawn in Blender (31 Dec 2026), with its ten rounds below it. Film, pictures, voices and
   // words are the chapter's private recordings (cues "k413-film|…"); fit: the frame is as tall as the lesson
-  413: { uhrwerkstatt: ['grammatik/uhrwerkstatt/index.html?v=2', 'Die Uhrenwerkstatt – als dass und beinahe'], inline: true, audio: true, hero: true, fit: true, langs: ['en'],
+  413: { uhrwerkstatt: ['grammatik/uhrwerkstatt/index.html?v=3', 'Die Uhrenwerkstatt – als dass und beinahe'], inline: true, audio: true, hero: true, fit: true, langs: ['en'],
     btn: ['uhrwerkstatt', 'users', 'Die Uhrenwerkstatt'], card: ['Die Uhrenwerkstatt', 'Opa Sepp bringt Meister Anton eine alte Standuhr, und beinahe geht etwas kaputt. Dabei siehst du, wie „als dass“, „fast“ und „beinahe“ funktionieren. Erklärt auf Englisch, mit Ton. Danach übst du selbst.', [['uhrwerkstatt', 'Animation starten', 'play']]] },
   // the 3D cast (30 Dec 2026): no opening film, the storm's story starts in the scene itself
   414: { dorfwelle: ['grammatik/dorfwelle/index.html?v=1', 'Radio Dorfwelle – Passiv: früher, nur gedacht, berichtet'], inline: true, audio: true, hero: true, langs: ['en'],
@@ -2268,7 +2275,11 @@ const livTopics = [
 const livTopic = (n, english) => livTopics[fileNo(n)-1][english?0:1];
 let livSession = null;
 // Keep the original chapter 1 key so returning learners don't lose their place.
-const livKey = (n=1) => (n===1 ? 'gd_a1_liv_v1:' : 'gd_a1_liv_'+n+'_v1:') + (acct()?.id || 'guest');
+const restartKey = level => {
+  const at = window.LearnerJourney?.resetAt?.(level);
+  return at ? ':' + at : '';
+};
+const livKey = (n=1) => (n===1 ? 'gd_a1_liv_v1:' : 'gd_a1_liv_'+n+'_v1:') + (acct()?.id || 'guest') + restartKey('A1');
 function livState(n) {
   try { return JSON.parse(localStorage.getItem(livKey(n))) || null; } catch { return null; }
 }
@@ -2395,7 +2406,7 @@ function livWay(n) {
       return {number:w.from,scene:w.scene,place:gNo(id),done:!!livState(id)?.steps?.done?.[w.scene-1]}; })
   };
 }
-const livPage = n => 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=18' : 'verbs.html?v=15');
+const livPage = n => 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=19' : 'verbs.html?v=16');
 const livAudio = n => n===1 ? filmAudio(livFilm) : filmAudio(n,'a1');
 // While the lesson itself is fetched and checked, the player's public files and the recordings list are already on their way.
 function warmLesson(n) {
@@ -2484,7 +2495,7 @@ async function openLiv(n=1) {
 // from exercise attempts. The child never receives account credentials.
 function openPractice(n, anchor) {
   const path=location.hash, user=acct()?.id, epoch=lessonEpoch;
-  const key='gd_grammar_practice_v1:'+n+':'+(user||'guest');
+  const key='gd_grammar_practice_v1:'+n+':'+(user||'guest')+restartKey(chLevel(n));
   const frame=document.createElement('iframe');
   const session={frame};
   const active=()=>livSession===session && frame.isConnected && location.hash===path &&
@@ -2551,6 +2562,10 @@ async function chapter(n, anchor) {
   }
   if (location.hash!==route || !onCh(n) || (livRoute(n) && guided!==(location.hash===livRoute(n)))) return;
   if (guided) return openLiv(n);
+  if (single && CH[n].level==='C1') {
+    await window.loadC1Guide?.();
+    if (location.hash!==route || !CH[n] || !allowed(n)) return;
+  }
   if (!single && ['A2','B1','B2','C1'].includes(CH[n].level) && !CH[n].vocab && !isRef(n)) {
     if(!window.GRAM_PRACTICE) {
       try { await import('./leseraum/course.js?v=2'); }
@@ -2572,7 +2587,10 @@ async function chapter(n, anchor) {
     jump(anchor);
     notePlace(n, /^(ue-[\w-]+|grs-[a-z])$/.test(anchor || '') ? anchor : null);
   }
-  if(window.LearnerJourney && !isRef(n))window.LearnerJourney.enter(n,chLevel(n),focused ? null : anchor);
+  if(window.LearnerJourney && !isRef(n)){
+    const step=focused && CH[n].level==='C1' && anchor==='learn'?'learn-clip-0':anchor;
+    window.LearnerJourney.enter(n,chLevel(n),focused && !/^learn-(clip|try)-/.test(step)?null:step);
+  }
   pull().then(() => { if (cur === CH[n] && onCh(n)) { refreshBadges(); sync(); } });
 }
 function render(c, anchor) {
@@ -2609,8 +2627,9 @@ function render(c, anchor) {
   const hasExamples=!!c.examples?.length,hasSpeak=!!c.speak?.items?.length;
   const ttl = v.title !== c.title ? `<p class="gr-tt">${H(v.title)}</p>` : '';
   const onTop = heroOf(c) || !!openingOf(c);   // the title stands above the scene or the opening film, not beside the picture
+  const guidedRoute=livRoute(c.n) || (c.level==='C1' && !isRef(c.n) && !c.vocab ? hashOf(c.n)+'/learn':'');
   const html = `<div class="row gr-top" style="margin-bottom:.6rem"><a class="btn sm" href="#/g">${icn('arrow-left')} ${U('Grammatik')}</a>${picker}</div>${helpMiss}
-  ${livRoute(c.n) && !c.vocab ? `<nav class="gr-liv-switch" aria-label="A1"><a class="btn sm primary" href="${livRoute(c.n)}">${icn('play')} ${en()?'Learn with Liv':'Mit Liv lernen'}</a><strong aria-current="page">${icn('book-open')} ${en()?'Course content':'Kursinhalt'}</strong></nav>` : ''}
+  ${guidedRoute && !c.vocab ? `<nav class="gr-liv-switch" aria-label="${c.level}"><a class="btn sm primary" href="${guidedRoute}">${icn('play')} ${en()?'Learn with Liv':'Mit Liv lernen'}</a><strong aria-current="page">${icn('book-open')} ${en()?'Course content':'Kursinhalt'}</strong></nav>` : ''}
   <article lang="de" class="gr-ch">
    ${onTop ? `<div class="gr-scenehead"><p class="gr-eyebrow">${U('Kapitel')} ${gNo(c.n)} · ${H(v.group)} · <span class="gr-lv ${c.level}">${c.level}</span></p><h1>${H(c.title)}</h1>${ttl}</div>${openingHTML(c)}${heroOf(c) ? `<div class="gr-scene" data-werk-hero="${c.n}"></div>` : ''}` : ''}
    <div class="gr-hero${heroOf(c) ? ' gr-hero-after' : ''}"><div>
@@ -2666,7 +2685,50 @@ function focusMode(c, anchor) {
   return c && !c.vocab && !isRef(c.n) && !livRoute(c.n) &&
     /^learn(?:-[\w-]{1,40})?$/.test(anchor || '') && c.exercises.some(x=>x.graded!==false);
 }
+const guideKey=n=>[n,en(),acct()?.id,lessonEpoch].join('|');
+function guidedC1(c,v,anchor,hl) {
+  const n=c.n, w=WERKSTATT[n];
+  const film=w?w[w.btn[0]][0]:`grammatik/c1/${n===417?'repair':'index'}.html?v=6&chapter=${n}`;
+  const here=anchor==='learn'?'learn-clip-0':anchor;
+  let frame=null, part=here;
+  const enter=()=>window.LearnerJourney?.enter(n,c.level,part,frame);
+  const lesson=window.C1Guide.mount({
+    view:V(), c, anchor:here, chapter:gNo(n), en:en(), H, icon:icn, icons,
+    home:window.KONTO?.level?.()===c.level?'#/start':'#/kurs/'+c.level,
+    chapters:window.GRAM.chapters().filter(x=>x.level===c.level && !x.vocab && !x.ref && allowed(x.n)),
+    film, voice:livVoice, audio:()=>filmAudio(n),
+    ready(f){ frame=f; enter(); },
+    enter(step){ if(step!==part){ part=step; enter(); } },
+    passed(id){ const r=best(n,id); return !!r && r.score/r.total>=PASS; },
+    secret(ex){
+      const answers=[], sentences=[];
+      for(const item of ex.items||[]){
+        if(typeof item==='string'){
+          sentences.push(plain(item));
+          for(const m of item.matchAll(/\(\(([^)]+)\)\)|\[\[\^?([^\]]+)\]\]/g)){
+            const parts=(m[1]||m[2]).split('|');
+            answers.push(...(m[1]?parts.slice(0,1):parts));
+          }
+        }else if(Array.isArray(item.ok))answers.push(...item.ok);
+        else if(item.r)answers.push(item.r);
+      }
+      return {answers,sentences};
+    },
+    renderExercise(ex,section){
+      const ix=c.exercises.indexOf(ex);
+      const html=exHTML(ex,ix+1,v.exercises[ix]);
+      section.innerHTML=HL()?HL().marks(html,uiLang):html;
+      wire(c);
+      enhanceExercise(c,ex,section,hl);
+      notePlace(n,'ue-'+ex.id);
+    }
+  });
+  lessonFilm=Object.assign(lesson,{key:guideKey(n)});
+  icons();
+  window.scrollTo(0,0);
+}
 function focusLesson(c, v, anchor, hl) {
+  if(c.level==='C1' && window.C1Guide && window.LivGuard && window.C1Concepts?.[c.n])return guidedC1(c,v,anchor,hl);
   const practice = c.exercises.filter(x=>x.graded!==false);
   const pending = x => {
     const result=best(c.n,x.id);
@@ -2689,6 +2751,9 @@ function focusLesson(c, v, anchor, hl) {
     <p class="gr-eyebrow">${c.level} · ${en()?'Chapter':'Kapitel'} ${gNo(c.n)} · ${en()?'Exercise':'Übung'} ${idx+1} / ${practice.length}</p>
     <h1 class="page">${H(title)}</h1>
     <div id="grprog" class="gr-prog">${progHTML(chapterProgress(c))}</div>
+    <select class="input" data-focus-jump aria-label="${en()?'Choose exercise':'Übung wählen'}">
+      ${practice.map((x,i)=>`<option value="${link(x)}" ${x===ex?'selected':''}>${i+1} · ${H(x.title)}</option>`).join('')}
+    </select>
     ${overview}
     <section id="grs-u" lang="de">${item}</section>
     <div class="row focus-nav">
@@ -2700,14 +2765,17 @@ function focusLesson(c, v, anchor, hl) {
   </article>`;
   V().innerHTML=HL()?HL().marks(html,uiLang):html;
   wire(c); icons();
-  const section=V().querySelector('#grs-u');
+  V().querySelector('[data-focus-jump]').onchange=e=>{location.hash=e.target.value;};
+  enhanceExercise(c,ex,V().querySelector('#grs-u'),hl);
+  notePlace(c.n,'ue-'+ex.id);
+  window.scrollTo(0,0);
+}
+function enhanceExercise(c,ex,section,hl){
   if(typeof loadExerciseInteraction==='function'){
     loadExerciseInteraction(c.n,c.level).then(enhance=>{
       if(section.isConnected && cur===c)enhance?.(section,hl,(row,i)=>inspectItem(ex,row,i));
     });
   }
-  notePlace(c.n,'ue-'+ex.id);
-  window.scrollTo(0,0);
 }
 
 const secAllBtn = () => `<button class="gr-secall" data-secall="1" title="${H(U('Alle Abschnitte zu- oder aufklappen'))}">${icn('chevrons-down-up')}<span>${U('Alles zuklappen')}</span></button>`;
@@ -3588,6 +3656,12 @@ function speakHTML(s, t = s) {
 
 /* ---------- entry point ---------- */
 function view(arg, m) {
+  if(V().querySelector('.c1-guide')){
+    // another step of the lesson that is open: the film and Liv stay, only the step changes
+    const [same,step]=String(arg||'').split('/');
+    if(m!=='v' && lessonFilm?.go && lessonFilm.key===guideKey(Number(same)) && allowed(Number(same)) && lessonFilm.go(step))return;
+    lessonFilm?.dispose();lessonFilm=null;
+  }
   closeLiv();
   css(); closePop(); m = m === 'v' ? 'v' : 'g'; mode = m;
   const [a0, anchor] = String(arg || '').split('/');
@@ -3600,7 +3674,7 @@ function view(arg, m) {
   if (isV(n) !== (m === 'v')) { location.replace(hashOf(n) + (anchor ? '/' + anchor : '')); return; }
   chapter(n, anchor);
 }
-function leave() { closeLiv(); window.C1_VOCAB?.leave();closePop(); cur = null; }
+function leave() { lessonFilm?.dispose(); lessonFilm=null; closeLiv(); window.C1_VOCAB?.leave();closePop(); cur = null; }
 document.addEventListener('click', onClick);
 document.addEventListener('toggle', e => { const d = e.target; if (d && d.classList && d.classList.contains('gr-acc')) { const st = tocState(); st[d.dataset.k] = d.open ? 1 : 0; tocSave(st); } }, true);
 document.addEventListener('input', e => { const t = e.target; if (!t.closest || !t.closest('.gr-ue')) return; const S = cur && exState[t.closest('.gr-ue').dataset.ex]; if (S && S.shown) return; if (t.classList.contains('gr-fill')) t.classList.remove('right', 'wrong'); const it = t.closest('.gr-it'); if (it) clearMark(t); });
@@ -3712,6 +3786,8 @@ const VKIT = {
 };
 window.GRAM = {
   journey: {
+    invalidate() { bestCache=null; },
+    exercises(n) { return (LESSON_EXERCISES[n] || []).filter(row=>!(row[2]&2)).map(([id,title])=>({id,title})); },
     async place() { await pullPlace(); return place(); },
     liv(n) {
       if (!livRoute(n) || !allowed(n)) return null;
@@ -3722,7 +3798,7 @@ window.GRAM = {
   chapters: () => GROUPS.flatMap(g => g.ch.filter(c => READY[c[0]]).map(c => ({ n: c[0], title: c[1], kick: c[2], level: c[3], vocab: !!g.vocab, ref: !!g.ref, group: g.t, no: g.vocab ? topicNo(c[0]) : gNo(c[0]) })))
     .sort((a, b) => (a.vocab === b.vocab ? 0 : a.vocab ? -1 : 1) || (a.vocab ? LVS.indexOf(a.level) - LVS.indexOf(b.level) || a.n - b.n : 0)),   // grammar keeps the table-of-contents (learning) order
   requiredExercises: n => (LESSON_EXERCISES[n] || []).filter(row => !(row[2] & 2)).map(row => row[0]),
-  async results() { await pull(); return attempts(); },
+  async results() { await pull(); return attempts(true); },
   setPass(p) { PASS = p > 1 ? p / 100 : p; if (cur) render(cur); }, pass: () => PASS, refresh() { if (window.KONTO && KONTO.can && !KONTO.can(mode === 'v' ? 'vocab' : 'grammar')) return; if (mode && location.hash.match(/^#\/[gv](\/|$)/)) view(decodeURIComponent(location.hash.split('/').slice(2).join('/')), mode); },
   voc: {
     b2Play(n, k, j, button) {

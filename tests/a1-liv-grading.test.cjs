@@ -26,10 +26,11 @@ test("Liv accepts each listed fill spelling and respects exact case when require
 
 function player(pack) {
   const {window} = new JSDOM(fs.readFileSync(folder + "verbs.html", "utf8"));
-  const attempts = [], fixture = {n:49, exercises:[pack]};
+  const events = [], attempts = [], fixture = {n:49, exercises:[pack]};
   const context = vm.createContext({
     window, document:window.document, Image:window.Image, Audio:class { pause() {} },
     ICONS:{}, MOVES:{}, setTimeout(){}, clearTimeout(){}, fixture, PASS:.7,
+    LivTutor:{tell:(type,data)=>events.push({type,data})},
     record:attempt=>attempts.push(attempt)
   });
   vm.runInContext(grading + fs.readFileSync(folder + "verbs.js", "utf8"), context);
@@ -46,11 +47,11 @@ function player(pack) {
     ruleFor = ()=>'cue';
     gameScene = ()=>{};
   `, context);
-  return {context, attempts, q:selector=>window.document.querySelector(selector)};
+  return {context, attempts, events, q:selector=>window.document.querySelector(selector)};
 }
 
 test("course choices require every gap and retain the first answer on retry", () => {
-  const {context, attempts, q} = player({
+  const {context, attempts, events, q} = player({
     id:"x", type:"choice", title:"Title", instr:"Pick twice", perGap:true,
     before:{type:"cards", items:[{t:"Card", p:"Read me"}]},
     items:["((A|B)) and ((C|D))"]
@@ -73,6 +74,8 @@ test("course choices require every gap and retain the first answer on retry", ()
   assert.equal(attempts[0].ans[0], "A|D");
   assert.equal(attempts[0].score, 1);
   assert.equal(attempts[0].total, 2);
+  assert.deepEqual(events.map(e=>e.type),["mistake","solved"]);
+  assert.equal(events[1].data.first,false);
 });
 
 test("film choices and typed alternatives work independently of course grading", () => {

@@ -4,7 +4,7 @@
 
    Phones: a video may only sound after a tap. Both elements are woken inside the first tap and then stay allowed, also
    when they get another file later. Each part is fetched whole and played from memory (see docs/film-narration.md). */
-export function createFilm({ parts, duration, get, stage, before, poster, wait }) {
+export function createFilm({ parts, duration, get, stage, before, poster, wait, at = 0, limit = null }) {
   const ev = new EventTarget(), say = (n) => ev.dispatchEvent(new Event(n)), last = parts.length - 1;
   const E = [0, 1].map((i) => {
     const e = document.createElement('video'); e.className = 'vid'; e.playsInline = true; e.setAttribute('webkit-playsinline', ''); e.preload = 'auto'; e.poster = poster; e.piece = -1; e.hidden = i > 0; e.tabIndex = -1; e.setAttribute('aria-hidden', 'true');
@@ -18,8 +18,8 @@ export function createFilm({ parts, duration, get, stage, before, poster, wait }
   function drop(e) { e.piece = -1; e.pause(); e.removeAttribute('src'); e.load(); }
   // the next part waits in the resting element; the one after it is fetched, too
   async function ahead() {
-    const id = job, i = k + 1; if (i > last) return;
-    try { const url = await get(i), o = E[1 - cur]; if (id === job && o.piece !== i) give(o, i, url); if (id === job && i < last && !saver()) await get(i + 1); } catch { /* asked for again when the film gets there */ }
+    const id = job, i = k + 1; if (i > last || (limit && parts[i].at >= limit())) return;      // limit: where the section of the guided lesson ends
+    try { const url = await get(i), o = E[1 - cur]; if (id === job && o.piece !== i) give(o, i, url); if (id === job && i < last && !limit && !saver()) await get(i + 1); } catch { /* asked for again when the film gets there */ }
   }
   const until = (e, names, ok, ms) => new Promise((resolve, reject) => {
     if (ok()) return resolve();
@@ -66,7 +66,7 @@ export function createFilm({ parts, duration, get, stage, before, poster, wait }
   const api = {
     get currentTime() { return target ?? parts[k].at + E[cur].currentTime; },
     set currentTime(t) { t = Math.max(0, Math.min(duration - 0.1, t)); const i = partAt(t); if (target === null && i === k && E[cur].piece === i) E[cur].currentTime = t - parts[i].at; else show(i, t - parts[i].at); },
-    get duration() { return duration; }, get paused() { return !want; }, get part() { return k; }, elements: E,
+    get duration() { return duration; }, get settled() { return target === null; }, get paused() { return !want; }, get part() { return k; }, elements: E,
     play() {
       want = true;
       if (!awake) {      // inside the tap: both elements may sound from now on
@@ -81,6 +81,6 @@ export function createFilm({ parts, duration, get, stage, before, poster, wait }
     place(x) { E.forEach((e) => { e.style.objectPosition = x; }); },
     addEventListener: (n, f) => ev.addEventListener(n, f),
   };
-  show(0, 0);
+  api.currentTime = at;
   return api;
 }

@@ -440,3 +440,9 @@ a.primary{color:white}
 .choice-list label,.selection span,.results button span{min-width:0;overflow-wrap:anywhere}
 .circle:hover:not(:disabled){color:#162743}
 .selection svg{color:var(--blue)}
+
+.jump-section{display:block;width:100%;min-width:0;color:var(--ink);border:1px solid var(--line);background:var(--surface,#fff);font:inherit;font-size:15px;font-weight:540;border-radius:13px;margin:0 0 14px;padding:12px;text-overflow:ellipsis}
+.detail .reset-level{display:flex;margin-top:1.3rem;color:var(--muted)}
+.reset-confirm p{margin:.8rem 0 1rem}
+.reset-confirm .topic-actions{margin-top:1.6rem;justify-content:flex-end}
+.reset-confirm .primary{background:#b43143;color:white}

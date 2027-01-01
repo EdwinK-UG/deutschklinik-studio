@@ -338,3 +338,57 @@ test("a late scene from another chapter never holds a chapter back, and joins wh
   arrive(true);await new Promise(r=>setTimeout(r,5));
   assert.equal(joined,1);
 });
+
+test('the learner can revisit any A1 step without completing the skipped scene',t=>{
+  const dom=new JSDOM('<main tabindex="-1"></main>',{runScripts:'outside-only'});
+  const w=dom.window;
+  t.after(()=>w.close());
+  const root=w.document.querySelector('main');
+  const state={steps:{at:{0:1},done:{},open:0}};
+  const clips=[{de:'Mein Name',en:'My name',art:'a|b',steps:[
+    {kind:'you',de:'Ich bin',ask:'Your name?',en:'I am'},
+    {kind:'keep',rows:[],rule:'An example'},
+    {kind:'keep',rows:[],rule:'Final rule'}
+  ]}];
+  Object.assign(w,{
+    matchMedia:()=>({matches:true}),requestAnimationFrame:()=>0,scrollTo(){},
+    LivHelp:{from(){},setup(){},button(){return ''}},
+    LivSteps:{1:{title:'A1',lead:'Hallo',clips}}
+  });
+  w.HTMLMediaElement.prototype.pause=()=>{};
+  w.eval(fs.readFileSync('grammatik/mit-liv/steps.js','utf8'));
+  w.LivStep.has(1);
+  w.LivStep.mount({root,state,esc:x=>x,icon:()=>'',save(){}});
+  const pick=()=>root.querySelector('.st-jump select');
+  assert.equal(pick().value,'1');
+  for(const step of [2,0]){
+    pick().value=String(step);
+    pick().dispatchEvent(new w.Event('change'));
+    assert.equal(state.steps.at[0],step);
+    assert.equal(pick().value,String(step));
+    assert.deepEqual(state.steps.done,{});
+  }
+  root.querySelector('[data-go=home]').click();
+  assert.ok(root.querySelector('.st-home'));
+  assert.equal(state.steps.open,null);
+  root.querySelector('[data-go="clip:0"]').click();
+  pick().value='2';
+  pick().dispatchEvent(new w.Event('change'));
+  root.querySelector('[data-go=next]').click();
+  assert.ok(root.querySelector('.st-home'));
+  assert.deepEqual(state.steps.done,{});
+  assert.equal(state.steps.at[0],1);
+});
+
+test('starting A1 again separates older saved scenes by learner and reset time',()=>{
+  const {context,local}=setup();
+  context.account={id:'learner'};
+  const run=code=>vm.runInContext(code,context);
+  const key=run('livKey(1)');
+  local.set(key,JSON.stringify({steps:{done:{0:true}}}));
+  assert.equal(run('livDone(1)'),1);
+  context.window.LearnerJourney={resetAt:level=>level==='A1'?1700000000000:0};
+  assert.notEqual(run('livKey(1)'),key);
+  assert.equal(run('livDone(1)'),0);
+  assert.ok(local.has(key));
+});

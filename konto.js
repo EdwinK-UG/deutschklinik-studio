@@ -601,9 +601,11 @@ async function viewLearner(arg = '') {
     return page('', `<p class="sub">${T('Your course could not load.', 'Dein Kurs konnte nicht geladen werden.')}</p>
       <button class="btn" onclick="KONTO.refresh()">${T('Retry','Erneut versuchen')}</button> <a href="#/settings">${T('Settings','Einstellungen')}</a>`);
   }
+  const selectedLevel=LV.includes(arg.split('/')[0]) ? arg.split('/')[0] : preview ? who.level : level();
   const [res, place, tasks] = await Promise.all([
     GRAM.results().catch(() => []), GRAM.journey.place().catch(() => null),
-    who.org_id ? q('/rest/v1/assignments?select=*&order=due_at.asc.nullslast').catch(() => []) : []
+    who.org_id ? q('/rest/v1/assignments?select=*&order=due_at.asc.nullslast').catch(() => []) : [],
+    selectedLevel==='C1' && canOpen('C1') && window.loadC1Guide?.()
   ]);
   if (!current()) return;
   const b = bestMap(res.map(r => ({ uid: 'me', ch: r.ch, ex: r.ex, score: r.score, total: r.total }))), pm = passMark();
@@ -622,7 +624,7 @@ async function viewLearner(arg = '') {
   if (!host) return;
   window.LearnerJourney.mount(host, {
     user, profile: who, org, chapters: CHS(), results: res, place, arg, preview,
-    levels: LV, level: LV.includes(arg.split('/')[0]) ? arg.split('/')[0] : preview ? who.level : level(), lvName, T, esc,
+    levels: LV, level: selectedLevel, lvName, T, esc,
     async choose(l) {
       if (location.hash !== route || me()?.id !== user || P?.user_id !== user || !LV.includes(l)) return;
       if (preview) {
