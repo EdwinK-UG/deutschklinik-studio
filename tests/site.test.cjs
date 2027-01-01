@@ -999,3 +999,26 @@ test('learner journey counts visible lesson time once and stops after long pause
     assert.deepEqual(s.errors, []);
   } finally { await s.close(); }
 });
+
+test('the owner can preview the learner view without changing the account', async () => {
+  const profile = {user_id:'fixture', role:'founder', level:null, unlocked:[], ui_lang:'en'};
+  const writes = [];
+  const s = await site('#/start', {account:true, profile:() => Response.json([profile]), request:async (u, r) => {
+    if (u.pathname === '/rest/v1/profiles' && r?.method === 'PATCH') writes.push(u.pathname);
+    return undefined;
+  }});
+  try {
+    await until(() => s.window.KONTO?.profile());
+    assert.equal(s.document.querySelector('#tabs a[data-t="home"] span').textContent, 'Dictionary');
+    s.window.KONTO.startPreview();
+    await until(() => journey(s)?.querySelector('.level-card.B2'));
+    assert.ok(s.document.querySelector('.preview-bar'));
+    journeyAction(s, 'level-B2');
+    await until(() => journey(s)?.querySelector('.hero.B2'));
+    assert.equal(writes.length, 0);
+    assert.equal(s.window.KONTO.profile().role, 'founder');
+    s.window.KONTO.endPreview();
+    await until(() => !s.document.querySelector('#learner-journey'));
+    assert.equal(s.window.sessionStorage.getItem('dk_learner_preview'), null);
+  } finally { await s.close(); }
+});

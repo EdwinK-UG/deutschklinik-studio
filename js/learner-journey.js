@@ -58,8 +58,15 @@ const livFace = `<span class="liv"><img alt="" src="${art('liv')}"></span>`;
 const timeText = n => n<60 ? n ? Math.floor(n)+' s' : '0 min' :
   [n>=3600?Math.floor(n/3600)+'h':'',Math.floor(n/60)%60?Math.floor(n/60)%60+'m':''].filter(Boolean).join(' ');
 const allowedPart = part => typeof part==='string' && /^(liv|lesen[123]?|hoeren|ue-[\w-]{1,40}|grs-[a-z]|learn(?:-[\w-]{1,40})?)$/.test(part);
+// The owner's preview of this page keeps its goals in memory, never in the account.
+let sandbox = {};
+function learning(uid,update) {
+  if (!window.KONTO?.previewing?.()) return window.ACCT?.learning?.(uid,update);
+  if (update) sandbox=update(sandbox);
+  return sandbox;
+}
 function slot(uid,field,key,value) {
-  window.ACCT?.learning?.(uid,data=>({...data,[field]:{...data[field],[key]:value}}));
+  learning(uid,data=>({...data,[field]:{...data[field],[key]:value}}));
 }
 
 // Record visible time only after a lesson actually opens. Keep independent daily
@@ -184,12 +191,14 @@ function link(c,full=false){
   return base+'/learn'+(c.required.includes(id)&&/^[\w-]{1,40}$/.test(id)?'-'+id:'');
 }
 function mount(host,options) {
-  const {user,profile,org,chapters,level,levels,results,place,arg,lvName,T,esc:H,choose}=options;
-  const data=ACCT.learning(user);
+  const {user,profile,org,chapters,level,levels,results,place,arg,preview,lvName,T,esc:H,choose}=options;
+  const data=learning(user);
   if(!data)return;
   applyTheme(host);
   const root=host.shadowRoot || host.attachShadow({mode:'open'});
-  const active=()=>host.isConnected && ACCT.user()?.id===user && KONTO.profile()?.user_id===user && KONTO.profile()?.role==='learner';
+  const active=()=>host.isConnected && ACCT.user()?.id===user && KONTO.profile()?.user_id===user && (preview?KONTO.previewing():KONTO.profile()?.role==='learner');
+  // The level saved on the profile, or the one picked in the preview.
+  const own=()=>preview?profile.level:KONTO.level();
   const status=model(chapters,level,results,data,place);
   const {all,grammar,vocab,byId,goal,units,rest,current,next}=status;
   const en=KONTO.lang()==='en', locale=en?'en-US':'de-DE';
@@ -198,7 +207,7 @@ function mount(host,options) {
   const first=!level || !KONTO.canOpen(level);
   const tab=arg.split('/').at(-1);
   const page=['practice','progress'].includes(tab)&&current?tab:'today';
-  const path=part=>level && level!==KONTO.level()?'#/kurs/'+level+(part==='today'?'':'/'+part):'#/start'+(part==='today'?'':'/'+part);
+  const path=part=>level && level!==own()?'#/kurs/'+level+(part==='today'?'':'/'+part):'#/start'+(part==='today'?'':'/'+part);
   const label=c=>(c.vocab?T('Topic','Thema'):T('Chapter','Kapitel'))+' '+c.no;
   const category=v=>v?T('Vocabulary','Wortschatz'):T('Grammar','Grammatik');
   const count=(n,v)=>n+' '+(v?(n===1?T('topic','Thema'):T('topics','Themen')):T(n===1?'chapter':'chapters','Kapitel'));
@@ -492,7 +501,7 @@ function mount(host,options) {
         if(!levels.includes(raw))return;
         if(profile.org_id&&!KONTO.canOpen(raw)){close();KONTO.lockSheet(raw);break;}
         b.disabled=true;
-        try{await choose(raw);}finally{b.disabled=false;if(active()&&KONTO.level()===raw)close();}
+        try{await choose(raw);}finally{b.disabled=false;if(active()&&own()===raw)close();}
         break;
       case 'goal': edit(raw==='topics');break;
       case 'editor':case 'use':editor();break;
@@ -521,5 +530,5 @@ function mount(host,options) {
     automatic=true;edit();
   }
 }
-window.LearnerJourney={mount,enter,remember,stop};
+window.LearnerJourney={mount,enter,remember,stop,resetPreview(){sandbox={};}};
 })();
