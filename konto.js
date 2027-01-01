@@ -122,6 +122,17 @@ const ready = () => loading || reload();
 
 /* ---------- levels: what a learner may open ---------- */
 const isStaff = () => !!(P && P.role !== 'learner');
+// The owner can look at the learner home as a learner without a school sees it. This tab only.
+// The stored value is the level picked in the preview; the owner's profile is never changed by it.
+const PREVIEW = 'dk_learner_preview';
+const previewLevel = () => { try { return sessionStorage.getItem(PREVIEW); } catch { return null; } };
+const setPreview = v => { try { if (v === null) sessionStorage.removeItem(PREVIEW); else sessionStorage.setItem(PREVIEW, v); } catch {} };
+const previewing = () => !!(P && P.role === 'founder') && previewLevel() !== null;
+function startPreview() {
+  setPreview(''); window.LearnerJourney?.resetPreview();
+  if (location.hash === '#/start') refreshView(); else location.hash = '#/start';
+}
+function endPreview() { setPreview(null); window.LearnerJourney?.resetPreview(); location.hash = '#/admin'; }
 function unlockedSet() {
   if (!P) return [];
   const u = new Set(P.unlocked || []);
@@ -207,7 +218,7 @@ function gateCheck() {
 }
 
 /* ---------- applying the profile to the site ---------- */
-const NAV = { start: ['Home', 'Start'], home: ['Search', 'Suche'], cats: ['Topics', 'Themen'], lists: ['Lists', 'Listen'], decks: ['Cards', 'Karten'], wort: ['Vocabulary', 'Wortschatz'], gram: ['Grammar', 'Grammatik'], play: ['Games', 'Spiele'] };
+const NAV = { start: ['Home', 'Start'], home: ['Dictionary', 'Wörterbuch'], cats: ['Topics', 'Themen'], lists: ['Lists', 'Listen'], decks: ['Cards', 'Karten'], wort: ['Vocabulary', 'Wortschatz'], gram: ['Grammar', 'Grammatik'], play: ['Games', 'Spiele'] };
 function applyNav() {
   const tabs = $('tabs'); if (!tabs) return;
   tabs.setAttribute('aria-label',T('Main navigation','Hauptnavigation'));
@@ -219,7 +230,7 @@ function applyNav() {
   document.documentElement.lang = en ? 'en' : 'de';
   tabs.querySelectorAll('a[data-t]').forEach(a => {
     let t = NAV[a.dataset.t]; if (!t) return;
-    if(brand()?.kind==='school'&&me()){if(a.dataset.t==='start')t=P?.role==='learner'?['Classroom','Kursraum']:['Overview','Übersicht'];if(a.dataset.t==='home')t=['Dictionary','Wörterbuch'];}
+    if(brand()?.kind==='school'&&me()){if(a.dataset.t==='start')t=P?.role==='learner'?['Classroom','Kursraum']:['Overview','Übersicht'];}
     const s = a.querySelector('span'); if (s) s.textContent = t[en ? 0 : 1];
     const f = TAB_F[a.dataset.t], off = f && mode(f) === 'off' && !isFounder(), lk = f && !off && !can(f);
     a.hidden = !!off || a.dataset.t === 'cats' || (!me() && !['start','home','play'].includes(a.dataset.t)); a.classList.toggle('ks-lk', !!lk);
@@ -497,7 +508,7 @@ function fillMe() {
     <div class="ks-links"><button class="btn sm primary" ${go('#/start')}>${icn('layout-dashboard')} ${T('My home', 'Meine Startseite')}</button>
       <button class="btn sm" ${go('#/settings')}>${icn('settings')} ${T('Settings', 'Einstellungen')}</button>
       ${isStaff() && P.role !== 'founder' ? `<button class="btn sm" ${go('#/klasse')}>${icn('users')} ${T('Classes', 'Klassen')}</button>` : ''}
-      ${P.role === 'founder' ? `<button class="btn sm" ${go('#/admin')}>${icn('shield-check')} ${T('Owner dashboard', 'Übersicht')}</button>` : ''}</div>
+      ${P.role === 'founder' ? `<button class="btn sm" ${go('#/admin')}>${icn('shield-check')} ${T('Owner dashboard', 'Übersicht')}</button><button class="btn sm" onclick="closeSheet();KONTO.startPreview()">${icn('eye')} ${T('Learner view', 'Lernansicht')}</button>` : ''}</div>
     <div class="ks-sep"></div>
     <div class="ks-row"><span>${T('Code', 'Code')}</span><input class="input" id="kp_code" placeholder="${T('Invitation code', 'Einladungscode')}" autocomplete="off"><button class="btn sm" onclick="KONTO.join(document.getElementById('kp_code').value)">${T('Use', 'Einlösen')}</button></div></div>`;
   icons();
@@ -583,33 +594,44 @@ async function viewLearner(arg = '') {
   if (!current()) return;
   await ensureGram();
   if (!current()) return;
+  const preview = previewing();
+  const who = preview ? { ...P, role: 'learner', level: previewLevel() || null, org_id: null, requested_role: null } : P;
+  const org = preview ? null : ORG;
   if (!window.GRAM?.journey || !window.LearnerJourney) {
     return page('', `<p class="sub">${T('Your course could not load.', 'Dein Kurs konnte nicht geladen werden.')}</p>
       <button class="btn" onclick="KONTO.refresh()">${T('Retry','Erneut versuchen')}</button> <a href="#/settings">${T('Settings','Einstellungen')}</a>`);
   }
   const [res, place, tasks] = await Promise.all([
     GRAM.results().catch(() => []), GRAM.journey.place().catch(() => null),
-    P.org_id ? q('/rest/v1/assignments?select=*&order=due_at.asc.nullslast').catch(() => []) : []
+    who.org_id ? q('/rest/v1/assignments?select=*&order=due_at.asc.nullslast').catch(() => []) : []
   ]);
   if (!current()) return;
   const b = bestMap(res.map(r => ({ uid: 'me', ch: r.ch, ex: r.ex, score: r.score, total: r.total }))), pm = passMark();
   const taskRows = (tasks || []).map(t => { const need = t.pass_mark || pm, its = taskItems(t), done = doneTask(b, 'me', t, need), ok = its.length && done === its.length, late = !ok && t.due_at && new Date(t.due_at) < new Date();
     return `<li class="${ok ? 'ok' : late ? 'late' : ''}"><span class="ic">${icn(ok ? 'circle-check' : late ? 'alarm-clock' : 'clipboard-list')}</span><span><b>${esc(t.title)}</b><small>${its.map(it => `<a href="${chHash(it.ch)}">${esc(chTitle(it.ch))}</a>`).join(' · ')}</small></span><span class="d">${ok ? T('done', 'erledigt') : (t.due_at ? T('due ', 'bis ') + dt(t.due_at) : '') + ` · ${done}/${its.length}`}</span></li>`; }).join('');
   const extra = `
-    ${ORG ? `<p class="row"><a class="btn sm" href="#/schule/${esc(ORG.id)}">${icn('school')} ${esc(ORG.name)}</a>
-      <a class="btn sm" href="#/aufgaben">${T('Assignments','Aufgaben')}</a></p>${ORG.welcome ? `<p>${esc(ORG.welcome)}</p>` : ''}` : ''}
-    ${ORG?.class?.term_name?`<section class="kd-card learner-term"><span class="play-eyebrow">${esc(ORG.class.term_name)}</span><h2>${esc(ORG.class.name)}</h2><p>${dt(ORG.class.starts_on)} – ${dt(ORG.class.ends_on)}</p><p>${esc(ORG.class.schedule||'')}</p>${ORG.class.meeting_details?`<details><summary>${T('Joining details','Teilnahmeinformationen')}</summary><p style="white-space:pre-line">${esc(ORG.class.meeting_details)}</p></details>`:''}</section>`:''}
-    ${P.requested_role ? `<p class="kd-note">${icn('hourglass')} ${T('Confirm your email to open your teaching space. It opens by itself as soon as you have confirmed.','Bestätigen Sie Ihre E-Mail, um Ihren Unterrichtsbereich zu öffnen. Er öffnet sich von selbst, sobald Sie bestätigt haben.')}</p>` : ''}
+    ${org ? `<p class="row"><a class="btn sm" href="#/schule/${esc(org.id)}">${icn('school')} ${esc(org.name)}</a>
+      <a class="btn sm" href="#/aufgaben">${T('Assignments','Aufgaben')}</a></p>${org.welcome ? `<p>${esc(org.welcome)}</p>` : ''}` : ''}
+    ${org?.class?.term_name?`<section class="kd-card learner-term"><span class="play-eyebrow">${esc(org.class.term_name)}</span><h2>${esc(org.class.name)}</h2><p>${dt(org.class.starts_on)} – ${dt(org.class.ends_on)}</p><p>${esc(org.class.schedule||'')}</p>${org.class.meeting_details?`<details><summary>${T('Joining details','Teilnahmeinformationen')}</summary><p style="white-space:pre-line">${esc(org.class.meeting_details)}</p></details>`:''}</section>`:''}
+    ${who.requested_role ? `<p class="kd-note">${icn('hourglass')} ${T('Confirm your email to open your teaching space. It opens by itself as soon as you have confirmed.','Bestätigen Sie Ihre E-Mail, um Ihren Unterrichtsbereich zu öffnen. Er öffnet sich von selbst, sobald Sie bestätigt haben.')}</p>` : ''}
     ${tasks?.length ? `<h2 class="kd-h">${icn('clipboard-list')} ${T('Assignments', 'Aufgaben')}</h2><ul class="kd-tasks">${taskRows}</ul>` : ''}
 `;
-  if (!page('', `<div id="learner-journey"></div>${extra.trim() ? `<div class="learner-school kd">${extra}</div>` : ''}`, 'learner-home')) return;
+  const bar = preview ? `<div class="preview-bar" role="note"><span>${T('Learner view preview. Your own progress is shown; the level and goals you pick here are not saved.', 'Vorschau der Lernansicht. Du siehst deinen eigenen Stand; Niveau und Ziele aus der Vorschau werden nicht gespeichert.')}</span><button class="btn sm" onclick="KONTO.endPreview()">${T('Exit preview', 'Vorschau beenden')}</button></div>` : '';
+  if (!page('', `${bar}<div id="learner-journey"></div>${extra.trim() ? `<div class="learner-school kd">${extra}</div>` : ''}`, 'learner-home')) return;
   const host = $('learner-journey');
   if (!host) return;
   window.LearnerJourney.mount(host, {
-    user, profile, org: ORG, chapters: CHS(), results: res, place, arg,
-    levels: LV, level: LV.includes(arg.split('/')[0]) ? arg.split('/')[0] : level(), lvName, T, esc,
+    user, profile: who, org, chapters: CHS(), results: res, place, arg, preview,
+    levels: LV, level: LV.includes(arg.split('/')[0]) ? arg.split('/')[0] : preview ? who.level : level(), lvName, T, esc,
     async choose(l) {
-      if (location.hash !== route || me()?.id !== user || P?.user_id !== user || P.role !== 'learner' || !LV.includes(l)) return;
+      if (location.hash !== route || me()?.id !== user || P?.user_id !== user || !LV.includes(l)) return;
+      if (preview) {
+        if (!previewing()) return;
+        setPreview(l);
+        if (location.hash === '#/start') refreshView(); else location.hash = '#/start';
+        return;
+      }
+      if (P.role !== 'learner') return;
       if (P.org_id && !canOpen(l)) return lockSheet(l);
       if (P.org_id && !unlockedSet().includes(l)) {
         location.hash = '#/kurs/' + l;
@@ -627,7 +649,7 @@ async function viewLearner(arg = '') {
 async function viewCourse(arg) {
   if (!me()) return need();
   busy(); await ready();
-  if (P?.role === 'learner') return viewLearner(arg);
+  if (P?.role === 'learner' || previewing()) return viewLearner(arg);
   await ensureGram();
   const l = LV.includes(arg) ? arg : level() || 'A1', st = lvState(l), chs = CHS().filter(c => c.level === l);
   let res = []; try { res = window.GRAM && GRAM.results ? await GRAM.results() : []; } catch (e) {}
@@ -1016,7 +1038,7 @@ async function viewAdmin() {
   const link = c => location.origin + location.pathname + '?invite=' + c;
   page('', `<section class="kd-hero cv-grid"><div><p class="kd-eye">${T('Site owner', 'Betreiber/in')}</p><h1>${T('What is happening on Deutschklinik', 'Was auf Deutschklinik passiert')}</h1>
       <p class="kd-hi">${T(`${s.users || 0} accounts · ${s.new7 || 0} new this week`, `${s.users || 0} Konten · ${s.new7 || 0} neu diese Woche`)}</p>
-      <div class="row"><button class="btn kd-cta" onclick="KONTO.inviteLearner()">${icn('send')} ${T('Invite a learner', 'Lernende einladen')}</button><a class="btn kd-ghost" href="#/klasse">${icn('calendar-plus')} ${T('My teaching terms', 'Meine Kursdurchgänge')}</a><button class="btn kd-ghost" onclick="KONTO.emailUsers()">${icn('mail')} ${T('Email users','Nutzern schreiben')}</button><a class="btn kd-ghost" href="#owner-accounts" onclick="event.preventDefault();document.getElementById('owner-accounts').open=true;document.getElementById('owner-accounts').scrollIntoView({behavior:'smooth'});KONTO.loadOwnerUsers()">${icn('users')} ${T('Manage accounts','Konten verwalten')}</a><button class="btn kd-ghost" onclick="KONTO.inviteSheet()">${icn('send')} ${T('Invite someone', 'Jemanden einladen')}</button><button class="btn kd-ghost" onclick="KONTO.speakCodes()">${icn('mic')} ${T('Liv’s voice and codes', 'Livs Stimme und Codes')}</button></div></div></section>
+      <div class="row"><button class="btn kd-cta" onclick="KONTO.inviteLearner()">${icn('send')} ${T('Invite a learner', 'Lernende einladen')}</button><button class="btn kd-ghost" onclick="KONTO.startPreview()">${icn('eye')} ${T('See the learner view', 'Lernansicht ansehen')}</button><a class="btn kd-ghost" href="#/klasse">${icn('calendar-plus')} ${T('My teaching terms', 'Meine Kursdurchgänge')}</a><button class="btn kd-ghost" onclick="KONTO.emailUsers()">${icn('mail')} ${T('Email users','Nutzern schreiben')}</button><a class="btn kd-ghost" href="#owner-accounts" onclick="event.preventDefault();document.getElementById('owner-accounts').open=true;document.getElementById('owner-accounts').scrollIntoView({behavior:'smooth'});KONTO.loadOwnerUsers()">${icn('users')} ${T('Manage accounts','Konten verwalten')}</a><button class="btn kd-ghost" onclick="KONTO.inviteSheet()">${icn('send')} ${T('Invite someone', 'Jemanden einladen')}</button><button class="btn kd-ghost" onclick="KONTO.speakCodes()">${icn('mic')} ${T('Liv’s voice and codes', 'Livs Stimme und Codes')}</button></div></div></section>
     ${APP_CONFIG.grammarFeedback ? '<section class="kd-card" id="owner-grammar-feedback"></section>' : ''}
     <section class="kd-card" id="owner-film-feedback" aria-label="${T('Film feedback','Filmfeedback')}"></section>
     ${kpis([['users', s.users || 0, T('accounts', 'Konten'), `${s.confirmed || 0} ${T('confirmed', 'bestätigt')}`], ['user-plus', s.new7 || 0, T('new this week', 'neu diese Woche'), `${s.new30 || 0} ${T('in 30 days', 'in 30 Tagen')}`], ['log-in', s.signin7 || 0, T('signed in this week', 'angemeldet diese Woche')],
@@ -1238,6 +1260,7 @@ async function viewStart(arg) {
   if (!me() || arg === 'besucher') return viewWelcome();
   busy(); await ready();
   if (OFF || !P) return page(T('Home', 'Start'), `<p class="sub">${T('Your account could not be loaded.', 'Dein Konto konnte nicht geladen werden.')}</p>${retryProfile()}<p><a class="btn" href="#/">${T('Dictionary', 'Wörterbuch')}</a></p>`);
+  if (previewing() && ['', 'practice', 'progress'].includes(arg || '')) return viewLearner(arg);
   if (P.role === 'founder' && !arg) return viewAdmin();
   if (isStaff()) return viewStaff(arg);
   return viewLearner(arg);
@@ -1382,7 +1405,7 @@ header .brand{flex-shrink:0}@media(min-width:1100px){header .wrap{max-width:1220
 document.head.appendChild(st);
 
 /* ---------- start ---------- */
-window.KONTO = { emailUsers, emailLearners, level, lang, helpLang, setHelpLang, passMark, canOpen, lvState, unlock, lockSheet, unlocked: unlockedSet, profile: () => P, org: () => ORG, brand, applyBrand, view, routes: ROUTES, fillMe, saveLevel, askLevel,
+window.KONTO = { previewing, startPreview, endPreview, emailUsers, emailLearners, level, lang, helpLang, setHelpLang, passMark, canOpen, lvState, unlock, lockSheet, unlocked: unlockedSet, profile: () => P, org: () => ORG, brand, applyBrand, view, routes: ROUTES, fillMe, saveLevel, askLevel,
   signupFields, signupCheck, signupData, request, reqFields, sendRequest, join, decide, inviteSheet, makeSiteInvite, delSiteInvite, codeSheet,
   saveOrg, dropLogo, orgPass, addClass, classPass, invite, delInvite, moveMember, removeMember, addTask, delTask, copy, reload, refresh, liveClassSheet, saveLiveClass, sendClassInvite, sendClassInviteNow, inviteLearner, previewInvite, loadOwnerUsers, deleteAccountSheet, deleteAccount, decideLiveRequest, applyLiveClass,
   student, unlockFor, saveSettings, setCourse, unenroll, leave, T, can, mode, ready, gate, featureOf, saveSite, lookup, signupAs, checkInvitationMail, speakCodes, makeSpeakCode, revokeSpeakCode, setVoice, previewWelcome: () => { location.hash = '#/start/besucher'; } };
@@ -1395,7 +1418,7 @@ window.addEventListener('acct:in', e => { reload().then(() => {
     if($('ci_name'))$('ci_name').value=pending.name;if($('ci_email'))$('ci_email').value=pending.to;if($('ci_note'))$('ci_note').value=pending.note;
   }
 }); });
-window.addEventListener('acct:out', () => { profileRequest++; loading=null; OFF=false; P = null; ORG = null;pageBrand=null;staffBrand=null;visitorBrand=null;LSs('gd_inv',null);mine = { orgs: [], staff: [] }; apply(); if (/^#?\/?$/.test(location.hash)) location.hash = '#/start'; });
+window.addEventListener('acct:out', () => { setPreview(null); window.LearnerJourney?.resetPreview(); profileRequest++; loading=null; OFF=false; P = null; ORG = null;pageBrand=null;staffBrand=null;visitorBrand=null;LSs('gd_inv',null);mine = { orgs: [], staff: [] }; apply(); if (/^#?\/?$/.test(location.hash)) location.hash = '#/start'; });
 window.addEventListener('app:theme',applyBrand);
 // invitation links: …/?join=CODE (school or teacher) and …/?invite=CODE (from the site owner)
 const sp = new URLSearchParams(location.search), jc = sp.get('join'), ic = sp.get('invite');

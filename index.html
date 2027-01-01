@@ -22,7 +22,7 @@
 <meta property="og:image:alt" content="Deutschklinik">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Deutschklinik","url":"https://deutschklinik.com/","inLanguage":["en","de"]},{"@type":"Organization","name":"Deutschklinik","url":"https://deutschklinik.com/","logo":"https://deutschklinik.com/icon-512.png","email":"support@deutschklinik.com"}]}</script>
-<link rel="preload" as="script" href="konto.js?v=c1d529b8a1d6">
+<link rel="preload" as="script" href="konto.js?v=9ac50d99f1ce">
 <script>
 // Files the address needs start travelling at once, not after everything before them has run.
 (h=>{
@@ -426,6 +426,7 @@ body:has(#learner-journey){background:#fcfbf8}
 #learner-journey:only-child{min-height:100vh}
 body:has(.focused-lesson) > header,body:has(.focused-lesson) > .site-footer{display:none!important}
 .learner-school{width:min(1104px,90%);margin:0 auto;padding:0 0 100px}
+.preview-bar{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;justify-content:center;padding:.55rem 1rem;background:var(--panel);font-size:.85rem;text-align:center}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) body:has(#learner-journey){background:#131e30}}
 :root[data-theme=dark] body:has(#learner-journey){background:#131e30}
 </style>
@@ -434,7 +435,7 @@ body:has(.focused-lesson) > header,body:has(.focused-lesson) > .site-footer{disp
 <header><div class="wrap bar">
   <a class="brand" href="#/"><span class="dk-lockup" role="img" aria-label="Deutschklinik"><span class="dk-sr">Deutschklinik</span></span></a>
   <nav class="tabs" id="tabs" aria-label="Main navigation">
-    <a href="#/" data-t="home" title="Suche"><i data-lucide="search" class="lic"></i><span>Suche</span></a>
+    <a href="#/" data-t="home" title="Wörterbuch"><i data-lucide="search" class="lic"></i><span>Wörterbuch</span></a>
     <a href="#/cats" data-t="cats" title="Themen"><i data-lucide="layout-grid" class="lic"></i><span>Themen</span></a>
     <a href="#/lists" data-t="lists" title="Listen"><i data-lucide="list" class="lic"></i><span>Listen</span></a>
     <a href="#/decks" data-t="decks" title="Karten"><i data-lucide="layers" class="lic"></i><span>Karten</span></a>
@@ -3481,6 +3482,6 @@ if(tabs&&!tabs.querySelector('[data-t="play"]')){const a=document.createElement(
 </script>
 <!-- ===== /Spiele ===== -->
 <script src="js/course-mail.js"></script>
-<script src="js/learner-journey.js?v=620fd3e3c37e" data-styles="assets/journey/learner.css?v=74e51a561828"></script>
-<script src="konto.js?v=c1d529b8a1d6"></script>
+<script src="js/learner-journey.js?v=d08bc6c074fe" data-styles="assets/journey/learner.css?v=74e51a561828"></script>
+<script src="konto.js?v=9ac50d99f1ce"></script>
 </body></html>
