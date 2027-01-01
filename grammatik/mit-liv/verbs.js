@@ -692,6 +692,21 @@ function render() {
   scrollTo(0,0);
   tutor?.refresh();
 }
+// Where the learner is, for feedback (../feedback.mjs, added by the course page). spot reopens the same place.
+window.livPause=()=>{player?.api?.B.setPaused(true);voice.pause();window.speechSynthesis?.cancel();window.LivStep?.quiet();window.LivReader?.pause();};
+window.livSpot=()=>{
+  const v=state.view, text=sel=>root.querySelector(sel)?.textContent.replace(/\s+/g,' ').trim()||'';
+  if (v==='cinema' && window.LivStep?.has(chapter) && !state.film) return LivStep.where();
+  const names={cinema:'Film',reader:'Read and listen',game:'Play along',results:'Play along results',packs:'Practise',practice:'Practise',examples:'Examples',speak:'Speaking'};
+  const at={cinema:[state.part],game:[state.part,state.round],results:[state.part],practice:[state.pack,state.index],examples:[state.say],speak:[state.say]}[v]||[];
+  const position=player?.api?.B.feedbackPosition?.();
+  const item={cinema:`Clip ${state.part+1}`,game:`Clip ${state.part+1} · task ${state.round+1}`,results:`Clip ${state.part+1}`,
+    practice:`Set ${state.pack+1} · task ${state.index+1}`,examples:`Card ${state.say+1}`,speak:`Card ${state.say+1}`}[v];
+  return {section:names[v]||v,item,label:['cinema','game','results'].includes(v)?clips[state.part]?.title:v==='practice'?lesson.exercises[state.pack]?.title:text('h1, h2'),
+    text:v==='reader'?text('[lang=de]'):v==='cinema'?'':text('[lang=de], .panel h2, .panel p'),
+    spot:[v==='cinema'?'film':v,...at].join('.'),
+    time:position?position.ms/1000:undefined,version:position?'a1-film · '+position.part+' '+position.index:undefined};
+};
 function go(view, update={}) {
   Object.assign(state,update,{view,start:true});
   save();

@@ -2,13 +2,14 @@ import { createFilm } from '../uhrwerkstatt/film.js?v=1';
 
 // The private object holds independently playable MP4 parts. One signed URL covers
 // the whole film. Request only the ranges needed by the existing two-video player.
-export function openPreview(cue, index, english) {
+// feedback(seconds): opens the course's feedback form for this moment. from: where to start (a feedback link).
+export function openPreview(cue, index, english, { feedback, from = 0 } = {}) {
   const dialog = document.createElement('dialog');
   dialog.setAttribute('aria-label', english ? '3D preview' : '3D-Vorschau');
   dialog.style.cssText = 'background:#142d29;color:white;border:0;border-radius:12px;padding:0;width:min(96vw,130vh,1280px);max-width:100vw;max-height:100dvh;margin:auto';
   dialog.innerHTML = `<div style="display:grid;grid-template-rows:auto minmax(0,1fr) auto;max-height:98dvh">
     <div style="display:flex;align-items:center;justify-content:space-between;padding:.4rem .7rem;gap:.6rem">
-      <span role="status"></span><button type="button" class="btn sm">${english ? 'Close' : 'Schließen'}</button>
+      <span role="status" style="margin-right:auto"></span><button type="button" class="btn sm" data-feedback hidden>★ Feedback</button><button type="button" class="btn sm">${english ? 'Close' : 'Schließen'}</button>
     </div>
     <div data-screen style="width:100%;aspect-ratio:128/85;max-height:calc(98dvh - 8rem);background:black;overflow:hidden"></div>
     <div style="display:flex;align-items:center;gap:.6rem;padding:.6rem">
@@ -16,7 +17,8 @@ export function openPreview(cue, index, english) {
       <input type="range" min="0" step="0.1" value="0" style="min-width:2rem;flex:1;accent-color:#edb471">
       <span style="font-size:.82rem;white-space:nowrap;font-variant-numeric:tabular-nums"></span>
     </div></div>`;
-  const [close, toggle] = dialog.querySelectorAll('button');
+  const report = dialog.querySelector('[data-feedback]');
+  const [close, toggle] = dialog.querySelectorAll('button:not([data-feedback])');
   const [status, time] = dialog.querySelectorAll('span');
   const stage = dialog.querySelector('[data-screen]'), seek = dialog.querySelector('input');
   seek.max = cue.seconds;
@@ -85,6 +87,11 @@ export function openPreview(cue, index, english) {
     video.addEventListener('timeupdate', update);
   }
   toggle.onclick = playPause;
+  if (feedback) {
+    report.hidden = false;
+    report.onclick = () => { film.pause(); update(); feedback(film.currentTime); };
+  }
+  if (from > 0 && from < cue.seconds) film.currentTime = from;
   seek.oninput = () => { dragging = true; update(); };
   seek.onchange = () => { dragging = ended = false; film.currentTime = +seek.value; update(); };
   film.addEventListener('tap', playPause);
