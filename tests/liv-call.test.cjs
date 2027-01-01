@@ -216,11 +216,20 @@ test('the answer about the age goes to the service once, and a refusal says from
   const {directTransport}=await import('../grammatik/mit-liv/live-direct.mjs');
   const asked=[],real=global.fetch;
   global.fetch=async(url,o)=>{const sent=JSON.parse(o.body);asked.push(sent);
-    return sent.confirm?Response.json({id:'x',remaining:1}):Response.json({error:'consent',from:16},{status:403})};
+    return sent.confirm?Response.json({id:'x',remaining:1}):Response.json({error:'consent',from:16,company:'Google'},{status:403})};
   try{
     const line=await directTransport({token:async()=>'t'},'https://voice.example');
-    await assert.rejects(line.access(false),e=>e.message==='consent'&&e.from===16);
+    await assert.rejects(line.access(false),e=>e.message==='consent'&&e.from===16&&e.company==='Google');
     assert.equal((await line.access(false,undefined,'adult')).remaining,1);
     assert.deepEqual(asked,[{start:false},{start:false,confirm:'adult'}]);
   }finally{global.fetch=real}
+});
+
+test('the page says whether the minutes of the day or of the month are left',()=>{
+  for(const name of ['live-class','live-speech']){
+    const text=require('node:fs').readFileSync(require('node:path').join(__dirname,'../grammatik/mit-liv/'+name+'.mjs'),'utf8');
+    assert.match(text,/' left '\+\(per==='day'\?'today':'this month'\)/);
+    assert.match(text,/per=state\.per\|\|per/);
+    assert.match(text,/reason==='limit'&&!remaining\?usedUp\(\)/);
+  }
 });

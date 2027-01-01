@@ -13,7 +13,7 @@ export async function directTransport(account,base){
         headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},signal:signal?AbortSignal.any([signal,limit]):limit});
       body=await answer.json();
     }catch{throw Error('offline')}
-    if(!answer.ok||body.error)throw Object.assign(Error(body.error||'offline'),{from:Number.isInteger(body.from)?body.from:18});
+    if(!answer.ok||body.error)throw Object.assign(Error(body.error||'offline'),{from:Number.isInteger(body.from)?body.from:18,company:typeof body.company==='string'?body.company:''});
     id=body.id;door=body.door||'';
     return body;
   }
