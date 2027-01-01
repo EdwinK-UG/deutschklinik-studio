@@ -312,6 +312,8 @@ window.LivStep=(()=>{
     task,script:()=>env&&own()?script():null,
     // a moving picture on any page
     picture:show,quiet:()=>{stop()},get sounding(){return !audio.paused},
+    // a scene from another chapter that arrived late: show its card, but never interrupt an open scene
+    joined(){if(env&&!S&&env.root.querySelector('.st-home'))overview()},
     mount(e){env=e;LivHelp.from(task);tutor?.connect(desk);const p=store();if(p.open!=null&&own().clips[p.open])open(p.open);else overview()},
     leave(){stop();live=[];S=null},
     // Readings and listening stories show the scene that fits their text.
