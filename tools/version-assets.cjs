@@ -8,6 +8,8 @@ const hash = (text) =>
 const files = [
   "config.js",
   "konto.js",
+  "js/learner-journey.js",
+  "assets/journey/learner.css",
   "js/icons.js",
   "js/course-mail.js",
   "js/course-counts.js",
@@ -106,7 +108,9 @@ for (const file of files) {
 }
 // Brand artwork is versioned by hand (?v=7); its bytes still roll the release so a new
 // icon or logo always replaces the offline copies.
+const landscapes = ["A1", "A2", "B1", "B2", "C1", "liv"].map(name => "assets/journey/" + name + ".webp");
 const brandFiles = [
+  ...landscapes,
   "favicon.svg", "favicon.ico", "icon-32.png", "icon-64.png", "icon-180.png", "icon-192.png", "icon-512.png",
   "site.webmanifest", "assets/brand/brand.css", "assets/brand/logo-horizontal-mixed.svg",
   "assets/brand/logo-horizontal-mixed-dark.svg", "assets/brand/logo-mark.svg",
@@ -123,6 +127,7 @@ const version = hash(
 );
 const shell = [
   "./",
+  ...landscapes,
   ...files
     .filter((file) => !file.startsWith("grammatik/"))
     .map((file) => file + "?v=" + hash(read(file))),

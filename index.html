@@ -22,14 +22,14 @@
 <meta property="og:image:alt" content="Deutschklinik">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Deutschklinik","url":"https://deutschklinik.com/","inLanguage":["en","de"]},{"@type":"Organization","name":"Deutschklinik","url":"https://deutschklinik.com/","logo":"https://deutschklinik.com/icon-512.png","email":"support@deutschklinik.com"}]}</script>
-<link rel="preload" as="script" href="konto.js?v=f0a3b020d5ff">
+<link rel="preload" as="script" href="konto.js?v=b2c5707e18bb">
 <script>
 // Files the address needs start travelling at once, not after everything before them has run.
 (h=>{
   const early=(rel,href,as)=>{const l=document.createElement('link');l.rel=rel;l.href=href;if(as)l.as=as;else l.crossOrigin='';document.head.append(l)};
   let member=false;try{member=!!localStorage.getItem('gd_session')}catch{}
   if(/^#\/(g|v|kurs)\b/.test(h)||member&&/^(#\/?|#\/start)?$/.test(h))
-    ['grammatik/catalog.js?v=8e9405630fc3','grammatik/illustrations.js?v=fd38d95aa169','grammatik/grammatik.js?v=07ec48a36cac'].forEach(f=>early('preload',f,'script'));
+    ['grammatik/catalog.js?v=8e9405630fc3','grammatik/illustrations.js?v=fd38d95aa169','grammatik/grammatik.js?v=a00e7df9f2f1'].forEach(f=>early('preload',f,'script'));
   if(/^#\/(w\/.*|cats?\b.*)?$/.test(h)){const l=document.createElement('link');l.rel='preload';l.as='fetch';l.crossOrigin='';l.href='core.bin?v=2a6842e1378a';document.head.append(l)}   // word search needs the dictionary
   if(member||/^#\/g\//.test(h)){early('preconnect','https://vnnhyhicppkexdibuqyu.supabase.co');early('preconnect','https://woerterbuch-bilder.edwin1kitaka.workers.dev')}
 })(location.hash);
@@ -413,6 +413,22 @@ kbd{font:600 .66rem Inter,system-ui,sans-serif;padding:.1rem .35rem;border-radiu
 .aimiss .row{justify-content:center}.aimake .spin{margin:0 auto 1rem}
 @media(max-width:560px){.hw{font-size:1.7rem}.flashcard .fhw{font-size:2rem}#q{font-size:1.25rem}}
 </style>
+<style>
+@font-face{font-family:JourneyInter;src:url('grammatik/mit-liv/assets/inter.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:JourneyFraunces;src:url('grammatik/mit-liv/assets/fraunces.woff2') format('woff2');font-weight:100 900;font-display:swap}
+/* The learner view supplies its own responsive header. Other routes keep the site navigation. */
+body:has(#learner-journey) > header, body:has(#learner-journey) > .site-footer {display:none!important}
+body:has(#learner-journey) #main, #view:has(#learner-journey), #view .ks-page.learner-home {
+  max-width:none!important;width:100%;margin:0;padding:0!important
+}
+body:has(#learner-journey){background:#fcfbf8}
+#learner-journey{display:block}
+#learner-journey:only-child{min-height:100vh}
+body:has(.focused-lesson) > header,body:has(.focused-lesson) > .site-footer{display:none!important}
+.learner-school{width:min(1104px,90%);margin:0 auto;padding:0 0 100px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body:has(#learner-journey){background:#131e30}}
+:root[data-theme=dark] body:has(#learner-journey){background:#131e30}
+</style>
 </head>
 <body>
 <header><div class="wrap bar">
@@ -435,7 +451,7 @@ kbd{font:600 .66rem Inter,system-ui,sans-serif;padding:.1rem .35rem;border-radiu
 <div id="toast" role="status" aria-live="polite"></div>
 <div class="modal" id="modal" aria-hidden="true"><div class="sheet" id="sheet" role="dialog" aria-modal="true" tabindex="-1"></div></div>
 
-<script src="js/icons.js?v=a30bf8cabe3d"></script>
+<script src="js/icons.js?v=c557e4342603"></script>
 <script src="config.js?v=5d4b13027379"></script>
 <script src="js/email-verification.js?v=78508355d0ab"></script>
 <script src="js/pages.js?v=d91d5f2463c4"></script>
@@ -640,7 +656,7 @@ function loadGram(){
   if(!gramP)gramP=Promise.all([
     typeof LESSON_EXERCISES==='undefined'&&scriptFile('grammatik/catalog.js?v=8e9405630fc3',true),
     !window.GRAM_ART&&scriptFile('grammatik/illustrations.js?v=fd38d95aa169',true),
-    !window.GRAM&&scriptFile('grammatik/grammatik.js?v=07ec48a36cac',true),
+    !window.GRAM&&scriptFile('grammatik/grammatik.js?v=a00e7df9f2f1',true),
   ]).catch(e=>{gramP=null;throw e});
   return gramP;
 }
@@ -2028,6 +2044,7 @@ async function afterLogin(fresh){
   if(dirty)await push();
 }
 function endSession(msg){
+  window.LearnerJourney?.stop();
   if(session){if(dirty)writeCache();else localStorage.removeItem(cacheKey())}
   generation++;pushing=null;baseData=null;conflicts=[];
   session=null;clearTimeout(timer);timer=null;dirty=false;failed=false;
@@ -2133,6 +2150,7 @@ async function submit(mode){
     if(mode==='in'){
       const s=await api('/auth/v1/token?grant_type=password',{method:'POST',body:{email:em.trim(),password:pw}});
       keep(s);closeSheet();toast(tr('Signed in as ','Angemeldet als ')+s.user.email);await afterLogin(true);if(save)await resumeSave(save);
+      else if (/^#?\/?(?:start(?:\/besucher)?)?$/.test(location.hash)) location.hash='#/start';
     }else if(mode==='up'){
       const bad=window.KONTO&&KONTO.signupCheck&&KONTO.signupCheck(); if(bad){msg(bad);return}
       const data=window.KONTO&&KONTO.signupData?KONTO.signupData(em.trim()):{};
@@ -2157,6 +2175,17 @@ const th=$('theme');
 if(th&&!$('acct')){const b=document.createElement('button');b.className='iconbtn';b.id='acct';th.after(b)}
 $('acct').onclick=()=>session?sheet('me'):sheet('in');
 window.ACCT={user:()=>session&&session.user,token,api,keepMeta,open:()=>sheet('in')};   // used by the grammar section to save results
+// Journey preferences follow the same per-account cache and revisioned saves as cards.
+// Never hold an old prefs reference across a pull, account switch or sign-out.
+ACCT.learning = (uid, update) => {
+  if (!uid || uid !== session?.user.id) return null;
+  const data = prefs.learning;
+  const current = data && typeof data === 'object' && !Array.isArray(data) ? data : {};
+  if (!update) return current;
+  prefs.learning = update(current);
+  savePrefs();
+  return prefs.learning;
+};
 setBtn();
 
 /* links from confirmation / password-reset e-mails arrive as #access_token=… */
@@ -3452,5 +3481,6 @@ if(tabs&&!tabs.querySelector('[data-t="play"]')){const a=document.createElement(
 </script>
 <!-- ===== /Spiele ===== -->
 <script src="js/course-mail.js"></script>
-<script src="konto.js?v=f0a3b020d5ff"></script>
+<script src="js/learner-journey.js?v=620fd3e3c37e" data-styles="assets/journey/learner.css?v=74e51a561828"></script>
+<script src="konto.js?v=b2c5707e18bb"></script>
 </body></html>

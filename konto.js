@@ -292,8 +292,6 @@ function apply() {
   if (window.GRAM) { GRAM.setPass(passMark()); GRAM.refresh(); }
   if (window.PLAY?.refresh) PLAY.refresh();
   refreshView(); gateCheck();
-  const u = me();   // a learner on their own without a level: ask once
-  if (P && u && P.role === 'learner' && !P.level && !P.org_id && !P.requested_role && !LSg('gd_lvask_' + u.id, 0)) { LSs('gd_lvask_' + u.id, 1); setTimeout(() => whenSheetFree(askLevel), 900); }
 }
 function refreshView() {
   const h = location.hash.slice(2).split('/')[0];
@@ -309,7 +307,8 @@ function askLevel() {
     <div class="row" style="margin-top:1rem"><span class="spacer"></span><button class="btn" onclick="closeSheet()">${T('Later', 'Später')}</button><button class="btn primary" onclick="KONTO.saveLevel()">${T('Save', 'Speichern')}</button></div>`);
 }
 async function saveProfile(body, ok) {
-  try { await PATCH('/rest/v1/profiles?user_id=eq.' + me().id, body); Object.assign(P, body); if (body.unlocked) P.unlocked = lvSort(body.unlocked); applyNav(); if (window.GRAM) GRAM.refresh(); if (ok) toastM(ok); return true; }
+  const uid = me()?.id;
+  try { await PATCH('/rest/v1/profiles?user_id=eq.' + uid, body); if (!uid || me()?.id !== uid || P?.user_id !== uid) return false; Object.assign(P, body); if (body.unlocked) P.unlocked = lvSort(body.unlocked); applyNav(); if (window.GRAM) GRAM.refresh(); if (ok) toastM(ok); return true; }
   catch (e) { toastM(/unlocked by your teacher/i.test(String(e.message)) ? T('Your teacher unlocks your levels.', 'Deine Niveaus schaltet deine Lehrkraft frei.') : err(e)); return false; }
 }
 async function saveLevel() {
@@ -415,7 +414,7 @@ function suMore() {
   let h = `<label class="ks-l">${r === 'school' ? T('Your name (contact person)', 'Ihr Name (Ansprechperson)') : T('Your name', 'Dein Name')}${r === 'learner' ? '' : ' *'}<input class="input" id="su_pname" maxlength="60" autocomplete="name" placeholder="${T('First and last name', 'Vor- und Nachname')}" value="${esc(name)}"></label>`;
   if (r === 'learner') {
     if (pv.type === 'org' && pv.level && pv.class) h += `<p class="ks-n">${icn('lock-open')} ${T(`Your class is at level ${esc(pv.level)}. Confirm your email to join.`, `Deine Klasse ist auf Niveau ${esc(pv.level)}. Bestätige deine E-Mail, um beizutreten.`)}</p>`;
-    else h += `<label class="ks-l">${T('My level', 'Mein Niveau')}<select class="input" id="su_level">${lvOpts(pv.level || '', T('Not sure yet', 'Noch nicht sicher'))}</select></label>`;
+    else if (invited) h += `<label class="ks-l">${T('My level', 'Mein Niveau')}<select class="input" id="su_level">${lvOpts(pv.level || '', T('Not sure yet', 'Noch nicht sicher'))}</select></label>`;
     if (window.LessonHelp) h += `<label class="ks-l">${T('Grammar explanations in (A1–B1, optional)', 'Grammatik-Erklärungen auf (A1–B1, freiwillig)')}<select class="input" id="su_help">${helpOpts(keep('su_help') || helpLang())}</select></label>`;
     if (!(pv.type === 'org' && pv.level && pv.class)) h += `
       ${pv.type === 'org' ? `<p class="ks-n">${icn('info')} ${T('Your teacher unlocks your level for you.', 'Deine Lehrkraft schaltet dein Niveau für dich frei.')}</p>` : ''}`;
@@ -577,60 +576,59 @@ function hbars(obj, keys) {
 }
 
 /* ---------- learner: home page with my courses ---------- */
-function levelStats(l, chs, res) {
-  const cs = chs.filter(c => c.level === l), ids = new Set(cs.map(c => c.n)), mine = res.filter(r => ids.has(r.ch));
-  const b = bestMap(mine.map(r => ({ uid: 'me', ch: r.ch, ex: r.ex, score: r.score, total: r.total })));
-  const vals = Object.values(b), pm = passMark() / 100;
-  const tried = new Set(mine.map(r => r.ch));
-  const nextV = cs.find(c => c.vocab && !tried.has(c.n)) || cs.find(c => c.vocab), nextG = cs.find(c => !c.vocab && !tried.has(c.n)) || cs.find(c => !c.vocab);
-  return { cs, voc: cs.filter(c => c.vocab).length, gram: cs.filter(c => !c.vocab).length, tried: tried.size, passed: vals.filter(v => v >= pm).length, avg: vals.length ? Math.round(vals.reduce((a, c) => a + c, 0) / vals.length * 100) : null, nextV, nextG };
-}
-async function viewLearner() {
+let learnerRequest = 0;
+async function viewLearner(arg = '') {
+  const route = location.hash, user = me()?.id, profile = P, request = ++learnerRequest;
+  const current = () => request === learnerRequest && route === location.hash && user && me()?.id === user && profile === P && P?.user_id === user;
+  if (!current()) return;
   await ensureGram();
-  let res = [], tasks = [];
-  try { res = window.GRAM && GRAM.results ? await GRAM.results() : []; } catch (e) {}
-  if (P.org_id) { try { tasks = await q('/rest/v1/assignments?select=*&order=due_at.asc.nullslast') || []; } catch (e) {} }
-  const chs = CHS(), now = Date.now(), name = P.display_name ? esc(P.display_name.split(' ')[0]) : '';
-  const week = res.filter(r => now - r.at < 7 * 864e5).length;
-  const days = new Set(res.map(r => new Date(r.at).toDateString())); let streak = 0; for (let i = 0; i < 400; i++) { if (days.has(new Date(now - i * 864e5).toDateString())) streak++; else if (i > 0) break; }
-  const lastR = res.slice().sort((a, b) => b.at - a.at)[0];
-  const lvs = LV.map(l => ({ l, st: lvState(l), s: levelStats(l, chs, res) }));
-  const mineL = lvs.filter(x => x.st === 'open' && unlockedSet().includes(x.l)), cur = level();
-  const card = x => {
-    const { l, st, s } = x, has = s.cs.length;
-    return `<div class="kd-lv ${st}${l === cur ? ' cur' : ''}"><div class="h"><span class="gr-lv ${l}">${l}</span><b>${esc(lvName(l))}</b>${st !== 'open' ? `<span class="lk">${icn(st === 'pending' ? 'hourglass' : 'lock')}</span>` : l === cur ? `<span class="tag">${T('my course', 'mein Kurs')}</span>` : ''}</div>
-      ${has ? `<p class="m">${s.voc ? s.voc + ' ' + T('vocabulary topics', 'Wortschatz-Themen') : ''}${s.voc && s.gram ? ' · ' : ''}${s.gram ? s.gram + ' ' + T('grammar chapters', 'Grammatik-Kapitel') : ''}</p>` : `<p class="m">${T('Topics for this level are being written.', 'Die Themen für dieses Niveau sind in Arbeit.')}</p>`}
-      ${st === 'open' && has ? `<div class="kd-bar"><i style="width:${pct(s.tried, s.cs.length)}%"></i></div><p class="m">${T(`${s.tried} of ${s.cs.length} practised · ${s.passed} exercises passed`, `${s.tried} von ${s.cs.length} geübt · ${s.passed} Übungen bestanden`)}${s.avg != null ? ` · Ø ${s.avg} %` : ''}</p>
-        <div class="row"><a class="btn sm primary" href="#/kurs/${l}">${T('Open course', 'Kurs öffnen')}</a>${s.nextV ? `<a class="btn sm" href="${chHash(s.nextV.n)}">${T('Vocabulary', 'Wortschatz')}: ${esc(s.nextV.title)}</a>` : ''}</div>`
-      : st === 'pending' ? `<p class="m">${T('Waiting for your teacher to unlock it.', 'Wartet auf Freischaltung durch deine Lehrkraft.')}</p>`
-      : st === 'locked' ? `<div class="row"><button class="btn sm" onclick="KONTO.lockSheet('${l}')">${icn(P.org_id ? 'hand' : 'lock-open')} ${P.org_id ? T('Ask my teacher', 'Lehrkraft fragen') : T('Enroll', 'Einschreiben')}</button></div>` : ''}</div>`;
-  };
+  if (!current()) return;
+  if (!window.GRAM?.journey || !window.LearnerJourney) {
+    return page('', `<p class="sub">${T('Your course could not load.', 'Dein Kurs konnte nicht geladen werden.')}</p>
+      <button class="btn" onclick="KONTO.refresh()">${T('Retry','Erneut versuchen')}</button> <a href="#/settings">${T('Settings','Einstellungen')}</a>`);
+  }
+  const [res, place, tasks] = await Promise.all([
+    GRAM.results().catch(() => []), GRAM.journey.place().catch(() => null),
+    P.org_id ? q('/rest/v1/assignments?select=*&order=due_at.asc.nullslast').catch(() => []) : []
+  ]);
+  if (!current()) return;
   const b = bestMap(res.map(r => ({ uid: 'me', ch: r.ch, ex: r.ex, score: r.score, total: r.total }))), pm = passMark();
-  const taskRows = tasks.map(t => { const need = t.pass_mark || pm, its = taskItems(t), done = doneTask(b, 'me', t, need), ok = its.length && done === its.length, late = !ok && t.due_at && new Date(t.due_at) < new Date();
+  const taskRows = (tasks || []).map(t => { const need = t.pass_mark || pm, its = taskItems(t), done = doneTask(b, 'me', t, need), ok = its.length && done === its.length, late = !ok && t.due_at && new Date(t.due_at) < new Date();
     return `<li class="${ok ? 'ok' : late ? 'late' : ''}"><span class="ic">${icn(ok ? 'circle-check' : late ? 'alarm-clock' : 'clipboard-list')}</span><span><b>${esc(t.title)}</b><small>${its.map(it => `<a href="${chHash(it.ch)}">${esc(chTitle(it.ch))}</a>`).join(' · ')}</small></span><span class="d">${ok ? T('done', 'erledigt') : (t.due_at ? T('due ', 'bis ') + dt(t.due_at) : '') + ` · ${done}/${its.length}`}</span></li>`; }).join('');
-  const open = mineL.length ? mineL : lvs.filter(x => x.st === 'open' && x.s.cs.length);
-  const rest = lvs.filter(x => !open.includes(x));
-  const liv = cur === 'A1' && window.GRAM?.livCard ? GRAM.livCard() : '';   // the one chapter to start or go on with
-  page('', `${hero(ORG, `${ORG ? `<p class="kd-eye">${esc(ORG.org_type || (ORG.kind === 'school' ? T('Your school', 'Deine Schule') : T('Your teacher', 'Deine Lehrkraft')))}${ORG.class ? ' · ' + esc(ORG.class.name) : ''}</p><h1>${esc(ORG.name)}</h1>` : `<p class="kd-eye">${T('Welcome back', 'Willkommen zurück')}</p>`}
-      <p class="kd-hi">${name ? T(`Hello ${name}!`, `Hallo ${name}!`) : T('Hello!', 'Hallo!')} ${cur ? T(`You are learning German at level ${cur}.`, `Du lernst Deutsch auf Niveau ${cur}.`) : P.org_id ? T('Your teacher will unlock your level soon.', 'Deine Lehrkraft schaltet dein Niveau bald frei.') : T('Choose a level to start your course.', 'Wähle ein Niveau, um mit deinem Kurs zu beginnen.')}</p>
-      ${ORG && ORG.welcome ? `<p class="kd-wel">${esc(ORG.welcome)}</p>` : ''}
-      <div class="row">${liv ? '' : cur ? `<a class="btn kd-cta" href="#/kurs/${cur}">${icn('play')} ${T('Go to my course', 'Zu meinem Kurs')}</a>` : !P.org_id ? `<button class="btn kd-cta" onclick="KONTO.askLevel()">${T('Choose my level', 'Niveau wählen')}</button>` : ''}${ORG ? `<a class="btn kd-ghost" href="#/schule/${ORG.id}">${icn('school')} ${ORG.kind === 'school' ? T('School page', 'Schulseite') : T('Teacher page', 'Seite der Lehrkraft')}</a>` : ''}</div>`)}
-    ${liv ? `${liv}<p class="kd-all"><a href="#/kurs/A1">${T('All 30 chapters', 'Alle 30 Kapitel')} ${icn('arrow-right')}</a></p>` : ''}
+  const extra = `
+    ${ORG ? `<p class="row"><a class="btn sm" href="#/schule/${esc(ORG.id)}">${icn('school')} ${esc(ORG.name)}</a>
+      <a class="btn sm" href="#/aufgaben">${T('Assignments','Aufgaben')}</a></p>${ORG.welcome ? `<p>${esc(ORG.welcome)}</p>` : ''}` : ''}
     ${ORG?.class?.term_name?`<section class="kd-card learner-term"><span class="play-eyebrow">${esc(ORG.class.term_name)}</span><h2>${esc(ORG.class.name)}</h2><p>${dt(ORG.class.starts_on)} – ${dt(ORG.class.ends_on)}</p><p>${esc(ORG.class.schedule||'')}</p>${ORG.class.meeting_details?`<details><summary>${T('Joining details','Teilnahmeinformationen')}</summary><p style="white-space:pre-line">${esc(ORG.class.meeting_details)}</p></details>`:''}</section>`:''}
     ${P.requested_role ? `<p class="kd-note">${icn('hourglass')} ${T('Confirm your email to open your teaching space. It opens by itself as soon as you have confirmed.','Bestätigen Sie Ihre E-Mail, um Ihren Unterrichtsbereich zu öffnen. Er öffnet sich von selbst, sobald Sie bestätigt haben.')}</p>` : ''}
-    ${!res.length ? '' : kpis([['flame', streak, T('day streak', 'Tage am Stück')], ['dumbbell', week, T('exercises this week', 'Übungen diese Woche')], ['history', lastR ? ago(lastR.at) : '–', T('last practice', 'zuletzt geübt'), lastR ? chTitle(lastR.ch) : ''], ['trophy', Object.values(b).filter(v => v * 100 >= pm).length, T('exercises passed', 'Übungen bestanden'), T(`from ${pm} %`, `ab ${pm} %`)]])}
-    ${tasks.length ? `<h2 class="kd-h">${icn('clipboard-list')} ${T('Assignments', 'Aufgaben')}</h2><ul class="kd-tasks">${taskRows}</ul>` : ''}
-    <h2 class="kd-h">${icn('graduation-cap')} ${T('My courses', 'Meine Kurse')}</h2><div class="kd-lvs">${open.map(card).join('') || `<p class="sub">${T('No level unlocked yet.', 'Noch kein Niveau freigeschaltet.')}</p>`}</div>
-    ${rest.length ? `<details class="dashboard-extra"><summary>${T('Explore more levels', 'Weitere Niveaus entdecken')}</summary><div class="kd-lvs">${rest.map(card).join('')}</div></details>` : ''}
-    <h2 class="kd-h">${icn('sparkles')} ${T('Tools', 'Werkzeuge')}</h2>
-    <div class="kd-tools"><a href="#/">${icn('search')}<b>${T('Dictionary', 'Wörterbuch')}</b><small>${T('look up any word', 'jedes Wort nachschlagen')}</small></a><a href="#/decks">${icn('layers')}<b>${T('Flashcards', 'Lernkarten')}</b><small>${T('review your words', 'Wörter wiederholen')}</small></a>
-      <a href="#/play">${icn('gamepad-2')}<b>${T('Games', 'Spiele')}</b><small>${T('quiz for your level', 'Quiz für dein Niveau')}</small></a><a href="#/settings">${icn('settings')}<b>${T('Settings', 'Einstellungen')}</b><small>${T('name, language, levels', 'Name, Sprache, Niveaus')}</small></a></div>`, 'kd');
-  showPlace('.kd-hero');
+    ${tasks?.length ? `<h2 class="kd-h">${icn('clipboard-list')} ${T('Assignments', 'Aufgaben')}</h2><ul class="kd-tasks">${taskRows}</ul>` : ''}
+`;
+  if (!page('', `<div id="learner-journey"></div>${extra.trim() ? `<div class="learner-school kd">${extra}</div>` : ''}`, 'learner-home')) return;
+  const host = $('learner-journey');
+  if (!host) return;
+  window.LearnerJourney.mount(host, {
+    user, profile, org: ORG, chapters: CHS(), results: res, place, arg,
+    levels: LV, level: LV.includes(arg.split('/')[0]) ? arg.split('/')[0] : level(), lvName, T, esc,
+    async choose(l) {
+      if (location.hash !== route || me()?.id !== user || P?.user_id !== user || P.role !== 'learner' || !LV.includes(l)) return;
+      if (P.org_id && !canOpen(l)) return lockSheet(l);
+      if (P.org_id && !unlockedSet().includes(l)) {
+        location.hash = '#/kurs/' + l;
+        return;
+      }
+      const patch = { level: l };
+      if (!P.org_id && !unlockedSet().includes(l)) patch.unlocked = lvSort([...unlockedSet(),l]);
+      if (await saveProfile(patch) && route === location.hash && user === me()?.id) {
+        if (location.hash === '#/start') refreshView(); else location.hash = '#/start';
+      }
+    }
+  });
 }
 /* one level: all its topics and chapters */
 async function viewCourse(arg) {
   if (!me()) return need();
-  busy(); await ready(); await ensureGram();
+  busy(); await ready();
+  if (P?.role === 'learner') return viewLearner(arg);
+  await ensureGram();
   const l = LV.includes(arg) ? arg : level() || 'A1', st = lvState(l), chs = CHS().filter(c => c.level === l);
   let res = []; try { res = window.GRAM && GRAM.results ? await GRAM.results() : []; } catch (e) {}
   const b = bestMap(res.map(r => ({ uid: 'me', ch: r.ch, ex: r.ex, score: r.score, total: r.total }))), pm = passMark() / 100;
@@ -1242,7 +1240,7 @@ async function viewStart(arg) {
   if (OFF || !P) return page(T('Home', 'Start'), `<p class="sub">${T('Your account could not be loaded.', 'Dein Konto konnte nicht geladen werden.')}</p>${retryProfile()}<p><a class="btn" href="#/">${T('Dictionary', 'Wörterbuch')}</a></p>`);
   if (P.role === 'founder' && !arg) return viewAdmin();
   if (isStaff()) return viewStaff(arg);
-  return viewLearner();
+  return viewLearner(arg);
 }
 function view(p, arg) {
   CUR = p;
