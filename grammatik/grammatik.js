@@ -2345,7 +2345,7 @@ function livWay(n) {
       return {number:w.from,scene:w.scene,place:gNo(id),done:!!livState(id)?.steps?.done?.[w.scene-1]}; })
   };
 }
-const livPage = n => 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=14' : 'verbs.html?v=10');
+const livPage = n => 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=14' : 'verbs.html?v=11');
 const livAudio = n => n===1 ? filmAudio(livFilm) : filmAudio(n,'a1');
 // While the lesson itself is fetched and checked, the player's public files and the recordings list are already on their way.
 function warmLesson(n) {
@@ -2354,7 +2354,7 @@ function warmLesson(n) {
   const page = new URL(livPage(n), document.baseURI);
   fetch(page).then(r => r.ok ? r.text() : '').then(html => {
     for (const [, file] of html.matchAll(/<(?:script|link)[^>]+(?:src|href)="([^"]+)"/g)) fetch(new URL(file, page)).catch(()=>{});
-    if (n!==1) fetch(new URL('schritte/' + fileNo(n) + '.js?v=2', page)).catch(()=>{});
+    if (n!==1) for (const no of new Set([fileNo(n), ...livWay(n).back.map(b => b.number)])) fetch(new URL('schritte/' + no + '.js?v=2', page)).catch(()=>{});
   }).catch(()=>{});
 }
 async function openLiv(n=1) {

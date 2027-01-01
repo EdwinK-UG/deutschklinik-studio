@@ -107,7 +107,11 @@ window.startLiv = async opts => {
     try { await import('./readings/'+chapter+'.js?v=1'); }
     catch { console.warn('Reading activities unavailable for chapter',chapter); }
   }
-  await Promise.all([chapter,...(host.back||[]).map(b=>b.number)].map(n=>window.LivStep?.load(n)));
+  // The chapter needs its own steps. A scene that comes back from another chapter may be late: it joins when it is here.
+  const guests=Promise.all((host.back||[]).map(b=>window.LivStep?.load(b.number)));
+  let waiting=!!host.back?.length;
+  await window.LivStep?.load(chapter);
+  await Promise.race([guests.then(()=>{waiting=false}),new Promise(done=>setTimeout(done,2000))]);
   if (chapter===2) stageKitchen(film);
   clips=unit?lessonSequence(unit, chapter, film, lines):sequence();
   const select=$('chapters');
@@ -124,6 +128,7 @@ window.startLiv = async opts => {
   }
   window.LivPlace=place;
   render();
+  if(waiting)guests.then(()=>window.LivStep?.joined());
   // Liv's live voice (live-call.mjs), for people who may use it. The lesson never waits for it.
   tutor=null;
   LivTutor.voice(host,{

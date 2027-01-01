@@ -321,3 +321,22 @@ test("the live voice is only for the owner and people with a code, in every chap
   assert.equal(mine.livUrl,online.livUrl);assert.equal(mine.open,false);
   assert.equal((await ask(online,null,'?liv=call')).open,true);
 });
+
+test("a late scene from another chapter never holds a chapter back, and joins when it arrives",async()=>{
+  const ctx=player();let arrive,mounted=0,joined=0;
+  const late=new Promise(done=>arrive=done);
+  vm.runInContext(fs.readFileSync('grammatik/a1/catalog.js','utf8').replace('export const','const')+'\n'+fs.readFileSync('grammatik/mit-liv/units.js','utf8'),ctx);
+  const n=10,unit=vm.runInContext('LIV_UNITS['+n+']',ctx),shelf=vm.runInContext('Object.values(A1_FILMS).find(f=>f.chapter==='+n+')',ctx);
+  const ids=[unit.opening,...unit.clips.map(c=>c[2]),unit.closing].flatMap(s=>s.split(' ')),tag='a1-k15-en-long';
+  const film={appChapter:n,world:unit.world,acts:[{beats:[[{place:'stage'}],...ids.map(id=>[{say:{id}}])]}],start:{title:'Test'},
+    practice:Array.from({length:shelf.rounds},()=>({kind:'type'}))};
+  const LivStep={has:()=>true,load:no=>no===7?late:Promise.resolve(true),leave(){},mount(){mounted++},joined(){joined++}};
+  const quiet=new Proxy({},{get:()=>()=>''});
+  Object.assign(ctx,{parent:{},console:{warn(){}},setTimeout:f=>setTimeout(f,0),clearTimeout,LivStep,LivReader:quiet,LivHelp:quiet});
+  Object.assign(ctx.window,{LivStep,LivReader:quiet,LivStories:{}});
+  await ctx.window.startLiv({lessonId:15,lesson:{examples:[],exercises:[],speak:{items:[]}},state:null,chapters:[{number:n,place:8,title:'x'}],
+    back:[{number:7,scene:6,place:10}],cues:Object.fromEntries([[tag+'|data|-',{say:JSON.stringify(film)}],...ids.map(id=>[tag+'|'+id,{url:'x',seconds:1}])])});
+  assert.equal(mounted,1);assert.equal(joined,0);
+  arrive(true);await new Promise(r=>setTimeout(r,5));
+  assert.equal(joined,1);
+});
