@@ -92,7 +92,7 @@ const plain=s=>String(s||'').replace(/\{\w+:([^}]*)\}/g,'$1').replace(/<[^>]*>/g
 function lessonContext(c,scenes,index,step,sentences=()=>[]) {
   const title='C1 · '+plain(c.title), scene=scenes[index], summary=plain(c.intro).slice(0,340);
   const rule=scene.rule||summary||scene.title, task=step?.title?plain(step.title).slice(0,55):'';
-  const doing={watch:'Der Lernende sieht den Film dazu.',keep:'Der Lernende liest die Regel.',say:'Der Lernende hört und spricht einen Satz nach.',end:'Das Kapitel ist zu Ende.'}[step?.kind];
+  const doing=step?.solved?'Der Lernende hat die Übung gerade gelöst.':{watch:'Der Lernende sieht den Film dazu.',keep:'Der Lernende liest die Regel.',say:'Der Lernende hört und spricht einen Satz nach.',end:'Das Kapitel ist zu Ende.'}[step?.kind];
   const focus=('C1 · '+scene.title+' · '+(doing??(task?'Übung „'+task+'“. ':'Der Lernende löst eine Übung. ')+'Gib nur einen Hinweis mit einem neuen Beispiel.')+' '+title).slice(0,229);
   const clips=scenes.map((s,i)=>{
     const said=s.question?sentences(i):[], keep={kind:'keep',rule:s.rule||(i?s.title:summary||s.title),rows:said.length?said.map(x=>[x.de]):[[s.title]]};
@@ -125,11 +125,12 @@ function attachTutor({root,signal,config,pause,secret,notice,context,here,failTe
     leaks:text=>{const s=secret();return s?window.LivGuard?.leaks(text,s)??false:false;}
   };
   async function connect(){
-    const [voice,service]=await Promise.all([config(), import('../mit-liv/live-call.mjs?v=17')]);
+    const [voice,service]=await Promise.all([config(), import('../mit-liv/live-call.mjs?v=18')]);
     if(signal.aborted)return;
     if(!voice)throw Error('Voice unavailable');
     panel=service.install(voice,{root,title:context().title,signal,notice,pause,garden:loadGarden,tutor,
-      example:()=>context().focus, boards:()=>({chapter:context().n,steps:context().steps})});
+      // An open exercise is described by live-call.mjs itself (screenOf), from what here() says about it.
+      example:()=>{const x=here().exercise;return x&&!x.solved?'':context().focus;}, boards:()=>({chapter:context().n,level:'C1',steps:context().steps})});
     panel.show();
   }
   trigger.onclick=()=>{
@@ -425,11 +426,11 @@ function mount(o) {
 
   tutor=attachTutor({root,signal,config:o.voice,notice,pause:()=>player?.pause(),secret:()=>open&&!open.solved?secret:null,
     failText:T('Liv can’t connect right now. Try again in a moment, or go on with the lesson.','Liv ist gerade nicht erreichbar. Versuch es gleich noch einmal oder lerne weiter.'),
-    context(){const step=steps[i][j];return {n:c.n,...lessonContext(c,scenes,i,{kind:step.kind,title:step.kind==='task'?exs.find(x=>x.id===step.id).title:''},sentences)};},
+    context(){const step=steps[i][j];return {n:c.n,...lessonContext(c,scenes,i,{kind:step.kind,solved:!!open?.solved,title:step.kind==='task'?exs.find(x=>x.id===step.id).title:''},sentences)};},
     here(){
       const step=steps[i][j], x=step.kind==='say'?story?.sentence(step.span):null;
       const h=open&&HOW[open.kind]?.[en?'en':'de'];
-      return {chapter:c.n,scene:scenes[i].title,step:step.kind,german:x?.de||'',english:x?.en||'',
+      return {level:'C1',chapter:c.n,scene:scenes[i].title,step:step.kind,german:x?.de||'',english:x?.en||'',
         ...(open&&{exercise:{kind:open.kind,task:open.task,choices:open.choices,solved:open.solved,example:h&&{german:HOW[open.kind].out,english:h[0]}}})};
     }});
   show(...place(o.anchor),true);
