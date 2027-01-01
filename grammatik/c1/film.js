@@ -13,6 +13,10 @@
 const GUIDED = `html.guided,html.guided body{background:transparent;margin:0}
 html.guided #app{max-width:none}html.guided #stage{border-radius:0}
 html.guided :is(#try,#prev,#next,#dots,#score,#start h2,#start p,#load,#goTry,#meta){display:none!important}
+html.guided #panel{visibility:visible!important}
+#clip-track{display:flex;align-items:center;gap:12px;color:var(--mut);font:600 13px system-ui;font-variant-numeric:tabular-nums}
+#clip-track input{min-width:0;flex:1;cursor:pointer;accent-color:#207659;margin:0;height:32px}
+#clip-track output{min-width:4ch;text-align:end}
 html.guided #start{background:none}html.guided #start .box{background:none;box-shadow:none;padding:0;border:0}
 html.guided #goWatch{border:0;border-radius:30px;min-height:48px;padding:0 24px;font-size:16px;font-weight:650;background:#204b3e;color:#fff;box-shadow:0 3px 14px #0004;cursor:pointer}
 html.guided:is(.bare,.poster) #cap{visibility:hidden!important}
@@ -29,7 +33,7 @@ function scenePlayer(win, sound, done, texts) {
   const hush = () => { voice.pause(); end?.(false); };
   // in a still picture only the one who speaks moves
   const talk = a => { for (const x of Object.values(A)) if (x.r) { B.setB(x, 'talking', x === a); if (S.paused) x === a ? x.r.play() : setTimeout(() => { if (S.paused && !x.talks) x.r.pause(); }, 350); x.talks = x === a; } };
-  const calm = () => { turn++; hush(); B.abortAll(); S.muted = false; talk(null); };
+  const calm = () => { turn++; hush(); B.abortAll(); talk(null); };
   const quiet = steps => (steps || []).filter(s => !('say' in s) && !('wait' in s && s.wait > 1.5));
   const clear = () => { for (const h of B.resetHooks) h('scene'); };
   const safe = async f => { try { await f(); } catch (e) { if (!(e instanceof B.Abort)) console.warn('scene', e); } };
@@ -53,19 +57,86 @@ function scenePlayer(win, sound, done, texts) {
   // the picture of a moment: the section runs silently and fast until then, and stops
   let shown = '';
   async function moment(where) {
-    const name = win.innerWidth + '/' + k + JSON.stringify(where); if (shown === name) return;
+    const name = win.innerWidth + '/' + k + JSON.stringify(where); if (shown === name) return true;
     calm(); shown = ''; const me = turn; S.scenes = [all[k]]; S.scene = 0; S.onEnd = null;
     B.watch(0, { part: 'watch', index: 1, take: 1, ...where });
     const late = Date.now() + 15000; while (me === turn && S.feedbackSeeking && Date.now() < late) await wait(50);
-    if (me === turn) { shown = name; if (!S.paused) B.setPaused(true); }
+    if (me !== turn) return false;
+    if (S.feedbackSeeking) { B.abortAll(); return false; }
+    shown = name; if (!S.paused) B.setPaused(true);
+    return true;
   }
+  // The stage is animated live. Its clock includes pauses for downloading voices.
+  // Anchor the slider to the recorded lines (including repeated takes), as in a feedback jump.
+  const track = win.document.createElement('div');
+  track.id = 'clip-track';
+  track.innerHTML = '<input type="range" min="0" max="1000" value="0"><output aria-live="off">0%</output>';
+  const slider = track.firstChild, label = track.lastChild, play = B.$('play');
+  slider.setAttribute('aria-label', texts.seek);
+  B.$('panel').prepend(track);
+  let cues = [], total = 0, dragging = false, seeking = false, resume = false;
+  function progress(fraction) {
+    const value = Math.round(fraction * 1000);
+    if (value !== slider.valueAsNumber) slider.value = value;
+    const percent = Math.round(value / 10) + '%';
+    if (label.textContent !== percent || !slider.hasAttribute('aria-valuetext')) {
+      label.textContent = percent; slider.setAttribute('aria-valuetext', percent);
+    }
+  }
+  function timeline(i) {
+    const takes = new Map();
+    total = 0; cues = []; dragging = seeking = resume = false; play.disabled = false;
+    for (const step of S.lines.acts[i].beats.flat()) {
+      const line = step.say ?? step.line, id = typeof line === 'string' ? line : line?.id;
+      const l = S.lines.lines[id]; if (!l) continue;
+      const take = (takes.get(id) || 0) + 1; takes.set(id, take);
+      const length = Number(l.seconds || sound(id)?.seconds) || Math.max(1.2, l.text.length * .068 + .5);
+      cues.push({ id, take, start: total, length }); total += length;
+    }
+    track.style.display = total ? '' : 'none'; progress(0);
+  }
+  function ended() {
+    S.onEnd = null; progress(1); box.style.display = ''; B.$('goWatch').textContent = texts.again; done();
+  }
+  B.onFrame.push(() => {
+    if (!total || dragging || seeking || S.paused || S.mode !== 'watch' || S.feedbackSeeking || root.matches('.bare,.poster')) return;
+    const pos = B.feedbackPosition();
+    const line = pos?.cue && cues.find(c => c.id === pos.cue && c.take === pos.take);
+    if (line) progress((line.start + Math.min(line.length, pos.cueMs / 1000)) / total);
+  });
+  slider.oninput = () => { dragging = true; progress(slider.valueAsNumber / 1000); };
+  slider.onpointercancel = () => { dragging = false; };
+  slider.onchange = async () => {
+    dragging = false;
+    if (!total) return;
+    const dest = total * slider.valueAsNumber / 1000;
+    const line = cues.findLast(c => c.start <= dest);
+    if (!seeking) resume = S.mode === 'watch' && !S.paused && !root.classList.contains('poster');
+    seeking = true; play.disabled = true; label.textContent = texts.seeking;
+    root.classList.remove('poster'); box.style.display = 'none'; shown = '';
+    const offset = Math.max(0, Math.min(dest - line.start, line.length - .05));
+    const pending = moment({ cue: line.id, take: line.take, cueMs: Math.round(1000 * offset) });
+    const me = turn;
+    const reached = await pending;
+    if (me !== turn) return;
+    seeking = false; play.disabled = false;
+    if (!reached) { await player.part(k); return; }
+    shown = ''; S.onEnd = ended; progress(dest / total);
+    if (resume) play.click();
+  };
   const player = {
     bare(on) { root.classList.toggle('bare', on); },
-    async part(i) { k = i; await moment({ ms: 3200 }); /* everyone is on stage by then */ root.classList.add('poster'); box.hidden = false; box.style.display = ''; },
+    async part(i) {
+      k = i; timeline(i); B.$('goWatch').textContent = texts.play;
+      const pending = moment({ ms: 3200 }); // everyone is on stage by then
+      const me = turn; await pending;
+      if (me !== turn) return;
+      root.classList.add('poster'); box.hidden = false; box.style.display = '';
+    },
     ahead() {},
     play() {
       calm(); shown = ''; root.classList.remove('bare', 'poster'); box.style.display = 'none'; S.scenes = [all[k]]; S.scene = 0;
-      S.onEnd = () => { S.onEnd = null; box.style.display = ''; B.$('goWatch').textContent = texts.again; done(); };
+      progress(0); S.onEnd = ended;
       B.watch(0);
     },
     still([id, , to]) { box.style.display = 'none'; const s = Number(sound(id)?.seconds) || 0; return moment({ cue: id, cueMs: Math.round(1000 * Math.max(0.1, (to || s || 1) - 0.12)) }); },
@@ -96,7 +167,12 @@ function scenePlayer(win, sound, done, texts) {
     },
     again() { hush(); turn++; bubble.hide(); },
     // on its silent way to a picture the scene goes on: it stops there by itself
-    pause() { hush(); if (S.mode === 'watch' && !S.paused && !S.feedbackSeeking) B.setPaused(true); }
+    pause() { resume = false; hush(); if (S.mode === 'watch' && !S.paused && !S.feedbackSeeking) B.setPaused(true); }
+  };
+  const toggle = play.onclick;
+  play.onclick = () => {
+    if (root.classList.contains('poster') || S.mode === 'idle') player.play();
+    else toggle.call(play);
   };
   B.$('goWatch').onclick = () => player.play();
   return player;
@@ -134,7 +210,7 @@ function open(o) {
   const size = bare => {
     if (!scene) return;
     const room = o.holder.clientWidth, w = bare ? Math.max(room, Math.min(innerWidth, 420)) : room, k = room / w, pic = w < 520 ? w * 0.72 : w * 9 / 16;
-    const h = Math.round(pic + (bare ? 0 : w < 520 ? 150 : 118)), small = k < 1;
+    const h = Math.round(pic + (bare ? 0 : w < 520 ? 189 : 157)), small = k < 1;
     Object.assign(frame.style, { height: h + 'px', width: small ? w + 'px' : '', transform: small ? `scale(${k})` : '', transformOrigin: small ? '0 0' : '' });
     o.holder.style.height = small ? Math.round(h * k) + 'px' : '';
   };

@@ -1859,12 +1859,12 @@ function sceneFrameMessages(n, f, onClose, fitHeight) {   // the protocol of a s
 /* ---------- the opening film: a short video before the hero scene, or alone before the chapter ---------- */
 const openingOf = c => (!c.vocab && WERKSTATT[c.n]?.opening) || null;
 const partHead = (no, label, title, text) => `<div class="gr-parthead">${no ? `<span class="gr-partno" aria-hidden="true">${no}</span>` : ''}<div><p class="gr-eyebrow">${U(label)}</p><h2>${U(title)}</h2><p>${U(text)}</p></div></div>`;
-const openingHTML = c => { const o = openingOf(c); return !o ? '' : `<section class="gr-open" data-opening="${c.n}" aria-label="${H(U(o.title))}">${partHead(o.next ? 1 : 0, 'Zuerst ansehen', o.title, o.text)}
+const openingHTML = (c, guided=false) => { const o = openingOf(c); return !o ? '' : `<section class="gr-open" data-opening="${c.n}" aria-label="${H(U(o.title))}">${guided ? '' : partHead(o.next ? 1 : 0, 'Zuerst ansehen', o.title, o.text)}
     <div class="gr-open-screen"><video tabindex="0" playsinline webkit-playsinline preload="none" poster="${o.poster}" controlslist="nodownload" aria-label="${H(U(o.title))}"></video>
       <p class="gr-open-cap" lang="de" aria-hidden="true"></p>
-      <button type="button" class="gr-open-play" data-open-play><span class="gr-open-disc">${icn('play')}</span><span class="gr-open-label">${U('Film ansehen')} · ${o.seconds} s</span></button>
-      <div class="gr-open-end" hidden><button type="button" class="btn primary" data-open-next>${icn('arrow-down')} ${U(o.next ? 'Weiter zur Animation' : 'Weiter zum Kapitel')}</button><button type="button" class="btn" data-open-again>${icn('rotate-ccw')} ${U('Noch einmal')}</button></div></div>
-    </section>${o.next ? `
+      <button type="button" class="gr-open-play" data-open-play><span class="gr-open-disc">${icn('play')}</span><span class="gr-open-label">${guided && en() ? 'Watch short film' : U('Film ansehen')} · ${o.seconds} s</span></button>
+      <div class="gr-open-end" hidden><button type="button" class="btn primary" data-open-next>${icn(guided?'arrow-right':'arrow-down')} ${guided && en() ? 'Go to animation' : U(guided || o.next ? 'Weiter zur Animation' : 'Weiter zum Kapitel')}</button><button type="button" class="btn" data-open-again>${icn('rotate-ccw')} ${guided && en() ? 'Replay' : U('Noch einmal')}</button></div></div>
+    </section>${o.next && !guided ? `
    ${partHead(2, 'Danach: Animation mit Übungen', o.next, o.nextText)}` : ''}`; };
 // The recording is fetched whole and played from memory: the private route serves signed links to sound clips, and a phone
 // needs either byte ranges with the right type or the whole file. It starts loading with the page (not when the reader
@@ -2697,6 +2697,14 @@ function guidedC1(c,v,anchor,hl) {
     home:window.KONTO?.level?.()===c.level?'#/start':'#/kurs/'+c.level,
     chapters:window.GRAM.chapters().filter(x=>x.level===c.level && !x.vocab && !x.ref && allowed(x.n)),
     film, voice:livVoice, audio:()=>filmAudio(n),
+    opening:openingOf(c) && {
+      title:U(openingOf(c).title), text:U(openingOf(c).text), html:openingHTML(c,true),
+      mount(host,next){
+        const off=mountOpening(c);
+        host.querySelector('[data-open-next]').onclick=next;
+        return off;
+      }
+    },
     ready(f){ frame=f; enter(); },
     enter(step){ if(step!==part){ part=step; enter(); } },
     passed(id){ const r=best(n,id); return !!r && r.score/r.total>=PASS; },
@@ -3786,6 +3794,7 @@ const VKIT = {
 };
 window.GRAM = {
   journey: {
+    opening(n) { const o=openingOf({n}); return o && U(o.title); },
     invalidate() { bestCache=null; },
     exercises(n) { return (LESSON_EXERCISES[n] || []).filter(row=>!(row[2]&2)).map(([id,title])=>({id,title})); },
     async place() { await pullPlace(); return place(); },
