@@ -51,6 +51,34 @@ test('Chapter 1 animates the correct roles on the spoken timeline',async()=>{
   assert.ok(times[4].at<3.8);
 });
 
+test('the newer Liv lights up every word at its own time, and points at whole German phrases',async()=>{
+  const {follow,lessonCue}=await import('../grammatik/mit-liv/live-class.mjs');
+  assert.equal(lessonCue(['wir','spielen','mit','dem','ball'],2,'team')[0],'team');
+  const words=['wir','spielen','mit','dem','ball'];
+  // Also where speech and writing cut a word differently.
+  const times=follow(words,{i:0,at:0},{text:'Wir spielen mit dem Ball.',words:[[100,1],[420,1],[900,1],[1150,1],[1400,1]]},1);
+  assert.deepEqual(times.map(w=>w.i),[0,1,2,3,4]);
+  assert.equal(times[0].at,1.1);
+  assert.ok(times.every(w=>w.lang==='de')&&times[4].at<3.8);
+  const place={i:0,at:0};
+  assert.deepEqual(follow(['a','derword'],place,{text:'a der word',words:[[0,0],[200,1],[500,0]]},0).map(w=>[w.i,w.lang]),[[0,'en'],[1,'de'],[1,'en']]);
+});
+test('the newer Liv gets the boards of the chapter and no solution of an exercise',async()=>{
+  const {lessonPack,packed}=await import('../grammatik/mit-liv/live-pack.mjs');
+  const fs=require('node:fs'),vm=require('node:vm'),window={};
+  vm.runInNewContext(fs.readFileSync('grammatik/mit-liv/schritte/2.js','utf8'),{window,LivSteps:window.LivSteps={},Object,Array});
+  const steps=window.LivSteps[2],pack=lessonPack({chapter:2,title:'Verbs',steps,film:null,lines:null,shows:()=>''}),sent=packed(pack);
+  assert.ok(pack.boards.size>10);
+  assert.equal(sent.chapter,2);
+  assert.ok(JSON.stringify(sent).length<60000);
+  for(const key of ['answer','solution','right'])assert.ok(!JSON.stringify(sent).includes('"'+key+'"'),key);
+});
+test('the page uses the newer Liv only when the voice service says so',()=>{
+  const code=require('node:fs').readFileSync('grammatik/mit-liv/live-call.mjs','utf8');
+  assert.match(code,/use\(state\.teacher==='class'\?'class':'earlier'\)/);
+  assert.match(code,/choice:\{'class\/1':'Liv'\}/);
+});
+
 test('a delayed packet inside a word cannot break the phrase into separate sounds',async()=>{
   const {collectPhrase,openingWait,schedule}=await import('../grammatik/mit-liv/live-audio.mjs');
   const first=collectPhrase(742),piece=new Int16Array(6000).fill(12);

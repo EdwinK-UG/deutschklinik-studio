@@ -426,6 +426,7 @@ const callDesk={
   pause(){pauseExamples();stopSequence();pauseMenu()},
   rig:()=>view==='first'&&$('field')&&live?live:null,gesture:()=>latest?.gesture||'nod',mode:()=>latest?.mode||'',
   film:()=>callScenes?.buildLesson(CLIPS,shots,frames,COURSE.lesson.examples),
+  boards:()=>({chapter:1,steps:window.LivSteps?.[1],...callFilm}),
   // the pages that tutor.js knows nothing about
   example(){
     if(['steps','reader','learn','play','practice','speaking','home'].includes(view))return '';
@@ -441,5 +442,5 @@ const callDesk={
     return [CLIPS[s.part]?.title,CLIPS[s.part]?.line].filter(Boolean).join(' · ')||callDesk.title;
   }
 };
-let callScenes=null;
-LivTutor.voice({voice:async()=>{const config=await journey.voice?.();if(config)callScenes=await import('./live-scenes.mjs?v=4');return config}},callDesk).then(panel=>{callPanel=panel});
+let callScenes=null,callFilm=null;
+LivTutor.voice({voice:async()=>{const config=await journey.voice?.();if(config)[callScenes,callFilm]=await Promise.all([import('./live-scenes.mjs?v=4'),Promise.race([Promise.resolve(journey.boards?.()).catch(()=>null),new Promise(r=>setTimeout(r,5000,null))])]);return config}},callDesk).then(panel=>{callPanel=panel});

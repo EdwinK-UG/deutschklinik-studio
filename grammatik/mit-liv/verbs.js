@@ -132,7 +132,7 @@ window.startLiv = async opts => {
   // Liv's live voice (live-call.mjs), for people who may use it. The lesson never waits for it.
   tutor=null;
   LivTutor.voice(host,{
-    root,notice,title:'Chapter '+place+' · '+(host.chapters.find(c=>c.number===chapter)?.title??film.start?.title??''),garden:loadGarden,
+    root,notice,title:'Chapter '+place+' · '+(host.chapters.find(c=>c.number===chapter)?.title??film.start?.title??''),garden:loadGarden,boards:()=>({chapter,steps:window.LivSteps?.[chapter],film,lines}),
     pause(){LivReader.pause();voice.pause();window.speechSynthesis?.cancel();if(player?.api?.S.mode==='watch')player.api.B.setPaused(true)}
   }).then(panel=>{tutor=panel;panel.refresh()});
 };
