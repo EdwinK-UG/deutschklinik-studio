@@ -10,6 +10,7 @@ const reasons={
   busy:'Liv is open on another device. Finish there first.',
   limit:'This session reached its time limit. The lesson is still free.',
   empty:'Your live minutes are used up for this month. The lesson is still free.',
+  today:'That was your time with Liv for today. Come back tomorrow. The lesson is still free.',
   restricted:'Live chat isn’t enabled for this account.',
   provider:'Liv could not reach OpenAI. Check the project key, model access and billing.',
   offline:'Live chat is offline. You can keep playing for free.',
@@ -139,7 +140,7 @@ export function conversation(host,api,cue,back){
   host.append(meter,sub,course,bar,form,more,controls);
   if(live?.comparison)host.append(choice,providerRow);
   host.append(disclaimer);
-  let alive=true,running=false,ready=false,muted=false,remaining=null,deadline=0,attempt=0;
+  let alive=true,running=false,ready=false,muted=false,remaining=null,per='month',deadline=0,attempt=0;
   let ducked,conn,ctx,volume,stream,source,proc,worklet=false,micPending=false,timer,abort;
   let pendingText=null,lastQuestion=-Infinity,thinking=false,epoch=0;
   let next=0,first=null,response=false,talking=false,caption='',nodes=[],activeIndex=-1;
@@ -163,7 +164,7 @@ export function conversation(host,api,cue,back){
     form.hidden=!ready||!!stream&&!wide;disclaimer.hidden=running||!live;
     mic.set(stream?'mic':'off',stream?'Mic on':'Mic off',stream?'Turn the microphone off':'Turn the microphone on');
     mic.setAttribute('aria-pressed',String(!!stream));
-    balance.textContent=remaining==null?'Free lesson':timeLeft(remaining)+' left this month';
+    balance.textContent=remaining==null?'Free lesson':timeLeft(remaining)+' left '+(per==='day'?'today':'this month');
   }
   choice.onchange=layout;
   provider.onchange=()=>{
@@ -354,6 +355,8 @@ export function conversation(host,api,cue,back){
       disableMic();if(early)throw Error(reason);note.textContent=reasons[reason];
     }finally{if(id===attempt){micPending=false;layout();}}
   }
+  // Some minutes a day, and an hour a month. The service says which of the two runs out first.
+  const usedUp=()=>per==='day'?reasons.today:reasons.empty;
   function stop(reason='ended',left){
     if(!running)return;
     ++attempt;abort?.abort();clearInterval(timer);
@@ -363,7 +366,7 @@ export function conversation(host,api,cue,back){
     const previous=ctx;
     cut(false);disableMic();ctx=null;volume=null;worklet=micPending=false;
     if(previous)setTimeout(()=>previous.close().catch(()=>{}),30);
-    input.value='';caption='';write(reasons[reason]||reasons.offline);note.textContent='Mic off';layout();
+    input.value='';caption='';write(reason==='limit'&&!remaining?usedUp():reasons[reason]||reasons.offline);note.textContent='Mic off';layout();
   }
   // What is left, as the service counts it. An introduction that plays from its recordings costs no minutes.
   const stay=d=>{if(Number.isFinite(d.remaining)){remaining=d.remaining;deadline=performance.now()+remaining}};
@@ -481,11 +484,12 @@ export function conversation(host,api,cue,back){
       if(!alive)return;
       if(Array.isArray(state.voices))state.voices.forEach((label,i)=>provider.add(new Option(label,String(i))));
       if(state.voices?.length)provider.remove(0);
-      if(state.voice==='azure'){company='Microsoft';tell();}
+      if(state.company){company=state.company;tell();}
+      else if(state.voice==='azure'){company='Microsoft';tell();}
       if(!state.voices?.length){
         const off=new Option('ElevenLabs · setup needed','');off.disabled=true;provider.add(off);
       }
-      remaining=state.remaining;note.textContent=state.busy?reasons.busy:remaining?'':reasons.empty;layout();
+      remaining=state.remaining;per=state.per||per;note.textContent=state.busy?reasons.busy:remaining?'':usedUp();layout();
     }).catch(e=>{if(alive){write(reasons[e.message]||reasons.offline);note.textContent='No minutes used.';}});
   }else{
     write('Live chat is offline.');note.textContent='You can keep learning for free.';disclaimer.hidden=true;
