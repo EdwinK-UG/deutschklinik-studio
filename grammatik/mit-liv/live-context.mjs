@@ -3,12 +3,24 @@
 const tidy=s=>String(s??'').replace(/\s+/g,' ').trim();
 const cut=(s,n)=>{s=tidy(s);return s.length>n?s.slice(0,n-1)+'…':s};
 const LIMIT=235;                                  // the call accepts this much about the screen
+// C1 tasks are whole sentences. Nothing of them may be cut off, least of all the gap, so their line may be longer.
+export const LONG=1200;
+// Two marks structure the line, so they cannot stand inside a sentence.
+const inside=s=>tidy(s).replace(/\s·\s/g,', ').replace(/\s\/\s/g,' oder ');
+function advanced({scene,exercise:x}){
+  // The choices come in alphabetical order: the lesson itself lists the right one, or the finished sentence, first.
+  const choices=[...new Set((x.choices||[]).map(inside).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'de'));
+  const task=inside(x.task),parts=['Exercise',/^(?:Choices|Task|Section|Example to use instead): /.test(task)?'„'+task+'“':task,choices.length&&'Choices: '+choices.join(' / '),
+    scene&&'Section: '+inside(scene),x.how&&'Task: '+inside(x.how)];
+  return cut(parts.filter(Boolean).join(' · '),LONG);
+}
 
 // One line about the screen. An open exercise comes with a made-up example that Liv may use instead of the answer.
 export function screenOf(here){
   if(!here)return '';
   const x=here.exercise;
   if(x&&!x.solved){
+    if(here.level==='C1')return advanced(here);
     const parts=['Exercise'+(here.scene?' in scene '+here.scene.n:''),cut(x.sentence||x.question||'',70),x.choices?.length&&'Choices: '+cut(x.choices.join(' / '),44),
       x.example&&'Example to use instead: '+cut(x.example.german,56),'Task: '+x.task];
     return cut(parts.filter(Boolean).join(' · '),LIMIT);

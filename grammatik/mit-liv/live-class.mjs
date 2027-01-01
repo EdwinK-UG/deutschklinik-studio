@@ -111,16 +111,18 @@ export function conversation(host,api,cue,back){
     if(ready)send({type:'pace',level:Number(speed.value)});
     if(playing.size||response)note.textContent='New pace from my next reply';
   };
+  // How much the service takes about the screen. A C1 exercise needs more room.
+  const room=api.room||235;
   let example='';
   let reply=0,events=[],wanted=[],place={i:0,at:0},hush=0,nudged=false;
   function explainView(keys,stop){
     if(!ready)return;
     if(stop)cut(true);
     const board=keys.length?'Visible board, left to right: '+keys.join(' + ')+'. ':'';
-    send({type:'focus',example:(board+example).slice(0,235)});
+    send({type:'focus',example:(board+example).slice(0,room)});
   }
   function focusOn(value){
-    const next=(value||api.title||'A1').slice(0,235);
+    const next=(value||api.title||'A1').slice(0,room);
     if(next===example)return;
     example=next;
     // What Liv said before may hold the answer of an exercise that has just opened, so it leaves the screen.
@@ -402,7 +404,7 @@ export function conversation(host,api,cue,back){
       case 'caption':if(response){
         caption+=d.text;
         // Liv may explain an open exercise, never solve it. The text arrives before its sound.
-        if(api.leaks?.(caption)){cut(true);write('I won’t give that one away. Let’s look at one like it.');api.rescue?.(reply);idle();break;}
+        if(api.leaks?.(caption)){cut(true);write(api.held||'I won’t give that one away. Let’s look at one like it.');api.rescue?.(reply);idle();break;}
         write(caption,true);
       }break;
       case 'phrase':if(response){playOpening();phrase=d;collect=collectPhrase(d.ms);}break;
