@@ -3,7 +3,7 @@
 export async function directTransport(account,base){
   const service=new URL(base);
   let id='',door='',socket,watch;
-  // confirm is 'adult' or 'parent', once, after the notice in live-call.mjs
+  // confirm is 'adult' or 'parent', once, after the notice in live-call.mjs. 'none' takes it back.
   async function access(start,signal,confirm){
     const limit=AbortSignal.timeout(9000),token=await account.token().catch(()=>null);
     if(!token)throw Error('signin');
@@ -13,7 +13,7 @@ export async function directTransport(account,base){
         headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},signal:signal?AbortSignal.any([signal,limit]):limit});
       body=await answer.json();
     }catch{throw Error('offline')}
-    if(!answer.ok||body.error)throw Object.assign(Error(body.error||'offline'),{parents:body.parents===true});
+    if(!answer.ok||body.error)throw Object.assign(Error(body.error||'offline'),{from:Number.isInteger(body.from)?body.from:18});
     id=body.id;door=body.door||'';
     return body;
   }
