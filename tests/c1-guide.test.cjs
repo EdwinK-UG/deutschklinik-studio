@@ -30,6 +30,8 @@ test('C1 chapters cover every graded catalog item once and each concept has a ru
       assert.equal(parts.length,4,s.question);
       assert.notEqual(parts[1],parts[2]);
       assert.ok(s.hint.length>20);
+      assert.ok(s.example?.length>8 && !s.example.includes('___'),n+' '+s.title);
+      assert.notEqual(s.example,parts[0]+parts[1]+parts[3]);
       assert.ok(s.rule.length>30&&s.rule.length<150,n+' '+s.title);
       checks++;
     }
@@ -47,7 +49,7 @@ test('every C1 concept is watched, remembered, said and practised, and every fil
     assert.deepEqual(steps.flat().filter(s=>s.kind==='task').map(s=>s.id).sort(),C1Concepts[n].flatMap(x=>x[2]).sort());
     scenes.forEach((s,i)=>{
       const kinds=steps[i].map(x=>x.kind);
-      if(s.last){assert.ok(!kinds.includes('watch'),'the last section only announces the game');assert.equal(kinds.at(-1),'end');return;}
+      if(s.last){assert.equal(kinds[0],'watch','the closing clip can also be selected');assert.equal(kinds.at(-1),'end');return;}
       assert.equal(kinds[0],'watch');
       if(!s.question){assert.deepEqual(kinds,['watch']);return;}
       assert.equal(kinds[1],'keep');assert.ok(kinds.includes('ask'));if(!kinds.includes('say'))silent++;
@@ -129,4 +131,42 @@ test('leaving the address inside a chapter keeps the lesson open; other addresse
   const page=read('grammatik.js');
   assert.match(page,/lessonFilm\.go\(step\)/);
   assert.match(read('c1/guide.js'),/learn\(\?:-\[\\w-\]\{1,40\}\)\?\$/);
+});
+
+test('the opening adds a separate step without renumbering animation sections',()=>{
+  for(const n of [401,407,408,410,412,415,439,482]){
+    const scenes=sequence(n,[],true), steps=plain(plan(n,scenes,true));
+    assert.deepEqual(steps[0],[{kind:'intro'},{kind:'watch'}]);
+    assert.deepEqual(steps.slice(1),plain(plan(n,scenes)).slice(1));
+  }
+});
+
+test('auch help uses the actual contrast, with a different sentence and no solution in the example',()=>{
+  const {exampleFor}=window.C1Guide;
+  window.LivGuard=require('../grammatik/mit-liv/guard.js');
+  const list=Array.from(catalog[407]).map(([id])=>({id}));
+  const scenes=sequence(407,list,true);
+  assert.deepEqual(Array.from(scenes[1].tasks),['ga7-u1','ga7-u2','ga7-u3','ga7-uwritten']);
+  const step={kind:'round',k:0}, secret={answers:['Ich kann auch nicht gut tanzen']};
+  for(const en of [true,false]){
+    const model=exampleFor(407,scenes[1],step,en,secret);
+    assert.match(model.german,/auch nicht schwimmen/);
+    assert.match(model.note,en?/before/:/davor/);
+    assert.doesNotMatch(JSON.stringify(model),/tanzen|Wien/);
+    assert.equal(model.lang,en?'en':'de');
+  }
+  assert.match(exampleFor(407,scenes[1],{kind:'round',k:1},true).german,/auch kein/);
+  assert.match(exampleFor(407,scenes[2],{kind:'round',k:4},true).german,/auch donnerstags/);
+  assert.match(exampleFor(408,sequence(408,[],true)[2],step,true).german,/es ihm/);
+  assert.equal(exampleFor(408,{example:secret.answers[0]},step,true,secret),null);
+});
+
+test('mixed review rounds have independent examples even without a single parent concept',()=>{
+  for(const n of Object.keys(C1Concepts).map(Number)){
+    const scenes=sequence(n,[],true), last=plan(n,scenes).at(-1);
+    for(const x of last.filter(s=>s.kind==='round')){
+      const model=window.C1Guide.exampleFor(n,scenes.at(-1),x,true);
+      assert.ok(model?.german.length>8,n+' round '+(x.k+1));
+    }
+  }
 });

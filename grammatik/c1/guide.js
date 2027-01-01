@@ -10,8 +10,8 @@ function sequence(n, exercises, en) {
   const points = window.C1Concepts[n];
   const other = new Set(exercises.filter(x=>x.graded!==false).map(x=>x.id));
   const scenes = [{title:en?'Opening scene':'Einstieg', tasks:[]}];
-  for (const [title, question, ids, hint, rule] of points) {
-    scenes.push({title, question, hint, rule, tasks:ids.filter(id=>other.delete(id))});
+  for (const [title, question, ids, hint, rule, example] of points) {
+    scenes.push({title, question, hint, rule, example, tasks:ids.filter(id=>other.delete(id))});
   }
   const review = en ? ['Common mistakes','Memory aid','Summary'] : ['Typische Fehler','Merkhilfe','Zusammenfassung'];
   if (!noBonus.has(n)) review.push(en?'Bonus tip':'Zusatztipp');
@@ -20,11 +20,12 @@ function sequence(n, exercises, en) {
   return scenes;
 }
 
-// The steps of every section. The film's last section only announces its game, so "Further practice" has no clip.
-function plan(n, scenes) {
+// Include the film’s final invitation to practise. Learners can jump over it like any other clip.
+function plan(n, scenes, opening=false) {
   const S = window.C1Steps[n] || {r:[],e:[],s:[]}, used = new Set(S.r.flat());
   return scenes.map((scene, i) => {
-    const steps = scene.last ? [] : [{kind:'watch'}];
+    const steps = [{kind:'watch'}];
+    if (!i && opening) steps.unshift({kind:'intro'});
     if (scene.question) {
       steps.push({kind:'keep', examples:S.e[i-1]||[]});
       if (S.s[i-1]) steps.push({kind:'say', span:S.s[i-1]});
@@ -64,26 +65,58 @@ function script(n, audio) {
   };
 }
 
-// Made-up sentences that no chapter uses: how an exercise of this kind works, without touching the open one.
-const fahrt = 'Morgen fahren wir nach Wien.';
+// The instructions describe the control. The worked example belongs to the grammar being practised.
 const HOW = {
-  choice:{en:['Read the sentence and tap what fits the gap. After a wrong answer you get an explanation and can try again.','Morgen ___ wir nach Wien.  (fahrt / fahren)'],
-    de:['Lies den Satz und tippe an, was in die Lücke passt. Nach einer falschen Antwort bekommst du eine Erklärung und kannst es noch einmal versuchen.','Morgen ___ wir nach Wien.  (fahrt / fahren)'],out:fahrt},
-  order:{en:['Tap the parts one after the other until the sentence is complete. Tap a part again to take it back.','wir · nach Wien · Morgen · fahren'],
-    de:['Tippe die Teile nacheinander an, bis der Satz fertig ist. Tippe einen Teil noch einmal an, um ihn zurückzulegen.','wir · nach Wien · Morgen · fahren'],out:fahrt},
-  type:{en:['Write the whole sentence the way the task asks. Capital letters and commas count.','„Wir fahren nach Wien.“ Start with „Morgen …“'],
-    de:['Schreib den ganzen Satz so, wie die Aufgabe es verlangt. Großschreibung und Kommas zählen.','„Wir fahren nach Wien.“ Beginne mit „Morgen …“'],out:fahrt},
-  fill:{en:['Write the missing word in each gap. If there is a word in brackets, put it into the right form. Then tap “Prüfen”.','(fahren) Morgen ___ wir nach Wien.'],
-    de:['Schreib in jede Lücke das fehlende Wort. Steht ein Wort in Klammern, bring es in die richtige Form. Tippe dann auf „Prüfen“.','(fahren) Morgen ___ wir nach Wien.'],out:fahrt},
-  match:{en:['Find the part that belongs to each line and choose its letter. Then tap “Prüfen”.','Morgen fahren …   a) … nach Wien.   b) … wir nach Wien.'],
-    de:['Suche zu jeder Zeile den passenden Teil und wähle seinen Buchstaben. Tippe dann auf „Prüfen“.','Morgen fahren …   a) … nach Wien.   b) … wir nach Wien.'],out:'Morgen fahren … → b'},
-  select:{en:['Tick every answer that is right. There can be more than one.','Which of these are cities?  ☐ Wien  ☐ Donau  ☐ Graz'],
-    de:['Kreuze alle richtigen Antworten an. Es können mehrere sein.','Was sind Städte?  ☐ Wien  ☐ Donau  ☐ Graz'],out:'☑ Wien  ☑ Graz'},
-  cases:{en:['Tap a marked part until it shows the right case. Then tap “Prüfen”.','[Wir] fahren nach Wien.'],
-    de:['Tippe einen markierten Teil so oft an, bis der richtige Fall dasteht. Tippe dann auf „Prüfen“.','[Wir] fahren nach Wien.'],out:'Wir → Nominativ'},
-  free:{en:['Write your own sentences. There is no single right answer, so this one isn’t graded.','Was machst du morgen?'],
-    de:['Schreib eigene Sätze. Es gibt nicht nur eine richtige Lösung, deshalb wird hier nicht bewertet.','Was machst du morgen?'],out:fahrt}
+  choice:['Choose the option that fits. You can try again after the feedback.',
+    'Wähle die passende Antwort. Nach der Rückmeldung kannst du es erneut versuchen.'],
+  order:['Tap the parts in order. Tap a part again to put it back.',
+    'Tippe die Teile der Reihe nach an. Tippe erneut, um ein Teil zurückzulegen.'],
+  type:['Write the whole sentence the way the task asks. Capital letters and commas count.',
+    'Schreib den ganzen Satz so, wie die Aufgabe es verlangt. Großschreibung und Kommas zählen.'],
+  fill:['Write the missing word in each gap. If there is a word in brackets, put it into the right form. Then tap “Prüfen”.',
+    'Schreib in jede Lücke das fehlende Wort. Steht ein Wort in Klammern, bring es in die richtige Form. Tippe dann auf „Prüfen“.'],
+  match:['Find the part that belongs to each line and choose its letter. Then tap “Prüfen”.',
+    'Suche zu jeder Zeile den passenden Teil und wähle seinen Buchstaben. Tippe dann auf „Prüfen“.'],
+  select:['Select the option or options requested in the instructions.',
+    'Kreuze so viele Antworten an, wie in der Aufgabe verlangt.'],
+  cases:['Tap a marked part until it shows the right case. Then tap “Prüfen”.',
+    'Tippe einen markierten Teil so oft an, bis der richtige Fall dasteht. Tippe dann auf „Prüfen“.'],
+  free:['Write your own sentences. There is no single right answer, so this one isn’t graded.',
+    'Schreib eigene Sätze. Es gibt nicht nur eine richtige Lösung, deshalb wird hier nicht bewertet.'],
 };
+
+// Some rounds practise just one contrast from a longer explanation. Numbers refer to the original
+// film, so moving an exercise in the guide never changes the example it uses.
+function exampleFor(n,scene,step,en,secret){
+  const model=step.kind==='round' && window.C1Steps[n]?.models?.[step.k+1];
+  let german=model||scene.example, note=scene.rule, lang='de', before='';
+  if(+n===407){
+    const round=step.kind==='round'?step.k+1:0;
+    if(round===1||step.id==='ga7-uwritten'){
+      before='Nora: „Ich kann nicht schwimmen.“';
+      german='Paul: „Ich kann auch nicht schwimmen.“';
+      note=en?'Paul agrees with Nora. He keeps “nicht” and puts “auch” just before it.':'Paul stimmt Nora zu. Er behält „nicht“ und setzt „auch“ direkt davor.';
+      lang=en?'en':'de';
+    }else if(round===2){
+      before='Nora: „Ich habe kein Fahrrad.“';
+      german='Paul: „Ich habe auch kein Fahrrad.“';
+      note=en?'The noun is negated with “kein”. To say the same is true for Paul, put “auch” before “kein”.':'„Kein“ verneint das Nomen. Für Paul gilt das Gleiche. Deshalb steht „auch“ vor „kein“.';
+      lang=en?'en':'de';
+    }else if(round===3||round===4||['ga7-u1','ga7-u2','ga7-u3'].includes(step.id)){
+      german='Wir haben gestern wegen der Hitze auch im Garten gegessen.';
+      note=en?'Here “auch” applies to the whole statement. Time and reason come before it, manner and place after it.':scene.rule;
+      lang=en?'en':'de';
+    }else if(round===5){
+      german='Der Chor probt nicht nur montags. Er probt auch donnerstags.';
+    }else if(round===8){
+      german='Ausgerechnet am ersten Urlaubstag wurde ich krank.';
+      note=en?'“Ausgerechnet” singles out a particularly unfortunate coincidence.':'„Ausgerechnet“ hebt einen besonders ungünstigen Zufall hervor.';
+      lang=en?'en':'de';
+    }
+  }
+  if(!german || window.LivGuard?.leaks(before+' '+german,secret))return null;
+  return {before,german,note:note||'',lang};
+}
 
 const plain=s=>String(s||'').replace(/\{\w+:([^}]*)\}/g,'$1').replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim();
 
@@ -92,7 +125,7 @@ const plain=s=>String(s||'').replace(/\{\w+:([^}]*)\}/g,'$1').replace(/<[^>]*>/g
 function lessonContext(c,scenes,index,step,sentences=()=>[]) {
   const title='C1 · '+plain(c.title), scene=scenes[index], summary=plain(c.intro).slice(0,340);
   const rule=scene.rule||summary||scene.title, task=step?.title?plain(step.title).slice(0,55):'';
-  const doing={watch:'Der Lernende sieht den Film dazu.',keep:'Der Lernende liest die Regel.',say:'Der Lernende hört und spricht einen Satz nach.',end:'Das Kapitel ist zu Ende.'}[step?.kind];
+  const doing={intro:'Der Lernende sieht den Kurzfilm zum Einstieg.',watch:'Der Lernende sieht den Film dazu.',keep:'Der Lernende liest die Regel.',say:'Der Lernende hört und spricht einen Satz nach.',end:'Das Kapitel ist zu Ende.'}[step?.kind];
   const focus=('C1 · '+scene.title+' · '+(doing??(task?'Übung „'+task+'“. ':'Der Lernende löst eine Übung. ')+'Gib nur einen Hinweis mit einem neuen Beispiel.')+' '+title).slice(0,229);
   const clips=scenes.map((s,i)=>{
     const said=s.question?sentences(i):[], keep={kind:'keep',rule:s.rule||(i?s.title:summary||s.title),rows:said.length?said.map(x=>[x.de]):[[s.title]]};
@@ -146,7 +179,7 @@ function mount(o) {
   const {view,c,chapter,en,H,icon,home,renderExercise,passed}=o;
   const T=(a,b)=>en?a:b, paint=()=>o.icons?.();
   const controller=new AbortController(),{signal}=controller;
-  const scenes=sequence(c.n,c.exercises,en), steps=plan(c.n,scenes);
+  const scenes=sequence(c.n,c.exercises,en), steps=plan(c.n,scenes,o.opening);
   const base='#/g/'+c.n, clip=i=>base+'/learn-clip-'+i, task=id=>base+'/learn-try-'+id;
   const exs=c.exercises.filter(x=>x.graded!==false);
   const onward=o.chapters[o.chapters.findIndex(x=>x.n===c.n)+1];
@@ -161,6 +194,11 @@ function mount(o) {
     </div>
     <div class="cg-head"><p>${T('Chapter','Kapitel')} ${chapter} · <span lang="de">${H(c.title)}</span></p><h1 lang="de" tabindex="-1"></h1>
       <nav class="cg-rail" aria-label="${T('Sections','Abschnitte')}">${scenes.map((s,k)=>`<a aria-label="${k+1}. ${H(s.title)}" title="${H(s.title)}" href="${clip(k)}"><i></i></a>`).join('')}</nav></div>
+    <select class="cg-jump" data-clip aria-label="${T('Jump to a clip','Zum Clip springen')}">
+      <option value="">${T('Jump to a clip','Zum Clip springen')}</option>
+      ${o.opening?`<option value="0.0">${T('Short film','Kurzfilm')} · ${H(o.opening.title)}</option>`:''}
+      ${scenes.map((s,k)=>`<option value="${k}.${steps[k].findIndex(x=>x.kind==='watch')}">${k+1} · ${H(s.title)}</option>`).join('')}
+    </select>
     <p data-status role="status"></p>
     <div class="cg-main">
       <div class="cg-film"><div class="cg-wait"><span class="spin"></span><span>${T('Loading the film …','Der Film wird geladen …')}</span></div></div>
@@ -185,6 +223,8 @@ function mount(o) {
   const notice=t=>{$('[data-status]').textContent=t||'';};
   const close=()=>dialog.close?dialog.close():dialog.removeAttribute('open');
 
+  let offOpening=null;
+  const pause=()=>{player?.pause(); $('[data-opening]')?.pauseOpening?.();};
   let i=-1, j=0, story=null, film=null, player=null, standing=-1, secret=null, turn=0, tutor=null, open=null;
   const ready=()=>!signal.aborted;
   // the chapter's private film: sentences and exercises at once, the picture as soon as it can be drawn
@@ -193,16 +233,17 @@ function mount(o) {
   else if(!/(^|\/)c1\//.test(o.film)){main.style.setProperty('--below','440px');main.style.setProperty('--least','524px');}   // a character scene has its caption and buttons below
   const sentences=k=>story&&scenes[k].question?(window.C1Steps[c.n]?.e[k-1]||[]).map(story.sentence).filter(Boolean):[];
 
-  const NAMES={watch:T('Watch','Ansehen'),keep:T('Remember','Merken'),say:T('Listen and say it','Hören und sprechen'),ask:T('Your turn','Du bist dran'),round:T('Practise','Üben'),task:T('Exercise','Übung'),end:T('Done','Geschafft')};
+  const NAMES={intro:T('Short film','Kurzfilm'),watch:T('Watch','Ansehen'),keep:T('Remember','Merken'),say:T('Listen and say it','Hören und sprechen'),ask:T('Your turn','Du bist dran'),round:T('Practise','Üben'),task:T('Exercise','Übung'),end:T('Done','Geschafft')};
   const PEOPLE={lena:'Lena',anton:'Meister Anton',opa:'Opa Sepp',huber:'Frau Huber',berger:'Herr Berger',adler:'Frau Adler',liv:'Liv',max:'Max',jonas:'Jonas',selin:'Selin',kato:'Kato'};
   const who=x=>PEOPLE[x]||'';
 
   // ---------- the film
+  const hasPicture=step=>!['intro','task','end'].includes(step.kind);
   const stage=()=>film?.size(main.dataset.kind!=='watch');
   function startFilm(index){
     filmBox.classList.add('busy');
     film=window.C1Film.open({holder:filmBox,src:o.film,title:c.title,signal,index,audio:o.audio,sound:id=>story?.line(id),
-      onTouch:()=>tutor?.stop(),texts:{play:'▶ '+T('Play clip','Clip starten'),again:'▶ '+T('Watch again','Noch einmal')},
+      onTouch:()=>tutor?.stop(),texts:{play:'▶ '+T('Play clip','Clip starten'),again:'▶ '+T('Watch again','Noch einmal'),seek:T('Seek in this clip','Im Clip springen'),seeking:T('Seeking…','Suche…')},
       onDone(){ if(ready()&&steps[i][j].kind==='watch'){nextBtn.classList.add('cg-call');notice('');} }});
     standing=index;
     film.ready.then(p=>{ if(!ready())return; player=p; filmBox.classList.remove('busy'); filmBox.classList.add('there'); stage(); o.ready(film.frame); picture(); },
@@ -211,16 +252,17 @@ function mount(o) {
   // brings the picture of the open step onto the stage
   let drawn=0;
   async function picture(){
-    const step=steps[i][j], me=++turn; if(!player||step.kind==='task'||step.kind==='end'){ player?.pause(); return; }
+    const step=steps[i][j], me=++turn;
+    if(!player||!hasPicture(step)){ player?.pause(); return; }
     player.pause(); player.bare(step.kind!=='watch'); stage(); drawn=film.frame.clientWidth;
     const waiting=setTimeout(()=>{if(me===turn)filmBox.classList.add('busy');},200);
     try{
-      if(step.kind==='round'){ await player.round(step.k); return; }
+      if(step.kind==='round'){ standing=-1; await player.round(step.k); return; }
       if(standing!==i||step.kind==='watch'){ standing=i; await player.part(i); }
       if(me!==turn||!ready())return;
       const span=step.kind==='say'?step.span:step.kind==='watch'?null:step.examples?.[0]||steps[i].find(s=>s.examples)?.examples[0];
       if(span){ await player.still([span[0],span[2],span[3],story?.sentence(span)?.de]); if(me!==turn||!ready())return; }
-      if(step.kind==='watch')player.ahead(i+1);
+      if(step.kind==='watch'&&scenes[i+1])player.ahead(i+1);
     }catch{ if(me===turn&&ready())notice(T('This clip can’t load right now. Check your connection and try again.','Dieser Clip kann gerade nicht geladen werden. Prüfe die Verbindung und versuche es noch einmal.')); }
     finally{ clearTimeout(waiting); if(me===turn)filmBox.classList.remove('busy'); }
   }
@@ -233,10 +275,15 @@ function mount(o) {
 
   // ---------- the parts of a step
   const kicker=t=>`<p class="cg-kicker">${t}</p>`;
-  function how(kind){
-    const h=HOW[kind]?.[en?'en':'de']; if(!h)return '';
-    return `<details class="cg-how"><summary>${icon('circle-help')} ${T('How does this work?','Wie geht das?')}</summary><div><p>${H(h[0])}</p>
-      <p class="cg-eg"><small>${T('Another sentence as an example','Ein anderer Satz als Beispiel')}</small><span lang="de">${H(h[1])}</span><b lang="de">${H(HOW[kind].out)}</b></p></div></details>`;
+  let model=null;
+  function how(kind,guard){
+    const directions=HOW[kind]?.[en?0:1]; if(!directions)return '';
+    model=exampleFor(c.n,scenes[i],steps[i][j],en,guard);
+    const title=scenes[i].last?T('Another example','Ein weiteres Beispiel'):scenes[i].title;
+    return `<details class="cg-how"><summary>${icon('circle-help')} ${T('How does this work?','Wie geht das?')}</summary>
+      <div><p>${H(directions)}</p>${model?`<p class="cg-eg" lang="de"><small>${H(title)}</small>
+        ${model.before?`<span>${H(model.before)}</span>`:''}<b>${H(model.german)}</b></p>
+        ${model.note?`<p lang="${model.lang}">${H(model.note)}</p>`:''}`:''}</div></details>`;
   }
   const CALL={LENA:'Lena',OPA:'Opa',HUBER:'Frau Huber',ADLER:'Frau Adler',BERGER:'Herr Berger',ANTON:'Meister Anton',SELIN:'Selin',MAX:'Max'};
   const named=s=>s.replace(/(^|[.?!] |to )(LENA|OPA|HUBER|ADLER|BERGER|ANTON|SELIN|MAX)\b/g,(m,a,x)=>a+CALL[x]);
@@ -254,7 +301,7 @@ function mount(o) {
         :kind==='order'?`<div class="cg-line" lang="de" aria-label="${T('Your sentence','Dein Satz')}"></div><div class="cg-bank" lang="de"></div>`
         :`<textarea lang="de" rows="2" autocapitalize="sentences" spellcheck="false" aria-label="${T('Your answer in German','Deine Antwort auf Deutsch')}" placeholder="${T('Write in German …','Schreib auf Deutsch …')}">${H(lead?lead+' ':'')}</textarea><div class="cg-keys">${['ä','ö','ü','ß','Ä','Ö','Ü'].map(k=>`<button type="button" tabindex="-1">${k}</button>`).join('')}</div>`}
         ${kind==='choice'?'':`<button class="btn primary cg-check" type="submit">${T('Check','Prüfen')}</button>`}</form>
-      <div class="cg-say" aria-live="polite" hidden></div>${how(kind)}`;
+      <div class="cg-say" aria-live="polite" hidden></div>${how(kind,x.secret)}`;
     const form=$('.cg-try'), field=form.querySelector('textarea'), line=form.querySelector('.cg-line'), bank=form.querySelector('.cg-bank');
     const lock=()=>{for(const b of form.querySelectorAll('button,textarea'))b.disabled=true;};
     function tiles(){
@@ -291,6 +338,14 @@ function mount(o) {
   }
 
   const draw={
+    intro(){
+      body.innerHTML=o.opening.html+`<p class="cg-lead">${H(o.opening.text)}</p>`;
+      offOpening=o.opening.mount(body,()=>move(0,1));
+      const video=body.querySelector('video');
+      video.addEventListener('play',()=>{tutor?.stop(); nextBtn.hidden=false;});
+      // The end card already offers the animation and replay.
+      video.addEventListener('ended',()=>{if(body.contains(video))nextBtn.hidden=true;});
+    },
     watch(){
       body.innerHTML=i?'':`<p class="cg-lead">${T('A scene to begin with. Then we look at each point on its own.','Zuerst eine Szene. Danach sehen wir uns jeden Punkt einzeln an.')}</p>`;
     },
@@ -328,9 +383,10 @@ function mount(o) {
     },
     task(step){
       const ex=exs.find(x=>x.id===step.id);
-      body.innerHTML=`<section id="grs-u" lang="de"></section>${how(ex.type)}`;
+      secret=o.secret(ex);
+      body.innerHTML=`<section id="grs-u" lang="de"></section>${how(ex.type,secret)}`;
       renderExercise(ex,$('#grs-u'));
-      secret=o.secret(ex); open={kind:ex.type,task:plain(ex.title),choices:[],solved:false};
+      open={kind:ex.type,task:plain(ex.title),choices:[],solved:false};
     },
     end(){
       const open=exs.filter(x=>!passed(x.id));
@@ -344,9 +400,9 @@ function mount(o) {
   function nextText(){
     const step=steps[i][j], last=j===steps[i].length-1;
     const skip=(step.kind==='ask'||step.kind==='round')&&open&&!open.solved;
-    nextBtn.classList.toggle('primary',!skip);
+    nextBtn.classList.toggle('primary',!skip&&step.kind!=='intro');
     nextBtn.innerHTML=(step.kind==='end'?(onward?T('Next chapter','Nächstes Kapitel'):T('Back to Today','Zur Startseite'))
-      :skip?T('Skip for now','Erst einmal weiter'):step.kind==='say'?T('I said it','Ich habe es gesagt'):last&&scenes[i+1]?T('Next section','Nächster Abschnitt'):T('Next','Weiter'))+' '+icon('arrow-right');
+      :step.kind==='intro'?T('Skip to animation','Direkt zur Animation'):skip?T('Skip for now','Erst einmal weiter'):step.kind==='say'?T('I said it','Ich habe es gesagt'):last&&scenes[i+1]?T('Next section','Nächster Abschnitt'):T('Next','Weiter'))+' '+icon('arrow-right');
   }
   function rail(){
     for(const [k,a] of [...$('.cg-rail').children].entries()){
@@ -355,20 +411,28 @@ function mount(o) {
       a.firstChild.style.width=k===i?Math.round(100*(j+1)/steps[k].length)+'%':'';
     }
   }
-  // shows a step; the address only names the section or the exercise, so that the back button goes section by section
+  // A section, a practice round and a graded exercise can each be resumed from their own address.
   async function show(a,b,quiet){
     const moved=a!==i; i=a; j=b; const step=steps[i][j], me=++turn;
-    player?.pause(); open=null; secret=null; notice(''); nextBtn.classList.remove('cg-call');
+    offOpening?.(); offOpening=null; nextBtn.hidden=false;
+    player?.pause(); open=null; secret=null; model=null; notice(''); nextBtn.classList.remove('cg-call');
     main.dataset.kind=step.kind; root.dataset.kind=step.kind;
-    const h=$('h1'); h.textContent=scenes[i].title; h.lang=scenes[i].question||!en?'de':'en';
+    const h=$('h1');
+    h.textContent=step.kind==='intro'?o.opening.title:scenes[i].title;
+    h.lang=scenes[i].question||!en?'de':'en';
     backBtn.disabled=!i&&!j; rail(); nextText();
-    if(!story&&step.kind!=='watch'&&step.kind!=='ask'&&step.kind!=='task'&&step.kind!=='end'){body.innerHTML='<div class="spin"></div>';await loaded;if(me!==turn||!ready())return;}
+    if(!story&&['keep','say','round'].includes(step.kind)){body.innerHTML='<div class="spin"></div>';await loaded;if(me!==turn||!ready())return;}
     draw[step.kind](step); nextText(); paint();
-    if(!film&&step.kind!=='task'&&step.kind!=='end')startFilm(i);
+    if(!film&&hasPicture(step))startFilm(i);
     picture(); tutor?.moved(); o.enter?.(anchorOf(i,j));
     if(!quiet){ if(root.getBoundingClientRect().top<0||moved)scrollTo(0,0); h.focus({preventScroll:true}); }
   }
-  const anchorOf=(a,b)=>steps[a][b].kind==='task'?'learn-try-'+steps[a][b].id:'learn-clip-'+a;
+  function anchorOf(a,b){
+    const step=steps[a][b];
+    if(step.kind==='task')return 'learn-try-'+step.id;
+    if(step.kind==='round')return 'learn-clip-'+a+'-round-'+(step.k+1);
+    return 'learn-clip-'+a+(step.kind==='watch'&&b?'-watch':'');
+  }
   // changes the address when the step has its own, and shows the step either way
   function move(a,b){
     const to=base+'/'+anchorOf(a,b);
@@ -383,30 +447,41 @@ function mount(o) {
   function place(anchor){
     const id=/^learn(?:-try)?-(?!clip-)(.+)$/.exec(anchor||'')?.[1];
     if(id)for(const [a,list] of steps.entries()){const b=list.findIndex(s=>s.id===id);if(b>=0)return [a,b];}
-    const k=Number(/^learn-clip-(\d+)$/.exec(anchor||'')?.[1]||0); return [steps[k]?k:0,0];
+    const k=Number(/^learn-clip-(\d+)(?:-watch|-round-\d+)?$/.exec(anchor||'')?.[1]||0);
+    if(!steps[k])return [0,0];
+    return [k,Math.max(0,steps[k].findIndex((_,b)=>anchorOf(k,b)===anchor))];
   }
   // the address changed (rail, list, back button): the same lesson goes there without loading anything again
   function go(anchor){
     if(!/^learn(?:-[\w-]{1,40})?$/.test(anchor||''))return false;
     const [a,b]=place(anchor); close();
-    if(anchorOf(i,j)!==anchorOf(a,b)||(steps[a][b].kind==='watch'&&j))show(a,b);
+    if(i!==a||j!==b)show(a,b);
     return true;
   }
 
   // ---------- the list of all sections
-  const ICONS={watch:'play',keep:'lightbulb',say:'volume-2',round:'pencil'};
+  $('[data-clip]').onchange=e=>{
+    const pick=e.target.value; if(!pick)return;
+    e.target.value=''; move(...pick.split('.').map(Number));
+  };
+  const formats={choice:T('Choose','Wählen'),order:T('Build','Satz bauen'),type:T('Write','Schreiben')};
+  const ICONS={intro:'film',ask:'circle-help',watch:'play',keep:'lightbulb',say:'volume-2',round:'pencil'};
   function list(){
-    const part=x=>x.kind==='ask'?'round':x.kind; // the first question and the film's exercises are one entry
     $('.cg-list').innerHTML=scenes.map((s,k)=>{
-      const seen=new Set(), chips=steps[k].map((x,m)=>{ const p=part(x); if(!ICONS[p]||seen.has(p))return ''; seen.add(p);
-        return `<button type="button" data-go="${k}.${m}" ${k===i&&p===part(steps[i][j])?'aria-current="step"':''}>${icon(ICONS[p])} ${NAMES[p]}</button>`; }).join('');
+      let round=0;
+      const chips=steps[k].map((x,m)=>{
+        if(!ICONS[x.kind])return '';
+        const format=x.kind==='round'?story?.rounds[x.k]?.kind:null;
+        const label=x.kind==='round'?`${++round} · ${formats[format]||NAMES.round}`:NAMES[x.kind];
+        return `<button type="button" data-go="${k}.${m}" ${k===i&&m===j?'aria-current="step"':''}>${icon(ICONS[x.kind])} ${label}</button>`;
+      }).join('');
       return `<div><a class="cg-clip" href="${clip(k)}" ${k===i?'aria-current="step"':''}><b>${complete(s)?icon('circle-check'):k+1}</b><span lang="${s.question?'de':en?'en':'de'}">${H(s.title)}</span></a>
-        ${s.question||s.last?`<div class="cg-chips">${chips}</div>`:''}
+        ${s.question||s.last||(!k&&o.opening)?`<div class="cg-chips">${chips}</div>`:''}
         ${s.tasks.map(id=>`<a href="${task(id)}" class="cg-task-link">${icon(passed(id)?'circle-check':'pencil')} <span lang="de">${H(exs.find(x=>x.id===id).title)}</span></a>`).join('')}</div>`;
     }).join('');
     paint(); $('.cg-list [aria-current]')?.scrollIntoView({block:'center'});
   }
-  $('[data-sections]').onclick=()=>{ player?.pause(); if(dialog.showModal)dialog.showModal();else dialog.setAttribute('open',''); list(); };
+  $('[data-sections]').onclick=()=>{ pause(); if(dialog.showModal)dialog.showModal();else dialog.setAttribute('open',''); list(); };
   $('[data-close]').onclick=close;
   dialog.onclick=e=>{
     const b=e.target.closest('[data-go]'); if(b){close();move(...b.dataset.go.split('.').map(Number));return;}
@@ -421,19 +496,19 @@ function mount(o) {
     if(filmBox.clientWidth===wide)return; wide=filmBox.clientWidth; stage(); clearTimeout(redo);
     redo=setTimeout(()=>{if(ready()&&player&&wide&&Math.abs(film.frame.clientWidth-drawn)>2&&/^(keep|say|ask|round)$/.test(main.dataset.kind))picture();},200);
   }); fit.observe(filmBox);
-  signal.addEventListener('abort',()=>{fit.disconnect();clearTimeout(redo);},{once:true});
+  signal.addEventListener('abort',()=>{offOpening?.();fit.disconnect();clearTimeout(redo);},{once:true});
 
-  tutor=attachTutor({root,signal,config:o.voice,notice,pause:()=>player?.pause(),secret:()=>open&&!open.solved?secret:null,
+  tutor=attachTutor({root,signal,config:o.voice,notice,pause,secret:()=>open&&!open.solved?secret:null,
     failText:T('Liv can’t connect right now. Try again in a moment, or go on with the lesson.','Liv ist gerade nicht erreichbar. Versuch es gleich noch einmal oder lerne weiter.'),
     context(){const step=steps[i][j];return {n:c.n,...lessonContext(c,scenes,i,{kind:step.kind,title:step.kind==='task'?exs.find(x=>x.id===step.id).title:''},sentences)};},
     here(){
       const step=steps[i][j], x=step.kind==='say'?story?.sentence(step.span):null;
-      const h=open&&HOW[open.kind]?.[en?'en':'de'];
+      const example=open&&model&&{german:[model.before,model.german].filter(Boolean).join(' '),english:model.lang==='en'?model.note:HOW[open.kind][0]};
       return {chapter:c.n,scene:scenes[i].title,step:step.kind,german:x?.de||'',english:x?.en||'',
-        ...(open&&{exercise:{kind:open.kind,task:open.task,choices:open.choices,solved:open.solved,example:h&&{german:HOW[open.kind].out,english:h[0]}}})};
+        ...(open&&{exercise:{kind:open.kind,task:open.task,choices:open.choices,solved:open.solved,example:example||undefined}})};
     }});
   show(...place(o.anchor),true);
   return {dispose:()=>controller.abort(), go, get at(){return [i,j];}};
 }
-window.C1Guide={sequence,plan,script,mount,lessonContext,clipSource};
+window.C1Guide={sequence,plan,script,mount,lessonContext,clipSource,exampleFor};
 })();

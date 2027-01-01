@@ -203,7 +203,7 @@ function link(c,full=false){
   if (c.live)return base+'/liv';
   if (c.vocab)return base+(allowedPart(part)&&/^(ue-|grs-)/.test(part)?'/'+part:'/grs-u');
   if (allowedPart(part)&&/^(lesen|hoeren|grs-)/.test(part))return base+'/'+part;
-  if(c.level==='C1' && (/^learn-clip-\d+$/.test(part) || (part?.startsWith('learn-try-') && c.required.includes(part.slice(10)))))return base+'/'+part;
+  if(c.level==='C1' && (/^learn-clip-\d+(?:-watch|-round-\d+)?$/.test(part) || (part?.startsWith('learn-try-') && c.required.includes(part.slice(10)))))return base+'/'+part;
   const id=part?.replace(/^(ue-|learn-)/,'');
   return base+'/learn'+(c.required.includes(id)&&/^[\w-]{1,40}$/.test(id)?'-'+id:'');
 }
@@ -410,7 +410,9 @@ function mount(host,options) {
     const base=link(c,true).split('/grs-l')[0]+'/';
     const entry=(part,name)=>`<option value="${H(base+part)}">${H(name)}</option>`;
     const scenes=!c.vocab&&window.C1Guide&&window.C1Concepts?.[c.n]?C1Guide.sequence(c.n,[],en):[];
-    const lessons=scenes.length?scenes.map((s,i)=>entry('learn-clip-'+i,(i+1)+' · '+s.title)).join(''):
+    const intro=scenes.length && GRAM.journey.opening(c.n);
+    const lessons=scenes.length?(intro?entry('learn-clip-0',T('Short film','Kurzfilm')+' · '+intro):'')+
+      scenes.map((s,i)=>entry('learn-clip-'+i+(!i&&intro?'-watch':''),(i+1)+' · '+s.title)).join(''):
       c.live?entry('liv',T('Scenes with Liv','Szenen mit Liv')):c.vocab?entry('grs-l',T('Word list','Wortliste')):'';
     const activities=!c.vocab&&!c.live?entry('lesen',T('Reading','Lesen'))+entry('hoeren',T('Listening','Hören')):'';
     const tasks=GRAM.journey.exercises(c.n).map(({id,title},i)=>entry((c.live||c.vocab?'ue-':'learn-')+id,(i+1)+' · '+title)).join('');

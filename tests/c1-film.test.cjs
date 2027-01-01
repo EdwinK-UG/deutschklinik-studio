@@ -103,3 +103,56 @@ test('C1 chapter 9 shows its 3D film above the other one, and starting one stops
   await open(w, 418, 'ready');
   assert.equal(frames().length, 1);
 });
+
+test('a guided character film seeks within a clip before playback, while playing and across repeated lines', async t => {
+  const w = setup(t);
+  w.eval(fs.readFileSync('grammatik/c1/film.js', 'utf8'));
+  const controller = new w.AbortController();
+  t.after(() => controller.abort());
+  const film = w.C1Film.open({
+    holder:w.V(), src:'/scene', title:'A scene', index:0, signal:controller.signal,
+    audio:async()=>({}), sound:()=>null, onTouch(){}, onDone(){},
+    texts:{play:'Play clip', again:'Replay', seek:'Seek in clip', seeking:'Seeking'}
+  });
+  const win = film.frame.contentWindow;
+  win.document.write('<div id="start"><button id="goWatch"></button></div><div id="panel"><button id="play"></button></div>');
+  const $ = id=>win.document.getElementById(id);
+  const S = {
+    scenes:[{},{}], mode:'idle',
+    lines:{
+      lines:{a:{seconds:2}, b:{seconds:4}},
+      acts:[{beats:[[{say:'a'},{say:{id:'b'}}],[{say:'a'}]]},{beats:[[{say:'b'}]]}]
+    }
+  };
+  let target, finish;
+  const B = {
+    $, onFrame:[], abortAll(){ S.feedbackSeeking=false; },
+    watch(i,where){ target=where; S.mode='watch'; S.paused=!!where; S.feedbackSeeking=!!finish; },
+    setPaused(paused){ S.paused=paused; }, feedbackPosition:()=>target
+  };
+  $('play').onclick=()=>B.setPaused(!S.paused);
+  win.__szene={B,S,A:{},ready:Promise.resolve(true)};
+  w.dispatchEvent(new w.MessageEvent('message',{source:win,origin:w.location.origin,data:{type:'werkstatt-ready'}}));
+  const player=await film.ready;
+  const slider=win.document.querySelector('#clip-track input');
+  const seek=value=>{slider.value=value;slider.oninput();return slider.onchange();};
+  assert.equal(slider.getAttribute('aria-label'),'Seek in clip');
+  await seek(875);
+  assert.deepEqual([target.cue,target.take,target.cueMs],['a',2,1000]);
+  assert.equal(S.paused,true);
+  $('play').click();
+  await seek(375);
+  assert.deepEqual([target.cue,target.take,target.cueMs],['b',1,1000]);
+  assert.equal(S.paused,false);
+  // Opening the section menu during a pending seek must prevent it from resuming behind the menu.
+  finish=true;
+  const pending=seek(250);
+  player.pause();
+  S.feedbackSeeking=finish=false;
+  await pending;
+  assert.equal(S.paused,true);
+  await player.part(1);
+  assert.equal(slider.value,'0');
+  await seek(500);
+  assert.deepEqual([target.cue,target.take,target.cueMs],['b',1,2000]);
+});
