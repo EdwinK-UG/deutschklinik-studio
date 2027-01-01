@@ -1,6 +1,6 @@
 import {liveTransport} from './live-transport.mjs?v=2';
-import {directTransport,redeemCode} from './live-direct.mjs?v=3';
-import {conversation} from './live-speech.mjs?v=13';
+import {directTransport,redeemCode} from './live-direct.mjs?v=4';
+import {conversation} from './live-speech.mjs?v=14';
 import {teachingBoard} from './live-board.mjs?v=5';
 import {screenOf,lessonIndex,describe} from './live-context.mjs?v=3';
 
@@ -32,7 +32,7 @@ export function install(config,page){
   const host=el('aside');
   host.setAttribute('aria-label','Talk to Liv');
   const panel=host.attachShadow({mode:'open'});
-  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=8';
+  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=9';
   const launch=makeButton('Talk to Liv',show,'launch');
   const shell=el('section',null,'call');
   const picture=el('div',null,'stage');
@@ -49,7 +49,7 @@ export function install(config,page){
   document.body.append(host);
   // Online the learner's own account opens the call. On the owner's Mac it is still the private test code.
   const online=!!config.livUrl,account=config.account;
-  let channel,chat,actor,drawing,loading,connected=false,waiting=false,code='',attempt=0,example='';
+  let channel,chat,actor,drawing,loading,connected=false,waiting=false,young=false,code='',attempt=0,example='';
   const current=()=>page.rig?.()??actor;
   const mark=(word='')=>{
     root.querySelectorAll('.modelLine .syllable').forEach(n=>{
@@ -130,6 +130,24 @@ export function install(config,page){
     waiting=true;
     heading(el('p',message,'status'),makeButton('Sign in',()=>account.open()));
   }
+  // The first time: what happens with the voice, and how old the person is. The voice service remembers the answer.
+  // Somebody under 18 needs a parent, and the service says whether children are allowed at all yet.
+  const goes='Liv is an AI. What you say goes to OpenAI, and her answers go to Microsoft, which gives her a voice. OpenAI may keep the conversation for up to 30 days to prevent misuse. We don’t record it.';
+  function more(){
+    const link=el('a','Privacy');link.href=new URL('../../#/privacy',document.baseURI);link.target='_blank';link.rel='noopener';
+    const row=el('p',null,'links');row.append(link,makeButton('I have a code',()=>needsCode(),'plain'));return row;
+  }
+  function askAge(parents){
+    if(young)return askParent(parents);
+    heading(el('p',goes,'notice'),el('p','Please don’t tell her private things, like your address.','notice'),
+      makeButton('I am 18 or older',()=>activate('','adult')),
+      makeButton('I am under 18',()=>{young=true;askParent(parents)},'soft'),more());
+  }
+  function askParent(parents){
+    if(!parents)return heading(el('p','For now, Liv only talks with adults. All lessons and exercises are still here for you, and “How does this work?” helps you in every exercise.','notice'),makeButton('Back to the lesson',collapse));
+    heading(el('p','Please show this to your mother, father or guardian.','notice strong'),el('p',goes,'notice'),
+      makeButton('I am the parent or guardian, and I agree',()=>activate('','parent')),makeButton('Not now',collapse,'soft'),more());
+  }
   function needsCode(message=''){
     waiting=true;
     const form=el('form',null,'unlock');
@@ -144,7 +162,7 @@ export function install(config,page){
       try{await redeemCode(account,config.workerUrl,input.value.trim());if(form.isConnected)activate('')}
       catch(e){status.textContent=e.message;button.disabled=false}
     };
-    heading(el('p','You need a code to talk to Liv for now.','status'),form);
+    heading(el('p','With a code from Deutschklinik, Liv speaks with a different voice.','status'),form,makeButton('Back',()=>activate(''),'plain'));
   }
   function unlock(message=''){
     body.replaceChildren();
@@ -162,14 +180,14 @@ export function install(config,page){
     form.onsubmit=e=>{e.preventDefault();const value=input.value.trim();input.value='';activate(value)};
     body.append(top,el('h2','Talk to Liv'),form,el('p','For the invited adult tester only. Your microphone stays off until you choose to speak.','privacy'));
   }
-  async function activate(value){
+  async function activate(value,confirm){
     const id=++attempt;waiting=false;
     if(online&&!account?.user())return signIn();
     body.replaceChildren(el('p','Connecting to Liv…','status'),makeButton('Cancel',collapse,'soft'));
     let pending;
     try{
       pending=await (online?directTransport(account,config.livUrl):liveTransport(value,config));
-      const state=await pending.access(false);
+      const state=await pending.access(false,undefined,confirm);
       if(attempt!==id){pending.close();return}
       code=value;channel=pending;body.replaceChildren();
       pending.onDisconnect=()=>{
@@ -184,7 +202,7 @@ export function install(config,page){
       code='';
       if(online){
         if(e.message==='signin')return signIn('Please sign in again.');
-        if(e.message==='restricted')return needsCode();
+        if(e.message==='consent'||e.message==='restricted')return askAge(e.parents);
         return heading(el('p',e.message==='confirm'?'Confirm your account first. The link is in your e-mail.':'Liv could not connect. Your lesson works without her.','status'),makeButton('Try again',()=>activate('')));
       }
       unlock(e.message==='code'||e.message==='restricted'?'Check the test code. Never enter an API key.':'Liv could not connect. Check the invitation or try again in a moment.');
