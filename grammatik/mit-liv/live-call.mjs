@@ -1,5 +1,5 @@
 import {liveTransport} from './live-transport.mjs?v=2';
-import {directTransport,redeemCode} from './live-direct.mjs?v=4';
+import {directTransport,redeemCode} from './live-direct.mjs?v=5';
 import {conversation} from './live-speech.mjs?v=14';
 import {teachingBoard} from './live-board.mjs?v=5';
 import {screenOf,lessonIndex,describe} from './live-context.mjs?v=3';
@@ -32,7 +32,7 @@ export function install(config,page){
   const host=el('aside');
   host.setAttribute('aria-label','Talk to Liv');
   const panel=host.attachShadow({mode:'open'});
-  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=9';
+  const style=el('link');style.rel='stylesheet';style.href='./live-call.css?v=10';
   const launch=makeButton('Talk to Liv',show,'launch');
   const shell=el('section',null,'call');
   const picture=el('div',null,'stage');
@@ -49,7 +49,7 @@ export function install(config,page){
   document.body.append(host);
   // Online the learner's own account opens the call. On the owner's Mac it is still the private test code.
   const online=!!config.livUrl,account=config.account;
-  let channel,chat,actor,drawing,loading,connected=false,waiting=false,young=false,code='',attempt=0,example='';
+  let channel,chat,actor,drawing,loading,connected=false,waiting=false,young='',code='',attempt=0,example='';
   const current=()=>page.rig?.()??actor;
   const mark=(word='')=>{
     root.querySelectorAll('.modelLine .syllable').forEach(n=>{
@@ -131,22 +131,35 @@ export function install(config,page){
     heading(el('p',message,'status'),makeButton('Sign in',()=>account.open()));
   }
   // The first time: what happens with the voice, and how old the person is. The voice service remembers the answer.
-  // Somebody under 18 needs a parent, and the service says whether children are allowed at all yet.
+  // Somebody under 18 needs a parent, and the service says from which age on that is possible (18: not at all).
   const goes='Liv is an AI. What you say goes to OpenAI, and her answers go to Microsoft, which gives her a voice. OpenAI may keep the conversation for up to 30 days to prevent misuse. We don’t record it.';
   function more(){
     const link=el('a','Privacy');link.href=new URL('../../#/privacy',document.baseURI);link.target='_blank';link.rel='noopener';
     const row=el('p',null,'links');row.append(link,makeButton('I have a code',()=>needsCode(),'plain'));return row;
   }
-  function askAge(parents){
-    if(young)return askParent(parents);
+  function askAge(from){
+    if(young==='ask')return askParent();
+    if(young==='no')return tooYoung(from);
+    const choice=(text,next,how)=>makeButton(text,()=>{young=how;next(from)},'soft');
     heading(el('p',goes,'notice'),el('p','Please don’t tell her private things, like your address.','notice'),
       makeButton('I am 18 or older',()=>activate('','adult')),
-      makeButton('I am under 18',()=>{young=true;askParent(parents)},'soft'),more());
+      ...(from<18?[choice(from>16?'I am 17':from===16?'I am 16 or 17':from?`I am ${from} to 17`:'I am under 18',askParent,'ask')]:[]),
+      ...(from?[choice('I am under '+from,tooYoung,'no')]:[]),more());
   }
-  function askParent(parents){
-    if(!parents)return heading(el('p','For now, Liv only talks with adults. All lessons and exercises are still here for you, and “How does this work?” helps you in every exercise.','notice'),makeButton('Back to the lesson',collapse));
-    heading(el('p','Please show this to your mother, father or guardian.','notice strong'),el('p',goes,'notice'),
+  function tooYoung(from){
+    heading(el('p',(from<18?`For now, you need to be ${from} or older to talk to Liv.`:'For now, Liv only talks with adults.')+' All lessons and exercises are still here for you, and “How does this work?” helps you in every exercise.','notice'),makeButton('Back to the lesson',collapse));
+  }
+  function askParent(){
+    heading(el('p','Please show this to your mother, father or guardian.','notice strong'),
+      el('p',goes.replace('What you say','What your child says'),'notice'),
+      el('p','Liv only teaches German, but she can make mistakes. Your child should not tell her private things, like an address.','notice'),
       makeButton('I am the parent or guardian, and I agree',()=>activate('','parent')),makeButton('Not now',collapse,'soft'),more());
+  }
+  // A parent can take the agreement back in the same window where it was given.
+  function takeBack(){
+    chat?.dispose();chat=null;channel?.close();channel=null;young='ask';
+    heading(el('p','A parent agreed that this account may talk to Liv. If you take that back, Liv stays closed until a parent agrees again.','notice'),
+      makeButton('Take it back',()=>activate('','none')),makeButton('Keep it',()=>activate(''),'soft'));
   }
   function needsCode(message=''){
     waiting=true;
@@ -196,13 +209,14 @@ export function install(config,page){
       };
       example=lessonExample();
       chat=conversation(body,{...api,live:{...channel,access:(start,signal)=>start?channel.access(true,signal):Promise.resolve(state)},example},5,collapse);
+      if(state.parent){const row=el('p',null,'links agreed');row.append(makeButton('Parent’s agreement',takeBack,'plain'));body.append(row)}
     }catch(e){
       pending?.close();
       if(attempt!==id)return;
       code='';
       if(online){
         if(e.message==='signin')return signIn('Please sign in again.');
-        if(e.message==='consent'||e.message==='restricted')return askAge(e.parents);
+        if(e.message==='consent'||e.message==='restricted')return askAge(e.from??18);
         return heading(el('p',e.message==='confirm'?'Confirm your account first. The link is in your e-mail.':'Liv could not connect. Your lesson works without her.','status'),makeButton('Try again',()=>activate('')));
       }
       unlock(e.message==='code'||e.message==='restricted'?'Check the test code. Never enter an API key.':'Liv could not connect. Check the invitation or try again in a moment.');

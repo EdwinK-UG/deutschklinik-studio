@@ -104,3 +104,4 @@ label{display:block;text-align:left;font-weight:650;font-size:15px}
 .links a,.plain{color:#164ea0;font-size:14px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
 .links a{display:inline-flex;align-items:center;min-height:44px}
 .plain{background:none;padding:0 4px}
+.live .agreed{display:none}
