@@ -96,3 +96,11 @@ label{display:block;text-align:left;font-weight:650;font-size:15px}
 }
 @media(max-width:349px){.live .stage{display:none}.live .bar{padding-left:0}}
 @media(max-width:1059px) and (max-height:430px){.live .stage{width:48px;height:48px}.live .bar{min-height:52px;padding-left:58px}.call:not(.live) .stage{width:56px;height:56px}.call:not(.live) .meter{min-height:54px;padding-left:72px}}
+
+/* The notice before the first call */
+.notice{font-size:15px;line-height:1.45;color:#3d5672;text-align:left}
+.notice.strong{font-weight:700;color:#173f76}
+.links{display:flex;justify-content:center;align-items:center;gap:20px}
+.links a,.plain{color:#164ea0;font-size:14px;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.links a{display:inline-flex;align-items:center;min-height:44px}
+.plain{background:none;padding:0 4px}

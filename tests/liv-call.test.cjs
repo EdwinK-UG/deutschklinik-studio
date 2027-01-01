@@ -183,3 +183,16 @@ test('a brief noise leaves Liv alone and sustained speech softens the current re
  assert.equal(openingWait(.42,true),220);
  assert.equal(openingWait(1,true),0);
 });
+
+test('the answer about the age goes to the service once, and a refusal says whether a parent may agree',async()=>{
+  const {directTransport}=await import('../grammatik/mit-liv/live-direct.mjs');
+  const asked=[],real=global.fetch;
+  global.fetch=async(url,o)=>{const sent=JSON.parse(o.body);asked.push(sent);
+    return sent.confirm?Response.json({id:'x',remaining:1}):Response.json({error:'consent',parents:true},{status:403})};
+  try{
+    const line=await directTransport({token:async()=>'t'},'https://voice.example');
+    await assert.rejects(line.access(false),e=>e.message==='consent'&&e.parents===true);
+    assert.equal((await line.access(false,undefined,'adult')).remaining,1);
+    assert.deepEqual(asked,[{start:false},{start:false,confirm:'adult'}]);
+  }finally{global.fetch=real}
+});

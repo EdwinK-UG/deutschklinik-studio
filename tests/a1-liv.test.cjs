@@ -309,17 +309,15 @@ test("a scene that waits for its topic is done in the later chapter, and a chapt
   assert.equal(run('livWay('+id(18)+')').back.find(b=>b.number===6).done,false);
 });
 
-test("the live voice is only for the owner and people with a code, in every chapter",async()=>{
+test("everybody gets the way to the live voice, and the voice service decides who may talk",async()=>{
   const source=engine.slice(engine.indexOf('async function livVoice()'),engine.indexOf('async function mountSpeak('));
-  const ask=(config,access,search='')=>vm.runInNewContext(source+';livVoice()',
-    {window:{APP_CONFIG:config,ACCT:{}},location:{search},URLSearchParams,canSpeak:async()=>access});
+  const ask=(config,search='')=>vm.runInNewContext(source+';livVoice()',
+    {window:{APP_CONFIG:config,ACCT:{}},location:{search},URLSearchParams});
   const online={livUrl:'https://voice.example',workerUrl:'w',supabaseUrl:'s',supabaseKey:'k'};
-  assert.equal(await ask(online,{access:false}),null);
-  assert.equal(await ask(online,null),null);
-  assert.equal(await ask({...online,livUrl:''},{access:true}),null);
-  const mine=await ask(online,{access:true});
+  assert.equal(await ask({...online,livUrl:''}),null);
+  const mine=await ask(online);
   assert.equal(mine.livUrl,online.livUrl);assert.equal(mine.open,false);
-  assert.equal((await ask(online,null,'?liv=call')).open,true);
+  assert.equal((await ask(online,'?liv=call')).open,true);
 });
 
 test("a late scene from another chapter never holds a chapter back, and joins when it arrives",async()=>{

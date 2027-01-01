@@ -1708,12 +1708,12 @@ function canSpeak() {
     return r.ok ? r.json() : null;
   })().catch(() => { speakAccess = null; return null; }));
 }
-// Liv as a tutor in every A1 lesson (mit-liv/live-call.mjs). The same people may use her: the owner and everyone with a
-// code. The special address ?liv=call opens her at once and asks for the code. The voice service checks each call itself.
+// Liv as a tutor in every A1 lesson (mit-liv/live-call.mjs), for everybody with an account. Who hears which voice and who
+// may talk is decided by the voice service, which checks each call itself. The address ?liv=call opens her at once.
 async function livVoice() {
   const C = window.APP_CONFIG, open = new URLSearchParams(location.search).get('liv') === 'call';
   if (C?.livLocal) return { open, supabaseUrl: C.livLocal, supabaseKey: 'local' };   // the service on the owner's Mac
-  if (!C?.livUrl || !open && !(await canSpeak())?.access) return null;
+  if (!C?.livUrl) return null;
   return { open, livUrl: C.livUrl, workerUrl: C.workerUrl, supabaseUrl: C.supabaseUrl, supabaseKey: C.supabaseKey, account: window.ACCT };
 }
 async function mountSpeak(c) {
@@ -2345,7 +2345,7 @@ function livWay(n) {
       return {number:w.from,scene:w.scene,place:gNo(id),done:!!livState(id)?.steps?.done?.[w.scene-1]}; })
   };
 }
-const livPage = n => 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=14' : 'verbs.html?v=11');
+const livPage = n => 'grammatik/mit-liv/' + (n===1 ? 'index.html?v=15' : 'verbs.html?v=12');
 const livAudio = n => n===1 ? filmAudio(livFilm) : filmAudio(n,'a1');
 // While the lesson itself is fetched and checked, the player's public files and the recordings list are already on their way.
 function warmLesson(n) {

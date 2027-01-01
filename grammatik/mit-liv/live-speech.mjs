@@ -12,7 +12,7 @@ const reasons={
   restricted:'Live chat isn’t enabled for this account.',
   provider:'Liv could not reach OpenAI. Check the project key, model access and billing.',
   offline:'Live chat is offline. You can keep playing for free.',
-  full:'Many people are talking to Liv right now. Try again in a few minutes.',budget:'Liv has talked enough for today. Come back tomorrow. The lesson is still free.',
+  full:'Many people are talking to Liv right now. Try again in a few minutes.',budget:'Liv has talked enough for today. Come back tomorrow. The lesson is still free.',month:'Liv has talked enough for this month. She is back on the 1st. The lesson is still free.',
   pace:'Let’s take a short break before trying again.',wait:'Please wait a moment and try again.',
   mic:'No microphone found. Check your audio input or type instead.',
   denied:'Allow microphone access for this site in your browser and in Mac System Settings → Privacy & Security → Microphone. Then try again.',
@@ -78,7 +78,6 @@ export function conversation(host,api,cue,back){
   const provider=el('select');provider.setAttribute('aria-label','Liv’s voice');
   provider.add(new Option('Liv · Hybrid',''));providerRow.append(provider);
   let company='ElevenLabs';
-  const voiceInfo=el('small',company+' receives Liv’s reply text.','privacy');
   const voiceUsage=el('small','','apiUsage');voiceUsage.hidden=true;
   let characters=0;
   const sub=el('div','');sub.className='speech';sub.setAttribute('aria-live','polite');
@@ -103,8 +102,8 @@ export function conversation(host,api,cue,back){
   const leave=button('×',back,'closeChat');
   leave.setAttribute('aria-label','Back to lesson');leave.title='Back to lesson';
   meter.append(leave);
-  const disclaimer=el('p','Adult test · Uses live minutes. Relevant lesson excerpts and your voice or text go to OpenAI. Liv can make mistakes. Leave out personal details.');
-  disclaimer.className='privacy';
+  const disclaimer=el('p','','privacy');
+  const tell=()=>{disclaimer.textContent='Liv is an AI and can make mistakes. Your words go to OpenAI, her answers to '+company+'. Please leave out private details.'};tell();
   controls.append(beginMic,beginText);
   const usage=el('small','');usage.className='apiUsage';usage.hidden=true;
   const speedRow=el('label','Liv’s pace','speedRow');
@@ -133,7 +132,7 @@ export function conversation(host,api,cue,back){
   bar.append(note,mic,interrupt,extra,end);
   more.append(balance,speedRow,mute,subtitles);if(live?.comparison)more.append(usage,voiceUsage);
   host.append(meter,sub,bar,form,more,controls);
-  if(live?.comparison)host.append(choice,providerRow,voiceInfo);
+  if(live?.comparison)host.append(choice,providerRow);
   host.append(disclaimer);
   let alive=true,running=false,ready=false,muted=false,remaining=null,deadline=0,attempt=0;
   let conn,ctx,volume,stream,source,proc,worklet=false,micPending=false,timer,abort;
@@ -153,7 +152,6 @@ export function conversation(host,api,cue,back){
     const hybrid=/^(hybrid|chat|practice)\//.test(choice.value);
     speedRow.hidden=!ready||!hybrid;
     providerRow.hidden=running||!hybrid||provider.length<2; // one voice: nothing to choose
-    voiceInfo.hidden=running||!hybrid||provider.value==='';
     mic.disabled=micPending;if(!thinking&&!pendingText&&!response&&!playing.size)interrupt.hidden=true;
     end.hidden=!running;choice.hidden=running||choice.length<2;
     // Who talks needs no keyboard. It is there as soon as the microphone is off, and under “More”.
@@ -165,7 +163,7 @@ export function conversation(host,api,cue,back){
   choice.onchange=layout;
   provider.onchange=()=>{
     company=/^Azure /.test(provider.selectedOptions[0]?.text||'')?'Microsoft':'ElevenLabs';
-    voiceInfo.textContent=company+' receives Liv’s reply text.';layout();
+    tell();layout();
   };
   const quiet=()=>!sub.textContent||spoken&&!subs&&!muted&&!unheard;
   function write(text,reply=false){
@@ -453,7 +451,7 @@ export function conversation(host,api,cue,back){
       if(!alive)return;
       if(Array.isArray(state.voices))state.voices.forEach((label,i)=>provider.add(new Option(label,String(i))));
       if(state.voices?.length)provider.remove(0);
-      if(state.voice==='azure'){company='Microsoft';voiceInfo.textContent=company+' receives Liv’s reply text.';}
+      if(state.voice==='azure'){company='Microsoft';tell();}
       if(!state.voices?.length){
         const off=new Option('ElevenLabs · setup needed','');off.disabled=true;provider.add(off);
       }

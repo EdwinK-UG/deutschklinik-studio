@@ -42,14 +42,14 @@ window.LivTutor=(()=>{
       const marks=()=>document.body?.classList.toggle('may-talk',!!guest?.talk);
       guest=t;marks();page?.refresh();return ()=>{if(guest===t){guest=null;marks();page?.refresh()}};
     },
-    // host.voice() answers with the addresses of the voice service for people who may talk to Liv, and null for the others.
+    // host.voice() answers with the addresses of the voice service, and null where there is none.
     // page is what the call needs from the lesson page (live-call.mjs).
     async voice(host,desk){
       let panel=null;
       const start=async()=>{
         const config=panel?null:await host.voice?.().catch(()=>null);
         if(!config||panel)return;
-        try{panel=(await import(new URL('live-call.mjs?v=12',document.baseURI))).install(config,desk)}
+        try{panel=(await import(new URL('live-call.mjs?v=13',document.baseURI))).install(config,desk)}
         catch(e){console.warn('voice',e);if(config.open)desk.notice('Voice chat could not load. Reload the chapter to try again.')}
       };
       // a code that was accepted while the lesson is open

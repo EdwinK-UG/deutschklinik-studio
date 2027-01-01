@@ -54,7 +54,7 @@ An open exercise shows a pale "Next", a practice task shows "Skip for now". Neit
 
 ## The voice call (all 30 chapters)
 
-`livVoice()` in `grammatik.js` decides who may talk: the owner and people with a code. `LivTutor.voice(host, page)` then loads `live-call.mjs`. The voice service checks every call again itself. Codes are for adults only until consent for children is ready.
+`livVoice()` in `grammatik.js` gives every A1 lesson the addresses of the voice service, so everybody sees “Talk to Liv”. Without an account the panel asks to sign in. Without a code it asks once whether the person is 18 or older (`askAge()` in `live-call.mjs`), and the service remembers the answer. `LivTutor.voice(host, page)` then loads `live-call.mjs`. The voice service checks every call again itself. A code only changes the voice (ElevenLabs instead of Azure) and skips the question, so codes are for adults only. People under 18 can come in with a parent’s agreement once the service has `LIV_CHILD_PRIVACY_READY` set to `true`.
 
 `live-context.mjs` turns the open lesson into what the call may know: one line about the screen (at most 235 characters) and an index of all scenes, then the film clips. Scene 3 and clip 3 mean the same topic. A reply that would solve the open exercise is stopped before it is heard, and the example appears on the board instead. While a lesson recording plays, the microphone sends nothing.
 

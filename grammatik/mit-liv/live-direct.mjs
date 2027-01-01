@@ -3,16 +3,17 @@
 export async function directTransport(account,base){
   const service=new URL(base);
   let id='',door='',socket,watch;
-  async function access(start,signal){
+  // confirm is 'adult' or 'parent', once, after the notice in live-call.mjs
+  async function access(start,signal,confirm){
     const limit=AbortSignal.timeout(9000),token=await account.token().catch(()=>null);
     if(!token)throw Error('signin');
     let answer,body;
     try{
-      answer=await fetch(new URL('/liv/access',service),{method:'POST',body:JSON.stringify({start}),cache:'no-store',
+      answer=await fetch(new URL('/liv/access',service),{method:'POST',body:JSON.stringify({start,confirm}),cache:'no-store',
         headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},signal:signal?AbortSignal.any([signal,limit]):limit});
       body=await answer.json();
     }catch{throw Error('offline')}
-    if(!answer.ok||body.error)throw Error(body.error||'offline');
+    if(!answer.ok||body.error)throw Object.assign(Error(body.error||'offline'),{parents:body.parents===true});
     id=body.id;door=body.door||'';
     return body;
   }
