@@ -126,7 +126,7 @@ test('a guided character film seeks within a clip before playback, while playing
   };
   let target, finish;
   const B = {
-    $, onFrame:[], abortAll(){ S.feedbackSeeking=false; },
+    $, onFrame:[], unlock() {}, voicesOf() {}, abortAll(){ S.feedbackSeeking=false; },
     watch(i,where){ target=where; S.mode='watch'; S.paused=!!where; S.feedbackSeeking=!!finish; },
     setPaused(paused){ S.paused=paused; }, feedbackPosition:()=>target
   };

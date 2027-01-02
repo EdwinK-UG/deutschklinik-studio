@@ -8,19 +8,19 @@
    `set` and `cast` repeat the file's own `set` and `cast` so the web page can start loading the set and the figures
    before the private file arrives (tests/scene-format.test.cjs checks that they match). `langs`: the versions the scene
    has (default all four; the B2–C1 films have 'de' and 'en'), for the language switch and the feedback form. */
-import { createStage, $, rich, LANG, LANGS, T } from './stage.js?v=3790572990';
-import { createDirector } from './regie.js?v=4003943646';
-import { createStrip, wheel as makeWheel } from './satzband.js?v=2229761494';
-import { createPractice } from './practice.js?v=3123197871';
-import { createBlase } from './blase.js?v=1391060763';
-import { createTafel } from './tafel.js?v=2634093794';
-import { createLicht } from './licht.js?v=357387114';
+import { createStage, $, rich, LANG, LANGS, T } from './stage.js?v=2248705470';
+import { createDirector } from './regie.js?v=3928327509';
+import { createStrip, wheel as makeWheel } from './satzband.js?v=546183376';
+import { createPractice } from './practice.js?v=2601361504';
+import { createBlase } from './blase.js?v=535064647';
+import { createTafel } from './tafel.js?v=2645864974';
+import { createLicht } from './licht.js?v=3101879722';
 import { createFx } from './tiere.js?v=4001632846';
 import { sfx, play, unlockSfx } from './sfx.js?v=1122172494';
 import { createKlang } from './klang.js?v=3677811783';
 import { createHaende } from './haende.js?v=4125200775';
 import { createFilmclip } from './filmclip.js?v=1711244633';
-import { createDetails } from './details.js?v=650208198';
+import { createDetails } from './details.js?v=323021772';
 import { createWerkstatt } from './sets/werkstatt.js?v=1836895033';
 import { createVillage } from '../dorf/village.js?v=2479475698';
 import { createSee } from './sets/see.js?v=2743668664';
@@ -30,7 +30,7 @@ import { createRedaktion } from './sets/redaktion.js?v=3623070393';
 import { createBahnhof } from './sets/bahnhof.js?v=2011544241';
 import { createKulisse } from './sets/kulisse.js?v=2010313158';
 import { bakeable, preloadFilm, picturesNext, ownArt, M as manifest } from './baked.js?v=953156255';
-import { createRequisiten } from './requisiten.js?v=2842369136';
+import { createRequisiten } from './requisiten.js?v=3014580600';
 
 const SETS = { werkstatt: createWerkstatt, dorf: createVillage, see: createSee, wohnung: createWohnung, redaktion: createRedaktion, /* k87 */ bahnhof: createBahnhof };
 

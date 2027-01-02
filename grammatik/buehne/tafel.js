@@ -23,8 +23,8 @@
                                               (since k439) a time line: x from 0 (left, the past) to 1 (right, the
                                               future); a bright point at `now`; marks under the line (a flag ⚑),
                                               notes above it (row 0 or 1), curved arrows from `from` to `to` */
-import { $, rich, plain, REDUCED, isNarrator } from './stage.js?v=3790572990';
-import { createStrip, wheel } from './satzband.js?v=2229761494';
+import { $, rich, plain, REDUCED, isNarrator } from './stage.js?v=2248705470';
+import { createStrip, wheel } from './satzband.js?v=546183376';
 import { BILDER, ICONS } from './bilder.js?v=1652262225';
 import { picture as bakedPic, icon as bakedIcon, hasPicture } from './baked.js?v=953156255';   // the baked images (as the apps draw them); live drawing until loaded
 import { play } from './sfx.js?v=1122172494';

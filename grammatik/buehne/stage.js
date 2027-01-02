@@ -513,7 +513,7 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
     abortAll(); for (const h of resetHooks) h('watch'); S.mode = 'watch'; setPaused(false); const gen = S.gen;
     seek = feedbackTarget; S.feedbackSeeking = !!seek;
     cursor = 0;
-    order = recordingOrder(S.lines.acts?.slice(from), S.audio);
+    order = recordingOrder(S.lines.acts?.slice(from + (S.act0 || 0)), S.audio);      // S.act0: S.scenes is only a part of the film, from this act on (the C1 lessons)
     if (!seek && !S.muted) ton.prepare(soon(0));
     try {
       for (let i = from; i < S.scenes.length; i++) {
@@ -609,7 +609,7 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
       };
       $('meta').append(sel);
     }
-    if (feedback) import('./meinung.js?v=3790572990').then((m) => m.createMeinung(B, {
+    if (feedback) import('./meinung.js?v=2248705470').then((m) => m.createMeinung(B, {
       scene: typeof feedback === 'string' ? feedback : feedback.scene,
       animation: typeof feedback === 'string' ? '' : feedback.animation,
       versions: (langs || [LANG]).map((l) => l + '-long'),
@@ -696,6 +696,8 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
 
   const B = { drawActors, S, A, set, CAST, $, need, place, walkTo, cast, turn, faceTo, sit, trig, face, setB, cam, closeUp, wide, say, caption, text, data,
     wait, until, tween, abortAll, Abort, live, watch, setPaused, stopAudio, bodyRect, occupied, occupiers, start, fresh, onFrame, seen, tag, resetHooks, sayHooks, progress, isClean, players: ton.players,
+    unlock: () => { if (!S.muted) ton.unlock(); },          // in a tap, before a film of one's own start button: an iPhone lets only a player sound that first played inside one
+    voicesOf: (i) => { if (S.lines && !S.muted) ton.prepare(recordingOrder(S.lines.acts?.slice(i, i + 1), S.audio).slice(0, AHEAD).map((id) => S.audio.get(id))); },   // an act's first recordings, before it is started
     feedbackSegment, feedbackReady, feedbackPosition: positionAtFeedback, openFeedbackTarget };
   if (qs.has('debug')) window.__stage = B;            // for checking the figures from the console
   return B;

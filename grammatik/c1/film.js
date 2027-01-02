@@ -58,7 +58,7 @@ function scenePlayer(win, sound, done, texts) {
   let shown = '';
   async function moment(where) {
     const name = win.innerWidth + '/' + k + JSON.stringify(where); if (shown === name) return true;
-    calm(); shown = ''; const me = turn; S.scenes = [all[k]]; S.scene = 0; S.onEnd = null;
+    calm(); shown = ''; const me = turn; S.scenes = [all[k]]; S.act0 = k; S.scene = 0; S.onEnd = null;
     B.watch(0, { part: 'watch', index: 1, take: 1, ...where });
     const late = Date.now() + 15000; while (me === turn && S.feedbackSeeking && Date.now() < late) await wait(50);
     if (me !== turn) return false;
@@ -131,11 +131,13 @@ function scenePlayer(win, sound, done, texts) {
       const pending = moment({ ms: 3200 }); // everyone is on stage by then
       const me = turn; await pending;
       if (me !== turn) return;
+      B.voicesOf(i);                               // its first voices are here before the tap
       root.classList.add('poster'); box.hidden = false; box.style.display = '';
     },
-    ahead() {},
+    ahead() {},                                    // (the next section's voices would push out the ones this section needs)
     play() {
-      calm(); shown = ''; root.classList.remove('bare', 'poster'); box.style.display = 'none'; S.scenes = [all[k]]; S.scene = 0;
+      calm(); B.unlock(); shown = '';              // in the learner's tap: the first voice may come seconds later
+      root.classList.remove('bare', 'poster'); box.style.display = 'none'; S.scenes = [all[k]]; S.act0 = k; S.scene = 0;
       progress(0); S.onEnd = ended;
       B.watch(0);
     },
