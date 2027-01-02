@@ -9,9 +9,9 @@
    Like every lesson scene, nothing here holds lesson text: the chapter's lines come from its private lines file
    (?local, from the git-ignored .local/scenes/<chapter>/) or, embedded, from the lesson page. */
 
-import { createFiguren, makeRive } from './figuren.js?v=20';
-import { createTon, recordingOrder, AHEAD } from './ton.js?v=4';
-import { feedbackPosition, readFeedbackPosition } from './feedback-position.mjs';
+import { createFiguren, makeRive } from './figuren.js?v=3214535082';
+import { createTon, recordingOrder, AHEAD } from './ton.js?v=2133598490';
+import { feedbackPosition, readFeedbackPosition } from './feedback-position.mjs?v=707591982';
 
 const qs = new URLSearchParams(location.search);
 export const LOCAL = qs.has('local'), EMBED = window.parent !== window, TEST = qs.has('test');
@@ -595,7 +595,7 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
       };
       $('meta').append(sel);
     }
-    if (feedback) import('./meinung.js?v=11').then((m) => m.createMeinung(B, {
+    if (feedback) import('./meinung.js?v=2172558221').then((m) => m.createMeinung(B, {
       scene: typeof feedback === 'string' ? feedback : feedback.scene,
       animation: typeof feedback === 'string' ? '' : feedback.animation,
       versions: (langs || [LANG]).map((l) => l + '-long'),
@@ -666,6 +666,7 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
       if (opening.length) await need(...opening);
       else await figuren.wait([keys[0]]);
       $('goWatch').disabled = false; $('goTry').disabled = false; $('load').textContent = '';
+      if (EMBED) parent.postMessage({ type: 'werkstatt-playable' }, location.origin);
       const go = (fn) => { ton.unlock(); $('start').style.display = 'none'; fn(); };
       $('goWatch').onclick = () => go(() => watch(0)); $('goTry').onclick = () => go(() => practise());
       // capture mode for pictures (tools/shoot.cjs): ?shot=<scene>&at=<line id>&after=<seconds> plays that scene

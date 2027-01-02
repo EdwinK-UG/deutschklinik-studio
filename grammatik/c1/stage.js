@@ -1,7 +1,7 @@
-import { createHaende } from './haende.js';
-import { viewingTime } from './pace.js';
-import { createVoice } from './voice.js?v=4';
-import { boardRows } from './board.js';
+import { createHaende } from './haende.js?v=872462017';
+import { viewingTime } from './pace.js?v=1819208732';
+import { createVoice } from './voice.js?v=2861184641';
+import { boardRows } from './board.js?v=2012840098';
 
 // The private lesson supplies all speech, text, practice and drawing labels.
 export async function mount(film, listen) {

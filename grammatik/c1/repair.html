@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
     <title>Deutschklinik · C1</title>
     <link rel="icon" href="data:," />
+<link rel="preload" href="../interaktive-fotos/rive.js?v=3196984717" as="script" crossorigin>
+<link rel="preload" href="../interaktive-fotos/rive.wasm?v=3196984717" as="fetch" crossorigin>
+<link rel="modulepreload" href="load.js?v=1443826247">
+<link rel="modulepreload" href="../buehne/figuren.js?v=3214535082">
+<link rel="modulepreload" href="repair.js?v=4137016864">
+<link rel="modulepreload" href="haende.js?v=872462017">
+<link rel="modulepreload" href="pace.js?v=1819208732">
+<link rel="modulepreload" href="voice.js?v=2861184641">
     <style>
       * {
         box-sizing: border-box;
@@ -500,6 +508,7 @@
           padding: 0 15px;
         }
         .controls select {
+          font-size: 16px;
           order: 3;
           flex: 1 0 100%;
           max-width: 100%;
@@ -570,6 +579,7 @@
           flex-wrap: wrap;
         }
         .controls select {
+          font-size: 16px;
           max-width: 100%;
         }
         .exercise .wrap {
@@ -626,8 +636,8 @@
         }
       }
     </style>
-    <link rel="stylesheet" href="frame.css" />
-    <link rel="stylesheet" href="guided.css" />
+    <link rel="stylesheet" href="frame.css?v=2180360707" />
+    <link rel="stylesheet" href="guided.css?v=258829183" />
   </head>
   <body>
     <div id="status" role="status">Loading film…</div>
@@ -714,7 +724,6 @@
         </section>
       </main>
     </div>
-    <script src="../../assets/seedorf/lib/rive.js"></script>
-    <script type="module" src="load.js?v=6"></script>
+    <script type="module" src="load.js?v=1443826247"></script>
   </body>
 </html>

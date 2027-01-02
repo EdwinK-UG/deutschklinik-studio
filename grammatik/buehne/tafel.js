@@ -23,12 +23,12 @@
                                               (since k439) a time line: x from 0 (left, the past) to 1 (right, the
                                               future); a bright point at `now`; marks under the line (a flag ⚑),
                                               notes above it (row 0 or 1), curved arrows from `from` to `to` */
-import { $, rich, plain, REDUCED, isNarrator } from './stage.js';
-import { createStrip, wheel } from './satzband.js?v=16';
-import { BILDER, ICONS } from './bilder.js';
-import { picture as bakedPic, icon as bakedIcon, hasPicture } from './baked.js';   // the baked images (as the apps draw them); live drawing until loaded
-import { play } from './sfx.js';
-import { bestSpot, margin, reach, fitScale } from './platz.js?v=9';
+import { $, rich, plain, REDUCED, isNarrator } from './stage.js?v=2172558221';
+import { createStrip, wheel } from './satzband.js?v=474301150';
+import { BILDER, ICONS } from './bilder.js?v=1652262225';
+import { picture as bakedPic, icon as bakedIcon, hasPicture } from './baked.js?v=953156255';   // the baked images (as the apps draw them); live drawing until loaded
+import { play } from './sfx.js?v=1122172494';
+import { bestSpot, margin, reach, fitScale } from './platz.js?v=2858770259';
 
 // a cell, chip or title may carry its translation after " ‖ ": a smaller line under it
 const cellHtml = (s) => { const [a, b] = String(s == null ? '' : s).split(' ‖ '); return rich(a) + (b ? `<small class="tf-tr">${rich(b)}</small>` : ''); };

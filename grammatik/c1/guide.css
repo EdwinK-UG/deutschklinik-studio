@@ -19,6 +19,7 @@
 .cg-rail a:before{right:0;background:color-mix(in srgb,var(--mut) 24%,transparent)}
 .cg-rail .complete:before{background:var(--ok)}
 .cg-rail i{background:var(--ac);transition:width .35s}
+@media(max-width:640px){.cg-rail a{height:42px}.cg-rail a:before,.cg-rail i{top:19px}.c1-guide .cg-jump{font-size:1rem}}
 .cg-rail a:is(:hover,:focus-visible):before{background:color-mix(in srgb,var(--ac) 45%,transparent)}
 .c1-guide [data-status]:empty{display:none}
 .c1-guide [data-status]{text-align:center;color:var(--mut);margin:.2rem 0 .7rem}

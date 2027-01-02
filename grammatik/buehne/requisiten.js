@@ -26,13 +26,13 @@
    as the new word: a verb folding into a noun), and morph on a picture bubble (pic): it flips over to the picture `to`.
    Since k88 (Dativ und Akkusativ): the word looks 'iron' (a light iron block: a pronoun) and 'magnet' (the verb).
    Every act starts clean: no props, no tape, no dimming, no rain, no tint, nobody a ghost, nobody riding or sitting. */
-import { drawAnimated } from './bewegung.js?v=1';
-import { THINGS } from './tiere.js';
-import { BILDER } from './bilder.js';
-import * as baked from './baked.js';
-import { REDUCED } from './stage.js';
-import { play } from './sfx.js';
-import { margin } from './platz.js?v=9';
+import { drawAnimated } from './bewegung.js?v=4170109002';
+import { THINGS } from './tiere.js?v=4001632846';
+import { BILDER } from './bilder.js?v=1652262225';
+import * as baked from './baked.js?v=953156255';
+import { REDUCED } from './stage.js?v=2172558221';
+import { play } from './sfx.js?v=1122172494';
+import { margin } from './platz.js?v=2858770259';
 
 const TAU = Math.PI * 2;
 const ease = (k) => k * k * (3 - 2 * k), lin = (k) => k;

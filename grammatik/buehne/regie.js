@@ -43,8 +43,8 @@
      clip: { name, x, rate } | false            a short silent film of the film's own `clips` over the picture (since k176)
    An act may name its own `set` (since k439: a film in two places); it then starts with that set's parts as its baked
    manifest starts them. An unknown step is an error (tests/scene-format.test.cjs checks every scene file). */
-import { rich, plain } from './stage.js';
-import { play } from './sfx.js';
+import { rich, plain } from './stage.js?v=2172558221';
+import { play } from './sfx.js?v=1122172494';
 
 export const STEPS = ['say', 'line', 'bubble', 'place', 'walk', 'run', 'turn', 'face', 'calm', 'trig', 'cam', 'wait', 'set', 'sfx',
   'card', 'wheel', 'lamps', 'lamp', 'ring', 'ringsOff', 'hop', 'mood', 'hold', 'birds', 'pack', 'chase', 'cues',
