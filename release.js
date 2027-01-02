@@ -81,7 +81,7 @@ const PART_VERSIONS = {
  "grammatik/b1": "fd6e2f0e",
  "grammatik/begleiter": "a42c2848",
  "grammatik/buehne": "fd8251a9",
- "grammatik/c1": "0742bed5",
+ "grammatik/c1": "435d0957",
  "grammatik/cafe": "9dec800b",
  "grammatik/dorf": "4c688712",
  "grammatik/dorffest": "91c3ae71",
