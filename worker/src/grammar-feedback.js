@@ -8,6 +8,10 @@ const course={
   B2:[86,87,88,89,90,91,94,95,96,97,98,99,100,105,109,110,111,112,113,114,116,120,122,123,124,125,126,127,128,130,131,133,134,136,137,138,139,140,141,142,143,144,146,147,148,149,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,169,170,176],
   C1:[401,407,408,410,412,413,414,415,417,418,419,426,427,428,429,430,431,432,437,439,440,441,443,445,446,449,453,456,457,461,463,464,465,466,467,468,471,472,473,475,479,482,483,484,485,486,487,488]
 };
+// A1 vocabulary topics, and the parts of the course a report can come from.
+const topics={A1:[201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216]};
+export const AREAS=['course','page','film','preview3d','explain','examples','practice','exercise','speak','words','cards','lesson','game'];
+export const REASONS=['hard','mistake','sound','picture','broken','good'];
 const reply=(status,data,h)=>new Response(JSON.stringify(data),{
   status,headers:{...h,'Content-Type':'application/json','Cache-Control':'private, no-store'}
 });
@@ -34,6 +38,26 @@ export function readContext(b){
   if(!Number.isFinite(Date.parse(b.opened))||new Date(b.opened).toISOString()!==b.opened)return;
   return result;
 }
+// Feedback on any part of the course (grammatik/feedback.mjs). Everything names the place; nothing names the person.
+export function readSpot(b){
+  if(!b||b.v!==2||typeof b.level!=='string'||!Object.hasOwn(course,b.level))return;
+  const {n,level,number,area,lang,time,rating,reasons}=b;
+  if(!AREAS.includes(area)||!['de','fr','en','sw'].includes(lang))return;
+  if(area==='course'?n!==0||number!==0:!(course[level].includes(n)||topics[level]?.includes(n)))return;
+  if(!Number.isInteger(number)||number<0||number>999)return;
+  if(time!==null&&!(Number.isInteger(time)&&time>=0&&time<=86400000))return;
+  if(rating!==null&&!(Number.isInteger(rating)&&rating>=1&&rating<=5))return;
+  if(!Array.isArray(reasons)||reasons.length>REASONS.length||new Set(reasons).size!==reasons.length||!reasons.every(x=>REASONS.includes(x)))return;
+  const result={v:2,level,n,number,area,lang,time,rating,reasons};
+  for(const [key,length] of Object.entries({chapter:250,section:120,item:120,label:220,text:1200,spot:80,version:64,build:64,device:60,opened:24})){
+    const v=b[key];
+    if(typeof v!=='string'||v.length>length)return;
+    result[key]=v;
+  }
+  if(!result.section.trim()||!/^[\w.-]*$/.test(result.spot))return;
+  if(!Number.isFinite(Date.parse(b.opened))||new Date(b.opened).toISOString()!==b.opened)return;
+  return result;
+}
 export async function grammarFeedback(req,env,h,checks={}){
   const url=new URL(req.url);
   if(url.pathname==='/grammar-feedback/owner'){
@@ -55,14 +79,17 @@ export async function grammarFeedback(req,env,h,checks={}){
     if(text.length>16384)return reply(413,{},h);
     b=JSON.parse(text);
   }catch{return reply(400,{},h);}
-  const context=readContext(b);
-  if(!context||!['words','scene','tech'].includes(b.topic)||typeof b.note!=='string'||!b.note.trim()||b.note.length>1200)return reply(400,{},h);
+  // v 2: a report on any part of the course; without v: on an explanation example (verstehen/feedback.mjs).
+  const spot=b?.v===2,context=spot?readSpot(b):readContext(b);
+  if(!context||typeof b.note!=='string'||b.note.length>1200)return reply(400,{},h);
+  if(spot?!(context.rating||context.reasons.length||b.note.trim()):!(['words','scene','tech'].includes(b.topic)&&b.note.trim()))return reply(400,{},h);
+  const topic=spot?context.reasons[0]||'rating':b.topic;
   const created=new Date().toISOString(),day=created.slice(0,10);
   const key=day+'|grammar|'+(req.headers.get('CF-Connecting-IP')||'')+'|'+(env.FEEDBACK_SALT||'grammar-feedback');
   const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(key));
   const visitor=Array.from(new Uint8Array(digest,0,12),x=>x.toString(16).padStart(2,'0')).join('');
   const result=await env.DB.prepare(`INSERT INTO grammar_feedback(created,day,visitor,chapter,context,topic,note)
-    SELECT ?1,?2,?3,?4,?5,?6,?7 WHERE (SELECT COUNT(*) FROM grammar_feedback WHERE day=?2 AND visitor=?3)<20`)
-    .bind(created,day,visitor,b.n,JSON.stringify(context),b.topic,b.note.trim()).run();
+    SELECT ?1,?2,?3,?4,?5,?6,?7 WHERE (SELECT COUNT(*) FROM grammar_feedback WHERE day=?2 AND visitor=?3)<?8`)
+    .bind(created,day,visitor,context.n,JSON.stringify(context),topic,b.note.trim(),spot?100:20).run();
   return result.meta.changes===1?reply(202,{saved:true},h):reply(429,{saved:false},h);
 }

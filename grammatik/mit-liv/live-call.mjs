@@ -2,17 +2,18 @@ import {liveTransport} from './live-transport.mjs?v=2';
 import {directTransport,redeemCode} from './live-direct.mjs?v=6';
 import {conversation} from './live-speech.mjs?v=16';
 import {teachingBoard} from './live-board.mjs?v=5';
-import {screenOf,lessonIndex,describe} from './live-context.mjs?v=3';
+import {screenOf,lessonIndex,describe,LONG} from './live-context.mjs?v=4';
 // Liv as she teaches now. The voice service says in its answer whether a call gets her (teacher:'class').
-import {conversation as classTalk} from './live-class.mjs?v=3';
+import {conversation as classTalk} from './live-class.mjs?v=4';
 import {teachingBoard as slides} from './live-slides.mjs?v=1';
-import {lessonPack,packed} from './live-pack.mjs?v=1';
+import {lessonPack,packed} from './live-pack.mjs?v=2';
 
-// Works on every A1 lesson page. page is what the call needs from it (app.js for Chapter 1, verbs.js for the others):
+// Works on every A1 and C1 lesson page. page is what the call needs from it (app.js for Chapter 1, verbs.js for the others):
 //   root, notice(text), pause()      its element, a short message, stop everything that sounds
 //   garden()                         loads the picture of Liv (liv/garden.js)
 //   title                            what to say when nothing on the page is open
-//   boards()                         {chapter, steps, film, lines}: the step lesson and the film Liv may show boards from
+//   boards()                         {chapter, level, steps, film, lines}: the step lesson and the film Liv may show boards
+//                                    from. level says how Liv teaches: "A1" (also without it) or "C1"
 //   optional: example() what the learner looks at when tutor.js does not know · film() the film's lines and pictures ·
 //   rig() and mode() Liv when she already stands on the page herself
 // Only authored lesson content goes to Liv. Personalised greetings, answer fields, grades and the profile never do.
@@ -85,12 +86,12 @@ export function install(config,page){
   // Two Livs, each with her own way of talking and her own boards. kit is the one of the open call.
   const kits={
     class(){
-      const {chapter,steps,film,lines}=page.boards?.()??{},topic=film?.start?.text?.replace(/^.*?Chapter \d+ · /,'');
-      const pack=lessonPack({chapter,title:steps?.title?steps.title+(topic?' ('+topic+')':''):page.title,steps,film,lines,shows});
+      const {chapter,level,steps,film,lines}=page.boards?.()??{},topic=film?.start?.text?.replace(/^.*?Chapter \d+ · /,'');
+      const pack=lessonPack({chapter,level,title:steps?.title?steps.title+(topic?' ('+topic+')':''):page.title,steps,film,lines,shows});
       const board=slides(shell,el,makeButton,explain,pack,{leaks,onPage});
       return {talk:classTalk,choice:{'class/1':'Liv'},hide:board.hide,
         example(x){if(x?.picture)pack.boards.set('example',{k:'example',kind:'picture',shot:x.picture,de:x.german,en:x.english});else pack.boards.delete('example')},
-        api:{lesson:packed(pack),show:board.show,say:board.say,turn:board.turn,rescue(){if(pack.boards.has('example'))board.show(['example'])},
+        api:{lesson:packed(pack),...(level==='C1'&&{room:LONG,held:'Die Lösung verrate ich nicht. Aber ich helfe dir gern mit der Regel.'}),show:board.show,say:board.say,turn:board.turn,rescue(){if(pack.boards.has('example'))board.show(['example'])},
           // Somebody who is busy with the page is not waiting for a hint.
           calm:()=>Date.now()-touched>8000&&!document.hidden}};
     },
