@@ -2,9 +2,11 @@ import { createHaende } from './haende.js?v=872462017';
 import { viewingTime } from './pace.js?v=1819208732';
 import { createVoice } from './voice.js?v=2861184641';
 import { boardRows } from './board.js?v=2012840098';
+import { fullScreen } from './full.js?v=387026308';
 
 // The private lesson supplies all speech, text, practice and drawing labels.
 export async function mount(film, listen) {
+  let full;
   const captions = film.labels;
 
   // direction
@@ -5543,9 +5545,7 @@ export async function mount(film, listen) {
     $('next').onclick = () => seek(startOf(Math.min(film.sections.length - 1, find(pos).act + 1)), true);
     $('scrub').oninput = () => seek(+$('scrub').value);
     $('hit').onclick = $('play').onclick = toggle;
-    $('wide').hidden = !document.fullscreenEnabled;
-    $('wide').onclick = () =>
-      document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+    full = fullScreen($('wide'));
     $('sound').onclick = $('qsound').onclick = () => {
       voice.muted = !voice.muted;
       audioIcon();
@@ -5649,6 +5649,7 @@ export async function mount(film, listen) {
     }
     if (pos >= duration) {
       window.frameElement?.dkClip?.done();
+      if (film.part != null) full.leave();
       run = false;
       stop();
       playButton();
