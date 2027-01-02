@@ -130,6 +130,7 @@ function dockSubtitles(stage, panel, copy, subtitles) {
   // Reserve space for the actual wrapped lines below a teaching card.
   new ResizeObserver(() => {
     const height = subtitles.parentElement === stage ? subtitles.offsetHeight : 0;
+    stage.subHeight = height;
     stage.style.setProperty('--sub-height', height ? (height + 8) + 'px' : '0px');
   }).observe(subtitles);
 }
@@ -249,10 +250,12 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
   }
   // roomy: right after a cut (or as a scene opens) a pose is simply there; nobody is seen sitting down or turning round for it
   const fresh = () => S.roomy && S.t - (S.cutAt ?? -9) < 0.06;
-  const settle = (a) => { if (fresh() && a.r && a.r.lastRenderTime > 0) a.r.lastRenderTime = performance.now() - 1500; };      // its next picture is 1.5 s further on
+  // its next pictures jump ahead in time: a change of pose is a transition that has to start, run and end, so one jump is not enough
+  const settle = (a, always) => { if ((fresh() || (always && S.t - (S.cutAt ?? -9) < 0.06)) && a.r && a.r.lastRenderTime > 0) a.skip = 8; };
+  const skip = (a, now) => { if (a.skip && a.r) { a.skip--; if (a.r.lastRenderTime > 0) a.r.lastRenderTime = now - 500; } };
   const turn = (a, left) => { a.left = left; setB(a, 'facingLeft', left); settle(a); };
   const faceTo = (a, b) => turn(a, b.x < a.x);
-  const sit = (a, on) => { a.sit = on; setB(a, 'sitting', on); settle(a); };
+  const sit = (a, on) => { a.sit = on; setB(a, 'sitting', on); settle(a, true); };      // in every film: at a cut the chair of the last scene is gone, so nobody is seen getting up from it
   function stepActors(dt) {
     for (const a of Object.values(A)) {
       if (a.tx === null) continue;
@@ -264,7 +267,7 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
     const dpr = Math.min(2, devicePixelRatio || 1), now = performance.now();
     const list = Object.values(A).sort((p, q) => p.d - q.d);
     list.forEach((a, i) => {
-      a.drawSprite?.();
+      a.drawSprite?.(); skip(a, now);
       if (a.r && !a.clean && now - a.checked > 150) { a.checked = now; a.clean = isClean(a); }
       const vis = a.show && a.r && a.clean && (set.showActor?.(a) ?? true);
       a.cv.classList.toggle('on', vis);
@@ -272,10 +275,10 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
       if (a.key === 'opa' && set.V.holdOpa !== undefined) setB(a, 'holding', Boolean(set.V.holdOpa));
       const f = set.foot(a.x, a.d), scale = set.V.cam.z * f.k, height = a.C.m * scale;
       const { x, y, w, h, clip } = (a.layout ? a.layout(f, scale) : set.actorLayout?.(a)) ?? {
-        x: f.x - height * .375, y: f.y - ((a.y || 0) + (a.bob || 0)) * scale - height * a.C.g / 2048,
+        x: f.x - height * .375, y: f.y - ((a.y || 0) + (a.bob || 0) + (a.lift || 0)) * scale - height * a.C.g / 2048,
         w: height * .75, h: height,
       };
-      a.cv.style.width = w + 'px'; a.cv.style.height = h + 'px';
+      a.cv.style.width = w + 'px'; a.cv.style.height = h + 'px'; a.box = { x, y, w, h };
       // Keep the canvas on screen until Rive's start screen clears.
       const sx = a.clean ? x : 0, sy = a.clean ? y : 0;
       a.cv.style.clipPath = a.clean && clip ? clip : '';
@@ -343,7 +346,18 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
       const faces = [...Object.values(A).filter((a) => a.show && a.clean).map(bodyRect), ...S.high.map((q) => ({ x: set.foot(q.x, 0).x - q.w / 2 * Z, w: q.w * Z, y: set.V.gy - q.top * Z }))];
       for (const o of Object.values(S.over)) if (o) for (const f of faces) if (f.x < o.x + o.w && f.x + f.w > o.x) want = Math.max(want, (o.b + 7 - f.y) / Z + S.tilt);
       const most = Math.max(0, Math.min(high ? 0.7 : 0.6, (0.2 * H - 8) / Z, S.low == null ? 9 : 0.2 * H / Z + S.low - 0.02, (high ? 4.2 : 3.88) - 0.8 * H / Z - S.cam.ty));
-      want = Math.max(0, Math.min(want, most)); S.room4 = Math.max(0, (most - S.tilt) * Z);      // how far the faces could still move down (px)
+      want = Math.max(0, Math.min(want, most));
+      // the sentence cards on the floor stay above the subtitles: the picture rises a little, as far as the highest head allows.
+      // The tallest subtitle since the cut counts, so the picture does not bob with every line.
+      if (S.cutAt !== S.subAt) { S.subAt = S.cutAt; S.sub = 0; }
+      S.sub = Math.max(S.sub || 0, $('stage').subHeight || 0);
+      if (!want && S.sub && S.words != null) {
+        const top = Math.min(...faces.map((f) => f.y)), up = S.words - S.cam.ty + (0.2 * H - S.sub - 14) / Z;
+        let room = top - 8;
+        for (const o of Object.values(S.over)) if (o) for (const f of faces) if (f.x < o.x + o.w && f.x + f.w > o.x) room = Math.min(room, f.y - o.b - 7);
+        want = Math.min(0, Math.max(up, -0.5, S.tilt - room / Z));      // (a board that comes later brings the picture down again: faces go before cards)
+      }
+      S.room4 = Math.max(0, (most - S.tilt) * Z);      // how far the faces could still move down (px)
     } else S.room4 = 0;
     if (S.paused) return;
     S.tilt += Math.max(-dt * 0.9, Math.min(dt * 0.9, (want - S.tilt) * Math.min(1, dt * 4)));
@@ -503,7 +517,7 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
     if (!seek && !S.muted) ton.prepare(soon(0));
     try {
       for (let i = from; i < S.scenes.length; i++) {
-        S.scene = i; markDot(); for (const h of resetHooks) h('scene'); S.cutAt = S.t;
+        S.scene = i; markDot(); S.cutAt = S.t; for (const h of resetHooks) h('scene');
         feedbackSegment('watch', i + 1);
         await S.scenes[i].run(); if (gen !== S.gen) return;
         seen(); await wait(0.5, gen);
@@ -595,7 +609,7 @@ export function createStage({ set, priv, tag, keys, onCast = () => {}, z0 = 2.75
       };
       $('meta').append(sel);
     }
-    if (feedback) import('./meinung.js?v=2172558221').then((m) => m.createMeinung(B, {
+    if (feedback) import('./meinung.js?v=3790572990').then((m) => m.createMeinung(B, {
       scene: typeof feedback === 'string' ? feedback : feedback.scene,
       animation: typeof feedback === 'string' ? '' : feedback.animation,
       versions: (langs || [LANG]).map((l) => l + '-long'),
